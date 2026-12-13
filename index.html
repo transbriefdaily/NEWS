@@ -3671,7 +3671,9 @@
         if (!voices || !voices.length) return null;
 
         const taiwanese = voices.filter((voice) => /zh[-_]TW|cmn[-_]TW/i.test(voice.lang || ''));
+        const malePreferred = taiwanese.find((voice) => /YunJhe|Zhiwei|Male|男/i.test(voice.name || ''));
         const preferred = taiwanese.find((voice) => /Google|Natural|HsiaoChen|Ting|Mei|Female/i.test(voice.name || ''));
+        if (malePreferred) return malePreferred;
         if (preferred) return preferred;
         if (taiwanese.length) return taiwanese[0];
 
@@ -3852,37 +3854,6 @@
         }
       }
     })();
- <script>
-   
-  (function() {
-    const origSpeak = window.speechSynthesis.speak.bind(window.speechSynthesis);
-    
-    function getTaiwanMaleVoice() {
-      const voices = window.speechSynthesis.getVoices();
-      const twVoices = voices.filter(v => v.lang.toLowerCase() === 'zh-tw' || v.lang.toLowerCase() === 'zh_tw');
-      
-      // 優先尋找台灣男聲（例如微軟的 YunJhe 雲哲）
-      const maleKeywords = ['YunJhe', 'Male', '男', 'Zhiwei'];
-      for (const kw of maleKeywords) {
-        const match = twVoices.find(v => v.name.includes(kw));
-        if (match) return match;
-      }
-      // 若瀏覽器無獨立台灣男聲，則預設使用台灣國語並透過下方音調調低為沉穩男聲
-      return twVoices[0] || null;
-    }
-
-    window.speechSynthesis.onvoiceschanged = getTaiwanMaleVoice;
-
-    window.speechSynthesis.speak = function(utterance) {
-      utterance.lang = 'zh-TW'; // 強制鎖定台灣繁體中文
-      const twVoice = getTaiwanMaleVoice();
-      if (twVoice) utterance.voice = twVoice;
-      utterance.pitch = 0.85; // 調低音調，讓一般國語聲線聽起來像沉穩專業男主播
-      utterance.rate = 0.98;  // 語速微調，咬字清晰
-      origSpeak(utterance);
-    };
-  })();
 </script>
-  
 </body>
 </html>
