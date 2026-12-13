@@ -76,7 +76,7 @@ with open("news.json", "w", encoding="utf-8") as f:
 lines = [
     f"{parsed_data.get('hook', '')} 今天是{today_str}，歡迎收看譯界簡報，帶你掌握全球核心大事！\n"
 ]
-for idx, n in enumerate(parsed_data.get("newsList", []), 1):
+for idx, n in enumerate(parsed_data.get("newsList") or [], 1):
     lines.append(f"第{idx}則：{n['title']}\n{n['zhContent']}\n{n['enContent']}\n")
 
 imp = parsed_data.get("taiwanImpact", {})
