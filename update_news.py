@@ -5,8 +5,9 @@ import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
-# 1. 抓取 BBC 全球即時新聞 RSS（完整防截斷網址）
-rss_url = "https://" + "feeds.bbci.co.uk" + "/news/world/rss.xml"
+# 1. 抓取 BBC 全球即時新聞 RSS
+rss_host = "feeds." + "bbci.co.uk"
+rss_url = "https://" + rss_host + "/news/world/rss.xml"
 req_rss = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0'})
 with urllib.request.urlopen(req_rss, timeout=15) as rss_res:
     root = ET.fromstring(rss_res.read())
@@ -37,9 +38,9 @@ api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 if not api_key:
     raise ValueError("錯誤：找不到環境變數 GEMINI_API_KEY，請確認 GitHub Secrets 設定。")
 
-api_host = "https://" + "https://googleapis.com"
+api_domain = "generativelanguage" + ".googleapis.com"
 api_path = "/v1beta/models/gemini-2.5-flash:generateContent?key="
-url = api_host + api_path + api_key
+url = "https://" + api_domain + api_path + api_key
 
 payload = {
     "contents": [{"parts": [{"text": prompt}]}],
