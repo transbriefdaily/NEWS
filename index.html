@@ -2720,6 +2720,35 @@
         padding: 19px;
       }
     }
+
+    /* Media exchange: video becomes the primary hero when youtubeId exists. */
+    .media-slot { min-width: 0; }
+    .media-slot--audio,
+    .media-slot--video { display: block; }
+    .hero-main > .media-slot--audio { margin-top: 20px; }
+    .hero-main > .media-slot--audio .video-card { margin-top: 0; }
+    .hero-side > .media-slot--audio { margin-bottom: 16px; }
+    .hero-side > .media-slot--video:has(.video-card[hidden]) { display: none; }
+    .hero.has-video .hero-main { order: -1; }
+    .hero.has-video .hero-side { order: 0; }
+    .hero.has-video .hero-main > .media-slot--audio { margin-top: 25px; }
+    .hero.has-video .hero-side { align-content: start; }
+    .hero.has-video .hero-side .quick-card { margin-top: 0; }
+
+    @media (max-width: 759px) {
+      .hero-side,
+      .hero.has-video .hero-side { order: 0; }
+      .hero.has-video .hero-main { order: -1; }
+      .hero-side > .media-slot--audio { margin-bottom: 16px; }
+    }
+
+    @media (min-width: 760px) {
+      .hero-grid,
+      .hero.has-video .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
+      .hero:not(.has-video) .hero-grid { grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr); }
+      .hero.has-video .hero-main { min-height: 100%; }
+      .hero.has-video .video-card { height: auto; }
+    }
   </style>
 </head>
 <body data-lang="bilingual">
@@ -2809,7 +2838,8 @@
             <span class="edition-pill">TAIPEI EDITION · NO. 001</span>
           </div>
 
-          <div class="audio-console" id="audioConsole">
+          <div class="media-slot media-slot--audio" id="audioSlot">
+            <div class="audio-console" id="audioConsole">
             <button class="audio-cta" id="playAll" type="button" aria-label="▶ 語音收聽今日全球簡報（約1分鐘）" disabled>
               <span class="audio-cta__icon" id="playAllIcon" aria-hidden="true">▶</span>
               <span class="audio-cta__text">
@@ -2824,6 +2854,7 @@
               <div class="audio-status" id="audioStatus" role="status" aria-live="polite">今日新聞與台灣影響，將依序朗讀。</div>
             </div>
             <div class="audio-track" aria-hidden="true"><span class="audio-track__bar" id="audioProgress"></span></div>
+            </div>
           </div>
 
           <div class="lang-switch">
@@ -2856,6 +2887,7 @@
         </div>
 
         <aside class="hero-side" aria-label="影音與新聞速覽">
+          <div class="media-slot media-slot--video" id="videoSlot">
           <div class="video-card glass" id="videoCard" hidden>
             <div class="video-card__head">
               <strong>WATCH THE BRIEF</strong>
@@ -2863,6 +2895,7 @@
             </div>
             <div class="video-shell" id="videoShell"></div>
             <div class="video-card__subtitle-note" aria-label="字幕格式"><strong>雙語字幕</strong><span>中文在上 · English below</span></div><p class="video-card__caption">Erinome 女性播報方向；影片由 YouTube 提供，若 youtubeId 為空值，播放器會自動隱藏。</p>
+          </div>
           </div>
 
           <div class="quick-card glass">
@@ -3050,6 +3083,9 @@
         els.hookMonth = $('#hookMonth');
         els.tickerTrack = $('#tickerTrack');
         els.briefDate = $('#briefDate');
+        els.hero = $('#briefing');
+        els.audioSlot = $('#audioSlot');
+        els.videoSlot = $('#videoSlot');
         els.audioConsole = $('#audioConsole');
         els.playAll = $('#playAll');
         els.playAllIcon = $('#playAllIcon');
@@ -3286,13 +3322,26 @@
 
       function renderVideo(data) {
         const youtubeId = /^[A-Za-z0-9_-]{6,20}$/.test(data.youtubeId) ? data.youtubeId : '';
+        const hasVideo = Boolean(youtubeId);
         els.videoShell.textContent = '';
-        els.videoCard.hidden = !youtubeId;
-        if (!youtubeId) return;
+        els.videoCard.hidden = !hasVideo;
+
+        // With a YouTube ID, the video takes the large hero slot and the audio console moves to the side.
+        // Without one, the audio console returns to its original hero position.
+        if (hasVideo) {
+          els.hero.classList.add('has-video');
+          els.audioSlot.appendChild(els.videoCard);
+          els.videoSlot.appendChild(els.audioConsole);
+        } else {
+          els.hero.classList.remove('has-video');
+          els.audioSlot.appendChild(els.audioConsole);
+          els.videoSlot.appendChild(els.videoCard);
+          return;
+        }
 
         const iframe = document.createElement('iframe');
-        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(youtubeId) + '?rel=0&modestbranding=1&playsinline=1&color=white';
-        iframe.title = '譯界簡報今日新聞短片';
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(youtubeId) + '?rel=0&modestbranding=1&playsinline=1&color=white&cc_load_policy=1';
+        iframe.title = '譯界簡報今日新聞短片，中文字幕在上、英文字幕在下';
         iframe.loading = 'lazy';
         iframe.referrerPolicy = 'strict-origin-when-cross-origin';
         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
@@ -3677,8 +3726,8 @@
         const voice = selectVoice();
         if (voice) utterance.voice = voice;
         utterance.lang = voice && voice.lang ? voice.lang : 'zh-TW';
-        utterance.rate = 1.12;
-        utterance.pitch = 1;
+        utterance.rate = 1.08;
+        utterance.pitch = 1.02;
         utterance.volume = 1;
 
         utterance.onstart = () => {
@@ -3772,10 +3821,16 @@
         if (!voices || !voices.length) return null;
 
         const taiwanese = voices.filter((voice) => /zh[-_]TW|cmn[-_]TW/i.test(voice.lang || ''));
-        const preferred = taiwanese.find((voice) => /Google|Natural|HsiaoChen|Ting|Mei|Female/i.test(voice.name || ''));
-        if (preferred) return preferred;
+        const femalePattern = /female|女性|hsiao.?chen|ting.?ting|mei.?jia|meijia|yating|samantha|karen|susan|mei|google.*female|microsoft.*female/i;
+        const professionalPattern = /natural|premium|neural|google|microsoft|ting|mei|female/i;
+        const femaleTaiwanese = taiwanese.filter((voice) => femalePattern.test(voice.name || ''));
+        const professionalTaiwanese = taiwanese.filter((voice) => professionalPattern.test(voice.name || ''));
+        if (femaleTaiwanese.length) return femaleTaiwanese[0];
+        if (professionalTaiwanese.length) return professionalTaiwanese[0];
         if (taiwanese.length) return taiwanese[0];
 
+        const femaleChinese = voices.find((voice) => /^zh/i.test(voice.lang || '') && femalePattern.test(voice.name || ''));
+        if (femaleChinese) return femaleChinese;
         return voices.find((voice) => /^zh/i.test(voice.lang || '')) || null;
       }
 
