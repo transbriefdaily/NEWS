@@ -3856,5 +3856,32 @@
 
 <script>var ConverlyCustomData = {channelId: null};</script>
 <script async defer src="https://adotone.com"></script>
+<script>
+  (function() {
+    const origSpeak = window.speechSynthesis.speak.bind(window.speechSynthesis);
+    
+    function getProfessionalMaleVoice() {
+      const voices = window.speechSynthesis.getVoices();
+      const preferredNames = ['YunJhe', 'Yunjian', 'Kangkang', 'Danny', 'Zhiwei', 'Male', '男'];
+      
+      for (const name of preferredNames) {
+        const match = voices.find(v => v.lang.includes('zh') && v.name.includes(name));
+        if (match) return match;
+      }
+      return voices.find(v => v.lang === 'zh-TW') || voices.find(v => v.lang.includes('zh'));
+    }
+
+    window.speechSynthesis.onvoiceschanged = getProfessionalMaleVoice;
+
+    window.speechSynthesis.speak = function(utterance) {
+      utterance.lang = 'zh-TW';
+      const maleVoice = getProfessionalMaleVoice();
+      if (maleVoice) utterance.voice = maleVoice;
+      utterance.pitch = 0.92; // 略微調低音調，呈現沉穩新聞主播男聲
+      utterance.rate = 0.98;  // 語速微調，咬字更清晰專業
+      origSpeak(utterance);
+    };
+  })();
+</script>
 </body>
 </html>
