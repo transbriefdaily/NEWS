@@ -96,3 +96,4 @@ with open("script.txt", "w", encoding="utf-8") as f:
 print(f"成功生成 {today_str} 的 news.json 與 script.txt！")
 
 
+
