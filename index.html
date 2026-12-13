@@ -3852,33 +3852,32 @@
         }
       }
     })();
-  </script>
-
-<script>var ConverlyCustomData = {channelId: null};</script>
-<script async defer src="https://adotone.com"></script>
-<script>
+ <script>
   (function() {
     const origSpeak = window.speechSynthesis.speak.bind(window.speechSynthesis);
     
-    function getProfessionalMaleVoice() {
+    function getTaiwanMaleVoice() {
       const voices = window.speechSynthesis.getVoices();
-      const preferredNames = ['YunJhe', 'Yunjian', 'Kangkang', 'Danny', 'Zhiwei', 'Male', '男'];
+      const twVoices = voices.filter(v => v.lang.toLowerCase() === 'zh-tw' || v.lang.toLowerCase() === 'zh_tw');
       
-      for (const name of preferredNames) {
-        const match = voices.find(v => v.lang.includes('zh') && v.name.includes(name));
+      // 優先尋找台灣男聲（例如微軟的 YunJhe 雲哲）
+      const maleKeywords = ['YunJhe', 'Male', '男', 'Zhiwei'];
+      for (const kw of maleKeywords) {
+        const match = twVoices.find(v => v.name.includes(kw));
         if (match) return match;
       }
-      return voices.find(v => v.lang === 'zh-TW') || voices.find(v => v.lang.includes('zh'));
+      // 若瀏覽器無獨立台灣男聲，則預設使用台灣國語並透過下方音調調低為沉穩男聲
+      return twVoices[0] || null;
     }
 
-    window.speechSynthesis.onvoiceschanged = getProfessionalMaleVoice;
+    window.speechSynthesis.onvoiceschanged = getTaiwanMaleVoice;
 
     window.speechSynthesis.speak = function(utterance) {
-      utterance.lang = 'zh-TW';
-      const maleVoice = getProfessionalMaleVoice();
-      if (maleVoice) utterance.voice = maleVoice;
-      utterance.pitch = 0.92; // 略微調低音調，呈現沉穩新聞主播男聲
-      utterance.rate = 0.98;  // 語速微調，咬字更清晰專業
+      utterance.lang = 'zh-TW'; // 強制鎖定台灣繁體中文
+      const twVoice = getTaiwanMaleVoice();
+      if (twVoice) utterance.voice = twVoice;
+      utterance.pitch = 0.85; // 調低音調，讓一般國語聲線聽起來像沉穩專業男主播
+      utterance.rate = 0.98;  // 語速微調，咬字清晰
       origSpeak(utterance);
     };
   })();
