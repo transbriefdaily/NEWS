@@ -1,49 +1,49 @@
 {
   "date": "2026年12月13日",
   "youtubeId": "",
-  "hook": "全球政經版圖震盪，從加印關稅協議到歐洲政壇洗牌，今天帶您秒懂影響台灣未來的國際關鍵局勢！",
+  "hook": "全球政經版圖劇烈震盪，從加印自由貿易到歐洲政府倒台，帶你看懂今天最關鍵的國際大事！",
   "newsList": [
     {
-      "category": "經貿財經",
-      "title": "加拿大與印度達成貿易協議 削減並消除多數雙邊關稅",
-      "summary": "加拿大與印度領袖宣布成功結束貿易談判，將削減或消除大部分雙邊關稅以促進經貿往來。",
-      "zhContent": "加拿大與印度雙邊貿易關係迎來重大突破，雙方領袖正式宣布成功完成貿易協議談判，將大幅削減或完全消除多數雙邊關稅。此舉不僅有助於深化兩國經濟合作，也為在全球保護主義升溫的背景下，開闢了新的多邊自由貿易合作模式，對亞太及全球供應鏈布局產生深遠影響。",
-      "enContent": "Canada and India have successfully concluded negotiations on a trade deal, with leaders from both countries agreeing to cut or eliminate most bilateral tariffs to boost economic ties."
+      "category": "國際貿易",
+      "title": "加拿大與印度達成貿易協議 削減雙邊大部分關稅",
+      "summary": "加印兩國領導人宣佈成功結束貿易談話，將大幅削減或消除雙邊關稅。",
+      "zhContent": "加拿大與印度正式宣佈，雙方已成功結束一項重要貿易協議的談判，未來將削減或全面消除絕大部分的雙邊關稅。這項突破性進展不僅將深化兩國經貿往來，也為全球供應鏈多元化提供新的動能，備受國際市場關注。",
+      "enContent": "Canada and India have successfully concluded negotiations on a trade deal, with leaders announcing plans to cut or eliminate most bilateral tariffs to deepen economic ties."
     },
     {
-      "category": "國際政治",
-      "title": "比利時預算談判破裂 總理巴特·德韋弗宣佈辭職",
-      "summary": "經歷數月預算協商失敗後，比利時總理巴特·德韋弗正式宣布辭職，引發歐洲政壇高度關注。",
-      "zhContent": "比利時政壇陷入新一波危機，總理巴特·德韋弗在經歷數月艱難且毫無共識的預算談判後，最終宣佈辭職。這場因財政分配與國家預算僵局引發的政治地震，不僅凸显出歐洲各國在面對經濟放緩與財政赤字時的執政困境，也為歐元區的整體政經穩定增添了新的不確定性變數。",
-      "enContent": "Belgium's prime minister, Bart De Wever, has resigned after months of failed negotiations over the country's budget, plunging the nation into political uncertainty."
+      "category": "歐洲政經",
+      "title": "比利時總理德韋弗預算談判破裂宣佈辭職",
+      "summary": "經過數月的預算協商失敗，比利時總理德韋弗宣佈辭去職務。",
+      "zhContent": "比利時政壇陷入動盪，總理德韋弗在經歷數月艱難且毫無共識的預算談判後，最終宣佈辭職。這場政治危機凸顯出歐洲國家在面對財政赤字與經濟壓力時，內部政治妥協的難度正在急劇升高，對歐元區穩定帶來隱憂。",
+      "enContent": "Belgium's Prime Minister Bart De Wever has resigned after months of failed negotiations over the country's budget, plunging the government into political uncertainty."
     },
     {
       "category": "社會安全",
-      "title": "塞爾維亞工廠發生致命大爆炸 當局不排除遭蓄意破壞",
-      "summary": "塞爾維亞工廠爆炸造成13死近1800傷，當局目前正深入調查，不排除事故是由蓄意破壞引發。",
-      "zhContent": "塞爾維亞一座工廠日前發生毀滅性大爆炸，造成慘重傷亡，計有13人不幸喪生、近1800人受傷，居民至今仍無法返家。隨著調查持續進行，當局表示不排除此次連環爆炸案是由蓄意破壞所引發。這起嚴重事件再次敲響了全球關鍵基礎設施與工業安全防護的警鐘。",
-      "enContent": "A deadly factory blast in Serbia killed 13 people and injured nearly 1,800, with authorities not ruling out the possibility of sabotage triggering the multiple explosions."
+      "title": "塞爾維亞工廠發生致命大爆炸 釀13死近1800傷",
+      "summary": "塞爾維亞工廠爆炸造成13人死亡、近1800人受傷，當局不排除是蓄意破壞。",
+      "zhContent": "塞爾維亞一處工廠發生震驚全國的連環大爆炸，造成高達13人不幸喪生、近1800人受傷的慘劇，災區居民至今仍無法返家。當地安全當局表示，目前無法排除這起災難是由蓄意破壞（sabotage）引發的可能性，調查工作仍在持續進行。",
+      "enContent": "An explosion at a Serbian facility killed 13 people and injured almost 1,800 others, with authorities not ruling out the possibility of sabotage triggering multiple blasts."
     },
     {
-      "category": "美國內政",
-      "title": "美國期中選舉落幕 共和黨贏得路易斯安那州決選拿下最後眾院席次",
-      "summary": "在路易斯安那州舉行延長決選後，共和黨順利拿下最後兩個聯邦眾議院席次，為期中選舉畫下句點。",
-      "zhContent": "美國期中選舉歷經波折終於完全落幕。在路易斯安那州補辦的關鍵決選中，共和黨順利贏得最後兩個聯邦眾議院席次，確保了新一屆國會中的權力格局。這場選舉結果不僅底定美國未來幾年的立法走向，也將直接影響現任政府在外交、經貿及對外戰略上的政策推動能力。",
-      "enContent": "Republicans won the last two House seats of the midterms following Louisiana runoffs, concluding the prolonged congressional election cycle."
+      "category": "美國政治",
+      "title": "共和黨贏得期中選舉最後兩席 順利掌控眾議院",
+      "summary": "隨著路易斯安那州決選落幕，共和黨拿下最後兩席眾議院席位。",
+      "zhContent": "美國期中選舉的懸念終於底定，在路易斯安那州的關鍵決選結束後，共和黨順利贏得最後兩席眾議院席位。這讓美國國會權力版圖更加明確，也為即將到來的立法議程與兩黨政策博弈奠定新的政治基調。",
+      "enContent": "Republicans won the last two House seats of the midterms following Louisiana runoffs, solidifying their legislative position after delayed voting results."
     },
     {
-      "category": "中東局勢",
-      "title": "以色列新總理上任之際 加薩醫生成功從空襲罹難孕婦腹中救出嬰兒",
-      "summary": "加薩走廊在以色列新總理艾森科特上任之際仍遭空襲，醫師成功從罹難母親腹中救出嬰兒。",
-      "zhContent": "正值以色列新總理加迪·艾森科特上任、為區域局勢帶來短暫審慎樂觀之際，加薩走廊仍舊戰火不斷。當地醫生在最新一波空襲後，奇蹟般地從一位不幸身亡的母親腹中成功救出新生嬰兒，這場悲劇中的新生命凸顯了中東衝突的殘酷，以及人道救援在戰火下面臨的極大挑戰。",
-      "enContent": "Gaza doctors saved a baby delivered from a mother killed in an Israeli air strike, as the latest attacks shatter cautious optimism surrounding Israel's new prime minister, Gadi Eisenkot."
+      "category": "社會安全",
+      "title": "美國密爾瓦基清真寺遭針對性攻擊 釀1死",
+      "summary": "美國密爾瓦基清真寺發生針對穆斯林社群的攻擊事件，造成1人死亡。",
+      "zhContent": "美國威斯康辛州密爾瓦基的一座清真寺發生針對穆斯林社群的恐怖攻擊事件，造成1人死亡。凶嫌身穿印有納粹卐字記號的防彈衣，隨後被武裝平民擊斃。此案再次引發美國社會對極端主義與仇恨犯罪的高度警戒。",
+      "enContent": "One person was killed in a targeted attack on the Muslim community at a Milwaukee mosque, where the 19-year-old suspect wearing body armour with a swastika was fatally shot."
     }
   ],
   "taiwanImpact": {
-    "security": "塞爾維亞工廠爆炸與美歐政局變動凸顯全球基礎設施安全與地緣政治風險，台灣應持續強化關鍵基礎設施防護與全民防衛韌性。",
-    "energy": "國際貿易協議調整與歐洲政壇動盪可能牽動全球原物料與能源價格波動，台灣需預先做好能源與大宗物資的長期價格風險管控。",
-    "finance": "美國國會選舉底定及歐洲財政危機可能引發國際匯市與資本市場震盪，台灣金融機構與外匯存底管理應保持高度風險警覺。",
-    "tech": "加拿大與印度深化經貿合作顯示全球供應鏈重組加速，台灣科技產業應靈活調整全球布局，防範關稅壁壘帶來的成本衝擊。",
-    "conclusion": "面對複雜多變的國際經貿與安全局勢，台灣應深化與理念相近國家的合作，並強化自身的經濟與國防韌性以應對未知挑戰。"
+    "security": "塞爾維亞爆炸案與美國清真寺仇恨攻擊凸顯全球安全風險攀升，台灣需持續強化關鍵基礎設施防護與社會防衛韌性。",
+    "energy": "歐洲政局動盪與全球供應鏈調整，間接影響國際原物料與能源價格波動，台灣應密切關注輸入型通膨壓力。",
+    "finance": "加印達成貿易協議顯示全球經貿板塊重組，國際金融市場對區域經濟數據與地緣政治風險反應將更趨敏感。",
+    "tech": "全球貿易協定重談與主要經濟體政權更迭，將牽動高科技產業的全球佈局與關稅成本，台灣科技供應鏈需保持彈性。",
+    "conclusion": "面對國際政經局勢的多變與安全挑戰，台灣應靈活調整戰略，確保經貿安全與供應鏈穩定。"
   }
 }
