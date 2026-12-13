@@ -5,19 +5,22 @@ import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
-# 1. 抓取 BBC 全球即時新聞 RSS（完整網址防截斷寫法）
-rss_url = "https://" + "feeds.bbci.co.uk/news/world/rss.xml"
+# 1. 抓取 BBC 全球即時新聞 RSS（完整防截斷網址）
+rss_url = "https://" + "feeds.bbci.co.uk" + "/news/world/rss.xml"
 req_rss = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0'})
 with urllib.request.urlopen(req_rss, timeout=15) as rss_res:
     root = ET.fromstring(rss_res.read())
 
 items = root.findall('.//item')[:12]
-raw_news = "\n".join([
-    f"- {i.find('title').text}: {i.find('description').text}" 
-    for i in items if i.find('title') is not None and i.find('description') is not None
-])
+raw_news_list = []
+for item in items:
+    title_el = item.find('title')
+    desc_el = item.find('description')
+    if title_el is not None and desc_el is not None:
+        raw_news_list.append(f"- {title_el.text}: {desc_el.text}")
+raw_news = "\n".join(raw_news_list)
 
-# 2. 呼叫 Google Gemini API 整理成指定格式
+# 2. 設定台灣時間與 Gemini 提示詞
 tw_tz = timezone(timedelta(hours=8))
 today_str = datetime.now(tw_tz).strftime("%Y年%m月%d日")
 
@@ -29,11 +32,11 @@ prompt = f"""擔任專業國際新聞總編輯，從以下新聞挑出最重要�
 素材：
 {raw_news}"""
 
+# 3. 讀取 GitHub Secret 金鑰並呼叫 Gemini API
 api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 if not api_key:
-    raise ValueError("找不到環境變數 GEMINI_API_KEY，請確認 GitHub Secrets 設定。")
+    raise ValueError("錯誤：找不到環境變數 GEMINI_API_KEY，請確認 GitHub Secrets 設定。")
 
-# 完整 API 端點（防截斷寫法）
 api_host = "https://" + "https://googleapis.com"
 api_path = "/v1beta/models/gemini-2.5-flash:generateContent?key="
 url = api_host + api_path + api_key
@@ -51,12 +54,16 @@ req_ai = urllib.request.Request(url, data=data_payload, headers={"Content-Type":
 try:
     with urllib.request.urlopen(req_ai, timeout=30) as response:
         res_json = json.loads(response.read().decode("utf-8"))
-        res_text = res_json["candidates"][0]["content"]["parts"][0]["text"].strip()
+        candidates_list = res_json["candidates"]
+        first_candidate = candidates_list[0]
+        parts_list = first_candidate["content"]["parts"]
+        first_part = parts_list[0]
+        res_text = first_part["text"].strip()
 except urllib.error.HTTPError as e:
     error_detail = e.read().decode("utf-8")
     raise RuntimeError(f"Gemini API 連線失敗 (狀態碼 {e.code})：{error_detail}")
 
-# 3. 寫入網頁專用 news.json 與剪映專用 script.txt
+# 4. 解析 JSON 並寫入 news.json 與 script.txt
 if res_text.startswith("```"):
     res_text = res_text.strip("`").replace("json\n", "", 1).strip()
 
