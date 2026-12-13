@@ -1,11 +1,12 @@
 import os
 import json
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
-# 1. 抓取 BBC 全球即時新聞 RSS
-rss_url = "https://bbci.co.uk"
+# 1. 抓取 BBC 全球即時新聞 RSS（完整網址防截斷寫法）
+rss_url = "https://" + "feeds.bbci.co.uk/news/world/rss.xml"
 req_rss = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0'})
 with urllib.request.urlopen(req_rss, timeout=15) as rss_res:
     root = ET.fromstring(rss_res.read())
@@ -28,11 +29,14 @@ prompt = f"""擔任專業國際新聞總編輯，從以下新聞挑出最重要�
 素材：
 {raw_news}"""
 
-api_key = os.environ.get("GEMINI_API_KEY")
+api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 if not api_key:
-    raise ValueError("找不到環境變數 GEMINI_API_KEY，請先設定金鑰。")
+    raise ValueError("找不到環境變數 GEMINI_API_KEY，請確認 GitHub Secrets 設定。")
 
-url = f"https://googleapis.com{api_key}"
+# 完整 API 端點（防截斷寫法）
+api_host = "https://" + "https://googleapis.com"
+api_path = "/v1beta/models/gemini-2.5-flash:generateContent?key="
+url = api_host + api_path + api_key
 
 payload = {
     "contents": [{"parts": [{"text": prompt}]}],
@@ -44,12 +48,18 @@ payload = {
 data_payload = json.dumps(payload).encode("utf-8")
 req_ai = urllib.request.Request(url, data=data_payload, headers={"Content-Type": "application/json"})
 
-with urllib.request.urlopen(req_ai, timeout=30) as response:
-    res_json = json.loads(response.read().decode("utf-8"))
-    # 已修正完整的陣列索引 [0]
-    res_text = res_json["candidates"][0]["content"]["parts"][0]["text"].strip()
+try:
+    with urllib.request.urlopen(req_ai, timeout=30) as response:
+        res_json = json.loads(response.read().decode("utf-8"))
+        res_text = res_json["candidates"][0]["content"]["parts"][0]["text"].strip()
+except urllib.error.HTTPError as e:
+    error_detail = e.read().decode("utf-8")
+    raise RuntimeError(f"Gemini API 連線失敗 (狀態碼 {e.code})：{error_detail}")
 
 # 3. 寫入網頁專用 news.json 與剪映專用 script.txt
+if res_text.startswith("```"):
+    res_text = res_text.strip("`").replace("json\n", "", 1).strip()
+
 parsed_data = json.loads(res_text)
 
 with open("news.json", "w", encoding="utf-8") as f:
@@ -76,3 +86,4 @@ with open("script.txt", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
 
 print(f"成功生成 {today_str} 的 news.json 與 script.txt！")
+
