@@ -33,13 +33,13 @@ prompt = f"""擔任專業國際新聞總編輯，從以下新聞挑出最重要�
 素材：
 {raw_news}"""
 
-# 3. 讀取 GitHub Secret 金鑰並呼叫 Gemini API
+# 3. 讀取 GitHub Secret 金鑰並呼叫最新 Gemini 3.5 模型
 api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 if not api_key:
     raise ValueError("錯誤：找不到環境變數 GEMINI_API_KEY，請確認 GitHub Secrets 設定。")
 
 api_domain = "generativelanguage" + ".googleapis.com"
-api_path = "/v1beta/models/gemini-2.5-flash:generateContent?key="
+api_path = "/v1beta/models/gemini-3.5-flash-lite:generateContent?key="
 url = "https://" + api_domain + api_path + api_key
 
 payload = {
@@ -94,4 +94,5 @@ with open("script.txt", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
 
 print(f"成功生成 {today_str} 的 news.json 與 script.txt！")
+
 
