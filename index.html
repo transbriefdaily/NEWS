@@ -2619,6 +2619,107 @@
         transform: none;
       }
     }
+
+    /* Release layout v2: enlarged newsroom video and fixed bilingual subtitle cue. */
+    .video-card {
+      padding: 16px;
+      border-color: rgba(255, 183, 3, 0.28);
+      background: linear-gradient(145deg, rgba(21, 49, 83, 0.86), rgba(4, 15, 29, 0.86));
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.38), 0 0 0 1px rgba(255, 183, 3, 0.06) inset;
+    }
+
+    .video-card__head {
+      min-height: 42px;
+      padding: 0 4px 13px;
+    }
+
+    .video-card__head strong {
+      font-size: 0.78rem;
+      color: var(--gold);
+    }
+
+    .video-card__head span::before {
+      content: "● ";
+      color: var(--red);
+    }
+
+    .video-shell {
+      aspect-ratio: 16 / 9;
+      min-height: 220px;
+      border-radius: 18px;
+      border-color: rgba(255, 183, 3, 0.22);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.32);
+    }
+
+    .video-card__subtitle-note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 11px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      background: rgba(2, 9, 19, 0.62);
+      color: var(--ink-soft);
+      font-size: 0.68rem;
+      line-height: 1.45;
+    }
+
+    .video-card__subtitle-note strong {
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .video-card__subtitle-note span {
+      color: var(--gold-light);
+      white-space: nowrap;
+    }
+
+    .video-card__caption {
+      margin-top: 9px;
+      font-size: 0.6rem;
+    }
+
+    .audio-cta__text small::first-line {
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 759px) {
+      .hero-side {
+        order: -1;
+      }
+
+      .video-shell {
+        min-height: 0;
+      }
+
+      .video-card__subtitle-note {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+      }
+    }
+
+    @media (min-width: 760px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+      }
+
+      .hero-side {
+        align-content: start;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+      }
+
+      .video-card {
+        padding: 19px;
+      }
+    }
   </style>
 </head>
 <body data-lang="bilingual">
@@ -2713,7 +2814,7 @@
               <span class="audio-cta__icon" id="playAllIcon" aria-hidden="true">▶</span>
               <span class="audio-cta__text">
                 <strong id="playAllLabel">語音收聽今日全球簡報（約1分鐘）</strong>
-                <small id="playAllMeta">中文播報 · 等待新聞資料</small>
+                <small id="playAllMeta">Erinome 女性播報 · 等待新聞資料</small>
               </span>
             </button>
             <div class="audio-visual">
@@ -2761,7 +2862,7 @@
               <span>今日新聞短片</span>
             </div>
             <div class="video-shell" id="videoShell"></div>
-            <p class="video-card__caption">影片由 YouTube 提供；若 youtubeId 為空值，播放器會自動隱藏。</p>
+            <div class="video-card__subtitle-note" aria-label="字幕格式"><strong>雙語字幕</strong><span>中文在上 · English below</span></div><p class="video-card__caption">Erinome 女性播報方向；影片由 YouTube 提供，若 youtubeId 為空值，播放器會自動隱藏。</p>
           </div>
 
           <div class="quick-card glass">
@@ -3098,7 +3199,7 @@
         els.briefDate.dateTime = state.dateParts.iso;
         els.storyCount.textContent = pad(data.newsList.length) + ' STORIES';
         els.heroStoryCount.textContent = pad(data.newsList.length);
-        els.playAllMeta.textContent = '中文播報 · ' + data.newsList.length + ' 則新聞';
+        els.playAllMeta.textContent = 'Erinome 女性播報 · ' + data.newsList.length + ' 則新聞';
         els.audioStatus.textContent = data.newsList.length + ' 則新聞 · 5 項在地影響，將依序朗讀。';
 
         renderTicker(data);
@@ -3671,9 +3772,7 @@
         if (!voices || !voices.length) return null;
 
         const taiwanese = voices.filter((voice) => /zh[-_]TW|cmn[-_]TW/i.test(voice.lang || ''));
-        const malePreferred = taiwanese.find((voice) => /YunJhe|Zhiwei|Male|男/i.test(voice.name || ''));
         const preferred = taiwanese.find((voice) => /Google|Natural|HsiaoChen|Ting|Mei|Female/i.test(voice.name || ''));
-        if (malePreferred) return malePreferred;
         if (preferred) return preferred;
         if (taiwanese.length) return taiwanese[0];
 
@@ -3708,7 +3807,7 @@
         const hasDock = speech.playing || speech.paused || speech.finished;
 
         let mainLabel = '語音收聽今日全球簡報（約1分鐘）';
-        let mainMeta = count ? '中文播報 · ' + count + ' 則新聞' : '中文播報 · 等待新聞資料';
+        let mainMeta = count ? 'Erinome 女性播報 · ' + count + ' 則新聞' : 'Erinome 女性播報 · 等待新聞資料';
         let status = count ? count + ' 則新聞 · 5 項在地影響，將依序朗讀。' : '今日新聞與台灣影響，將依序朗讀。';
         let miniLabel = '聽簡報';
         let dockTitle = '今日簡報';
@@ -3720,7 +3819,7 @@
           status = current ? current.label + ' · 第 ' + (speech.segIndex + 1) + ' / ' + speech.segments.length + ' 段' : '正在朗讀今日簡報';
           miniLabel = '暫停';
           dockTitle = current ? current.label : '今日簡報';
-          dockMeta = '第 ' + (speech.segIndex + 1) + ' / ' + speech.segments.length + ' 段 · 中文播報';
+          dockMeta = '第 ' + (speech.segIndex + 1) + ' / ' + speech.segments.length + ' 段 · Erinome 女性播報';
         } else if (speech.paused) {
           mainLabel = '繼續收聽今日全球簡報';
           mainMeta = current ? '已暫停：' + current.label : '已暫停 · 點擊從本段續播';
@@ -3854,6 +3953,9 @@
         }
       }
     })();
-</script>
+  </script>
+
+<script>var ConverlyCustomData = {channelId: null};</script>
+<script async defer src="https://adotone.com"></script>
 </body>
 </html>
