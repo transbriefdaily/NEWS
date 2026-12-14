@@ -1,49 +1,49 @@
 {
   "date": "2026年12月14日",
   "youtubeId": "",
-  "hook": "全球政壇震盪與貿易版圖重洗牌，今天帶您掌握牽動世界格局的關鍵國際脈動。",
+  "hook": "全球地緣政治與經濟板塊劇烈震盪，今天帶您掌握牽動世界格局的五大關鍵國際頭條！",
   "newsList": [
     {
-      "category": "政治",
-      "title": "比利時總理德威弗因預算談判破裂宣佈辭職",
-      "summary": "歷經數月預算協商失敗，比利時總理德威弗正式請辭，為歐洲政壇投下震撼彈。",
-      "zhContent": "比利時總理德威弗在經歷數月艱難的預算談判失敗後，正式宣佈辭職。此舉凸顯歐洲各國在應對經濟壓力與財政緊縮時面臨的巨大政治阻力，也可能為歐盟帶來進一步的不確定性。",
-      "enContent": "Belgium's Prime Minister Bart De Wever has resigned after months of failed negotiations over the country's budget, dealing a blow to European political stability."
+      "category": "國際政治",
+      "title": "英國首相將在G20視訊會議當面質疑普丁",
+      "summary": "英相表明若普丁出席G20視訊會議，將當面要求烏克蘭立即停火。",
+      "zhContent": "英國首相表示，若俄羅斯總統普丁透過視訊參與G20峰會，他將在會中直接質疑並要求俄方立即在烏克蘭實現停火，持續向莫斯科施加國際外交壓力。",
+      "enContent": "The British prime minister says he will demand an immediate ceasefire in Ukraine if the Russian president joins the G20 via video, stepping up international diplomatic pressure."
     },
     {
-      "category": "外交",
-      "title": "加拿大與印度達成貿易協議將削減多數雙邊關稅",
-      "summary": "加印兩國領導人宣佈成功結束談判，將大幅削減或消除大部分雙邊關稅。",
-      "zhContent": "加拿大與印度雙邊關係迎來突破，雙方領導人宣佈成功完成貿易談判，將削減或完全消除大部分雙邊關稅。這項協議有助於雙方拓展多元化市場，並在當前複雜的國際貿易環境中鞏固經濟鏈結。",
-      "enContent": "Canada and India will cut or eliminate most bilateral tariffs, as leaders from both nations successfully conclude crucial trade deal negotiations."
+      "category": "中東局勢",
+      "title": "以色列新外長坦言加薩苦難為人道悲劇",
+      "summary": "以國新任外長罕見公開表示，巴勒斯坦人的苦難對以色列安全毫無助益。",
+      "zhContent": "以色列新任外交部長在首場重大演說中坦言，加薩走廊平民的苦難是一場人道悲劇，並指出巴勒斯坦人的困境對以色列自身的安全毫無正面助益，展現出不同以往的政策省思。",
+      "enContent": "In his first major speech, Israel's new foreign minister said the suffering of Gazans is a human tragedy, noting that the plight of Palestinians contributed nothing to Israel's security."
     },
     {
-      "category": "政治",
-      "title": "美國期中選舉落幕共和黨拿下最後兩席眾院席位",
-      "summary": "隨著路易斯安那州決選結果出爐，共和黨正式奪下聯眾議院最後兩席關鍵席位。",
-      "zhContent": "美國期中選舉的最後懸念終於揭曉。在路易斯安那州的關鍵決選結束後，共和黨順利贏得聯邦眾議院最後兩席，這為美國國會接下來的立法方向與政治角力奠定了最終的席位基礎。",
-      "enContent": "Republicans have won the last two House seats of the midterms following crucial runoff elections in Louisiana, solidifying the final congressional balance."
-    },
-    {
-      "category": "社會",
+      "category": "突發災難",
       "title": "塞爾維亞巴里奇大爆炸死亡人數攀升至14人",
-      "summary": "塞爾維亞工廠爆炸案死傷慘重，數千人仍流離失所，起因尚不明朗官方呼籲勿臆測。",
-      "zhContent": "塞爾維亞巴里奇發生的重大爆炸事故，死亡人數已攀升至14人，並造成超過1700人受傷。目前上千名居民仍無法返回家園，由於爆炸原因不明，官方已嚴正警告各界切勿過度揣測。",
-      "enContent": "The death toll from a massive explosion in Barič, Serbia, has risen to 14, with over 1,700 injured and thousands still displaced as the cause remains unclear."
+      "summary": "塞爾維亞爆炸案死傷慘重，目前原因仍不明，官方呼籲外界切勿妄加臆測。",
+      "zhContent": "塞爾維亞巴里奇發生的神祕大爆炸，死亡人數已攀升至14人，並造成超過1700人受傷與數千人流離失所。確切爆炸原因仍未明朗，官方已嚴正警告各界切勿進行無謂揣測。",
+      "enContent": "The death toll from the explosion in Barič, Serbia, has risen to 14, with over 1,700 injured and thousands displaced. The cause remains unclear, and officials have warned against speculation."
     },
     {
-      "category": "經濟",
-      "title": "中國頂尖畢業生求職碰壁凸顯經濟與就業困境",
-      "summary": "面對經濟放緩，中國畢業生投遞數百份履歷卻求職無門，學歷等於好生活的信念正崩解。",
-      "zhContent": "在中國經濟持續放緩的背景下，高學歷不再是就業保證。一名頂尖學生投遞了高達500份求職申請卻全數落空，這反映出年輕一代對於「學歷能帶來美好生活」的傳統信念正在逐漸崩解。",
-      "enContent": "Facing a slowing economy, a top Chinese student's struggle to find a job after 500 applications highlights the crumbling belief that degrees lead to a better life."
+      "category": "國際經濟",
+      "title": "中國經濟持續放緩致頂尖畢業生求職困難",
+      "summary": "中國頂尖大學畢業生面臨投遞數百份履歷卻全數落空的嚴峻就業危機。",
+      "zhContent": "在經濟成長放緩的背景下，中國青年面臨嚴峻的就業挑戰。許多頂尖大學畢業生投遞了超過500份求職申請卻毫無結果，令社會大眾對「學歷能改變命運」的傳統信念逐漸破滅。",
+      "enContent": "Amid a slowing economy, top Chinese graduates are facing severe job hunting struggles, with one elite student submitting 500 applications without luck, shattering beliefs that degrees guarantee a better life."
+    },
+    {
+      "category": "社會安全",
+      "title": "美國亞裔主廚地鐵遇害引發全美示威抗議",
+      "summary": "全美超過80個城市舉行集會，抗議紐約地鐵攻擊事件並要求伸張正義。",
+      "zhContent": "紐約地鐵發生亞裔主廚遇害慘劇後，全美至少84個城市、超過100場集會活動同步展開，罹難者家屬呼籲大眾團結，抗議民眾則強烈要求司法體系究責並重視治安問題。",
+      "enContent": "Following the killing of a chef in a NYC subway attack, more than 100 rallies were held across 84 US cities as protesters and grieving family members demanded accountability and justice."
     }
   ],
   "taiwanImpact": {
-    "security": "塞爾維亞爆炸事件與國際社會動盪，提醒台灣在關鍵基礎設施安全與危機應變上，必須保持最高規格的防備與韌性。",
-    "energy": "全球貿易版圖重組及歐洲政治變局，可能間接影響國際能源價格與原物料供應鏈的穩定性，需密切監控輸入型通膨壓力。",
-    "finance": "美國期中選舉結果底定與加拿大印度達成貿易協議，將牽動國際匯市與外資動向，連帶影響台灣金融市場的資金流向。",
-    "tech": "中國青年失業率高漲與經濟結構放緩，可能加速紅色供應鏈的內捲與低價傾銷，對台灣高科技產業的市場競爭策略構成挑戰。",
-    "conclusion": "綜觀全球政經變局，台灣應深化與理念相近民主國家的經貿連結，並持續強化自身產業供應鏈的自主性與應變能力以應對未來風險。"
+    "security": "G20與烏俄局勢交鋒牽動美歐對中俄同盟的戰略警戒，間接影響台海安全的外交斡旋空間。",
+    "energy": "中東地緣政治與全球供應鏈變動，可能間接對國際油價與國內能源物價帶來波動壓力。",
+    "finance": "全球政經不確定性增加，加上中國經濟放緩引發的金融隱憂，可能干擾亞太區股市與外資動向。",
+    "tech": "中國經濟與就業市場的疲軟，若進一步影響內需與產業鏈，可能對兩岸經貿及台商布局造成調整壓力。",
+    "conclusion": "國際局勢瞬息萬變，台灣應密切關注大國博弈及供應鏈重組，審慎應對潛在的外交與經濟衝擊。"
   }
 }
