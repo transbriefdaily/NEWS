@@ -1,49 +1,49 @@
 {
   "date": "2026年12月14日",
   "youtubeId": "",
-  "hook": "全球地緣政治與經濟板塊劇烈震盪，今天帶您掌握牽動世界格局的五大關鍵國際頭條！",
+  "hook": "全球地緣政治與經濟板塊劇烈震盪，今天帶您掌握改變世界格局的五大關鍵國際頭條。",
   "newsList": [
     {
-      "category": "國際政治",
-      "title": "英國首相將在G20視訊會議當面質疑普丁",
-      "summary": "英相表明若普丁出席G20視訊會議，將當面要求烏克蘭立即停火。",
-      "zhContent": "英國首相表示，若俄羅斯總統普丁透過視訊參與G20峰會，他將在會中直接質疑並要求俄方立即在烏克蘭實現停火，持續向莫斯科施加國際外交壓力。",
-      "enContent": "The British prime minister says he will demand an immediate ceasefire in Ukraine if the Russian president joins the G20 via video, stepping up international diplomatic pressure."
+      "category": "地緣政治",
+      "title": "英相揚言G20視訊直面普丁 要求烏克蘭立即停戰",
+      "summary": "英國首相將在G20視訊會議中直接向俄羅斯總統普丁喊話，要求烏克蘭實現立即停戰。",
+      "zhContent": "英國首相表示，若俄羅斯總統普丁透過視訊出席G20峰會，他將當面要求其停止對烏克蘭的侵略並實現立即停戰。此舉展現西方國家對烏克蘭堅定不移的支持，也將使多邊外交場合的對抗持續升溫，牽動國際社會對俄烏戰局走向的最新敏感神經。",
+      "enContent": "The British prime minister stated that he will demand an immediate ceasefire in Ukraine if the Russian president joins the G20 meeting via video link, keeping international pressure high."
     },
     {
       "category": "中東局勢",
-      "title": "以色列新外長坦言加薩苦難為人道悲劇",
-      "summary": "以國新任外長罕見公開表示，巴勒斯坦人的苦難對以色列安全毫無助益。",
-      "zhContent": "以色列新任外交部長在首場重大演說中坦言，加薩走廊平民的苦難是一場人道悲劇，並指出巴勒斯坦人的困境對以色列自身的安全毫無正面助益，展現出不同以往的政策省思。",
-      "enContent": "In his first major speech, Israel's new foreign minister said the suffering of Gazans is a human tragedy, noting that the plight of Palestinians contributed nothing to Israel's security."
+      "title": "以色列新外長坦言加薩苦難是悲劇 稱對安全無益",
+      "summary": "以色列新任外長發表重大演說，坦言巴勒斯坦人的苦難是人道悲劇且對以色列安全毫無幫助。",
+      "zhContent": "以色列新任外長在首場大型政策演說中公開表示，加薩走廊巴勒斯坦人的苦難是一場人道悲劇，且這些困境對以色列的安全「毫無貢獻」。這番坦言展現了以色列政壇內部對當前人道與安全策略的反思，也為僵局多時的中東和平進程帶來一絲微妙的政策轉向討論空間。",
+      "enContent": "In his first major speech, Israel's new foreign minister said the suffering of Gazans is a human tragedy and contributed nothing to Israel's security, marking a notable rhetorical shift."
     },
     {
       "category": "突發災難",
-      "title": "塞爾維亞巴里奇大爆炸死亡人數攀升至14人",
-      "summary": "塞爾維亞爆炸案死傷慘重，目前原因仍不明，官方呼籲外界切勿妄加臆測。",
-      "zhContent": "塞爾維亞巴里奇發生的神祕大爆炸，死亡人數已攀升至14人，並造成超過1700人受傷與數千人流離失所。確切爆炸原因仍未明朗，官方已嚴正警告各界切勿進行無謂揣測。",
-      "enContent": "The death toll from the explosion in Barič, Serbia, has risen to 14, with over 1,700 injured and thousands displaced. The cause remains unclear, and officials have warned against speculation."
+      "title": "塞爾維亞工廠大爆炸死傷慘重 釀14死逾千人受傷",
+      "summary": "塞爾維亞巴里奇發生神祕大爆炸，死亡人數已攀升至14人並造成逾千人受傷，肇因仍待調查。",
+      "zhContent": "塞爾維亞巴里奇發生的嚴重爆炸事故，死亡人數已上升至14人，並造成超過1700人受傷，數千名居民流離失所。目前爆炸發生的確切原因仍然不明，當地官員已呼籲外界停止猜測並全面展開鑑識調查，這場災難也對當地社會與基礎設施造成難以估量的沉重打擊。",
+      "enContent": "The death toll from the mysterious explosion in Barič, Serbia, has risen to 14, with over 1,700 injured and thousands displaced as officials investigate the cause."
     },
     {
-      "category": "國際經濟",
-      "title": "中國經濟持續放緩致頂尖畢業生求職困難",
-      "summary": "中國頂尖大學畢業生面臨投遞數百份履歷卻全數落空的嚴峻就業危機。",
-      "zhContent": "在經濟成長放緩的背景下，中國青年面臨嚴峻的就業挑戰。許多頂尖大學畢業生投遞了超過500份求職申請卻毫無結果，令社會大眾對「學歷能改變命運」的傳統信念逐漸破滅。",
-      "enContent": "Amid a slowing economy, top Chinese graduates are facing severe job hunting struggles, with one elite student submitting 500 applications without luck, shattering beliefs that degrees guarantee a better life."
+      "category": "全球經濟",
+      "title": "中國經濟放緩求職寒冬 頂尖畢業生投遞五百家企業碰壁",
+      "summary": "中國經濟成長放緩衝擊就業市場，高學歷優秀畢業生面臨投遞數百份履歷卻求職無門的困境。",
+      "zhContent": "在中國經濟持續放緩的大環境下，高學歷等於美好前途的傳統信念正逐漸崩解。一名頂尖大學畢業生面臨投遞了超過500份求職申請卻依然處處碰壁的窘境，這反映出當前中國年輕世代面臨的嚴峻就業危機，以及宏觀經濟疲軟對社會基層心理造成的深遠影響與焦慮。",
+      "enContent": "For Chinese graduates, the belief that top degrees lead to better lives is crumbling in a slowing economy, as illustrated by a top student's struggle after 500 job applications."
     },
     {
-      "category": "社會安全",
-      "title": "美國亞裔主廚地鐵遇害引發全美示威抗議",
-      "summary": "全美超過80個城市舉行集會，抗議紐約地鐵攻擊事件並要求伸張正義。",
-      "zhContent": "紐約地鐵發生亞裔主廚遇害慘劇後，全美至少84個城市、超過100場集會活動同步展開，罹難者家屬呼籲大眾團結，抗議民眾則強烈要求司法體系究責並重視治安問題。",
-      "enContent": "Following the killing of a chef in a NYC subway attack, more than 100 rallies were held across 84 US cities as protesters and grieving family members demanded accountability and justice."
+      "category": "移民政策",
+      "title": "美川普政府第三國遣送爭端 古巴移民被遣送至非洲",
+      "summary": "美國實施爭議性的第三國遣送計畫，將古巴移民遣送到毫無淵源的中非共和國引發關注。",
+      "zhContent": "在美國政府推動的所謂「第三國遣送」計畫下，一名古巴移民遭驅逐出境並被送往完全沒有任何地緣與文化淵源的中非共和國。此舉引發人權團體的高度關注與批評，突顯出西方大國在處理移民與難民政策時，人道主義與強硬邊境管控之間的深刻衝突與道德爭議。",
+      "enContent": "The Trump administration's third-country deportations program has sparked fierce debate after a Cuban migrant was deported to the Central African Republic with no prior ties."
     }
   ],
   "taiwanImpact": {
-    "security": "G20與烏俄局勢交鋒牽動美歐對中俄同盟的戰略警戒，間接影響台海安全的外交斡旋空間。",
-    "energy": "中東地緣政治與全球供應鏈變動，可能間接對國際油價與國內能源物價帶來波動壓力。",
-    "finance": "全球政經不確定性增加，加上中國經濟放緩引發的金融隱憂，可能干擾亞太區股市與外資動向。",
-    "tech": "中國經濟與就業市場的疲軟，若進一步影響內需與產業鏈，可能對兩岸經貿及台商布局造成調整壓力。",
-    "conclusion": "國際局勢瞬息萬變，台灣應密切關注大國博弈及供應鏈重組，審慎應對潛在的外交與經濟衝擊。"
+    "security": "英相在G20對普丁的強硬表態，牽動台海與全球民主陣營對抗威權擴張的戰略部署。",
+    "energy": "塞爾維亞工廠爆炸與中東局勢牽動全球原物料供應，間接影響台灣進口物價與能源成本。",
+    "finance": "中國經濟持續放緩與高失業率，加劇資本市場對兩岸經貿與區域金融震盪的保守預期。",
+    "tech": "全球供應鏈受地緣政治與各國經濟轉型影響，台灣高科技產業需持續應對外部變局風險。",
+    "conclusion": "國際局勢在衝突與經濟壓力下持續洗牌，台灣應強化危機應變能力並密切追蹤全球政經動向。"
   }
 }
