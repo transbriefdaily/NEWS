@@ -1,49 +1,49 @@
 {
-  "date": "2026年12月13日",
+  "date": "2026年12月14日",
   "youtubeId": "",
-  "hook": "全球政經版圖劇烈震盪，從加印自由貿易到歐洲政府倒台，帶你看懂今天最關鍵的國際大事！",
+  "hook": "全球政壇震盪與貿易版圖重洗牌，今天帶您掌握牽動世界格局的關鍵國際脈動。",
   "newsList": [
     {
-      "category": "國際貿易",
-      "title": "加拿大與印度達成貿易協議 削減雙邊大部分關稅",
-      "summary": "加印兩國領導人宣佈成功結束貿易談話，將大幅削減或消除雙邊關稅。",
-      "zhContent": "加拿大與印度正式宣佈，雙方已成功結束一項重要貿易協議的談判，未來將削減或全面消除絕大部分的雙邊關稅。這項突破性進展不僅將深化兩國經貿往來，也為全球供應鏈多元化提供新的動能，備受國際市場關注。",
-      "enContent": "Canada and India have successfully concluded negotiations on a trade deal, with leaders announcing plans to cut or eliminate most bilateral tariffs to deepen economic ties."
+      "category": "政治",
+      "title": "比利時總理德威弗因預算談判破裂宣佈辭職",
+      "summary": "歷經數月預算協商失敗，比利時總理德威弗正式請辭，為歐洲政壇投下震撼彈。",
+      "zhContent": "比利時總理德威弗在經歷數月艱難的預算談判失敗後，正式宣佈辭職。此舉凸顯歐洲各國在應對經濟壓力與財政緊縮時面臨的巨大政治阻力，也可能為歐盟帶來進一步的不確定性。",
+      "enContent": "Belgium's Prime Minister Bart De Wever has resigned after months of failed negotiations over the country's budget, dealing a blow to European political stability."
     },
     {
-      "category": "歐洲政經",
-      "title": "比利時總理德韋弗預算談判破裂宣佈辭職",
-      "summary": "經過數月的預算協商失敗，比利時總理德韋弗宣佈辭去職務。",
-      "zhContent": "比利時政壇陷入動盪，總理德韋弗在經歷數月艱難且毫無共識的預算談判後，最終宣佈辭職。這場政治危機凸顯出歐洲國家在面對財政赤字與經濟壓力時，內部政治妥協的難度正在急劇升高，對歐元區穩定帶來隱憂。",
-      "enContent": "Belgium's Prime Minister Bart De Wever has resigned after months of failed negotiations over the country's budget, plunging the government into political uncertainty."
+      "category": "外交",
+      "title": "加拿大與印度達成貿易協議將削減多數雙邊關稅",
+      "summary": "加印兩國領導人宣佈成功結束談判，將大幅削減或消除大部分雙邊關稅。",
+      "zhContent": "加拿大與印度雙邊關係迎來突破，雙方領導人宣佈成功完成貿易談判，將削減或完全消除大部分雙邊關稅。這項協議有助於雙方拓展多元化市場，並在當前複雜的國際貿易環境中鞏固經濟鏈結。",
+      "enContent": "Canada and India will cut or eliminate most bilateral tariffs, as leaders from both nations successfully conclude crucial trade deal negotiations."
     },
     {
-      "category": "社會安全",
-      "title": "塞爾維亞工廠發生致命大爆炸 釀13死近1800傷",
-      "summary": "塞爾維亞工廠爆炸造成13人死亡、近1800人受傷，當局不排除是蓄意破壞。",
-      "zhContent": "塞爾維亞一處工廠發生震驚全國的連環大爆炸，造成高達13人不幸喪生、近1800人受傷的慘劇，災區居民至今仍無法返家。當地安全當局表示，目前無法排除這起災難是由蓄意破壞（sabotage）引發的可能性，調查工作仍在持續進行。",
-      "enContent": "An explosion at a Serbian facility killed 13 people and injured almost 1,800 others, with authorities not ruling out the possibility of sabotage triggering multiple blasts."
+      "category": "政治",
+      "title": "美國期中選舉落幕共和黨拿下最後兩席眾院席位",
+      "summary": "隨著路易斯安那州決選結果出爐，共和黨正式奪下聯眾議院最後兩席關鍵席位。",
+      "zhContent": "美國期中選舉的最後懸念終於揭曉。在路易斯安那州的關鍵決選結束後，共和黨順利贏得聯邦眾議院最後兩席，這為美國國會接下來的立法方向與政治角力奠定了最終的席位基礎。",
+      "enContent": "Republicans have won the last two House seats of the midterms following crucial runoff elections in Louisiana, solidifying the final congressional balance."
     },
     {
-      "category": "美國政治",
-      "title": "共和黨贏得期中選舉最後兩席 順利掌控眾議院",
-      "summary": "隨著路易斯安那州決選落幕，共和黨拿下最後兩席眾議院席位。",
-      "zhContent": "美國期中選舉的懸念終於底定，在路易斯安那州的關鍵決選結束後，共和黨順利贏得最後兩席眾議院席位。這讓美國國會權力版圖更加明確，也為即將到來的立法議程與兩黨政策博弈奠定新的政治基調。",
-      "enContent": "Republicans won the last two House seats of the midterms following Louisiana runoffs, solidifying their legislative position after delayed voting results."
+      "category": "社會",
+      "title": "塞爾維亞巴里奇大爆炸死亡人數攀升至14人",
+      "summary": "塞爾維亞工廠爆炸案死傷慘重，數千人仍流離失所，起因尚不明朗官方呼籲勿臆測。",
+      "zhContent": "塞爾維亞巴里奇發生的重大爆炸事故，死亡人數已攀升至14人，並造成超過1700人受傷。目前上千名居民仍無法返回家園，由於爆炸原因不明，官方已嚴正警告各界切勿過度揣測。",
+      "enContent": "The death toll from a massive explosion in Barič, Serbia, has risen to 14, with over 1,700 injured and thousands still displaced as the cause remains unclear."
     },
     {
-      "category": "社會安全",
-      "title": "美國密爾瓦基清真寺遭針對性攻擊 釀1死",
-      "summary": "美國密爾瓦基清真寺發生針對穆斯林社群的攻擊事件，造成1人死亡。",
-      "zhContent": "美國威斯康辛州密爾瓦基的一座清真寺發生針對穆斯林社群的恐怖攻擊事件，造成1人死亡。凶嫌身穿印有納粹卐字記號的防彈衣，隨後被武裝平民擊斃。此案再次引發美國社會對極端主義與仇恨犯罪的高度警戒。",
-      "enContent": "One person was killed in a targeted attack on the Muslim community at a Milwaukee mosque, where the 19-year-old suspect wearing body armour with a swastika was fatally shot."
+      "category": "經濟",
+      "title": "中國頂尖畢業生求職碰壁凸顯經濟與就業困境",
+      "summary": "面對經濟放緩，中國畢業生投遞數百份履歷卻求職無門，學歷等於好生活的信念正崩解。",
+      "zhContent": "在中國經濟持續放緩的背景下，高學歷不再是就業保證。一名頂尖學生投遞了高達500份求職申請卻全數落空，這反映出年輕一代對於「學歷能帶來美好生活」的傳統信念正在逐漸崩解。",
+      "enContent": "Facing a slowing economy, a top Chinese student's struggle to find a job after 500 applications highlights the crumbling belief that degrees lead to a better life."
     }
   ],
   "taiwanImpact": {
-    "security": "塞爾維亞爆炸案與美國清真寺仇恨攻擊凸顯全球安全風險攀升，台灣需持續強化關鍵基礎設施防護與社會防衛韌性。",
-    "energy": "歐洲政局動盪與全球供應鏈調整，間接影響國際原物料與能源價格波動，台灣應密切關注輸入型通膨壓力。",
-    "finance": "加印達成貿易協議顯示全球經貿板塊重組，國際金融市場對區域經濟數據與地緣政治風險反應將更趨敏感。",
-    "tech": "全球貿易協定重談與主要經濟體政權更迭，將牽動高科技產業的全球佈局與關稅成本，台灣科技供應鏈需保持彈性。",
-    "conclusion": "面對國際政經局勢的多變與安全挑戰，台灣應靈活調整戰略，確保經貿安全與供應鏈穩定。"
+    "security": "塞爾維亞爆炸事件與國際社會動盪，提醒台灣在關鍵基礎設施安全與危機應變上，必須保持最高規格的防備與韌性。",
+    "energy": "全球貿易版圖重組及歐洲政治變局，可能間接影響國際能源價格與原物料供應鏈的穩定性，需密切監控輸入型通膨壓力。",
+    "finance": "美國期中選舉結果底定與加拿大印度達成貿易協議，將牽動國際匯市與外資動向，連帶影響台灣金融市場的資金流向。",
+    "tech": "中國青年失業率高漲與經濟結構放緩，可能加速紅色供應鏈的內捲與低價傾銷，對台灣高科技產業的市場競爭策略構成挑戰。",
+    "conclusion": "綜觀全球政經變局，台灣應深化與理念相近民主國家的經貿連結，並持續強化自身產業供應鏈的自主性與應變能力以應對未來風險。"
   }
 }
