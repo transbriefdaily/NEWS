@@ -211,7 +211,21 @@ def call_model(articles: list[dict], today: str) -> dict:
         ),
     }
     body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}], "generationConfig": {"responseMimeType": "application/json"}}, ensure_ascii=False).encode()
-    models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]
+    list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    models: list[str] = []
+    try:
+        with urllib.request.urlopen(list_url, timeout=30) as resp:
+            info = json.loads(resp.read().decode())
+        for m in info.get("models", []):
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" in methods and m.get("name"):
+                models.append(m["name"].removeprefix("models/"))
+    except Exception:
+        models = []
+
+    if not models:
+        models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash-latest"]
+
     last_exc = None
     for model_name in models:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
@@ -227,13 +241,13 @@ def call_model(articles: list[dict], today: str) -> dict:
             return json.loads(text.strip("` ").removeprefix("json\n"))
         except urllib.error.HTTPError as exc:
             last_exc = exc
-            if exc.code == 404:
+            if exc.code in (404, 429):
                 continue
             raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc
         except (urllib.error.URLError, TimeoutError, KeyError, IndexError, json.JSONDecodeError) as exc:
-            raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc
+            last_exc = exc
+            continue
     raise RuntimeError(f"AI 產生內容失敗：{last_exc}") from last_exc
-
 
 def require_original_text(value: object, source: dict, field: str) -> str:
     text = str(value or "").strip()
