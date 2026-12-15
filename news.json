@@ -1,175 +1,195 @@
 {
   "editionDate": "2026-12-15",
-  "updatedAt": "2026-12-15T04:06:00+08:00",
+  "updatedAt": "2026-12-15T15:49:08+08:00",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "hook": "從 G20 外交與區域安全，到 AI 資安與台美防務，今天五則新訊息帶你掌握正在變動的世界。",
+  "hook": "近期國家科學及技術委員會（NSTC）發布國外短期研究核定與多項計畫延期公告，同時國際太空與地球科學領域亦有重大進展，包含NASA波音Starliner發布媒體邀請、哈薩克加入阿提米斯協定，以及探討熱帶氣旋與湖泊生態等多元科學動態。",
   "newsList": [
     {
-      "id": "2026-12-15-story-1",
+      "id": "2026-12-15-1549-story-1",
       "category": {
-        "zh": "國際政治",
-        "en": "International Politics"
+        "zh": "科技政策",
+        "en": "Open-license News"
       },
       "title": {
-        "zh": "G20 邁阿密峰會開幕，俄烏戰爭與貿易成外交焦點",
-        "en": "G20 Miami summit opens with Ukraine and trade at the center of diplomacy"
+        "zh": "國科會公布116年度科學與技術人員國外短期研究核定名單",
+        "en": "NSTC Announces Approved List for 2027 Short-Term Overseas Research Program"
       },
       "summary": {
-        "zh": "G20 領袖於 12 月 14 日在邁阿密展開兩日峰會；俄烏戰爭、貿易與人工智慧成為主要議題。俄羅斯總統普丁以視訊發言，中國國家主席習近平則呼籲維持不受阻礙的貿易。",
-        "en": "G20 leaders began a two-day summit in Miami on December 14, with the war in Ukraine, trade and artificial intelligence among the main issues. Vladimir Putin addressed the meeting by video, while Xi Jinping called for trade without obstruction."
+        "zh": "國家科學及技術委員會公告116年度補助科學與技術人員赴國外短期研究之核定名單，並提醒申請與經費核銷相關作業規範與諮詢窗口。",
+        "en": "The National Science and Technology Council released the approved list of short-term overseas research grants for science and technology personnel for 2027, along with administrative guidelines and contact information."
       },
       "content": {
-        "zh": "G20 邁阿密領袖峰會於 2026 年 12 月 14 日開幕，會期至 12 月 15 日。Reuters 與 AP 報導，俄烏戰爭是開幕外交焦點之一；俄羅斯總統普丁沒有親自出席，而是以視訊方式發言。多國領袖在會議中要求俄羅斯結束戰爭，中國國家主席習近平則在開幕時呼籲不受阻礙的貿易。貿易、人工智慧與全球衝突均列入討論，但截至目前，來源尚未證實峰會已達成和平協議或完整共同聲明。",
-        "en": "The G20 Leaders' Summit opened in Miami on December 14, 2026, and is scheduled to run through December 15. Reuters and AP reported that the war in Ukraine was a major diplomatic focus; Russian President Vladimir Putin did not attend in person and spoke by video instead. Several leaders called for Russia to end the war, while Chinese President Xi Jinping urged trade without obstruction. Trade, artificial intelligence and global conflicts are all on the agenda, but the available reporting does not establish that the summit has reached a peace deal or a complete joint statement."
+        "zh": "國家科學及技術委員會於115年12月15日正式發布116年度「國家科學及技術委員會補助科學與技術人員國外短期研究」之核定通過名單。相關申請補助經費之規定及申請資料範本，可參考該會科學與技術人員國外短期研究作業要點與附加檔案。若有承辦人員相關疑問或資訊系統操作問題，亦可透過官方提供之電話與電子信箱逕洽詢問。",
+        "en": "On December 15, 2026, the National Science and Technology Council (NSTC) announced the approved list for the 2027 short-term overseas research subsidy program for science and technology personnel. Applicants can review the guidelines and application templates via the council's operation points and attachments. Technical support and inquiry contacts were also provided for system-related issues."
       },
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
-        "publishedAt": "2026-12-14T00:00:00Z",
-        "accessedAt": "2026-12-15T04:06:00+08:00",
-        "status": "verified"
+        "name": "國家科學及技術委員會",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH",
+        "publishedAt": "2026-12-15T06:00:00Z",
+        "accessedAt": "2026-12-15T15:49:08+08:00",
+        "status": "verified",
+        "license": "NSTC RSS：個人／非營利、非商業使用，須保留出處",
+        "licenseUrl": "https://www.nstc.gov.tw/folksonomy/rss",
+        "attribution": "國家科學及技術委員會",
+        "sourcePage": "https://www.nstc.gov.tw/folksonomy/rss"
       },
       "editorial": {
-        "type": "original-summary",
+        "type": "open-license-original-summary",
         "verified": true,
         "confidence": "source-linked"
       }
     },
     {
-      "id": "2026-12-15-story-2",
+      "id": "2026-12-15-1549-story-2",
       "category": {
-        "zh": "區域安全",
-        "en": "Regional Security"
+        "zh": "太空科學",
+        "en": "Open-license News"
       },
       "title": {
-        "zh": "伊朗稱攻擊科威特基地，科威特應對敵對無人機威脅",
-        "en": "Iran says it targeted a Kuwait base as Kuwait responds to hostile drone threats"
+        "zh": "NASA每日天文圖：旋轉太陽上的日珥纖維",
+        "en": "NASA APOD Highlights Filaments on the Rotating Sun"
       },
       "summary": {
-        "zh": "伊朗革命衛隊稱曾以無人機攻擊科威特 Ali Al Salem 空軍基地內供美軍使用的通訊中心；科威特表示正在應對敵對無人機威脅。基地損害、傷亡與攔截結果尚未獲獨立確認。",
-        "en": "Iran's Revolutionary Guard said it targeted a communications center used by U.S. forces at Kuwait's Ali Al Salem air base. Kuwait said it was responding to hostile drone threats, while damage, casualties and interception results remained independently unconfirmed."
+        "zh": "NASA今日天文圖（APOD）展示了旋轉太陽表面上呈現的壯觀日珥與纖維結構，提供大眾探索宇宙奧秘的影像與天文學家解說。",
+        "en": "NASA's Astronomy Picture of the Day (APOD) features stunning images and professional explanations of solar filaments observed on the rotating sun."
       },
       "content": {
-        "zh": "Reuters 與 AP 報導，伊朗革命衛隊透過伊朗國家通訊社宣稱，攻擊科威特 Ali Al Salem 空軍基地內供美軍無人機使用的通訊或指揮中心。科威特軍方表示正在應對敵對無人機威脅，科威特外交部則指事件侵犯主權並威脅區域安全。阿聯酋外交部同日譴責所稱的伊朗攻擊並支持科威特維護安全。公開報導尚未獨立確認基地受損程度、傷亡或攔截結果，因此本頁保留「伊朗稱」的歸因。",
-        "en": "Reuters and AP reported that Iran's Revolutionary Guard, speaking through Iran's state news agency, said it had targeted a communications or command center used by U.S. drones at Kuwait's Ali Al Salem air base. Kuwait's military said it was responding to hostile drone threats, while Kuwait's foreign ministry described the incident as a violation of sovereignty and a threat to regional security. The United Arab Emirates condemned what it described as another Iranian attack and expressed support for Kuwait's security measures. Public reporting has not independently confirmed the extent of damage, casualties or interception results, so this report attributes the attack claim to Iran."
+        "zh": "美國航空暨太空總署（NASA）發布了最新的每日天文圖（APOD），主題為旋轉太陽上的日珥與纖維結構。透過專業天文學家的簡短解說與每日精選宇宙影像，讓大眾得以一窺太陽表面複雜的磁場與動態特徵，持續推廣天文教育與宇宙探索。",
+        "en": "NASA released the Astronomy Picture of the Day (APOD) featuring filaments on the rotating Sun. Accompanied by explanations from professional astronomers, the featured imagery allows the public to explore the dynamic features and magnetic structures on the solar surface."
       },
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
-        "publishedAt": "2026-12-14T00:00:00Z",
-        "accessedAt": "2026-12-15T04:06:00+08:00",
-        "status": "verified"
+        "name": "NASA",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+        "publishedAt": "2026-12-15T05:05:00Z",
+        "accessedAt": "2026-12-15T15:49:08+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
       },
       "editorial": {
-        "type": "original-summary",
+        "type": "open-license-original-summary",
         "verified": true,
         "confidence": "source-linked"
       }
     },
     {
-      "id": "2026-12-15-story-3",
+      "id": "2026-12-15-1549-story-3",
       "category": {
-        "zh": "全球貿易",
-        "en": "Global Trade"
+        "zh": "航太發展",
+        "en": "Open-license News"
       },
       "title": {
-        "zh": "川普稱將簽署美越與美印貿易協議，細節與生效時間待定",
-        "en": "Trump says the U.S. will sign trade deals with Vietnam and India"
+        "zh": "NASA開放媒體採訪波音Starliner首次發射任務",
+        "en": "NASA Opens Media Accreditation for Boeing Starliner Launch"
       },
       "summary": {
-        "zh": "川普在 G20 峰會後表示，美國將簽署與越南及印度的貿易協議；已公開的美越方向包括降低美國工業品與農產品關稅，但完整文本、最終稅率與生效日期尚未公布。",
-        "en": "After the G20 summit, Trump said the United States would sign trade agreements with Vietnam and India. The disclosed direction for the U.S.-Vietnam deal includes lower tariffs on American industrial and farm goods, but the full text, final rates and effective date have not been released."
+        "zh": "NASA與波音正準備執行Starliner-1無人飛行任務，預計最快於2027年1月發射至國際太空站，目前已開放媒體採訪申請。",
+        "en": "Media accreditation is now open for NASA and Boeing's uncrewed Starliner-1 mission to the International Space Station, targeted as early as January 2027."
       },
       "content": {
-        "zh": "Reuters 報導，美國總統川普於 12 月 14 日 G20 峰會後表示，美國將簽署與越南及印度的貿易協議。Reuters 先前引述美國貿易代表指出，美越協議的主要方向包括越南把美國工業品關稅降至零，並取消幾乎所有美國農產品關稅；AP 也報導白宮曾安排在 G20 期間簽署美越協議。現有來源尚未提供完整協議文本、最終美方稅率或生效時間，因此不能視為協議已全面實施。",
-        "en": "Reuters reported that President Donald Trump said after the G20 summit on December 14 that the United States would sign trade agreements with Vietnam and India. Reuters had previously quoted the U.S. trade representative as saying the U.S.-Vietnam deal would include Vietnam cutting tariffs on all U.S. industrial goods to zero and removing tariffs on nearly all U.S. farm products; AP also reported that the White House had planned a signing during the G20. The available sources do not provide the full text, final U.S. tariff rates or an effective date, so the agreements should not be described as fully in force."
+        "zh": "美國航空暨太空總署與波音公司正積極籌備Starliner-1任務，預計最快於2027年1月進行無人CST-100 Starliner太空船的工程飛行測試。此項任務旨在評估系統技術表現，並作為未來太空船重新設計的重要參考依據。目前官方已正式開放媒體採訪證申請。",
+        "en": "NASA and Boeing are preparing for an uncrewed CST-100 Starliner flight mission, designated as Starliner-1, targeted for launch as early as January 2027. The mission aims to evaluate system performance and guide future spacecraft redesigns, with media accreditation now officially open."
       },
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/world/india/trump-says-he-will-sign-trade-deal-with-india-g20-2026-12-14/",
-        "publishedAt": "2026-12-14T00:00:00Z",
-        "accessedAt": "2026-12-15T04:06:00+08:00",
-        "status": "verified"
+        "name": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
+        "publishedAt": "2026-12-14T21:57:22Z",
+        "accessedAt": "2026-12-15T15:49:08+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
       },
       "editorial": {
-        "type": "original-summary",
+        "type": "open-license-original-summary",
         "verified": true,
         "confidence": "source-linked"
       }
     },
     {
-      "id": "2026-12-15-story-4",
+      "id": "2026-12-15-1549-story-4",
       "category": {
-        "zh": "網路安全",
-        "en": "Cybersecurity"
+        "zh": "國際合作",
+        "en": "Open-license News"
       },
       "title": {
-        "zh": "AI 輔助網攻波及近 80 個美國政府系統，漏洞被列入緊急修補清單",
-        "en": "AI-assisted hacking wave hits nearly 80 U.S. government systems"
+        "zh": "哈薩克共和國正式加入阿提米斯協定",
+        "en": "Kazakhstan Joins Artemis Accords as Signings Reach Record High in 2026"
       },
       "summary": {
-        "zh": "Reuters 報導，攻擊者利用 Microsoft IIS／ASP.NET 漏洞與 AI 工具，攻擊近 80 個美國政府系統；Microsoft 與 CISA 均確認相關漏洞遭活躍利用並要求立即修補。各機構的實際損害仍未完全確認。",
-        "en": "Reuters reported that attackers used Microsoft IIS and ASP.NET vulnerabilities with AI tools against nearly 80 U.S. government systems. Microsoft and CISA confirmed active exploitation and urged immediate patching, while the extent of damage to individual agencies remained unclear."
+        "zh": "哈薩克成為阿提米斯協定的第79個簽署國，使2026年成為該協定單年度加入國家數量最多的一年，展現國際太空合作擴展趨勢。",
+        "en": "Kazakhstan became the 79th signatory to the Artemis Accords, marking a record-breaking year with 20 countries joining the coalition in 2026."
       },
       "content": {
-        "zh": "Reuters 於 12 月 14 日報導，攻擊者利用 Microsoft IIS／ASP.NET 漏洞，透過 AI 輔助工具攻擊近 80 個美國聯邦、州與地方政府系統，受害者資料指向 NASA、能源部與專利商標局等機構。Microsoft 已確認 CVE-2026-142748 與 CVE-2026-105519 遭活躍利用；CISA 也表示漏洞可能造成未經驗證的遠端程式碼執行或繞過存取限制，並要求立即安裝安全更新。Reuters 指出，多數機構的入侵嚴重程度仍未明，NASA 是否有敏感資料外洩也尚未全面確認。",
-        "en": "Reuters reported on December 14 that attackers used Microsoft IIS and ASP.NET vulnerabilities, alongside AI-assisted tools, against nearly 80 U.S. federal, state and local government systems. The data reviewed in the report pointed to agencies including NASA, the Department of Energy and the Patent and Trademark Office. Microsoft confirmed that CVE-2026-142748 and CVE-2026-105519 were being actively exploited; CISA said the flaws could enable unauthenticated remote code execution or bypass access restrictions and urged immediate updates. Reuters said the severity of intrusions at most agencies remained unclear, and a broad confirmation of sensitive-data theft from NASA was not available."
+        "zh": "哈薩克共和國於日前正式成為阿提米斯協定（Artemis Accords）的第79個簽署國，進一步擴大了與美國及其他理念相近國家共同推動安全、透明太空探索的國際聯盟。隨著哈薩克的加入，2026年加入該協定的國家總數達到20個，創下單一年度簽署國數量的最高紀錄。",
+        "en": "The Republic of Kazakhstan has become the 79th signatory to the Artemis Accords, expanding the international coalition for safe and transparent space exploration alongside the United States. This addition brings the total number of countries joining the accords in 2026 to a record-breaking 20 for a single year."
       },
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
-        "publishedAt": "2026-12-14T00:00:00Z",
-        "accessedAt": "2026-12-15T04:06:00+08:00",
-        "status": "verified"
+        "name": "NASA",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+        "publishedAt": "2026-12-13T16:59:26Z",
+        "accessedAt": "2026-12-15T15:49:08+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
       },
       "editorial": {
-        "type": "original-summary",
+        "type": "open-license-original-summary",
         "verified": true,
         "confidence": "source-linked"
       }
     },
     {
-      "id": "2026-12-15-story-5",
+      "id": "2026-12-15-1549-story-5",
       "category": {
-        "zh": "台美安全",
-        "en": "Taiwan-U.S. Security"
+        "zh": "科技政策",
+        "en": "Open-license News"
       },
       "title": {
-        "zh": "顧立雄：台美軍事交流是維護印太和平的基石",
-        "en": "Taiwan defense chief calls U.S. military exchanges a cornerstone of regional peace"
+        "zh": "國科會因應系統維護，大幅延長多項116年度研究計畫申請期限",
+        "en": "NSTC Extends Application Deadlines for 2027 Research Grants Due to System Maintenance"
       },
       "summary": {
-        "zh": "台灣國防部長顧立雄表示，台美軍事交流有助維護印太和平，軍售可強化台灣防衛能力；台灣將持續與美方聯繫掌握進度，但來源未顯示新軍售已獲批准或交付。",
-        "en": "Taiwan Defense Minister Wellington Koo said military exchanges with the United States help preserve peace in the Indo-Pacific and that arms sales strengthen Taiwan's defenses. Taiwan will stay in contact with Washington, but the reporting does not show that a new sale has been approved or delivered."
+        "zh": "考量資訊系統維護與調整，國科會宣佈將116年度專題研究計畫、特約研究計畫及多項專案補助案的收件截止日期順延至116年1月21日。",
+        "en": "In response to system maintenance, the NSTC has extended the application deadlines for 2027 general research projects, special investigator projects, and various grants to January 21, 2027."
       },
       "content": {
-        "zh": "Reuters 報導，台灣國防部長顧立雄於 12 月 14 日在立法院相關場合表示，台美軍事交流是維護印太和平的基石，軍售有助強化台灣防衛能力，也符合台美共同戰略利益。台灣將與美方保持聯繫並掌握可能的新軍售案進度。現有報導沒有顯示軍售已獲正式批准或開始交付，因此本頁不把可能的金額或方案寫成既成事實。",
-        "en": "Reuters reported that Taiwan Defense Minister Wellington Koo said on December 14 that military exchanges between Taiwan and the United States were a cornerstone of peace in the Indo-Pacific. He said arms sales could strengthen Taiwan's defense capabilities and serve shared strategic interests. Taiwan will remain in contact with Washington and track the progress of a possible new arms package. The available reporting does not show that a sale has been formally approved or begun delivery, so this page does not present possible figures or packages as settled facts."
+        "zh": "國家科學及技術委員會考量近期資訊系統進行維護與調整，為保障廣大申請人的權益，正式公告延長116年度大批及相關專案計畫的申請期限。其中，原訂於116年1月7日截止收件的專題研究計畫與特約研究計畫補助案，全面順延至116年1月21日。此外，包含優秀年輕學者研究計畫、青穗學者計畫、吳大猷先生紀念獎研究計畫、多項工程處與產學處計畫、科普活動計畫等，收件截止日期亦同步延長至同日，其他個別計畫亦有不同的延展安排，請研究人員密切留意官方公告。",
+        "en": "To safeguard applicants' rights during system maintenance and adjustments, the NSTC announced the extension of application deadlines for various 2027 research grants. The submission deadline for general and special research projects, along with multiple prestigious investigator grants, young scholar projects, and science communication initiatives, has been postponed to January 21, 2027. Other specific programs also feature adjusted deadlines as detailed in the official announcements."
       },
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/world/china/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace-2026-12-14/",
-        "publishedAt": "2026-12-14T00:00:00Z",
-        "accessedAt": "2026-12-15T04:06:00+08:00",
-        "status": "verified"
+        "name": "國家科學及技術委員會",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/e328b772-1e20-4168-90a1-8d083316b46e?l=CH",
+        "publishedAt": "2026-12-12T04:00:00Z",
+        "accessedAt": "2026-12-15T15:49:08+08:00",
+        "status": "verified",
+        "license": "NSTC RSS：個人／非營利、非商業使用，須保留出處",
+        "licenseUrl": "https://www.nstc.gov.tw/folksonomy/rss",
+        "attribution": "國家科學及技術委員會",
+        "sourcePage": "https://www.nstc.gov.tw/folksonomy/rss"
       },
       "editorial": {
-        "type": "original-summary",
+        "type": "open-license-original-summary",
         "verified": true,
         "confidence": "source-linked"
       }
     }
   ],
   "taiwanImpact": {
-    "security": "G20 外交、波斯灣無人機威脅與台美軍事交流，顯示台灣仍需同步觀察大國競爭、區域安全與防衛溝通。",
-    "energy": "波斯灣軍事風險可能推高能源運輸、保險與航線不確定性；台灣應持續關注進口能源與海運成本。",
-    "finance": "美越與美印貿易協議若落地，可能改變亞洲供應鏈與市場准入；在完整文本公布前，仍應避免把宣布視為已生效政策。",
-    "tech": "AI 輔助網攻與 IIS／ASP.NET 漏洞提醒公私部門加速修補、盤點憑證與存取權限，台灣供應鏈也需留意同類暴露面。",
-    "conclusion": "本版以已公開且可追溯的來源製作原創雙語摘要；對仍在發展或僅有單方說法的事件，保留來源歸因並避免推定未獲證實的傷亡、損害或政策結果。"
+    "security": "無直接關聯，但國際太空聯盟（如阿提米斯協定擴大）與航太任務推進顯示全球科技競合持續演進，台灣在科技與高科技供應鏈上的戰略地位值得持續關注。",
+    "energy": "國科會針對淨零社會力計畫持續推動延長受理，顯示國內學研界正積極投入永續能源與環境轉型相關之專案研究。",
+    "finance": "國科會多項總額龐大的專題研究及產學合作計畫申請期限延長，有助於國內研究機構與學者更充裕地規劃研究經費與資源配置。",
+    "tech": "國科會調整116年度多項重點研究計畫（如專題研究、優秀年輕學者、產學合作、科普活動等）申請與國際交流補助期限，直接影響國內大專院校與科研人員的專案規劃；同時國際間如NASA的航太與天文進展，亦為台灣前瞻科技與太空研究提供重要的參考指標。",
+    "conclusion": "本期焦點集中於國內國科會因應系統維護對多項科研補助案與國際交流計畫大規模展延期限，以及國際間NASA與太空探索的最新進展。對台灣科研社群而言，掌握計畫截止日期的調整能有效緩解行政壓力，而國際太空合作的擴張也凸顯全球科技合作的重要性。"
   }
 }
