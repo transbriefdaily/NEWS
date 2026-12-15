@@ -1,49 +1,175 @@
 {
-  "date": "2026年12月15日",
-  "youtubeId": "",
-  "hook": "全球地緣政治與天災頻傳，今天帶您掌握改變世界局勢的五大關鍵國際脈動。",
+  "editionDate": "2026-12-15",
+  "updatedAt": "2026-12-15T04:06:00+08:00",
+  "timezone": "Asia/Taipei",
+  "updateSchedule": [
+    "07:00",
+    "12:00",
+    "18:00"
+  ],
+  "hook": "從 G20 外交與區域安全，到 AI 資安與台美防務，今天五則新訊息帶你掌握正在變動的世界。",
   "newsList": [
     {
-      "category": "地緣政治",
-      "title": "普丁向G20稱烏克蘭戰爭非侵略 同時俄羅斯宣佈耶誕與新年短暫停火",
-      "summary": "普丁在G20視訊會議否認侵略烏克蘭並砲轟西方制裁，俄國隨後宣布實施耶誕與新年期間共六天的停火。",
-      "zhContent": "俄羅斯總統普丁透過視訊向G20領袖表示，烏克蘭戰爭並非侵略，並痛批西方國家的制裁措施。不過，莫斯科當局隨後也確認，將在耶誕節與新年期間實施短期停火，若全面遵守，烏克蘭將獲得六天的喘息空間。",
-      "enContent": "Putin tells G20 Ukraine war is not an invasion while blasting Western sanctions, as Russia subsequently confirms Christmas and New Year ceasefires granting Ukraine six days of respite."
+      "id": "2026-12-15-story-1",
+      "category": {
+        "zh": "國際政治",
+        "en": "International Politics"
+      },
+      "title": {
+        "zh": "G20 邁阿密峰會開幕，俄烏戰爭與貿易成外交焦點",
+        "en": "G20 Miami summit opens with Ukraine and trade at the center of diplomacy"
+      },
+      "summary": {
+        "zh": "G20 領袖於 12 月 14 日在邁阿密展開兩日峰會；俄烏戰爭、貿易與人工智慧成為主要議題。俄羅斯總統普丁以視訊發言，中國國家主席習近平則呼籲維持不受阻礙的貿易。",
+        "en": "G20 leaders began a two-day summit in Miami on December 14, with the war in Ukraine, trade and artificial intelligence among the main issues. Vladimir Putin addressed the meeting by video, while Xi Jinping called for trade without obstruction."
+      },
+      "content": {
+        "zh": "G20 邁阿密領袖峰會於 2026 年 12 月 14 日開幕，會期至 12 月 15 日。Reuters 與 AP 報導，俄烏戰爭是開幕外交焦點之一；俄羅斯總統普丁沒有親自出席，而是以視訊方式發言。多國領袖在會議中要求俄羅斯結束戰爭，中國國家主席習近平則在開幕時呼籲不受阻礙的貿易。貿易、人工智慧與全球衝突均列入討論，但截至目前，來源尚未證實峰會已達成和平協議或完整共同聲明。",
+        "en": "The G20 Leaders' Summit opened in Miami on December 14, 2026, and is scheduled to run through December 15. Reuters and AP reported that the war in Ukraine was a major diplomatic focus; Russian President Vladimir Putin did not attend in person and spoke by video instead. Several leaders called for Russia to end the war, while Chinese President Xi Jinping urged trade without obstruction. Trade, artificial intelligence and global conflicts are all on the agenda, but the available reporting does not establish that the summit has reached a peace deal or a complete joint statement."
+      },
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
+        "publishedAt": "2026-12-14T00:00:00Z",
+        "accessedAt": "2026-12-15T04:06:00+08:00",
+        "status": "verified"
+      },
+      "editorial": {
+        "type": "original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
     },
     {
-      "category": "災害救援",
-      "title": "中國甘肅強震釀61死 印度煤礦爆炸逾50名工人受困",
-      "summary": "中國甘肅強震在嚴寒中造成61人死亡與多棟建築倒塌；同時印度西孟加拉邦煤礦爆炸致使逾50人恐受困地下。",
-      "zhContent": "中國甘肅發生強烈地震，在嚴寒天候下已造成61人死亡，搜救人員正加緊搶救受困廢墟的民眾。無獨有偶，印度西孟加拉邦一處煤礦發生爆炸，超過50名工人生死未卜，救援行動正如火如荼展開。",
-      "enContent": "A China earthquake kills 61 in Gansu amid freezing weather as rescuers search for survivors, while more than 50 workers are feared trapped following a coal mine explosion in India's West Bengal."
+      "id": "2026-12-15-story-2",
+      "category": {
+        "zh": "區域安全",
+        "en": "Regional Security"
+      },
+      "title": {
+        "zh": "伊朗稱攻擊科威特基地，科威特應對敵對無人機威脅",
+        "en": "Iran says it targeted a Kuwait base as Kuwait responds to hostile drone threats"
+      },
+      "summary": {
+        "zh": "伊朗革命衛隊稱曾以無人機攻擊科威特 Ali Al Salem 空軍基地內供美軍使用的通訊中心；科威特表示正在應對敵對無人機威脅。基地損害、傷亡與攔截結果尚未獲獨立確認。",
+        "en": "Iran's Revolutionary Guard said it targeted a communications center used by U.S. forces at Kuwait's Ali Al Salem air base. Kuwait said it was responding to hostile drone threats, while damage, casualties and interception results remained independently unconfirmed."
+      },
+      "content": {
+        "zh": "Reuters 與 AP 報導，伊朗革命衛隊透過伊朗國家通訊社宣稱，攻擊科威特 Ali Al Salem 空軍基地內供美軍無人機使用的通訊或指揮中心。科威特軍方表示正在應對敵對無人機威脅，科威特外交部則指事件侵犯主權並威脅區域安全。阿聯酋外交部同日譴責所稱的伊朗攻擊並支持科威特維護安全。公開報導尚未獨立確認基地受損程度、傷亡或攔截結果，因此本頁保留「伊朗稱」的歸因。",
+        "en": "Reuters and AP reported that Iran's Revolutionary Guard, speaking through Iran's state news agency, said it had targeted a communications or command center used by U.S. drones at Kuwait's Ali Al Salem air base. Kuwait's military said it was responding to hostile drone threats, while Kuwait's foreign ministry described the incident as a violation of sovereignty and a threat to regional security. The United Arab Emirates condemned what it described as another Iranian attack and expressed support for Kuwait's security measures. Public reporting has not independently confirmed the extent of damage, casualties or interception results, so this report attributes the attack claim to Iran."
+      },
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
+        "publishedAt": "2026-12-14T00:00:00Z",
+        "accessedAt": "2026-12-15T04:06:00+08:00",
+        "status": "verified"
+      },
+      "editorial": {
+        "type": "original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
     },
     {
-      "category": "中東局勢",
-      "title": "以色列新內閣批准對去年10月7日攻擊事件展開官方調查",
-      "summary": "以色列新內閣歷史性批准成立調查委員會，首度全面徹查導致哈瑪斯突襲成功的官方失職責任。",
-      "zhContent": "以色列新內閣正式批准對2023年10月7日的攻擊事件進行獨立調查。這是以色列官方首次針對當初未能有效防範哈瑪斯致命襲擊的政府與軍方疏失進行全面徹查，備受國內外矚目。",
-      "enContent": "Israel's new cabinet approves an inquiry into the October 7, 2023 attack, marking the first time the country will officially investigate authorities' failures enabling the Hamas-led assault."
+      "id": "2026-12-15-story-3",
+      "category": {
+        "zh": "全球貿易",
+        "en": "Global Trade"
+      },
+      "title": {
+        "zh": "川普稱將簽署美越與美印貿易協議，細節與生效時間待定",
+        "en": "Trump says the U.S. will sign trade deals with Vietnam and India"
+      },
+      "summary": {
+        "zh": "川普在 G20 峰會後表示，美國將簽署與越南及印度的貿易協議；已公開的美越方向包括降低美國工業品與農產品關稅，但完整文本、最終稅率與生效日期尚未公布。",
+        "en": "After the G20 summit, Trump said the United States would sign trade agreements with Vietnam and India. The disclosed direction for the U.S.-Vietnam deal includes lower tariffs on American industrial and farm goods, but the full text, final rates and effective date have not been released."
+      },
+      "content": {
+        "zh": "Reuters 報導，美國總統川普於 12 月 14 日 G20 峰會後表示，美國將簽署與越南及印度的貿易協議。Reuters 先前引述美國貿易代表指出，美越協議的主要方向包括越南把美國工業品關稅降至零，並取消幾乎所有美國農產品關稅；AP 也報導白宮曾安排在 G20 期間簽署美越協議。現有來源尚未提供完整協議文本、最終美方稅率或生效時間，因此不能視為協議已全面實施。",
+        "en": "Reuters reported that President Donald Trump said after the G20 summit on December 14 that the United States would sign trade agreements with Vietnam and India. Reuters had previously quoted the U.S. trade representative as saying the U.S.-Vietnam deal would include Vietnam cutting tariffs on all U.S. industrial goods to zero and removing tariffs on nearly all U.S. farm products; AP also reported that the White House had planned a signing during the G20. The available sources do not provide the full text, final U.S. tariff rates or an effective date, so the agreements should not be described as fully in force."
+      },
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/india/trump-says-he-will-sign-trade-deal-with-india-g20-2026-12-14/",
+        "publishedAt": "2026-12-14T00:00:00Z",
+        "accessedAt": "2026-12-15T04:06:00+08:00",
+        "status": "verified"
+      },
+      "editorial": {
+        "type": "original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
     },
     {
-      "category": "國際社會",
-      "title": "塞爾維亞軍工廠爆炸衛星照曝光 逾兩千棟建築受損原因眾說紛紜",
-      "summary": "塞爾維亞爆炸案衛星照顯示逾兩千棟建築受損，在官方答案出爐前，人為疏失、機械故障與國安破壞傳言四起。",
-      "zhContent": "塞爾維亞一處爆炸工廠的衛星影像曝光，顯示超過兩千棟建築遭受破壞。在官方調查結果出爐前，坊間對於這起致命爆炸是源於人為疏失、機械故障還是國家級破壞的謠言滿天飛，成為當地重大懸案。",
-      "enContent": "Satellite images reveal over 2,000 buildings damaged in a deadly Serbian explosives factory blast, as rumours swirl over human error, mechanical failure, or state-sponsored sabotage."
+      "id": "2026-12-15-story-4",
+      "category": {
+        "zh": "網路安全",
+        "en": "Cybersecurity"
+      },
+      "title": {
+        "zh": "AI 輔助網攻波及近 80 個美國政府系統，漏洞被列入緊急修補清單",
+        "en": "AI-assisted hacking wave hits nearly 80 U.S. government systems"
+      },
+      "summary": {
+        "zh": "Reuters 報導，攻擊者利用 Microsoft IIS／ASP.NET 漏洞與 AI 工具，攻擊近 80 個美國政府系統；Microsoft 與 CISA 均確認相關漏洞遭活躍利用並要求立即修補。各機構的實際損害仍未完全確認。",
+        "en": "Reuters reported that attackers used Microsoft IIS and ASP.NET vulnerabilities with AI tools against nearly 80 U.S. government systems. Microsoft and CISA confirmed active exploitation and urged immediate patching, while the extent of damage to individual agencies remained unclear."
+      },
+      "content": {
+        "zh": "Reuters 於 12 月 14 日報導，攻擊者利用 Microsoft IIS／ASP.NET 漏洞，透過 AI 輔助工具攻擊近 80 個美國聯邦、州與地方政府系統，受害者資料指向 NASA、能源部與專利商標局等機構。Microsoft 已確認 CVE-2026-142748 與 CVE-2026-105519 遭活躍利用；CISA 也表示漏洞可能造成未經驗證的遠端程式碼執行或繞過存取限制，並要求立即安裝安全更新。Reuters 指出，多數機構的入侵嚴重程度仍未明，NASA 是否有敏感資料外洩也尚未全面確認。",
+        "en": "Reuters reported on December 14 that attackers used Microsoft IIS and ASP.NET vulnerabilities, alongside AI-assisted tools, against nearly 80 U.S. federal, state and local government systems. The data reviewed in the report pointed to agencies including NASA, the Department of Energy and the Patent and Trademark Office. Microsoft confirmed that CVE-2026-142748 and CVE-2026-105519 were being actively exploited; CISA said the flaws could enable unauthenticated remote code execution or bypass access restrictions and urged immediate updates. Reuters said the severity of intrusions at most agencies remained unclear, and a broad confirmation of sensitive-data theft from NASA was not available."
+      },
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+        "publishedAt": "2026-12-14T00:00:00Z",
+        "accessedAt": "2026-12-15T04:06:00+08:00",
+        "status": "verified"
+      },
+      "editorial": {
+        "type": "original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
     },
     {
-      "category": "全球安全",
-      "title": "奈及利亞暴力衝突死傷慘重成全球第二高 哥倫比亞武裝攻擊釀13死",
-      "summary": "報告指出奈及利亞衝突致命性全球僅次於烏克蘭；另哥倫比亞發生武裝襲擊事件造成至少13人死亡。",
-      "zhContent": "最新報告指出，奈及利亞因暴力衝突成為全球第二致命的國家，引發外界對即將到來的總統大選隱憂。同時，南美洲的哥倫比亞也傳出槍擊慘劇，造成至少13人死亡，治安惡化問題嚴峻。",
-      "enContent": "Nigeria is ranked the world's second-deadliest conflict nation after Ukraine, raising election concerns, while at least 13 people are killed in a separate armed attack in Colombia."
+      "id": "2026-12-15-story-5",
+      "category": {
+        "zh": "台美安全",
+        "en": "Taiwan-U.S. Security"
+      },
+      "title": {
+        "zh": "顧立雄：台美軍事交流是維護印太和平的基石",
+        "en": "Taiwan defense chief calls U.S. military exchanges a cornerstone of regional peace"
+      },
+      "summary": {
+        "zh": "台灣國防部長顧立雄表示，台美軍事交流有助維護印太和平，軍售可強化台灣防衛能力；台灣將持續與美方聯繫掌握進度，但來源未顯示新軍售已獲批准或交付。",
+        "en": "Taiwan Defense Minister Wellington Koo said military exchanges with the United States help preserve peace in the Indo-Pacific and that arms sales strengthen Taiwan's defenses. Taiwan will stay in contact with Washington, but the reporting does not show that a new sale has been approved or delivered."
+      },
+      "content": {
+        "zh": "Reuters 報導，台灣國防部長顧立雄於 12 月 14 日在立法院相關場合表示，台美軍事交流是維護印太和平的基石，軍售有助強化台灣防衛能力，也符合台美共同戰略利益。台灣將與美方保持聯繫並掌握可能的新軍售案進度。現有報導沒有顯示軍售已獲正式批准或開始交付，因此本頁不把可能的金額或方案寫成既成事實。",
+        "en": "Reuters reported that Taiwan Defense Minister Wellington Koo said on December 14 that military exchanges between Taiwan and the United States were a cornerstone of peace in the Indo-Pacific. He said arms sales could strengthen Taiwan's defense capabilities and serve shared strategic interests. Taiwan will remain in contact with Washington and track the progress of a possible new arms package. The available reporting does not show that a sale has been formally approved or begun delivery, so this page does not present possible figures or packages as settled facts."
+      },
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/china/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace-2026-12-14/",
+        "publishedAt": "2026-12-14T00:00:00Z",
+        "accessedAt": "2026-12-15T04:06:00+08:00",
+        "status": "verified"
+      },
+      "editorial": {
+        "type": "original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
     }
   ],
   "taiwanImpact": {
-    "security": "烏俄戰局發展與中東動盪持續牽動全球地緣政治敏感神經，間接影響美歐對印太防衛資源的分配與戰略嚇阻布局。",
-    "energy": "國際間頻傳工廠與礦坑事故、產油國周邊地緣衝突，可能對全球原物料與化學原料供應鏈造成短期價格波動。",
-    "finance": "全球重大天災與地緣政治的不確定性，容易引發國際金融市場避險情緒，牽動外資在台股的資金流向。",
-    "tech": "中國甘肅強震雖未直接衝擊核心半導體產區，但全球極端氣候與基礎設施風險仍提醒台灣科技業需強化供應鏈韌性。",
-    "conclusion": "國際動盪與極端氣候頻傳，台灣應持續密切關注全球供應鏈安全及地緣政治對總體經濟帶來的連鎖反應。"
+    "security": "G20 外交、波斯灣無人機威脅與台美軍事交流，顯示台灣仍需同步觀察大國競爭、區域安全與防衛溝通。",
+    "energy": "波斯灣軍事風險可能推高能源運輸、保險與航線不確定性；台灣應持續關注進口能源與海運成本。",
+    "finance": "美越與美印貿易協議若落地，可能改變亞洲供應鏈與市場准入；在完整文本公布前，仍應避免把宣布視為已生效政策。",
+    "tech": "AI 輔助網攻與 IIS／ASP.NET 漏洞提醒公私部門加速修補、盤點憑證與存取權限，台灣供應鏈也需留意同類暴露面。",
+    "conclusion": "本版以已公開且可追溯的來源製作原創雙語摘要；對仍在發展或僅有單方說法的事件，保留來源歸因並避免推定未獲證實的傷亡、損害或政策結果。"
   }
 }
