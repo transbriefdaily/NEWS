@@ -1,4 +1,195 @@
 {
-
+  "editionDate": "2026-12-15",
+  "updatedAt": "2026-12-15T16:30:41+08:00",
+  "timezone": "Asia/Taipei",
+  "updateSchedule": [
+    "07:00",
+    "12:00",
+    "18:00"
+  ],
+  "hook": "從印度洋對稱雙氣旋的太空觀測到加州近海創紀錄的高溫，全球極端氣候與前瞻太空科研正加速演進，同時國內科研行政時程亦配合系統維護進行彈性調整。",
+  "newsList": [
+    {
+      "id": "2026-12-15-1630-story-1",
+      "category": {
+        "zh": "氣象觀測",
+        "en": "Open-license News"
+      },
+      "title": {
+        "zh": "NOAA-20衛星捕捉印度洋雙氣旋反向旋轉奇景",
+        "en": "NOAA-20 Satellite Captures Counter-Rotating Twin Cyclones Across the Equator"
+      },
+      "summary": {
+        "zh": "衛星於印度洋拍攝到分別位於赤道兩側的氣旋「卡尼」與「伯特蘭」，呈現宛如鏡像的反向旋轉結構。",
+        "en": "Satellite imagery reveals twin tropical cyclones Kaani and Bertrand spinning in opposite directions on either side of the equator in the Indian Ocean."
+      },
+      "content": {
+        "zh": "美國NOAA-20氣象衛星上的可見光紅外成像輻射儀（VIIRS）於2026年12月10日捕捉到罕見畫面。在印度洋赤道兩側，氣旋「卡尼」（Kaani）位於北半球呈逆時針旋轉，而南半球的「伯特蘭」（Bertrand）則呈順時針旋轉，兩者宛如鏡像般並存並旋轉前行。",
+        "en": "On December 10, 2026, the VIIRS instrument aboard the NOAA-20 satellite documented a striking meteorological display over the Indian Ocean. Tropical cyclone Kaani, churning north of the equator, rotated counterclockwise, while cyclone Bertrand, situated to the south, rotated clockwise, forming a near-mirror pair across the equatorial divide."
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions",
+        "publishedAt": "2026-12-14T19:08:48Z",
+        "accessedAt": "2026-12-15T16:30:41+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "editorial": {
+        "type": "open-license-original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
+    },
+    {
+      "id": "2026-12-15-1630-story-2",
+      "category": {
+        "zh": "太空科研",
+        "en": "Open-license News"
+      },
+      "title": {
+        "zh": "NASA推動數據探索挑戰賽 助力阿提米絲登月與火星任務",
+        "en": "NASA Launches Data to Discovery Challenge for Deep Space Missions"
+      },
+      "summary": {
+        "zh": "NASA發起「數據探索挑戰賽」，徵求學者運用開放科學數據儲存庫，深化太空人生理健康與糧食系統防護研究。",
+        "en": "NASA invites scientists to utilize open biological data to enhance astronaut health and food production for lunar and Mars missions."
+      },
+      "content": {
+        "zh": "美國國家航空暨太空總署（NASA）啟動「數據探索挑戰賽」（Data to Discovery Challenge），邀請全球研究人員深入挖掘與整合開放科學數據儲存庫（OSDR）中的既有生物科研資料。該計畫旨在產出具學術發表價值的新發現，藉此強化太空人生理保護機制並維持糧食供應體系，為未來的阿提米絲（Artemis）登月計畫及火星載人探索鋪路。",
+        "en": "NASA has announced the Data to Discovery Challenge, encouraging researchers to analyze, integrate, and interpret biological data from the Open Science Data Repository (OSDR). The initiative aims to yield new, publishable findings to safeguard crew health and maintain food production systems during Artemis lunar expeditions and forthcoming Mars missions."
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+        "publishedAt": "2026-12-14T14:44:48Z",
+        "accessedAt": "2026-12-15T16:30:41+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "editorial": {
+        "type": "open-license-original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
+    },
+    {
+      "id": "2026-12-15-1630-story-3",
+      "category": {
+        "zh": "海洋氣候",
+        "en": "Open-license News"
+      },
+      "title": {
+        "zh": "聖嬰現象疊加海洋熱浪 加州沿海水溫寫下歷史新高",
+        "en": "Marine Heatwave and El Niño Push California Coastal Waters to Record Highs"
+      },
+      "summary": {
+        "zh": "在長期海洋熱浪與聖嬰現象接連影響下，加州近海海表溫度飆升至歷來最高紀錄。",
+        "en": "The combined impact of a protracted marine heatwave and El Niño conditions has driven sea surface temperatures along coastal California to unprecedented levels."
+      },
+      "content": {
+        "zh": "根據最新環境監測，加州沿海地區在經歷了長時間的海洋熱浪後，又逢聖嬰現象（El Niño）抵達，雙重氣候效應疊加之下，使得該區域的海表溫度被推升至歷史觀測的高峰數值，顯現極端海洋暖化趨勢。",
+        "en": "Recent Earth observations indicate that sea surface temperatures off the coast of California have surged to historic records. The unprecedented ocean warming was driven by the convergence of a persistent marine heatwave followed closely by the onset of El Niño."
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+        "publishedAt": "2026-12-14T05:01:00Z",
+        "accessedAt": "2026-12-15T16:30:41+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "editorial": {
+        "type": "open-license-original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
+    },
+    {
+      "id": "2026-12-15-1630-story-4",
+      "category": {
+        "zh": "科技行政",
+        "en": "Open-license News"
+      },
+      "title": {
+        "zh": "因應系統維護作業 國科會延長學者及研究生出國補助申請與結報期限",
+        "en": "NSTC Extends Conference Subsidy Application and Closeout Deadlines Due to System Maintenance"
+      },
+      "summary": {
+        "zh": "國科會公告因資訊系統維護，出國參與國際學術會議之申請及115年度結報截止日期分別延長至116年1月與3月。",
+        "en": "Taiwan's NSTC has extended the deadlines for international conference grant applications and 2026 expense reimbursements due to IT system maintenance."
+      },
+      "content": {
+        "zh": "國家科學及技術委員會公告，因配合內部資訊系統維護，針對補助國內專家學者及研究生出席國際學術會議兩項補助業務，調整作業時程。申請機構向國科會送件的期限延長至民國116年（2027年）1月5日；而針對115年度（2026年）獲補助案件的經費結報期限，則順延至116年（2027年）3月15日截止，相關詳細規定依公文為準。",
+        "en": "Taiwan's National Science and Technology Council (NSTC) announced an extension of administrative deadlines for subsidies supporting domestic experts, scholars, and graduate students attending international academic conferences. Due to IT maintenance, institutional application submissions have been extended to January 5, 2027, while grant closeout submissions for 2026 subsidised cases have been extended to March 15, 2027."
+      },
+      "source": {
+        "name": "國家科學及技術委員會",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/3f0996f6-61f7-40e3-b688-97ece8143ba5?l=CH",
+        "publishedAt": "2026-12-12T01:00:00Z",
+        "accessedAt": "2026-12-15T16:30:41+08:00",
+        "status": "verified",
+        "license": "NSTC RSS：個人／非營利、非商業使用，須保留出處",
+        "licenseUrl": "https://www.nstc.gov.tw/folksonomy/rss",
+        "attribution": "國家科學及技術委員會",
+        "sourcePage": "https://www.nstc.gov.tw/folksonomy/rss"
+      },
+      "editorial": {
+        "type": "open-license-original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
+    },
+    {
+      "id": "2026-12-15-1630-story-5",
+      "category": {
+        "zh": "地球科學",
+        "en": "Open-license News"
+      },
+      "title": {
+        "zh": "衛星影像揭示肯亞馬加迪湖色彩斑斕的地貌景觀",
+        "en": "Satellite Imagery Captures Multicolored Vistas of Kenya's Lake Magadi"
+      },
+      "summary": {
+        "zh": "肯亞南部高鹽度馬加迪湖呈現粉紅、嫩綠與鮮紅等交錯色彩，展現獨特的地表水文特徵。",
+        "en": "The hypersaline Lake Magadi in southern Kenya exhibits a rich palette of pink, green, and red hues as seen from space."
+      },
+      "content": {
+        "zh": "位於東非肯亞南部的馬加迪湖（Lake Magadi）是一座超鹹水湖泊（hypersaline lake）。根據最新發布的地球觀測影像，該湖泊因特殊水質與環境條件，於地表呈現出交織多變的粉紅色、綠色與深紅色調，形成極具特色的自然景觀。",
+        "en": "Earth observation data highlights the striking appearance of Lake Magadi, a hypersaline water body situated in southern Kenya. The unique lake conditions produce an array of vivid surface colors ranging from varied shades of pink and green to deep reds across its basin."
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+        "publishedAt": "2026-12-15T05:01:00Z",
+        "accessedAt": "2026-12-15T16:30:41+08:00",
+        "status": "verified",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "editorial": {
+        "type": "open-license-original-summary",
+        "verified": true,
+        "confidence": "source-linked"
+      }
+    }
+  ],
+  "taiwanImpact": {
+    "security": "【編輯分析】印度洋赤道兩側氣旋及太平洋極端海洋暖化，突顯全球極端氣候常態化趨勢。這要求台灣在區域海事航道安全、防救災應變及早期預警雷達衛星資料整合上，需持續強化跨國氣象觀測合作以減緩災損威脅。",
+    "energy": "【編輯分析】加州近海創紀錄高溫反映海洋熱浪與聖嬰現象共伴加劇，對離岸風電基建、水下電纜耐熱度以及沿海冷卻水取水效能構成潛在環境挑戰，台灣在能源基建規劃上需納入極端水溫風險因子評估。",
+    "finance": "【編輯分析】極端氣候引發的海溫與大氣異常，可能增加全球農產與漁業供應鏈波動，牽動國內保險業與大宗物資融資之避險成本；國科會補助期限延長則讓各大專院校及研究機構在科研經費結報上獲取更多彈性緩衝。",
+    "tech": "【編輯分析】NASA推動的開放數據（OSDR）挑戰賽，展示了生醫數據挖掘對長期航太任務的關鍵價值，可啟發台灣生醫資通訊（Bio-ICT）與太空生技團隊借鑑國際開放資料庫，開拓登月與深空防護應用技術。",
+    "conclusion": "【編輯分析】本期事件涵蓋全球大氣與海洋暖化觀測、深空生存研究數據化，以及國內科研補助的彈性調整，顯示台灣在維持行政效率與科研國際接軌的同時，亦須積極提升因應全球極端氣候變遷的韌性架構。"
   }
 }
