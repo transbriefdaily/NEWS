@@ -210,7 +210,8 @@ def call_model(articles: list[dict], today: str) -> dict:
             "taiwanImpact{security,energy,finance,tech,conclusion}。"
         ),
     }
-    body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}], "generationConfig": {"responseMimeType": "application/json"}}, ensure_ascii=False).encode()
+    body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}]}, ensure_ascii=False).encode()
+
     list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
     models: list[str] = []
     try:
@@ -219,7 +220,9 @@ def call_model(articles: list[dict], today: str) -> dict:
         for m in info.get("models", []):
             methods = m.get("supportedGenerationMethods") or []
             if "generateContent" in methods and m.get("name"):
-                models.append(m["name"].removeprefix("models/"))
+                name = m["name"].removeprefix("models/")
+                if "flash" in name and "image" not in name and "audio" not in name:
+                    models.append(name)
     except Exception:
         models = []
 
@@ -238,12 +241,18 @@ def call_model(articles: list[dict], today: str) -> dict:
             with urllib.request.urlopen(request, timeout=60) as response:
                 payload = json.loads(response.read().decode())
             text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
-            return json.loads(text.strip("` ").removeprefix("json\n"))
+            cleaned = text.strip("` ").removeprefix("json\n").strip()
+            return json.loads(cleaned)
         except urllib.error.HTTPError as exc:
-            last_exc = exc
-            if exc.code in (404, 429):
+            detail = ""
+            try:
+                detail = exc.read().decode("utf-8", errors="replace")
+            except Exception:
+                pass
+            last_exc = RuntimeError(f"{exc} - {detail[:300]}") if detail else exc
+            if exc.code in (400, 404, 429):
                 continue
-            raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc
+            raise RuntimeError(f"AI 產生內容失敗：{last_exc}") from exc
         except (urllib.error.URLError, TimeoutError, KeyError, IndexError, json.JSONDecodeError) as exc:
             last_exc = exc
             continue
