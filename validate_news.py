@@ -1,0 +1,216 @@
+#!/usr/bin/env python3
+"""Validate TransBrief editorial data before it can be published."""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+from datetime import date, datetime
+from pathlib import Path
+from urllib.parse import urlparse
+
+REQUIRED_TOP = (
+    "editionDate",
+    "updatedAt",
+    "timezone",
+    "updateSchedule",
+    "hook",
+    "newsList",
+    "taiwanImpact",
+)
+REQUIRED_NEWS = ("id", "category", "title", "summary", "content", "source", "editorial")
+REQUIRED_SOURCE = ("name", "url", "publishedAt", "accessedAt", "status")
+REQUIRED_IMPACT = ("security", "energy", "finance", "tech", "conclusion")
+REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
+DEFAULT_ALLOWED_SOURCE_HOSTS = {
+    "en.wikinews.org",
+    "nstc.gov.tw",
+    "nasa.gov",
+    # 舊版 news.json 的既有來源只為了讓歷史頁面可建置；update_news.py 不會再抓取它們。
+    "bbc.com",
+    "bbc.co.uk",
+    "bbci.co.uk",
+    "feeds.bbci.co.uk",
+    "reuters.com",
+}
+OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = {"en.wikinews.org", "nstc.gov.tw", "nasa.gov"}
+
+
+def is_non_empty_string(value: object) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def is_https_url(value: object, allowed_hosts: set[str] | None = None) -> bool:
+    """Return True only for HTTPS URLs without embedded credentials."""
+    if not isinstance(value, str) or value != value.strip():
+        return False
+    parsed = urlparse(value)
+    if parsed.scheme.lower() != "https" or not parsed.hostname or parsed.username or parsed.password:
+        return False
+    if allowed_hosts is None:
+        return True
+    hostname = parsed.hostname.lower().rstrip(".")
+    return any(hostname == host or hostname.endswith("." + host) for host in allowed_hosts)
+
+
+def parse_iso(value: object, field: str, errors: list[str]) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        errors.append(f"{field} 必須是非空 ISO 8601 時間")
+        return False
+    try:
+        parsed = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+    except ValueError:
+        errors.append(f"{field} 不是有效 ISO 8601 時間：{value!r}")
+        return False
+    if parsed.tzinfo is None:
+        errors.append(f"{field} 必須包含時區資訊：{value!r}")
+        return False
+    return True
+
+
+def parse_edition_date(value: object, errors: list[str]) -> bool:
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        errors.append(f"editionDate 必須是 YYYY-MM-DD：{value!r}")
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        errors.append(f"editionDate 不是有效日期：{value!r}")
+        return False
+    return True
+
+
+def allowed_source_hosts() -> set[str]:
+    configured = os.environ.get("ALLOWED_SOURCE_HOSTS")
+    values = configured.split(",") if configured is not None else DEFAULT_ALLOWED_SOURCE_HOSTS
+    return {host.strip().lower().rstrip(".") for host in values if host.strip()}
+
+
+def validate(data: object, allow_unverified: bool = False) -> list[str]:
+    errors: list[str] = []
+    if not isinstance(data, dict):
+        return ["news.json 的最外層必須是 JSON object"]
+
+    missing_top = [key for key in REQUIRED_TOP if key not in data]
+    errors.extend(f"缺少頂層欄位：{key}" for key in missing_top)
+    if missing_top:
+        return errors
+
+    parse_edition_date(data["editionDate"], errors)
+    if not is_non_empty_string(data["hook"]):
+        errors.append("hook 必須是非空字串")
+    if data["timezone"] != "Asia/Taipei":
+        errors.append("timezone 必須是 Asia/Taipei")
+    if not isinstance(data["updateSchedule"], list) or data["updateSchedule"] != ["07:00", "12:00", "18:00"]:
+        errors.append("updateSchedule 必須是台灣時間 07:00、12:00、18:00")
+    parse_iso(data["updatedAt"], "updatedAt", errors)
+
+    news_list = data["newsList"]
+    if not isinstance(news_list, list):
+        errors.append("newsList 必須是 JSON array")
+        news_list = []
+    elif len(news_list) != 5:
+        errors.append("newsList 必須剛好包含 5 則新聞")
+
+    hosts = allowed_source_hosts()
+    require_open_license = os.environ.get("REQUIRE_OPEN_LICENSE") == "1"
+    seen_ids: set[str] = set()
+    for index, item in enumerate(news_list, 1):
+        prefix = f"newsList[{index}]"
+        if not isinstance(item, dict):
+            errors.append(f"{prefix} 必須是 JSON object")
+            continue
+
+        missing_news = [key for key in REQUIRED_NEWS if key not in item]
+        errors.extend(f"{prefix} 缺少欄位：{key}" for key in missing_news)
+        if missing_news:
+            continue
+
+        story_id = item["id"]
+        if not is_non_empty_string(story_id):
+            errors.append(f"{prefix}.id 必須是非空字串")
+        elif story_id in seen_ids:
+            errors.append(f"{prefix} id 重複：{story_id}")
+        else:
+            seen_ids.add(story_id)
+
+        for object_name in REQUIRED_BILINGUAL:
+            value = item[object_name]
+            if not isinstance(value, dict):
+                errors.append(f"{prefix}.{object_name} 必須是 JSON object")
+                continue
+            for language in ("zh", "en"):
+                if not is_non_empty_string(value.get(language)):
+                    errors.append(f"{prefix}.{object_name}.{language} 必須是非空字串")
+
+        source = item["source"]
+        if not isinstance(source, dict):
+            errors.append(f"{prefix}.source 必須是 JSON object")
+        else:
+            missing_source = [key for key in REQUIRED_SOURCE if key not in source]
+            errors.extend(f"{prefix}.source 缺少欄位：{key}" for key in missing_source)
+            if not is_non_empty_string(source.get("name")):
+                errors.append(f"{prefix}.source.name 必須是非空字串")
+            if not is_https_url(source.get("url"), hosts):
+                errors.append(f"{prefix}.source.url 必須是允許來源網域的 HTTPS URL")
+            parse_iso(source.get("publishedAt"), f"{prefix}.source.publishedAt", errors)
+            parse_iso(source.get("accessedAt"), f"{prefix}.source.accessedAt", errors)
+            if not is_non_empty_string(source.get("status")):
+                errors.append(f"{prefix}.source.status 必須是非空字串")
+            elif source["status"] != "verified" and not allow_unverified:
+                errors.append(f"{prefix} 來源尚未核對：status={source['status']!r}")
+            if require_open_license:
+                source_host = (urlparse(source.get("url", "")).hostname or "").lower().rstrip(".")
+                if not any(source_host == host or source_host.endswith("." + host) for host in OPEN_LICENSE_ALLOWED_SOURCE_HOSTS):
+                    errors.append(f"{prefix}.source.url 不是開放授權白名單來源")
+            if require_open_license or "license" in source or "licenseUrl" in source or "attribution" in source:
+                if not is_non_empty_string(source.get("license")):
+                    errors.append(f"{prefix}.source.license 必須是非空字串")
+                if not is_https_url(source.get("licenseUrl")):
+                    errors.append(f"{prefix}.source.licenseUrl 必須是 HTTPS URL")
+                if not is_non_empty_string(source.get("attribution")):
+                    errors.append(f"{prefix}.source.attribution 必須是非空字串")
+
+        editorial = item["editorial"]
+        if not isinstance(editorial, dict):
+            errors.append(f"{prefix}.editorial 必須是 JSON object")
+        elif editorial.get("verified") is not True and not allow_unverified:
+            errors.append(f"{prefix} editorial.verified 必須為 true")
+
+    impact = data["taiwanImpact"]
+    if not isinstance(impact, dict):
+        errors.append("taiwanImpact 必須是 JSON object")
+    else:
+        for key in REQUIRED_IMPACT:
+            if not is_non_empty_string(impact.get(key)):
+                errors.append(f"taiwanImpact.{key} 必須是非空字串")
+    return errors
+
+
+def main() -> int:
+    path = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else "news.json")
+    allow = "--allow-unverified" in sys.argv[1:]
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        print(f"FAIL: 找不到檔案：{path}")
+        return 1
+    except json.JSONDecodeError as exc:
+        print(f"FAIL: JSON 格式錯誤：第 {exc.lineno} 行，第 {exc.colno} 欄：{exc.msg}")
+        return 1
+    except OSError as exc:
+        print(f"FAIL: 無法讀取 {path}：{exc}")
+        return 1
+
+    errors = validate(data, allow_unverified=allow)
+    if errors:
+        print("FAIL: news.json 未通過驗證")
+        print("\n".join(f"- {error}" for error in errors))
+        return 1
+    print(f"PASS: {path} 已通過新聞資料驗證（{len(data['newsList'])} 則）")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

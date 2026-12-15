@@ -1,0 +1,148 @@
+(() => {
+  'use strict';
+  const root = document.documentElement;
+  const cards = [...document.querySelectorAll('.news-card')];
+  cards.forEach((card) => {
+    const pending = card.querySelector('.pending');
+    if (pending) card.setAttribute('aria-label', '此新聞來源待人工核對');
+  });
+  // Keep external navigation explicit and safe.
+  document.querySelectorAll('a[href]').forEach((link) => {
+    try {
+      const url = new URL(link.href, location.href);
+      if (url.protocol !== 'https:' && url.origin !== location.origin && url.protocol !== 'http:') link.removeAttribute('href');
+    } catch (_) { link.removeAttribute('href'); }
+  });
+  // Add a compact reading-progress indicator without affecting layout.
+  const bar = document.createElement('div');
+  bar.setAttribute('aria-hidden', 'true');
+  bar.style.cssText = 'position:fixed;inset:0 0 auto 0;height:3px;z-index:20;background:linear-gradient(90deg,#ef5661,#ffbd2e);transform-origin:left;transform:scaleX(0);pointer-events:none';
+  document.body.appendChild(bar);
+  let progressFrame = 0;
+  const updateProgress = () => {
+    progressFrame = 0;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+  };
+  const scheduleProgress = () => {
+    if (!progressFrame) progressFrame = requestAnimationFrame(updateProgress);
+  };
+  addEventListener('scroll', scheduleProgress, {passive:true});
+  addEventListener('resize', scheduleProgress, {passive:true});
+  scheduleProgress();
+
+  // Use the browser's built-in speech synthesis for the bilingual narration desk.
+  const speechButtons = [...document.querySelectorAll('[data-speak-target]')];
+  const speechStatus = document.querySelector('#speech-status');
+  let speechChunks = [];
+  let speechIndex = 0;
+  let activeLanguage = 'zh-TW';
+  const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  const setSpeechStatus = (message) => {
+    if (speechStatus) speechStatus.textContent = message;
+  };
+  const finishSpeech = () => {
+    speechChunks = [];
+    speechIndex = 0;
+    setSpeechStatus('旁白播放完成');
+  };
+  const speakNextChunk = () => {
+    if (speechIndex >= speechChunks.length) {
+      finishSpeech();
+      return;
+    }
+    const utterance = new SpeechSynthesisUtterance(speechChunks[speechIndex]);
+    utterance.lang = activeLanguage;
+    utterance.rate = activeLanguage === 'zh-TW' ? 0.95 : 0.9;
+    utterance.onend = () => {
+      speechIndex += 1;
+      speakNextChunk();
+    };
+    utterance.onerror = () => {
+      speechChunks = [];
+      speechIndex = 0;
+      setSpeechStatus('瀏覽器無法播放這段旁白');
+    };
+    setSpeechStatus(`正在播放 ${activeLanguage === 'zh-TW' ? '中文' : 'English'} 旁白（${speechIndex + 1}/${speechChunks.length}）`);
+    window.speechSynthesis.speak(utterance);
+  };
+  const startSpeech = (button) => {
+    const target = document.getElementById(button.dataset.speakTarget);
+    if (!target || !speechSupported) return;
+    window.speechSynthesis.cancel();
+    activeLanguage = button.dataset.speakLang || 'zh-TW';
+    speechChunks = (target.textContent || '').match(/[^。！？.!?]+[。！？.!?]?/g) || [target.textContent || ''];
+    speechIndex = 0;
+    speakNextChunk();
+  };
+  speechButtons.forEach((button) => button.addEventListener('click', () => startSpeech(button)));
+  document.querySelectorAll('[data-speech-pause]').forEach((button) => button.addEventListener('click', () => {
+    if (!speechSupported) return;
+    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+      window.speechSynthesis.pause();
+      setSpeechStatus('旁白已暫停');
+    } else if (window.speechSynthesis.paused) {
+      window.speechSynthesis.resume();
+      setSpeechStatus('旁白繼續播放');
+    }
+  }));
+  document.querySelector('[data-speech-stop]')?.addEventListener('click', () => {
+    if (!speechSupported) return;
+    window.speechSynthesis.cancel();
+    speechChunks = [];
+    speechIndex = 0;
+    setSpeechStatus('旁白已停止');
+  });
+  if (!speechSupported) {
+    speechButtons.forEach((button) => { button.disabled = true; });
+    setSpeechStatus('此瀏覽器不支援內建朗讀，請改用支援 Speech Synthesis 的瀏覽器');
+  }
+
+  // Send one privacy-conscious GA4 event after five accumulated visible seconds.
+  if (window.TRANSBRIEF_GA_ENABLED !== true) return;
+  let fiveSecondEventSent = false;
+  let visibleStartedAt = document.visibilityState === 'visible' ? performance.now() : null;
+  let visibleMilliseconds = 0;
+  let fiveSecondTimer;
+  let gtagRetryCount = 0;
+  const maxGtagRetries = 10;
+  const retryDelay = 1000;
+  const accumulatedVisibleTime = () => (
+    visibleMilliseconds + (visibleStartedAt === null ? 0 : performance.now() - visibleStartedAt)
+  );
+  const sendFiveSecondEvent = () => {
+    if (fiveSecondEventSent || document.visibilityState !== 'visible') return;
+    if (typeof window.gtag !== 'function') {
+      if (gtagRetryCount < maxGtagRetries) {
+        gtagRetryCount += 1;
+        fiveSecondTimer = window.setTimeout(sendFiveSecondEvent, retryDelay);
+      }
+      return;
+    }
+    if (accumulatedVisibleTime() < 5000) {
+      scheduleFiveSecondEvent();
+      return;
+    }
+    window.gtag('event', 'stay_5_seconds', {
+      page_path: location.pathname,
+      page_title: document.title
+    });
+    fiveSecondEventSent = true;
+  };
+  const scheduleFiveSecondEvent = () => {
+    window.clearTimeout(fiveSecondTimer);
+    const remaining = Math.max(0, 5000 - accumulatedVisibleTime());
+    fiveSecondTimer = window.setTimeout(sendFiveSecondEvent, remaining);
+  };
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      visibleStartedAt = performance.now();
+      scheduleFiveSecondEvent();
+    } else if (visibleStartedAt !== null) {
+      visibleMilliseconds += performance.now() - visibleStartedAt;
+      visibleStartedAt = null;
+      window.clearTimeout(fiveSecondTimer);
+    }
+  });
+  scheduleFiveSecondEvent();
+})();

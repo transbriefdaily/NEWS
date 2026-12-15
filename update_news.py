@@ -1,99 +1,329 @@
-import os
+#!/usr/bin/env python3
+"""Fetch only allow-listed government/open-license news sources and create an edition."""
+from __future__ import annotations
+
+import html
 import json
-import urllib.request
+import os
+import re
+import tempfile
 import urllib.error
+import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-# 1. 抓取 BBC 全球即時新聞 RSS
-rss_host = "feeds." + "bbci.co.uk"
-rss_url = "https://" + rss_host + "/news/world/rss.xml"
-req_rss = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0'})
-with urllib.request.urlopen(req_rss, timeout=15) as rss_res:
-    root = ET.fromstring(rss_res.read())
+from validate_news import validate
 
-items = root.findall('.//item')[:12]
-raw_news_list = []
-for item in items:
-    title_el = item.find('title')
-    desc_el = item.find('description')
-    if title_el is not None and desc_el is not None:
-        raw_news_list.append(f"- {title_el.text}: {desc_el.text}")
-raw_news = "\n".join(raw_news_list)
+ROOT = Path(__file__).resolve().parent
+ARCHIVE_PATH = ROOT / "news_archive.json"
+TAIPEI = timezone(timedelta(hours=8))
+LOOKBACK_DAYS = 7
+TRACKING_QUERY_KEYS = {"at_medium", "at_campaign", "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"}
 
-# 2. 設定台灣時間與 Gemini 提示詞
-tw_tz = timezone(timedelta(hours=8))
-today_str = datetime.now(tw_tz).strftime("%Y年%m月%d日")
-
-prompt = f"""擔任專業國際新聞總編輯，從以下新聞挑出最重要的5則（請自動合併重複主題，避免同一事件出現兩次），全數使用繁體中文編譯（並附英文對照），分析對台灣的四大影響，並寫一句25字內、每天絕不重複的吸睛開頭鉤子（hook）。
-
-格式必須完全符合以下 JSON 結構：
-{{"date": "{today_str}", "youtubeId": "", "hook": "今日吸睛開場白", "newsList": [{{"category": "分類", "title": "繁中標題", "summary": "一句話摘要", "zhContent": "約80字繁體中文播報稿", "enContent": "英文對照"}}], "taiwanImpact": {{"security": "安全外交", "energy": "能源物價", "finance": "金融市場", "tech": "科技供應鏈", "conclusion": "持續觀察總結"}}}}
-
-素材：
-{raw_news}"""
-
-# 3. 讀取 GitHub Secret 金鑰並呼叫最新 Gemini 3.5 模型
-api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-if not api_key:
-    raise ValueError("錯誤：找不到環境變數 GEMINI_API_KEY，請確認 GitHub Secrets 設定。")
-
-api_domain = "generativelanguage" + ".googleapis.com"
-api_path = "/v1beta/models/gemini-3.5-flash-lite:generateContent?key="
-url = "https://" + api_domain + api_path + api_key
-
-payload = {
-    "contents": [{"parts": [{"text": prompt}]}],
-    "generationConfig": {
-        "responseMimeType": "application/json"
-    }
-}
-
-data_payload = json.dumps(payload).encode("utf-8")
-req_ai = urllib.request.Request(url, data=data_payload, headers={"Content-Type": "application/json"})
-
-try:
-    with urllib.request.urlopen(req_ai, timeout=30) as response:
-        res_json = json.loads(response.read().decode("utf-8"))
-        candidates_list = res_json["candidates"]
-        first_candidate = candidates_list[0]
-        parts_list = first_candidate["content"]["parts"]
-        first_part = parts_list[0]
-        res_text = first_part["text"].strip()
-except urllib.error.HTTPError as e:
-    error_detail = e.read().decode("utf-8")
-    raise RuntimeError(f"Gemini API 連線失敗 (狀態碼 {e.code})：{error_detail}")
-
-# 4. 解析 JSON 並寫入 news.json 與 script.txt
-if res_text.startswith("```"):
-    res_text = res_text.strip("`").replace("json\n", "", 1).strip()
-
-parsed_data = json.loads(res_text)
-
-with open("news.json", "w", encoding="utf-8") as f:
-    json.dump(parsed_data, f, ensure_ascii=False, indent=2)
-
-lines = [
-    f"{parsed_data.get('hook', '')} 今天是{today_str}，歡迎收看譯界簡報，帶你掌握全球核心大事！\n"
-]
-for idx, n in enumerate(parsed_data.get("newsList") or [], 1):
-    lines.append(f"第{idx}則：{n['title']}\n{n['zhContent']}\n{n['enContent']}\n")
-
-imp = parsed_data.get("taiwanImpact", {})
-lines.append(
-    f"【對在地市場與產業的影響】\n"
-    f"安全與外交：{imp.get('security', '')}\n"
-    f"能源與物價：{imp.get('energy', '')}\n"
-    f"金融市場：{imp.get('finance', '')}\n"
-    f"科技與供應鏈：{imp.get('tech', '')}\n"
-    f"總結：{imp.get('conclusion', '')}\n\n"
-    f"（資訊來源：綜合國際外電與 BBC News 編譯）"
+# 只在這份白名單內抓取。每個來源都有授權說明與允許網域；未知來源會直接拒絕。
+SOURCE_CATALOG = (
+    {
+        "id": "wikinews",
+        "name": "Wikinews",
+        "feed_url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0",
+        "source_page": "https://en.wikinews.org/wiki/Wikinews:Copyright",
+        "license": "CC BY 4.0 (2024-12-16 之後發布的內容)",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Wikinews contributors",
+        "allowed_hosts": {"en.wikinews.org"},
+    },
+    {
+        "id": "nstc",
+        "name": "國家科學及技術委員會",
+        "feed_url": "https://www.nstc.gov.tw/nstc/rss/news",
+        "source_page": "https://www.nstc.gov.tw/folksonomy/rss",
+        "license": "NSTC RSS：個人／非營利、非商業使用，須保留出處",
+        "license_url": "https://www.nstc.gov.tw/folksonomy/rss",
+        "attribution": "國家科學及技術委員會",
+        "allowed_hosts": {"nstc.gov.tw"},
+    },
+    {
+        "id": "nasa",
+        "name": "NASA",
+        "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+        "source_page": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "NASA",
+        "allowed_hosts": {"nasa.gov"},
+    },
 )
 
-with open("script.txt", "w", encoding="utf-8") as f:
-    f.write("\n".join(lines))
 
-print(f"成功生成 {today_str} 的 news.json 與 script.txt！")
+def canonical_url(value: str) -> str:
+    """Normalize a source URL so tracking parameters do not defeat deduplication."""
+    parts = urlsplit(value.strip())
+    query = [(key, val) for key, val in parse_qsl(parts.query, keep_blank_values=True) if key.lower() not in TRACKING_QUERY_KEYS]
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), urlencode(query), ""))
 
 
+def parse_datetime(value: str) -> str:
+    value = value.strip()
+    for pattern in ("%a, %d %b %Y %H:%M:%S %Z", "%a, %d %b %Y %H:%M:%S %z", "%Y-%m-%dT%H:%M:%SZ"):
+        try:
+            parsed = datetime.strptime(value, pattern)
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return parsed.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+        except ValueError:
+            continue
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+    except ValueError as exc:
+        raise RuntimeError(f"來源缺少可解析的發布時間：{value!r}") from exc
 
+
+def clean_text(value: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
+
+
+def local_name(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1]
+
+
+def child_text(element: ET.Element, names: set[str]) -> str:
+    for child in list(element):
+        if local_name(child.tag) in names and (child.text or "").strip():
+            return child.text or ""
+    return ""
+
+
+def child_link(element: ET.Element) -> str:
+    for child in list(element):
+        if local_name(child.tag) == "link":
+            href = child.attrib.get("href", "").strip()
+            if href:
+                return href
+            if (child.text or "").strip():
+                return child.text.strip()
+    return child_text(element, {"link"}).strip()
+
+
+def load_archive() -> set[str]:
+    if not ARCHIVE_PATH.exists():
+        return set()
+    try:
+        payload = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"新聞去重記錄無法讀取：{exc}") from exc
+    urls = payload.get("sourceUrls", []) if isinstance(payload, dict) else []
+    if not isinstance(urls, list) or not all(isinstance(url, str) for url in urls):
+        raise RuntimeError("news_archive.json 的 sourceUrls 必須是字串陣列")
+    return {canonical_url(url) for url in urls if url.strip()}
+
+
+def write_text_atomically(path: Path, content: str) -> None:
+    temporary_path: str | None = None
+    try:
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, prefix=f".{path.name}.", suffix=".tmp", delete=False) as temporary:
+            temporary.write(content)
+            temporary_path = temporary.name
+        os.replace(temporary_path, path)
+    except OSError as exc:
+        if temporary_path:
+            Path(temporary_path).unlink(missing_ok=True)
+        raise RuntimeError(f"無法安全寫入 {path.name}：{exc}") from exc
+
+
+def fetch_source(source: dict, seen_urls: set[str], today_taipei: date) -> list[dict]:
+    request = urllib.request.Request(source["feed_url"], headers={"User-Agent": "TransBrief/4.0 (+open-license-sources)"})
+    try:
+        with urllib.request.urlopen(request, timeout=25) as response:
+            root = ET.fromstring(response.read())
+    except (urllib.error.URLError, ET.ParseError, TimeoutError) as exc:
+        raise RuntimeError(f"{source['name']} 來源抓取失敗：{exc}") from exc
+
+    candidates: list[dict] = []
+    for item in root.iter():
+        if local_name(item.tag) not in {"item", "entry"}:
+            continue
+        title = clean_text(child_text(item, {"title"}))
+        url = canonical_url(child_link(item))
+        published_raw = child_text(item, {"pubDate", "published", "updated", "date"})
+        if not title or not url or not published_raw:
+            continue
+        parsed_url = urlsplit(url)
+        host = (parsed_url.hostname or "").lower().rstrip(".")
+        if parsed_url.scheme != "https" or not any(host == allowed or host.endswith("." + allowed) for allowed in source["allowed_hosts"]):
+            raise RuntimeError(f"{source['name']} 出現不在白名單的 HTTPS 網址：{url}")
+        published_at = parse_datetime(published_raw)
+        published_day = datetime.fromisoformat(published_at.replace("Z", "+00:00")).astimezone(TAIPEI).date()
+        if published_day < today_taipei - timedelta(days=LOOKBACK_DAYS) or published_day > today_taipei or url in seen_urls:
+            continue
+        description = clean_text(child_text(item, {"description", "summary", "content"}))
+        candidates.append({
+            "title": title,
+            "description": description[:4000],
+            "url": url,
+            "publishedAt": published_at,
+            "publishedDayTaipei": published_day.isoformat(),
+            "sourceId": source["id"],
+            "sourceName": source["name"],
+            "license": source["license"],
+            "licenseUrl": source["license_url"],
+            "attribution": source["attribution"],
+            "sourcePage": source["source_page"],
+        })
+    return candidates
+
+
+def fetch_candidates(seen_urls: set[str], today_taipei: date) -> list[dict]:
+    candidates: list[dict] = []
+    for source in SOURCE_CATALOG:
+        candidates.extend(fetch_source(source, seen_urls, today_taipei))
+    unique: list[dict] = []
+    candidate_urls: set[str] = set()
+    for article in sorted(candidates, key=lambda item: item["publishedAt"], reverse=True):
+        if article["url"] in candidate_urls:
+            continue
+        candidate_urls.add(article["url"])
+        article["sourceIndex"] = len(unique)
+        unique.append(article)
+    if len(unique) < 5:
+        raise RuntimeError(f"授權白名單來源去除已發布內容後只剩 {len(unique)} 則，無法補足 5 則，本次停止")
+    return unique
+
+
+def call_model(articles: list[dict], today: str) -> dict:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY 未設定；為避免發布未驗證內容，本次更新停止")
+    prompt = {
+        "date": today,
+        "articles": articles[:30],
+        "instructions": (
+            "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
+            "選出五則不同的新聞，每個 sourceIndex 只能使用一次。"
+            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯 title/description。"
+            "保留 sourceIndex 與 sourceId；台灣影響必須明確標為編輯分析。"
+            "回傳 JSON：hook, stories[{sourceIndex,sourceId,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
+            "taiwanImpact{security,energy,finance,tech,conclusion}。"
+        ),
+    }
+    body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}]}, ensure_ascii=False).encode()
+
+    list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    models: list[str] = []
+    try:
+        with urllib.request.urlopen(list_url, timeout=30) as resp:
+            info = json.loads(resp.read().decode())
+        for m in info.get("models", []):
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" in methods and m.get("name"):
+                name = m["name"].removeprefix("models/")
+                if "flash" in name and "image" not in name and "audio" not in name:
+                    models.append(name)
+    except Exception:
+        models = []
+
+    if not models:
+        models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash-latest"]
+
+    last_exc = None
+    for model_name in models:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
+        request = urllib.request.Request(
+            endpoint,
+            data=body,
+            headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                payload = json.loads(response.read().decode())
+            text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
+            cleaned = text.strip("` ").removeprefix("json\n").strip()
+            return json.loads(cleaned)
+        except urllib.error.HTTPError as exc:
+            detail = ""
+            try:
+                detail = exc.read().decode("utf-8", errors="replace")
+            except Exception:
+                pass
+            last_exc = RuntimeError(f"{exc} - {detail[:300]}") if detail else exc
+            if exc.code in (400, 404, 429):
+                continue
+            raise RuntimeError(f"AI 產生內容失敗：{last_exc}") from exc
+        except (urllib.error.URLError, TimeoutError, KeyError, IndexError, json.JSONDecodeError) as exc:
+            last_exc = exc
+            continue
+    raise RuntimeError(f"AI 產生內容失敗：{last_exc}") from last_exc
+
+def require_original_text(value: object, source: dict, field: str) -> str:
+    text = str(value or "").strip()
+    if not text:
+        raise RuntimeError(f"AI 缺少 {field}")
+    source_title = re.sub(r"\W+", "", source["title"]).lower()
+    candidate = re.sub(r"\W+", "", text).lower()
+    if len(source_title) >= 40 and source_title in candidate:
+        raise RuntimeError(f"AI 的 {field} 疑似直接複製來源標題，停止發布")
+    return text
+
+
+def build_data(articles: list[dict], generated: dict, now: str) -> dict:
+    by_index = {int(article["sourceIndex"]): article for article in articles}
+    stories: list[dict] = []
+    used_indexes: set[int] = set()
+    for number, story in enumerate(generated.get("stories", []), 1):
+        try:
+            source_index = int(story["sourceIndex"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise RuntimeError(f"第 {number} 則新聞缺少有效 sourceIndex") from exc
+        if source_index in used_indexes:
+            raise RuntimeError(f"AI 重複選用了 sourceIndex={source_index}，停止發布")
+        source = by_index.get(source_index)
+        if not source or story.get("sourceId") != source["sourceId"]:
+            raise RuntimeError(f"第 {number} 則新聞來源不在授權白名單或 sourceId 不符，停止發布")
+        used_indexes.add(source_index)
+        stories.append({
+            "id": f"{now[:10]}-{now[11:16].replace(':', '')}-story-{number}",
+            "category": {"zh": require_original_text(story.get("category"), source, "category"), "en": "Open-license News"},
+            "title": {"zh": require_original_text(story.get("title"), source, "title.zh"), "en": require_original_text(story.get("enTitle"), source, "title.en")},
+            "summary": {"zh": require_original_text(story.get("summary"), source, "summary.zh"), "en": require_original_text(story.get("enSummary"), source, "summary.en")},
+            "content": {"zh": require_original_text(story.get("zhContent"), source, "content.zh"), "en": require_original_text(story.get("enContent"), source, "content.en")},
+            "source": {"name": source["sourceName"], "url": source["url"], "publishedAt": source["publishedAt"], "accessedAt": now, "status": "verified", "license": source["license"], "licenseUrl": source["licenseUrl"], "attribution": source["attribution"], "sourcePage": source["sourcePage"]},
+            "editorial": {"type": "open-license-original-summary", "verified": True, "confidence": "source-linked"},
+        })
+    if len(stories) != 5:
+        raise RuntimeError("AI 回傳新聞不是 5 則，停止發布")
+    return {"editionDate": now[:10], "updatedAt": now, "timezone": "Asia/Taipei", "updateSchedule": ["07:00", "12:00", "18:00"], "hook": require_original_text(generated.get("hook"), articles[0], "hook"), "newsList": stories, "taiwanImpact": generated["taiwanImpact"]}
+
+
+def render_script(data: dict) -> str:
+    lines = [f"{data['hook']} 今天是{data['editionDate']}，最後更新於{data['updatedAt']}。\n"]
+    for number, story in enumerate(data["newsList"], 1):
+        source = story["source"]
+        lines.append(f"第{number}則：{story['title']['zh']}\n{story['content']['zh']}\n{story['content']['en']}\n來源：{source['name']} {source['url']}\n授權：{source['license']}｜署名：{source['attribution']}\n")
+    impact = data["taiwanImpact"]
+    lines.append("【台灣影響】\n" + "\n".join(f"{label}：{impact[key]}" for key, label in (("security", "安全與外交"), ("energy", "能源與物價"), ("finance", "金融市場"), ("tech", "科技與供應鏈"), ("conclusion", "結語"))))
+    return "\n".join(lines)
+
+
+def main() -> int:
+    now = datetime.now(TAIPEI).isoformat(timespec="seconds")
+    archive = load_archive()
+    articles = fetch_candidates(archive, datetime.now(TAIPEI).date())
+    generated = call_model(articles, now[:10])
+    data = build_data(articles, generated, now)
+    errors = validate(data)
+    if errors:
+        raise RuntimeError("資料驗證失敗：\n" + "\n".join(errors))
+    archive.update(canonical_url(story["source"]["url"]) for story in data["newsList"])
+    outputs = ((ROOT / "news.json", json.dumps(data, ensure_ascii=False, indent=2) + "\n"), (ROOT / "script.txt", render_script(data)), (ARCHIVE_PATH, json.dumps({"description": "Canonical source URLs already published by TransBrief.", "sourceUrls": sorted(archive)}, ensure_ascii=False, indent=2) + "\n"))
+    for path, content in outputs:
+        write_text_atomically(path, content)
+    print(f"PASS: {data['editionDate']} {now[11:16]} 已產生 5 則授權白名單、來源可追溯新聞")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
