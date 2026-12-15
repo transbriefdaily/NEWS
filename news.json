@@ -1,49 +1,49 @@
 {
-  "date": "2026年12月14日",
+  "date": "2026年12月15日",
   "youtubeId": "",
-  "hook": "全球地緣政治與經濟板塊劇烈震盪，今天帶您掌握改變世界格局的五大關鍵國際頭條。",
+  "hook": "全球地緣政治與天災頻傳，今天帶您掌握改變世界局勢的五大關鍵國際脈動。",
   "newsList": [
     {
       "category": "地緣政治",
-      "title": "英相揚言G20視訊直面普丁 要求烏克蘭立即停戰",
-      "summary": "英國首相將在G20視訊會議中直接向俄羅斯總統普丁喊話，要求烏克蘭實現立即停戰。",
-      "zhContent": "英國首相表示，若俄羅斯總統普丁透過視訊出席G20峰會，他將當面要求其停止對烏克蘭的侵略並實現立即停戰。此舉展現西方國家對烏克蘭堅定不移的支持，也將使多邊外交場合的對抗持續升溫，牽動國際社會對俄烏戰局走向的最新敏感神經。",
-      "enContent": "The British prime minister stated that he will demand an immediate ceasefire in Ukraine if the Russian president joins the G20 meeting via video link, keeping international pressure high."
+      "title": "普丁向G20稱烏克蘭戰爭非侵略 同時俄羅斯宣佈耶誕與新年短暫停火",
+      "summary": "普丁在G20視訊會議否認侵略烏克蘭並砲轟西方制裁，俄國隨後宣布實施耶誕與新年期間共六天的停火。",
+      "zhContent": "俄羅斯總統普丁透過視訊向G20領袖表示，烏克蘭戰爭並非侵略，並痛批西方國家的制裁措施。不過，莫斯科當局隨後也確認，將在耶誕節與新年期間實施短期停火，若全面遵守，烏克蘭將獲得六天的喘息空間。",
+      "enContent": "Putin tells G20 Ukraine war is not an invasion while blasting Western sanctions, as Russia subsequently confirms Christmas and New Year ceasefires granting Ukraine six days of respite."
+    },
+    {
+      "category": "災害救援",
+      "title": "中國甘肅強震釀61死 印度煤礦爆炸逾50名工人受困",
+      "summary": "中國甘肅強震在嚴寒中造成61人死亡與多棟建築倒塌；同時印度西孟加拉邦煤礦爆炸致使逾50人恐受困地下。",
+      "zhContent": "中國甘肅發生強烈地震，在嚴寒天候下已造成61人死亡，搜救人員正加緊搶救受困廢墟的民眾。無獨有偶，印度西孟加拉邦一處煤礦發生爆炸，超過50名工人生死未卜，救援行動正如火如荼展開。",
+      "enContent": "A China earthquake kills 61 in Gansu amid freezing weather as rescuers search for survivors, while more than 50 workers are feared trapped following a coal mine explosion in India's West Bengal."
     },
     {
       "category": "中東局勢",
-      "title": "以色列新外長坦言加薩苦難是悲劇 稱對安全無益",
-      "summary": "以色列新任外長發表重大演說，坦言巴勒斯坦人的苦難是人道悲劇且對以色列安全毫無幫助。",
-      "zhContent": "以色列新任外長在首場大型政策演說中公開表示，加薩走廊巴勒斯坦人的苦難是一場人道悲劇，且這些困境對以色列的安全「毫無貢獻」。這番坦言展現了以色列政壇內部對當前人道與安全策略的反思，也為僵局多時的中東和平進程帶來一絲微妙的政策轉向討論空間。",
-      "enContent": "In his first major speech, Israel's new foreign minister said the suffering of Gazans is a human tragedy and contributed nothing to Israel's security, marking a notable rhetorical shift."
+      "title": "以色列新內閣批准對去年10月7日攻擊事件展開官方調查",
+      "summary": "以色列新內閣歷史性批准成立調查委員會，首度全面徹查導致哈瑪斯突襲成功的官方失職責任。",
+      "zhContent": "以色列新內閣正式批准對2023年10月7日的攻擊事件進行獨立調查。這是以色列官方首次針對當初未能有效防範哈瑪斯致命襲擊的政府與軍方疏失進行全面徹查，備受國內外矚目。",
+      "enContent": "Israel's new cabinet approves an inquiry into the October 7, 2023 attack, marking the first time the country will officially investigate authorities' failures enabling the Hamas-led assault."
     },
     {
-      "category": "突發災難",
-      "title": "塞爾維亞工廠大爆炸死傷慘重 釀14死逾千人受傷",
-      "summary": "塞爾維亞巴里奇發生神祕大爆炸，死亡人數已攀升至14人並造成逾千人受傷，肇因仍待調查。",
-      "zhContent": "塞爾維亞巴里奇發生的嚴重爆炸事故，死亡人數已上升至14人，並造成超過1700人受傷，數千名居民流離失所。目前爆炸發生的確切原因仍然不明，當地官員已呼籲外界停止猜測並全面展開鑑識調查，這場災難也對當地社會與基礎設施造成難以估量的沉重打擊。",
-      "enContent": "The death toll from the mysterious explosion in Barič, Serbia, has risen to 14, with over 1,700 injured and thousands displaced as officials investigate the cause."
+      "category": "國際社會",
+      "title": "塞爾維亞軍工廠爆炸衛星照曝光 逾兩千棟建築受損原因眾說紛紜",
+      "summary": "塞爾維亞爆炸案衛星照顯示逾兩千棟建築受損，在官方答案出爐前，人為疏失、機械故障與國安破壞傳言四起。",
+      "zhContent": "塞爾維亞一處爆炸工廠的衛星影像曝光，顯示超過兩千棟建築遭受破壞。在官方調查結果出爐前，坊間對於這起致命爆炸是源於人為疏失、機械故障還是國家級破壞的謠言滿天飛，成為當地重大懸案。",
+      "enContent": "Satellite images reveal over 2,000 buildings damaged in a deadly Serbian explosives factory blast, as rumours swirl over human error, mechanical failure, or state-sponsored sabotage."
     },
     {
-      "category": "全球經濟",
-      "title": "中國經濟放緩求職寒冬 頂尖畢業生投遞五百家企業碰壁",
-      "summary": "中國經濟成長放緩衝擊就業市場，高學歷優秀畢業生面臨投遞數百份履歷卻求職無門的困境。",
-      "zhContent": "在中國經濟持續放緩的大環境下，高學歷等於美好前途的傳統信念正逐漸崩解。一名頂尖大學畢業生面臨投遞了超過500份求職申請卻依然處處碰壁的窘境，這反映出當前中國年輕世代面臨的嚴峻就業危機，以及宏觀經濟疲軟對社會基層心理造成的深遠影響與焦慮。",
-      "enContent": "For Chinese graduates, the belief that top degrees lead to better lives is crumbling in a slowing economy, as illustrated by a top student's struggle after 500 job applications."
-    },
-    {
-      "category": "移民政策",
-      "title": "美川普政府第三國遣送爭端 古巴移民被遣送至非洲",
-      "summary": "美國實施爭議性的第三國遣送計畫，將古巴移民遣送到毫無淵源的中非共和國引發關注。",
-      "zhContent": "在美國政府推動的所謂「第三國遣送」計畫下，一名古巴移民遭驅逐出境並被送往完全沒有任何地緣與文化淵源的中非共和國。此舉引發人權團體的高度關注與批評，突顯出西方大國在處理移民與難民政策時，人道主義與強硬邊境管控之間的深刻衝突與道德爭議。",
-      "enContent": "The Trump administration's third-country deportations program has sparked fierce debate after a Cuban migrant was deported to the Central African Republic with no prior ties."
+      "category": "全球安全",
+      "title": "奈及利亞暴力衝突死傷慘重成全球第二高 哥倫比亞武裝攻擊釀13死",
+      "summary": "報告指出奈及利亞衝突致命性全球僅次於烏克蘭；另哥倫比亞發生武裝襲擊事件造成至少13人死亡。",
+      "zhContent": "最新報告指出，奈及利亞因暴力衝突成為全球第二致命的國家，引發外界對即將到來的總統大選隱憂。同時，南美洲的哥倫比亞也傳出槍擊慘劇，造成至少13人死亡，治安惡化問題嚴峻。",
+      "enContent": "Nigeria is ranked the world's second-deadliest conflict nation after Ukraine, raising election concerns, while at least 13 people are killed in a separate armed attack in Colombia."
     }
   ],
   "taiwanImpact": {
-    "security": "英相在G20對普丁的強硬表態，牽動台海與全球民主陣營對抗威權擴張的戰略部署。",
-    "energy": "塞爾維亞工廠爆炸與中東局勢牽動全球原物料供應，間接影響台灣進口物價與能源成本。",
-    "finance": "中國經濟持續放緩與高失業率，加劇資本市場對兩岸經貿與區域金融震盪的保守預期。",
-    "tech": "全球供應鏈受地緣政治與各國經濟轉型影響，台灣高科技產業需持續應對外部變局風險。",
-    "conclusion": "國際局勢在衝突與經濟壓力下持續洗牌，台灣應強化危機應變能力並密切追蹤全球政經動向。"
+    "security": "烏俄戰局發展與中東動盪持續牽動全球地緣政治敏感神經，間接影響美歐對印太防衛資源的分配與戰略嚇阻布局。",
+    "energy": "國際間頻傳工廠與礦坑事故、產油國周邊地緣衝突，可能對全球原物料與化學原料供應鏈造成短期價格波動。",
+    "finance": "全球重大天災與地緣政治的不確定性，容易引發國際金融市場避險情緒，牽動外資在台股的資金流向。",
+    "tech": "中國甘肅強震雖未直接衝擊核心半導體產區，但全球極端氣候與基礎設施風險仍提醒台灣科技業需強化供應鏈韌性。",
+    "conclusion": "國際動盪與極端氣候頻傳，台灣應持續密切關注全球供應鏈安全及地緣政治對總體經濟帶來的連鎖反應。"
   }
 }
