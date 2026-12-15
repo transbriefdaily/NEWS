@@ -211,14 +211,28 @@ def call_model(articles: list[dict], today: str) -> dict:
         ),
     }
     body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}], "generationConfig": {"responseMimeType": "application/json"}}, ensure_ascii=False).encode()
-    request = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent", data=body, headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
-    try:
-        with urllib.request.urlopen(request, timeout=60) as response:
-            payload = json.loads(response.read().decode())
-        text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
-        return json.loads(text.strip("` ").removeprefix("json\n"))
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, KeyError, IndexError, json.JSONDecodeError) as exc:
-        raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc
+    models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]
+    last_exc = None
+    for model_name in models:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
+        request = urllib.request.Request(
+            endpoint,
+            data=body,
+            headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                payload = json.loads(response.read().decode())
+            text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
+            return json.loads(text.strip("` ").removeprefix("json\n"))
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code == 404:
+                continue
+            raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc
+        except (urllib.error.URLError, TimeoutError, KeyError, IndexError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc
+    raise RuntimeError(f"AI 產生內容失敗：{last_exc}") from last_exc
 
 
 def require_original_text(value: object, source: dict, field: str) -> str:
