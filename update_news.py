@@ -211,7 +211,7 @@ def call_model(articles: list[dict], today: str) -> dict:
         ),
     }
     body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}], "generationConfig": {"responseMimeType": "application/json"}}, ensure_ascii=False).encode()
-    request = urllib.request.Request("https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent", data=body, headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
+    request = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent", data=body, headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
     try:
         with urllib.request.urlopen(request, timeout=60) as response:
             payload = json.loads(response.read().decode())
