@@ -25,8 +25,15 @@ REQUIRED_IMPACT = ("security", "energy", "finance", "tech", "conclusion")
 REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 DEFAULT_ALLOWED_SOURCE_HOSTS = {
     "en.wikinews.org",
+    "zh.wikinews.org",
     "nstc.gov.tw",
+    "ey.gov.tw",
+    "moea.gov.tw",
+    "moa.gov.tw",
     "nasa.gov",
+    "noaa.gov",
+    "state.gov",
+    "dol.gov",
     # 舊版 news.json 的既有來源只為了讓歷史頁面可建置；update_news.py 不會再抓取它們。
     "bbc.com",
     "bbc.co.uk",
@@ -34,7 +41,18 @@ DEFAULT_ALLOWED_SOURCE_HOSTS = {
     "feeds.bbci.co.uk",
     "reuters.com",
 }
-OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = {"en.wikinews.org", "nstc.gov.tw", "nasa.gov"}
+OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = {
+    "en.wikinews.org",
+    "zh.wikinews.org",
+    "nstc.gov.tw",
+    "ey.gov.tw",
+    "moea.gov.tw",
+    "moa.gov.tw",
+    "nasa.gov",
+    "noaa.gov",
+    "state.gov",
+    "dol.gov",
+}
 
 
 def is_non_empty_string(value: object) -> bool:

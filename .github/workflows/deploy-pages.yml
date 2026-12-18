@@ -3,6 +3,9 @@ name: Deploy TransBrief to GitHub Pages
 on:
   push:
     branches: ["main"]
+  workflow_run:
+    workflows: ["TransBrief scheduled news update"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -19,6 +22,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: 下載網站原始碼
@@ -38,7 +42,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: 上傳 Pages 建置成果
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
 

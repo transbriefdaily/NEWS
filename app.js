@@ -37,11 +37,43 @@
   let speechChunks = [];
   let speechIndex = 0;
   let activeLanguage = 'zh-TW';
+  let speechTarget = null;
+  let highlightTimer = null;
   const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   const setSpeechStatus = (message) => {
     if (speechStatus) speechStatus.textContent = message;
   };
+  const clearSpeechHighlight = () => {
+    speechTarget?.querySelectorAll('.speech-char.is-spoken').forEach((node) => node.classList.remove('is-spoken'));
+  };
+  const markSpeechHighlight = (endOffset) => {
+    if (!speechTarget) return;
+    let offset = 0;
+    speechTarget.querySelectorAll('.speech-char').forEach((node) => {
+      const length = (node.textContent || '').length;
+      node.classList.toggle('is-spoken', offset + length <= endOffset);
+      offset += length;
+    });
+  };
+  const stopHighlightTimer = () => {
+    if (highlightTimer !== null) window.clearInterval(highlightTimer);
+    highlightTimer = null;
+  };
+  const startFallbackHighlight = (chunk) => {
+    stopHighlightTimer();
+    const startedAt = performance.now();
+    const duration = Math.max(1200, chunk.text.length * (activeLanguage === 'zh-TW' ? 85 : 65));
+    const update = () => {
+      const ratio = Math.min(1, (performance.now() - startedAt) / duration);
+      markSpeechHighlight(chunk.start + Math.floor(chunk.text.length * ratio));
+      if (ratio >= 1) stopHighlightTimer();
+    };
+    update();
+    highlightTimer = window.setInterval(update, 80);
+  };
   const finishSpeech = () => {
+    stopHighlightTimer();
+    markSpeechHighlight(Number.MAX_SAFE_INTEGER);
     speechChunks = [];
     speechIndex = 0;
     setSpeechStatus('旁白播放完成');
@@ -51,19 +83,29 @@
       finishSpeech();
       return;
     }
-    const utterance = new SpeechSynthesisUtterance(speechChunks[speechIndex]);
+    const chunk = speechChunks[speechIndex];
+    const utterance = new SpeechSynthesisUtterance(chunk.text);
     utterance.lang = activeLanguage;
     utterance.rate = activeLanguage === 'zh-TW' ? 0.95 : 0.9;
+    utterance.onstart = () => {
+      markSpeechHighlight(chunk.start);
+      startFallbackHighlight(chunk);
+    };
+    utterance.onboundary = (event) => markSpeechHighlight(chunk.start + (event.charIndex || 0));
     utterance.onend = () => {
+      stopHighlightTimer();
+      markSpeechHighlight(chunk.start + chunk.text.length);
       speechIndex += 1;
       speakNextChunk();
     };
     utterance.onerror = () => {
+      stopHighlightTimer();
       speechChunks = [];
       speechIndex = 0;
       setSpeechStatus('瀏覽器無法播放這段旁白');
     };
     setSpeechStatus(`正在播放 ${activeLanguage === 'zh-TW' ? '中文' : 'English'} 旁白（${speechIndex + 1}/${speechChunks.length}）`);
+    startFallbackHighlight(chunk);
     window.speechSynthesis.speak(utterance);
   };
   const startSpeech = (button) => {
@@ -71,26 +113,27 @@
     if (!target || !speechSupported) return;
     window.speechSynthesis.cancel();
     activeLanguage = button.dataset.speakLang || 'zh-TW';
-    speechChunks = (target.textContent || '').match(/[^。！？.!?]+[。！？.!?]?/g) || [target.textContent || ''];
+    speechTarget = target;
+    clearSpeechHighlight();
+    const text = target.textContent || '';
+    speechChunks = [];
+    const sentencePattern = /[^。！？.!?]+[。！？.!?]?/g;
+    let match;
+    while ((match = sentencePattern.exec(text)) !== null) {
+      speechChunks.push({ text: match[0], start: match.index });
+    }
+    if (!speechChunks.length) speechChunks = [{ text, start: 0 }];
     speechIndex = 0;
     speakNextChunk();
   };
   speechButtons.forEach((button) => button.addEventListener('click', () => startSpeech(button)));
-  document.querySelectorAll('[data-speech-pause]').forEach((button) => button.addEventListener('click', () => {
-    if (!speechSupported) return;
-    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
-      window.speechSynthesis.pause();
-      setSpeechStatus('旁白已暫停');
-    } else if (window.speechSynthesis.paused) {
-      window.speechSynthesis.resume();
-      setSpeechStatus('旁白繼續播放');
-    }
-  }));
   document.querySelector('[data-speech-stop]')?.addEventListener('click', () => {
     if (!speechSupported) return;
     window.speechSynthesis.cancel();
+    stopHighlightTimer();
     speechChunks = [];
     speechIndex = 0;
+    clearSpeechHighlight();
     setSpeechStatus('旁白已停止');
   });
   if (!speechSupported) {

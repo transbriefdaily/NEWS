@@ -3,21 +3,21 @@
 這是明天上傳 GitHub Pages 的完整操作說明。專案包含兩個 GitHub Actions：
 
 - `.github/workflows/update-news.yml`：每天台灣時間 07:00、12:00、18:00 抓取授權白名單來源，選出五則未發布內容，產生雙語原創摘要，通過驗證後提交。
-- `.github/workflows/deploy-pages.yml`：`main` 分支有新提交時，重新建置並發布 GitHub Pages。
+- `.github/workflows/deploy-pages.yml`：一般 `main` 提交會發布；每日更新 workflow 完成後則用 `workflow_run` 重新建置並發布。這避免 GitHub 官方所述的 `GITHUB_TOKEN` 推送不會再次觸發一般 `push` workflow 問題。
 
 正式網址：
 
 `https://transbriefdaily.github.io/NEWS/`
 
-第一則新聞頁網址：
+首頁定位網址：
 
-`https://transbriefdaily.github.io/NEWS/news-1.html`
+`https://transbriefdaily.github.io/NEWS/#news`
 
-新版網站將五則新聞產生為獨立頁面 `news-1.html` 至 `news-5.html`；`#news-1` 不再是新版第一則新聞的主要網址。
+`#news` 只是頁面定位，不會放入 canonical 或 sitemap。
 
 ## 先看這個重要提醒
 
-這次來源包中的現有 `news.json` 與七個 HTML 頁面，是上一版的既有展示快照；它們尚未在本機呼叫 Gemini 重新產生五則開放授權新聞。新的 `update_news.py` 已經只會抓取下方白名單來源。明天上傳後，請先手動執行一次 `TransBrief scheduled news update`，確認成功並讓它提交新版，再把該版本視為正式的開放授權新聞內容。
+來源包中的 `news.json` 與七個 HTML 頁面已經是目前通過開放授權驗證的展示快照。新的 `update_news.py` 只會抓取下方白名單來源。明天上傳後，仍請先手動執行一次 `TransBrief scheduled news update`，確認 GitHub Actions 能用你的 Secret 產生並提交新版。
 
 如果你要求網站從第一分鐘起就完全不含舊版來源，請先不要發布現有 `dist/`，而是完成第一次成功的自動更新後，再讓 `Deploy TransBrief to GitHub Pages` 發布。
 
@@ -27,9 +27,10 @@
 
 `update_news.py` 已移除 BBC RSS，現在只接受程式內明確列出的白名單：
 
-1. **Wikinews**：2024-12-16 以後發布的內容依 Wikinews 說明使用 CC BY 4.0；程式會保留來源與署名資訊。
-2. **國家科學及技術委員會 RSS**：官方說明允許個人與非營利組織在非商業用途免費使用，並要求保留出處。
-3. **NASA RSS**：美國政府／NASA 內容通常為 Public Domain，但程式標示為「逐項排除另標示第三方權利」，不使用圖片，也不使用另有版權標示的素材。
+1. **台灣來源**：國家科學及技術委員會、行政院、經濟部與農業部 RSS。政府資料依台灣政府資料開放授權條款使用；NSTC 與農業部 RSS 另有非商業、署名或不得任意改變連結模式等限制，程式會保留來源與授權資訊。
+2. **全球來源**：Wikinews、NASA 與 NOAA。Wikinews 2024-12-16 以後發布的內容依官方說明使用 CC BY 4.0；NASA／NOAA 官方文字通常為 Public Domain，但程式逐項排除第三方權利，不使用圖片，也不使用另有版權標示的素材。
+
+官方授權參考：台灣政府資料開放授權條款（https://data.gov.tw/license）、農業部 RSS 說明（https://www.moa.gov.tw/ws.php?id=9817）、Wikinews Copyright（https://en.wikinews.org/wiki/Wikinews:Copyright）、NASA RSS（https://www.nasa.gov/rss-feeds/）與 NOAA RSS（https://www.noaa.gov/rss-feeds）。
 
 程式會檢查：
 
@@ -131,7 +132,7 @@ Settings
 
 成功時會依序完成：
 
-1. 抓取 Wikinews、NSTC、NASA 白名單來源。
+1. 抓取台灣與全球白名單來源，包括行政院、經濟部、NSTC、農業部、Wikinews、NASA 與 NOAA；暫時無法使用的來源會依程式安全規則處理，候選不足五則時整次停止。
 2. 排除 `news_archive.json` 內的來源。
 3. 產生五則中英文原創摘要。
 4. 驗證授權欄位、來源 HTTPS 與新聞 schema。
@@ -155,6 +156,8 @@ GitHub Actions cron 使用 UTC；台灣全年為 UTC+8：
 | 18:00 | `0 10 * * *`，UTC 當日 10:00 |
 
 GitHub 排程在高峰時可能延遲幾分鐘，手動執行仍可立即測試。
+
+`deploy-pages.yml` 使用 `workflow_run` 接在新聞更新完成後。新聞更新失敗時不會發布半成品；更新成功後，部署 workflow 會重新 checkout `main` 的最新提交再發布。
 
 ## 九、什麼情況會停止更新
 

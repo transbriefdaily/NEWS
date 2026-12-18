@@ -11,6 +11,8 @@
 - 提供台灣視角分析，明確區隔原始新聞與編輯判讀。
 - 支援桌面、平板、手機、鍵盤焦點與跳至主要內容。
 - 提供基本 SEO：title、description、canonical、Open Graph、NewsMediaOrganization、robots、sitemap、路由清單。
+- 頁尾提供低調的「支持譯界簡報」入口，並新增 `support.html` 捐贈說明頁；Portaly 按鈕連至 `https://portaly.cc/transbriefdaily/support`。
+- 網站需保留首頁、五個新聞頁、台灣影響頁與支援頁，共八個可直接載入的 HTML 頁面；建置時完整複製 CSS、JavaScript、路由與圖片資產。
 - 先完成可預覽範本與品質測試，正式發布前再確認正式網址與 canonical 設定。
 
 ## 非本階段範圍
@@ -21,5 +23,6 @@
 ## 驗收條件
 - `validate_news.py news.json` 通過。
 - `build_site.py` 可重建首頁、五個新聞頁、最後一頁與路由清單。
-- 預覽服務可在七個內容路由與 `/manus-routes.json` 回傳 200。
+- 預覽服務可在八個內容路由與 `/manus-routes.json` 回傳 200。
 - 手機寬度仍可讀，無水平溢位；外部連結只保留 HTTPS。
+- 替換前必須保留可還原的現有專案備份；未取得真正的編輯專案綁定時，不得修改或宣稱發布。

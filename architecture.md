@@ -2,7 +2,7 @@
 
 ## 架構
 
-本專案採 static-first 架構：由 `news.json` 作為內容來源，`build_site.py` 產生 SEO 友善的首頁、五個獨立新聞頁與最後的 `impact.html`，前端只使用原生 HTML、CSS 與 JavaScript，不啟用伺服器、資料庫或第三方 API。根目錄與 `public/manus-routes.json` 同步宣告七個頁面路由，預覽以 Python 靜態伺服器提供。
+本專案採 static-first 架構：由 `news.json` 作為內容來源，`build_site.py` 產生 SEO 友善的首頁、五個獨立新聞頁、最後的 `impact.html` 與獨立的 `support.html`，前端只使用原生 HTML、CSS 與 JavaScript，不啟用伺服器、資料庫或第三方 API。根目錄與 `public/manus-routes.json` 同步宣告八個頁面路由，預覽以 Python 靜態伺服器提供。支援頁是附加入口，不改變七頁新聞閱讀與旁白分頁流程。
 
 ## 設計方向
 

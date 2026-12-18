@@ -6,6 +6,7 @@ import html
 import json
 import os
 import re
+import sys
 import tempfile
 import urllib.error
 import urllib.request
@@ -32,7 +33,21 @@ SOURCE_CATALOG = (
         "license": "CC BY 4.0 (2024-12-16 之後發布的內容)",
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "attribution": "Wikinews contributors",
+        "region": "global",
+        "language": "en",
         "allowed_hosts": {"en.wikinews.org"},
+    },
+    {
+        "id": "zh-wikinews",
+        "name": "中文維基新聞",
+        "feed_url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0",
+        "source_page": "https://zh.wikinews.org/zh-tw/Template:%E7%B6%AD%E5%9F%BA%E6%96%B0%E8%81%9E%E7%89%88%E6%AC%8A%E7%B0%A1%E6%98%8E%E6%8C%87%E5%8D%97",
+        "license": "CC BY 4.0（除非文章另有明確標示）",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "中文維基新聞 contributors",
+        "region": "global",
+        "language": "zh",
+        "allowed_hosts": {"zh.wikinews.org"},
     },
     {
         "id": "nstc",
@@ -42,7 +57,45 @@ SOURCE_CATALOG = (
         "license": "NSTC RSS：個人／非營利、非商業使用，須保留出處",
         "license_url": "https://www.nstc.gov.tw/folksonomy/rss",
         "attribution": "國家科學及技術委員會",
+        "region": "taiwan",
+        "language": "zh",
         "allowed_hosts": {"nstc.gov.tw"},
+    },
+    {
+        "id": "taiwan-executive-yuan",
+        "name": "行政院",
+        "feed_url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3",
+        "source_page": "https://www.ey.gov.tw/Page/2EADDBFEDDB6357E",
+        "license": "政府資料開放授權條款-第1版（台灣政府開放資料授權）",
+        "license_url": "https://data.gov.tw/license",
+        "attribution": "行政院",
+        "region": "taiwan",
+        "language": "zh",
+        "allowed_hosts": {"ey.gov.tw"},
+    },
+    {
+        "id": "taiwan-moea",
+        "name": "經濟部",
+        "feed_url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
+        "source_page": "https://www.moea.gov.tw/Mns/populace/content/ContentFoot.aspx?menu_id=13863",
+        "license": "政府資料開放授權條款-第1版（台灣政府開放資料授權）",
+        "license_url": "https://data.gov.tw/license",
+        "attribution": "經濟部",
+        "region": "taiwan",
+        "language": "zh",
+        "allowed_hosts": {"moea.gov.tw"},
+    },
+    {
+        "id": "taiwan-moa",
+        "name": "農業部",
+        "feed_url": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri",
+        "source_page": "https://www.moa.gov.tw/ws.php?id=9817",
+        "license": "農業部 RSS：非商業用途免費使用，須標明每則出處",
+        "license_url": "https://www.moa.gov.tw/ws.php?id=9817",
+        "attribution": "農業部",
+        "region": "taiwan",
+        "language": "zh",
+        "allowed_hosts": {"moa.gov.tw"},
     },
     {
         "id": "nasa",
@@ -52,7 +105,45 @@ SOURCE_CATALOG = (
         "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
         "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
         "attribution": "NASA",
+        "region": "global",
+        "language": "en",
         "allowed_hosts": {"nasa.gov"},
+    },
+    {
+        "id": "noaa",
+        "name": "NOAA",
+        "feed_url": "https://www.noaa.gov/rss.xml",
+        "source_page": "https://www.noaa.gov/rss-feeds",
+        "license": "美國政府／NOAA 官方文字內容通常為 Public Domain；逐項排除第三方權利內容",
+        "license_url": "https://www.noaa.gov/rss-feeds",
+        "attribution": "NOAA",
+        "region": "global",
+        "language": "en",
+        "allowed_hosts": {"noaa.gov"},
+    },
+    {
+        "id": "us-state-department",
+        "name": "U.S. Department of State",
+        "feed_url": "https://www.state.gov/rss-feed/press-releases/feed/",
+        "source_page": "https://www.state.gov/copyright-information",
+        "license": "U.S. Department of State website information is Public Domain unless copyright is indicated",
+        "license_url": "https://www.state.gov/copyright-information",
+        "attribution": "U.S. Department of State",
+        "region": "global",
+        "language": "en",
+        "allowed_hosts": {"state.gov"},
+    },
+    {
+        "id": "us-department-of-labor",
+        "name": "U.S. Department of Labor",
+        "feed_url": "https://www.dol.gov/rss/releases.xml",
+        "source_page": "https://www.dol.gov/general/aboutdol/copyright",
+        "license": "U.S. Department of Labor public-domain federal works unless copyright is indicated",
+        "license_url": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "U.S. Department of Labor",
+        "region": "global",
+        "language": "en",
+        "allowed_hosts": {"dol.gov"},
     },
 )
 
@@ -140,7 +231,17 @@ def fetch_source(source: dict, seen_urls: set[str], today_taipei: date) -> list[
     try:
         with urllib.request.urlopen(request, timeout=25) as response:
             root = ET.fromstring(response.read())
-    except (urllib.error.URLError, ET.ParseError, TimeoutError) as exc:
+    except urllib.error.HTTPError as exc:
+        if exc.code in {403, 404, 429}:
+            # 單一可選來源被阻擋、暫時不存在或限流時跳過；若其他白名單來源不足五則，後續仍會安全停止。
+            print(f"SKIP: {source['name']} HTTP {exc.code}，改用其他白名單來源", file=sys.stderr)
+            return []
+        raise RuntimeError(f"{source['name']} 來源抓取失敗：{exc}") from exc
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+        # TLS handshake、DNS、連線重置或其他可恢復的連線錯誤不應阻塞其他白名單來源。
+        print(f"SKIP: {source['name']} 連線錯誤（{exc}），改用其他白名單來源", file=sys.stderr)
+        return []
+    except ET.ParseError as exc:
         raise RuntimeError(f"{source['name']} 來源抓取失敗：{exc}") from exc
 
     candidates: list[dict] = []
@@ -173,6 +274,7 @@ def fetch_source(source: dict, seen_urls: set[str], today_taipei: date) -> list[
             "licenseUrl": source["license_url"],
             "attribution": source["attribution"],
             "sourcePage": source["source_page"],
+            "language": source["language"],
         })
     return candidates
 
@@ -191,31 +293,62 @@ def fetch_candidates(seen_urls: set[str], today_taipei: date) -> list[dict]:
         unique.append(article)
     if len(unique) < 5:
         raise RuntimeError(f"授權白名單來源去除已發布內容後只剩 {len(unique)} 則，無法補足 5 則，本次停止")
-    return unique
+    english = [article for article in unique if article["language"] == "en"]
+    chinese = [article for article in unique if article["language"] == "zh"]
+    selected: list[dict] = english[:4]
+    selected_urls = {article["url"] for article in selected}
+    for article in chinese + english[4:]:
+        if len(selected) >= 5:
+            break
+        if article["url"] not in selected_urls:
+            selected.append(article)
+            selected_urls.add(article["url"])
+    if len(selected) < 5:
+        raise RuntimeError(f"英文／中文開放授權來源去重後只剩 {len(selected)} 則，無法補足 5 則，本次停止")
+    return selected
 
 
 def call_model(articles: list[dict], today: str) -> dict:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        raise RuntimeError("GEMINI_API_KEY 未設定；為避免發布未驗證內容，本次更新停止")
     prompt = {
         "date": today,
         "articles": articles[:30],
         "instructions": (
             "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
-            "選出五則不同的新聞，每個 sourceIndex 只能使用一次。"
+            "選出五則不同的新聞，每個 sourceIndex 只能使用一次；輸入資料已優先安排至少四則英文來源，不得任意改變來源數量。"
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯 title/description。"
             "保留 sourceIndex 與 sourceId；台灣影響必須明確標為編輯分析。"
             "回傳 JSON：hook, stories[{sourceIndex,sourceId,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}。"
         ),
     }
-    body = json.dumps({"contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}], "generationConfig": {"responseMimeType": "application/json"}}, ensure_ascii=False).encode()
-    request = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent", data=body, headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
+    prompt_text = json.dumps(prompt, ensure_ascii=False)
+    if api_key:
+        body = json.dumps({"contents": [{"parts": [{"text": prompt_text}]}], "generationConfig": {"responseMimeType": "application/json"}}, ensure_ascii=False).encode()
+        request = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent", data=body, headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
+    else:
+        proxy_key = os.environ.get("OPENAI_API_KEY", "").strip()
+        proxy_base = os.environ.get("OPENAI_API_BASE", "").rstrip("/")
+        if not proxy_key or not proxy_base:
+            raise RuntimeError("未設定 GEMINI_API_KEY，且 Manus 內建模型代理不可用；為避免發布未驗證內容，本次更新停止")
+        body = json.dumps({
+            "model": "gpt-6-luna",
+            "messages": [
+                {"role": "system", "content": "你是 TransBrief 的嚴格新聞編輯。只能根據輸入來源事實，輸出 JSON，不得補造網址、時間、來源或數字。"},
+                {"role": "user", "content": prompt_text},
+            ],
+            "response_format": {"type": "json_object"},
+            "max_completion_tokens": 5000,
+            "reasoning": {"effort": "low"},
+        }, ensure_ascii=False).encode()
+        request = urllib.request.Request(f"{proxy_base}/chat/completions", data=body, headers={"Content-Type": "application/json", "Authorization": f"Bearer {proxy_key}"})
     try:
         with urllib.request.urlopen(request, timeout=60) as response:
             payload = json.loads(response.read().decode())
-        text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
+        if api_key:
+            text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
+        else:
+            text = payload["choices"][0]["message"]["content"].strip()
         return json.loads(text.strip("` ").removeprefix("json\n"))
     except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, KeyError, IndexError, json.JSONDecodeError) as exc:
         raise RuntimeError(f"AI 產生內容失敗：{exc}") from exc

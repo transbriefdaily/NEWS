@@ -1,0 +1,38 @@
+從月球基地規劃、火星探測到海洋保育，五則官方消息呈現太空任務與海洋治理的不同面向。 今天是2026-12-18，最後更新於2026-12-18T08:51:37+08:00。
+
+第1則：NASA將談月球基地任務控制規劃
+NASA將舉行一場關於月球基地任務控制的座談，分享支援月球基地與Artemis計畫的願景。活動預定於12月21日上午10時30分（美東時間）在休士頓詹森太空中心直播。NASA描述的目標，是讓太空人能在月球基地生活與工作，並將其定位為人類首個永久性月球前哨站。
+NASA plans a fireside chat on mission control for a future Moon Base. The agency says the event will share its vision for supporting the Moon Base and Artemis programs. It is scheduled for 10:30 a.m. EST on Dec. 21 and will be broadcast live from Johnson Space Center in Houston. NASA describes the outpost as a place where Artemis astronauts would live and work, and as humanity’s first permanent lunar outpost.
+來源：NASA https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control
+授權：美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材｜署名：NASA
+
+第2則：好奇號記錄火星岩層與深色卵石觀察
+NASA好奇號火星車的任務週誌記錄了岩層和深色卵石等觀察。文章指出，火星奧德賽軌道器將不再擔任好奇號長期的資料傳輸夥伴；奧德賽本身也完成了為期25年的科學任務。來源未提供更多有關岩層或卵石的分析結果。
+NASA’s Curiosity mission blog describes observations involving flaky layers and dark pebbles. It also marks the end of the rover’s long-standing data relay partnership with the Mars Odyssey orbiter. Odyssey, the post notes, had its own productive 25-year science mission. The supplied account does not provide further findings about the terrain or pebbles.
+來源：NASA https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles
+授權：美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材｜署名：NASA
+
+第3則：毅力號團隊以地圖規劃耶澤羅隕石坑邊緣探查
+NASA的毅力號任務更新說明，火星車於2024年8月開始沿耶澤羅隕石坑邊緣行進。在開始攀爬前，團隊需要製作背景地圖，以協助辨認適合由火星車調查的目標。這則更新由普渡大學博士候選人撰寫；來源標題並提到三十位科學家、兩張地圖與一段隕石坑邊緣，但未在提供的摘要中進一步說明。
+NASA’s Perseverance update looks at the rover’s work along the rim of Jezero crater. The rover began traversing the rim in August 2024, and its team needed a context map before the climb to help identify targets for investigation. The post is written by a Purdue University Ph.D. candidate. Its headline refers to thirty scientists and two maps, but the supplied description does not provide further details about them.
+來源：NASA https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim
+授權：美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材｜署名：NASA
+
+第4則：NOAA回顧2026年受歡迎的海洋內容
+NOAA發布2026年受歡迎海洋故事、影片與貼文的回顧。所提供的頁面資訊包含海獅在水下游動的圖片，並標示圖片來源為NOAA漁業部門的David Huff。現有摘要沒有列出其他入選內容或其受歡迎程度的依據。
+NOAA has published a look back at popular ocean stories, videos and posts from 2026. The supplied page information includes an image of sea lions swimming underwater, credited to David Huff of NOAA Fisheries. The available description does not identify other items in the roundup or explain how popularity was assessed.
+來源：NOAA https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext
+授權：美國政府／NOAA 官方文字內容通常為 Public Domain；逐項排除第三方權利內容｜署名：NOAA
+
+第5則：行政院規劃設立海洋發展基金
+行政院長卓榮泰在聽取海洋委員會的海洋發展基金設置規劃後，要求依《海洋基本法》及《海洋產業發展條例》持續完善方案。規劃方向包括以多元財源和專款專用機制，支持海洋生態保育、棲地復育及產業轉型。卓揆另要求白海豚保育專戶著重漁民生計與友善漁業、重要棲地改善與復育、科研與人才培育，以及區域威脅減緩與在地守護，並由相關單位完善基金管理與執行配套。
+After hearing the Ocean Affairs Council’s plan for an ocean development fund, Premier Cho Jung-tai called for further planning under Taiwan’s Ocean Basic Act and the Marine Industry Development Act. The proposed fund would use diverse revenue sources and dedicated spending to support marine conservation, habitat restoration and industry transition. For the white-dolphin conservation account, the premier identified four areas: support for fishers’ livelihoods and sustainable fishing, improvement and restoration of important habitats, research and talent development, and reducing regional threats with local participation. He also asked agencies to refine fund management and implementation arrangements.
+來源：行政院 https://www.ey.gov.tw/Page/9277F759E41CCD91//1ab1aac5-7f33-4ae8-bc31-c3d8fcec237f
+授權：政府資料開放授權條款-第1版（台灣政府開放資料授權）｜署名：行政院
+
+【台灣影響】
+安全與外交：編輯分析：提供的資料沒有直接談及台灣安全政策或太空安全影響，不能據此判斷相關效應。
+能源與物價：編輯分析：來源未提及能源供應或能源政策；海洋發展基金的規劃摘要也沒有交代能源措施。
+金融市場：編輯分析：行政院消息涉及基金財源、專款專用及管理安排，但未提供金額或具體財務規模。這些規劃對台灣公共財政的實際影響，須待後續細節公布才能評估。
+科技與供應鏈：編輯分析：NASA報導涉及月球基地任務支援與火星探測地圖工作，但來源沒有說明台灣參與或技術移轉，不能推定對台灣科技產業的直接影響。
+結語：編輯分析：就提供資料而言，與台灣最直接相關的是海洋發展基金及白海豚保育專戶的規劃。其保育與產業目標已被說明，但財務規模和執行細節尚未交代。

@@ -2,7 +2,7 @@
 
 這一份專案是從你上傳的 `transbrief-news-rebuild-latest.zip` 修改而來，現在包含：
 
-- 台灣時間每日 07:00、12:00、18:00 執行。
+- 台灣時間每日 06:00、12:00、18:00 執行。
 - 只接受台灣當日發布的新聞。
 - 排除以前已發布過的新聞。
 - 排除同一批 RSS 內重複的新聞。
@@ -88,8 +88,7 @@ NEWS/NEWS/update_news.py
 特別確認以下檔案都已上傳：
 
 ```text
-.github/workflows/update-news.yml
-.github/workflows/deploy-pages.yml
+.github/workflows/daily.yml
 update_news.py
 validate_news.py
 build_site.py
@@ -147,7 +146,7 @@ news_archive.json
 ## 六、手動執行一次測試
 
 1. 點擊 Repository 上方的 `Actions`。
-2. 點擊左側的 `TransBrief scheduled news update`。
+2. 點擊左側的 `Daily News Auto Update`。
 3. 點擊右上方 `Run workflow`。
 4. 分支選擇 `main`。
 5. 再點擊 `Run workflow`。
@@ -170,7 +169,7 @@ Commit and push only validated artifacts
 GitHub Actions 使用 UTC，台灣是 UTC+8，所以設定如下：
 
 ```yaml
-- cron: '0 23 * * *' # 台灣 07:00，UTC 前一天 23:00
+- cron: '0 22 * * *' # 台灣 06:00，UTC 前一天 22:00
 - cron: '0 4 * * *'  # 台灣 12:00
 - cron: '0 10 * * *' # 台灣 18:00
 ```
