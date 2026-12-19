@@ -39,11 +39,14 @@ def speech_paragraphs(value: str) -> str:
     normalized = str(value).replace("\r\n", "\n").replace("\r", "\n")
     blocks = re.split(r"\n\s*\n", normalized)
     rendered = []
+
     for block in blocks:
         text = block.strip()
         if text:
-            chars = "".join(f'<span class="speech-char">{esc(char)}</span>' for char in text)
-            rendered.append(f"<p>{chars}</p>")
+            rendered.append(
+                f'<p><span class="speech-text">{esc(text)}</span></p>'
+            )
+
     return "".join(rendered)
 
 
