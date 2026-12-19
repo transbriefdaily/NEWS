@@ -57,6 +57,8 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "wikinews_europe", "name": "English Wikinews Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_africa", "name": "English Wikinews Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_south_america", "name": "English Wikinews South America", "category": "south_america", "region": "SA", "continent": "South America", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0"},
+    {"id": "br_planalto", "name": "Brazil Planalto", "category": "south_america", "region": "BR", "continent": "South America", "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS"},
+    {"id": "br_mdic", "name": "Brazil MDIC", "category": "south_america", "region": "BR", "continent": "South America", "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml"},
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "continent": "North America", "url": "https://www.nasa.gov/news-release/feed/"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
     {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "continent": "Global", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
@@ -73,7 +75,7 @@ SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "europe": ["wikinews_europe", "wikinews_en", "un_news"],
     "africa": ["wikinews_africa", "un_news", "wikinews_en"],
     "north_america": ["nasa", "state_dept", "noaa"],
-    "south_america": ["wikinews_south_america", "un_news", "wikinews_en"],
+    "south_america": ["wikinews_south_america", "br_planalto", "br_mdic", "un_news", "wikinews_en"],
     "oceania": ["rnz_oceania", "abc_oceania", "au_health_oceania", "wikinews_oceania"],
 }
 
@@ -170,14 +172,22 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
             "Accept": "application/rss+xml, application/xml, text/xml, */*",
         },
     )
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            xml_bytes = resp.read()
-    except urllib.error.HTTPError as exc:
-        print(f"SKIP: {source['name']} HTTP {exc.code}，自動改用下一個替補來源")
-        return []
-    except Exception as exc:
-        print(f"SKIP: {source['name']} 抓取失敗（{exc}），自動改用下一個替補來源")
+    xml_bytes = b""
+    last_error = ""
+    for fetch_attempt in range(1, 7):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                xml_bytes = resp.read()
+            break
+        except urllib.error.HTTPError as exc:
+            last_error = f"HTTP {exc.code}"
+        except Exception as exc:
+            last_error = str(exc)
+        if fetch_attempt < 6:
+            print(f"RETRY: {source['name']} 第 {fetch_attempt}/6 次失敗（{last_error}），繼續重試")
+            time.sleep(min(fetch_attempt, 5))
+    if not xml_bytes:
+        print(f"SKIP: {source['name']} 重試 6 次仍失敗（{last_error}），自動改用下一個替補來源")
         return []
 
     # Some government feeds return a UTF-8 BOM or the literal escaped text \ufeff before XML.
@@ -319,6 +329,8 @@ def source_license(source: dict[str, str]) -> tuple[str, str]:
         return "ABC Australia 來源條款，請以原始來源頁為準", source["url"]
     if host.endswith("health.gov.au"):
         return "Australian Government source terms，請以原始來源頁為準", source["url"]
+    if host.endswith("gov.br"):
+        return "Brazil Government source terms，請以原始來源頁為準", source["url"]
     return "來源網站條款，請以原始來源頁為準", source["url"]
 
 def discover_model_v1beta(api_key: str) -> str:
@@ -488,6 +500,11 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         except json.JSONDecodeError as exc:
             last_detail = str(exc)
             print(f"WARN: 模型 {current_model} 回傳 JSON 錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型")
+            continue
+        except Exception as exc:
+            last_detail = str(exc)
+            print(f"WARN: 模型 {current_model} 發生未預期錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
+            time.sleep(min(3 + attempt, 12))
             continue
     else:
         raise RuntimeError(f"Gemini 已輪替嘗試 {max_attempts} 次仍失敗：{last_detail}")
