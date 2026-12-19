@@ -40,6 +40,7 @@
   let speechTarget = null;
   let highlightTimer = null;
   let activeAudio = null;
+  const replayCounts = new Map();
   const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   const getPreferredVoice = (language) => {
     const voices = window.speechSynthesis.getVoices();
@@ -135,6 +136,17 @@
   const startSpeech = (button) => {
     const target = document.getElementById(button.dataset.speakTarget);
     if (!target) return;
+    const impactCard = target.closest('.impact-card');
+    if (impactCard) {
+      const replayNote = impactCard.querySelector('[data-replay-note]');
+      const targetKey = button.dataset.speakTarget;
+      const playCount = (replayCounts.get(targetKey) || 0) + 1;
+      replayCounts.set(targetKey, playCount);
+      if (replayNote && playCount > 1) {
+        replayNote.hidden = false;
+        replayNote.textContent = `此項目已重複播放第 ${playCount} 次`;
+      }
+    }
     if (speechSupported) window.speechSynthesis.cancel();
     if (activeAudio) {
       activeAudio.pause();
