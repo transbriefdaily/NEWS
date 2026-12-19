@@ -483,13 +483,21 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         try:
             with urllib.request.urlopen(current_request, timeout=60) as response:
                 payload = json.loads(response.read().decode("utf-8"))
-            break
+            try:
+                response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
+                return extract_json_object(response_text)
+            except Exception as exc:
+                last_detail = repr(exc)
+                print(f"WARN: 模型 {current_model} 回應內容無法解析（第 {attempt + 1}/{max_attempts} 次），換下一個模型")
+                continue
         except urllib.error.HTTPError as exc:
-            detail = _read_http_error_detail(exc)
+            try:
+                detail = _read_http_error_detail(exc)
+            except Exception:
+                detail = repr(exc)
             last_detail = detail
             print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
-            if exc.code not in RETRYABLE_HTTP_CODES and exc.code != 404:
-                raise RuntimeError(f"AI 產生內容失敗：{detail}") from exc
+            # 404、429、5xx 都換模型；其他 HTTP 錯誤也不中止輪替。
             time.sleep(min(3 + attempt, 12))
             continue
         except (urllib.error.URLError, TimeoutError) as exc:
@@ -501,10 +509,15 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             last_detail = str(exc)
             print(f"WARN: 模型 {current_model} 回傳 JSON 錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型")
             continue
-        except Exception as exc:
-            last_detail = str(exc)
+        except BaseException as exc:
+            if isinstance(exc, (KeyboardInterrupt, SystemExit)):
+                raise
+            last_detail = repr(exc)
             print(f"WARN: 模型 {current_model} 發生未預期錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
-            time.sleep(min(3 + attempt, 12))
+            try:
+                time.sleep(min(3 + attempt, 12))
+            except Exception:
+                pass
             continue
     else:
         raise RuntimeError(f"Gemini 已輪替嘗試 {max_attempts} 次仍失敗：{last_detail}")
