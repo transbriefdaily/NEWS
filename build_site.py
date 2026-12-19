@@ -52,8 +52,7 @@ def speech_paragraphs(value: str) -> str:
 
 def speech_inline(value: str) -> str:
     text = re.sub(r"\s+", " ", str(value)).strip()
-    return "".join(f'<span class="speech-char">{esc(char)}</span>' for char in text)
-
+    return f'<span class="speech-text">{esc(text)}</span>'
 
 def analytics_tag() -> str:
     if not re.fullmatch(r"G-[A-Z0-9]+", GA_MEASUREMENT_ID) or GA_MEASUREMENT_ID == "G-XXXXXXXXXX":
