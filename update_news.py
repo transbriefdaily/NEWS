@@ -199,26 +199,47 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
 
 
 def collect_diverse_articles() -> list[dict[str, Any]]:
-    seen_sources: set[str] = set()
-    seen_categories: set[str] = set()
     collected: list[dict[str, Any]] = []
+    seen_titles: set[str] = set()
+    nasa_added = False
 
+    # 第一輪：盡量從不同來源各取一則。某個 RSS 失敗時直接跳過。
     for source in SOURCE_CATALOG:
-        entries = fetch_feed_articles(source, max_items=5)
+        entries = fetch_feed_articles(source, max_items=8)
         for entry in entries:
-            if source["id"] in seen_sources or source["category"] in seen_categories:
+            title_key = str(entry.get("title") or "").strip().lower()
+            if not title_key or title_key in seen_titles:
+                continue
+            if source["id"] == "nasa" and nasa_added:
                 continue
             entry["sourceIndex"] = len(collected)
             collected.append(entry)
-            seen_sources.add(source["id"])
-            seen_categories.add(source["category"])
+            seen_titles.add(title_key)
+            if source["id"] == "nasa":
+                nasa_added = True
             break
         if len(collected) >= 7:
-            break
+            return collected[:7]
 
-    if len(collected) < 7:
-        raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(collected)} 則），中止更新")
-    return collected[:7]
+    # 第二輪：從已成功回傳的 RSS 取不同文章補足七則。
+    # 同一來源可以提供多則，但 NASA 仍然最多一則。
+    for source in SOURCE_CATALOG:
+        entries = fetch_feed_articles(source, max_items=12)
+        for entry in entries:
+            title_key = str(entry.get("title") or "").strip().lower()
+            if not title_key or title_key in seen_titles:
+                continue
+            if source["id"] == "nasa" and nasa_added:
+                continue
+            entry["sourceIndex"] = len(collected)
+            collected.append(entry)
+            seen_titles.add(title_key)
+            if source["id"] == "nasa":
+                nasa_added = True
+            if len(collected) >= 7:
+                return collected[:7]
+
+    raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(collected)} 則），中止更新")
 
 
 def discover_model_v1beta(api_key: str) -> str:
