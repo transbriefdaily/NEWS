@@ -236,21 +236,26 @@ def discover_model_v1beta(api_key: str) -> str:
         return preferred
 
     preferred_order = (
-        "gemini-2.5-flash",
-        "gemini-2.5-flash-lite",
-        "gemini-2.5-pro",
-        "gemini-2.0-flash",
-        "gemini-2.0-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-2.5-flash-lite",
+    "gemini-flash-latest",
+    "gemini-3-flash-preview",
     )
     for candidate in preferred_order:
         if candidate in supported:
             return candidate
 
     stable_candidates = [
-        m
-        for m in supported
-        if not any(tag in m.lower() for tag in ("preview", "experimental", "latest", "embedding", "imagen", "veo"))
-    ]
+    m
+    for m in supported
+    if m != "gemini-2.5-flash"
+    and not any(
+        tag in m.lower()
+        for tag in ("preview", "experimental", "latest", "embedding", "imagen", "veo")
+    )
+]
     if stable_candidates:
         return stable_candidates[0]
     if supported:
