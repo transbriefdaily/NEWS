@@ -40,12 +40,19 @@ OPEN_LICENSE_HOSTS: set[str] = {
     "www.moea.gov.tw", "moea.gov.tw",
     "www.nstc.gov.tw", "nstc.gov.tw",
     "www.noaa.gov", "noaa.gov",
+    "www.beehive.govt.nz", "beehive.govt.nz",
+    "www.rnz.co.nz", "rnz.co.nz",
+    "www.abc.net.au", "abc.net.au",
+    "health.gov.au", "www.health.gov.au",
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
     {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
+    {"id": "rnz_oceania", "name": "RNZ New Zealand", "category": "oceania", "region": "NZ", "continent": "Oceania", "url": "https://www.rnz.co.nz/rss/national.xml"},
+    {"id": "abc_oceania", "name": "ABC Australia", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://www.abc.net.au/news/feed/51120/rss.xml"},
+    {"id": "au_health_oceania", "name": "Australian Government Health", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://health.gov.au/news/rss.xml"},
     {"id": "wikinews_europe", "name": "English Wikinews Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_africa", "name": "English Wikinews Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_south_america", "name": "English Wikinews South America", "category": "south_america", "region": "SA", "continent": "South America", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0"},
@@ -56,6 +63,34 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
     {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "continent": "Asia", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
 ]
+
+
+# 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
+SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
+    "taiwan": ["tw_ey", "moea", "nstc"],
+    "china": ["wikinews_zh"],
+    "europe": ["wikinews_europe", "wikinews_en", "un_news"],
+    "africa": ["wikinews_africa", "un_news", "wikinews_en"],
+    "north_america": ["nasa", "state_dept", "noaa"],
+    "south_america": ["wikinews_south_america", "un_news", "wikinews_en"],
+    "oceania": ["rnz_oceania", "abc_oceania", "au_health_oceania", "wikinews_oceania"],
+}
+
+def ordered_source_catalog() -> list[dict[str, str]]:
+    by_id = {source["id"]: source for source in SOURCE_CATALOG}
+    ordered: list[dict[str, str]] = []
+    seen: set[str] = set()
+    for group, source_ids in SOURCE_FALLBACK_GROUPS.items():
+        for source_id in source_ids:
+            source = by_id.get(source_id)
+            if source and source_id not in seen:
+                ordered.append(source)
+                seen.add(source_id)
+    for source in SOURCE_CATALOG:
+        if source["id"] not in seen:
+            ordered.append(source)
+            seen.add(source["id"])
+    return ordered
 
 
 def _is_allowed_https_url(url: str) -> bool:
@@ -138,10 +173,10 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         with urllib.request.urlopen(req, timeout=20) as resp:
             xml_bytes = resp.read()
     except urllib.error.HTTPError as exc:
-        print(f"SKIP: {source['name']} HTTP {exc.code}，改用其他白名單來源")
+        print(f"SKIP: {source['name']} HTTP {exc.code}，自動改用下一個替補來源")
         return []
     except Exception as exc:
-        print(f"SKIP: {source['name']} 抓取失敗（{exc}），改用其他白名單來源")
+        print(f"SKIP: {source['name']} 抓取失敗（{exc}），自動改用下一個替補來源")
         return []
 
     # Some government feeds return a UTF-8 BOM or the literal escaped text \ufeff before XML.
@@ -152,13 +187,17 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     stripped_prefix = xml_bytes[:120]
     if not stripped_prefix.startswith(b"<"):
         preview = stripped_prefix.decode("utf-8", errors="replace")
-        print(f"SKIP: {source['name']} 回傳非 XML 內容（{preview!r}）")
+        print(f"SKIP: {source['name']} 回傳非 XML 內容（{preview!r}），自動改用下一個替補來源")
         return []
 
     try:
-        root = ET.fromstring(xml_bytes)
+        # 容忍少數 RSS 內文未跳脫的 &，但不改動網址與新聞文字本身。
+        xml_text = xml_bytes.decode("utf-8", errors="replace")
+        xml_text = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9A-Fa-f]+;)", "&amp;", xml_text)
+        xml_text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", " ", xml_text)
+        root = ET.fromstring(xml_text)
     except ET.ParseError as exc:
-        print(f"SKIP: {source['name']} XML 解析失敗（{exc}）")
+        print(f"SKIP: {source['name']} XML 解析失敗（{exc}），自動改用下一個替補來源")
         return []
 
     items: list[dict[str, Any]] = []
@@ -216,7 +255,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     target_candidates = 18
 
     # 第一輪：每個白名單來源先取多則，避免某一個 RSS 403 就讓整版只剩單一地區。
-    for source in SOURCE_CATALOG:
+    for source in ordered_source_catalog():
         entries = fetch_feed_articles(source, max_items=8)
         for entry in entries:
             title_key = str(entry.get("title") or "").strip().lower()
@@ -233,7 +272,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                 return collected[:target_candidates]
 
     # 第二輪：從回應成功的來源補齊候選池；NASA 仍最多一則。
-    for source in SOURCE_CATALOG:
+    for source in ordered_source_catalog():
         entries = fetch_feed_articles(source, max_items=16)
         for entry in entries:
             title_key = str(entry.get("title") or "").strip().lower()
@@ -273,6 +312,12 @@ def source_license(source: dict[str, str]) -> tuple[str, str]:
         return "U.S. Department of State source terms，請以來源頁為準", source["url"]
     if host.endswith("un.org"):
         return "UN News source terms，請以來源頁為準", source["url"]
+    if host.endswith("rnz.co.nz"):
+        return "RNZ 來源條款，請以原始來源頁為準", source["url"]
+    if host.endswith("abc.net.au"):
+        return "ABC Australia 來源條款，請以原始來源頁為準", source["url"]
+    if host.endswith("health.gov.au"):
+        return "Australian Government source terms，請以原始來源頁為準", source["url"]
     return "來源網站條款，請以原始來源頁為準", source["url"]
 
 def discover_model_v1beta(api_key: str) -> str:
@@ -308,10 +353,11 @@ def discover_model_v1beta(api_key: str) -> str:
         return preferred
 
     preferred_order = (
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash",
         "gemini-3.5-flash-lite",
         "gemini-flash-lite-latest",
         "gemini-3.1-flash-lite-preview",
-        "gemini-2.5-flash-lite",
         "gemini-flash-latest",
         "gemini-3-flash-preview",
     )
@@ -403,13 +449,13 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             if exc.code == 404:
                 raise RuntimeError(f"AI 產生內容失敗（404 詳細）：{detail}") from exc
             if exc.code in RETRYABLE_HTTP_CODES and attempt < MAX_RETRIES:
-                time.sleep(2 ** attempt)
+                time.sleep(5 * (2 ** attempt))
                 continue
             raise RuntimeError(f"AI 產生內容失敗：{detail}") from exc
         except (urllib.error.URLError, TimeoutError) as exc:
             last_detail = str(exc)
             if attempt < MAX_RETRIES:
-                time.sleep(2 ** attempt)
+                time.sleep(5 * (2 ** attempt))
                 continue
             raise RuntimeError(f"AI 產生內容網路逾時：{exc}") from exc
         except json.JSONDecodeError as exc:
