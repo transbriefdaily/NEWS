@@ -280,6 +280,33 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     nasa_added = False
     target_candidates = 18
 
+    # 大洋洲專用救援輪替：某一個來源沒有新稿時，不停止整版抓取，
+    # 依序改查其他大洋洲來源；同一 RSS 之後仍可再次查詢，不把「查過」誤當成「不可再查」。
+    by_id = {source["id"]: source for source in SOURCE_CATALOG}
+    oceania_count = 0
+    for source_id in SOURCE_FALLBACK_GROUPS["oceania"]:
+        source = by_id.get(source_id)
+        if not source:
+            continue
+        entries = fetch_feed_articles(source, max_items=8)
+        for entry in entries:
+            title_key = str(entry.get("title") or "").strip().lower()
+            if not title_key or title_key in seen_titles:
+                continue
+            entry["sourceIndex"] = len(collected)
+            collected.append(entry)
+            seen_titles.add(title_key)
+            oceania_count += 1
+            if oceania_count >= 7:
+                break
+        if oceania_count >= 7:
+            break
+    if oceania_count < 7:
+        print(
+            f"INFO: 大洋洲替補來源已依序查完，目前取得 {oceania_count}/7 則；"
+            "將繼續使用其他洲來源及歷史 archive 補位。"
+        )
+
     # 第一輪：每個白名單來源先取多則，避免某一個 RSS 403 就讓整版只剩單一地區。
     for source in ordered_source_catalog():
         entries = fetch_feed_articles(source, max_items=8)
@@ -314,7 +341,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
             if len(collected) >= target_candidates:
                 return collected[:target_candidates]
 
-    # 不在這裡中止；main() 會將部分新來源與昨天／前天歷史候選合併後再做完整驗證。
+    # 不在這裡中止；main() 會將部分新來源與歷史候選合併後再做完整驗證。
     return collected
 
 
@@ -657,6 +684,7 @@ def load_recent_fallback_stories(
     today: str,
     existing_stories: list[dict[str, Any]],
     needed: int,
+    prioritize_missing_continents: bool = True,
 ) -> list[dict[str, Any]]:
     """Use recent verified archive stories only as transparent last-resort fillers."""
     if needed <= 0 or not ARCHIVE_JSON_PATH.exists():
@@ -679,6 +707,7 @@ def load_recent_fallback_stories(
     }
     source_counts: dict[str, int] = {}
     category_counts: dict[str, int] = {}
+    continent_counts: dict[str, int] = {}
     fallback_use_counts: dict[tuple[str, str], int] = {}
     for edition in archive:
         if not isinstance(edition, dict):
@@ -698,6 +727,13 @@ def load_recent_fallback_stories(
         category = item.get("category", {})
         category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
         category_counts[category_name] = category_counts.get(category_name, 0) + 1
+        continent_name = str(item.get("continent", "")).strip()
+        if continent_name:
+            continent_counts[continent_name] = continent_counts.get(continent_name, 0) + 1
+
+    required_continents = {
+        "Asia", "Europe", "Africa", "North America", "South America", "Oceania"
+    }
 
     try:
         current_date = dt.date.fromisoformat(today)
@@ -749,6 +785,10 @@ def load_recent_fallback_stories(
                 category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
                 if category_counts.get(category_name, 0) >= 2:
                     continue
+                continent_name = str(archived.get("continent", "")).strip()
+                missing_continents = required_continents - set(continent_counts)
+                if prioritize_missing_continents and missing_continents and continent_name not in missing_continents:
+                    continue
                 filler = copy.deepcopy(archived)
                 filler["isFallback"] = True
                 filler["fallbackFromEditionDate"] = allowed_date
@@ -767,8 +807,19 @@ def load_recent_fallback_stories(
                 used_keys.add(key)
                 source_counts[source_id] = source_counts.get(source_id, 0) + 1
                 category_counts[category_name] = category_counts.get(category_name, 0) + 1
+                if continent_name:
+                    continent_counts[continent_name] = continent_counts.get(continent_name, 0) + 1
                 if len(fillers) >= needed:
                     return fillers
+    if prioritize_missing_continents and len(fillers) < needed:
+        # 缺洲候選已優先找完後，再用同樣的日期順序補其他位置。
+        additional = load_recent_fallback_stories(
+            today,
+            existing_stories + fillers,
+            needed - len(fillers),
+            prioritize_missing_continents=False,
+        )
+        return fillers + additional
     return fillers
 
 def load_latest_archive_context() -> dict[str, Any]:
@@ -794,7 +845,7 @@ def main() -> int:
     if len(articles) < 7:
         print(
             f"INFO: 可用白名單來源只有 {len(articles)}/7 則；"
-            "改用昨天或前天只出現一次的歷史新聞補位。"
+            "由昨天開始依日期往更早歷史新聞補位。"
         )
         generated = {}
         stories = []
@@ -813,7 +864,7 @@ def main() -> int:
     if len(stories) < 7:
         print(
             f"INFO: AI 本次回傳／累積 {len(stories)}/7 則，"
-            "不足 7 則，改用昨天或前天且尚未補位過的歷史新聞補位。"
+            "不足 7 則，由昨天開始依日期往更早且尚未補位過的歷史新聞補位。"
         )
 
     source_map = {a["sourceIndex"]: a for a in articles}
@@ -922,7 +973,7 @@ def main() -> int:
         enriched_stories.extend(fallback_stories)
         if fallback_stories:
             print(
-                f"WARN: 已從昨天或前天尚未補位過的新聞補位 "
+                f"WARN: 已從昨天開始往更早日期，使用尚未補位過的新聞補位 "
                 f"{len(fallback_stories)} 則"
             )
     if len(enriched_stories) < 7:
@@ -951,7 +1002,7 @@ def main() -> int:
     if fallback_stories:
         archive_context = load_latest_archive_context()
         if not generated.get("hook"):
-            generated["hook"] = archive_context.get("hook", "本時段部分採用昨天或前天歷史新聞補位。")
+            generated["hook"] = archive_context.get("hook", "本時段部分採用歷史新聞補位。")
         if not isinstance(generated.get("taiwanImpact"), dict) or not generated.get("taiwanImpact"):
             generated["taiwanImpact"] = archive_context.get("taiwanImpact", {})
         if not isinstance(generated.get("taiwanImpactEn"), dict) or not generated.get("taiwanImpactEn"):
@@ -975,7 +1026,7 @@ def main() -> int:
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
         "fallbackNote": (
-            "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已使用昨天或前天且尚未補位過的歷史新聞透明補位。"
+            "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
             if fallback_stories else "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
         ),
     }
