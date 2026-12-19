@@ -416,11 +416,15 @@ def main() -> int:
         raise RuntimeError(f"去重與跨分類篩選後不足 5 則（目前 {len(enriched_stories)} 則）")
 
     news_payload = {
-        "updatedAt": now.isoformat(timespec="seconds"),
-        "date": today_str,
-        "hook": str(generated.get("hook") or "").strip(),
-        "stories": enriched_stories,
-        "taiwanImpact": generated.get("taiwanImpact") or {},
+    "editionDate": today_str,
+    "timezone": "Asia/Taipei",
+    "updateSchedule": ["07:00", "12:00", "18:00"],
+    "updatedAt": now.isoformat(timespec="seconds"),
+    "date": today_str,
+    "hook": str(generated.get("hook") or "").strip(),
+    "newsList": enriched_stories,
+    "stories": enriched_stories,
+    "taiwanImpact": generated.get("taiwanImpact") or {},
     }
     atomic_write_json(NEWS_JSON_PATH, news_payload)
 
