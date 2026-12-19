@@ -32,17 +32,25 @@ ARCHIVE_JSON_PATH = (
 )
 
 OPEN_LICENSE_HOSTS: set[str] = {
-    "www.nasa.gov",
-    "nasa.gov",
+    "www.nasa.gov", "nasa.gov",
     "news.un.org",
-    "www.state.gov",
-    "state.gov",
+    "www.state.gov", "state.gov",
+    "en.wikinews.org", "zh.wikinews.org",
+    "www.ey.gov.tw", "ey.gov.tw",
+    "www.moea.gov.tw", "moea.gov.tw",
+    "www.nstc.gov.tw", "nstc.gov.tw",
+    "www.noaa.gov", "noaa.gov",
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
+    {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
+    {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "url": "https://www.nasa.gov/news-release/feed/"},
-    {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
+    {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
+    {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
+    {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
+    {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
 ]
 
 
@@ -196,7 +204,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     collected: list[dict[str, Any]] = []
 
     for source in SOURCE_CATALOG:
-        entries = fetch_feed_articles(source, max_items=3)
+        entries = fetch_feed_articles(source, max_items=5)
         for entry in entries:
             if source["id"] in seen_sources or source["category"] in seen_categories:
                 continue
@@ -205,34 +213,12 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
             seen_sources.add(source["id"])
             seen_categories.add(source["category"])
             break
+        if len(collected) >= 7:
+            break
 
-    if len(collected) < 5:
-        for source in SOURCE_CATALOG:
-            if source["id"] in seen_sources:
-                continue
-            entries = fetch_feed_articles(source, max_items=2)
-            for entry in entries:
-                entry["sourceIndex"] = len(collected)
-                collected.append(entry)
-                seen_sources.add(source["id"])
-                break
-            if len(collected) >= 8:
-                break
-
-    if len(collected) < 5:
-        for source in SOURCE_CATALOG:
-            entries = fetch_feed_articles(source, max_items=5)
-            for entry in entries:
-                if any(x.get("title") == entry.get("title") for x in collected):
-                    continue
-                entry["sourceIndex"] = len(collected)
-                collected.append(entry)
-                if len(collected) >= 5:
-                    break
-            if len(collected) >= 5:
-                break
-
-    return collected
+    if len(collected) < 7:
+        raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(collected)} 則），中止更新")
+    return collected[:7]
 
 
 def discover_model_v1beta(api_key: str) -> str:
@@ -329,7 +315,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
-        ),回傳純 JSON
+        )
     }
     prompt_text = json.dumps(prompt, ensure_ascii=False)
     body = json.dumps(
@@ -402,8 +388,8 @@ def main() -> int:
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
     articles = collect_diverse_articles()
-    if len(articles) < 5:
-        raise RuntimeError(f"可用白名單來源不足 5 則（目前 {len(articles)} 則），中止更新")
+    if len(articles) < 7:
+        raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(articles)} 則），中止更新")
 
     generated = call_model(articles, today_str)
     stories = generated.get("stories", [])
@@ -495,29 +481,25 @@ def main() -> int:
 
     if len(enriched_stories) < 7:
         raise RuntimeError(f"去重與跨分類篩選後不足 7 則（目前 {len(enriched_stories)} 則）")
-        required_continents = {
-            "Asia",
-            "Europe",
-            "Africa",
-            "North America",
-            "South America",
-            "Oceania",
-        }
-        actual_continents = {
-            str(item.get("continent", "")).strip()
-            for item in enriched_stories
-        }
-        
-if not required_continents.issubset(actual_continents):
-    missing = sorted(required_continents - actual_continents)
-    raise RuntimeError(f"七大洲新聞不完整，缺少：{', '.join(missing)}")
 
-nasa_count = sum(
-    1 for item in enriched_stories
-    if item.get("sourceId") == "nasa"
-)
-if nasa_count > 1:
-    raise RuntimeError("NASA 每版最多只能有一則新聞")
+    required_continents = {
+        "Asia", "Europe", "Africa", "North America",
+        "South America", "Oceania",
+    }
+    actual_continents = {
+        str(item.get("continent", "")).strip()
+        for item in enriched_stories
+    }
+    if not required_continents.issubset(actual_continents):
+        missing = sorted(required_continents - actual_continents)
+        raise RuntimeError(f"七大洲新聞不完整，缺少：{', '.join(missing)}")
+
+    nasa_count = sum(
+        1 for item in enriched_stories
+        if item.get("sourceId") == "nasa"
+    )
+    if nasa_count > 1:
+        raise RuntimeError("NASA 每版最多只能有一則新聞")
 
     news_payload = {
         "editionDate": today_str,
