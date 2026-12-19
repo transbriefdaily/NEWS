@@ -33,14 +33,12 @@ ARCHIVE_JSON_PATH = (
 
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "url": "https://www.nasa.gov/news-release/feed/"},
-    {"id": "noaa", "name": "NOAA", "category": "climate", "region": "US", "url": "https://www.noaa.gov/news-releases/feed"},
-    {"id": "usgs", "name": "USGS", "category": "science", "region": "US", "url": "https://www.usgs.gov/news/rss"},
     {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
-    {"id": "ec_news", "name": "European Commission", "category": "policy", "region": "EU", "url": "https://ec.europa.eu/commission/presscorner/api/files?format=rss"},
-    {"id": "world_bank", "name": "World Bank", "category": "economy", "region": "INTL", "url": "https://search.worldbank.org/api/v2/news?format=rss"},
     {"id": "who_news", "name": "WHO", "category": "health", "region": "INTL", "url": "https://www.who.int/rss-feeds/news-english.xml"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
-    {"id": "dol_news", "name": "U.S. Department of Labor", "category": "labor", "region": "US", "url": "https://www.dol.gov/rss/releases/dol/新闻.xml"},
+    {"id": "bbc_world", "name": "BBC World", "category": "world", "region": "UK", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"id": "bbc_tech", "name": "BBC Technology", "category": "tech", "region": "UK", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
+    {"id": "bbc_business", "name": "BBC Business", "category": "economy", "region": "UK", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
 ]
 
 
