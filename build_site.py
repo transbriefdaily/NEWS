@@ -19,8 +19,16 @@ SCRIPT_PATH = ROOT / "script.txt"
 OUTPUT_PATH = ROOT / "index.html"
 GA_MEASUREMENT_ID = "G-XXXXXXXXXX"
 TAIPEI = ZoneInfo("Asia/Taipei")
-ORDINALS = ("第一則", "第二則", "第三則", "第四則", "第五則")
-TOTAL_PAGES = 7
+ORDINALS = (
+    "第一則",
+    "第二則",
+    "第三則",
+    "第四則",
+    "第五則",
+    "第六則",
+    "第七則",
+)
+TOTAL_PAGES = 9
 SEO_KEYWORDS = "全球新聞,繁體中文新聞,台灣影響,國際新聞摘要,新聞旁白"
 PUBLIC_ORIGIN = "https://transbriefdaily.github.io/NEWS/"
 
