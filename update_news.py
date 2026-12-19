@@ -392,23 +392,33 @@ def main() -> int:
             continue
         used_sources.add(sid)
         used_categories.add(cat)
-        enriched_stories.append(
-            {
-                "sourceIndex": idx,
-                "sourceId": sid,
-                "sourceName": src["sourceName"],
-                "region": src["region"],
-                "category": cat,
-                "url": src["url"],
-                "publishedAt": src["publishedAt"],
-                "title": str(item.get("title") or src["title"]).strip(),
-                "summary": str(item.get("summary") or src["description"]).strip(),
-                "enTitle": str(item.get("enTitle") or src["title"]).strip(),
-                "enSummary": str(item.get("enSummary") or src["description"]).strip(),
-                "zhContent": str(item.get("zhContent") or item.get("summary") or src["description"]).strip(),
-                "enContent": str(item.get("enContent") or item.get("enSummary") or src["description"]).strip(),
-            }
-        )
+        story_id = f"{today_str}-{len(enriched_stories) + 1}"
+     zh_body = str(item.get("zhContent") or item.get("summary") or src["description"]).strip()
+     en_body = str(item.get("enContent") or item.get("enSummary") or src["description"]).strip()
+     enriched_stories.append(
+         {
+             "id": story_id,
+             "sourceIndex": idx,
+             "sourceId": sid,
+             "source": src["sourceName"],
+             "sourceName": src["sourceName"],
+             "region": src["region"],
+             "category": cat,
+             "url": src["url"],
+             "publishedAt": src["publishedAt"],
+             "title": str(item.get("title") or src["title"]).strip(),
+             "summary": str(item.get("summary") or src["description"]).strip(),
+             "enTitle": str(item.get("enTitle") or src["title"]).strip(),
+             "enSummary": str(item.get("enSummary") or src["description"]).strip(),
+             "content": zh_body,
+             "zhContent": zh_body,
+             "enContent": en_body,
+             "editorial": {
+                 "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+                 "license": "open-source-rss",
+             },
+         }
+     )
         if len(enriched_stories) == 5:
             break
 
