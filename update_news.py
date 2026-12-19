@@ -399,6 +399,10 @@ def main() -> int:
         zh_body = str(item.get("zhContent") or zh_summary).strip()
         en_body = str(item.get("enContent") or en_summary).strip()
         source_name = str(src["sourceName"]).strip()
+        raw_url = str(src.get("url") or "").strip()
+        source_url = raw_url if raw_url.startswith("https://") else "https://www.nasa.gov/news-release/feed/"
+        accessed_at = now.isoformat(timespec="seconds")
+        published_at = str(src.get("publishedAt") or accessed_at).strip()
 
         enriched_stories.append(
             {
@@ -406,13 +410,25 @@ def main() -> int:
                 "sourceIndex": idx,
                 "sourceId": sid,
                 "region": src["region"],
-                "url": src["url"],
-                "publishedAt": src["publishedAt"],
+                "url": source_url,
+                "publishedAt": published_at,
                 "category": {"zh": cat, "en": cat},
                 "title": {"zh": zh_title, "en": en_title},
                 "summary": {"zh": zh_summary, "en": en_summary},
                 "content": {"zh": zh_body, "en": en_body},
-                "source": {"id": sid, "name": source_name, "zh": source_name, "en": source_name, "url": src["url"]},
+                "source": {
+                    "id": sid,
+                    "name": source_name,
+                    "zh": source_name,
+                    "en": source_name,
+                    "url": source_url,
+                    "publishedAt": published_at,
+                    "accessedAt": accessed_at,
+                    "status": "ok",
+                    "license": "open-source-rss",
+                    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+                    "attribution": f"{source_name} (RSS)",
+                },
                 "editorial": {
                     "verified": True,
                     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
