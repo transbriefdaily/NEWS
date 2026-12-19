@@ -49,6 +49,12 @@ def is_https_url(value: object, allowed_hosts: set[str] | None = None) -> bool:
     return any(hostname == host or hostname.endswith("." + host) for host in allowed_hosts)
 
 
+
+def has_forbidden_script(value: object) -> bool:
+    if not isinstance(value, str):
+        return False
+    return bool(re.search(r"[\u0400-\u04ff\u0590-\u05ff\u0600-\u06ff]", value))
+
 def parse_iso(value: object, field: str, errors: list[str]) -> bool:
     if not isinstance(value, str) or not value.strip():
         errors.append(f"{field} 必須是非空 ISO 8601 時間")
@@ -135,6 +141,8 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
             for language in ("zh", "en"):
                 if not is_non_empty_string(value.get(language)):
                     errors.append(f"{prefix}.{object_name}.{language} 必須是非空字串")
+                if language == "zh" and has_forbidden_script(value.get(language)):
+                    errors.append(f"{prefix}.{object_name}.zh 含有非中文異常字元")
 
         source = item["source"]
         if not isinstance(source, dict):

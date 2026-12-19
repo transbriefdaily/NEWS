@@ -136,7 +136,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}</nav><div class="edition"><b>DAILY EDITION</b><span>每日更新三次 · 台灣時間 07:00、12:00、18:00</span></div></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" srcset="assets/images/transbrief-watermark-180.png 180w" sizes="(max-width: 520px) 58px, 78px" width="180" height="176" loading="lazy" decoding="async" alt="TransBrief 譯界簡報 Logo 浮水印"></picture></div>
 <main id="main" class="wrap">{body}{support_strip}</main>
-<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容以繁體中文整理開放授權資料，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p><p class="footer-meta">資料版次：{esc(edition_date)} · 本頁為預覽版本</p></div></footer><script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p><p class="footer-meta">資料版次：{esc(edition_date)} · 本頁為預覽版本</p></div></footer><script src="app.min.js" defer></script></body></html>'''
 
 
 def story_scripts(item: dict, idx: int) -> tuple[str, str]:
@@ -180,24 +180,21 @@ def render_story(data: dict, idx: int, item: dict) -> str:
 
 def render_impact(data: dict) -> str:
     impact = data["taiwanImpact"]
-    english = {
-    "security": "The U.S. State Department statement concerns immigration, diplomatic and national-security measures involving certain Somali nationals. For Taiwan, it is useful as a reference for how the United States applies immigration and national-security authorities to cross-border issues, but there is no evidence that it directly changes Taiwan's immigration or security policy.",
-    "energy": "Today's five stories do not directly report changes in energy prices, electricity supply or Taiwan's energy policy. NASA's deep-space propulsion and cryogenic-fluid research may have long-term technical value, but it does not support an immediate conclusion about Taiwan's electricity prices or energy supply.",
-    "finance": "NASA's SmallSat technology partnership shows how public research institutions continue to support aerospace development through collaboration. Taiwan's space-component suppliers and research institutions may use it to monitor international partnership opportunities, but there is no evidence that Taiwanese companies have already received orders or investment from this program.",
-    "tech": "NASA's tilt-wing test data and single-photon quantum-communications experiment involve advanced air mobility and secure communications. Taiwan can monitor related testing standards, supply-chain needs and research opportunities, but these developments are technology trends rather than confirmed short-term business opportunities.",
-    "conclusion": "Today's stories cover U.S. immigration and national-security policy, advanced aviation, SmallSat technology, deep-space propulsion and quantum communications. For Taiwan, the clearest areas to monitor are international technology cooperation and security-policy trends. Further policy, funding and market data are needed before drawing stronger conclusions about energy, finance or industry.",
-}
+    english = data.get("taiwanImpactEn") or {
+        key: "This English analysis is generated from today's verified edition. Please consult the original sources for later updates."
+        for key in ("security", "energy", "finance", "tech", "conclusion")
+    }
     cards = "".join(f'<article class="impact-card"><span>{label}</span><h3 id="impact-{key}-zh">{speech_inline(impact[key])}</h3>{inline_speech_button(f"impact-{key}-zh", "zh-TW")}<div class="impact-english" lang="en"><span>English</span><p id="impact-{key}-en">{speech_inline(english[key])}</p>{inline_speech_button(f"impact-{key}-en", "en-US")}</div></article>' for key, label in (("security", "安全與外交"), ("energy", "能源與物價"), ("finance", "金融市場"), ("tech", "科技與供應鏈")))
     zh = "台灣視角：" + "；".join(impact[key] for key in ("security", "energy", "finance", "tech")) + "。結語：" + impact["conclusion"]
     en = "Taiwan lens: Global conflicts, disasters and supply-chain risks continue to shape Taiwan's security, energy, markets and technology outlook. Conclusion: When an event is still developing, please refer to the original source for later updates."
-    body = f'''<section class="page-kicker"><a href="news-5.html">第五則</a><span>／</span><span>第 {TOTAL_PAGES}／{TOTAL_PAGES} 頁</span><span>· 台灣影響</span></section><section class="story-page-head"><p class="eyebrow">TAIWAN LENS · 在地影響</p><h1>今天的國際變化，<em>如何影響台灣？</em></h1><p class="story-lead">這一頁將原始新聞與編輯判讀分開，整理安全、能源、金融與科技供應鏈四個觀察角度。</p></section>
-<section class="impact impact-page"><div class="impact-grid">{cards}</div><article class="conclusion"><span>編輯室結語</span><h3 id="impact-conclusion-zh">{speech_inline(impact["conclusion"])}</h3>{inline_speech_button("impact-conclusion-zh", "zh-TW")}<div class="impact-english" lang="en"><span>English conclusion</span><p id="impact-conclusion-en">{speech_inline(english["conclusion"])}</p>{inline_speech_button("impact-conclusion-en", "en-US")}</div></article></section><nav class="page-pagination" aria-label="最後一頁導覽"><a href="news-5.html">← 第五則</a><span>第 {TOTAL_PAGES}／{TOTAL_PAGES} 頁</span><a href="index.html">回到首頁 ↗</a></nav>'''
+    body = f'''<section class="page-kicker"><a href="news-7.html">第七則</a><span>／</span><span>第 {TOTAL_PAGES}／{TOTAL_PAGES} 頁</span><span>· 台灣影響</span></section><section class="story-page-head"><p class="eyebrow">TAIWAN LENS · 在地影響</p><h1>今天的國際變化，<em>如何影響台灣？</em></h1><p class="story-lead">這一頁將原始新聞與編輯判讀分開，整理安全、能源、金融與科技供應鏈四個觀察角度。</p></section>
+<section class="impact impact-page"><div class="impact-grid">{cards}</div><article class="conclusion"><span>編輯室結語</span><h3 id="impact-conclusion-zh">{speech_inline(impact["conclusion"])}</h3>{inline_speech_button("impact-conclusion-zh", "zh-TW")}<div class="impact-english" lang="en"><span>English conclusion</span><p id="impact-conclusion-en">{speech_inline(english["conclusion"])}</p>{inline_speech_button("impact-conclusion-en", "en-US")}</div></article></section><nav class="page-pagination" aria-label="最後一頁導覽"><a href="news-7.html">← 第七則</a><span>第 {TOTAL_PAGES}／{TOTAL_PAGES} 頁</span><a href="index.html">回到首頁 ↗</a></nav>'''
     return page_shell("譯界簡報｜台灣視角與在地影響", "整理今日國際新聞對台灣安全、能源、金融與科技供應鏈的觀察。", body, "impact", "/impact.html", data["editionDate"])
 
 
 def render_support(data: dict) -> str:
-    body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報</span></section><section class="story-page-head support-head"><p class="eyebrow">SUPPORT TRANSBRIEF · 支持譯界簡報</p><h1>讓開放授權的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>開放授權來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">A SMALL WAY TO HELP · 一點支持</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 ↗</a></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
-    return page_shell("支持譯界簡報｜TransBrief", "支持譯界簡報持續整理開放授權的全球新聞，提供繁體中文、英文對照與台灣影響分析。", body, "support", "/support.html", data["editionDate"])
+    body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報</span></section><section class="story-page-head support-head"><p class="eyebrow">SUPPORT TRANSBRIEF · 支持譯界簡報</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">A SMALL WAY TO HELP · 一點支持</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 ↗</a></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
+    return page_shell("支持譯界簡報｜TransBrief", "支持譯界簡報持續整理有來源依據的全球新聞，提供繁體中文、英文對照與台灣影響分析。", body, "support", "/support.html", data["editionDate"])
 
 
 def write_atomically(path: Path, content: str) -> None:
@@ -222,6 +219,17 @@ def load_data() -> dict:
         raise RuntimeError(f"news.json 格式錯誤：第 {exc.lineno} 行，第 {exc.colno} 欄：{exc.msg}") from exc
 
 
+def render_sitemap(data: dict) -> str:
+    updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
+    paths = ["index.html"] + [f"news-{idx}.html" for idx in range(1, 8)] + ["impact.html", "support.html"]
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path in paths:
+        loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
+        lines.append(f"  <url><loc>{esc(loc)}</loc><lastmod>{esc(updated)}</lastmod></url>")
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
 def main() -> int:
     try:
         data = load_data()
@@ -233,6 +241,7 @@ def main() -> int:
             write_atomically(ROOT / f"news-{idx}.html", render_story(data, idx, item))
         write_atomically(ROOT / "impact.html", render_impact(data))
         write_atomically(ROOT / "support.html", render_support(data))
+        write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         routes = {"routes": [{"path": "/", "title": "譯界簡報首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")

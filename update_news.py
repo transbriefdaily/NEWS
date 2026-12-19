@@ -244,6 +244,28 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(collected)} 則），中止更新")
 
 
+
+def clean_zh_text(value: object) -> str:
+    text = str(value or "").strip()
+    for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
+        text = text.replace(source, target)
+    return text
+
+
+def source_license(source: dict[str, str]) -> tuple[str, str]:
+    host = (urllib.parse.urlparse(source.get("url", "")).hostname or "").lower()
+    if host.endswith("wikinews.org"):
+        return "Wikinews 授權條款，請以來源頁為準", source["url"]
+    if host.endswith("nasa.gov"):
+        return "NASA 公開資料條款，請以來源頁為準", source["url"]
+    if host.endswith(".gov.tw"):
+        return "臺灣政府網站資料使用條款，請以來源頁為準", source["url"]
+    if host.endswith("state.gov"):
+        return "U.S. Department of State source terms，請以來源頁為準", source["url"]
+    if host.endswith("un.org"):
+        return "UN News source terms，請以來源頁為準", source["url"]
+    return "來源網站條款，請以原始來源頁為準", source["url"]
+
 def discover_model_v1beta(api_key: str) -> str:
     """Query v1beta models list and pick a supported generateContent model."""
     api_version = "v1beta"
@@ -336,7 +358,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。"
             "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析。"
             "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
-            "taiwanImpact{security,energy,finance,tech,conclusion}。"
+            "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
         )
     }
@@ -407,6 +429,50 @@ def atomic_write_json(path: Path, data: Any) -> None:
         raise
 
 
+
+def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
+    """Reject AI labels that conflict with explicit country/source evidence."""
+    required = {"Asia", "Europe", "Africa", "North America", "South America", "Oceania"}
+    actual = {str(item.get("continent", "")).strip() for item in stories}
+    if not required.issubset(actual):
+        raise RuntimeError(f"七大洲新聞不完整，缺少：{', '.join(sorted(required - actual))}")
+
+    source_counts: dict[str, int] = {}
+    category_counts: dict[str, int] = {}
+    for item in stories:
+        sid = str(item.get("sourceId", "")).strip()
+        cat = str(item.get("category", {}).get("zh", item.get("category", ""))).strip()
+        source_counts[sid] = source_counts.get(sid, 0) + 1
+        category_counts[cat] = category_counts.get(cat, 0) + 1
+        text = " ".join([
+            str(item.get("country", "")),
+            str(item.get("title", {}).get("zh", "")),
+            str(item.get("title", {}).get("en", "")),
+            str(item.get("summary", {}).get("zh", "")),
+            str(item.get("content", {}).get("zh", "")),
+        ]).lower()
+        continent = str(item.get("continent", "")).strip()
+        if re.search(r"伊朗|iran", text) and continent != "Asia":
+            raise RuntimeError("地理驗證失敗：伊朗新聞必須歸入 Asia，不可標成 Europe")
+        if re.search(r"古巴|cuba", text) and continent != "North America":
+            raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
+        if continent == "Oceania" and not re.search(r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|澳大利亞|australia|new zealand|pacific|fiji|samoa|tonga|papua", text):
+            raise RuntimeError("地理驗證失敗：Oceania 必須有澳洲、紐西蘭或太平洋島國的明確證據")
+    if any(count > 2 for count in source_counts.values()):
+        raise RuntimeError(f"來源集中度過高：單一來源最多 2 則（{source_counts}）")
+    if any(count > 2 for count in category_counts.values()):
+        raise RuntimeError(f"類別集中度過高：單一類別最多 2 則（{category_counts}）")
+
+    taiwan = [item for item in stories if str(item.get("sourceId")) in {"tw_ey", "moea", "nstc"} or re.search(r"台灣|臺灣|taiwan", json.dumps(item, ensure_ascii=False), re.I)]
+    if not taiwan:
+        raise RuntimeError("本版缺少有明確證據的台灣新聞")
+    china = [item for item in stories if str(item.get("sourceId")) == "wikinews_zh" and re.search(r"中國|china|香港|hong kong|澳門|macau", json.dumps(item, ensure_ascii=False), re.I)]
+    if not china:
+        raise RuntimeError("本版缺少真正中國相關新聞；必須優先使用中文維基新聞並有中國相關證據")
+    oceania = [item for item in stories if str(item.get("continent")) == "Oceania"]
+    if not oceania:
+        raise RuntimeError("本版缺少真正大洋洲新聞")
+
 def main() -> int:
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
@@ -442,16 +508,16 @@ def main() -> int:
                 continue
 
             story_id = f"{today_str}-{len(enriched_stories) + 1}"
-            zh_title = str(item.get("title") or src["title"]).strip()
+            zh_title = clean_zh_text(item.get("title") or src["title"])
             en_title = str(item.get("enTitle") or src["title"]).strip()
             dedupe_key = f"{sid}:{zh_title}"
             if dedupe_key in used_titles:
                 continue
             used_titles.add(dedupe_key)
 
-            zh_summary = str(item.get("summary") or src["description"]).strip()
+            zh_summary = clean_zh_text(item.get("summary") or src["description"])
             en_summary = str(item.get("enSummary") or src["description"]).strip()
-            zh_body = str(item.get("zhContent") or zh_summary).strip()
+            zh_body = clean_zh_text(item.get("zhContent") or zh_summary)
             en_body = str(item.get("enContent") or en_summary).strip()
             source_name = str(src["sourceName"]).strip()
             raw_url = str(src.get("url") or "").strip()
@@ -463,6 +529,7 @@ def main() -> int:
             used_sources.add(sid)
             used_categories.add(cat)
 
+            license_text, license_url = source_license(src)
             enriched_stories.append(
                 {
                     "id": story_id,
@@ -486,14 +553,14 @@ def main() -> int:
                         "publishedAt": published_at,
                         "accessedAt": accessed_at,
                         "status": "verified",
-                        "license": "open-source-rss",
-                        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-                        "attribution": f"{source_name} (RSS)",
+                        "license": license_text,
+                        "licenseUrl": license_url,
+                        "attribution": f"{source_name}；本頁為自行整理摘要與分析",
                     },
                     "editorial": {
                         "verified": True,
                         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-                        "license": "open-source-rss",
+                        "license": license_text,
                     },
                 }
             )
@@ -505,17 +572,7 @@ def main() -> int:
     if len(enriched_stories) < 7:
         raise RuntimeError(f"去重與跨分類篩選後不足 7 則（目前 {len(enriched_stories)} 則）")
 
-    required_continents = {
-        "Asia", "Europe", "Africa", "North America",
-        "South America", "Oceania",
-    }
-    actual_continents = {
-        str(item.get("continent", "")).strip()
-        for item in enriched_stories
-    }
-    if not required_continents.issubset(actual_continents):
-        missing = sorted(required_continents - actual_continents)
-        raise RuntimeError(f"七大洲新聞不完整，缺少：{', '.join(missing)}")
+    validate_editorial_set(enriched_stories)
 
     nasa_count = sum(
         1 for item in enriched_stories
@@ -534,6 +591,7 @@ def main() -> int:
         "newsList": enriched_stories,
         "stories": enriched_stories,
         "taiwanImpact": generated.get("taiwanImpact") or {},
+        "taiwanImpactEn": generated.get("taiwanImpactEn") or {},
     }
     atomic_write_json(NEWS_JSON_PATH, news_payload)
 
