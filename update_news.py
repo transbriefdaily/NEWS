@@ -31,15 +31,28 @@ ARCHIVE_JSON_PATH = (
     (PUBLIC_DIR / "news_archive.json") if (PUBLIC_DIR / "news_archive.json").exists() else (ROOT_DIR / "news_archive.json")
 )
 
+OPEN_LICENSE_HOSTS: set[str] = {
+    "www.nasa.gov",
+    "nasa.gov",
+    "news.un.org",
+    "www.state.gov",
+    "state.gov",
+}
+
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "url": "https://www.nasa.gov/news-release/feed/"},
     {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
-    {"id": "who_news", "name": "WHO", "category": "health", "region": "INTL", "url": "https://www.who.int/rss-feeds/news-english.xml"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
-    {"id": "bbc_world", "name": "BBC World", "category": "world", "region": "UK", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"id": "bbc_tech", "name": "BBC Technology", "category": "tech", "region": "UK", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
-    {"id": "bbc_business", "name": "BBC Business", "category": "economy", "region": "UK", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
 ]
+
+
+def _is_allowed_https_url(url: str) -> bool:
+    raw = (url or "").strip()
+    if not raw.startswith("https://"):
+        return False
+    parsed = urllib.parse.urlparse(raw)
+    host = (parsed.hostname or "").lower()
+    return host in OPEN_LICENSE_HOSTS
 
 
 def _strip_html(raw: str) -> str:
@@ -141,6 +154,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
             or (entry.find("{http://www.w3.org/2005/Atom}link").attrib.get("href") if entry.find("{http://www.w3.org/2005/Atom}link") is not None else "")
             or ""
         ).strip()
+        safe_url = link if _is_allowed_https_url(link) else source["url"]
         desc = _strip_html(
             entry.findtext("description")
             or entry.findtext("summary")
@@ -162,7 +176,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
                 "category": source["category"],
                 "region": source["region"],
                 "title": title,
-                "url": link,
+                "url": safe_url,
                 "description": desc[:600],
                 "publishedAt": _parse_date(pub).isoformat(),
             }
@@ -413,7 +427,7 @@ def main() -> int:
         en_body = str(item.get("enContent") or en_summary).strip()
         source_name = str(src["sourceName"]).strip()
         raw_url = str(src.get("url") or "").strip()
-        source_url = raw_url if raw_url.startswith("https://") else "https://www.nasa.gov/news-release/feed/"
+        source_url = raw_url if _is_allowed_https_url(raw_url) else "https://www.nasa.gov/news-release/feed/"
         accessed_at = now.isoformat(timespec="seconds")
         published_at = str(src.get("publishedAt") or accessed_at).strip()
 
