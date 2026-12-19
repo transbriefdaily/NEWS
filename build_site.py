@@ -233,7 +233,7 @@ def main() -> int:
             write_atomically(ROOT / f"news-{idx}.html", render_story(data, idx, item))
         write_atomically(ROOT / "impact.html", render_impact(data))
         write_atomically(ROOT / "support.html", render_support(data))
-        routes = {"routes": [{"path": "/", "title": "譯界簡報首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 6)] + [{"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報"}]}
+        routes = {"routes": [{"path": "/", "title": "譯界簡報首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")
         write_atomically(ROOT / "public" / "manus-routes.json", route_json + "\n")
