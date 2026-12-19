@@ -1,10 +1,10 @@
-# TransBrief 最終更新包（2026-12-19）
+# TransBrief 最終更新包（2026-12-19 部分新聞累積版）
 
-這一版修正了兩個 GitHub Actions 問題：第一，不再呼叫 API 清單不存在的 Gemini 模型；第二，Gemini 若只回傳 5 或 6 則新聞，程式不會直接中止，而是判定回應不合格並自動換下一個有效模型。
+這一版已按照實際需求修正：Gemini 每次不必一次回傳完整 7 則。只要本次回傳的新聞有有效 `sourceIndex`、來源存在、沒有重複，且來源／類別上限允許，就會先保留；下一次再繼續抓缺少的新聞。程式會持續累積，直到滿 7 則，再進行七大洲、來源集中度、類別集中度與 NASA 上限的最終驗證。整個 Gemini 累積迴圈最多 10 次。
 
-程式每次先讀取 Google v1beta 實際模型清單，只使用支援 `generateContent` 的文字模型，並排除 2.5 舊模型、圖片、嵌入、影片、TTS 與音訊模型。優先順序是 `gemini-flash-lite-latest`、`gemini-flash-latest`、`gemini-3-flash-preview`、`gemini-3.1-flash-lite-preview`、`gemini-3.1-pro-preview`。如果模型回應不足 7 則、JSON 不完整或 `sourceIndex` 重複，就會換下一個模型；至少輪替 12 次。JSON 輸出上限已提高到 8192 tokens。
+例如第一輪取得 4 則、第二輪取得 4 則，其中 1 則重複，程式會保留第一輪 4 則與第二輪新增的 3 則，合併成 7 則，不會把前面成功的新聞全部丟掉。
 
-來源入口最多重試 6 次；中文 Wikinews 使用已實測可讀取的 API Atom 入口；澳洲／紐西蘭專用來源會作為有效的大洋洲證據；GitHub Actions timeout 為 30 分鐘。每日產生 7 則雙語新聞，涵蓋台灣、中國相關、歐洲、非洲、北美、南美與大洋洲；NASA 每版最多 1 則。
+模型每次先讀取 Google v1beta 實際清單，只使用支援 `generateContent` 的文字模型，排除圖片、嵌入、影片、TTS、音訊與 Gemini 2.5 舊模型。優先使用 `gemini-flash-lite-latest`、`gemini-flash-latest`、`gemini-3-flash-preview`、`gemini-3.1-flash-lite-preview`、`gemini-3.1-pro-preview`。輸出上限為 8192 tokens。來源入口最多重試 6 次；GitHub Actions timeout 為 30 分鐘。
 
 ## 你只要做三件事
 

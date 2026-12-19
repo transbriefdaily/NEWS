@@ -422,7 +422,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "不要把沒有明確地理關聯的新聞硬標成某一洲。優先遵循每篇文章提供的 continentHint；本版必須至少有一篇 continent=Oceania，且必須是真正與澳洲、紐西蘭或太平洋島國相關的文章。"
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。"
             "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析。"
-            "回傳純JSON（不要加說明文字），必須有完整 7 個 stories，不能只回傳 5 或 6 個，也不能重複 sourceIndex：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
+            "回傳純JSON（不要加說明文字）：盡量回傳 7 個 stories；如果本次只能找到部分合格新聞，也要先回傳目前找到的 1 到 7 則，不要捏造資料。不可重複 sourceIndex：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
         )
@@ -455,8 +455,14 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         raise RuntimeError("沒有可供 generateContent 使用的已驗證模型")
 
     last_detail = ""
+    source_map_for_model = {int(a["sourceIndex"]): a for a in articles if "sourceIndex" in a}
+    collected_stories: list[dict[str, Any]] = []
+    collected_indices: set[int] = set()
+    collected_sources: dict[str, int] = {}
+    collected_categories: dict[str, int] = {}
     payload: dict[str, Any] = {}
-    max_attempts = max(12, len(candidates))
+    # 使用者要求最多 10 次；每次的有效部分都保留，直到累積滿 7 則。
+    max_attempts = 10
     for attempt in range(max_attempts):
         current_model = candidates[attempt % len(candidates)]
         current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
@@ -476,15 +482,41 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = extract_json_object(response_text)
                 returned_stories = parsed.get("stories")
-                if not isinstance(returned_stories, list) or len(returned_stories) < 7:
-                    raise ValueError(f"stories 不足 7 則（目前 {len(returned_stories) if isinstance(returned_stories, list) else 0} 則）")
-                returned_indices = [item.get("sourceIndex") for item in returned_stories if isinstance(item, dict)]
-                if len(returned_indices) < 7 or len(set(returned_indices)) != len(returned_indices):
-                    raise ValueError("stories 的 sourceIndex 不足 7 個或有重複")
-                return parsed
+                if not isinstance(returned_stories, list):
+                    raise ValueError("stories 不是清單")
+                added_this_round = 0
+                for item in returned_stories:
+                    if not isinstance(item, dict):
+                        continue
+                    try:
+                        source_index = int(item.get("sourceIndex"))
+                    except (TypeError, ValueError):
+                        continue
+                    src = source_map_for_model.get(source_index)
+                    if not src or source_index in collected_indices:
+                        continue
+                    sid = str(item.get("sourceId") or src.get("sourceId") or "").strip()
+                    cat = str(item.get("category") or src.get("category") or "").strip().lower()
+                    if not sid or collected_sources.get(sid, 0) >= 2 or collected_categories.get(cat, 0) >= 2:
+                        continue
+                    collected_stories.append(item)
+                    collected_indices.add(source_index)
+                    collected_sources[sid] = collected_sources.get(sid, 0) + 1
+                    collected_categories[cat] = collected_categories.get(cat, 0) + 1
+                    added_this_round += 1
+                    if len(collected_stories) >= 7:
+                        parsed["stories"] = collected_stories[:7]
+                        return parsed
+                if added_this_round:
+                    last_detail = f"本次新增 {added_this_round} 則，累積 {len(collected_stories)}/7"
+                    print(f"INFO: 模型 {current_model} 有效新聞累積 {len(collected_stories)}/7，繼續補抓")
+                else:
+                    last_detail = f"本次沒有新增有效新聞，累積 {len(collected_stories)}/7"
+                    print(f"WARN: 模型 {current_model} 本次沒有新增有效新聞，繼續下一次")
+                continue
             except Exception as exc:
                 last_detail = repr(exc)
-                print(f"WARN: 模型 {current_model} 回應不合格（第 {attempt + 1}/{max_attempts} 次）：{exc}，換下一個模型")
+                print(f"WARN: 模型 {current_model} 回應無法使用（第 {attempt + 1}/{max_attempts} 次）：{exc}，保留其他有效結果並換下一個模型")
                 continue
         except urllib.error.HTTPError as exc:
             try:
@@ -516,7 +548,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 pass
             continue
     else:
-        raise RuntimeError(f"Gemini 已輪替嘗試 {max_attempts} 次仍失敗：{last_detail}")
+        raise RuntimeError(f"Gemini 已嘗試 {max_attempts} 次，仍只累積 {len(collected_stories)}/7 則有效新聞：{last_detail}")
 
     try:
         text = payload["candidates"][0]["content"]["parts"][0]["text"]
