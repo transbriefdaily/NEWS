@@ -352,14 +352,14 @@ def discover_model_v1beta(api_key: str) -> str:
     if preferred and preferred in supported:
         return preferred
 
-    # gemini-2.5-flash-lite 已被 Google 回覆為不再提供給新使用者，不能再選。
+    # Google 已回覆 Gemini 2.5 系列不再提供給新使用者；改用目前指定的 3.5 Flash Lite。
     preferred_order = (
-        "gemini-2.5-flash",
         "gemini-3.5-flash-lite",
         "gemini-flash-lite-latest",
         "gemini-3.1-flash-lite-preview",
         "gemini-flash-latest",
         "gemini-3-flash-preview",
+        "gemini-3.1-pro-preview",
     )
     for candidate in preferred_order:
         if candidate in supported:
@@ -368,6 +368,7 @@ def discover_model_v1beta(api_key: str) -> str:
     stable_candidates = [
         m
         for m in supported
+        if not m.startswith("gemini-2.5-")
         and not any(
             tag in m.lower()
             for tag in ("preview", "experimental", "latest", "embedding", "imagen", "veo")
