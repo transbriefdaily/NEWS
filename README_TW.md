@@ -1,10 +1,8 @@
-# TransBrief 最終更新包（2026-12-19 部分新聞累積版）
+# TransBrief 最終網站優化更新包（2026-12-19）
 
-這一版已按照實際需求修正：Gemini 每次不必一次回傳完整 7 則。只要本次回傳的新聞有有效 `sourceIndex`、來源存在、沒有重複，且來源／類別上限允許，就會先保留；下一次再繼續抓缺少的新聞。程式會持續累積，直到滿 7 則，再進行七大洲、來源集中度、類別集中度與 NASA 上限的最終驗證。整個 Gemini 累積迴圈最多 10 次。
+本版在既有新聞抓取、模型輪替、部分新聞累積、歷史補位與逐則最多補位一次規則上，新增網站層優化：每則新聞頁加入 Schema.org `NewsArticle` 結構化資料，包含標題、摘要、發布時間、更新時間與主要頁面網址；首頁與新聞頁支援清楚顯示歷史補位新聞；正常新聞版不會顯示假的補位標籤；補位新聞會標示「最近成功版本補位，並非本時段新抓取內容」。
 
-例如第一輪取得 4 則、第二輪取得 4 則，其中 1 則重複，程式會保留第一輪 4 則與第二輪新增的 3 則，合併成 7 則，不會把前面成功的新聞全部丟掉。
-
-模型每次先讀取 Google v1beta 實際清單，只使用支援 `generateContent` 的文字模型，排除圖片、嵌入、影片、TTS、音訊與 Gemini 2.5 舊模型。優先使用 `gemini-flash-lite-latest`、`gemini-flash-latest`、`gemini-3-flash-preview`、`gemini-3.1-flash-lite-preview`、`gemini-3.1-pro-preview`。輸出上限為 8192 tokens。來源入口最多重試 6 次；GitHub Actions timeout 為 30 分鐘。
+同時保留語意 HTML、canonical、Open Graph、Twitter metadata、響應式手機版、鍵盤 focus、跳至主要內容、延遲 JavaScript、WebP 浮水印與旁白降級。Gemini 最多嘗試 10 次並累積有效部分新聞；每一則歷史新聞最多只能被拿來補位一次；來源入口最多重試 6 次；GitHub Actions timeout 為 30 分鐘。
 
 ## 你只要做三件事
 

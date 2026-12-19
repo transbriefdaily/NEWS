@@ -117,7 +117,7 @@ def narration_panel(zh: str, en: str, prefix: str, include_raw: bool = False, sh
 </section>'''
 
 
-def page_shell(title: str, description: str, body: str, active: str, path: str, edition_date: str) -> str:
+def page_shell(title: str, description: str, body: str, active: str, path: str, edition_date: str, extra_structured_data: str = "") -> str:
     public_url = PUBLIC_ORIGIN if path == "/" else f"{PUBLIC_ORIGIN}{path.lstrip('/')}"
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/icon-256.webp"
     og_type = "website" if active in {"home", "support"} else "article"
@@ -132,7 +132,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="keywords" content="{SEO_KEYWORDS}"><link rel="canonical" href="{public_url}">
 <link rel="icon" href="assets/images/icon-128.webp" type="image/webp"><meta property="og:type" content="{og_type}"><meta property="og:url" content="{public_url}"><meta property="og:site_name" content="譯界簡報 TransBrief"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{public_image_url}"><meta property="og:image:alt" content="譯界簡報 TransBrief 標誌">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{public_image_url}">
-<link rel="stylesheet" href="styles.min.css"><script type="application/ld+json">{organization_json}</script>{analytics_tag()}
+<link rel="stylesheet" href="styles.min.css"><script type="application/ld+json">{organization_json}</script>{extra_structured_data}{analytics_tag()}
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}</nav><div class="edition"><b>DAILY EDITION</b><span>每日更新三次 · 台灣時間 07:00、12:00、18:00</span></div></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" srcset="assets/images/transbrief-watermark-180.png 180w" sizes="(max-width: 520px) 58px, 78px" width="180" height="176" loading="lazy" decoding="async" alt="TransBrief 譯界簡報 Logo 浮水印"></picture></div>
 <main id="main" class="wrap">{body}{support_strip}</main>
@@ -159,8 +159,9 @@ def render_home(data: dict) -> str:
     quick_cards = []
     for idx, item in enumerate(data["newsList"], 1):
         quick_cards.append(f'''<article class="quick-story"><div class="quick-story-number">{ORDINALS[idx - 1]}</div><div><p class="story-kicker">{esc(item["category"]["zh"])}</p><h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>{summary_panel(item, f"home-{idx}", idx)}<a class="read-more" href="news-{idx}.html">閱讀{ORDINALS[idx - 1]}新聞 ↗</a></div></article>''')
-    body = f'''<section class="page-kicker home-page-kicker"><span>第 1／{TOTAL_PAGES} 頁</span><span>首頁</span></section><section class="hero"><p class="eyebrow">TRANSBRIEF · 雙語摘要導讀</p><h1>{esc(data["hook"])}</h1><div class="meta"><span>最後更新：{esc(data["updatedAt"])}</span></div></section>
-<section class="home-brief-note"><span>首頁導讀</span><p>首頁只保留摘要與入口，完整旁白放在各則新聞頁，最後一頁整理台灣視角與在地影響。</p></section><section class="section-head home-section-head"><p class="eyebrow">QUICK BRIEF · 首頁速覽</p><h2 id="stories-title">先看摘要，<em>再逐頁深入。</em></h2></section><section class="quick-stories" aria-labelledby="stories-title">{"".join(quick_cards)}</section>
+    fallback_note = "" if not data.get("fallbackUsed") else f'<span class="fallback-badge">本版有 {int(data.get("fallbackCount") or 0)} 則為最近成功版本補位</span>'
+    body = f'''<section class="page-kicker home-page-kicker"><span>第 1／{TOTAL_PAGES} 頁</span><span>首頁</span></section><section class="hero"><p class="eyebrow">TRANSBRIEF · 雙語摘要導讀</p><h1>{esc(data["hook"])}</h1><div class="meta"><span>最後更新：{esc(data["updatedAt"])}</span>{fallback_note}</div></section>
+<section class="home-brief-note"><span>首頁導讀</span><p>首頁只保留摘要與入口，完整旁白放在各則新聞頁，最後一頁整理台灣視角與在地影響。{esc(data.get("fallbackNote", ""))}</p></section><section class="section-head home-section-head"><p class="eyebrow">QUICK BRIEF · 首頁速覽</p><h2 id="stories-title">先看摘要，<em>再逐頁深入。</em></h2></section><section class="quick-stories" aria-labelledby="stories-title">{"".join(quick_cards)}</section>
 <nav class="page-pagination home-pagination" aria-label="首頁分頁導覽"><span>第 1／{TOTAL_PAGES} 頁</span><a href="news-1.html">下一頁 →</a></nav>'''
     return page_shell("TransBrief 譯界簡報｜全球新聞與台灣影響速覽｜每日更新", "TransBrief 譯界簡報以繁體中文整理全球焦點新聞，提供中英文摘要、完整新聞內容、瀏覽器語音朗讀與台灣安全、能源、金融及科技供應鏈影響分析。", body, "home", "/", data["editionDate"])
 
@@ -172,10 +173,12 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     story_narration = ""
     zh_speech = inline_speech_button(f"story-{idx}-zh", "zh-TW")
     en_speech = inline_speech_button(f"story-{idx}-en", "en-US")
-    body = f'''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>第 {page_no}／{TOTAL_PAGES} 頁</span><span>· {ORDINALS[idx - 1]}</span></section><section class="story-page-head"><p class="eyebrow">GLOBAL STORY {idx:02d} · {esc(item["category"]["zh"])}</p><h1>{esc(item["title"]["zh"])}</h1>{summary_panel(item, f"story-{idx}", idx)}<div class="meta"><span>來源：{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></div></section>
+    fallback_note = '<p class="fallback-notice" role="status">本則為最近成功版本補位新聞，並非本時段新抓取內容。</p>' if item.get("isFallback") else ""
+    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": item["summary"]["zh"], "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
+    body = f'''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>第 {page_no}／{TOTAL_PAGES} 頁</span><span>· {ORDINALS[idx - 1]}</span></section><section class="story-page-head"><p class="eyebrow">GLOBAL STORY {idx:02d} · {esc(item["category"]["zh"])}</p><h1>{esc(item["title"]["zh"])}</h1>{fallback_note}{summary_panel(item, f"story-{idx}", idx)}<div class="meta"><span>來源：{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></div></section>
 {story_narration}<article class="story-content"><section class="language-section"><p class="eyebrow">CHINESE EDITION · 中文編譯</p><h2>{esc(item["title"]["zh"])}</h2><div class="article-block" id="story-{idx}-zh">{speech_paragraphs(item["content"]["zh"])}</div>{zh_speech}</section><section class="language-section english-section" lang="en"><p class="eyebrow">ENGLISH EDITION · 英文對照</p><h2>{esc(item["title"]["en"])}</h2><div class="article-block" id="story-{idx}-en">{speech_paragraphs(item["content"]["en"])}</div>{en_speech}</section><footer class="story-source"><span>編譯更新：{esc(format_taipei_time(source["accessedAt"]))}</span><a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank">{esc(source["name"])} · 閱讀原文 ↗</a>{f'<small>授權：<a href="{esc(source["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(source["license"])}</a> · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}</footer></article>
 <nav class="page-pagination" aria-label="新聞分頁導覽"><a href="{'index.html' if idx == 1 else f'news-{idx - 1}.html'}">← {'首頁' if idx == 1 else ORDINALS[idx - 2]}</a><span>第 {page_no}／{TOTAL_PAGES} 頁</span><a href="{'news-2.html' if idx == 1 else ('impact.html' if idx == 7 else f'news-{idx + 1}.html')}">{'下一則 →' if idx < 7 else '前往最後一頁 →' if idx == 5 else '下一頁 →'}</a></nav>'''
-    return page_shell(f"譯界簡報｜{ORDINALS[idx - 1]} {item['title']['zh']}", item["summary"]["zh"], body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"])
+    return page_shell(f"譯界簡報｜{ORDINALS[idx - 1]} {item['title']['zh']}", item["summary"]["zh"], body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
 
 
 def render_impact(data: dict) -> str:

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import copy
 import email.utils
 import html
 import json
@@ -616,6 +617,103 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     if not oceania:
         raise RuntimeError("本版缺少真正大洋洲新聞")
 
+
+def load_recent_fallback_stories(
+    today: str,
+    existing_stories: list[dict[str, Any]],
+    needed: int,
+) -> list[dict[str, Any]]:
+    """Use recent verified archive stories only as transparent last-resort fillers."""
+    if needed <= 0 or not ARCHIVE_JSON_PATH.exists():
+        return []
+    try:
+        archive = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    if not isinstance(archive, list):
+        return []
+    # 只接受 validate_news.py 的開放授權白名單，避免 fallback 讓 Actions 驗證失敗。
+    fallback_hosts = {
+        "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
+        "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "nasa.gov", "noaa.gov",
+        "state.gov", "dol.gov",
+    }
+    used_keys = {
+        (str(item.get("sourceId", "")), str(item.get("url", "")))
+        for item in existing_stories
+    }
+    source_counts: dict[str, int] = {}
+    category_counts: dict[str, int] = {}
+    fallback_use_counts: dict[tuple[str, str], int] = {}
+    for edition in archive:
+        if not isinstance(edition, dict):
+            continue
+        for archived in (edition.get("newsList") or edition.get("stories") or []):
+            if not isinstance(archived, dict) or not archived.get("isFallback"):
+                continue
+            archived_source = archived.get("source") if isinstance(archived.get("source"), dict) else {}
+            archived_key = (
+                str(archived.get("sourceId") or archived_source.get("id") or "").strip(),
+                str(archived.get("url") or archived_source.get("url") or "").strip(),
+            )
+            if archived_key[0] and archived_key[1]:
+                fallback_use_counts[archived_key] = fallback_use_counts.get(archived_key, 0) + 1
+    for item in existing_stories:
+        source_counts[str(item.get("sourceId", ""))] = source_counts.get(str(item.get("sourceId", "")), 0) + 1
+        category = item.get("category", {})
+        category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
+        category_counts[category_name] = category_counts.get(category_name, 0) + 1
+
+    fillers: list[dict[str, Any]] = []
+    for edition in archive:
+        if not isinstance(edition, dict) or str(edition.get("editionDate", "")) == today:
+            continue
+        archived_stories = edition.get("newsList") or edition.get("stories") or []
+        if not isinstance(archived_stories, list):
+            continue
+        for archived in archived_stories:
+            if not isinstance(archived, dict):
+                continue
+            source = archived.get("source") if isinstance(archived.get("source"), dict) else {}
+            source_url = str(archived.get("url") or source.get("url") or "").strip()
+            parsed_host = (urllib.parse.urlparse(source_url).hostname or "").lower()
+            if not any(parsed_host == host or parsed_host.endswith("." + host) for host in fallback_hosts):
+                continue
+            source_id = str(archived.get("sourceId") or source.get("id") or "").strip()
+            key = (source_id, source_url)
+            if not source_id or key in used_keys:
+                continue
+            if fallback_use_counts.get(key, 0) >= 1:
+                print(f"INFO: 跳過已補位過一次的新聞：{source_id} {source_url}")
+                continue
+            if source_counts.get(source_id, 0) >= 2:
+                continue
+            category = archived.get("category", {})
+            category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
+            if category_counts.get(category_name, 0) >= 2:
+                continue
+            filler = copy.deepcopy(archived)
+            filler["isFallback"] = True
+            filler["fallbackFromEditionDate"] = str(edition.get("editionDate", ""))
+            filler["fallbackReason"] = "本時段新來源不足，使用最近成功版本補位"
+            filler["id"] = f"{today}-fallback-{len(fillers) + 1}"
+            filler["url"] = source_url
+            filler_source = filler.get("source") if isinstance(filler.get("source"), dict) else {}
+            filler_source["url"] = source_url
+            filler_source["status"] = "verified"
+            filler["source"] = filler_source
+            editorial = filler.get("editorial") if isinstance(filler.get("editorial"), dict) else {}
+            editorial["verified"] = True
+            editorial["note"] = "編輯備註：本則為最近成功版本補位，非本時段新抓取新聞。"
+            filler["editorial"] = editorial
+            fillers.append(filler)
+            used_keys.add(key)
+            source_counts[source_id] = source_counts.get(source_id, 0) + 1
+            category_counts[category_name] = category_counts.get(category_name, 0) + 1
+            if len(fillers) >= needed:
+                return fillers
+    return fillers
+
 def main() -> int:
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
@@ -724,8 +822,20 @@ def main() -> int:
         if len(enriched_stories) == 7:
             break
 
+    fallback_stories = []
     if len(enriched_stories) < 7:
-        raise RuntimeError(f"去重與跨分類篩選後不足 7 則（目前 {len(enriched_stories)} 則）")
+        fallback_stories = load_recent_fallback_stories(
+            today_str,
+            enriched_stories,
+            7 - len(enriched_stories),
+        )
+        enriched_stories.extend(fallback_stories)
+        if fallback_stories:
+            print(f"WARN: 本次新抓取不足 7 則，已使用最近成功版本補位 {len(fallback_stories)} 則")
+    if len(enriched_stories) < 7:
+        raise RuntimeError(
+            f"去重與跨分類篩選及歷史補位後仍不足 7 則（目前 {len(enriched_stories)} 則），安全中止更新"
+        )
 
     validate_editorial_set(enriched_stories)
 
@@ -747,6 +857,12 @@ def main() -> int:
         "stories": enriched_stories,
         "taiwanImpact": generated.get("taiwanImpact") or {},
         "taiwanImpactEn": generated.get("taiwanImpactEn") or {},
+        "fallbackUsed": bool(fallback_stories),
+        "fallbackCount": len(fallback_stories),
+        "fallbackNote": (
+            "本版部分新聞因新來源不足，已使用最近成功版本透明補位。"
+            if fallback_stories else "本版新聞均為本次更新抓取。"
+        ),
     }
     atomic_write_json(NEWS_JSON_PATH, news_payload)
 

@@ -32,3 +32,4 @@
   letter-spacing: normal;
   word-spacing: normal;
 }
+.fallback-badge,.fallback-notice{display:inline-block;padding:5px 10px;border:1px solid rgba(255,189,46,.55);border-radius:999px;color:#ffd978;background:rgba(255,189,46,.1);font-size:.72rem;line-height:1.45}.fallback-notice{margin:0 0 14px;border-radius:9px;color:#ffe7a3;font-size:.82rem}.story-page-head .fallback-notice{max-width:800px}
