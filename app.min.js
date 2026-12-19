@@ -40,6 +40,27 @@
   let speechTarget = null;
   let highlightTimer = null;
   const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  const getPreferredVoice = (language) => {
+    const voices = window.speechSynthesis.getVoices();
+    const normalized = language.toLowerCase();
+    const preferred = normalized.startsWith('zh')
+      ? [
+          'Microsoft HsiaoChen Online (Natural) - Chinese (Taiwan)',
+          'Microsoft YunJhe Online (Natural) - Chinese (Taiwan)',
+          'Microsoft HsiaoChen - Chinese (Taiwan)',
+          'Microsoft YunJhe - Chinese (Taiwan)',
+        ]
+      : [
+          'Microsoft Aria Online (Natural) - English (United States)',
+          'Microsoft Jenny Online (Natural) - English (United States)',
+          'Microsoft Guy Online (Natural) - English (United States)',
+          'Microsoft Zira Desktop - English (United States)',
+        ];
+    return preferred.map((name) => voices.find((voice) => voice.name === name)).find(Boolean)
+      || voices.find((voice) => voice.lang.toLowerCase() === normalized)
+      || voices.find((voice) => voice.lang.toLowerCase().startsWith(normalized.split('-')[0]));
+  };
+  if (speechSupported) window.speechSynthesis.getVoices();
   const setSpeechStatus = (message) => {
     if (speechStatus) speechStatus.textContent = message;
   };
@@ -86,7 +107,9 @@
     const chunk = speechChunks[speechIndex];
     const utterance = new SpeechSynthesisUtterance(chunk.text);
     utterance.lang = activeLanguage;
-    utterance.rate = activeLanguage === 'zh-TW' ? 0.95 : 0.9;
+    utterance.voice = getPreferredVoice(activeLanguage) || null;
+    utterance.rate = activeLanguage === 'zh-TW' ? 0.9 : 0.88;
+    utterance.pitch = activeLanguage === 'zh-TW' ? 1.02 : 1.0;
     utterance.onstart = () => {
       markSpeechHighlight(chunk.start);
       startFallbackHighlight(chunk);
