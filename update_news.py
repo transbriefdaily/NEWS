@@ -23,6 +23,7 @@ GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
 MAX_RETRIES = 2
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 TZ_TPE = dt.timezone(dt.timedelta(hours=8))
+DISCOVERED_MODELS: list[str] = []
 
 ROOT_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -346,6 +347,8 @@ def discover_model_v1beta(api_key: str) -> str:
         if name:
             supported.append(name)
 
+    global DISCOVERED_MODELS
+    DISCOVERED_MODELS = supported[:]
     print(f"INFO: v1beta 可用 generateContent 模型數={len(supported)} -> {supported[:15]}")
 
     preferred = os.environ.get("GEMINI_MODEL", "").strip()
@@ -435,33 +438,59 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         },
     )
 
+    # 模型輪替：遇到 404、429、500、502、503 或網路錯誤就換下一模型；至少嘗試 12 次。
+    preferred = [
+        "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-3.1-flash-lite-preview",
+        "gemini-flash-latest", "gemini-3-flash-preview", "gemini-3.1-pro-preview",
+        "gemini-3.1-flash-preview", "gemini-3.1-pro-preview-customtools",
+    ]
+    candidates = []
+    for candidate in [model] + preferred + DISCOVERED_MODELS:
+        if candidate.startswith("gemini-2.5-") or candidate in candidates:
+            continue
+        if candidate not in candidates:
+            candidates.append(candidate)
+    if not candidates:
+        candidates = [model]
+
     last_detail = ""
     payload: dict[str, Any] = {}
-    for attempt in range(MAX_RETRIES + 1):
+    max_attempts = max(12, len(candidates))
+    for attempt in range(max_attempts):
+        current_model = candidates[attempt % len(candidates)]
+        current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
+        current_request = urllib.request.Request(
+            current_endpoint,
+            data=body,
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "x-goog-api-key": api_key,
+            },
+        )
+        print(f"INFO: Gemini 第 {attempt + 1}/{max_attempts} 次，嘗試模型 {current_model}")
         try:
-            with urllib.request.urlopen(request, timeout=60) as response:
+            with urllib.request.urlopen(current_request, timeout=60) as response:
                 payload = json.loads(response.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as exc:
             detail = _read_http_error_detail(exc)
             last_detail = detail
-            print(f"ERROR: Gemini generateContent 失敗（第 {attempt + 1} 次）：{detail}")
-            if exc.code == 404:
-                raise RuntimeError(f"AI 產生內容失敗（404 詳細）：{detail}") from exc
-            if exc.code in RETRYABLE_HTTP_CODES and attempt < MAX_RETRIES:
-                time.sleep(5 * (2 ** attempt))
-                continue
-            raise RuntimeError(f"AI 產生內容失敗：{detail}") from exc
+            print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
+            if exc.code not in RETRYABLE_HTTP_CODES and exc.code != 404:
+                raise RuntimeError(f"AI 產生內容失敗：{detail}") from exc
+            time.sleep(min(3 + attempt, 12))
+            continue
         except (urllib.error.URLError, TimeoutError) as exc:
             last_detail = str(exc)
-            if attempt < MAX_RETRIES:
-                time.sleep(5 * (2 ** attempt))
-                continue
-            raise RuntimeError(f"AI 產生內容網路逾時：{exc}") from exc
+            print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
+            time.sleep(min(3 + attempt, 12))
+            continue
         except json.JSONDecodeError as exc:
-            raise RuntimeError(f"AI 回應不是有效 JSON：{exc}") from exc
+            last_detail = str(exc)
+            print(f"WARN: 模型 {current_model} 回傳 JSON 錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型")
+            continue
     else:
-        raise RuntimeError(f"AI 產生內容重試後仍失敗：{last_detail}")
+        raise RuntimeError(f"Gemini 已輪替嘗試 {max_attempts} 次仍失敗：{last_detail}")
 
     try:
         text = payload["candidates"][0]["content"]["parts"][0]["text"]
@@ -591,8 +620,15 @@ def main() -> int:
                     "sourceIndex": idx,
                     "sourceId": sid,
                     "region": src["region"],
-                    "continent": str(item.get("continent") or "").strip(),
-                    "country": str(item.get("country") or "").strip(),
+                    "continent": (
+                        str(src.get("continent") or "").strip()
+                        if str(src.get("continent") or "") not in {"", "Global"}
+                        else str(item.get("continent") or "").strip()
+                    ),
+                    "country": (
+                        str(item.get("country") or "").strip()
+                        or {"TW": "Taiwan", "CN": "China", "AU": "Australia", "NZ": "New Zealand", "EU": "Europe"}.get(src.get("region", ""), "")
+                    ),
                     "url": source_url,
                     "publishedAt": published_at,
                     "category": {"zh": cat, "en": cat},
