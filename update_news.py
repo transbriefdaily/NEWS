@@ -49,7 +49,7 @@ OPEN_LICENSE_HOSTS: set[str] = {
 
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
-    {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
+    {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/api.php?action=feedrecentchanges&feedformat=atom&namespace=0&limit=20"},
     {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
     {"id": "rnz_oceania", "name": "RNZ New Zealand", "category": "oceania", "region": "NZ", "continent": "Oceania", "url": "https://www.rnz.co.nz/rss/national.xml"},
     {"id": "abc_oceania", "name": "ABC Australia", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://www.abc.net.au/news/feed/51120/rss.xml"},
@@ -570,7 +570,8 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
             raise RuntimeError("地理驗證失敗：伊朗新聞必須歸入 Asia，不可標成 Europe")
         if re.search(r"古巴|cuba", text) and continent != "North America":
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
-        if continent == "Oceania" and not re.search(r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|澳大利亞|australia|new zealand|pacific|fiji|samoa|tonga|papua", text):
+        oceania_source_evidence = str(item.get("region", "")).strip().upper() in {"AU", "NZ", "FJ", "WS", "TO", "PG"}
+        if continent == "Oceania" and not oceania_source_evidence and not re.search(r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|澳大利亞|australia|new zealand|pacific|fiji|samoa|tonga|papua", text):
             raise RuntimeError("地理驗證失敗：Oceania 必須有澳洲、紐西蘭或太平洋島國的明確證據")
     if any(count > 2 for count in source_counts.values()):
         raise RuntimeError(f"來源集中度過高：單一來源最多 2 則（{source_counts}）")
@@ -605,6 +606,8 @@ def main() -> int:
     used_sources: set[str] = set()
     used_categories: set[str] = set()
     used_titles: set[str] = set()
+    source_use_counts: dict[str, int] = {}
+    category_use_counts: dict[str, int] = {}
 
     for pass_mode in ("strict", "relax_category", "allow_same_source"):
         for item in stories:
@@ -616,9 +619,10 @@ def main() -> int:
                 continue
             sid = str(item.get("sourceId") or src["sourceId"]).strip()
             cat = str(item.get("category") or src["category"]).strip().lower()
-            if pass_mode == "strict" and (sid in used_sources or cat in used_categories):
+            # 選稿階段就硬性限制：單一來源最多 2 則、單一類別最多 2 則。
+            if source_use_counts.get(sid, 0) >= 2:
                 continue
-            if pass_mode == "relax_category" and (sid in used_sources):
+            if category_use_counts.get(cat, 0) >= 2:
                 continue
 
             story_id = f"{today_str}-{len(enriched_stories) + 1}"
@@ -642,6 +646,8 @@ def main() -> int:
             used_indices.add(idx)
             used_sources.add(sid)
             used_categories.add(cat)
+            source_use_counts[sid] = source_use_counts.get(sid, 0) + 1
+            category_use_counts[cat] = category_use_counts.get(cat, 0) + 1
 
             license_text, license_url = source_license(src)
             enriched_stories.append(
