@@ -165,6 +165,20 @@ def _read_http_error_detail(exc: urllib.error.HTTPError) -> str:
     )
 
 
+def _is_daily_token_quota_exhausted(detail: str) -> bool:
+    """Return True only for an explicit daily Gemini token quota exhaustion."""
+    normalized = re.sub(r"\s+", " ", str(detail).lower())
+    markers = (
+        "input tokens per day limit exceeded",
+        "output tokens per day limit exceeded",
+        "tokens per day limit exceeded",
+        "daily token limit exceeded",
+        "daily quota exceeded",
+        "quota exceeded for quota metric",
+    )
+    return any(marker in normalized for marker in markers)
+
+
 def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
     req = urllib.request.Request(
         source["url"],
@@ -525,6 +539,17 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             except Exception:
                 detail = repr(exc)
             last_detail = detail
+            if exc.code == 429 and _is_daily_token_quota_exhausted(detail):
+                print(
+                    "WARN: Gemini 免費層每日 token 額度已耗盡；"
+                    f"提前停止第 {attempt + 1}/{max_attempts} 次重試：{detail}"
+                )
+                return {
+                    "stories": collected_stories,
+                    "hook": "",
+                    "taiwanImpact": {},
+                    "taiwanImpactEn": {},
+                }
             print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
             # 短退避後換模型，避免 12 次輪替超過 Actions 時限。
             time.sleep(min(1 + 2 ** min(attempt, 2), 6))
