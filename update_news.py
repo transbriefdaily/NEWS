@@ -46,6 +46,9 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
     {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
+    {"id": "wikinews_europe", "name": "English Wikinews Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0"},
+    {"id": "wikinews_africa", "name": "English Wikinews Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0"},
+    {"id": "wikinews_south_america", "name": "English Wikinews South America", "category": "south_america", "region": "SA", "continent": "South America", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0"},
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "continent": "North America", "url": "https://www.nasa.gov/news-release/feed/"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
     {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "continent": "Global", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
@@ -141,7 +144,12 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         print(f"SKIP: {source['name']} 抓取失敗（{exc}），改用其他白名單來源")
         return []
 
-    stripped_prefix = xml_bytes.lstrip()[:120]
+    # Some government feeds return a UTF-8 BOM or the literal escaped text \ufeff before XML.
+    xml_bytes = xml_bytes.lstrip(b"\xef\xbb\xbf\r\n\t ")
+    for prefix in (b"\\ufeff", b"\\uFEFF"):
+        if xml_bytes.startswith(prefix):
+            xml_bytes = xml_bytes[len(prefix):].lstrip()
+    stripped_prefix = xml_bytes[:120]
     if not stripped_prefix.startswith(b"<"):
         preview = stripped_prefix.decode("utf-8", errors="replace")
         print(f"SKIP: {source['name']} 回傳非 XML 內容（{preview!r}）")
@@ -201,11 +209,13 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
 
 
 def collect_diverse_articles() -> list[dict[str, Any]]:
+    """Build a broad candidate pool; final geography checks happen after AI selection."""
     collected: list[dict[str, Any]] = []
     seen_titles: set[str] = set()
     nasa_added = False
+    target_candidates = 18
 
-    # 第一輪：盡量從不同來源各取一則。某個 RSS 失敗時直接跳過。
+    # 第一輪：每個白名單來源先取多則，避免某一個 RSS 403 就讓整版只剩單一地區。
     for source in SOURCE_CATALOG:
         entries = fetch_feed_articles(source, max_items=8)
         for entry in entries:
@@ -219,14 +229,12 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
             seen_titles.add(title_key)
             if source["id"] == "nasa":
                 nasa_added = True
-            break
-        if len(collected) >= 7:
-            return collected[:7]
+            if len(collected) >= target_candidates:
+                return collected[:target_candidates]
 
-    # 第二輪：從已成功回傳的 RSS 取不同文章補足七則。
-    # 同一來源可以提供多則，但 NASA 仍然最多一則。
+    # 第二輪：從回應成功的來源補齊候選池；NASA 仍最多一則。
     for source in SOURCE_CATALOG:
-        entries = fetch_feed_articles(source, max_items=12)
+        entries = fetch_feed_articles(source, max_items=16)
         for entry in entries:
             title_key = str(entry.get("title") or "").strip().lower()
             if not title_key or title_key in seen_titles:
@@ -238,11 +246,12 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
             seen_titles.add(title_key)
             if source["id"] == "nasa":
                 nasa_added = True
-            if len(collected) >= 7:
-                return collected[:7]
+            if len(collected) >= target_candidates:
+                return collected[:target_candidates]
 
+    if len(collected) >= 7:
+        return collected
     raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(collected)} 則），中止更新")
-
 
 
 def clean_zh_text(value: object) -> str:
