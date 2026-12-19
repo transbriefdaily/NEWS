@@ -735,8 +735,13 @@ def main() -> int:
 
     generated = call_model(articles, today_str)
     stories = generated.get("stories", [])
-    if not isinstance(stories, list) or len(stories) < 7:
-        raise RuntimeError("AI 回傳 stories 不足 7 則")
+    if not isinstance(stories, list):
+        raise RuntimeError("AI 回傳 stories 格式錯誤")
+    if len(stories) < 7:
+        print(
+            f"INFO: AI 本次回傳／累積 {len(stories)}/7 則，"
+            "保留有效新聞並繼續執行歷史新聞補位。"
+        )
 
     source_map = {a["sourceIndex"]: a for a in articles}
     enriched_stories: list[dict[str, Any]] = []
