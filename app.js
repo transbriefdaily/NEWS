@@ -39,6 +39,7 @@
   let activeLanguage = 'zh-TW';
   let speechTarget = null;
   let highlightTimer = null;
+  let activeAudio = null;
   const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   const getPreferredVoice = (language) => {
     const voices = window.speechSynthesis.getVoices();
@@ -133,11 +134,43 @@
   };
   const startSpeech = (button) => {
     const target = document.getElementById(button.dataset.speakTarget);
-    if (!target || !speechSupported) return;
-    window.speechSynthesis.cancel();
+    if (!target) return;
+    if (speechSupported) window.speechSynthesis.cancel();
+    if (activeAudio) {
+      activeAudio.pause();
+      activeAudio.currentTime = 0;
+      activeAudio = null;
+    }
     activeLanguage = button.dataset.speakLang || 'zh-TW';
     speechTarget = target;
     clearSpeechHighlight();
+
+    // Prefer the free, pre-generated Edge TTS MP3 on each news page.
+    const pageMatch = location.pathname.match(/news-(\d+)\.html$/);
+    if (pageMatch) {
+      const languageKey = activeLanguage.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      const audio = new Audio(`assets/audio/news-${pageMatch[1]}-${languageKey}.mp3`);
+      activeAudio = audio;
+      audio.preload = 'auto';
+      audio.onplay = () => setSpeechStatus(`正在播放 ${languageKey === 'zh' ? '中文' : 'English'} 自然旁白`);
+      audio.onended = () => { activeAudio = null; setSpeechStatus('旁白播放完成'); };
+      audio.onerror = () => {
+        activeAudio = null;
+        setSpeechStatus('音檔尚未產生，改用瀏覽器朗讀');
+        if (!speechSupported) return;
+        speakBrowserSpeech(target);
+      };
+      audio.play().catch(() => audio.onerror?.());
+      return;
+    }
+
+    if (!speechSupported) {
+      setSpeechStatus('此頁尚未提供音檔，且瀏覽器不支援內建朗讀');
+      return;
+    }
+    speakBrowserSpeech(target);
+  };
+  const speakBrowserSpeech = (target) => {
     const text = target.textContent || '';
     speechChunks = [];
     const sentencePattern = /[^。！？.!?]+[。！？.!?]?/g;
@@ -152,16 +185,21 @@
   speechButtons.forEach((button) => button.addEventListener('click', () => startSpeech(button)));
   document.querySelector('[data-speech-stop]')?.addEventListener('click', () => {
     if (!speechSupported) return;
-    window.speechSynthesis.cancel();
+    if (speechSupported) window.speechSynthesis.cancel();
+    if (activeAudio) {
+      activeAudio.pause();
+      activeAudio.currentTime = 0;
+      activeAudio = null;
+    }
     stopHighlightTimer();
     speechChunks = [];
     speechIndex = 0;
     clearSpeechHighlight();
     setSpeechStatus('旁白已停止');
   });
-  if (!speechSupported) {
+  if (!speechSupported && !location.pathname.match(/news-\d+\.html$/)) {
     speechButtons.forEach((button) => { button.disabled = true; });
-    setSpeechStatus('此瀏覽器不支援內建朗讀，請改用支援 Speech Synthesis 的瀏覽器');
+    setSpeechStatus('此瀏覽器不支援內建朗讀，請使用新聞頁的音檔旁白');
   }
 
   // Send one privacy-conscious GA4 event after five accumulated visible seconds.
