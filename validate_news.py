@@ -128,8 +128,8 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     if not isinstance(news_list, list):
         errors.append("newsList 必須是 JSON array")
         news_list = []
-    elif len(news_list) != 5:
-        errors.append("newsList 必須剛好包含 5 則新聞")
+    elif len(news_list) != 7:
+        errors.append("newsList 必須剛好包含 7 則新聞")
 
     hosts = allowed_source_hosts()
     require_open_license = os.environ.get("REQUIRE_OPEN_LICENSE") == "1"
