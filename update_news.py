@@ -288,4 +288,175 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         "instructions": (
             "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
             "選出五則不同的新聞，每個 sourceIndex 與 sourceId 只能使用一次，且五則的 category（新聞類型）必須完全不重複。"
-            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或
+            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯 title/description。"
+            "保留 sourceIndex 與 sourceId；台灣影響必須明確標為編輯分析。"
+            "回傳純 JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
+            "taiwanImpact{security,energy,finance,tech,conclusion}。"
+        ),
+    }
+    prompt_text = json.dumps(prompt, ensure_ascii=False)
+    body = json.dumps(
+        {
+            "contents": [{"parts": [{"text": prompt_text}]}],
+            "generationConfig": {"responseMimeType": "application/json"},
+        },
+        ensure_ascii=False,
+    ).encode("utf-8")
+
+    request = urllib.request.Request(
+        endpoint,
+        data=body,
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "x-goog-api-key": api_key,
+        },
+    )
+
+    last_detail = ""
+    payload: dict[str, Any] = {}
+    for attempt in range(MAX_RETRIES + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            detail = _read_http_error_detail(exc)
+            last_detail = detail
+            print(f"ERROR: Gemini generateContent 失敗（第 {attempt + 1} 次）：{detail}")
+            if exc.code == 404:
+                raise RuntimeError(f"AI 產生內容失敗（404 詳細）：{detail}") from exc
+            if exc.code in RETRYABLE_HTTP_CODES and attempt < MAX_RETRIES:
+                time.sleep(2 ** attempt)
+                continue
+            raise RuntimeError(f"AI 產生內容失敗：{detail}") from exc
+        except (urllib.error.URLError, TimeoutError) as exc:
+            last_detail = str(exc)
+            if attempt < MAX_RETRIES:
+                time.sleep(2 ** attempt)
+                continue
+            raise RuntimeError(f"AI 產生內容網路逾時：{exc}") from exc
+        except json.JSONDecodeError as exc:
+            raise RuntimeError(f"AI 回應不是有效 JSON：{exc}") from exc
+    else:
+        raise RuntimeError(f"AI 產生內容重試後仍失敗：{last_detail}")
+
+    try:
+        text = payload["candidates"][0]["content"]["parts"][0]["text"]
+        return extract_json_object(text)
+    except (KeyError, IndexError, TypeError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"AI 解析輸出失敗：{exc} | raw={str(payload)[:1200]}") from exc
+
+
+def atomic_write_json(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=str(path.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        raise
+
+
+def main() -> int:
+    now = dt.datetime.now(TZ_TPE)
+    today_str = now.strftime("%Y-%m-%d")
+    articles = collect_diverse_articles()
+    if len(articles) < 5:
+        raise RuntimeError(f"可用白名單來源不足 5 則（目前 {len(articles)} 則），中止更新")
+
+    generated = call_model(articles, today_str)
+    stories = generated.get("stories", [])
+    if not isinstance(stories, list) or len(stories) < 5:
+        raise RuntimeError("AI 回傳 stories 不足 5 則")
+
+    source_map = {a["sourceIndex"]: a for a in articles}
+    enriched_stories: list[dict[str, Any]] = []
+    used_sources: set[str] = set()
+    used_categories: set[str] = set()
+
+    for item in stories:
+        if not isinstance(item, dict):
+            continue
+        idx = item.get("sourceIndex")
+        src = source_map.get(idx)
+        if not src:
+            continue
+        sid = str(item.get("sourceId") or src["sourceId"]).strip()
+        cat = str(item.get("category") or src["category"]).strip().lower()
+        if sid in used_sources or cat in used_categories:
+            continue
+        used_sources.add(sid)
+        used_categories.add(cat)
+        story_id = f"{today_str}-{len(enriched_stories) + 1}"
+        zh_title = str(item.get("title") or src["title"]).strip()
+        en_title = str(item.get("enTitle") or src["title"]).strip()
+        zh_summary = str(item.get("summary") or src["description"]).strip()
+        en_summary = str(item.get("enSummary") or src["description"]).strip()
+        zh_body = str(item.get("zhContent") or zh_summary).strip()
+        en_body = str(item.get("enContent") or en_summary).strip()
+        source_name = str(src["sourceName"]).strip()
+
+        enriched_stories.append(
+            {
+                "id": story_id,
+                "sourceIndex": idx,
+                "sourceId": sid,
+                "region": src["region"],
+                "url": src["url"],
+                "publishedAt": src["publishedAt"],
+                "category": {"zh": cat, "en": cat},
+                "title": {"zh": zh_title, "en": en_title},
+                "summary": {"zh": zh_summary, "en": en_summary},
+                "content": {"zh": zh_body, "en": en_body},
+                "source": {"id": sid, "name": source_name, "zh": source_name, "en": source_name, "url": src["url"]},
+                "editorial": {
+                    "verified": True,
+                    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+                    "license": "open-source-rss",
+                },
+            }
+        )
+        if len(enriched_stories) == 5:
+            break
+
+    if len(enriched_stories) < 5:
+        raise RuntimeError(f"去重與跨分類篩選後不足 5 則（目前 {len(enriched_stories)} 則）")
+
+    news_payload = {
+        "editionDate": today_str,
+        "timezone": "Asia/Taipei",
+        "updateSchedule": ["07:00", "12:00", "18:00"],
+        "updatedAt": now.isoformat(timespec="seconds"),
+        "date": today_str,
+        "hook": str(generated.get("hook") or "").strip(),
+        "newsList": enriched_stories,
+        "stories": enriched_stories,
+        "taiwanImpact": generated.get("taiwanImpact") or {},
+    }
+    atomic_write_json(NEWS_JSON_PATH, news_payload)
+
+    archive_payload: list[dict[str, Any]] = []
+    if ARCHIVE_JSON_PATH.exists():
+        try:
+            existing = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
+            if isinstance(existing, list):
+                archive_payload = existing
+        except Exception:
+            archive_payload = []
+    archive_payload.insert(0, news_payload)
+    atomic_write_json(ARCHIVE_JSON_PATH, archive_payload[:60])
+
+    print(f"PASS: 已更新 {NEWS_JSON_PATH}（{len(enriched_stories)} 則，時間 {news_payload['updatedAt']}）")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        raise SystemExit(1)
