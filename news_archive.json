@@ -7,6 +7,449 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-19T13:26:50+08:00",
+    "date": "2026-12-19",
+    "hook": "今日國際與科技領域有多項重要進展，涵蓋美國外交政策調整、先進航空與量子通訊技術突破，以及深空推進系統的最新測試。",
+    "newsList": [
+      {
+        "id": "2026-12-19-1",
+        "sourceIndex": 1,
+        "sourceId": "state_dept",
+        "region": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "category": {
+          "zh": "diplomacy",
+          "en": "diplomacy"
+        },
+        "title": {
+          "zh": "美國國務院宣布針對特定索馬利亞國民的外交與安全防護措施",
+          "en": "U.S. Department of State Announces Measures Concerning Certain Somali Nationals"
+        },
+        "summary": {
+          "zh": "美國國務院助理署長狄倫·強森發表聲明，指出基於國家利益與公共安全考量，政府將針對未能取得永久居留身分的索馬利亞難民採取相關處置，以維護美國外交政策目標。",
+          "en": "Assistant Secretary Dylan Johnson issued a statement regarding the administration's actions to protect public safety and national interests, addressing Somali nationals who failed to acquire lawful permanent resident status."
+        },
+        "content": {
+          "zh": "美國國務院透過官方聲明指出，在國務卿馬可·盧比歐依據移民與國籍法授權進行評定後，認為部分未獲取合法永久居留身分的索馬利亞難民可能對美國造成嚴重的外交政策影響。這項決定將使國土安全部得以展開後續因應程序，旨在落實川普政府保護公共安全與國家利益的政策。",
+          "en": "The U.S. Department of State released a statement following a determination by Secretary Marco Rubio under the Immigration and Nationality Act. The decision affects Somali nationals admitted as refugees who failed to secure lawful permanent resident status, as they present adverse foreign policy consequences, enabling the Department of Homeland Security to initiate further actions."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+          "publishedAt": "2026-12-19T08:17:37+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "U.S. Department of State (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-2",
+        "sourceIndex": 0,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "publishedAt": "2026-12-19T11:21:02+08:00",
+        "category": {
+          "zh": "space",
+          "en": "space"
+        },
+        "title": {
+          "zh": "美國太空總署公布傾斜翼測試rig效能數據以推進先進空中交通",
+          "en": "NASA Releases Tilt-Wing Test Rig Performance Data for Advanced Air Mobility"
+        },
+        "summary": {
+          "zh": "NASA針對先進空中交通市場發布傾斜翼測試rig的首批效能數據，有助於驗證多旋翼垂直起降及傾斜翼飛行器的設計工具。",
+          "en": "NASA has published performance data from the first Tilt-Wing Test Rig test, aiming to address design tool validation challenges for multi-rotor vertical takeoff and landing aircraft configurations."
+        },
+        "content": {
+          "zh": "為了克服先進空中交通市場中新世代飛行器設計的挑戰，NASA公布了傾斜翼測試rig的效能數據。現有設計工具針對多旋翼垂直起降、傾斜翼及吹氣翼等複雜構型的驗證尚不完全，這項數據將能協助研究人員改善相關設計模型，提升未來飛行器的安全與效率。",
+          "en": "Addressing the challenges in developing fleets for the Advanced Air Mobility market, NASA has released performance data from its Tilt-Wing Test Rig test. Existing design tools lack full validation for multi-rotor VTOL aircraft, particularly tilt-wing and blown-wing configurations, making this data crucial for improving aerospace design methodologies."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "publishedAt": "2026-12-19T11:21:02+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-3",
+        "sourceIndex": 2,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "publishedAt": "2026-12-19T07:22:21+08:00",
+        "category": {
+          "zh": "technology",
+          "en": "technology"
+        },
+        "title": {
+          "zh": "NASA發布小型衛星技術合作計畫，推動早期階段創新研究",
+          "en": "NASA Releases Solicitation for SmallSat Technology Partnerships and Early Stage Innovations"
+        },
+        "summary": {
+          "zh": "NASA總部針對小型衛星技術夥伴關係發布最新徵求提案，旨在透過早期階段創新計畫，推動太空科技的研究與示範應用。",
+          "en": "NASA Headquarters has announced a new solicitation under the Space Technology Research, Development, Demonstration, and Infusion framework focusing on small satellite technology partnerships."
+        },
+        "content": {
+          "zh": "美國太空總署總部正式釋出小型衛星技術夥伴關係的早期階段創新計畫徵求，作為太空科技研究與發展總體架構的一環。該計畫鼓勵產學研各界參與小型衛星創新技術的研發，以加速前瞻太空科技的驗證與實際應用。",
+          "en": "NASA Headquarters has issued a solicitation titled Early Stage Innovations – SmallSat Technology Partnerships as part of its overarching SpaceTech research and development framework, encouraging collaborative advancements in small satellite capabilities."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+          "publishedAt": "2026-12-19T07:22:21+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-4",
+        "sourceIndex": 3,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+        "publishedAt": "2026-12-19T04:21:49+08:00",
+        "category": {
+          "zh": "aerospace",
+          "en": "aerospace"
+        },
+        "title": {
+          "zh": "紐西蘭將發射NASA支持的任務，以測試低地球軌道中的低溫推進技術",
+          "en": "New Zealand to Host Launch of NASA-Supported Cryogenic Propellant Mission"
+        },
+        "summary": {
+          "zh": "一項由NASA支持的液氧飛行示範任務即將從紐西蘭升空，預計在低地球軌道進行多項超冷流體管理技術的長期測試。",
+          "en": "An upcoming launch from New Zealand will carry a NASA-supported payload, the Liquid Oxygen Flight Demonstration, to test cryogenic fluid management technologies in low Earth orbit over nine months."
+        },
+        "content": {
+          "zh": "為推進深空探索所需的推進技術，一場自紐西蘭出發的太空發射任務將攜帶由Eta Space與NASA合作開發的液氧飛行示範載荷。該載荷將在低地球軌道展開為期數月的低溫與超冷流體管理技術測試，為未來更遠的太空任務奠定基礎。",
+          "en": "An upcoming launch from New Zealand will transport a NASA-supported payload, known as the Liquid Oxygen Flight Demonstration, designed to advance deep space propulsion. Developed in collaboration with Eta Space, the mission will test cryogenic fluid management technologies in low Earth orbit over a nine-month period."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+          "publishedAt": "2026-12-19T04:21:49+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-5",
+        "sourceIndex": 4,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        "publishedAt": "2026-12-19T03:22:10+08:00",
+        "category": {
+          "zh": "telecommunication",
+          "en": "telecommunication"
+        },
+        "title": {
+          "zh": "NASA在克里夫蘭進行首次空中量子通訊實驗，實現飛機與地面站光子傳輸",
+          "en": "NASA Conducts First Airborne Quantum Communications Experiment"
+        },
+        "summary": {
+          "zh": "NASA研究人員在葛倫研究中心成功於飛機與地面站之間傳送單一光粒子，為打造未來安全的量子通訊網路跨出重要一步。",
+          "en": "In a first for U.S. researchers, NASA experts at the Glenn Research Center transmitted individual light particles between an aircraft and a ground station to advance secure quantum communications."
+        },
+        "content": {
+          "zh": "美國研究人員在NASA位於俄亥俄州的葛倫研究中心完成了一項創舉，成功在飛行中的飛機與地面站之間傳輸個別的光粒子。這項實驗標誌著將現有空中系統整合至全國性安全量子通訊網路的重要起步，對未來資訊安全帶來深遠影響。",
+          "en": "Marking a first for U.S. researchers, NASA experts at the Glenn Research Center successfully transmitted individual light particles between an aircraft and a ground station. Conducted in Ohio, this milestone represents an initial step toward integrating existing airborne systems into nationwide secure quantum communication networks."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+          "publishedAt": "2026-12-19T03:22:10+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-19-1",
+        "sourceIndex": 1,
+        "sourceId": "state_dept",
+        "region": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "category": {
+          "zh": "diplomacy",
+          "en": "diplomacy"
+        },
+        "title": {
+          "zh": "美國國務院宣布針對特定索馬利亞國民的外交與安全防護措施",
+          "en": "U.S. Department of State Announces Measures Concerning Certain Somali Nationals"
+        },
+        "summary": {
+          "zh": "美國國務院助理署長狄倫·強森發表聲明，指出基於國家利益與公共安全考量，政府將針對未能取得永久居留身分的索馬利亞難民採取相關處置，以維護美國外交政策目標。",
+          "en": "Assistant Secretary Dylan Johnson issued a statement regarding the administration's actions to protect public safety and national interests, addressing Somali nationals who failed to acquire lawful permanent resident status."
+        },
+        "content": {
+          "zh": "美國國務院透過官方聲明指出，在國務卿馬可·盧比歐依據移民與國籍法授權進行評定後，認為部分未獲取合法永久居留身分的索馬利亞難民可能對美國造成嚴重的外交政策影響。這項決定將使國土安全部得以展開後續因應程序，旨在落實川普政府保護公共安全與國家利益的政策。",
+          "en": "The U.S. Department of State released a statement following a determination by Secretary Marco Rubio under the Immigration and Nationality Act. The decision affects Somali nationals admitted as refugees who failed to secure lawful permanent resident status, as they present adverse foreign policy consequences, enabling the Department of Homeland Security to initiate further actions."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+          "publishedAt": "2026-12-19T08:17:37+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "U.S. Department of State (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-2",
+        "sourceIndex": 0,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "publishedAt": "2026-12-19T11:21:02+08:00",
+        "category": {
+          "zh": "space",
+          "en": "space"
+        },
+        "title": {
+          "zh": "美國太空總署公布傾斜翼測試rig效能數據以推進先進空中交通",
+          "en": "NASA Releases Tilt-Wing Test Rig Performance Data for Advanced Air Mobility"
+        },
+        "summary": {
+          "zh": "NASA針對先進空中交通市場發布傾斜翼測試rig的首批效能數據，有助於驗證多旋翼垂直起降及傾斜翼飛行器的設計工具。",
+          "en": "NASA has published performance data from the first Tilt-Wing Test Rig test, aiming to address design tool validation challenges for multi-rotor vertical takeoff and landing aircraft configurations."
+        },
+        "content": {
+          "zh": "為了克服先進空中交通市場中新世代飛行器設計的挑戰，NASA公布了傾斜翼測試rig的效能數據。現有設計工具針對多旋翼垂直起降、傾斜翼及吹氣翼等複雜構型的驗證尚不完全，這項數據將能協助研究人員改善相關設計模型，提升未來飛行器的安全與效率。",
+          "en": "Addressing the challenges in developing fleets for the Advanced Air Mobility market, NASA has released performance data from its Tilt-Wing Test Rig test. Existing design tools lack full validation for multi-rotor VTOL aircraft, particularly tilt-wing and blown-wing configurations, making this data crucial for improving aerospace design methodologies."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "publishedAt": "2026-12-19T11:21:02+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-3",
+        "sourceIndex": 2,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "publishedAt": "2026-12-19T07:22:21+08:00",
+        "category": {
+          "zh": "technology",
+          "en": "technology"
+        },
+        "title": {
+          "zh": "NASA發布小型衛星技術合作計畫，推動早期階段創新研究",
+          "en": "NASA Releases Solicitation for SmallSat Technology Partnerships and Early Stage Innovations"
+        },
+        "summary": {
+          "zh": "NASA總部針對小型衛星技術夥伴關係發布最新徵求提案，旨在透過早期階段創新計畫，推動太空科技的研究與示範應用。",
+          "en": "NASA Headquarters has announced a new solicitation under the Space Technology Research, Development, Demonstration, and Infusion framework focusing on small satellite technology partnerships."
+        },
+        "content": {
+          "zh": "美國太空總署總部正式釋出小型衛星技術夥伴關係的早期階段創新計畫徵求，作為太空科技研究與發展總體架構的一環。該計畫鼓勵產學研各界參與小型衛星創新技術的研發，以加速前瞻太空科技的驗證與實際應用。",
+          "en": "NASA Headquarters has issued a solicitation titled Early Stage Innovations – SmallSat Technology Partnerships as part of its overarching SpaceTech research and development framework, encouraging collaborative advancements in small satellite capabilities."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+          "publishedAt": "2026-12-19T07:22:21+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-4",
+        "sourceIndex": 3,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+        "publishedAt": "2026-12-19T04:21:49+08:00",
+        "category": {
+          "zh": "aerospace",
+          "en": "aerospace"
+        },
+        "title": {
+          "zh": "紐西蘭將發射NASA支持的任務，以測試低地球軌道中的低溫推進技術",
+          "en": "New Zealand to Host Launch of NASA-Supported Cryogenic Propellant Mission"
+        },
+        "summary": {
+          "zh": "一項由NASA支持的液氧飛行示範任務即將從紐西蘭升空，預計在低地球軌道進行多項超冷流體管理技術的長期測試。",
+          "en": "An upcoming launch from New Zealand will carry a NASA-supported payload, the Liquid Oxygen Flight Demonstration, to test cryogenic fluid management technologies in low Earth orbit over nine months."
+        },
+        "content": {
+          "zh": "為推進深空探索所需的推進技術，一場自紐西蘭出發的太空發射任務將攜帶由Eta Space與NASA合作開發的液氧飛行示範載荷。該載荷將在低地球軌道展開為期數月的低溫與超冷流體管理技術測試，為未來更遠的太空任務奠定基礎。",
+          "en": "An upcoming launch from New Zealand will transport a NASA-supported payload, known as the Liquid Oxygen Flight Demonstration, designed to advance deep space propulsion. Developed in collaboration with Eta Space, the mission will test cryogenic fluid management technologies in low Earth orbit over a nine-month period."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+          "publishedAt": "2026-12-19T04:21:49+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      },
+      {
+        "id": "2026-12-19-5",
+        "sourceIndex": 4,
+        "sourceId": "nasa",
+        "region": "US",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        "publishedAt": "2026-12-19T03:22:10+08:00",
+        "category": {
+          "zh": "telecommunication",
+          "en": "telecommunication"
+        },
+        "title": {
+          "zh": "NASA在克里夫蘭進行首次空中量子通訊實驗，實現飛機與地面站光子傳輸",
+          "en": "NASA Conducts First Airborne Quantum Communications Experiment"
+        },
+        "summary": {
+          "zh": "NASA研究人員在葛倫研究中心成功於飛機與地面站之間傳送單一光粒子，為打造未來安全的量子通訊網路跨出重要一步。",
+          "en": "In a first for U.S. researchers, NASA experts at the Glenn Research Center transmitted individual light particles between an aircraft and a ground station to advance secure quantum communications."
+        },
+        "content": {
+          "zh": "美國研究人員在NASA位於俄亥俄州的葛倫研究中心完成了一項創舉，成功在飛行中的飛機與地面站之間傳輸個別的光粒子。這項實驗標誌著將現有空中系統整合至全國性安全量子通訊網路的重要起步，對未來資訊安全帶來深遠影響。",
+          "en": "Marking a first for U.S. researchers, NASA experts at the Glenn Research Center successfully transmitted individual light particles between an aircraft and a ground station. Conducted in Ohio, this milestone represents an initial step toward integrating existing airborne systems into nationwide secure quantum communication networks."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+          "publishedAt": "2026-12-19T03:22:10+08:00",
+          "accessedAt": "2026-12-19T13:26:50+08:00",
+          "status": "verified",
+          "license": "open-source-rss",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "NASA (RSS)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "open-source-rss"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "美國國務院針對特定難民與外交政策的調整，顯示華府在移民審查與國家安全上的緊縮立場，台灣在對美外交及安全合作的溝通上，需持續關注美方政策執行細節。",
+      "energy": "雖然本次新聞未直接涉及傳統能源，但NASA進行的低溫推進與航太技術測試，長期將有助於推動新能源與極端環境流體管理技術的發展。",
+      "finance": "美國太空總署發布的小型衛星與先進航空技術招標，為全球航太與科技供應鏈帶來新的合作契機，台灣相關高科技與衛星零組件製造商可密切關注潛在的國際供應鏈參與機會。",
+      "tech": "NASA在量子通訊（空中光子傳輸）與先進垂直起降飛行器（Tilt-Wing）設計工具上的突破，對台灣積極發展的通訊安全與無人機、智慧載具產業具備高度參考價值，有助於推動前瞻技術研發。",
+      "conclusion": "編輯分析指出，今日國際焦點集中於美國外交政策的收緊，以及NASA在太空探索、量子通訊與先進航空領域的技術躍升。這些發展不僅重塑美國的國家安全與科技戰略，也為全球高科技產業鏈帶來深遠的創新動能。"
+    }
+  },
+  {
+    "editionDate": "2026-12-19",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-19T13:08:57+08:00",
     "date": "2026-12-19",
     "hook": "今日國際與科技動態涵蓋了先進航空測試、外交政策聲明、小衛星技術夥伴計畫、深空推進試驗，以及量子通訊突破等五大領域。",
