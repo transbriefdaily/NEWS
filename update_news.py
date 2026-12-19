@@ -78,4 +78,367 @@ def _request_json(request: urllib.request.Request, timeout: int = 30) -> dict[st
     except urllib.error.HTTPError as exc:
         detail = _read_http_error_detail(exc)
         raise RuntimeError(detail) from exc
-    except (urllib.error.URLError
+    except (urllib.error.URLError, TimeoutError) as exc:
+        raise RuntimeError(f"網路請求逾時或失敗：{exc}") from exc
+    except json.JSONDecodeError as exc:
+        raise RuntimeError(f"JSON 解析失敗：{exc}") from exc
+
+
+def _read_http_error_detail(exc: urllib.error.HTTPError) -> str:
+    """Read and print HTTP error body safely without truncating key JSON fields."""
+    body = ""
+    try:
+        raw = exc.read()
+        body = raw.decode("utf-8", errors="replace").strip()
+    except Exception as read_exc:
+        body = f"<failed to read error body: {read_exc}>"
+    headers_info = {
+        k: v
+        for k, v in (exc.headers.items() if exc.headers else [])
+        if k.lower() in {"content-type", "x-goog-api-format-version", "retry-after"}
+    }
+    return (
+        f"HTTP {exc.code} {exc.reason} | url={exc.geturl()} | "
+        f"headers={headers_info} | body={body[:2000]}"
+    )
+
+
+def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    req = urllib.request.Request(
+        source["url"],
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBriefBot/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "application/rss+xml, application/xml, text/xml, */*",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            xml_bytes = resp.read()
+    except urllib.error.HTTPError as exc:
+        print(f"SKIP: {source['name']} HTTP {exc.code}，改用其他白名單來源")
+        return []
+    except Exception as exc:
+        print(f"SKIP: {source['name']} 抓取失敗（{exc}），改用其他白名單來源")
+        return []
+
+    try:
+        root = ET.fromstring(xml_bytes)
+    except ET.ParseError as exc:
+        print(f"SKIP: {source['name']} XML 解析失敗（{exc}）")
+        return []
+
+    items: list[dict[str, Any]] = []
+    rss_items = root.findall(".//item")
+    atom_entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+    entries = rss_items if rss_items else atom_entries
+
+    for entry in entries[:max_items]:
+        title = _strip_html(
+            entry.findtext("title")
+            or entry.findtext("{http://www.w3.org/2005/Atom}title")
+            or ""
+        )
+        link = (
+            entry.findtext("link")
+            or (entry.find("{http://www.w3.org/2005/Atom}link").attrib.get("href") if entry.find("{http://www.w3.org/2005/Atom}link") is not None else "")
+            or ""
+        ).strip()
+        desc = _strip_html(
+            entry.findtext("description")
+            or entry.findtext("summary")
+            or entry.findtext("{http://www.w3.org/2005/Atom}summary")
+            or ""
+        )
+        pub = (
+            entry.findtext("pubDate")
+            or entry.findtext("updated")
+            or entry.findtext("{http://www.w3.org/2005/Atom}updated")
+            or ""
+        )
+        if not title:
+            continue
+        items.append(
+            {
+                "sourceId": source["id"],
+                "sourceName": source["name"],
+                "category": source["category"],
+                "region": source["region"],
+                "title": title,
+                "url": link,
+                "description": desc[:600],
+                "publishedAt": _parse_date(pub).isoformat(),
+            }
+        )
+    return items
+
+
+def collect_diverse_articles() -> list[dict[str, Any]]:
+    seen_sources: set[str] = set()
+    seen_categories: set[str] = set()
+    collected: list[dict[str, Any]] = []
+
+    for source in SOURCE_CATALOG:
+        entries = fetch_feed_articles(source, max_items=3)
+        for entry in entries:
+            if source["id"] in seen_sources or source["category"] in seen_categories:
+                continue
+            entry["sourceIndex"] = len(collected)
+            collected.append(entry)
+            seen_sources.add(source["id"])
+            seen_categories.add(source["category"])
+            break
+
+    # 若不足 5 則，放寬同分類限制但仍維持不同來源
+    if len(collected) < 5:
+        for source in SOURCE_CATALOG:
+            if source["id"] in seen_sources:
+                continue
+            entries = fetch_feed_articles(source, max_items=2)
+            for entry in entries:
+                entry["sourceIndex"] = len(collected)
+                collected.append(entry)
+                seen_sources.add(source["id"])
+                break
+            if len(collected) >= 8:
+                break
+
+    return collected
+
+
+def discover_model_v1beta(api_key: str) -> str:
+    """Query v1beta models list and pick a supported generateContent model."""
+    api_version = "v1beta"
+    list_url = f"{GEMINI_BASE_URL}/{api_version}/models?pageSize=1000"
+    request = urllib.request.Request(
+        list_url,
+        headers={"x-goog-api-key": api_key},
+    )
+    try:
+        payload = _request_json(request)
+    except RuntimeError as exc:
+        print(f"ERROR: v1beta ListModels 失敗：{exc}")
+        raise
+
+    models = payload.get("models", [])
+    supported: list[str] = []
+    for item in models:
+        if not isinstance(item, dict):
+            continue
+        methods = item.get("supportedGenerationMethods", [])
+        if "generateContent" not in methods:
+            continue
+        name = str(item.get("name", "")).removeprefix("models/").strip()
+        if name:
+            supported.append(name)
+
+    print(f"INFO: v1beta 可用 generateContent 模型數={len(supported)} -> {supported[:15]}")
+
+    preferred = os.environ.get("GEMINI_MODEL", "").strip()
+    if preferred and preferred in supported:
+        return preferred
+
+    preferred_order = (
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro",
+        "gemini-2.0-flash",
+        "gemini-2.0-flash-lite",
+    )
+    for candidate in preferred_order:
+        if candidate in supported:
+            return candidate
+
+    stable_candidates = [
+        m
+        for m in supported
+        if not any(tag in m.lower() for tag in ("preview", "experimental", "latest", "embedding", "imagen", "veo"))
+    ]
+    if stable_candidates:
+        return stable_candidates[0]
+    if supported:
+        return supported[0]
+
+    raise RuntimeError("v1beta models list 沒有任何支援 generateContent 的模型")
+
+
+def extract_json_object(text: str) -> dict[str, Any]:
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip(), flags=re.IGNORECASE | re.MULTILINE)
+    start = cleaned.find("{")
+    end = cleaned.rfind("}")
+    if start == -1 or end == -1 or end <= start:
+        raise json.JSONDecodeError("No JSON object found", cleaned, 0)
+    return json.loads(cleaned[start : end + 1])
+
+
+def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("未設定 GEMINI_API_KEY；金鑰只能放在 GitHub Secrets，本次更新停止")
+
+    api_version = "v1beta"
+    model = discover_model_v1beta(api_key)
+    endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{model}:generateContent"
+    print(f"INFO: 呼叫 Gemini API -> {endpoint}")
+
+    prompt = {
+        "date": today,
+        "articles": articles[:30],
+        "instructions": (
+            "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
+            "選出五則不同的新聞，每個 sourceIndex 與 sourceId 只能使用一次，且五則的 category（新聞類型）必須完全不重複。"
+            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯 title/description。"
+            "保留 sourceIndex 與 sourceId；台灣影響必須明確標為編輯分析。"
+            "回傳純 JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
+            "taiwanImpact{security,energy,finance,tech,conclusion}。"
+        ),
+    }
+    prompt_text = json.dumps(prompt, ensure_ascii=False)
+    body = json.dumps(
+        {
+            "contents": [{"parts": [{"text": prompt_text}]}],
+            "generationConfig": {"responseMimeType": "application/json"},
+        },
+        ensure_ascii=False,
+    ).encode("utf-8")
+
+    request = urllib.request.Request(
+        endpoint,
+        data=body,
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "x-goog-api-key": api_key,
+        },
+    )
+
+    last_detail = ""
+    payload: dict[str, Any] = {}
+    for attempt in range(MAX_RETRIES + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            detail = _read_http_error_detail(exc)
+            last_detail = detail
+            print(f"ERROR: Gemini generateContent 失敗（第 {attempt + 1} 次）：{detail}")
+            if exc.code == 404:
+                raise RuntimeError(f"AI 產生內容失敗（404 詳細）：{detail}") from exc
+            if exc.code in RETRYABLE_HTTP_CODES and attempt < MAX_RETRIES:
+                time.sleep(2 ** attempt)
+                continue
+            raise RuntimeError(f"AI 產生內容失敗：{detail}") from exc
+        except (urllib.error.URLError, TimeoutError) as exc:
+            last_detail = str(exc)
+            if attempt < MAX_RETRIES:
+                time.sleep(2 ** attempt)
+                continue
+            raise RuntimeError(f"AI 產生內容網路逾時：{exc}") from exc
+        except json.JSONDecodeError as exc:
+            raise RuntimeError(f"AI 回應不是有效 JSON：{exc}") from exc
+    else:
+        raise RuntimeError(f"AI 產生內容重試後仍失敗：{last_detail}")
+
+    try:
+        text = payload["candidates"][0]["content"]["parts"][0]["text"]
+        return extract_json_object(text)
+    except (KeyError, IndexError, TypeError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"AI 解析輸出失敗：{exc} | raw={str(payload)[:1200]}") from exc
+
+
+def atomic_write_json(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=str(path.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        raise
+
+
+def main() -> int:
+    now = dt.datetime.now(TZ_TPE)
+    today_str = now.strftime("%Y-%m-%d")
+    articles = collect_diverse_articles()
+    if len(articles) < 5:
+        raise RuntimeError(f"可用白名單來源不足 5 則（目前 {len(articles)} 則），中止更新")
+
+    generated = call_model(articles, today_str)
+    stories = generated.get("stories", [])
+    if not isinstance(stories, list) or len(stories) < 5:
+        raise RuntimeError("AI 回傳 stories 不足 5 則")
+
+    source_map = {a["sourceIndex"]: a for a in articles}
+    enriched_stories: list[dict[str, Any]] = []
+    used_sources: set[str] = set()
+    used_categories: set[str] = set()
+
+    for item in stories:
+        if not isinstance(item, dict):
+            continue
+        idx = item.get("sourceIndex")
+        src = source_map.get(idx)
+        if not src:
+            continue
+        sid = str(item.get("sourceId") or src["sourceId"]).strip()
+        cat = str(item.get("category") or src["category"]).strip().lower()
+        if sid in used_sources or cat in used_categories:
+            continue
+        used_sources.add(sid)
+        used_categories.add(cat)
+        enriched_stories.append(
+            {
+                "sourceIndex": idx,
+                "sourceId": sid,
+                "sourceName": src["sourceName"],
+                "region": src["region"],
+                "category": cat,
+                "url": src["url"],
+                "publishedAt": src["publishedAt"],
+                "title": str(item.get("title") or src["title"]).strip(),
+                "summary": str(item.get("summary") or src["description"]).strip(),
+                "enTitle": str(item.get("enTitle") or src["title"]).strip(),
+                "enSummary": str(item.get("enSummary") or src["description"]).strip(),
+                "zhContent": str(item.get("zhContent") or item.get("summary") or src["description"]).strip(),
+                "enContent": str(item.get("enContent") or item.get("enSummary") or src["description"]).strip(),
+            }
+        )
+        if len(enriched_stories) == 5:
+            break
+
+    if len(enriched_stories) < 5:
+        raise RuntimeError(f"去重與跨分類篩選後不足 5 則（目前 {len(enriched_stories)} 則）")
+
+    news_payload = {
+        "updatedAt": now.isoformat(timespec="seconds"),
+        "date": today_str,
+        "hook": str(generated.get("hook") or "").strip(),
+        "stories": enriched_stories,
+        "taiwanImpact": generated.get("taiwanImpact") or {},
+    }
+    atomic_write_json(NEWS_JSON_PATH, news_payload)
+
+    archive_payload: list[dict[str, Any]] = []
+    if ARCHIVE_JSON_PATH.exists():
+        try:
+            existing = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
+            if isinstance(existing, list):
+                archive_payload = existing
+        except Exception:
+            archive_payload = []
+    archive_payload.insert(0, news_payload)
+    atomic_write_json(ARCHIVE_JSON_PATH, archive_payload[:60])
+
+    print(f"PASS: 已更新 {NEWS_JSON_PATH}（{len(enriched_stories)} 則，時間 {news_payload['updatedAt']}）")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        raise SystemExit(1)
