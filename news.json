@@ -6,9 +6,9 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-19T15:04:11+08:00",
+  "updatedAt": "2026-12-19T15:23:22+08:00",
   "date": "2026-12-19",
-  "hook": "本期聚焦全球地緣政治與科技發展，美國國務院宣布針對古巴與伊朗的新制裁並更新太空出口管制，聯合國網際網路治理論壇呼籲推動具包容性的AI治理，臺灣則公布了科學與技術人員國外短期研究補助名單，NASA展現天文科普觀測成果。",
+  "hook": "本期聚焦全球地緣政治與科技治理，美國針對古巴與伊朗祭出新制裁並緊縮太空出口管制，聯合國互聯網治理論壇呼籲推動具包容性的AI治理，同時各國科學與太空計畫持續推進。",
   "newsList": [
     {
       "id": "2026-12-19-1",
@@ -16,7 +16,7 @@
       "sourceId": "nstc",
       "region": "TW",
       "continent": "Asia",
-      "country": "Taiwan",
+      "country": "台灣",
       "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
       "publishedAt": "2026-12-15T14:00:00+08:00",
       "category": {
@@ -24,16 +24,16 @@
         "en": "science"
       },
       "title": {
-        "zh": "國科會公布國外短期研究補助名單",
-        "en": "NSTC Announces Short-Term Overseas Research Grants"
+        "zh": "台灣國科會公布最新海外短期研究補助名單",
+        "en": "NSTC Announces Latest Grants for Overseas Short-Term Research"
       },
       "summary": {
-        "zh": "國家科學及技術委員會正式公告116年度科學與技術人員前往國外短期研究的核定通過名單，並提醒相關申請與補助經費的作業要點及聯繫窗口。",
-        "en": "The National Science and Technology Council released the approved list of short-term overseas research grants for scientific and technical personnel for fiscal year 116, along with administrative guidelines."
+        "zh": "國家科學及技術委員會正式發布年度科學與技術人員赴國外短期研究的核定名單，並提醒相關申請與經費核銷規範。",
+        "en": "Taiwan's National Science and Technology Committee has released the approved list of grants for science and technology personnel pursuing short-term research abroad."
       },
       "content": {
-        "zh": "國家科學及技術委員會已發布116年度「科學與技術人員國外短期研究」的核定名單。申請人可參閱相關附件查閱審查結果，並依循科學與技術人員國外短期研究作業要點辦理後續經費申請事宜。如有系統操作或業務疑問，可洽詢相關承辦人員與資訊客服。",
-        "en": "The National Science and Technology Council has officially announced the approved candidates for the 116th fiscal year short-term overseas research grants for science and technology personnel. Applicants can check the results and follow the operational guidelines for funding processing. Technical support and inquiry contacts are also provided for system operations."
+        "zh": "國家科學及技術委員會近日公告了最新一年度的補助科學與技術人員國外短期研究核定名單。相關申請人可參閱官方公布的附件檔案以確認審查結果，並留意經費支用與相關作業要點之規定，若有行政或系統操作疑問亦有專線可供諮詢。",
+        "en": "Taiwan's National Science and Technology Committee (NSTC) has officially announced the approved list for its annual overseas short-term research grants for science and technology personnel. Applicants can check the attached documentation for the review results and are advised to follow relevant operational guidelines and funding regulations."
       },
       "source": {
         "id": "nstc",
@@ -42,7 +42,7 @@
         "en": "國家科學及技術委員會",
         "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
         "publishedAt": "2026-12-15T14:00:00+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -56,41 +56,41 @@
     },
     {
       "id": "2026-12-19-2",
-      "sourceIndex": 0,
-      "sourceId": "nasa",
+      "sourceIndex": 1,
+      "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
-      "country": "United States",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-19T13:05:00+08:00",
+      "country": "美國",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+      "publishedAt": "2026-12-19T08:17:37+08:00",
       "category": {
-        "zh": "space",
-        "en": "space"
+        "zh": "diplomacy",
+        "en": "diplomacy"
       },
       "title": {
-        "zh": "NASA每日天文圖片展現針孔全景太陽照",
-        "en": "NASA APOD Features Pinhole Panorama Solargraph"
+        "zh": "美國務院宣布針對索馬利亞難民身份的國安新舉措",
+        "en": "U.S. Department of State Announces Public Safety Measures Regarding Certain Somali Nationals"
       },
       "summary": {
-        "zh": "美國太空總署的每日天文圖片欄位分享了結合針孔成像與全景技術的太陽軌跡攝影，向大眾展現探索宇宙奧祕的獨特視角。",
-        "en": "NASA's Astronomy Picture of the Day highlights a unique pinhole panorama solargraph, offering a creative window into cosmic observation."
+        "zh": "美國政府依據移民法採取相應安全行動，評估部分未能取得永久居留權的索馬利亞籍人士可能對外交政策構成風險。",
+        "en": "The U.S. government is implementing security actions under the Immigration and Nationality Act, determining that certain Somali refugees who failed to gain lawful permanent residence present foreign policy challenges."
       },
       "content": {
-        "zh": "美國太空總署（NASA）的每日天文圖片（APOD）專欄於12月19日推出最新的宇宙影像。此次展示的是利用針孔全景技術拍攝的太陽軌跡攝影作品，由專業天文學家撰寫解說，持續向全球推廣天文科學與宇宙探索的樂趣。",
-        "en": "NASA's Astronomy Picture of the Day (APOD) for December 19 features a creative pinhole panorama solargraph. Accompanied by explanations from professional astronomers, the daily feature continues to inspire public interest in astronomy and cosmic exploration."
+        "zh": "美國國務院助理署長迪倫·強森發表聲明指出，國務卿馬可·魯比歐依據移民與國籍法權限作出認定，部分曾以難民身分入境美國但未能獲得合法永久居留權的索馬利亞國民，對美國的外交政策與國家利益構成了潛在的安全挑戰，相關部門將據此推動後續管制程序。",
+        "en": "Assistant Secretary Dylan Johnson issued a statement noting that Secretary of State Marco Rubio, using authorities under the Immigration and Nationality Act, determined that certain Somali nationals admitted as refugees who failed to secure lawful permanent residency present serious adverse foreign policy consequences for the United States, prompting further administrative steps by the Department of Homeland Security."
       },
       "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-19T13:05:00+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "NASA (RSS)"
+        "attribution": "U.S. Department of State (RSS)"
       },
       "editorial": {
         "verified": true,
@@ -104,7 +104,7 @@
       "sourceId": "un_news",
       "region": "UN",
       "continent": "Africa",
-      "country": "Kenya",
+      "country": "肯亞",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
       "publishedAt": "2026-12-18T20:00:00+08:00",
       "category": {
@@ -112,16 +112,16 @@
         "en": "global"
       },
       "title": {
-        "zh": "網際網路治理論壇奈洛比閉幕關注包容性AI",
-        "en": "Internet Governance Forum Concludes in Nairobi with Focus on Inclusive AI"
+        "zh": "聯合國互聯網治理論壇於奈洛比閉幕 聚焦人工智慧包容性",
+        "en": "UN Internet Governance Forum Concludes in Nairobi with Calls for Inclusive AI"
       },
       "summary": {
-        "zh": "聯合國網際網路治理論壇在肯亞奈洛比落幕，各界在會中呼籲正視全球數位落差，並推動以人為本且具透明度的人工智慧治理機制。",
-        "en": "The Internet Governance Forum wrapped up in Nairobi, Kenya, with global calls for inclusive, human-centric governance of emerging technologies as AI transforms the digital landscape."
+        "zh": "在人工智慧快速發展的背景下，聯合國互聯網治理論壇在肯亞首都閉幕，各界呼籲建立更具包容性與人本導向的數位治理機制。",
+        "en": "As artificial intelligence reshapes the digital world, the UN Internet Governance Forum wrapped up in Nairobi, emphasizing inclusive, accountable, and human-centric tech governance."
       },
       "content": {
-        "zh": "聯合國網際網路治理論壇在肯亞首都奈洛比圓滿落幕。面對人工智慧技術快速重塑數位環境，同時伴隨全球仍有數以億計人口未能上網的挑戰，與會代表一致呼籲國際社會應採取更具包容性、當責性以及以人為本的方法來治理新興科技。",
-        "en": "The UN Internet Governance Forum concluded its sessions in Nairobi, Kenya. As artificial intelligence transforms the digital realm while billions remain offline, participants emphasized the urgent need for inclusive, accountable, and human-centric approaches to govern emerging technologies worldwide."
+        "zh": "聯合國互聯網治理論壇在肯亞首都奈洛比圓滿落幕。面對人工智慧技術在全球的急速擴張，與此同時世界上仍有龐大人口處於離線狀態，與會代表強調整體數位與新興科技的治理必須更加注重包容性、當責性以及以人為本的核心價值。",
+        "en": "The Internet Governance Forum concluded in Nairobi, Kenya. As artificial intelligence transforms the global digital landscape while millions remain offline, participants emphasized the urgent need for more inclusive, accountable, and human-centred approaches to governing emerging technologies."
       },
       "source": {
         "id": "un_news",
@@ -130,7 +130,7 @@
         "en": "UN News",
         "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
         "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -144,41 +144,41 @@
     },
     {
       "id": "2026-12-19-4",
-      "sourceIndex": 1,
-      "sourceId": "state_dept",
+      "sourceIndex": 0,
+      "sourceId": "nasa",
       "region": "US",
-      "continent": "Europe",
-      "country": "Somalia",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-      "publishedAt": "2026-12-19T08:17:37+08:00",
+      "continent": "North America",
+      "country": "美國",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "publishedAt": "2026-12-19T13:05:00+08:00",
       "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
+        "zh": "space",
+        "en": "space"
       },
       "title": {
-        "zh": "美國國務院針對特定索馬利亞國民採取國安措施",
-        "en": "U.S. Department of State Announces Measures Concerning Certain Somali Nationals"
+        "zh": "美國航太總署發布針孔全景太陽全天紀錄影像",
+        "en": "NASA Features Pinhole Panorama Solargraph as Astronomy Picture of the Day"
       },
       "summary": {
-        "zh": "美國國務院助理助卿發表聲明，指出針對未能取得合法永久居民身分的索馬利亞難民採取審查與安全防範行動。",
-        "en": "The U.S. State Department issued a statement regarding determinations under the Immigration and Nationality Act concerning Somali nationals failed to acquire lawful permanent resident status."
+        "zh": "NASA每日天文圖片最新展示了一幅結合特殊針孔攝影技術與長期曝光的太陽全景攝影作品。",
+        "en": "NASA's Astronomy Picture of the Day showcases an innovative pinhole panorama solargraph capturing the Sun's trajectory over an extended duration."
       },
       "content": {
-        "zh": "美國國務院助理助卿 Dylan Johnson 發表聲明指出，國務卿馬可·魯比歐依據移民與國籍法相關授權，認定部分以難民身分入境美國卻未能取得合法永久居民身分的索馬利亞國民，對美國的外交政策與國家利益構成不利影響。這項決定將使國土安全部門得以進一步推動相關維安與身分處理程序。",
-        "en": "Assistant Secretary Dylan Johnson issued a statement noting that Secretary of State Marco Rubio, utilizing authorities under the Immigration and Nationality Act, determined that Somali nationals admitted as refugees who failed to gain lawful permanent resident status present adverse foreign policy implications for the U.S., enabling further homeland security measures."
+        "zh": "美國航太總署（NASA）今日的每日天文圖片（APOD）公開了一張名為「針孔全景太陽全天紀錄」的特色影像。該作品利用針孔攝影的長時間感光原理，生動地記錄了太陽在天空中運行的軌跡與獨特光影變化，向大眾推廣天文之美與科學觀察。",
+        "en": "NASA's Astronomy Picture of the Day (APOD) featured a pinhole panorama solargraph, highlighting a creative photographic technique that tracks the Sun's path across the sky over an extended period to showcase cosmic phenomena."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-        "publishedAt": "2026-12-19T08:17:37+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-19T13:05:00+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
+        "attribution": "NASA (RSS)"
       },
       "editorial": {
         "verified": true,
@@ -192,7 +192,7 @@
       "sourceId": "state_dept",
       "region": "US",
       "continent": "South America",
-      "country": "Cuba",
+      "country": "古巴",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
       "publishedAt": "2026-12-19T04:30:13+08:00",
       "category": {
@@ -200,16 +200,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "美擴大制裁古巴金融與工業經濟樞紐",
-        "en": "U.S. Expands Sanctions on Cuba's Financial and Economic Facilitators"
+        "zh": "美國擴大對古巴經濟支柱與金融網絡的制裁",
+        "en": "U.S. Expands Sanctions on Cuba's Financial and Economic Enablers"
       },
       "summary": {
-        "zh": "美國務院依據總統行政命令，宣布對古巴多名個人與實體實施新一輪經濟制裁，以打擊其對金融及能源部門的控制。",
-        "en": "The United States sanctioned additional individuals and entities linked to the Cuban regime's financial, manufacturing, and energy sectors under executive authorities."
+        "zh": "美方依據總統行政命令，針對古巴政權在金融、工業與能源領域的多個實體與個人實施進一步制裁。",
+        "en": "Invoking a presidential executive order, the United States has sanctioned multiple individuals and entities tied to Cuba's financial, manufacturing, and energy sectors."
       },
       "content": {
-        "zh": "美國國務卿馬可·魯比歐宣布，依據總統川普簽署的第14404號行政命令，針對古巴政權的金融協助者與經濟推手祭出進一步制裁。此次行動共制裁5名個人與11個實體，旨在切斷古巴政權對當地金融服務、工業製造以及能源等關鍵經濟部門的掌控，維護美國國家安全與外交政策利益。",
-        "en": "Secretary of State Marco Rubio announced further sanctions against five individuals and eleven entities under Executive Order 14404, targeting those sustaining the Cuban regime's control over financial services, industrial manufacturing, and energy sectors to protect U.S. national security."
+        "zh": "美國國務卿馬可·魯比歐宣布，依據總統川普簽署的行政命令，對多名與古巴政權密切相關的個人及實體展開新一輪制裁。本次制裁鎖定了解鞏固古巴當局對金融服務、工業製造與能源領域掌控權的關鍵財務協力者與經濟推動者。",
+        "en": "Secretary of State Marco Rubio announced new sanctions pursuant to a presidential executive order, targeting individuals and entities that perpetuate the Cuban regime's control over its financial services, industrial manufacturing, and energy sectors to curb actions threatening U.S. national security."
       },
       "source": {
         "id": "state_dept",
@@ -218,7 +218,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
         "publishedAt": "2026-12-19T04:30:13+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -235,8 +235,8 @@
       "sourceIndex": 5,
       "sourceId": "state_dept",
       "region": "US",
-      "continent": "Asia",
-      "country": "Iran",
+      "continent": "Europe",
+      "country": "伊朗",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
       "publishedAt": "2026-12-19T01:41:01+08:00",
       "category": {
@@ -244,16 +244,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "美國祭出新制裁打擊伊朗石油與石化產品貿易",
+        "zh": "美國針對伊朗石油與石化產品貿易祭出新一波制裁",
         "en": "U.S. Targets Iran's Petroleum and Petrochemical Trade with New Sanctions"
       },
       "summary": {
-        "zh": "美國政府透過「經濟化外行動」全面鎖定伊朗的石油與石化產品貿易管道，期盼截斷其資助海外恐怖活動與區域衝突的經濟命脈。",
-        "en": "The U.S. government imposed fresh sanctions on networks involved in Iran's petroleum and petrochemical trade as part of a campaign to disrupt funds used for regional aggression."
+        "zh": "作為經濟逐底行動的一部分，美國對涉及伊朗石油與石化產品交易的多個目標實施制裁，以切斷其資金來源。",
+        "en": "As part of Operation Economic Outcast, the U.S. has sanctioned entities involved in Iran's petroleum and petrochemical trade to cut off the regime's financial lifelines."
       },
       "content": {
-        "zh": "美國國務院宣布對多個參與伊朗石油及石化產品貿易的目標實施制裁。美方表示，伊朗政權長年透過此類貿易獲取非法資金，藉此攻擊鄰國、支援海外恐怖主義並壓迫國內人民。此項制裁屬於「經濟化外行動」整體政府戰略的一部分，旨在徹底切斷支撐伊朗政權運作的經濟命脈。",
-        "en": "The United States imposed sanctions on multiple entities involved in Iran's petroleum and petrochemical trade. Part of Operation Economic Outcast, the campaign aims to sever illicit revenue streams used by the Iranian regime to support regional instability, terrorism, and domestic repression."
+        "zh": "美國國務院針對伊朗的石油與石化產品貿易網絡發布新制裁措施。美方指出，德黑蘭當局利用這些貿易所產生的非法資金支持區域衝突、資助恐怖主義並壓迫國內人民，這項行動屬於美國全面切斷伊朗經濟命脈的戰略環節之一。",
+        "en": "The United States imposed sanctions on entities involved in Iran's petroleum and petrochemical product trade. According to the State Department, the Iranian regime uses illicit funds generated from this trade to back regional aggression and terrorism, forming part of a broader campaign to sever the regime's economic lifelines."
       },
       "source": {
         "id": "state_dept",
@@ -262,7 +262,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
         "publishedAt": "2026-12-19T01:41:01+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -280,7 +280,7 @@
       "sourceId": "state_dept",
       "region": "US",
       "continent": "Oceania",
-      "country": "Australia",
+      "country": "澳洲",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
       "publishedAt": "2026-12-19T00:40:38+08:00",
       "category": {
@@ -288,16 +288,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "美方聯手跨部會推動太空出口管制現代化",
-        "en": "U.S. Modernizes Space-Related Export Controls Across Agencies"
+        "zh": "美方與盟友同步推進太空國防出口管制現代化",
+        "en": "United States Modernizes Space-Related Export Controls and ITAR Categories"
       },
       "summary": {
-        "zh": "美國國務院與國防部及商務部合作發布期中最終規則，針對火箭、發射系統與航太科技更新國際武器管制清單。",
-        "en": "The U.S. State Department, alongside the Departments of War and Commerce, updated export controls on space technologies including launch systems and spacecraft."
+        "zh": "美國國務院聯手國防與商務部門修訂國際武器管制條例，調整太空科技與衛星項目的出口審查規範。",
+        "en": "The U.S. State Department, alongside defense and commerce partners, has updated space technology export controls under ITAR to streamline security and cooperation."
       },
       "content": {
-        "zh": "美國國務院聯合國防部與商務部，針對太空科技相關出口管制進行現代化改革。國務院已發布一項期中最終規則，修訂國際武器管制條例（ITAR）中關於火箭、發射系統與航太載具等項目的規範。這項調整落實了近期90天內進行的法規衝刺檢討，廣納各方專業意見以平衡國家安全與科技發展。",
-        "en": "The Department of State partnered with the Departments of War and Commerce to modernize space technology export controls. Issuing an interim final rule revising ITAR categories for rockets, launch systems, and spacecraft, the update reflects a comprehensive interagency review to streamline regulations."
+        "zh": "美國國務院會同國防與商務部針對太空科技出口管制進行現代化改革，發布臨時最終規則修訂國際武器管制條例（ITAR）中的第四類與第十五類項目。這項涵蓋火箭、發射系統與航太載具的政策調整，旨在因應包含印太區域在內的全球戰略盟友合作與科技安全需求。",
+        "en": "The U.S. Department of State, partnering with defense and commerce agencies, modernized export controls on space technologies by revising ITAR categories for rockets, launch systems, and spacecraft, reflecting international stakeholder inputs and strategic alignment with allies."
       },
       "source": {
         "id": "state_dept",
@@ -306,7 +306,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
         "publishedAt": "2026-12-19T00:40:38+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -326,7 +326,7 @@
       "sourceId": "nstc",
       "region": "TW",
       "continent": "Asia",
-      "country": "Taiwan",
+      "country": "台灣",
       "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
       "publishedAt": "2026-12-15T14:00:00+08:00",
       "category": {
@@ -334,16 +334,16 @@
         "en": "science"
       },
       "title": {
-        "zh": "國科會公布國外短期研究補助名單",
-        "en": "NSTC Announces Short-Term Overseas Research Grants"
+        "zh": "台灣國科會公布最新海外短期研究補助名單",
+        "en": "NSTC Announces Latest Grants for Overseas Short-Term Research"
       },
       "summary": {
-        "zh": "國家科學及技術委員會正式公告116年度科學與技術人員前往國外短期研究的核定通過名單，並提醒相關申請與補助經費的作業要點及聯繫窗口。",
-        "en": "The National Science and Technology Council released the approved list of short-term overseas research grants for scientific and technical personnel for fiscal year 116, along with administrative guidelines."
+        "zh": "國家科學及技術委員會正式發布年度科學與技術人員赴國外短期研究的核定名單，並提醒相關申請與經費核銷規範。",
+        "en": "Taiwan's National Science and Technology Committee has released the approved list of grants for science and technology personnel pursuing short-term research abroad."
       },
       "content": {
-        "zh": "國家科學及技術委員會已發布116年度「科學與技術人員國外短期研究」的核定名單。申請人可參閱相關附件查閱審查結果，並依循科學與技術人員國外短期研究作業要點辦理後續經費申請事宜。如有系統操作或業務疑問，可洽詢相關承辦人員與資訊客服。",
-        "en": "The National Science and Technology Council has officially announced the approved candidates for the 116th fiscal year short-term overseas research grants for science and technology personnel. Applicants can check the results and follow the operational guidelines for funding processing. Technical support and inquiry contacts are also provided for system operations."
+        "zh": "國家科學及技術委員會近日公告了最新一年度的補助科學與技術人員國外短期研究核定名單。相關申請人可參閱官方公布的附件檔案以確認審查結果，並留意經費支用與相關作業要點之規定，若有行政或系統操作疑問亦有專線可供諮詢。",
+        "en": "Taiwan's National Science and Technology Committee (NSTC) has officially announced the approved list for its annual overseas short-term research grants for science and technology personnel. Applicants can check the attached documentation for the review results and are advised to follow relevant operational guidelines and funding regulations."
       },
       "source": {
         "id": "nstc",
@@ -352,7 +352,7 @@
         "en": "國家科學及技術委員會",
         "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
         "publishedAt": "2026-12-15T14:00:00+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -366,41 +366,41 @@
     },
     {
       "id": "2026-12-19-2",
-      "sourceIndex": 0,
-      "sourceId": "nasa",
+      "sourceIndex": 1,
+      "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
-      "country": "United States",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-19T13:05:00+08:00",
+      "country": "美國",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+      "publishedAt": "2026-12-19T08:17:37+08:00",
       "category": {
-        "zh": "space",
-        "en": "space"
+        "zh": "diplomacy",
+        "en": "diplomacy"
       },
       "title": {
-        "zh": "NASA每日天文圖片展現針孔全景太陽照",
-        "en": "NASA APOD Features Pinhole Panorama Solargraph"
+        "zh": "美國務院宣布針對索馬利亞難民身份的國安新舉措",
+        "en": "U.S. Department of State Announces Public Safety Measures Regarding Certain Somali Nationals"
       },
       "summary": {
-        "zh": "美國太空總署的每日天文圖片欄位分享了結合針孔成像與全景技術的太陽軌跡攝影，向大眾展現探索宇宙奧祕的獨特視角。",
-        "en": "NASA's Astronomy Picture of the Day highlights a unique pinhole panorama solargraph, offering a creative window into cosmic observation."
+        "zh": "美國政府依據移民法採取相應安全行動，評估部分未能取得永久居留權的索馬利亞籍人士可能對外交政策構成風險。",
+        "en": "The U.S. government is implementing security actions under the Immigration and Nationality Act, determining that certain Somali refugees who failed to gain lawful permanent residence present foreign policy challenges."
       },
       "content": {
-        "zh": "美國太空總署（NASA）的每日天文圖片（APOD）專欄於12月19日推出最新的宇宙影像。此次展示的是利用針孔全景技術拍攝的太陽軌跡攝影作品，由專業天文學家撰寫解說，持續向全球推廣天文科學與宇宙探索的樂趣。",
-        "en": "NASA's Astronomy Picture of the Day (APOD) for December 19 features a creative pinhole panorama solargraph. Accompanied by explanations from professional astronomers, the daily feature continues to inspire public interest in astronomy and cosmic exploration."
+        "zh": "美國國務院助理署長迪倫·強森發表聲明指出，國務卿馬可·魯比歐依據移民與國籍法權限作出認定，部分曾以難民身分入境美國但未能獲得合法永久居留權的索馬利亞國民，對美國的外交政策與國家利益構成了潛在的安全挑戰，相關部門將據此推動後續管制程序。",
+        "en": "Assistant Secretary Dylan Johnson issued a statement noting that Secretary of State Marco Rubio, using authorities under the Immigration and Nationality Act, determined that certain Somali nationals admitted as refugees who failed to secure lawful permanent residency present serious adverse foreign policy consequences for the United States, prompting further administrative steps by the Department of Homeland Security."
       },
       "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-19T13:05:00+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "NASA (RSS)"
+        "attribution": "U.S. Department of State (RSS)"
       },
       "editorial": {
         "verified": true,
@@ -414,7 +414,7 @@
       "sourceId": "un_news",
       "region": "UN",
       "continent": "Africa",
-      "country": "Kenya",
+      "country": "肯亞",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
       "publishedAt": "2026-12-18T20:00:00+08:00",
       "category": {
@@ -422,16 +422,16 @@
         "en": "global"
       },
       "title": {
-        "zh": "網際網路治理論壇奈洛比閉幕關注包容性AI",
-        "en": "Internet Governance Forum Concludes in Nairobi with Focus on Inclusive AI"
+        "zh": "聯合國互聯網治理論壇於奈洛比閉幕 聚焦人工智慧包容性",
+        "en": "UN Internet Governance Forum Concludes in Nairobi with Calls for Inclusive AI"
       },
       "summary": {
-        "zh": "聯合國網際網路治理論壇在肯亞奈洛比落幕，各界在會中呼籲正視全球數位落差，並推動以人為本且具透明度的人工智慧治理機制。",
-        "en": "The Internet Governance Forum wrapped up in Nairobi, Kenya, with global calls for inclusive, human-centric governance of emerging technologies as AI transforms the digital landscape."
+        "zh": "在人工智慧快速發展的背景下，聯合國互聯網治理論壇在肯亞首都閉幕，各界呼籲建立更具包容性與人本導向的數位治理機制。",
+        "en": "As artificial intelligence reshapes the digital world, the UN Internet Governance Forum wrapped up in Nairobi, emphasizing inclusive, accountable, and human-centric tech governance."
       },
       "content": {
-        "zh": "聯合國網際網路治理論壇在肯亞首都奈洛比圓滿落幕。面對人工智慧技術快速重塑數位環境，同時伴隨全球仍有數以億計人口未能上網的挑戰，與會代表一致呼籲國際社會應採取更具包容性、當責性以及以人為本的方法來治理新興科技。",
-        "en": "The UN Internet Governance Forum concluded its sessions in Nairobi, Kenya. As artificial intelligence transforms the digital realm while billions remain offline, participants emphasized the urgent need for inclusive, accountable, and human-centric approaches to govern emerging technologies worldwide."
+        "zh": "聯合國互聯網治理論壇在肯亞首都奈洛比圓滿落幕。面對人工智慧技術在全球的急速擴張，與此同時世界上仍有龐大人口處於離線狀態，與會代表強調整體數位與新興科技的治理必須更加注重包容性、當責性以及以人為本的核心價值。",
+        "en": "The Internet Governance Forum concluded in Nairobi, Kenya. As artificial intelligence transforms the global digital landscape while millions remain offline, participants emphasized the urgent need for more inclusive, accountable, and human-centred approaches to governing emerging technologies."
       },
       "source": {
         "id": "un_news",
@@ -440,7 +440,7 @@
         "en": "UN News",
         "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
         "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -454,41 +454,41 @@
     },
     {
       "id": "2026-12-19-4",
-      "sourceIndex": 1,
-      "sourceId": "state_dept",
+      "sourceIndex": 0,
+      "sourceId": "nasa",
       "region": "US",
-      "continent": "Europe",
-      "country": "Somalia",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-      "publishedAt": "2026-12-19T08:17:37+08:00",
+      "continent": "North America",
+      "country": "美國",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "publishedAt": "2026-12-19T13:05:00+08:00",
       "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
+        "zh": "space",
+        "en": "space"
       },
       "title": {
-        "zh": "美國國務院針對特定索馬利亞國民採取國安措施",
-        "en": "U.S. Department of State Announces Measures Concerning Certain Somali Nationals"
+        "zh": "美國航太總署發布針孔全景太陽全天紀錄影像",
+        "en": "NASA Features Pinhole Panorama Solargraph as Astronomy Picture of the Day"
       },
       "summary": {
-        "zh": "美國國務院助理助卿發表聲明，指出針對未能取得合法永久居民身分的索馬利亞難民採取審查與安全防範行動。",
-        "en": "The U.S. State Department issued a statement regarding determinations under the Immigration and Nationality Act concerning Somali nationals failed to acquire lawful permanent resident status."
+        "zh": "NASA每日天文圖片最新展示了一幅結合特殊針孔攝影技術與長期曝光的太陽全景攝影作品。",
+        "en": "NASA's Astronomy Picture of the Day showcases an innovative pinhole panorama solargraph capturing the Sun's trajectory over an extended duration."
       },
       "content": {
-        "zh": "美國國務院助理助卿 Dylan Johnson 發表聲明指出，國務卿馬可·魯比歐依據移民與國籍法相關授權，認定部分以難民身分入境美國卻未能取得合法永久居民身分的索馬利亞國民，對美國的外交政策與國家利益構成不利影響。這項決定將使國土安全部門得以進一步推動相關維安與身分處理程序。",
-        "en": "Assistant Secretary Dylan Johnson issued a statement noting that Secretary of State Marco Rubio, utilizing authorities under the Immigration and Nationality Act, determined that Somali nationals admitted as refugees who failed to gain lawful permanent resident status present adverse foreign policy implications for the U.S., enabling further homeland security measures."
+        "zh": "美國航太總署（NASA）今日的每日天文圖片（APOD）公開了一張名為「針孔全景太陽全天紀錄」的特色影像。該作品利用針孔攝影的長時間感光原理，生動地記錄了太陽在天空中運行的軌跡與獨特光影變化，向大眾推廣天文之美與科學觀察。",
+        "en": "NASA's Astronomy Picture of the Day (APOD) featured a pinhole panorama solargraph, highlighting a creative photographic technique that tracks the Sun's path across the sky over an extended period to showcase cosmic phenomena."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-        "publishedAt": "2026-12-19T08:17:37+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-19T13:05:00+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
+        "attribution": "NASA (RSS)"
       },
       "editorial": {
         "verified": true,
@@ -502,7 +502,7 @@
       "sourceId": "state_dept",
       "region": "US",
       "continent": "South America",
-      "country": "Cuba",
+      "country": "古巴",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
       "publishedAt": "2026-12-19T04:30:13+08:00",
       "category": {
@@ -510,16 +510,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "美擴大制裁古巴金融與工業經濟樞紐",
-        "en": "U.S. Expands Sanctions on Cuba's Financial and Economic Facilitators"
+        "zh": "美國擴大對古巴經濟支柱與金融網絡的制裁",
+        "en": "U.S. Expands Sanctions on Cuba's Financial and Economic Enablers"
       },
       "summary": {
-        "zh": "美國務院依據總統行政命令，宣布對古巴多名個人與實體實施新一輪經濟制裁，以打擊其對金融及能源部門的控制。",
-        "en": "The United States sanctioned additional individuals and entities linked to the Cuban regime's financial, manufacturing, and energy sectors under executive authorities."
+        "zh": "美方依據總統行政命令，針對古巴政權在金融、工業與能源領域的多個實體與個人實施進一步制裁。",
+        "en": "Invoking a presidential executive order, the United States has sanctioned multiple individuals and entities tied to Cuba's financial, manufacturing, and energy sectors."
       },
       "content": {
-        "zh": "美國國務卿馬可·魯比歐宣布，依據總統川普簽署的第14404號行政命令，針對古巴政權的金融協助者與經濟推手祭出進一步制裁。此次行動共制裁5名個人與11個實體，旨在切斷古巴政權對當地金融服務、工業製造以及能源等關鍵經濟部門的掌控，維護美國國家安全與外交政策利益。",
-        "en": "Secretary of State Marco Rubio announced further sanctions against five individuals and eleven entities under Executive Order 14404, targeting those sustaining the Cuban regime's control over financial services, industrial manufacturing, and energy sectors to protect U.S. national security."
+        "zh": "美國國務卿馬可·魯比歐宣布，依據總統川普簽署的行政命令，對多名與古巴政權密切相關的個人及實體展開新一輪制裁。本次制裁鎖定了解鞏固古巴當局對金融服務、工業製造與能源領域掌控權的關鍵財務協力者與經濟推動者。",
+        "en": "Secretary of State Marco Rubio announced new sanctions pursuant to a presidential executive order, targeting individuals and entities that perpetuate the Cuban regime's control over its financial services, industrial manufacturing, and energy sectors to curb actions threatening U.S. national security."
       },
       "source": {
         "id": "state_dept",
@@ -528,7 +528,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
         "publishedAt": "2026-12-19T04:30:13+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -545,8 +545,8 @@
       "sourceIndex": 5,
       "sourceId": "state_dept",
       "region": "US",
-      "continent": "Asia",
-      "country": "Iran",
+      "continent": "Europe",
+      "country": "伊朗",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
       "publishedAt": "2026-12-19T01:41:01+08:00",
       "category": {
@@ -554,16 +554,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "美國祭出新制裁打擊伊朗石油與石化產品貿易",
+        "zh": "美國針對伊朗石油與石化產品貿易祭出新一波制裁",
         "en": "U.S. Targets Iran's Petroleum and Petrochemical Trade with New Sanctions"
       },
       "summary": {
-        "zh": "美國政府透過「經濟化外行動」全面鎖定伊朗的石油與石化產品貿易管道，期盼截斷其資助海外恐怖活動與區域衝突的經濟命脈。",
-        "en": "The U.S. government imposed fresh sanctions on networks involved in Iran's petroleum and petrochemical trade as part of a campaign to disrupt funds used for regional aggression."
+        "zh": "作為經濟逐底行動的一部分，美國對涉及伊朗石油與石化產品交易的多個目標實施制裁，以切斷其資金來源。",
+        "en": "As part of Operation Economic Outcast, the U.S. has sanctioned entities involved in Iran's petroleum and petrochemical trade to cut off the regime's financial lifelines."
       },
       "content": {
-        "zh": "美國國務院宣布對多個參與伊朗石油及石化產品貿易的目標實施制裁。美方表示，伊朗政權長年透過此類貿易獲取非法資金，藉此攻擊鄰國、支援海外恐怖主義並壓迫國內人民。此項制裁屬於「經濟化外行動」整體政府戰略的一部分，旨在徹底切斷支撐伊朗政權運作的經濟命脈。",
-        "en": "The United States imposed sanctions on multiple entities involved in Iran's petroleum and petrochemical trade. Part of Operation Economic Outcast, the campaign aims to sever illicit revenue streams used by the Iranian regime to support regional instability, terrorism, and domestic repression."
+        "zh": "美國國務院針對伊朗的石油與石化產品貿易網絡發布新制裁措施。美方指出，德黑蘭當局利用這些貿易所產生的非法資金支持區域衝突、資助恐怖主義並壓迫國內人民，這項行動屬於美國全面切斷伊朗經濟命脈的戰略環節之一。",
+        "en": "The United States imposed sanctions on entities involved in Iran's petroleum and petrochemical product trade. According to the State Department, the Iranian regime uses illicit funds generated from this trade to back regional aggression and terrorism, forming part of a broader campaign to sever the regime's economic lifelines."
       },
       "source": {
         "id": "state_dept",
@@ -572,7 +572,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
         "publishedAt": "2026-12-19T01:41:01+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -590,7 +590,7 @@
       "sourceId": "state_dept",
       "region": "US",
       "continent": "Oceania",
-      "country": "Australia",
+      "country": "澳洲",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
       "publishedAt": "2026-12-19T00:40:38+08:00",
       "category": {
@@ -598,16 +598,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "美方聯手跨部會推動太空出口管制現代化",
-        "en": "U.S. Modernizes Space-Related Export Controls Across Agencies"
+        "zh": "美方與盟友同步推進太空國防出口管制現代化",
+        "en": "United States Modernizes Space-Related Export Controls and ITAR Categories"
       },
       "summary": {
-        "zh": "美國國務院與國防部及商務部合作發布期中最終規則，針對火箭、發射系統與航太科技更新國際武器管制清單。",
-        "en": "The U.S. State Department, alongside the Departments of War and Commerce, updated export controls on space technologies including launch systems and spacecraft."
+        "zh": "美國國務院聯手國防與商務部門修訂國際武器管制條例，調整太空科技與衛星項目的出口審查規範。",
+        "en": "The U.S. State Department, alongside defense and commerce partners, has updated space technology export controls under ITAR to streamline security and cooperation."
       },
       "content": {
-        "zh": "美國國務院聯合國防部與商務部，針對太空科技相關出口管制進行現代化改革。國務院已發布一項期中最終規則，修訂國際武器管制條例（ITAR）中關於火箭、發射系統與航太載具等項目的規範。這項調整落實了近期90天內進行的法規衝刺檢討，廣納各方專業意見以平衡國家安全與科技發展。",
-        "en": "The Department of State partnered with the Departments of War and Commerce to modernize space technology export controls. Issuing an interim final rule revising ITAR categories for rockets, launch systems, and spacecraft, the update reflects a comprehensive interagency review to streamline regulations."
+        "zh": "美國國務院會同國防與商務部針對太空科技出口管制進行現代化改革，發布臨時最終規則修訂國際武器管制條例（ITAR）中的第四類與第十五類項目。這項涵蓋火箭、發射系統與航太載具的政策調整，旨在因應包含印太區域在內的全球戰略盟友合作與科技安全需求。",
+        "en": "The U.S. Department of State, partnering with defense and commerce agencies, modernized export controls on space technologies by revising ITAR categories for rockets, launch systems, and spacecraft, reflecting international stakeholder inputs and strategic alignment with allies."
       },
       "source": {
         "id": "state_dept",
@@ -616,7 +616,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
         "publishedAt": "2026-12-19T00:40:38+08:00",
-        "accessedAt": "2026-12-19T15:04:11+08:00",
+        "accessedAt": "2026-12-19T15:23:22+08:00",
         "status": "verified",
         "license": "open-source-rss",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -630,10 +630,10 @@
     }
   ],
   "taiwanImpact": {
-    "security": "編輯分析：美國國務院針對伊朗石油貿易祭出制裁，並對古巴及索馬利亞相關議題展現強硬立場，同時推動太空出口管制現代化，這顯示美國在全球地緣政治與關鍵技術防範上的收緊態勢，有助於進一步壓制威權政權的區域擴張，對印太及全球安全環境帶來穩定效果。",
-    "energy": "編輯分析：美方擴大對伊朗石化與石油貿易的打擊力度，可能對全球能源供應鏈與市場價格波動產生短期心理與實質影響，臺灣作為高度依賴能源進口的經濟體，需密切關注國際油價及相關制裁衍生之供應鏈合規風險。",
-    "finance": "編輯分析：美國對多國實施經濟制裁與出口管制更新，將提高跨國企業在合規審查方面的成本。臺灣金融機構與相關科技供應鏈在進行國際貿易與海外投資時，必須更加嚴格執行洗錢防制與制裁名單過濾，以避免誤踩法規紅線。",
-    "tech": "編輯分析：美國國務院與商務部等單位合作推進太空與航太相關出口管制（ITAR）現代化，涵蓋火箭與發射系統。臺灣在太空科技、衛星零組件與精密製造領域若與美方有合作專案，需同步檢視相關法規調整，確保技術輸出與供應鏈合作順暢。",
-    "conclusion": "編輯分析：總體而言，美國當前的一系列外交與安全政策重組，凸顯其在科技安全、能源封鎖與傳統外交防線上的全面整合。臺灣在其中扮演民主供應鏈的重要夥伴，應持續強化法規遵循，並在國科會等單位推動的科研交流基礎上，深化與理念相近國家的科技與安全協作。"
+    "security": "美國針對伊朗與古巴擴大制裁，並完成太空相關出口管制（ITAR）的修訂，將進一步牽動全球高科技供應鏈與國防物資的流通審查，台灣的航太與精密機械產業在對美合作與原物料合規上需密切關注法規變動。",
+    "energy": "美方持續封鎖伊朗石油與石化產品貿易，國際能源市場的供應鏈重組壓力增加，台灣在進口能源與石化原料成本上面臨潛在的價格波動風險。",
+    "finance": "美國強化對多國金融協力者的制裁行動，跨國企業在進行涉及美洲與中東地區的跨境匯款與貿易融資時，合規審查的嚴格程度將持續提高。",
+    "tech": "聯合國互聯網治理論壇強調AI應具備包容性與人本導向，加上美國對太空科技出口管制的更新，台灣作為全球科技供應鏈樞紐，未來在發展人工智慧治理與太空衛星零組件研發時，需同步對齊國際標準。",
+    "conclusion": "整體而言，美國的外交與出口管制新政對台灣的科技研發與經貿合規帶來新的挑戰，產官學界應強化風險管控並深化與理念相近國家的技術合作。"
   }
 }
