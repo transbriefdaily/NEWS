@@ -64,16 +64,16 @@
         "en": "diplomacy"
       },
       "title": {
-        "zh": "國務院助理國務卿發表聲明，採取外交與國安維護措施",
-        "en": "Assistant Secretary Statement on National Interests and Public Safety Actions"
+        "zh": "美國國務院公布涉及特定外國人的公共安全與國家利益聲明",
+        "en": "U.S. State Department Issues Statement on Public Safety and National Interests"
       },
       "summary": {
-        "zh": "美國國務院針對特定難民身份採取新措施，強調基於國家利益與公共安全的考量。",
-        "en": "The U.S. State Department announces determinations regarding specific foreign nationals to protect public safety and national interests."
+        "zh": "美國國務院發布一份涉及特定外國人的聲明，援引《移民與國籍法》相關授權，並表示措施與公共安全及國家利益有關。",
+        "en": "The U.S. State Department issued a statement concerning certain foreign nationals under authorities related to the Immigration and Nationality Act, citing public safety and national interests."
       },
       "content": {
-        "zh": "美國國務院助理國務卿發表相關聲明，指出基於移民與國籍法相關授權，針對未取得合法永久居民身份的特定群體採取必要處置，以維護國家安全與外交利益。",
-        "en": "The U.S. Department of State issued a statement regarding determinations under the Immigration and Nationality Act concerning certain foreign nationals, aimed at safeguarding national interests."
+        "zh": "美國國務院助理國務卿發表聲明，表示相關決定是依據《移民與國籍法》的授權作出。聲明涉及特定外國人，並將措施說明為維護公共安全、國家利益與外交利益的一部分。官方原文未在本頁摘要中提供完整的個案背景與後續程序，讀者應以美國國務院原始聲明為準。",
+        "en": "The U.S. State Department issued a statement saying that the relevant determinations were made under authorities related to the Immigration and Nationality Act. The statement concerns certain foreign nationals and presents the actions as part of efforts to protect public safety, national interests, and diplomatic interests. The original statement should be consulted for the full case background and next steps."
       },
       "source": {
         "id": "state_dept",
