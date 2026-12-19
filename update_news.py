@@ -334,7 +334,7 @@ def source_license(source: dict[str, str]) -> tuple[str, str]:
     return "來源網站條款，請以原始來源頁為準", source["url"]
 
 def discover_model_v1beta(api_key: str) -> str:
-    """Query v1beta models list and pick a supported generateContent model."""
+    """Query v1beta and return only a currently listed text-generation model."""
     api_version = "v1beta"
     list_url = f"{GEMINI_BASE_URL}/{api_version}/models?pageSize=1000"
     request = urllib.request.Request(
@@ -356,7 +356,11 @@ def discover_model_v1beta(api_key: str) -> str:
         if "generateContent" not in methods:
             continue
         name = str(item.get("name", "")).removeprefix("models/").strip()
-        if name:
+        lowered = name.lower()
+        # 只保留文字模型；排除圖片、嵌入、影片、TTS 與 2.5 舊模型。
+        if name and not name.startswith("gemini-2.5-") and not any(
+            tag in lowered for tag in ("embedding", "imagen", "veo", "tts", "audio", "image")
+        ):
             supported.append(name)
 
     global DISCOVERED_MODELS
@@ -367,34 +371,25 @@ def discover_model_v1beta(api_key: str) -> str:
     if preferred and preferred in supported:
         return preferred
 
-    # Google 已回覆 Gemini 2.5 系列不再提供給新使用者；改用目前指定的 3.5 Flash Lite。
+    # 只從本次 API 實際回傳的清單挑選，不呼叫猜測或過時 ID。
     preferred_order = (
-        "gemini-3.5-flash-lite",
         "gemini-flash-lite-latest",
-        "gemini-3.1-flash-lite-preview",
         "gemini-flash-latest",
         "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite-preview",
         "gemini-3.1-pro-preview",
     )
-    for candidate in preferred_order:
-        if candidate in supported:
-            return candidate
-
-    stable_candidates = [
-        m
-        for m in supported
-        if not m.startswith("gemini-2.5-")
-        and not any(
-            tag in m.lower()
-            for tag in ("preview", "experimental", "latest", "embedding", "imagen", "veo")
-        )
-    ]
-    if stable_candidates:
-        return stable_candidates[0]
-    if supported:
-        return supported[0]
-
-    raise RuntimeError("v1beta models list 沒有任何支援 generateContent 的模型")
+    ordered = [name for name in preferred_order if name in supported]
+    ordered.extend(name for name in supported if name not in ordered and ("flash" in name.lower() or "pro" in name.lower()))
+    if not ordered:
+        raise RuntimeError("v1beta 沒有可用的 Gemini 文字生成模型")
+    DISCOVERED_MODELS[:] = ordered
+    preferred = os.environ.get("GEMINI_MODEL", "").strip()
+    if preferred and preferred in ordered:
+        return preferred
+    if preferred and preferred not in ordered:
+        print(f"WARN: GEMINI_MODEL={preferred} 不在本次 API 清單，忽略並改用 {ordered[0]}")
+    return ordered[0]
 
 
 def extract_json_object(text: str) -> dict[str, Any]:
@@ -450,20 +445,10 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         },
     )
 
-    # 模型輪替：遇到 404、429、500、502、503 或網路錯誤就換下一模型；至少嘗試 12 次。
-    preferred = [
-        "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-3.1-flash-lite-preview",
-        "gemini-flash-latest", "gemini-3-flash-preview", "gemini-3.1-pro-preview",
-        "gemini-3.1-flash-preview", "gemini-3.1-pro-preview-customtools",
-    ]
-    candidates = []
-    for candidate in [model] + preferred + DISCOVERED_MODELS:
-        if candidate.startswith("gemini-2.5-") or candidate in candidates:
-            continue
-        if candidate not in candidates:
-            candidates.append(candidate)
+    # 只在本次 ListModels 實際回傳的文字模型中輪替；至少嘗試 12 次。
+    candidates = list(dict.fromkeys([model] + DISCOVERED_MODELS))
     if not candidates:
-        candidates = [model]
+        raise RuntimeError("沒有可供 generateContent 使用的已驗證模型")
 
     last_detail = ""
     payload: dict[str, Any] = {}
@@ -497,8 +482,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 detail = repr(exc)
             last_detail = detail
             print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
-            # 404、429、5xx 都換模型；其他 HTTP 錯誤也不中止輪替。
-            time.sleep(min(3 + attempt, 12))
+            # 短退避後換模型，避免 12 次輪替超過 Actions 時限。
+            time.sleep(min(1 + 2 ** min(attempt, 2), 6))
             continue
         except (urllib.error.URLError, TimeoutError) as exc:
             last_detail = str(exc)
@@ -515,7 +500,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             last_detail = repr(exc)
             print(f"WARN: 模型 {current_model} 發生未預期錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
             try:
-                time.sleep(min(3 + attempt, 12))
+                time.sleep(min(1 + 2 ** min(attempt, 2), 6))
             except Exception:
                 pass
             continue
