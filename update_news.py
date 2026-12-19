@@ -199,6 +199,19 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
             if len(collected) >= 8:
                 break
 
+    if len(collected) < 5:
+        for source in SOURCE_CATALOG:
+            entries = fetch_feed_articles(source, max_items=5)
+            for entry in entries:
+                if any(x.get("url") == entry.get("url") for x in collected):
+                    continue
+                entry["sourceIndex"] = len(collected)
+                collected.append(entry)
+                if len(collected) >= 5:
+                    break
+            if len(collected) >= 5:
+                break
+
     return collected
 
 
@@ -424,7 +437,7 @@ def main() -> int:
                     "url": source_url,
                     "publishedAt": published_at,
                     "accessedAt": accessed_at,
-                    "status": "ok",
+                    "status": "verified",
                     "license": "open-source-rss",
                     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
                     "attribution": f"{source_name} (RSS)",
