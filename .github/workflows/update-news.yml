@@ -42,7 +42,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: 抓取、查證並產生五則雙語新聞
+      - name: 抓取、查證並產生七則雙語新聞
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 update_news.py
