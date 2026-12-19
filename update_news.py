@@ -549,7 +549,19 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 pass
             continue
     else:
-        raise RuntimeError(f"Gemini 已嘗試 {max_attempts} 次，仍只累積 {len(collected_stories)}/7 則有效新聞：{last_detail}")
+        # 第 10 次仍不足 7 則時，不要直接丟出錯誤。
+        # 將已累積的有效新聞交回 main()，讓它繼續執行合法歷史新聞補位。
+        # 若歷史補位仍不足，main() 會保留上一版，並讓下一個排程時段重新嘗試。
+        print(
+            f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
+            f"{len(collected_stories)}/7 則；交由歷史補位處理。最後狀態：{last_detail}"
+        )
+        return {
+            "stories": collected_stories,
+            "hook": "",
+            "taiwanImpact": {},
+            "taiwanImpactEn": {},
+        }
 
     try:
         text = payload["candidates"][0]["content"]["parts"][0]["text"]
@@ -833,9 +845,14 @@ def main() -> int:
         if fallback_stories:
             print(f"WARN: 本次新抓取不足 7 則，已使用最近成功版本補位 {len(fallback_stories)} 則")
     if len(enriched_stories) < 7:
-        raise RuntimeError(
-            f"去重與跨分類篩選及歷史補位後仍不足 7 則（目前 {len(enriched_stories)} 則），安全中止更新"
+        # 本時段不發布不完整版本，保留 checkout 取得的上一版 news.json。
+        # GitHub Actions 會繼續完成驗證與建置；下一個 07:00／12:00／18:00
+        # 排程會重新抓取，不會因本次 API 暫時性 429、503 或逾時而中斷整個流程。
+        print(
+            f"INFO: 第 10 次累積與歷史補位後仍只有 {len(enriched_stories)}/7 則；"
+            "本時段保留上一版，等待下個時段重新嘗試。"
         )
+        return 0
 
     validate_editorial_set(enriched_stories)
 
