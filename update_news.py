@@ -422,7 +422,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "不要把沒有明確地理關聯的新聞硬標成某一洲。優先遵循每篇文章提供的 continentHint；本版必須至少有一篇 continent=Oceania，且必須是真正與澳洲、紐西蘭或太平洋島國相關的文章。"
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。"
             "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析。"
-            "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
+            "回傳純JSON（不要加說明文字），必須有完整 7 個 stories，不能只回傳 5 或 6 個，也不能重複 sourceIndex：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
         )
@@ -431,7 +431,11 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     body = json.dumps(
         {
             "contents": [{"parts": [{"text": prompt_text}]}],
-            "generationConfig": {"responseMimeType": "application/json"},
+            "generationConfig": {
+                "responseMimeType": "application/json",
+                "maxOutputTokens": 8192,
+                "temperature": 0.2,
+            },
         },
         ensure_ascii=False,
     ).encode("utf-8")
@@ -470,10 +474,17 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 payload = json.loads(response.read().decode("utf-8"))
             try:
                 response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
-                return extract_json_object(response_text)
+                parsed = extract_json_object(response_text)
+                returned_stories = parsed.get("stories")
+                if not isinstance(returned_stories, list) or len(returned_stories) < 7:
+                    raise ValueError(f"stories 不足 7 則（目前 {len(returned_stories) if isinstance(returned_stories, list) else 0} 則）")
+                returned_indices = [item.get("sourceIndex") for item in returned_stories if isinstance(item, dict)]
+                if len(returned_indices) < 7 or len(set(returned_indices)) != len(returned_indices):
+                    raise ValueError("stories 的 sourceIndex 不足 7 個或有重複")
+                return parsed
             except Exception as exc:
                 last_detail = repr(exc)
-                print(f"WARN: 模型 {current_model} 回應內容無法解析（第 {attempt + 1}/{max_attempts} 次），換下一個模型")
+                print(f"WARN: 模型 {current_model} 回應不合格（第 {attempt + 1}/{max_attempts} 次）：{exc}，換下一個模型")
                 continue
         except urllib.error.HTTPError as exc:
             try:
@@ -488,7 +499,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         except (urllib.error.URLError, TimeoutError) as exc:
             last_detail = str(exc)
             print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
-            time.sleep(min(3 + attempt, 12))
+            time.sleep(min(1 + 2 ** min(attempt, 2), 6))
             continue
         except json.JSONDecodeError as exc:
             last_detail = str(exc)
