@@ -450,7 +450,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         },
     )
 
-    # 只在本次 ListModels 實際回傳的文字模型中輪替；至少嘗試 12 次。
+    # 只在本次 ListModels 實際回傳的文字模型中輪替；每個時段最多嘗試 25 次。
     candidates = list(dict.fromkeys([model] + DISCOVERED_MODELS))
     if not candidates:
         raise RuntimeError("沒有可供 generateContent 使用的已驗證模型")
@@ -462,8 +462,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     collected_sources: dict[str, int] = {}
     collected_categories: dict[str, int] = {}
     payload: dict[str, Any] = {}
-    # 使用者要求最多 10 次；每次的有效部分都保留，直到累積滿 7 則。
-    max_attempts = 10
+    # 每個時段最多嘗試 25 次；每次的有效部分都保留，直到累積滿 7 則。
+    max_attempts = 25
     for attempt in range(max_attempts):
         current_model = candidates[attempt % len(candidates)]
         current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
@@ -549,12 +549,11 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 pass
             continue
     else:
-        # 第 10 次仍不足 7 則時，不要直接丟出錯誤。
-        # 將已累積的有效新聞交回 main()，讓它繼續執行合法歷史新聞補位。
-        # 若歷史補位仍不足，main() 會保留上一版，並讓下一個排程時段重新嘗試。
+        # 第 25 次仍不足 7 則時，不要寫入不完整版本。
+        # 將已累積結果交回 main()；main() 會保留上一版，等待下一時段重試。
         print(
             f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
-            f"{len(collected_stories)}/7 則；交由歷史補位處理。最後狀態：{last_detail}"
+            f"{len(collected_stories)}/7 則；本時段不發布，保留上一版。最後狀態：{last_detail}"
         )
         return {
             "stories": collected_stories,
@@ -731,17 +730,29 @@ def main() -> int:
     today_str = now.strftime("%Y-%m-%d")
     articles = collect_diverse_articles()
     if len(articles) < 7:
-        raise RuntimeError(f"可用白名單來源不足 7 則（目前 {len(articles)} 則），中止更新")
+        print(
+            f"INFO: 可用白名單來源只有 {len(articles)}/7 則；"
+            "本時段保留上一版，等待下個時段重新嘗試。"
+        )
+        return 0
 
-    generated = call_model(articles, today_str)
+    try:
+        generated = call_model(articles, today_str)
+    except Exception as exc:
+        print(f"WARN: Gemini 本時段未能完成 7 則新聞：{exc}")
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        return 0
     stories = generated.get("stories", [])
     if not isinstance(stories, list):
-        raise RuntimeError("AI 回傳 stories 格式錯誤")
+        print("WARN: AI 回傳 stories 格式錯誤")
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        return 0
     if len(stories) < 7:
         print(
             f"INFO: AI 本次回傳／累積 {len(stories)}/7 則，"
-            "保留有效新聞並繼續執行歷史新聞補位。"
+            "不足 7 則，不使用歷史補位，本時段保留上一版。"
         )
+        return 0
 
     source_map = {a["sourceIndex"]: a for a in articles}
     enriched_stories: list[dict[str, Any]] = []
@@ -839,34 +850,29 @@ def main() -> int:
         if len(enriched_stories) == 7:
             break
 
-    fallback_stories = []
     if len(enriched_stories) < 7:
-        fallback_stories = load_recent_fallback_stories(
-            today_str,
-            enriched_stories,
-            7 - len(enriched_stories),
-        )
-        enriched_stories.extend(fallback_stories)
-        if fallback_stories:
-            print(f"WARN: 本次新抓取不足 7 則，已使用最近成功版本補位 {len(fallback_stories)} 則")
-    if len(enriched_stories) < 7:
-        # 本時段不發布不完整版本，保留 checkout 取得的上一版 news.json。
-        # GitHub Actions 會繼續完成驗證與建置；下一個 07:00／12:00／18:00
-        # 排程會重新抓取，不會因本次 API 暫時性 429、503 或逾時而中斷整個流程。
+        # 只有 7 則新抓取新聞都完成選稿，才允許發布。
         print(
-            f"INFO: 第 10 次累積與歷史補位後仍只有 {len(enriched_stories)}/7 則；"
+            f"INFO: 新抓取新聞經選稿後只有 {len(enriched_stories)}/7 則；"
             "本時段保留上一版，等待下個時段重新嘗試。"
         )
         return 0
 
-    validate_editorial_set(enriched_stories)
+    try:
+        validate_editorial_set(enriched_stories)
+    except RuntimeError as exc:
+        print(f"WARN: 7 則新抓取新聞未通過完整編輯驗證：{exc}")
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        return 0
 
     nasa_count = sum(
         1 for item in enriched_stories
         if item.get("sourceId") == "nasa"
     )
     if nasa_count > 1:
-        raise RuntimeError("NASA 每版最多只能有一則新聞")
+        print("WARN: 本次 7 則新聞超過 NASA 每版最多一則的限制")
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        return 0
 
     news_payload = {
         "editionDate": today_str,
@@ -879,12 +885,9 @@ def main() -> int:
         "stories": enriched_stories,
         "taiwanImpact": generated.get("taiwanImpact") or {},
         "taiwanImpactEn": generated.get("taiwanImpactEn") or {},
-        "fallbackUsed": bool(fallback_stories),
-        "fallbackCount": len(fallback_stories),
-        "fallbackNote": (
-            "本版部分新聞因新來源不足，已使用最近成功版本透明補位。"
-            if fallback_stories else "本版新聞均為本次更新抓取。"
-        ),
+        "fallbackUsed": False,
+        "fallbackCount": 0,
+        "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。",
     }
     atomic_write_json(NEWS_JSON_PATH, news_payload)
 
