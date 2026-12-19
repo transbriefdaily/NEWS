@@ -132,6 +132,12 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         print(f"SKIP: {source['name']} 抓取失敗（{exc}），改用其他白名單來源")
         return []
 
+    stripped_prefix = xml_bytes.lstrip()[:120]
+    if not stripped_prefix.startswith(b"<"):
+        preview = stripped_prefix.decode("utf-8", errors="replace")
+        print(f"SKIP: {source['name']} 回傳非 XML 內容（{preview!r}）")
+        return []
+
     try:
         root = ET.fromstring(xml_bytes)
     except ET.ParseError as exc:
@@ -217,7 +223,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
         for source in SOURCE_CATALOG:
             entries = fetch_feed_articles(source, max_items=5)
             for entry in entries:
-                if any(x.get("url") == entry.get("url") for x in collected):
+                if any(x.get("title") == entry.get("title") for x in collected):
                     continue
                 entry["sourceIndex"] = len(collected)
                 collected.append(entry)
@@ -402,67 +408,82 @@ def main() -> int:
 
     source_map = {a["sourceIndex"]: a for a in articles}
     enriched_stories: list[dict[str, Any]] = []
+    used_indices: set[int] = set()
     used_sources: set[str] = set()
     used_categories: set[str] = set()
+    used_titles: set[str] = set()
 
-    for item in stories:
-        if not isinstance(item, dict):
-            continue
-        idx = item.get("sourceIndex")
-        src = source_map.get(idx)
-        if not src:
-            continue
-        sid = str(item.get("sourceId") or src["sourceId"]).strip()
-        cat = str(item.get("category") or src["category"]).strip().lower()
-        if sid in used_sources or cat in used_categories:
-            continue
-        used_sources.add(sid)
-        used_categories.add(cat)
-        story_id = f"{today_str}-{len(enriched_stories) + 1}"
-        zh_title = str(item.get("title") or src["title"]).strip()
-        en_title = str(item.get("enTitle") or src["title"]).strip()
-        zh_summary = str(item.get("summary") or src["description"]).strip()
-        en_summary = str(item.get("enSummary") or src["description"]).strip()
-        zh_body = str(item.get("zhContent") or zh_summary).strip()
-        en_body = str(item.get("enContent") or en_summary).strip()
-        source_name = str(src["sourceName"]).strip()
-        raw_url = str(src.get("url") or "").strip()
-        source_url = raw_url if _is_allowed_https_url(raw_url) else "https://www.nasa.gov/news-release/feed/"
-        accessed_at = now.isoformat(timespec="seconds")
-        published_at = str(src.get("publishedAt") or accessed_at).strip()
+    for pass_mode in ("strict", "relax_category", "allow_same_source"):
+        for item in stories:
+            if not isinstance(item, dict):
+                continue
+            idx = item.get("sourceIndex")
+            src = source_map.get(idx)
+            if not src or not isinstance(idx, int) or idx in used_indices:
+                continue
+            sid = str(item.get("sourceId") or src["sourceId"]).strip()
+            cat = str(item.get("category") or src["category"]).strip().lower()
+            if pass_mode == "strict" and (sid in used_sources or cat in used_categories):
+                continue
+            if pass_mode == "relax_category" and (sid in used_sources):
+                continue
 
-        enriched_stories.append(
-            {
-                "id": story_id,
-                "sourceIndex": idx,
-                "sourceId": sid,
-                "region": src["region"],
-                "url": source_url,
-                "publishedAt": published_at,
-                "category": {"zh": cat, "en": cat},
-                "title": {"zh": zh_title, "en": en_title},
-                "summary": {"zh": zh_summary, "en": en_summary},
-                "content": {"zh": zh_body, "en": en_body},
-                "source": {
-                    "id": sid,
-                    "name": source_name,
-                    "zh": source_name,
-                    "en": source_name,
+            story_id = f"{today_str}-{len(enriched_stories) + 1}"
+            zh_title = str(item.get("title") or src["title"]).strip()
+            en_title = str(item.get("enTitle") or src["title"]).strip()
+            dedupe_key = f"{sid}:{zh_title}"
+            if dedupe_key in used_titles:
+                continue
+            used_titles.add(dedupe_key)
+
+            zh_summary = str(item.get("summary") or src["description"]).strip()
+            en_summary = str(item.get("enSummary") or src["description"]).strip()
+            zh_body = str(item.get("zhContent") or zh_summary).strip()
+            en_body = str(item.get("enContent") or en_summary).strip()
+            source_name = str(src["sourceName"]).strip()
+            raw_url = str(src.get("url") or "").strip()
+            source_url = raw_url if _is_allowed_https_url(raw_url) else "https://www.nasa.gov/news-release/feed/"
+            accessed_at = now.isoformat(timespec="seconds")
+            published_at = str(src.get("publishedAt") or accessed_at).strip()
+
+            used_indices.add(idx)
+            used_sources.add(sid)
+            used_categories.add(cat)
+
+            enriched_stories.append(
+                {
+                    "id": story_id,
+                    "sourceIndex": idx,
+                    "sourceId": sid,
+                    "region": src["region"],
                     "url": source_url,
                     "publishedAt": published_at,
-                    "accessedAt": accessed_at,
-                    "status": "verified",
-                    "license": "open-source-rss",
-                    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-                    "attribution": f"{source_name} (RSS)",
-                },
-                "editorial": {
-                    "verified": True,
-                    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-                    "license": "open-source-rss",
-                },
-            }
-        )
+                    "category": {"zh": cat, "en": cat},
+                    "title": {"zh": zh_title, "en": en_title},
+                    "summary": {"zh": zh_summary, "en": en_summary},
+                    "content": {"zh": zh_body, "en": en_body},
+                    "source": {
+                        "id": sid,
+                        "name": source_name,
+                        "zh": source_name,
+                        "en": source_name,
+                        "url": source_url,
+                        "publishedAt": published_at,
+                        "accessedAt": accessed_at,
+                        "status": "verified",
+                        "license": "open-source-rss",
+                        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+                        "attribution": f"{source_name} (RSS)",
+                    },
+                    "editorial": {
+                        "verified": True,
+                        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+                        "license": "open-source-rss",
+                    },
+                }
+            )
+            if len(enriched_stories) == 5:
+                break
         if len(enriched_stories) == 5:
             break
 
