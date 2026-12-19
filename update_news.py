@@ -320,12 +320,16 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         "articles": articles[:30],
         "instructions": (
             "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
-            "選出五則不同的新聞，每個 sourceIndex 與 sourceId 只能使用一次，且五則的 category（新聞類型）必須完全不重複。"
-            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯 title/description。"
-            "保留 sourceIndex 與 sourceId；台灣影響必須明確標為編輯分析。"
-            "回傳純 JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
+            "選出七則不同的新聞。七則必須分別涵蓋亞洲台灣、亞洲中國相關、歐洲、非洲、北美洲、南美洲與大洋洲。"
+            "NASA最多一則；如果NASA被選用，必須歸入北美洲。"
+            "每個sourceIndex只能使用一次。台灣與中國相關新聞必須分開。"
+            "不要把沒有明確地理關聯的新聞硬標成某一洲。"
+            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。"
+            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析。"
+            "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}。"
-        ),
+            "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
+        ),回傳純 JSON
     }
     prompt_text = json.dumps(prompt, ensure_ascii=False)
     body = json.dumps(
@@ -403,8 +407,8 @@ def main() -> int:
 
     generated = call_model(articles, today_str)
     stories = generated.get("stories", [])
-    if not isinstance(stories, list) or len(stories) < 5:
-        raise RuntimeError("AI 回傳 stories 不足 5 則")
+    if not isinstance(stories, list) or len(stories) < 7:
+        raise RuntimeError("AI 回傳 stories 不足 7 則")
 
     source_map = {a["sourceIndex"]: a for a in articles}
     enriched_stories: list[dict[str, Any]] = []
@@ -456,6 +460,8 @@ def main() -> int:
                     "sourceIndex": idx,
                     "sourceId": sid,
                     "region": src["region"],
+                    "continent": str(item.get("continent") or "").strip(),
+                    "country": str(item.get("country") or "").strip(),
                     "url": source_url,
                     "publishedAt": published_at,
                     "category": {"zh": cat, "en": cat},
@@ -482,13 +488,36 @@ def main() -> int:
                     },
                 }
             )
-            if len(enriched_stories) == 5:
+            if len(enriched_stories) == 7:
                 break
-        if len(enriched_stories) == 5:
+        if len(enriched_stories) == 7:
             break
 
-    if len(enriched_stories) < 5:
-        raise RuntimeError(f"去重與跨分類篩選後不足 5 則（目前 {len(enriched_stories)} 則）")
+    if len(enriched_stories) < 7:
+        raise RuntimeError(f"去重與跨分類篩選後不足 7 則（目前 {len(enriched_stories)} 則）")
+        required_continents = {
+            "Asia",
+            "Europe",
+            "Africa",
+            "North America",
+            "South America",
+            "Oceania",
+        }
+        actual_continents = {
+            str(item.get("continent", "")).strip()
+            for item in enriched_stories
+        }
+        
+if not required_continents.issubset(actual_continents):
+    missing = sorted(required_continents - actual_continents)
+    raise RuntimeError(f"七大洲新聞不完整，缺少：{', '.join(missing)}")
+
+nasa_count = sum(
+    1 for item in enriched_stories
+    if item.get("sourceId") == "nasa"
+)
+if nasa_count > 1:
+    raise RuntimeError("NASA 每版最多只能有一則新聞")
 
     news_payload = {
         "editionDate": today_str,
