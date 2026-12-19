@@ -43,14 +43,15 @@ OPEN_LICENSE_HOSTS: set[str] = {
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
-    {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
-    {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
-    {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "url": "https://www.nasa.gov/news-release/feed/"},
-    {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
-    {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
-    {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
-    {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
-    {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
+    {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
+    {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
+    {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
+    {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "continent": "North America", "url": "https://www.nasa.gov/news-release/feed/"},
+    {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
+    {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "continent": "Global", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
+    {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
+    {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
+    {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "continent": "Asia", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
 ]
 
 
@@ -189,6 +190,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
                 "sourceName": source["name"],
                 "category": source["category"],
                 "region": source["region"],
+                "continentHint": source.get("continent", ""),
                 "title": title,
                 "url": safe_url,
                 "description": desc[:600],
@@ -330,7 +332,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "選出七則不同的新聞。七則必須分別涵蓋亞洲台灣、亞洲中國相關、歐洲、非洲、北美洲、南美洲與大洋洲。"
             "NASA最多一則；如果NASA被選用，必須歸入北美洲。"
             "每個sourceIndex只能使用一次。台灣與中國相關新聞必須分開。"
-            "不要把沒有明確地理關聯的新聞硬標成某一洲。"
+            "不要把沒有明確地理關聯的新聞硬標成某一洲。優先遵循每篇文章提供的 continentHint；本版必須至少有一篇 continent=Oceania，且必須是真正與澳洲、紐西蘭或太平洋島國相關的文章。"
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。"
             "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析。"
             "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
