@@ -11,47 +11,25 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 REQUIRED_TOP = (
-    "editionDate",
-    "updatedAt",
-    "timezone",
-    "updateSchedule",
-    "hook",
-    "newsList",
-    "taiwanImpact",
+    "editionDate", "updatedAt", "timezone", "updateSchedule",
+    "hook", "newsList", "taiwanImpact",
 )
 REQUIRED_NEWS = ("id", "category", "title", "summary", "content", "source", "editorial")
 REQUIRED_SOURCE = ("name", "url", "publishedAt", "accessedAt", "status")
 REQUIRED_IMPACT = ("security", "energy", "finance", "tech", "conclusion")
 REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
+
 DEFAULT_ALLOWED_SOURCE_HOSTS = {
-    "en.wikinews.org",
-    "zh.wikinews.org",
-    "nstc.gov.tw",
-    "ey.gov.tw",
-    "moea.gov.tw",
-    "moa.gov.tw",
-    "nasa.gov",
-    "noaa.gov",
-    "state.gov",
-    "dol.gov",
-    # 舊版 news.json 的既有來源只為了讓歷史頁面可建置；update_news.py 不會再抓取它們。
-    "bbc.com",
-    "bbc.co.uk",
-    "bbci.co.uk",
-    "feeds.bbci.co.uk",
+    "en.wikinews.org", "zh.wikinews.org", "news.un.org",
+    "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
+    "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
+    "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
     "reuters.com",
 }
 OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = {
-    "en.wikinews.org",
-    "zh.wikinews.org",
-    "nstc.gov.tw",
-    "ey.gov.tw",
-    "moea.gov.tw",
-    "moa.gov.tw",
-    "nasa.gov",
-    "noaa.gov",
-    "state.gov",
-    "dol.gov",
+    "en.wikinews.org", "zh.wikinews.org", "news.un.org",
+    "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
+    "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
 }
 
 
@@ -60,7 +38,6 @@ def is_non_empty_string(value: object) -> bool:
 
 
 def is_https_url(value: object, allowed_hosts: set[str] | None = None) -> bool:
-    """Return True only for HTTPS URLs without embedded credentials."""
     if not isinstance(value, str) or value != value.strip():
         return False
     parsed = urlparse(value)
@@ -109,7 +86,6 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     errors: list[str] = []
     if not isinstance(data, dict):
         return ["news.json 的最外層必須是 JSON object"]
-
     missing_top = [key for key in REQUIRED_TOP if key not in data]
     errors.extend(f"缺少頂層欄位：{key}" for key in missing_top)
     if missing_top:
@@ -139,12 +115,10 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
         if not isinstance(item, dict):
             errors.append(f"{prefix} 必須是 JSON object")
             continue
-
         missing_news = [key for key in REQUIRED_NEWS if key not in item]
         errors.extend(f"{prefix} 缺少欄位：{key}" for key in missing_news)
         if missing_news:
             continue
-
         story_id = item["id"]
         if not is_non_empty_string(story_id):
             errors.append(f"{prefix}.id 必須是非空字串")
@@ -182,7 +156,7 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
                 source_host = (urlparse(source.get("url", "")).hostname or "").lower().rstrip(".")
                 if not any(source_host == host or source_host.endswith("." + host) for host in OPEN_LICENSE_ALLOWED_SOURCE_HOSTS):
                     errors.append(f"{prefix}.source.url 不是開放授權白名單來源")
-            if require_open_license or "license" in source or "licenseUrl" in source or "attribution" in source:
+            if require_open_license or any(key in source for key in ("license", "licenseUrl", "attribution")):
                 if not is_non_empty_string(source.get("license")):
                     errors.append(f"{prefix}.source.license 必須是非空字串")
                 if not is_https_url(source.get("licenseUrl")):
