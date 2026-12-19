@@ -392,34 +392,35 @@ def main() -> int:
             continue
         used_sources.add(sid)
         used_categories.add(cat)
-        story_id = f"{today_str}-{len(enriched_stories) + 1}"
-        zh_body = str(item.get("zhContent") or item.get("summary") or src["description"]).strip()
-        en_body = str(item.get("enContent") or item.get("enSummary") or src["description"]).strip()
-        enriched_stories.append(
-            {
-                "id": story_id,
-                "sourceIndex": idx,
-                "sourceId": sid,
-                "source": src["sourceName"],
-                "sourceName": src["sourceName"],
-                "region": src["region"],
-                "category": cat,
-                "url": src["url"],
-                "publishedAt": src["publishedAt"],
-                "title": str(item.get("title") or src["title"]).strip(),
-                "summary": str(item.get("summary") or src["description"]).strip(),
-                "enTitle": str(item.get("enTitle") or src["title"]).strip(),
-                "enSummary": str(item.get("enSummary") or src["description"]).strip(),
-                "content": zh_body,
-                "zhContent": zh_body,
-                "enContent": en_body,
-                "editorial": {
-                    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-                    "license": "open-source-rss",
-             
-                },
-            }
-        )
+    story_id = f"{today_str}-{len(enriched_stories) + 1}"
+    zh_title = str(item.get("title") or src["title"]).strip()
+    en_title = str(item.get("enTitle") or src["title"]).strip()
+    zh_summary = str(item.get("summary") or src["description"]).strip()
+    en_summary = str(item.get("enSummary") or src["description"]).strip()
+    zh_body = str(item.get("zhContent") or zh_summary).strip()
+    en_body = str(item.get("enContent") or en_summary).strip()
+    source_name = str(src["sourceName"]).strip()
+
+    enriched_stories.append(
+        {
+            "id": story_id,
+            "sourceIndex": idx,
+            "sourceId": sid,
+            "region": src["region"],
+            "url": src["url"],
+            "publishedAt": src["publishedAt"],
+            "category": {"zh": cat, "en": cat},
+            "title": {"zh": zh_title, "en": en_title},
+            "summary": {"zh": zh_summary, "en": en_summary},
+            "content": {"zh": zh_body, "en": en_body},
+            "source": {"id": sid, "name": source_name, "zh": source_name, "en": source_name, "url": src["url"]},
+            "editorial": {
+                "verified": True,
+                "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+                "license": "open-source-rss",
+            },
+        }
+    )
         if len(enriched_stories) == 5:
             break
 
