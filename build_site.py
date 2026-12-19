@@ -89,7 +89,7 @@ def format_taipei_time(value: object) -> str:
 
 def nav(active: str) -> str:
     items = [("home", "index.html", "首頁")]
-    items.extend((f"news-{idx}", f"news-{idx}.html", ORDINALS[idx - 1]) for idx in range(1, 6))
+    items.extend((f"news-{idx}", f"news-{idx}.html", ORDINALS[idx - 1]) for idx in range(1, 8))
     items.append(("impact", "impact.html", "台灣影響"))
     links = []
     for key, href, label in items:
