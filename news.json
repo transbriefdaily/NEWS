@@ -1,195 +1,443 @@
 {
-  "editionDate": "2026-12-18",
-  "updatedAt": "2026-12-18T08:51:37+08:00",
+  "editionDate": "2026-12-19",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "hook": "從月球基地規劃、火星探測到海洋保育，五則官方消息呈現太空任務與海洋治理的不同面向。",
+  "updatedAt": "2026-12-19T12:38:01+08:00",
+  "date": "2026-12-19",
+  "hook": "今日國際與科技動態聚焦於太空技術突破、航空創新、量子通訊實驗及外交政策調整。",
   "newsList": [
     {
-      "id": "2026-12-18-0851-story-1",
+      "id": "2026-12-19-1",
+      "sourceIndex": 0,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "publishedAt": "2026-12-19T11:21:02+08:00",
       "category": {
-        "zh": "太空",
-        "en": "Open-license News"
+        "zh": "space",
+        "en": "space"
       },
       "title": {
-        "zh": "NASA將談月球基地任務控制規劃",
-        "en": "NASA to Discuss Mission Control for a Moon Base"
+        "zh": "傾轉翼測試平台性能數據公佈，推動先進空中交通發展",
+        "en": "Tilt-Wing Test Rig Performance Data Released for Advanced Air Mobility"
       },
       "summary": {
-        "zh": "NASA表示，將於美東時間12月21日上午舉行座談，分享支援月球基地與Artemis計畫的願景；活動將從休士頓的詹森太空中心直播。",
-        "en": "NASA says a Dec. 21 fireside chat will outline its vision for supporting the Moon Base and Artemis programs, broadcast live from Johnson Space Center in Houston."
+        "zh": "NASA釋出傾轉翼測試平台首測性能數據，有助於驗證多旋翼垂直起降及傾轉翼機型的設計工具。",
+        "en": "NASA releases performance data from the first tilt-wing test rig to improve design tools for multi-rotor VTOL aircraft."
       },
       "content": {
-        "zh": "NASA將舉行一場關於月球基地任務控制的座談，分享支援月球基地與Artemis計畫的願景。活動預定於12月21日上午10時30分（美東時間）在休士頓詹森太空中心直播。NASA描述的目標，是讓太空人能在月球基地生活與工作，並將其定位為人類首個永久性月球前哨站。",
-        "en": "NASA plans a fireside chat on mission control for a future Moon Base. The agency says the event will share its vision for supporting the Moon Base and Artemis programs. It is scheduled for 10:30 a.m. EST on Dec. 21 and will be broadcast live from Johnson Space Center in Houston. NASA describes the outpost as a place where Artemis astronauts would live and work, and as humanity’s first permanent lunar outpost."
+        "zh": "面對先進空中交通市場的挑戰，現有設計工具針對垂直起降與傾轉翼機型的驗證仍顯不足。NASA最新公佈的測試數據將為未來新型航空器的研發提供關鍵參考，促進相關技術的成熟與應用。",
+        "en": "Addressing challenges in the Advanced Air Mobility market, NASA's newly released test rig performance data aims to validate design tools for vertical takeoff and landing aircraft, particularly tilt-wing configurations."
       },
       "source": {
+        "id": "nasa",
         "name": "NASA",
-        "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
-        "publishedAt": "2026-12-17T23:11:51Z",
-        "accessedAt": "2026-12-18T08:51:37+08:00",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "publishedAt": "2026-12-19T11:21:02+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
         "status": "verified",
-        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "attribution": "NASA",
-        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
       },
       "editorial": {
-        "type": "open-license-original-summary",
         "verified": true,
-        "confidence": "source-linked"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
       }
     },
     {
-      "id": "2026-12-18-0851-story-2",
+      "id": "2026-12-19-2",
+      "sourceIndex": 1,
+      "sourceId": "state_dept",
+      "region": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+      "publishedAt": "2026-12-19T08:17:37+08:00",
       "category": {
-        "zh": "太空",
-        "en": "Open-license News"
+        "zh": "diplomacy",
+        "en": "diplomacy"
       },
       "title": {
-        "zh": "好奇號記錄火星岩層與深色卵石觀察",
-        "en": "Curiosity Notes Layered Terrain and Dark Pebbles on Mars"
+        "zh": "國務院助理國務卿發表聲明，採取外交與國安維護措施",
+        "en": "Assistant Secretary Statement on National Interests and Public Safety Actions"
       },
       "summary": {
-        "zh": "NASA的好奇號任務週誌聚焦岩層與深色卵石。團隊也提到，長期協助傳輸資料的火星奧德賽軌道器即將告別；該軌道器已執行25年的科學任務。",
-        "en": "NASA’s Curiosity blog highlights flaky layers and dark pebbles, and notes the departure of the Mars Odyssey orbiter, a longtime data relay partner that carried out a 25-year science mission."
+        "zh": "美國國務院針對特定難民身份採取新措施，強調基於國家利益與公共安全的考量。",
+        "en": "The U.S. State Department announces determinations regarding specific foreign nationals to protect public safety and national interests."
       },
       "content": {
-        "zh": "NASA好奇號火星車的任務週誌記錄了岩層和深色卵石等觀察。文章指出，火星奧德賽軌道器將不再擔任好奇號長期的資料傳輸夥伴；奧德賽本身也完成了為期25年的科學任務。來源未提供更多有關岩層或卵石的分析結果。",
-        "en": "NASA’s Curiosity mission blog describes observations involving flaky layers and dark pebbles. It also marks the end of the rover’s long-standing data relay partnership with the Mars Odyssey orbiter. Odyssey, the post notes, had its own productive 25-year science mission. The supplied account does not provide further findings about the terrain or pebbles."
+        "zh": "美國國務院助理國務卿發表相關聲明，指出基於移民與國籍法相關授權，針對未取得合法永久居民身份的特定群體採取必要處置，以維護國家安全與外交利益。",
+        "en": "The U.S. Department of State issued a statement regarding determinations under the Immigration and Nationality Act concerning certain foreign nationals, aimed at safeguarding national interests."
       },
       "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
+        "status": "verified",
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "U.S. Department of State (RSS)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
+      }
+    },
+    {
+      "id": "2026-12-19-3",
+      "sourceIndex": 2,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "publishedAt": "2026-12-19T07:22:21+08:00",
+      "category": {
+        "zh": "technology",
+        "en": "technology"
+      },
+      "title": {
+        "zh": "NASA推出小型衛星技術夥伴計畫，深化早期階段創新",
+        "en": "NASA Unveils SmallSat Technology Partnerships Solicitation"
+      },
+      "summary": {
+        "zh": "總部發布全新徵求案，推動小型衛星技術與早期階段創新的合作夥伴關係。",
+        "en": "NASA headquarters releases a new solicitation focused on early-stage innovations and small satellite technology partnerships."
+      },
+      "content": {
+        "zh": "為了持續推動太空技術研究與發展，NASA總部正式發布小型衛星技術夥伴計畫的相關徵求案，鼓勵產學研界參與太空科技的創新與實踐。",
+        "en": "To advance space technology research, NASA Headquarters has released a new solicitation focusing on early-stage innovations and small satellite technology partnerships."
+      },
+      "source": {
+        "id": "nasa",
         "name": "NASA",
-        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
-        "publishedAt": "2026-12-17T22:05:52Z",
-        "accessedAt": "2026-12-18T08:51:37+08:00",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "publishedAt": "2026-12-19T07:22:21+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
         "status": "verified",
-        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "attribution": "NASA",
-        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
       },
       "editorial": {
-        "type": "open-license-original-summary",
         "verified": true,
-        "confidence": "source-linked"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
       }
     },
     {
-      "id": "2026-12-18-0851-story-3",
+      "id": "2026-12-19-4",
+      "sourceIndex": 3,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "publishedAt": "2026-12-19T04:21:49+08:00",
       "category": {
-        "zh": "太空",
-        "en": "Open-license News"
+        "zh": "propulsion",
+        "en": "propulsion"
       },
       "title": {
-        "zh": "毅力號團隊以地圖規劃耶澤羅隕石坑邊緣探查",
-        "en": "Maps Help Guide Perseverance Along a Crater Rim"
+        "zh": "紐西蘭即將迎來次軌道發射，測試深空推進與低溫推進劑技術",
+        "en": "Upcoming New Zealand Launch to Test Cryogenic Propellant Technologies"
       },
       "summary": {
-        "zh": "NASA介紹毅力號火星車沿耶澤羅隕石坑邊緣行進的工作。團隊在火星車開始攀爬前，需要一張背景地圖來協助辨識值得調查的目標。",
-        "en": "NASA describes work to map the Jezero crater rim for Perseverance, whose team needed a context map to identify targets of interest before the rover began its climb."
+        "zh": "配合NASA支持的LOXSAT任務，將於低軌道測試超冷流體管理技術以支援深空探索。",
+        "en": "A NASA-supported payload launching from New Zealand will test cryogenic fluid management technologies in low Earth orbit."
       },
       "content": {
-        "zh": "NASA的毅力號任務更新說明，火星車於2024年8月開始沿耶澤羅隕石坑邊緣行進。在開始攀爬前，團隊需要製作背景地圖，以協助辨認適合由火星車調查的目標。這則更新由普渡大學博士候選人撰寫；來源標題並提到三十位科學家、兩張地圖與一段隕石坑邊緣，但未在提供的摘要中進一步說明。",
-        "en": "NASA’s Perseverance update looks at the rover’s work along the rim of Jezero crater. The rover began traversing the rim in August 2024, and its team needed a context map before the climb to help identify targets for investigation. The post is written by a Purdue University Ph.D. candidate. Its headline refers to thirty scientists and two maps, but the supplied description does not provide further details about them."
+        "zh": "一項由民間與NASA合作的飛行示範任務將自紐西蘭展開，主要目的在於低軌道環境下測試多項低溫推進劑管理技術，為未來的深空探索奠定推進基礎。",
+        "en": "An upcoming mission launching from New Zealand will carry a NASA-supported payload to test cryogenic fluid management technologies in low Earth orbit over a nine-month period."
       },
       "source": {
+        "id": "nasa",
         "name": "NASA",
-        "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-        "publishedAt": "2026-12-16T23:03:19Z",
-        "accessedAt": "2026-12-18T08:51:37+08:00",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+        "publishedAt": "2026-12-19T04:21:49+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
         "status": "verified",
-        "license": "美國政府／NASA 內容通常為 Public Domain；逐項排除另標示第三方權利的素材",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "attribution": "NASA",
-        "sourcePage": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
       },
       "editorial": {
-        "type": "open-license-original-summary",
         "verified": true,
-        "confidence": "source-linked"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
       }
     },
     {
-      "id": "2026-12-18-0851-story-4",
+      "id": "2026-12-19-5",
+      "sourceIndex": 4,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "publishedAt": "2026-12-19T03:22:10+08:00",
       "category": {
-        "zh": "海洋",
-        "en": "Open-license News"
+        "zh": "aviation",
+        "en": "aviation"
       },
       "title": {
-        "zh": "NOAA回顧2026年受歡迎的海洋內容",
-        "en": "NOAA Looks Back at Popular Marine Content From 2026"
+        "zh": "NASA實現空中量子通訊首例，推進安全通訊技術發展",
+        "en": "NASA Achieves First Airborne Quantum Communications Milestone"
       },
       "summary": {
-        "zh": "NOAA推出2026年海洋相關熱門內容回顧。提供的頁面摘要呈現海獅在水下游動的圖片資訊，但未列出年度熱門內容的其他細節。",
-        "en": "NOAA has published a roundup of popular ocean stories, videos and posts from 2026. The supplied page details include an image of sea lions swimming underwater."
+        "zh": "研究人員成功在飛機與地面站之間傳輸光子，為未來安全量子通訊網路跨出重要一步。",
+        "en": "Researchers successfully transmit individual particles of light between an aircraft and a ground station to advance secure quantum communications."
       },
       "content": {
-        "zh": "NOAA發布2026年受歡迎海洋故事、影片與貼文的回顧。所提供的頁面資訊包含海獅在水下游動的圖片，並標示圖片來源為NOAA漁業部門的David Huff。現有摘要沒有列出其他入選內容或其受歡迎程度的依據。",
-        "en": "NOAA has published a look back at popular ocean stories, videos and posts from 2026. The supplied page information includes an image of sea lions swimming underwater, credited to David Huff of NOAA Fisheries. The available description does not identify other items in the roundup or explain how popularity was assessed."
+        "zh": "在克里夫蘭的格倫研究中心，NASA專家成功實現了飛機與地面站之間的單光子傳輸，這項創舉為將現有航空系統整合進全國性安全量子通訊網路開啟了先河。",
+        "en": "In a first for U.S. researchers, NASA experts successfully transmitted individual light particles between an aircraft and a ground station, advancing the development of secure quantum communications."
       },
       "source": {
-        "name": "NOAA",
-        "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-        "publishedAt": "2026-12-15T19:27:58Z",
-        "accessedAt": "2026-12-18T08:51:37+08:00",
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        "publishedAt": "2026-12-19T03:22:10+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
         "status": "verified",
-        "license": "美國政府／NOAA 官方文字內容通常為 Public Domain；逐項排除第三方權利內容",
-        "licenseUrl": "https://www.noaa.gov/rss-feeds",
-        "attribution": "NOAA",
-        "sourcePage": "https://www.noaa.gov/rss-feeds"
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
       },
       "editorial": {
-        "type": "open-license-original-summary",
         "verified": true,
-        "confidence": "source-linked"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-19-1",
+      "sourceIndex": 0,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "publishedAt": "2026-12-19T11:21:02+08:00",
+      "category": {
+        "zh": "space",
+        "en": "space"
+      },
+      "title": {
+        "zh": "傾轉翼測試平台性能數據公佈，推動先進空中交通發展",
+        "en": "Tilt-Wing Test Rig Performance Data Released for Advanced Air Mobility"
+      },
+      "summary": {
+        "zh": "NASA釋出傾轉翼測試平台首測性能數據，有助於驗證多旋翼垂直起降及傾轉翼機型的設計工具。",
+        "en": "NASA releases performance data from the first tilt-wing test rig to improve design tools for multi-rotor VTOL aircraft."
+      },
+      "content": {
+        "zh": "面對先進空中交通市場的挑戰，現有設計工具針對垂直起降與傾轉翼機型的驗證仍顯不足。NASA最新公佈的測試數據將為未來新型航空器的研發提供關鍵參考，促進相關技術的成熟與應用。",
+        "en": "Addressing challenges in the Advanced Air Mobility market, NASA's newly released test rig performance data aims to validate design tools for vertical takeoff and landing aircraft, particularly tilt-wing configurations."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "publishedAt": "2026-12-19T11:21:02+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
+        "status": "verified",
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
       }
     },
     {
-      "id": "2026-12-18-0851-story-5",
+      "id": "2026-12-19-2",
+      "sourceIndex": 1,
+      "sourceId": "state_dept",
+      "region": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+      "publishedAt": "2026-12-19T08:17:37+08:00",
       "category": {
-        "zh": "台灣／海洋政策",
-        "en": "Open-license News"
+        "zh": "diplomacy",
+        "en": "diplomacy"
       },
       "title": {
-        "zh": "行政院規劃設立海洋發展基金",
-        "en": "Taiwan Plans a Fund for Ocean Development"
+        "zh": "國務院助理國務卿發表聲明，採取外交與國安維護措施",
+        "en": "Assistant Secretary Statement on National Interests and Public Safety Actions"
       },
       "summary": {
-        "zh": "行政院長卓榮泰要求海委會完善基金規劃，以支持海洋保育、棲地復育與產業轉型；白海豚保育專戶則聚焦四項工作面向。",
-        "en": "Premier Cho Jung-tai asked the Ocean Affairs Council to refine plans for a fund supporting marine conservation, habitat restoration and industry transition. A separate white-dolphin conservation account would focus on four areas."
+        "zh": "美國國務院針對特定難民身份採取新措施，強調基於國家利益與公共安全的考量。",
+        "en": "The U.S. State Department announces determinations regarding specific foreign nationals to protect public safety and national interests."
       },
       "content": {
-        "zh": "行政院長卓榮泰在聽取海洋委員會的海洋發展基金設置規劃後，要求依《海洋基本法》及《海洋產業發展條例》持續完善方案。規劃方向包括以多元財源和專款專用機制，支持海洋生態保育、棲地復育及產業轉型。卓揆另要求白海豚保育專戶著重漁民生計與友善漁業、重要棲地改善與復育、科研與人才培育，以及區域威脅減緩與在地守護，並由相關單位完善基金管理與執行配套。",
-        "en": "After hearing the Ocean Affairs Council’s plan for an ocean development fund, Premier Cho Jung-tai called for further planning under Taiwan’s Ocean Basic Act and the Marine Industry Development Act. The proposed fund would use diverse revenue sources and dedicated spending to support marine conservation, habitat restoration and industry transition. For the white-dolphin conservation account, the premier identified four areas: support for fishers’ livelihoods and sustainable fishing, improvement and restoration of important habitats, research and talent development, and reducing regional threats with local participation. He also asked agencies to refine fund management and implementation arrangements."
+        "zh": "美國國務院助理國務卿發表相關聲明，指出基於移民與國籍法相關授權，針對未取得合法永久居民身份的特定群體採取必要處置，以維護國家安全與外交利益。",
+        "en": "The U.S. Department of State issued a statement regarding determinations under the Immigration and Nationality Act concerning certain foreign nationals, aimed at safeguarding national interests."
       },
       "source": {
-        "name": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//1ab1aac5-7f33-4ae8-bc31-c3d8fcec237f",
-        "publishedAt": "2026-12-17T04:37:47Z",
-        "accessedAt": "2026-12-18T08:51:37+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
         "status": "verified",
-        "license": "政府資料開放授權條款-第1版（台灣政府開放資料授權）",
-        "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "行政院",
-        "sourcePage": "https://www.ey.gov.tw/Page/2EADDBFEDDB6357E"
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "U.S. Department of State (RSS)"
       },
       "editorial": {
-        "type": "open-license-original-summary",
         "verified": true,
-        "confidence": "source-linked"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
+      }
+    },
+    {
+      "id": "2026-12-19-3",
+      "sourceIndex": 2,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "publishedAt": "2026-12-19T07:22:21+08:00",
+      "category": {
+        "zh": "technology",
+        "en": "technology"
+      },
+      "title": {
+        "zh": "NASA推出小型衛星技術夥伴計畫，深化早期階段創新",
+        "en": "NASA Unveils SmallSat Technology Partnerships Solicitation"
+      },
+      "summary": {
+        "zh": "總部發布全新徵求案，推動小型衛星技術與早期階段創新的合作夥伴關係。",
+        "en": "NASA headquarters releases a new solicitation focused on early-stage innovations and small satellite technology partnerships."
+      },
+      "content": {
+        "zh": "為了持續推動太空技術研究與發展，NASA總部正式發布小型衛星技術夥伴計畫的相關徵求案，鼓勵產學研界參與太空科技的創新與實踐。",
+        "en": "To advance space technology research, NASA Headquarters has released a new solicitation focusing on early-stage innovations and small satellite technology partnerships."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "publishedAt": "2026-12-19T07:22:21+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
+        "status": "verified",
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
+      }
+    },
+    {
+      "id": "2026-12-19-4",
+      "sourceIndex": 3,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "publishedAt": "2026-12-19T04:21:49+08:00",
+      "category": {
+        "zh": "propulsion",
+        "en": "propulsion"
+      },
+      "title": {
+        "zh": "紐西蘭即將迎來次軌道發射，測試深空推進與低溫推進劑技術",
+        "en": "Upcoming New Zealand Launch to Test Cryogenic Propellant Technologies"
+      },
+      "summary": {
+        "zh": "配合NASA支持的LOXSAT任務，將於低軌道測試超冷流體管理技術以支援深空探索。",
+        "en": "A NASA-supported payload launching from New Zealand will test cryogenic fluid management technologies in low Earth orbit."
+      },
+      "content": {
+        "zh": "一項由民間與NASA合作的飛行示範任務將自紐西蘭展開，主要目的在於低軌道環境下測試多項低溫推進劑管理技術，為未來的深空探索奠定推進基礎。",
+        "en": "An upcoming mission launching from New Zealand will carry a NASA-supported payload to test cryogenic fluid management technologies in low Earth orbit over a nine-month period."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+        "publishedAt": "2026-12-19T04:21:49+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
+        "status": "verified",
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
+      }
+    },
+    {
+      "id": "2026-12-19-5",
+      "sourceIndex": 4,
+      "sourceId": "nasa",
+      "region": "US",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "publishedAt": "2026-12-19T03:22:10+08:00",
+      "category": {
+        "zh": "aviation",
+        "en": "aviation"
+      },
+      "title": {
+        "zh": "NASA實現空中量子通訊首例，推進安全通訊技術發展",
+        "en": "NASA Achieves First Airborne Quantum Communications Milestone"
+      },
+      "summary": {
+        "zh": "研究人員成功在飛機與地面站之間傳輸光子，為未來安全量子通訊網路跨出重要一步。",
+        "en": "Researchers successfully transmit individual particles of light between an aircraft and a ground station to advance secure quantum communications."
+      },
+      "content": {
+        "zh": "在克里夫蘭的格倫研究中心，NASA專家成功實現了飛機與地面站之間的單光子傳輸，這項創舉為將現有航空系統整合進全國性安全量子通訊網路開啟了先河。",
+        "en": "In a first for U.S. researchers, NASA experts successfully transmitted individual light particles between an aircraft and a ground station, advancing the development of secure quantum communications."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        "publishedAt": "2026-12-19T03:22:10+08:00",
+        "accessedAt": "2026-12-19T12:38:01+08:00",
+        "status": "verified",
+        "license": "open-source-rss",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "NASA (RSS)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "open-source-rss"
       }
     }
   ],
   "taiwanImpact": {
-    "security": "編輯分析：提供的資料沒有直接談及台灣安全政策或太空安全影響，不能據此判斷相關效應。",
-    "energy": "編輯分析：來源未提及能源供應或能源政策；海洋發展基金的規劃摘要也沒有交代能源措施。",
-    "finance": "編輯分析：行政院消息涉及基金財源、專款專用及管理安排，但未提供金額或具體財務規模。這些規劃對台灣公共財政的實際影響，須待後續細節公布才能評估。",
-    "tech": "編輯分析：NASA報導涉及月球基地任務支援與火星探測地圖工作，但來源沒有說明台灣參與或技術移轉，不能推定對台灣科技產業的直接影響。",
-    "conclusion": "編輯分析：就提供資料而言，與台灣最直接相關的是海洋發展基金及白海豚保育專戶的規劃。其保育與產業目標已被說明，但財務規模和執行細節尚未交代。"
+    "security": "美國外交與國安政策的調整主要針對特定國家與區域安全，對台灣直接國安架構無立即影響，但美方對外政策動向仍是外交觀察指標。",
+    "energy": "本次NASA推動的低溫推進劑與航太技術，有助於全球太空產業對高效能推進與流體管理的理解，間接對前瞻能源應用提供技術借鏡。",
+    "finance": "太空科技與小型衛星夥伴計畫的推進，帶動全球航太供應鏈與相關高科技產業的商業投資機會，資金流向持續關注創新研發領域。",
+    "tech": "NASA在量子通訊、垂直起降航太設計及小型衛星技術上的突破，對台灣積極發展的通訊科技、無人機與航太零組件產業具有高度參考價值。",
+    "conclusion": "編輯分析：今日資訊顯示美國在先進航太、量子通訊與太空探索引領技術前沿，台灣相關產業可藉此評估全球技術發展趨勢，並在跨領域研發與供應鏈中尋找切入點。"
   }
 }
