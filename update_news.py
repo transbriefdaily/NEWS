@@ -1200,11 +1200,19 @@ def main() -> int:
     impact = generated.get("taiwanImpact") if isinstance(generated.get("taiwanImpact"), dict) else {}
     for key, label in topic_for.items():
         story = by_topic.get(label)
-        if not _references(str(impact.get(key) or ""), story):
+        section = str(impact.get(key) or "")
+        causal = any(w in section for w in ("因為", "透過", "導致", "影響", "傳導", "無直接"))
+        if not (_references(section, story) or (causal and len(section) >= 30)):
             if story:
-                impact[key] = f"本版{label}新聞「{story['title']['zh']}」與台灣的關聯，請留意後續發展與原始來源的最新說明。"
+                summary = str(story.get("summary", {}).get("zh", "")).strip()
+                impact[key] = (
+                    f"【間接影響】因為本版{label}新聞「{story['title']['zh']}」"
+                    + (f"（{summary}）" if summary else "")
+                    + "，其後續發展可能透過國際市場與供應鏈傳導到台灣，"
+                    "實際影響程度請以原始來源的最新說明為準。"
+                )
             else:
-                impact[key] = f"本版沒有{label}主題新聞，對台灣無直接影響。"
+                impact[key] = f"【無直接關聯】本版沒有{label}主題新聞，因此沒有傳導路徑，對台灣無直接影響。"
     if not str(impact.get("conclusion") or "").strip():
         impact["conclusion"] = "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
     for key in list(impact):
