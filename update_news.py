@@ -416,6 +416,10 @@ def clean_zh_text(value: object) -> str:
         text = re.sub(rf"(?<=[\u4e00-\u9fff』」）。])\{half}(?=[\u4e00-\u9fff『「（\s]|$)",
                       full, text)
     text = re.sub(r"(?<=[\u4e00-\u9fff』」）])\.(?=[\u4e00-\u9fff『「（\s]|$)", "。", text)
+    # Half-width parentheses around Chinese text -> full-width
+    text = re.sub(r"\((?=[^)]*[\u4e00-\u9fff])", "（", text)
+    text = re.sub(r"(?<=[\u4e00-\u9fff。])\)", "）", text)
+    text = text.replace("。），", "），").replace("。),", "），")
     text = re.sub(r"\s+", " ", text).strip()
     for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
         text = text.replace(source, target)
