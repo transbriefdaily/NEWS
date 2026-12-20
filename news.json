@@ -6,12 +6,276 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T12:59:50+08:00",
+  "updatedAt": "2026-12-20T13:24:11+08:00",
   "date": "2026-12-20",
-  "hook": "台灣行政院通過轉型正義中長程規劃,旨在將民主價值扎根社會,強化面對外部威權挑戰的文化韌性。",
+  "hook": "本版重點：美國國務院肯定日本修訂三大戰略文件深化同盟防衛；台電正式遞交核二廠再運轉計畫強調堅守最高核安標準；行政院副院長出席台北金融科技展期盼打造智慧永續金融。",
   "newsList": [
     {
       "id": "2026-12-20-1",
+      "sourceIndex": 20,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Asia",
+      "country": "JP",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+      "publishedAt": "2026-12-20T00:14:54+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國國務院肯定日本修訂三大戰略文件深化同盟防衛",
+        "en": "US Welcomes Japan's Strategic Documents Update"
+      },
+      "summary": {
+        "zh": "美國國務院公開歡迎日本採納更新後的國家安全與防衛戰略，認為此舉有助於強化印太地區的和平穩定。",
+        "en": "The US State Department praised Japan's adoption of revised strategic security documents to strengthen regional defense."
+      },
+      "content": {
+        "zh": "美國國務院於日前發表聲明，對於日本正式採納修訂後的「國家安全戰略」、「國家防衛戰略」以及「防衛力整備計畫」三大戰略文件表達高度肯定。美方認為，日本持續致力於提升自身防衛能力，是推進雙邊共同安全及鞏固美日同盟的重要步伐，也對維持印太地區的和平與安全具有關鍵作用。 這項戰略調整凸顯區域內民主夥伴在面對複雜地緣政治風險時，正積極整合防衛能量以嚇阻潛在威脅。對於同處印太第一島鏈、同樣面臨區域安全壓力的台灣而言，鄰近大國的防衛態勢升級與美日同盟的緊密合作，將直接牽動周邊海空域的戰略均衡與安全局勢的演變。",
+        "en": "The United States State Department has officially welcomed Japan's adoption of its revised Three Strategic Documents, which include the National Security Strategy, National Defense Strategy, and Defense Buildup Program. Washington emphasized that Japan's commitment to enhancing its defense capabilities represents a crucial step forward in reinforcing the U.S.-Japan Alliance, which serves as the cornerstone of peace and security in the Indo-Pacific region. This diplomatic development highlights how key regional partners are actively aligning their security frameworks to address growing geopolitical tensions. For Taiwan, situated in the critical first island chain, shifts in regional defense postures and strengthened security cooperation among major allies directly influence the broader strategic balance and maritime stability across East Asia."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "U.S. Department of State source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-2",
+      "sourceIndex": 8,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台電正式遞交核二廠再運轉計畫強調堅守最高核安標準",
+        "en": "Taipower Submits Nuclear Plant Restart Plan"
+      },
+      "summary": {
+        "zh": "經濟部所屬台電已將核二廠再運轉計畫送交核安會審查，並強調目前正執行自主安全檢查，將依法把關。",
+        "en": "Taipower officially submitted the Kuosheng nuclear plant restart plan to safety regulators while emphasizing strict internal checks."
+      },
+      "content": {
+        "zh": "經濟部所屬台電公司正式向核能安全委員會遞交核二廠的再運轉計畫書，進入法定的審查程序。台電對此澄清，送審並不代表已經獲准重啟，目前廠區內部正積極進行自主安全檢查，未來將秉持「核安第一」的最高原則，在各項檢查與評估完全符合法規標準、並經主管機關審查通過及換發執照後，機組才會考慮重啟運轉。 這項能源政策的最新進展對於國內電力供應與產業發展具有深遠意涵。隨著台灣高科技產業對穩定且低碳電力的需求日益殷切，核能機組的重新評估與審查進度，將直接牽動國內未來的能源結構轉型、企業用電成本以及整體的供電穩定度與減碳路徑規劃。",
+        "en": "Taiwan's state-owned utility Taipower has officially submitted the restart plan for the Kuosheng Nuclear Power Plant to the Nuclear Safety Commission for regulatory review. Taipower emphasized that submitting the proposal does not imply immediate approval for reactivation, noting that the plant is currently undergoing comprehensive internal safety checks. The utility reiterated its commitment to prioritizing nuclear safety above all else, ensuring that any future restart will only proceed after rigorous regulatory scrutiny and statutory license renewals. This development is vital for Taiwan's domestic energy landscape, as growing industrial demand for stable and reliable power makes the careful evaluation of nuclear energy options a critical component of the island's long-term energy security and economic competitiveness."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "sourceIndex": 18,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+      "publishedAt": "2026-12-18T14:37:13+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "行政院副院長出席台北金融科技展期盼打造智慧永續金融",
+        "en": "Executive Yuan Promotes Smart Financial Future"
+      },
+      "summary": {
+        "zh": "行政院副院長鄭麗君赴金融科技展致詞，強調結合AI與產官學界動能，持續建構具競爭力的智慧金融未來。",
+        "en": "Taiwan's Vice Premier attended the FinTech Taipei exhibition, highlighting AI innovations and sustainable economic growth."
+      },
+      "content": {
+        "zh": "行政院副院長鄭麗君日前代表出席「台北金融科技展」開幕典禮時表示，台灣近年經濟表現穩健成長，去年的經濟成長率與今年預測皆創下亮眼成績，這背後除了全民努力，更歸功於金融界大力支持政府各項政策，包括國家融資保證、兆元投資國家發展方案，以及與中小微企業並肩推動數位與淨零雙軸轉型。 她期許匯聚於此的金融創新能量，能持續引領台灣經濟與社會永續發展。這項活動不僅展現國內金融機構與國際新創團隊的最新科技應用，也反映出政府透過政策引導資金投入產業升級的決心，對於強化台灣資本市場的競爭力、促進金融服務包容性，以及協助企業因應全球經貿變局具有實質助益。",
+        "en": "Taiwanese Vice Premier Su-Chien Cheng attended the opening ceremony of FinTech Taipei, praising the financial sector for its vital role in driving national economic growth and supporting industrial transformation. Highlighting recent robust economic indicators, she acknowledged the financial industry's active participation in government initiatives such as national infrastructure financing and sustainable investment programs. The exhibition brought together numerous domestic and international institutions to showcase cutting-edge financial technologies. Government leaders emphasized that fostering digital innovation and inclusive financial services is essential for maintaining Taiwan's economic resilience and helping enterprises navigate global market challenges."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-4",
+      "sourceIndex": 19,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+      "publishedAt": "2026-12-18T15:30:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "台電榮獲政府服務獎雙獎肯定運用AI科技驅動智慧用電",
+        "en": "Taipower Wins Awards for AI Power Services"
+      },
+      "summary": {
+        "zh": "台電以AI智慧用電與數位轉型專案獲得第9屆政府服務獎的數位加值與人工智慧應用特別獎肯定。",
+        "en": "Taipower received government recognition for its innovative AI-driven power services, enhancing energy efficiency and elderly care."
+      },
+      "content": {
+        "zh": "經濟部所屬台電公司近年積極推動電力服務數位轉型，以「AI智慧用電驅動社會永續發展」為核心主題，在眾多參賽機關中脫穎而出，榮獲第9屆政府服務獎的「數位加值獎」與「人工智慧應用特別獎」雙料殊榮。台電表示，透過全台建置超過450萬具智慧電表所產出的大數據，結合AI語意理解與知識庫技術，陸續推出智能AI客服、虛擬櫃檯及高壓用戶智慧用電分析等創新應用。 這項技術創新不僅讓傳統的電費計算轉化為協助企業提升能源效率、協助民眾節電及守護居家長者的利器。對於台灣積極推動的產業數位化與AI應用政策而言，公用事業導入先進資訊科技的成功經驗，有助於帶動整體社會在供應鏈管理與智慧能源應用上的技術升級。",
+        "en": "Taipower has been honored with two prestigious awards at the 9th Government Service Awards for its pioneering project titled 'AI Smart Electricity Driving Sustainable Social Development.' By leveraging extensive data from over 4.5 million smart meters and integrating advanced artificial intelligence technologies, Taipower has revolutionized its customer service and energy management systems. Innovations such as AI-powered virtual customer service counters and intelligent power analytics help both enterprises and households optimize energy consumption while enhancing community care. This achievement underscores the successful integration of digital technology into public utilities, supporting Taiwan's broader technological advancement and smart infrastructure goals."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "publishedAt": "2026-12-18T15:30:00+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 23,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "TZ",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T20:34:50+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "坦尚尼亞商業重鎮遭暴雨侵襲釀成重大洪災死傷",
+        "en": "Floods Hit Tanzania's Largest City"
+      },
+      "summary": {
+        "zh": "坦尚尼亞最大城市因極端降雨引發嚴重洪災，造成至少八人死亡，氣象單位並警告未來仍有降雨風險。",
+        "en": "Severe flooding caused by heavy rainfall in Tanzania's main city resulted in multiple fatalities, with more rain expected."
+      },
+      "content": {
+        "zh": "東非國家坦尚尼亞的經濟與商業中心日前遭受劇烈豪雨侵襲，突如其來的強降雨導致市區多處嚴重積水與洪災，目前已知造成至少八人不幸罹難。當地的氣象與災害應變機構已對外發布警報，指出隨著季節性天候系統發展，未來數日內該地區可能還會出現更多降雨，呼籲民眾嚴加防範並遠離淹水與土石流高風險區域。 這起因極端氣候引發的災害凸顯了全球氣候變遷對基礎設施較為脆弱地區帶來的嚴峻考驗。雖然此事件與台灣無直接地理關聯，但全球極端天氣頻率增加對於國際原物料供應、航運物流及氣候變遷調適議題，仍持續對全球經濟與貿易環境產生深遠影響。",
+        "en": "Severe torrential rains have triggered catastrophic flooding in Tanzania's commercial capital, resulting in at least eight fatalities and widespread property damage. Local meteorological agencies have issued warnings that additional rainfall is expected in the coming days, prompting emergency services to remain on high alert. This disaster highlights the escalating vulnerability of urban centers in East Africa to extreme weather events driven by shifting global climate patterns. While this tragedy has no direct link to Taiwan, intensifying climate anomalies worldwide continue to pose indirect risks to global supply chains, international trade logistics, and agricultural commodity markets."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T20:34:50+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 16,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+      "publishedAt": "2026-12-20T10:42:53+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "紐西蘭男子因在體育俱樂部偷拍遭判刑",
+        "en": "New Zealand man sentenced for secret filming at sports club"
+      },
+      "summary": {
+        "zh": "紐西蘭一名男子在體育俱樂部更衣室隱藏攝影機偷拍同事與會員，遭法院判刑。",
+        "en": "A man in New Zealand has been sentenced for hiding cameras in a sports club to film people showering."
+      },
+      "content": {
+        "zh": "紐西蘭一名男子因在體育俱樂部更衣室進行非法偷拍，近日遭法院判刑。該男子利用隱藏在煙霧偵測器內的攝影機，長期秘密拍攝女性會員與同事在淋浴間的隱私畫面，行為極其惡劣。 此案在當地引發廣泛討論，社會大眾對於公共場所的隱私保護與數位安全問題更加重視。法院的判決不僅是對受害者的交代，也對潛在的犯罪者發出了明確的法律警告，強調任何侵犯他人隱私的行為都將面臨嚴厲的司法制裁。",
+        "en": "A man in New Zealand has been sentenced by a court for his role in a secret filming scandal at a local sports club. The offender had hidden cameras inside smoke alarm bases to record women showering, violating the privacy of colleagues and club members. This case has sparked significant public discourse regarding privacy rights and digital safety in public spaces. The court's sentencing serves as both a measure of justice for the victims and a stern legal warning to potential offenders, reinforcing the principle that any violation of personal privacy will be met with severe judicial consequences."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "publishedAt": "2026-12-20T10:42:53+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 27,
       "sourceId": "state_dept",
       "region": "US",
@@ -50,278 +314,281 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-2",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
-      "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
       },
-      "title": {
-        "zh": "國內油價連32度凍漲,政府吸收成本平穩物價",
-        "en": "Domestic Fuel Prices Frozen for 32nd Time as Government Absorbs Costs"
-      },
-      "summary": {
-        "zh": "台灣中油宣布汽柴油價格維持不變,政府持續吸收成本以減輕民生負擔。",
-        "en": "CPC Taiwan announced that gasoline and diesel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
-      },
-      "content": {
-        "zh": "台灣中油公司宣布,自12月21日起,國內汽、柴油價格維持不調整。面對國際原油市場因中東海域衝突與供應鏈震盪而持續不穩,政府為照顧民生並平穩物價,決定擴大貨物稅減徵,並由中油加碼吸收部分成本。此次調整後,國內油價已累計32度凍漲。 此舉對於台灣經濟至關重要,透過穩定能源價格,政府有效抑制了輸入性通膨的壓力。這項政策不僅減輕了民眾的交通與物流成本,也為國內產業提供了相對穩定的營運環境,顯示政府在面對全球能源市場動盪時,採取了積極的干預措施以保障國內經濟穩定。",
-        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility driven by Middle East tensions and supply chain concerns, the government has opted to extend tax reductions and have CPC absorb additional costs to stabilize domestic prices. This marks the 32nd time fuel prices have been frozen. This intervention is critical for Taiwan's economy, as it effectively mitigates imported inflationary pressures. By keeping energy costs stable, the government provides relief to households and businesses, ensuring a more predictable operational environment despite the turbulent global energy landscape and protecting the purchasing power of the general public."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-3",
-      "sourceIndex": 26,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-      "publishedAt": "2026-12-18T15:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "投資台灣三大方案再添動能,企業導入AI擴產節能",
-        "en": "Investment in Taiwan Program Gains Momentum with AI-Driven Industrial Upgrades"
-      },
-      "summary": {
-        "zh": "尖點與達邁科技響應投資台灣方案,透過AI技術升級產線並落實節能。",
-        "en": "Apex and Taimide Tech are investing in Taiwan, utilizing AI to upgrade production lines and improve energy efficiency."
-      },
-      "content": {
-        "zh": "經濟部投資台灣事務所通過尖點科技與達邁科技的擴大投資案。兩家企業皆深耕高階電子材料與PCB精密加工,此次計畫導入AI智慧製造架構,優化製程數據系統,並同步設置太陽能與溶劑回收系統,達成擴產與節能雙軌並進的目標。 這項投資不僅強化了台灣在半導體與電子零組件供應鏈的競爭力,更體現了產業轉型升級的趨勢。透過AI技術的應用,企業能顯著提升生產效率並降低資源消耗,這對於台灣作為全球科技產業核心的角色至關重要,也為國內創造了數百個高技術含量的就業機會。",
-        "en": "The Ministry of Economic Affairs has approved expansion plans for Apex and Taimide Tech under the 'Investment in Taiwan' initiative. Both companies, key players in high-end electronic materials and PCB processing, plan to integrate AI-driven manufacturing architectures to optimize production data systems. Simultaneously, they are implementing solar power and solvent recycling systems to achieve both capacity expansion and energy efficiency. This investment strengthens Taiwan's position in the global semiconductor and electronics supply chain. By leveraging AI, these firms are enhancing productivity and reducing resource consumption, which is vital for Taiwan's industrial competitiveness and contributes significantly to the creation of high-skilled job opportunities within the domestic market."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "publishedAt": "2026-12-18T15:00:00+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-4",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "publishedAt": "2026-12-20T12:57:29+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭但尼丁發生硫酸洩漏事故,公路緊急封鎖",
-        "en": "Sulfuric Acid Spill in Dunedin, New Zealand Leads to Highway Closure"
-      },
-      "summary": {
-        "zh": "紐西蘭但尼丁發生大量硫酸洩漏,導致公路封鎖及建築物疏散。",
-        "en": "A major sulfuric acid spill in Dunedin, New Zealand, has resulted in highway closures and building evacuations."
-      },
-      "content": {
-        "zh": "紐西蘭但尼丁市發生一起嚴重的化學品洩漏事故,數百公升的硫酸傾倒在SH1公路上。當地緊急服務部門迅速介入,封鎖了該路段並疏散了附近的一棟建築物,以防止化學品對公眾健康造成危害。 這類工業化學品洩漏事故對環境與公共安全構成直接威脅。硫酸具有強腐蝕性,處理過程需要高度專業的防護與清理程序。此次事件凸顯了危險品運輸與儲存安全的重要性,當地政府正密切監控環境影響,並調查事故原因,以防止類似災害再次發生,確保交通基礎設施的安全性。",
-        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of liters of sulfuric acid were spilled onto State Highway 1. Emergency services responded immediately, closing the affected section of the highway and evacuating a nearby building to prevent public exposure to the hazardous substance. Such industrial chemical spills pose direct threats to both the environment and public safety. Sulfuric acid is highly corrosive, requiring specialized protection and cleanup procedures. This incident underscores the critical importance of safety protocols in the transport and storage of hazardous materials. Local authorities are closely monitoring environmental impacts and investigating the cause to ensure the safety of transport infrastructure and prevent future disasters."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "publishedAt": "2026-12-20T12:57:29+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 23,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T20:46:04+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "英國發生肯亞硬幣竊案,警方逮捕相關嫌疑人",
-        "en": "Millions of Kenyan Coins Stolen in the UK; Arrests Made"
-      },
-      "summary": {
-        "zh": "約六百萬枚運往肯亞的硬幣在英國遭竊,警方已展開調查並逮捕涉案人員。",
-        "en": "Nearly six million Kenyan coins destined for Kenya were stolen in the UK, leading to police arrests in the West Midlands."
-      },
-      "content": {
-        "zh": "近日,一批原定運往肯亞的貨幣在英國遭到竊取,數量高達近六百萬枚肯亞硬幣。這起罕見的貨幣竊案引起了英國警方的密切關注,經過深入調查,當局已在西密德蘭地區逮捕了相關嫌疑人,並推測這批失竊的硬幣可能被藏匿於該區域。 這起事件不僅對肯亞的貨幣供應鏈造成了干擾,也對國際物流安全提出了挑戰。目前,英國警方正與相關單位合作,試圖追回這批龐大的硬幣。此案的偵破進度備受關注,因為這涉及跨國金融資產的運輸安全,對於確保貨幣發行與流通的穩定性至關重要,相關法律程序也將隨後展開。",
-        "en": "A major investigation is underway in the United Kingdom following the theft of nearly six million Kenyan coins. The currency, which was destined for shipment to Kenya, was stolen while in transit. British police have confirmed that arrests have been made in connection with the heist, with authorities believing the stolen coins are currently hidden within the West Midlands area. This incident highlights significant vulnerabilities in international logistics and the security of high-value cargo. As the investigation continues, officials are working to recover the assets and determine how such a large quantity of currency could be compromised. The case remains a high-priority matter for both British and Kenyan authorities."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T20:46:04+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 15,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重經濟負擔",
-        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者藥物費用高昂,雖有降價協議但仍難以負擔,專家呼籲更多支持。",
-        "en": "Despite new drug price agreements, Kenyan cancer patients continue to face overwhelming financial challenges, with experts calling for more aid."
-      },
-      "content": {
-        "zh": "在肯亞,癌症患者正承受著巨大的經濟壓力。儘管近期達成了一項降低藥物成本的協議,旨在減輕患者負擔,但醫療專家指出,這些措施仍遠不足以應對高昂的治療費用。許多患者形容自己如同「乞丐」,必須在生存與破產之間掙扎,這種現象凸顯了肯亞醫療體系在應對重大疾病時的脆弱性。 癌症治療不僅涉及藥物成本,還包括診斷、手術與長期護理費用。對於許多低收入家庭而言,這些開銷往往是毀滅性的。專家呼籲政府與國際組織應提供更全面的醫療補助,並加強癌症篩檢與早期治療的普及率,以減輕患者的經濟負擔,並提升整體的醫療照護品質,確保每位患者都能獲得平等的生存機會。",
-        "en": "Cancer patients in Kenya are facing a severe financial crisis as the cost of life-saving treatment remains prohibitively high. While a recent agreement to provide cheaper drugs has been implemented, medical experts argue that it is insufficient to address the broader financial burden faced by families. Many patients describe their struggle as dehumanizing, often forced to choose between essential care and financial ruin. The situation highlights significant gaps in Kenya's healthcare infrastructure regarding the management of chronic and critical illnesses. Advocates are now calling for more robust government intervention, increased funding for cancer care, and improved access to early screening programs to ensure that all patients can receive the treatment they need without facing economic devastation."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-7",
-      "sourceIndex": 18,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
-      "publishedAt": "2026-12-17T17:57:51+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "卓揆主持轉型正義會報 期許民主價值扎根社會",
-        "en": "Premier Cho Chairs Transitional Justice Meeting to Root Democratic Values"
-      },
-      "summary": {
-        "zh": "行政院長卓榮泰主持轉型正義會議,通過2027至2030年中長程規劃,強調深化人權教育以穩固民主根基。",
-        "en": "Premier Cho Jung-tai presided over a transitional justice meeting, approving long-term plans to embed human rights and democratic values across society."
-      },
-      "content": {
-        "zh": "行政院長卓榮泰於「行政院推動轉型正義會報」中,親自頒獎表揚在教育行動綱領表現優異的機關,並審議通過了2027年至2030年的中長程規劃方案。會議重點討論了中正紀念堂轉型為「民主教育園區」的空間計畫,強調在總統直選30週年之際,穩固民主根基與展現防衛韌性的重要性。卓院長指出,轉型正義不只是處理過去的歷史,更是為了讓民主價值在台灣永續發展。 這項政策的重要性在於將轉型正義從政府層級推廣至社會基層。透過教育與空間轉型,政府試圖建立一個更具包容性的歷史敘事,並強化國人對人權的集體意識。這不僅是對過去威權統治的反思,更是面對當前外部資訊操弄與威權挑戰時,提升社會民主韌性的關鍵舉措,確保「民主沒有回頭路」。",
-        "en": "Premier Cho Jung-tai recently chaired the 9th meeting of the Executive Yuan's Transitional Justice Promotion Committee. During the session, he presented awards to agencies excelling in human rights education and approved the \"Transitional Justice Mid-to-Long-term Plan (2027-2030).\" A significant portion of the discussion focused on transforming the Chiang Kai-shek Memorial Hall into a \"Democratic Education Park.\" Premier Cho emphasized that as Taiwan marks the 30th anniversary of direct presidential elections, rooting democratic values in every corner of society is essential for national resilience. By integrating historical reflection into public education and urban spaces, the government aims to fortify the nation's democratic foundation against external authoritarian threats and information manipulation, ensuring that human rights remain a collective responsibility for all citizens and that the path to democracy remains irreversible."
-      },
-      "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
-        "publishedAt": "2026-12-17T17:57:51+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
-        "attribution": "行政院；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     }
   ],
   "stories": [
     {
       "id": "2026-12-20-1",
+      "sourceIndex": 20,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Asia",
+      "country": "JP",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+      "publishedAt": "2026-12-20T00:14:54+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國國務院肯定日本修訂三大戰略文件深化同盟防衛",
+        "en": "US Welcomes Japan's Strategic Documents Update"
+      },
+      "summary": {
+        "zh": "美國國務院公開歡迎日本採納更新後的國家安全與防衛戰略，認為此舉有助於強化印太地區的和平穩定。",
+        "en": "The US State Department praised Japan's adoption of revised strategic security documents to strengthen regional defense."
+      },
+      "content": {
+        "zh": "美國國務院於日前發表聲明，對於日本正式採納修訂後的「國家安全戰略」、「國家防衛戰略」以及「防衛力整備計畫」三大戰略文件表達高度肯定。美方認為，日本持續致力於提升自身防衛能力，是推進雙邊共同安全及鞏固美日同盟的重要步伐，也對維持印太地區的和平與安全具有關鍵作用。 這項戰略調整凸顯區域內民主夥伴在面對複雜地緣政治風險時，正積極整合防衛能量以嚇阻潛在威脅。對於同處印太第一島鏈、同樣面臨區域安全壓力的台灣而言，鄰近大國的防衛態勢升級與美日同盟的緊密合作，將直接牽動周邊海空域的戰略均衡與安全局勢的演變。",
+        "en": "The United States State Department has officially welcomed Japan's adoption of its revised Three Strategic Documents, which include the National Security Strategy, National Defense Strategy, and Defense Buildup Program. Washington emphasized that Japan's commitment to enhancing its defense capabilities represents a crucial step forward in reinforcing the U.S.-Japan Alliance, which serves as the cornerstone of peace and security in the Indo-Pacific region. This diplomatic development highlights how key regional partners are actively aligning their security frameworks to address growing geopolitical tensions. For Taiwan, situated in the critical first island chain, shifts in regional defense postures and strengthened security cooperation among major allies directly influence the broader strategic balance and maritime stability across East Asia."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "U.S. Department of State source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-2",
+      "sourceIndex": 8,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台電正式遞交核二廠再運轉計畫強調堅守最高核安標準",
+        "en": "Taipower Submits Nuclear Plant Restart Plan"
+      },
+      "summary": {
+        "zh": "經濟部所屬台電已將核二廠再運轉計畫送交核安會審查，並強調目前正執行自主安全檢查，將依法把關。",
+        "en": "Taipower officially submitted the Kuosheng nuclear plant restart plan to safety regulators while emphasizing strict internal checks."
+      },
+      "content": {
+        "zh": "經濟部所屬台電公司正式向核能安全委員會遞交核二廠的再運轉計畫書，進入法定的審查程序。台電對此澄清，送審並不代表已經獲准重啟，目前廠區內部正積極進行自主安全檢查，未來將秉持「核安第一」的最高原則，在各項檢查與評估完全符合法規標準、並經主管機關審查通過及換發執照後，機組才會考慮重啟運轉。 這項能源政策的最新進展對於國內電力供應與產業發展具有深遠意涵。隨著台灣高科技產業對穩定且低碳電力的需求日益殷切，核能機組的重新評估與審查進度，將直接牽動國內未來的能源結構轉型、企業用電成本以及整體的供電穩定度與減碳路徑規劃。",
+        "en": "Taiwan's state-owned utility Taipower has officially submitted the restart plan for the Kuosheng Nuclear Power Plant to the Nuclear Safety Commission for regulatory review. Taipower emphasized that submitting the proposal does not imply immediate approval for reactivation, noting that the plant is currently undergoing comprehensive internal safety checks. The utility reiterated its commitment to prioritizing nuclear safety above all else, ensuring that any future restart will only proceed after rigorous regulatory scrutiny and statutory license renewals. This development is vital for Taiwan's domestic energy landscape, as growing industrial demand for stable and reliable power makes the careful evaluation of nuclear energy options a critical component of the island's long-term energy security and economic competitiveness."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "sourceIndex": 18,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+      "publishedAt": "2026-12-18T14:37:13+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "行政院副院長出席台北金融科技展期盼打造智慧永續金融",
+        "en": "Executive Yuan Promotes Smart Financial Future"
+      },
+      "summary": {
+        "zh": "行政院副院長鄭麗君赴金融科技展致詞，強調結合AI與產官學界動能，持續建構具競爭力的智慧金融未來。",
+        "en": "Taiwan's Vice Premier attended the FinTech Taipei exhibition, highlighting AI innovations and sustainable economic growth."
+      },
+      "content": {
+        "zh": "行政院副院長鄭麗君日前代表出席「台北金融科技展」開幕典禮時表示，台灣近年經濟表現穩健成長，去年的經濟成長率與今年預測皆創下亮眼成績，這背後除了全民努力，更歸功於金融界大力支持政府各項政策，包括國家融資保證、兆元投資國家發展方案，以及與中小微企業並肩推動數位與淨零雙軸轉型。 她期許匯聚於此的金融創新能量，能持續引領台灣經濟與社會永續發展。這項活動不僅展現國內金融機構與國際新創團隊的最新科技應用，也反映出政府透過政策引導資金投入產業升級的決心，對於強化台灣資本市場的競爭力、促進金融服務包容性，以及協助企業因應全球經貿變局具有實質助益。",
+        "en": "Taiwanese Vice Premier Su-Chien Cheng attended the opening ceremony of FinTech Taipei, praising the financial sector for its vital role in driving national economic growth and supporting industrial transformation. Highlighting recent robust economic indicators, she acknowledged the financial industry's active participation in government initiatives such as national infrastructure financing and sustainable investment programs. The exhibition brought together numerous domestic and international institutions to showcase cutting-edge financial technologies. Government leaders emphasized that fostering digital innovation and inclusive financial services is essential for maintaining Taiwan's economic resilience and helping enterprises navigate global market challenges."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-4",
+      "sourceIndex": 19,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+      "publishedAt": "2026-12-18T15:30:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "台電榮獲政府服務獎雙獎肯定運用AI科技驅動智慧用電",
+        "en": "Taipower Wins Awards for AI Power Services"
+      },
+      "summary": {
+        "zh": "台電以AI智慧用電與數位轉型專案獲得第9屆政府服務獎的數位加值與人工智慧應用特別獎肯定。",
+        "en": "Taipower received government recognition for its innovative AI-driven power services, enhancing energy efficiency and elderly care."
+      },
+      "content": {
+        "zh": "經濟部所屬台電公司近年積極推動電力服務數位轉型，以「AI智慧用電驅動社會永續發展」為核心主題，在眾多參賽機關中脫穎而出，榮獲第9屆政府服務獎的「數位加值獎」與「人工智慧應用特別獎」雙料殊榮。台電表示，透過全台建置超過450萬具智慧電表所產出的大數據，結合AI語意理解與知識庫技術，陸續推出智能AI客服、虛擬櫃檯及高壓用戶智慧用電分析等創新應用。 這項技術創新不僅讓傳統的電費計算轉化為協助企業提升能源效率、協助民眾節電及守護居家長者的利器。對於台灣積極推動的產業數位化與AI應用政策而言，公用事業導入先進資訊科技的成功經驗，有助於帶動整體社會在供應鏈管理與智慧能源應用上的技術升級。",
+        "en": "Taipower has been honored with two prestigious awards at the 9th Government Service Awards for its pioneering project titled 'AI Smart Electricity Driving Sustainable Social Development.' By leveraging extensive data from over 4.5 million smart meters and integrating advanced artificial intelligence technologies, Taipower has revolutionized its customer service and energy management systems. Innovations such as AI-powered virtual customer service counters and intelligent power analytics help both enterprises and households optimize energy consumption while enhancing community care. This achievement underscores the successful integration of digital technology into public utilities, supporting Taiwan's broader technological advancement and smart infrastructure goals."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "publishedAt": "2026-12-18T15:30:00+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 23,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "TZ",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T20:34:50+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "坦尚尼亞商業重鎮遭暴雨侵襲釀成重大洪災死傷",
+        "en": "Floods Hit Tanzania's Largest City"
+      },
+      "summary": {
+        "zh": "坦尚尼亞最大城市因極端降雨引發嚴重洪災，造成至少八人死亡，氣象單位並警告未來仍有降雨風險。",
+        "en": "Severe flooding caused by heavy rainfall in Tanzania's main city resulted in multiple fatalities, with more rain expected."
+      },
+      "content": {
+        "zh": "東非國家坦尚尼亞的經濟與商業中心日前遭受劇烈豪雨侵襲，突如其來的強降雨導致市區多處嚴重積水與洪災，目前已知造成至少八人不幸罹難。當地的氣象與災害應變機構已對外發布警報，指出隨著季節性天候系統發展，未來數日內該地區可能還會出現更多降雨，呼籲民眾嚴加防範並遠離淹水與土石流高風險區域。 這起因極端氣候引發的災害凸顯了全球氣候變遷對基礎設施較為脆弱地區帶來的嚴峻考驗。雖然此事件與台灣無直接地理關聯，但全球極端天氣頻率增加對於國際原物料供應、航運物流及氣候變遷調適議題，仍持續對全球經濟與貿易環境產生深遠影響。",
+        "en": "Severe torrential rains have triggered catastrophic flooding in Tanzania's commercial capital, resulting in at least eight fatalities and widespread property damage. Local meteorological agencies have issued warnings that additional rainfall is expected in the coming days, prompting emergency services to remain on high alert. This disaster highlights the escalating vulnerability of urban centers in East Africa to extreme weather events driven by shifting global climate patterns. While this tragedy has no direct link to Taiwan, intensifying climate anomalies worldwide continue to pose indirect risks to global supply chains, international trade logistics, and agricultural commodity markets."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T20:34:50+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 16,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+      "publishedAt": "2026-12-20T10:42:53+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "紐西蘭男子因在體育俱樂部偷拍遭判刑",
+        "en": "New Zealand man sentenced for secret filming at sports club"
+      },
+      "summary": {
+        "zh": "紐西蘭一名男子在體育俱樂部更衣室隱藏攝影機偷拍同事與會員，遭法院判刑。",
+        "en": "A man in New Zealand has been sentenced for hiding cameras in a sports club to film people showering."
+      },
+      "content": {
+        "zh": "紐西蘭一名男子因在體育俱樂部更衣室進行非法偷拍，近日遭法院判刑。該男子利用隱藏在煙霧偵測器內的攝影機，長期秘密拍攝女性會員與同事在淋浴間的隱私畫面，行為極其惡劣。 此案在當地引發廣泛討論，社會大眾對於公共場所的隱私保護與數位安全問題更加重視。法院的判決不僅是對受害者的交代，也對潛在的犯罪者發出了明確的法律警告，強調任何侵犯他人隱私的行為都將面臨嚴厲的司法制裁。",
+        "en": "A man in New Zealand has been sentenced by a court for his role in a secret filming scandal at a local sports club. The offender had hidden cameras inside smoke alarm bases to record women showering, violating the privacy of colleagues and club members. This case has sparked significant public discourse regarding privacy rights and digital safety in public spaces. The court's sentencing serves as both a measure of justice for the victims and a stern legal warning to potential offenders, reinforcing the principle that any violation of personal privacy will be met with severe judicial consequences."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "publishedAt": "2026-12-20T10:42:53+08:00",
+        "accessedAt": "2026-12-20T13:24:11+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 27,
       "sourceId": "state_dept",
       "region": "US",
@@ -360,290 +627,29 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-2",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
-      "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
       },
-      "title": {
-        "zh": "國內油價連32度凍漲,政府吸收成本平穩物價",
-        "en": "Domestic Fuel Prices Frozen for 32nd Time as Government Absorbs Costs"
-      },
-      "summary": {
-        "zh": "台灣中油宣布汽柴油價格維持不變,政府持續吸收成本以減輕民生負擔。",
-        "en": "CPC Taiwan announced that gasoline and diesel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
-      },
-      "content": {
-        "zh": "台灣中油公司宣布,自12月21日起,國內汽、柴油價格維持不調整。面對國際原油市場因中東海域衝突與供應鏈震盪而持續不穩,政府為照顧民生並平穩物價,決定擴大貨物稅減徵,並由中油加碼吸收部分成本。此次調整後,國內油價已累計32度凍漲。 此舉對於台灣經濟至關重要,透過穩定能源價格,政府有效抑制了輸入性通膨的壓力。這項政策不僅減輕了民眾的交通與物流成本,也為國內產業提供了相對穩定的營運環境,顯示政府在面對全球能源市場動盪時,採取了積極的干預措施以保障國內經濟穩定。",
-        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility driven by Middle East tensions and supply chain concerns, the government has opted to extend tax reductions and have CPC absorb additional costs to stabilize domestic prices. This marks the 32nd time fuel prices have been frozen. This intervention is critical for Taiwan's economy, as it effectively mitigates imported inflationary pressures. By keeping energy costs stable, the government provides relief to households and businesses, ensuring a more predictable operational environment despite the turbulent global energy landscape and protecting the purchasing power of the general public."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-3",
-      "sourceIndex": 26,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-      "publishedAt": "2026-12-18T15:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "投資台灣三大方案再添動能,企業導入AI擴產節能",
-        "en": "Investment in Taiwan Program Gains Momentum with AI-Driven Industrial Upgrades"
-      },
-      "summary": {
-        "zh": "尖點與達邁科技響應投資台灣方案,透過AI技術升級產線並落實節能。",
-        "en": "Apex and Taimide Tech are investing in Taiwan, utilizing AI to upgrade production lines and improve energy efficiency."
-      },
-      "content": {
-        "zh": "經濟部投資台灣事務所通過尖點科技與達邁科技的擴大投資案。兩家企業皆深耕高階電子材料與PCB精密加工,此次計畫導入AI智慧製造架構,優化製程數據系統,並同步設置太陽能與溶劑回收系統,達成擴產與節能雙軌並進的目標。 這項投資不僅強化了台灣在半導體與電子零組件供應鏈的競爭力,更體現了產業轉型升級的趨勢。透過AI技術的應用,企業能顯著提升生產效率並降低資源消耗,這對於台灣作為全球科技產業核心的角色至關重要,也為國內創造了數百個高技術含量的就業機會。",
-        "en": "The Ministry of Economic Affairs has approved expansion plans for Apex and Taimide Tech under the 'Investment in Taiwan' initiative. Both companies, key players in high-end electronic materials and PCB processing, plan to integrate AI-driven manufacturing architectures to optimize production data systems. Simultaneously, they are implementing solar power and solvent recycling systems to achieve both capacity expansion and energy efficiency. This investment strengthens Taiwan's position in the global semiconductor and electronics supply chain. By leveraging AI, these firms are enhancing productivity and reducing resource consumption, which is vital for Taiwan's industrial competitiveness and contributes significantly to the creation of high-skilled job opportunities within the domestic market."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "publishedAt": "2026-12-18T15:00:00+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-4",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "publishedAt": "2026-12-20T12:57:29+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭但尼丁發生硫酸洩漏事故,公路緊急封鎖",
-        "en": "Sulfuric Acid Spill in Dunedin, New Zealand Leads to Highway Closure"
-      },
-      "summary": {
-        "zh": "紐西蘭但尼丁發生大量硫酸洩漏,導致公路封鎖及建築物疏散。",
-        "en": "A major sulfuric acid spill in Dunedin, New Zealand, has resulted in highway closures and building evacuations."
-      },
-      "content": {
-        "zh": "紐西蘭但尼丁市發生一起嚴重的化學品洩漏事故,數百公升的硫酸傾倒在SH1公路上。當地緊急服務部門迅速介入,封鎖了該路段並疏散了附近的一棟建築物,以防止化學品對公眾健康造成危害。 這類工業化學品洩漏事故對環境與公共安全構成直接威脅。硫酸具有強腐蝕性,處理過程需要高度專業的防護與清理程序。此次事件凸顯了危險品運輸與儲存安全的重要性,當地政府正密切監控環境影響,並調查事故原因,以防止類似災害再次發生,確保交通基礎設施的安全性。",
-        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of liters of sulfuric acid were spilled onto State Highway 1. Emergency services responded immediately, closing the affected section of the highway and evacuating a nearby building to prevent public exposure to the hazardous substance. Such industrial chemical spills pose direct threats to both the environment and public safety. Sulfuric acid is highly corrosive, requiring specialized protection and cleanup procedures. This incident underscores the critical importance of safety protocols in the transport and storage of hazardous materials. Local authorities are closely monitoring environmental impacts and investigating the cause to ensure the safety of transport infrastructure and prevent future disasters."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "publishedAt": "2026-12-20T12:57:29+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 23,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T20:46:04+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "英國發生肯亞硬幣竊案,警方逮捕相關嫌疑人",
-        "en": "Millions of Kenyan Coins Stolen in the UK; Arrests Made"
-      },
-      "summary": {
-        "zh": "約六百萬枚運往肯亞的硬幣在英國遭竊,警方已展開調查並逮捕涉案人員。",
-        "en": "Nearly six million Kenyan coins destined for Kenya were stolen in the UK, leading to police arrests in the West Midlands."
-      },
-      "content": {
-        "zh": "近日,一批原定運往肯亞的貨幣在英國遭到竊取,數量高達近六百萬枚肯亞硬幣。這起罕見的貨幣竊案引起了英國警方的密切關注,經過深入調查,當局已在西密德蘭地區逮捕了相關嫌疑人,並推測這批失竊的硬幣可能被藏匿於該區域。 這起事件不僅對肯亞的貨幣供應鏈造成了干擾,也對國際物流安全提出了挑戰。目前,英國警方正與相關單位合作,試圖追回這批龐大的硬幣。此案的偵破進度備受關注,因為這涉及跨國金融資產的運輸安全,對於確保貨幣發行與流通的穩定性至關重要,相關法律程序也將隨後展開。",
-        "en": "A major investigation is underway in the United Kingdom following the theft of nearly six million Kenyan coins. The currency, which was destined for shipment to Kenya, was stolen while in transit. British police have confirmed that arrests have been made in connection with the heist, with authorities believing the stolen coins are currently hidden within the West Midlands area. This incident highlights significant vulnerabilities in international logistics and the security of high-value cargo. As the investigation continues, officials are working to recover the assets and determine how such a large quantity of currency could be compromised. The case remains a high-priority matter for both British and Kenyan authorities."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T20:46:04+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 15,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重經濟負擔",
-        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者藥物費用高昂,雖有降價協議但仍難以負擔,專家呼籲更多支持。",
-        "en": "Despite new drug price agreements, Kenyan cancer patients continue to face overwhelming financial challenges, with experts calling for more aid."
-      },
-      "content": {
-        "zh": "在肯亞,癌症患者正承受著巨大的經濟壓力。儘管近期達成了一項降低藥物成本的協議,旨在減輕患者負擔,但醫療專家指出,這些措施仍遠不足以應對高昂的治療費用。許多患者形容自己如同「乞丐」,必須在生存與破產之間掙扎,這種現象凸顯了肯亞醫療體系在應對重大疾病時的脆弱性。 癌症治療不僅涉及藥物成本,還包括診斷、手術與長期護理費用。對於許多低收入家庭而言,這些開銷往往是毀滅性的。專家呼籲政府與國際組織應提供更全面的醫療補助,並加強癌症篩檢與早期治療的普及率,以減輕患者的經濟負擔,並提升整體的醫療照護品質,確保每位患者都能獲得平等的生存機會。",
-        "en": "Cancer patients in Kenya are facing a severe financial crisis as the cost of life-saving treatment remains prohibitively high. While a recent agreement to provide cheaper drugs has been implemented, medical experts argue that it is insufficient to address the broader financial burden faced by families. Many patients describe their struggle as dehumanizing, often forced to choose between essential care and financial ruin. The situation highlights significant gaps in Kenya's healthcare infrastructure regarding the management of chronic and critical illnesses. Advocates are now calling for more robust government intervention, increased funding for cancer care, and improved access to early screening programs to ensure that all patients can receive the treatment they need without facing economic devastation."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-7",
-      "sourceIndex": 18,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
-      "publishedAt": "2026-12-17T17:57:51+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "卓揆主持轉型正義會報 期許民主價值扎根社會",
-        "en": "Premier Cho Chairs Transitional Justice Meeting to Root Democratic Values"
-      },
-      "summary": {
-        "zh": "行政院長卓榮泰主持轉型正義會議,通過2027至2030年中長程規劃,強調深化人權教育以穩固民主根基。",
-        "en": "Premier Cho Jung-tai presided over a transitional justice meeting, approving long-term plans to embed human rights and democratic values across society."
-      },
-      "content": {
-        "zh": "行政院長卓榮泰於「行政院推動轉型正義會報」中,親自頒獎表揚在教育行動綱領表現優異的機關,並審議通過了2027年至2030年的中長程規劃方案。會議重點討論了中正紀念堂轉型為「民主教育園區」的空間計畫,強調在總統直選30週年之際,穩固民主根基與展現防衛韌性的重要性。卓院長指出,轉型正義不只是處理過去的歷史,更是為了讓民主價值在台灣永續發展。 這項政策的重要性在於將轉型正義從政府層級推廣至社會基層。透過教育與空間轉型,政府試圖建立一個更具包容性的歷史敘事,並強化國人對人權的集體意識。這不僅是對過去威權統治的反思,更是面對當前外部資訊操弄與威權挑戰時,提升社會民主韌性的關鍵舉措,確保「民主沒有回頭路」。",
-        "en": "Premier Cho Jung-tai recently chaired the 9th meeting of the Executive Yuan's Transitional Justice Promotion Committee. During the session, he presented awards to agencies excelling in human rights education and approved the \"Transitional Justice Mid-to-Long-term Plan (2027-2030).\" A significant portion of the discussion focused on transforming the Chiang Kai-shek Memorial Hall into a \"Democratic Education Park.\" Premier Cho emphasized that as Taiwan marks the 30th anniversary of direct presidential elections, rooting democratic values in every corner of society is essential for national resilience. By integrating historical reflection into public education and urban spaces, the government aims to fortify the nation's democratic foundation against external authoritarian threats and information manipulation, ensuring that human rights remain a collective responsibility for all citizens and that the path to democracy remains irreversible."
-      },
-      "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
-        "publishedAt": "2026-12-17T17:57:51+08:00",
-        "accessedAt": "2026-12-20T12:59:50+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
-        "attribution": "行政院；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     }
   ],
   "taiwanImpact": {
-    "security": "本版安全與外交新聞「美國國務院宣布將遣返部分索馬利亞難民」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
-    "energy": "本版能源與物價新聞「國內油價連32度凍漲,政府吸收成本平穩物價」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
-    "finance": "本版金融與貿易新聞「英國發生肯亞硬幣竊案,警方逮捕相關嫌疑人」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
-    "tech": "本版科技與供應鏈新聞「投資台灣三大方案再添動能,企業導入AI擴產節能」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
-    "conclusion": "台灣正透過深化轉型正義與民主教育，從文化與價值觀層面強化社會韌性，這在面對地緣政治壓力時，是維護國家主權與民主體制的重要軟實力。"
+    "security": "【間接影響】本版安全與外交新聞「美國國務院肯定日本修訂三大戰略文件深化同盟防衛」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "energy": "【間接影響】本版能源與物價新聞「台電正式遞交核二廠再運轉計畫強調堅守最高核安標準」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "finance": "【間接影響】本版金融與貿易新聞「行政院副院長出席台北金融科技展期盼打造智慧永續金融」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "tech": "【間接影響】本版科技與供應鏈新聞「台電榮獲政府服務獎雙獎肯定運用AI科技驅動智慧用電」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "Editor's Analysis: The transitional justice policy emphasizes strengthening democratic resilience against external authoritarian challenges and information manipulation, helping consolidate internal social stability and security awareness.",
-    "energy": "Editor's Analysis: This culture-themed news has no direct correlation with energy imports or power supply.",
-    "finance": "Editor's Analysis: Transitional justice primarily involves social values and historical education, with no direct economic impact on international trade or semiconductor supply chains.",
-    "tech": "Editor's Analysis: While the meeting mentioned addressing information manipulation, the focus was on social education, with no direct impact on hardware technology supply chains.",
-    "conclusion": "Taiwan is strengthening its social resilience through the deepening of transitional justice and democratic education. From a cultural and value-based perspective, this serves as crucial soft power in safeguarding national sovereignty and the democratic system amidst geopolitical pressures."
+    "security": "This edition's story \"US Welcomes Japan's Strategic Documents Update\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "This edition's story \"Taipower Submits Nuclear Plant Restart Plan\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "This edition's story \"Executive Yuan Promotes Smart Financial Future\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "This edition's story \"Taipower Wins Awards for AI Power Services\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
-  "fallbackUsed": false,
-  "fallbackCount": 0,
-  "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  "fallbackUsed": true,
+  "fallbackCount": 1,
+  "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
