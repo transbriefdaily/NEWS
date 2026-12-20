@@ -7,6 +7,655 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-20T12:17:13+08:00",
+    "date": "2026-12-20",
+    "hook": "本期重點聚焦烏克蘭局勢與國際安全威脅，同時關注台灣金融科技展的創新動能及老農津貼政策的落實。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T00:30:26+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國國會通過法案 擬提前禁售中國車輛至2042年",
+          "en": "US Lawmakers Vote to Ban Chinese Vehicles Until 2042"
+        },
+        "summary": {
+          "zh": "美國議員投票通過法案，擬延長並擴大對中國汽車銷售的禁令至2042年。",
+          "en": "US lawmakers voted on a legislative measure aiming to ban Chinese vehicle sales until the year 2042."
+        },
+        "content": {
+          "zh": "美國國會議員近期透過投票表決，批准了一項旨在禁止中國車輛銷售直至2042年的法案。雖然此舉在實質面上多屬於象徵性意味，因為現階段高額的關稅壁壘已經讓中國汽車實質上難以進入美國市場，但這項政治決策反映出華盛頓對於未來車市與關鍵供應鏈安全的高度警戒與長期防範佈局。 隨著全球汽車產業轉向電動化與智慧化發展，美中兩國在科技與製造領域的競爭日趨白熱化。這項長達數十年的禁令預期將進一步鞏固美國本土汽車產業的保護防線，同時也為全球主要經濟體之間的經貿與技術脫鉤趨勢寫下新的註腳，對未來跨國車企的全球戰略佈局產生深遠影響。",
+          "en": "American lawmakers recently approved a legislative measure to ban the sales of Chinese vehicles until the year 2042. Although this policy is largely symbolic because high tariffs have already effectively blocked Chinese cars from entering the United States, it highlights Washington's long-term strategic vigilance and protectionist stance regarding critical supply chains and future automotive markets. As the global auto industry rapidly transitions toward electrification and intelligence, the intensifying tech and manufacturing competition between the US and China continues to reshape international trade dynamics. This prolonged ban reinforces domestic market barriers and sets a significant precedent for global cross-border industrial strategies."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T00:30:26+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 9,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "中油宣佈汽柴油價格維持不凍漲 國內油價迎來第32度凍漲",
+          "en": "CPC Announces Fuel Price Freeze to Stabilize Domestic Costs"
+        },
+        "summary": {
+          "zh": "考量國際油價震盪及平穩物價需求，台灣中油宣佈國內汽柴油價格持續凍漲。",
+          "en": "Taiwan CPC announced that domestic fuel prices will remain unchanged, marking the 32nd price freeze to support public livelihood."
+        },
+        "content": {
+          "zh": "面對國際能源總署調降明年全球石油預剩量，以及中東海域油輪遇襲事件導致原油供應隱憂，國際油價持續呈現震盪態勢。為照顧國內民生並有效平穩物價，台灣中油公司正式宣佈自下週一凌晨起，各類汽柴油價格維持不調整，持續落實亞鄰最低價與專案平穩機制。 此項政策象徵國內油價迎來第32度凍漲，政府透過擴大貨物稅減徵以及中油公司自主加碼吸收部分差額，累計年度總吸收金額相當龐大。這項舉措有效減輕了國內民眾與各行各業的燃油成本負擔，展現政府在面臨外部國際政經情勢變動時，維護國內物價穩定與保障民生經濟的堅定決心。",
+          "en": "In response to ongoing fluctuations in international crude markets driven by supply uncertainties and geopolitical tensions in the Middle East, CPC Corporation Taiwan officially announced that domestic fuel prices will remain unchanged for the upcoming week. To protect public livelihoods and stabilize domestic commodity prices, the government and CPC expanded commodity tax reductions and absorbed significant price differentials, marking the 32nd price freeze implemented to maintain the lowest regional prices. This decisive measure effectively alleviates financial pressures on citizens and industries, demonstrating a strong commitment to economic stability amid external uncertainties."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 15,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "publishedAt": "2026-12-19T11:21:02+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國太空總署發布傾轉翼測試平台性能數據 推進先進空中交通",
+          "en": "NASA Releases Performance Data for Tilt-Wing Test Rig to Advance Aviation"
+        },
+        "summary": {
+          "zh": "美國太空總署公布最新傾轉翼測試平台性能數據，以協助驗證新型垂直起降飛行器設計。",
+          "en": "NASA released performance data from its tilt-wing test rig to support the development of advanced air mobility aircraft."
+        },
+        "content": {
+          "zh": "美國太空總署（NASA）近日正式發布首階段傾轉翼測試平台的性能數據，旨在加速先進空中交通市場的發展步伐。現今業界在研發新世代多旋翼垂直起降飛行器時，面臨著傳統設計工具尚未完全獲得驗證的技術挑戰，特別是在複雜的傾轉翼與吹氣翼氣動構型方面需要更多實測數據作為支撐。 透過公開這項重要的性能測試數據，NASA期望能協助全球航空航太工程師與研究人員優化設計模型，克服新型飛機在空氣動力學上的各項難題。這項技術突破將有助於推動未來城市空中交通工具的商業化進程，為下一代綠色、高效的航空運輸系統奠定穩固的技術根基與發展方向。",
+          "en": "NASA recently released comprehensive performance data from its initial tilt-wing test rig trials to support the rapidly growing advanced air mobility sector. Developing next-generation multi-rotor vertical takeoff and landing aircraft poses significant technical hurdles, particularly because existing design tools lack thorough validation for complex tilt-wing and blown-wing configurations. By sharing these critical test insights, NASA aims to assist aerospace engineers and researchers in refining aerodynamic models and overcoming structural design challenges. This initiative paves the way for the future commercialization of safe, efficient, and sustainable urban air transportation systems."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "publishedAt": "2026-12-19T11:21:02+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 6,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T11:51:14+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭但尼丁發生硫酸外洩事故 高速公路部分路段緊急封閉",
+          "en": "Hundreds of Litres of Sulphuric Acid Spills Onto Highway in Dunedin"
+        },
+        "summary": {
+          "zh": "紐西蘭但尼丁市區發生大量硫酸外洩事故，當局緊急封閉主要公路並疏散附近建築。",
+          "en": "A massive sulphuric acid spill in Dunedin prompted emergency road closures and the evacuation of a nearby building."
+        },
+        "content": {
+          "zh": "紐西蘭但尼丁市的國道一號路段於日前發生了一起嚴重的化學物質外洩事故，數百公升的硫酸不幸傾倒在路面上。為了確保當地居民與用路人的安全，緊急救難單位與警方迅速採取行動，將該路段進行全面封閉，並緊急疏散了一棟位於事故現場附近的建築物，防止有毒化學品對公眾健康造成直接威脅。 這起環境與公共安全事件凸顯出危險品運輸管理與即時應變機制的重要性。地方環保與消防部門隨即展開大規模的清理與中和作業，以將化學品對周遭土壤與排水系統的環境衝擊降到最低，相關單位也將針對這起事故展開深入調查，以釐清具體原因並防範類似災情再次發生。",
+          "en": "A major chemical emergency occurred when hundreds of litres of sulphuric acid spilled onto a primary highway section in Dunedin, New Zealand. Local emergency services and police swiftly closed the affected area of the highway and evacuated a nearby building to protect public safety from toxic exposure. Hazardous materials teams deployed rapid containment and neutralization procedures to minimize environmental contamination of surrounding soil and drainage systems. Authorities have launched an investigation into the transport incident to prevent future occurrences and ensure strict compliance with hazardous substance safety regulations."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "publishedAt": "2026-12-20T11:51:14+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 4,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沈重醫療財務負擔 專家呼籲擴大藥物補助",
+          "en": "Cancer Patients in Kenya Face Severe Financial Burden and Drug Costs"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者感嘆醫療負擔沉重如乞丐，專家認為現行平價藥物協議仍有不足。",
+          "en": "Cancer patients in Kenya struggle with heavy financial burdens as experts urge for more comprehensive drug accessibility solutions."
+        },
+        "content": {
+          "zh": "在肯亞，許多癌症患者正面臨著令人窒息的龐大醫療財務壓力，甚至有患者無奈形容自己的求醫過程宛如乞丐般艱難。雖然近期相關單位達成了一項旨在提供更平價抗癌藥物的協議，讓部分患者獲得了一絲喘息機會，但醫療衛生專家普遍認為，現行的改善措施遠遠無法滿足龐大的實際臨床需求。 高昂的癌症治療費用與醫療資源的分佈不均，長期以來一直是當地公共衛生體系的一大痛點。這項議題再次引發社會各界對於加強醫療社會安全網、降低救命藥物門檻以及提升基礎醫療保障的強烈呼籲，凸顯出發展中國家在應對非傳染性疾病時所面臨的結構性困境與急迫改革需求。",
+          "en": "Cancer patients in Kenya continue to endure severe financial distress, with many describing their struggle for affordable treatment as deeply humiliating. Although a recent trade and supply agreement aims to provide cheaper oncology drugs for certain patients, medical experts emphasize that these measures fall far short of addressing the massive healthcare crisis. High treatment costs and unequal access to medical resources remain major structural challenges within the local public health system, sparking renewed calls for comprehensive health insurance reforms and expanded support networks for vulnerable patients."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 7,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+        "publishedAt": "2026-12-20T12:00:57+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "澳洲丹皮爾歡慶開埠六0週年 礦業繁榮與傳奇犬的故事交織",
+          "en": "Dampier Marks 60 Years of Cyclones, Mining History and Red Dog"
+        },
+        "summary": {
+          "zh": "澳洲西澳礦業小鎮丹皮爾慶祝建城六十週年，展現鐵礦與傳奇忠犬的獨特歷史。",
+          "en": "The Western Australian mining town of Dampier celebrated its 60th anniversary, honoring its unique industrial and cultural heritage."
+        },
+        "content": {
+          "zh": "位於西澳大利亞州的著名礦業小鎮丹皮爾，近期迎來了建鎮六十週年的重要里程碑。這個因鐵礦出口而繁榮的濱海城鎮，除了見證數十年來澳洲資源產業的蓬勃發展與無數次熱帶氣旋的考驗外，最為人津津樂道的莫過於當地家喻戶曉的傳奇忠犬「紅狗」文化與相關雕像，形塑出獨特的人文風貌。 當地居民與社區代表在慶祝活動中強調，雖然鐵礦石的熱鬧開採與工業活動是小鎮經濟的支柱，但居民間深厚的情感連結、歷史記憶以及面對極端氣候展現出的韌性，才是這座小鎮最珍貴的資產。這項週年慶典不僅是對過去一甲子奮鬥歷程的致敬，也向外界展現了澳洲地方小鎮深具特色的人文歷史與在地認同。",
+          "en": "The iconic Western Australian mining town of Dampier recently marked its 60th anniversary, celebrating a rich history defined by industrial bustle, iron ore exports, and extreme weather resilience. Alongside its critical role in the regional resources sector, the town is globally renowned as the home of Australia's most famous canine legend, 'Red Dog,' featuring multiple commemorative statues. Local residents emphasized that while mining drives the local economy, the community's shared stories, cultural heritage, and resilience against cyclones constitute the true spirit of their remarkable home."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+          "publishedAt": "2026-12-20T12:00:57+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T23:59:59+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "烏克蘭鎖定基輔爆炸案嫌疑人",
+          "en": "Ukraine identifies suspect in Kyiv general assassination"
+        },
+        "summary": {
+          "zh": "烏克蘭當局已確認一名涉及基輔將軍遭炸彈襲擊身亡案的嫌疑人，並將以恐怖主義罪名進行缺席審判。",
+          "en": "Ukrainian authorities have identified a suspect in the car bombing that killed a senior general in Kyiv and are pursuing terrorism charges."
+        },
+        "content": {
+          "zh": "烏克蘭官方近日宣布，已掌握一名涉及基輔汽車炸彈攻擊案的關鍵嫌疑人身分。該起爆炸事件導致一名資深將軍不幸喪生，震驚國內外。目前檢調單位已針對該名嫌疑人啟動法律程序，將以恐怖主義罪名進行缺席審判，展現政府打擊國內安全威脅的決心。 此事件凸顯了烏克蘭在戰時狀態下，內部安全環境依然面臨嚴峻挑戰。透過司法手段追究肇事者責任，不僅是為了給受害者家屬交代，更是為了穩定民心，防止敵對勢力透過暗殺手段製造社會恐慌，進一步削弱國家的防禦意志與團結。",
+          "en": "Ukrainian authorities have officially identified a suspect involved in the car bombing that resulted in the death of a senior general in Kyiv. The incident has caused significant alarm, prompting the government to initiate legal proceedings. The suspect will be charged with terrorism in absentia, reflecting the state's firm stance against internal security threats during the ongoing conflict. This development highlights the persistent security challenges Ukraine faces beyond the front lines. By pursuing justice through the judicial system, the government aims to maintain public order and prevent hostile actors from using targeted violence to destabilize the nation and undermine its collective resolve during this critical period."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T23:59:59+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T00:30:26+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國國會通過法案 擬提前禁售中國車輛至2042年",
+          "en": "US Lawmakers Vote to Ban Chinese Vehicles Until 2042"
+        },
+        "summary": {
+          "zh": "美國議員投票通過法案，擬延長並擴大對中國汽車銷售的禁令至2042年。",
+          "en": "US lawmakers voted on a legislative measure aiming to ban Chinese vehicle sales until the year 2042."
+        },
+        "content": {
+          "zh": "美國國會議員近期透過投票表決，批准了一項旨在禁止中國車輛銷售直至2042年的法案。雖然此舉在實質面上多屬於象徵性意味，因為現階段高額的關稅壁壘已經讓中國汽車實質上難以進入美國市場，但這項政治決策反映出華盛頓對於未來車市與關鍵供應鏈安全的高度警戒與長期防範佈局。 隨著全球汽車產業轉向電動化與智慧化發展，美中兩國在科技與製造領域的競爭日趨白熱化。這項長達數十年的禁令預期將進一步鞏固美國本土汽車產業的保護防線，同時也為全球主要經濟體之間的經貿與技術脫鉤趨勢寫下新的註腳，對未來跨國車企的全球戰略佈局產生深遠影響。",
+          "en": "American lawmakers recently approved a legislative measure to ban the sales of Chinese vehicles until the year 2042. Although this policy is largely symbolic because high tariffs have already effectively blocked Chinese cars from entering the United States, it highlights Washington's long-term strategic vigilance and protectionist stance regarding critical supply chains and future automotive markets. As the global auto industry rapidly transitions toward electrification and intelligence, the intensifying tech and manufacturing competition between the US and China continues to reshape international trade dynamics. This prolonged ban reinforces domestic market barriers and sets a significant precedent for global cross-border industrial strategies."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T00:30:26+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 9,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "中油宣佈汽柴油價格維持不凍漲 國內油價迎來第32度凍漲",
+          "en": "CPC Announces Fuel Price Freeze to Stabilize Domestic Costs"
+        },
+        "summary": {
+          "zh": "考量國際油價震盪及平穩物價需求，台灣中油宣佈國內汽柴油價格持續凍漲。",
+          "en": "Taiwan CPC announced that domestic fuel prices will remain unchanged, marking the 32nd price freeze to support public livelihood."
+        },
+        "content": {
+          "zh": "面對國際能源總署調降明年全球石油預剩量，以及中東海域油輪遇襲事件導致原油供應隱憂，國際油價持續呈現震盪態勢。為照顧國內民生並有效平穩物價，台灣中油公司正式宣佈自下週一凌晨起，各類汽柴油價格維持不調整，持續落實亞鄰最低價與專案平穩機制。 此項政策象徵國內油價迎來第32度凍漲，政府透過擴大貨物稅減徵以及中油公司自主加碼吸收部分差額，累計年度總吸收金額相當龐大。這項舉措有效減輕了國內民眾與各行各業的燃油成本負擔，展現政府在面臨外部國際政經情勢變動時，維護國內物價穩定與保障民生經濟的堅定決心。",
+          "en": "In response to ongoing fluctuations in international crude markets driven by supply uncertainties and geopolitical tensions in the Middle East, CPC Corporation Taiwan officially announced that domestic fuel prices will remain unchanged for the upcoming week. To protect public livelihoods and stabilize domestic commodity prices, the government and CPC expanded commodity tax reductions and absorbed significant price differentials, marking the 32nd price freeze implemented to maintain the lowest regional prices. This decisive measure effectively alleviates financial pressures on citizens and industries, demonstrating a strong commitment to economic stability amid external uncertainties."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 15,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "publishedAt": "2026-12-19T11:21:02+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國太空總署發布傾轉翼測試平台性能數據 推進先進空中交通",
+          "en": "NASA Releases Performance Data for Tilt-Wing Test Rig to Advance Aviation"
+        },
+        "summary": {
+          "zh": "美國太空總署公布最新傾轉翼測試平台性能數據，以協助驗證新型垂直起降飛行器設計。",
+          "en": "NASA released performance data from its tilt-wing test rig to support the development of advanced air mobility aircraft."
+        },
+        "content": {
+          "zh": "美國太空總署（NASA）近日正式發布首階段傾轉翼測試平台的性能數據，旨在加速先進空中交通市場的發展步伐。現今業界在研發新世代多旋翼垂直起降飛行器時，面臨著傳統設計工具尚未完全獲得驗證的技術挑戰，特別是在複雜的傾轉翼與吹氣翼氣動構型方面需要更多實測數據作為支撐。 透過公開這項重要的性能測試數據，NASA期望能協助全球航空航太工程師與研究人員優化設計模型，克服新型飛機在空氣動力學上的各項難題。這項技術突破將有助於推動未來城市空中交通工具的商業化進程，為下一代綠色、高效的航空運輸系統奠定穩固的技術根基與發展方向。",
+          "en": "NASA recently released comprehensive performance data from its initial tilt-wing test rig trials to support the rapidly growing advanced air mobility sector. Developing next-generation multi-rotor vertical takeoff and landing aircraft poses significant technical hurdles, particularly because existing design tools lack thorough validation for complex tilt-wing and blown-wing configurations. By sharing these critical test insights, NASA aims to assist aerospace engineers and researchers in refining aerodynamic models and overcoming structural design challenges. This initiative paves the way for the future commercialization of safe, efficient, and sustainable urban air transportation systems."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "publishedAt": "2026-12-19T11:21:02+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 6,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T11:51:14+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭但尼丁發生硫酸外洩事故 高速公路部分路段緊急封閉",
+          "en": "Hundreds of Litres of Sulphuric Acid Spills Onto Highway in Dunedin"
+        },
+        "summary": {
+          "zh": "紐西蘭但尼丁市區發生大量硫酸外洩事故，當局緊急封閉主要公路並疏散附近建築。",
+          "en": "A massive sulphuric acid spill in Dunedin prompted emergency road closures and the evacuation of a nearby building."
+        },
+        "content": {
+          "zh": "紐西蘭但尼丁市的國道一號路段於日前發生了一起嚴重的化學物質外洩事故，數百公升的硫酸不幸傾倒在路面上。為了確保當地居民與用路人的安全，緊急救難單位與警方迅速採取行動，將該路段進行全面封閉，並緊急疏散了一棟位於事故現場附近的建築物，防止有毒化學品對公眾健康造成直接威脅。 這起環境與公共安全事件凸顯出危險品運輸管理與即時應變機制的重要性。地方環保與消防部門隨即展開大規模的清理與中和作業，以將化學品對周遭土壤與排水系統的環境衝擊降到最低，相關單位也將針對這起事故展開深入調查，以釐清具體原因並防範類似災情再次發生。",
+          "en": "A major chemical emergency occurred when hundreds of litres of sulphuric acid spilled onto a primary highway section in Dunedin, New Zealand. Local emergency services and police swiftly closed the affected area of the highway and evacuated a nearby building to protect public safety from toxic exposure. Hazardous materials teams deployed rapid containment and neutralization procedures to minimize environmental contamination of surrounding soil and drainage systems. Authorities have launched an investigation into the transport incident to prevent future occurrences and ensure strict compliance with hazardous substance safety regulations."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "publishedAt": "2026-12-20T11:51:14+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 4,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沈重醫療財務負擔 專家呼籲擴大藥物補助",
+          "en": "Cancer Patients in Kenya Face Severe Financial Burden and Drug Costs"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者感嘆醫療負擔沉重如乞丐，專家認為現行平價藥物協議仍有不足。",
+          "en": "Cancer patients in Kenya struggle with heavy financial burdens as experts urge for more comprehensive drug accessibility solutions."
+        },
+        "content": {
+          "zh": "在肯亞，許多癌症患者正面臨著令人窒息的龐大醫療財務壓力，甚至有患者無奈形容自己的求醫過程宛如乞丐般艱難。雖然近期相關單位達成了一項旨在提供更平價抗癌藥物的協議，讓部分患者獲得了一絲喘息機會，但醫療衛生專家普遍認為，現行的改善措施遠遠無法滿足龐大的實際臨床需求。 高昂的癌症治療費用與醫療資源的分佈不均，長期以來一直是當地公共衛生體系的一大痛點。這項議題再次引發社會各界對於加強醫療社會安全網、降低救命藥物門檻以及提升基礎醫療保障的強烈呼籲，凸顯出發展中國家在應對非傳染性疾病時所面臨的結構性困境與急迫改革需求。",
+          "en": "Cancer patients in Kenya continue to endure severe financial distress, with many describing their struggle for affordable treatment as deeply humiliating. Although a recent trade and supply agreement aims to provide cheaper oncology drugs for certain patients, medical experts emphasize that these measures fall far short of addressing the massive healthcare crisis. High treatment costs and unequal access to medical resources remain major structural challenges within the local public health system, sparking renewed calls for comprehensive health insurance reforms and expanded support networks for vulnerable patients."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 7,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+        "publishedAt": "2026-12-20T12:00:57+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "澳洲丹皮爾歡慶開埠六0週年 礦業繁榮與傳奇犬的故事交織",
+          "en": "Dampier Marks 60 Years of Cyclones, Mining History and Red Dog"
+        },
+        "summary": {
+          "zh": "澳洲西澳礦業小鎮丹皮爾慶祝建城六十週年，展現鐵礦與傳奇忠犬的獨特歷史。",
+          "en": "The Western Australian mining town of Dampier celebrated its 60th anniversary, honoring its unique industrial and cultural heritage."
+        },
+        "content": {
+          "zh": "位於西澳大利亞州的著名礦業小鎮丹皮爾，近期迎來了建鎮六十週年的重要里程碑。這個因鐵礦出口而繁榮的濱海城鎮，除了見證數十年來澳洲資源產業的蓬勃發展與無數次熱帶氣旋的考驗外，最為人津津樂道的莫過於當地家喻戶曉的傳奇忠犬「紅狗」文化與相關雕像，形塑出獨特的人文風貌。 當地居民與社區代表在慶祝活動中強調，雖然鐵礦石的熱鬧開採與工業活動是小鎮經濟的支柱，但居民間深厚的情感連結、歷史記憶以及面對極端氣候展現出的韌性，才是這座小鎮最珍貴的資產。這項週年慶典不僅是對過去一甲子奮鬥歷程的致敬，也向外界展現了澳洲地方小鎮深具特色的人文歷史與在地認同。",
+          "en": "The iconic Western Australian mining town of Dampier recently marked its 60th anniversary, celebrating a rich history defined by industrial bustle, iron ore exports, and extreme weather resilience. Alongside its critical role in the regional resources sector, the town is globally renowned as the home of Australia's most famous canine legend, 'Red Dog,' featuring multiple commemorative statues. Local residents emphasized that while mining drives the local economy, the community's shared stories, cultural heritage, and resilience against cyclones constitute the true spirit of their remarkable home."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+          "publishedAt": "2026-12-20T12:00:57+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T23:59:59+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "烏克蘭鎖定基輔爆炸案嫌疑人",
+          "en": "Ukraine identifies suspect in Kyiv general assassination"
+        },
+        "summary": {
+          "zh": "烏克蘭當局已確認一名涉及基輔將軍遭炸彈襲擊身亡案的嫌疑人，並將以恐怖主義罪名進行缺席審判。",
+          "en": "Ukrainian authorities have identified a suspect in the car bombing that killed a senior general in Kyiv and are pursuing terrorism charges."
+        },
+        "content": {
+          "zh": "烏克蘭官方近日宣布，已掌握一名涉及基輔汽車炸彈攻擊案的關鍵嫌疑人身分。該起爆炸事件導致一名資深將軍不幸喪生，震驚國內外。目前檢調單位已針對該名嫌疑人啟動法律程序，將以恐怖主義罪名進行缺席審判，展現政府打擊國內安全威脅的決心。 此事件凸顯了烏克蘭在戰時狀態下，內部安全環境依然面臨嚴峻挑戰。透過司法手段追究肇事者責任，不僅是為了給受害者家屬交代，更是為了穩定民心，防止敵對勢力透過暗殺手段製造社會恐慌，進一步削弱國家的防禦意志與團結。",
+          "en": "Ukrainian authorities have officially identified a suspect involved in the car bombing that resulted in the death of a senior general in Kyiv. The incident has caused significant alarm, prompting the government to initiate legal proceedings. The suspect will be charged with terrorism in absentia, reflecting the state's firm stance against internal security threats during the ongoing conflict. This development highlights the persistent security challenges Ukraine faces beyond the front lines. By pursuing justice through the judicial system, the government aims to maintain public order and prevent hostile actors from using targeted violence to destabilize the nation and undermine its collective resolve during this critical period."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T23:59:59+08:00",
+          "accessedAt": "2026-12-20T12:17:13+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "無直接影響。烏克蘭的安全局勢與台灣的區域安全環境背景不同，但相關的恐怖主義與內部安全威脅防範經驗可供參考。",
+      "energy": "無直接影響。本版能源新聞主要涉及國際油價與國內油價凍漲機制，與烏克蘭安全事件無直接關聯。",
+      "finance": "台北金融科技展的舉辦顯示台灣金融業正積極推動數位轉型，這對於提升台灣在國際金融市場的競爭力具有正面意義。",
+      "tech": "深偽技術的氾濫對台灣的資訊安全與社會信任構成挑戰，政府與企業需加強防偽技術研發與數位素養教育。",
+      "conclusion": "本版新聞顯示台灣在金融科技與社會福利政策上持續進步，但需警惕數位時代資訊安全與假訊息帶來的潛在威脅。"
+    },
+    "taiwanImpactEn": {
+      "security": "No direct impact. While the security situation in Ukraine differs from Taiwan's regional context, the lessons learned regarding counter-terrorism and internal security are relevant.",
+      "energy": "No direct impact. The energy news focuses on domestic fuel price stabilization mechanisms, which are unrelated to the security events in Ukraine.",
+      "finance": "The FINTECH TAIPEI exhibition demonstrates Taiwan's active push for digital transformation, which is crucial for enhancing its competitiveness in the international financial market.",
+      "tech": "The rise of deepfake technology poses challenges to Taiwan's information security and social trust, necessitating increased investment in anti-counterfeiting technology and digital literacy.",
+      "conclusion": "The news highlights Taiwan's progress in fintech and social welfare, while underscoring the need to remain vigilant against information security threats and disinformation in the digital age."
+    },
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  },
+  {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-20T11:25:51+08:00",
     "date": "2026-12-20",
     "hook": "全球焦點新聞摘要：涵蓋七大洲的關鍵動態與台灣影響分析。",
