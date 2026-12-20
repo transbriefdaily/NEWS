@@ -6,52 +6,52 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T13:59:04+08:00",
+  "updatedAt": "2026-12-20T14:08:14+08:00",
   "date": "2026-12-20",
-  "hook": "本版聚焦全球深偽技術威脅與AI治理挑戰，反映虛擬造假氾濫對事實認定與社會信任的深刻衝擊。",
+  "hook": "本版重點：美國歡迎日本修訂三大戰略文件以強化國防；台南百貨跳電事件經查為用戶設備故障；行政院提名公平會新任委員人選。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:59:59+08:00",
+      "sourceIndex": 19,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Asia",
+      "country": "JP",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+      "publishedAt": "2026-12-20T00:14:54+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "烏克蘭鎖定基輔汽車炸彈案嫌犯，通緝涉恐嫌疑人",
-        "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
+        "zh": "美國歡迎日本修訂三大戰略文件以強化國防",
+        "en": "US Welcomes Japan’s Revised Strategic Defense Documents"
       },
       "summary": {
-        "zh": "烏克蘭當局已查明基輔一起炸彈襲擊案的嫌疑人身分，該案導致一名高級將領不幸身亡。",
-        "en": "Ukrainian authorities have identified a suspect in the Kyiv car bombing that killed a senior military general, as terrorism charges are prepared."
+        "zh": "美國公開支持日本更新國家安全與國防戰略，旨在強化印太地區的集體防禦能力。",
+        "en": "The United States has officially endorsed Japan's updated national security and defense strategies, aiming to bolster collective defense in the Indo-Pacific."
       },
       "content": {
-        "zh": "烏克蘭官方於近日宣布，已成功鎖定一起發生在首都基輔的汽車炸彈襲擊事件嫌疑人。該起爆炸事件造成一名烏克蘭高級將領不幸身亡，震動了當地社會與軍方高層。調查人員表示，雖然目前尚未公開涉案男子的真實姓名，但正準備以恐怖主義相關罪名對其實施缺席起訴。 此事件凸顯了戰時狀態下國內安全防護面臨的嚴峻考驗，也反映出敵對勢力針對高階軍政人物的定點清除威脅依然存在。烏國安全部門正加緊追查幕後主使與潛在網絡，以防範類似暗殺行動再次發生，同時對穩定前線與後方士氣具有重要政治與戰略意義。",
-        "en": "Ukrainian officials have successfully identified a suspect linked to a deadly car bombing in Kyiv that claimed the life of a senior military general. Investigators have not yet publicly released the name of the individual they intend to charge in absentia with terrorism offenses, but the incident has underscored ongoing domestic security vulnerabilities amid the ongoing conflict. Authorities are intensifying efforts to dismantle potential threat networks and prevent further targeted attacks against high-ranking military and government figures, as national security remains on high alert."
+        "zh": "美國國務院近日發表聲明，對日本政府正式採納修訂後的《國家安全保障戰略》、《國家防衛戰略》及《防衛力整備計畫》表示歡迎。美方強調，日本致力於提升防衛能力，是鞏固美日同盟關係的重要舉措，對於維護印太地區的和平與穩定具有關鍵意義。 此舉反映出在當前區域安全環境日益複雜的背景下，美日兩國正進一步深化軍事協調。透過戰略文件的更新，日本將能更靈活地應對區域內的潛在威脅，而美國則將此視為確保印太地區基於規則的國際秩序之基石，雙方將持續加強在國防技術與戰略部署上的緊密合作。",
+        "en": "The U.S. Department of State has issued a formal statement welcoming Japan's adoption of its revised Three Strategic Documents, including the National Security Strategy and the National Defense Strategy. This move underscores Japan's commitment to enhancing its defense capabilities, which the U.S. views as a vital step in reinforcing the U.S.-Japan Alliance. As the Indo-Pacific region faces increasing security challenges, this strategic alignment is seen as a cornerstone for maintaining peace and stability. The U.S. commends these updates, noting that they will facilitate deeper military coordination and strategic cooperation between the two nations, ultimately ensuring a more robust and responsive defense posture against evolving regional threats."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T23:59:59+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
@@ -61,35 +61,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+      "publishedAt": "2026-12-18T21:59:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台電正式遞交核二廠再運轉計畫，強調堅守核安依法審查",
-        "en": "Taipower Submits Nuclear Plant Two Restart Plan to Safety Authority"
+        "zh": "台南百貨跳電事件經查為用戶設備故障",
+        "en": "Tainan Department Store Power Outage Caused by Internal Equipment Failure"
       },
       "summary": {
-        "zh": "台電依規定將核二廠再運轉計畫送交核安會審查，強調程序不代表重啟，未來將秉持核安第一原則進行嚴格檢查。",
-        "en": "Taipower has officially submitted a restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission, emphasizing safety compliance."
+        "zh": "台電澄清台南百貨跳電非供電問題，而是用戶內部設備故障所致。",
+        "en": "Taipower confirmed that the power outage at a Tainan department store was due to the user's own equipment failure, not a grid issue."
       },
       "content": {
-        "zh": "台灣電力公司於日前正式向核能安全委員會遞交核二廠的再運轉計畫，引發社會對未來能源政策與電力供應的廣泛討論。台電對外說明，此次送審純粹是依照相關法規進行的法定程序，提交計畫並不等同於機組已經獲得重啟許可，目前廠區仍持續進行自主安全檢查。 台電強調，未來將以「核安第一」作為最高指導原則，以極端嚴謹與務實的態度完成各項設施設備的檢查、評估及必要的改善工程。唯有在所有作業程序完全符合法規與安全標準，並獲核安會審查通過且正式換發運轉執照後，機組才有可能重新投入發電行列，以兼顧供電穩定與公眾安全。",
-        "en": "Taipower has officially submitted the restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission for regulatory review. Company officials clarified that submitting this plan does not imply immediate approval for restarting the facility, as the plant is currently undergoing rigorous internal safety checks. Taipower reiterated its commitment to prioritizing nuclear safety above all else, pledging to complete all evaluations and necessary technical improvements under strict regulatory oversight before any future commercial operation can be considered."
+        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台灣電力公司迅速進行調查並對外說明。經台電技術人員現場勘查，確認台電供電系統運作完全正常，跳電主因為該百貨公司用戶自備的開關設備發生跳脫，導致內部電力中斷。該百貨公司已於當日下午自行完成修復並恢復供電。 台電進一步指出，該百貨公司今年已發生多次類似跳電情況，經分析皆與用戶內部設備維護不當有關。台電呼籲大型商業用戶應落實自有電力設備的定期檢查與維護，以確保營運穩定。台電亦表示將持續提供必要的技術支援，協助用戶提升用電品質，避免因內部設備故障影響公共用電環境。",
+        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, the Taiwan Power Company (Taipower) conducted an investigation and clarified that the grid supply was functioning normally. The outage was attributed to a failure in the department store's own internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that all previous incidents were also linked to internal equipment maintenance failures. Taipower has urged large commercial users to conduct regular inspections of their electrical systems to ensure operational stability and is offering technical support to prevent future disruptions."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,41 +100,173 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 12,
-      "sourceId": "bbc_china",
-      "region": "CN",
+      "sourceIndex": 25,
+      "sourceId": "tw_ey",
+      "region": "TW",
       "continent": "Asia",
-      "country": "US",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:30:26+08:00",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+      "publishedAt": "2026-12-17T21:33:49+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "美國國會通過法案，擬禁止中國車輛銷售至二〇四二年",
-        "en": "U.S. Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042"
+        "zh": "行政院提名公平會新任委員人選",
+        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
       },
       "summary": {
-        "zh": "美國國會議員投票通過立法，計畫長期禁止中國製造的車輛銷售，儘管目前已有高額關稅限制。",
-        "en": "U.S. lawmakers have approved a legislative measure aiming to ban the sale of Chinese vehicles until 2042, reinforcing existing tariff barriers."
+        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，已送立法院審議。",
+        "en": "The Executive Yuan has nominated five new members for the Fair Trade Commission, bringing expertise in law and economics for legislative review."
       },
       "content": {
-        "zh": "美國國會議員於近日通過了一項備受關注的立法議案，計畫禁止中國製車輛在美國市場銷售直至二〇四二年。分析人士指出，由於美國先前已對中國汽車徵收了極高的懲罰性關稅，導致中國車輛實際上已經很難進入美國市場，因此這項立法在很大程度上被視為一項象徵性意味濃厚的政治表態。 儘管如此，此舉依然凸顯了華盛頓在汽車製造、自動駕駛技術及車載軟體供應鏈等關鍵領域，對中國科技與產業競爭力的強烈戒心。這項禁令預料將進一步鞏固中美兩國在先進交通科技與供應鏈脫鉤方面的長期對立態勢。",
-        "en": "U.S. lawmakers have voted to approve a legislative measure aiming to ban the sale of Chinese vehicles in the United States until 2042. While the measure remains largely symbolic since Chinese automobiles are already effectively blocked from the American market by high existing tariffs, it highlights ongoing legislative efforts to restrict technological integration and trade in the automotive sector. This policy stance underscores Washington's broader strategic focus on securing domestic supply chains and addressing technological competition with China."
+        "zh": "行政院近日宣布公平交易委員會委員提名名單，針對目前兩名委員出缺及三名委員任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學術背景，並擁有豐富的實務經驗，符合公平會組織法之專業要求。 行政院發言人表示，相關提名案已正式函送立法院進行審查。新任委員將肩負維護市場競爭秩序、審理公平交易案件等重要職責。透過此次人事調整，行政院期望能強化公平會的專業審議能力，確保台灣市場在面對全球經濟變動時，仍能維持公平、透明且具競爭力的商業環境，保障消費者與企業的合法權益。",
+        "en": "The Executive Yuan has announced its nominations for the Fair Trade Commission (FTC) to fill two vacancies and replace three members whose terms are expiring. The nominees—Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li—possess extensive backgrounds in law and economics, meeting the professional requirements mandated by the FTC Organization Act. The nominations have been submitted to the Legislative Yuan for review. These new members will be responsible for upholding market competition and adjudicating fair trade cases. The Executive Yuan aims to strengthen the commission's expertise, ensuring that Taiwan's market remains fair, transparent, and competitive amid global economic shifts, thereby protecting both consumer and business interests."
       },
       "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T00:30:26+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-4",
+      "sourceIndex": 11,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "publishedAt": "2026-12-20T13:05:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "NASA天文圖：加州日落的一年",
+        "en": "NASA APOD: A Year of California Sunsets"
+      },
+      "summary": {
+        "zh": "NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。",
+        "en": "NASA's Astronomy Picture of the Day features a year-long compilation of California sunsets, highlighting the beauty of the cosmos and Earth."
+      },
+      "content": {
+        "zh": "美國國家航空暨太空總署(NASA)今日發布了「每日天文圖」(APOD),主題為「冬至：加州日落的一年」。這張影像作品透過長時間的觀測與記錄，將加州一年四季的日落變化濃縮於單一畫面中，不僅展示了地球大氣層與太陽光影的交互作用，也體現了天文攝影在記錄自然現象上的科學價值。 NASA透過每日發布天文影像，旨在激發大眾對宇宙探索的興趣，並由專業天文學家撰寫簡短說明，普及天文知識。此次選用的加州日落影像，提醒了人們在忙碌的科技發展中，仍應關注地球環境與自然規律。這類科普活動不僅是科學傳播的重要一環，也為全球天文愛好者提供了珍貴的視覺資料庫，促進了科學教育的普及與發展。",
+        "en": "NASA has released its Astronomy Picture of the Day (APOD) for December 20, 2026, titled 'Solstice: A Year of California Sunsets.' This composite image captures the seasonal variations of sunsets in California over the course of a year, illustrating the interaction between Earth's atmosphere and solar light. Through the APOD initiative, NASA aims to inspire public interest in space exploration by featuring a different astronomical image each day, accompanied by explanations from professional astronomers. This effort serves as a vital tool for science communication, encouraging global audiences to appreciate the natural phenomena of our planet while fostering a deeper understanding of the cosmos and the importance of scientific observation."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-20T13:05:00+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "PS",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "加薩風暴肆虐，新生兒因極端寒冷死亡",
+        "en": "Newborn Dies from Extreme Cold in Gaza Displacement Sites"
+      },
+      "summary": {
+        "zh": "加薩地區風暴導致氣溫驟降，聯合國證實有新生兒因暴露於極端寒冷中死亡。",
+        "en": "A newborn has died from exposure to extreme cold in Gaza, as storms exacerbate the humanitarian crisis in displacement sites."
+      },
+      "content": {
+        "zh": "聯合國人道事務協調廳(OCHA)近日發布報告指出，加薩地區近期遭受強烈風暴襲擊，導致氣溫急劇下降，造成嚴重的人道災難。一名僅11天大的新生兒因在臨時安置點暴露於極端寒冷環境中不幸死亡，這是該地區入冬以來發生的第二起類似悲劇，凸顯了流離失所者在惡劣氣候下的生存困境。 目前加薩地區的基礎設施因衝突嚴重受損，難民營缺乏足夠的保暖物資與醫療資源，面對寒冬的侵襲，脆弱群體如嬰幼兒與長者面臨極高的生命風險。聯合國呼籲國際社會儘速提供緊急援助，並確保人道救援物資能安全進入該地區，以防止更多因氣候與環境因素導致的 preventable 死亡事件發生，減緩這場正在惡化的人道危機。",
+        "en": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has reported a tragic death in Gaza, where an 11-day-old baby died from exposure to extreme cold during recent storms. This marks the second such death this winter, highlighting the dire conditions faced by displaced persons living in inadequate shelters. With infrastructure severely damaged by ongoing conflict, refugees lack essential heating and medical supplies, leaving vulnerable groups like infants at critical risk. The UN is urgently calling for international assistance and unimpeded access for humanitarian aid to prevent further loss of life and to mitigate the worsening humanitarian crisis caused by the harsh winter weather."
+      },
+      "source": {
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "status": "verified",
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "UN News source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 12,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "DE",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T18:16:49+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "德國多州支持評估禁止極右翼政黨AfD",
+        "en": "German States Back Commission to Assess Ban on Far-Right AfD"
+      },
+      "summary": {
+        "zh": "德國16州中有12州支持啟動憲法程序，評估是否應禁止極右翼政黨AfD。",
+        "en": "Twelve of Germany's 16 states have moved to assess whether the far-right AfD party can be banned under the constitution."
+      },
+      "content": {
+        "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立委員會，正式評估是否應根據德國憲法禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉旨在探討該黨的政治主張是否違反德國民主憲政秩序，並評估若採取禁令是否具備法律依據與政治可行性。 AfD近年來在德國的影響力不斷擴大，其激進的移民與民族主義立場引發了社會廣泛爭議。支持禁令的州政府認為，該黨的言論已威脅到德國的民主根基，必須採取果斷行動。然而，此舉也引發了關於言論自由與政治多元性的激烈辯論。這項評估過程將極為漫長且複雜，不僅考驗德國的司法體系，也反映出歐洲當前在面對極右翼民粹主義崛起時，所面臨的深刻社會分裂與價值觀挑戰。",
+        "en": "Twelve of Germany's 16 federal states have backed a move to establish a commission to assess whether the far-right Alternative for Germany (AfD) party should be banned under the constitution. This initiative aims to determine if the party's political platform poses a threat to Germany's democratic order. The AfD's growing influence and radical stance on immigration have sparked intense national debate, with proponents of the ban arguing that the party undermines democratic foundations. However, the move has also ignited concerns regarding freedom of speech and political pluralism. The assessment process will be legally complex, reflecting the broader challenges European nations face in addressing the rise of far-right populism."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:16:49+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -143,7 +275,7 @@
       }
     },
     {
-      "id": "2026-12-20-4",
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 6,
       "sourceId": "abc_oceania",
       "region": "AU",
@@ -182,186 +314,57 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-      "publishedAt": "2026-12-20T10:42:53+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
       },
-      "title": {
-        "zh": "紐西蘭男子涉嫌在更衣室偷拍同事與俱樂部成員，遭到法院判刑",
-        "en": "New Zealand Man Sentenced for Secretly Filming Women in Sports Club"
-      },
-      "summary": {
-        "zh": "紐西蘭豐盛灣一名男子因在體育俱樂部及工作場所的煙霧偵測器中藏匿攝影機秘密拍攝女性淋浴遭判刑。",
-        "en": "A man in New Zealand's Bay of Plenty has been sentenced for hiding cameras in smoke alarms to secretly film women showering."
-      },
-      "content": {
-        "zh": "紐西蘭豐盛灣地區發生一起令人髮指的偷拍隱私案件，一名男子因在當地體育俱樂部及工作場所的女性淋浴間內，利用藏匿於煙霧偵測器基座中的隱蔽攝影機祕密拍攝女性洗澡畫面，近日被法院依法判處刑罰。這起案件曝光後，在當地引發了社會各界的強烈譴責與對公共場所隱私安全的擔憂。 法官在審理時指出被告嚴重背叛了同事與俱樂部成員的信任，對受害者造成了難以磨滅的精神創傷。此事件也促使紐西蘭各地公共設施與體育機構重新檢視並加強安全巡查機制，以防範類似侵犯隱私的不法行為再度發生，保障公民的基本權利。",
-        "en": "A man in New Zealand's Eastern Bay of Plenty has been sentenced by a court for secretly filming women showering at a local sports club and workplace using cameras hidden inside smoke alarm bases. The unsettling privacy violation sparked widespread public outrage and concern over the security of private spaces in community facilities. The judicial ruling underscored the severity of breaching personal trust and privacy, prompting local organizations to enhance security and surveillance checks to protect members."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-        "publishedAt": "2026-12-20T10:42:53+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 16,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-      "publishedAt": "2026-12-20T09:41:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "紐西蘭車禍悲劇，胎兒不幸喪生",
-        "en": "Tragic Road Accident in New Zealand Results in Fetal Death"
-      },
-      "summary": {
-        "zh": "紐西蘭納皮爾發生嚴重車禍，導致一名未出生的胎兒死亡，引發社會對交通安全的關注。",
-        "en": "A severe car crash in Napier, New Zealand, has resulted in the tragic death of an unborn baby, highlighting road safety concerns."
-      },
-      "content": {
-        "zh": "紐西蘭納皮爾地區近日發生一起嚴重的交通事故，導致一名未出生的胎兒不幸喪生。這起發生在埃斯克代爾(Eskdale)的車禍，不僅造成了家庭的破碎，也再次引發了當地社會對於道路安全與駕駛行為的廣泛討論。相關部門已介入調查，以釐清事故發生的具體原因。 這類悲劇事件凸顯了交通安全對於社會福祉的重要性。在醫療與社會支持體系中，如何預防此類突發性傷害並提供受害者家庭必要的心理與醫療協助，成為當地社區關注的焦點。隨著調查的深入，公眾期待政府能採取更有效的交通管理措施，以降低類似悲劇再次發生的風險，保障所有用路人的生命安全。",
-        "en": "A severe traffic accident in the Napier region of New Zealand has resulted in the tragic death of an unborn baby. The crash, which occurred in Eskdale, has devastated the local community and reignited public discourse regarding road safety and driving standards. Authorities have launched an investigation to determine the specific causes of the incident. Such tragic events underscore the critical importance of road safety for societal well-being. Within the healthcare and social support systems, the focus remains on preventing sudden trauma and providing necessary psychological and medical assistance to affected families. As the investigation proceeds, the public is calling for more effective traffic management measures to mitigate risks and ensure the safety of all road users."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "publishedAt": "2026-12-20T09:41:59+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-7",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "Global",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "publishedAt": "2026-12-19T20:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "深偽技術濫用加劇 查證真相挑戰超越造假",
-        "en": "Deepfakes Outpace Truth Verification in Digital Era"
-      },
-      "summary": {
-        "zh": "深偽技術創造的虛假影像與聲音日益逼真，導致公眾眼見為憑的信任基礎面臨瓦解。",
-        "en": "The proliferation of sophisticated deepfakes makes verifying digital truth harder than ever, challenging public trust."
-      },
-      "content": {
-        "zh": "聯合國新聞指出，當前的深偽技術(Deepfakes)已發展到令人真假難辨的地步，無論是捏造的清白受害者照片、綁架恐嚇影像，或是政要未曾說出口的談話，都讓辨識真實變得無比困難。這項技術的普及不僅侵犯個人隱私與名譽，更嚴重破壞了社會大眾對影像與聲音等客觀證據的傳統信任。隨著生成式AI工具門檻降低，如何有效查核真相已成為全球面臨的重大治理難題。 此一現象突顯出數位資訊生態系正遭受系統性威脅，當虛假訊息的製造成本遠低於查證成本時，將對民主社會、公共安全與國際外交造成深遠傷害。國際社會與相關治理機構正積極呼籲推動更具問責機制的數位規範，以遏制惡意濫用並重建公眾對數位媒介的信任。",
-        "en": "The rapid advancement of deepfake technology has made verifying digital truth increasingly difficult, outpacing the ability to detect manufactured lies. From manipulated explicit images to fabricated political speeches and kidnapping videos, deepfakes undermine the fundamental trust that society places in audio and visual evidence. As generative tools become more accessible, ordinary citizens and public officials alike are vulnerable to deceptive media that can ruin reputations and incite panic. This growing crisis demands urgent international cooperation and regulatory frameworks to establish accountability for digital content creators and restore public confidence in media sources."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "publishedAt": "2026-12-19T20:00:00+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     }
   ],
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:59:59+08:00",
+      "sourceIndex": 19,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Asia",
+      "country": "JP",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+      "publishedAt": "2026-12-20T00:14:54+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "烏克蘭鎖定基輔汽車炸彈案嫌犯，通緝涉恐嫌疑人",
-        "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
+        "zh": "美國歡迎日本修訂三大戰略文件以強化國防",
+        "en": "US Welcomes Japan’s Revised Strategic Defense Documents"
       },
       "summary": {
-        "zh": "烏克蘭當局已查明基輔一起炸彈襲擊案的嫌疑人身分，該案導致一名高級將領不幸身亡。",
-        "en": "Ukrainian authorities have identified a suspect in the Kyiv car bombing that killed a senior military general, as terrorism charges are prepared."
+        "zh": "美國公開支持日本更新國家安全與國防戰略，旨在強化印太地區的集體防禦能力。",
+        "en": "The United States has officially endorsed Japan's updated national security and defense strategies, aiming to bolster collective defense in the Indo-Pacific."
       },
       "content": {
-        "zh": "烏克蘭官方於近日宣布，已成功鎖定一起發生在首都基輔的汽車炸彈襲擊事件嫌疑人。該起爆炸事件造成一名烏克蘭高級將領不幸身亡，震動了當地社會與軍方高層。調查人員表示，雖然目前尚未公開涉案男子的真實姓名，但正準備以恐怖主義相關罪名對其實施缺席起訴。 此事件凸顯了戰時狀態下國內安全防護面臨的嚴峻考驗，也反映出敵對勢力針對高階軍政人物的定點清除威脅依然存在。烏國安全部門正加緊追查幕後主使與潛在網絡，以防範類似暗殺行動再次發生，同時對穩定前線與後方士氣具有重要政治與戰略意義。",
-        "en": "Ukrainian officials have successfully identified a suspect linked to a deadly car bombing in Kyiv that claimed the life of a senior military general. Investigators have not yet publicly released the name of the individual they intend to charge in absentia with terrorism offenses, but the incident has underscored ongoing domestic security vulnerabilities amid the ongoing conflict. Authorities are intensifying efforts to dismantle potential threat networks and prevent further targeted attacks against high-ranking military and government figures, as national security remains on high alert."
+        "zh": "美國國務院近日發表聲明，對日本政府正式採納修訂後的《國家安全保障戰略》、《國家防衛戰略》及《防衛力整備計畫》表示歡迎。美方強調，日本致力於提升防衛能力，是鞏固美日同盟關係的重要舉措，對於維護印太地區的和平與穩定具有關鍵意義。 此舉反映出在當前區域安全環境日益複雜的背景下，美日兩國正進一步深化軍事協調。透過戰略文件的更新，日本將能更靈活地應對區域內的潛在威脅，而美國則將此視為確保印太地區基於規則的國際秩序之基石，雙方將持續加強在國防技術與戰略部署上的緊密合作。",
+        "en": "The U.S. Department of State has issued a formal statement welcoming Japan's adoption of its revised Three Strategic Documents, including the National Security Strategy and the National Defense Strategy. This move underscores Japan's commitment to enhancing its defense capabilities, which the U.S. views as a vital step in reinforcing the U.S.-Japan Alliance. As the Indo-Pacific region faces increasing security challenges, this strategic alignment is seen as a cornerstone for maintaining peace and stability. The U.S. commends these updates, noting that they will facilitate deeper military coordination and strategic cooperation between the two nations, ultimately ensuring a more robust and responsive defense posture against evolving regional threats."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T23:59:59+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
@@ -371,35 +374,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+      "publishedAt": "2026-12-18T21:59:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台電正式遞交核二廠再運轉計畫，強調堅守核安依法審查",
-        "en": "Taipower Submits Nuclear Plant Two Restart Plan to Safety Authority"
+        "zh": "台南百貨跳電事件經查為用戶設備故障",
+        "en": "Tainan Department Store Power Outage Caused by Internal Equipment Failure"
       },
       "summary": {
-        "zh": "台電依規定將核二廠再運轉計畫送交核安會審查，強調程序不代表重啟，未來將秉持核安第一原則進行嚴格檢查。",
-        "en": "Taipower has officially submitted a restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission, emphasizing safety compliance."
+        "zh": "台電澄清台南百貨跳電非供電問題，而是用戶內部設備故障所致。",
+        "en": "Taipower confirmed that the power outage at a Tainan department store was due to the user's own equipment failure, not a grid issue."
       },
       "content": {
-        "zh": "台灣電力公司於日前正式向核能安全委員會遞交核二廠的再運轉計畫，引發社會對未來能源政策與電力供應的廣泛討論。台電對外說明，此次送審純粹是依照相關法規進行的法定程序，提交計畫並不等同於機組已經獲得重啟許可，目前廠區仍持續進行自主安全檢查。 台電強調，未來將以「核安第一」作為最高指導原則，以極端嚴謹與務實的態度完成各項設施設備的檢查、評估及必要的改善工程。唯有在所有作業程序完全符合法規與安全標準，並獲核安會審查通過且正式換發運轉執照後，機組才有可能重新投入發電行列，以兼顧供電穩定與公眾安全。",
-        "en": "Taipower has officially submitted the restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission for regulatory review. Company officials clarified that submitting this plan does not imply immediate approval for restarting the facility, as the plant is currently undergoing rigorous internal safety checks. Taipower reiterated its commitment to prioritizing nuclear safety above all else, pledging to complete all evaluations and necessary technical improvements under strict regulatory oversight before any future commercial operation can be considered."
+        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台灣電力公司迅速進行調查並對外說明。經台電技術人員現場勘查，確認台電供電系統運作完全正常，跳電主因為該百貨公司用戶自備的開關設備發生跳脫，導致內部電力中斷。該百貨公司已於當日下午自行完成修復並恢復供電。 台電進一步指出，該百貨公司今年已發生多次類似跳電情況，經分析皆與用戶內部設備維護不當有關。台電呼籲大型商業用戶應落實自有電力設備的定期檢查與維護，以確保營運穩定。台電亦表示將持續提供必要的技術支援，協助用戶提升用電品質，避免因內部設備故障影響公共用電環境。",
+        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, the Taiwan Power Company (Taipower) conducted an investigation and clarified that the grid supply was functioning normally. The outage was attributed to a failure in the department store's own internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that all previous incidents were also linked to internal equipment maintenance failures. Taipower has urged large commercial users to conduct regular inspections of their electrical systems to ensure operational stability and is offering technical support to prevent future disruptions."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -410,41 +413,173 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 12,
-      "sourceId": "bbc_china",
-      "region": "CN",
+      "sourceIndex": 25,
+      "sourceId": "tw_ey",
+      "region": "TW",
       "continent": "Asia",
-      "country": "US",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:30:26+08:00",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+      "publishedAt": "2026-12-17T21:33:49+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "美國國會通過法案，擬禁止中國車輛銷售至二〇四二年",
-        "en": "U.S. Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042"
+        "zh": "行政院提名公平會新任委員人選",
+        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
       },
       "summary": {
-        "zh": "美國國會議員投票通過立法，計畫長期禁止中國製造的車輛銷售，儘管目前已有高額關稅限制。",
-        "en": "U.S. lawmakers have approved a legislative measure aiming to ban the sale of Chinese vehicles until 2042, reinforcing existing tariff barriers."
+        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，已送立法院審議。",
+        "en": "The Executive Yuan has nominated five new members for the Fair Trade Commission, bringing expertise in law and economics for legislative review."
       },
       "content": {
-        "zh": "美國國會議員於近日通過了一項備受關注的立法議案，計畫禁止中國製車輛在美國市場銷售直至二〇四二年。分析人士指出，由於美國先前已對中國汽車徵收了極高的懲罰性關稅，導致中國車輛實際上已經很難進入美國市場，因此這項立法在很大程度上被視為一項象徵性意味濃厚的政治表態。 儘管如此，此舉依然凸顯了華盛頓在汽車製造、自動駕駛技術及車載軟體供應鏈等關鍵領域，對中國科技與產業競爭力的強烈戒心。這項禁令預料將進一步鞏固中美兩國在先進交通科技與供應鏈脫鉤方面的長期對立態勢。",
-        "en": "U.S. lawmakers have voted to approve a legislative measure aiming to ban the sale of Chinese vehicles in the United States until 2042. While the measure remains largely symbolic since Chinese automobiles are already effectively blocked from the American market by high existing tariffs, it highlights ongoing legislative efforts to restrict technological integration and trade in the automotive sector. This policy stance underscores Washington's broader strategic focus on securing domestic supply chains and addressing technological competition with China."
+        "zh": "行政院近日宣布公平交易委員會委員提名名單，針對目前兩名委員出缺及三名委員任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學術背景，並擁有豐富的實務經驗，符合公平會組織法之專業要求。 行政院發言人表示，相關提名案已正式函送立法院進行審查。新任委員將肩負維護市場競爭秩序、審理公平交易案件等重要職責。透過此次人事調整，行政院期望能強化公平會的專業審議能力，確保台灣市場在面對全球經濟變動時，仍能維持公平、透明且具競爭力的商業環境，保障消費者與企業的合法權益。",
+        "en": "The Executive Yuan has announced its nominations for the Fair Trade Commission (FTC) to fill two vacancies and replace three members whose terms are expiring. The nominees—Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li—possess extensive backgrounds in law and economics, meeting the professional requirements mandated by the FTC Organization Act. The nominations have been submitted to the Legislative Yuan for review. These new members will be responsible for upholding market competition and adjudicating fair trade cases. The Executive Yuan aims to strengthen the commission's expertise, ensuring that Taiwan's market remains fair, transparent, and competitive amid global economic shifts, thereby protecting both consumer and business interests."
       },
       "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T00:30:26+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-4",
+      "sourceIndex": 11,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "publishedAt": "2026-12-20T13:05:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "NASA天文圖：加州日落的一年",
+        "en": "NASA APOD: A Year of California Sunsets"
+      },
+      "summary": {
+        "zh": "NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。",
+        "en": "NASA's Astronomy Picture of the Day features a year-long compilation of California sunsets, highlighting the beauty of the cosmos and Earth."
+      },
+      "content": {
+        "zh": "美國國家航空暨太空總署(NASA)今日發布了「每日天文圖」(APOD),主題為「冬至：加州日落的一年」。這張影像作品透過長時間的觀測與記錄，將加州一年四季的日落變化濃縮於單一畫面中，不僅展示了地球大氣層與太陽光影的交互作用，也體現了天文攝影在記錄自然現象上的科學價值。 NASA透過每日發布天文影像，旨在激發大眾對宇宙探索的興趣，並由專業天文學家撰寫簡短說明，普及天文知識。此次選用的加州日落影像，提醒了人們在忙碌的科技發展中，仍應關注地球環境與自然規律。這類科普活動不僅是科學傳播的重要一環，也為全球天文愛好者提供了珍貴的視覺資料庫，促進了科學教育的普及與發展。",
+        "en": "NASA has released its Astronomy Picture of the Day (APOD) for December 20, 2026, titled 'Solstice: A Year of California Sunsets.' This composite image captures the seasonal variations of sunsets in California over the course of a year, illustrating the interaction between Earth's atmosphere and solar light. Through the APOD initiative, NASA aims to inspire public interest in space exploration by featuring a different astronomical image each day, accompanied by explanations from professional astronomers. This effort serves as a vital tool for science communication, encouraging global audiences to appreciate the natural phenomena of our planet while fostering a deeper understanding of the cosmos and the importance of scientific observation."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-20T13:05:00+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "PS",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "加薩風暴肆虐，新生兒因極端寒冷死亡",
+        "en": "Newborn Dies from Extreme Cold in Gaza Displacement Sites"
+      },
+      "summary": {
+        "zh": "加薩地區風暴導致氣溫驟降，聯合國證實有新生兒因暴露於極端寒冷中死亡。",
+        "en": "A newborn has died from exposure to extreme cold in Gaza, as storms exacerbate the humanitarian crisis in displacement sites."
+      },
+      "content": {
+        "zh": "聯合國人道事務協調廳(OCHA)近日發布報告指出，加薩地區近期遭受強烈風暴襲擊，導致氣溫急劇下降，造成嚴重的人道災難。一名僅11天大的新生兒因在臨時安置點暴露於極端寒冷環境中不幸死亡，這是該地區入冬以來發生的第二起類似悲劇，凸顯了流離失所者在惡劣氣候下的生存困境。 目前加薩地區的基礎設施因衝突嚴重受損，難民營缺乏足夠的保暖物資與醫療資源，面對寒冬的侵襲，脆弱群體如嬰幼兒與長者面臨極高的生命風險。聯合國呼籲國際社會儘速提供緊急援助，並確保人道救援物資能安全進入該地區，以防止更多因氣候與環境因素導致的 preventable 死亡事件發生，減緩這場正在惡化的人道危機。",
+        "en": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has reported a tragic death in Gaza, where an 11-day-old baby died from exposure to extreme cold during recent storms. This marks the second such death this winter, highlighting the dire conditions faced by displaced persons living in inadequate shelters. With infrastructure severely damaged by ongoing conflict, refugees lack essential heating and medical supplies, leaving vulnerable groups like infants at critical risk. The UN is urgently calling for international assistance and unimpeded access for humanitarian aid to prevent further loss of life and to mitigate the worsening humanitarian crisis caused by the harsh winter weather."
+      },
+      "source": {
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "status": "verified",
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "UN News source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 12,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "DE",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T18:16:49+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "德國多州支持評估禁止極右翼政黨AfD",
+        "en": "German States Back Commission to Assess Ban on Far-Right AfD"
+      },
+      "summary": {
+        "zh": "德國16州中有12州支持啟動憲法程序，評估是否應禁止極右翼政黨AfD。",
+        "en": "Twelve of Germany's 16 states have moved to assess whether the far-right AfD party can be banned under the constitution."
+      },
+      "content": {
+        "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立委員會，正式評估是否應根據德國憲法禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉旨在探討該黨的政治主張是否違反德國民主憲政秩序，並評估若採取禁令是否具備法律依據與政治可行性。 AfD近年來在德國的影響力不斷擴大，其激進的移民與民族主義立場引發了社會廣泛爭議。支持禁令的州政府認為，該黨的言論已威脅到德國的民主根基，必須採取果斷行動。然而，此舉也引發了關於言論自由與政治多元性的激烈辯論。這項評估過程將極為漫長且複雜，不僅考驗德國的司法體系，也反映出歐洲當前在面對極右翼民粹主義崛起時，所面臨的深刻社會分裂與價值觀挑戰。",
+        "en": "Twelve of Germany's 16 federal states have backed a move to establish a commission to assess whether the far-right Alternative for Germany (AfD) party should be banned under the constitution. This initiative aims to determine if the party's political platform poses a threat to Germany's democratic order. The AfD's growing influence and radical stance on immigration have sparked intense national debate, with proponents of the ban arguing that the party undermines democratic foundations. However, the move has also ignited concerns regarding freedom of speech and political pluralism. The assessment process will be legally complex, reflecting the broader challenges European nations face in addressing the rise of far-right populism."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:16:49+08:00",
+        "accessedAt": "2026-12-20T14:08:14+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -453,7 +588,7 @@
       }
     },
     {
-      "id": "2026-12-20-4",
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 6,
       "sourceId": "abc_oceania",
       "region": "AU",
@@ -492,158 +627,29 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-      "publishedAt": "2026-12-20T10:42:53+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
       },
-      "title": {
-        "zh": "紐西蘭男子涉嫌在更衣室偷拍同事與俱樂部成員，遭到法院判刑",
-        "en": "New Zealand Man Sentenced for Secretly Filming Women in Sports Club"
-      },
-      "summary": {
-        "zh": "紐西蘭豐盛灣一名男子因在體育俱樂部及工作場所的煙霧偵測器中藏匿攝影機秘密拍攝女性淋浴遭判刑。",
-        "en": "A man in New Zealand's Bay of Plenty has been sentenced for hiding cameras in smoke alarms to secretly film women showering."
-      },
-      "content": {
-        "zh": "紐西蘭豐盛灣地區發生一起令人髮指的偷拍隱私案件，一名男子因在當地體育俱樂部及工作場所的女性淋浴間內，利用藏匿於煙霧偵測器基座中的隱蔽攝影機祕密拍攝女性洗澡畫面，近日被法院依法判處刑罰。這起案件曝光後，在當地引發了社會各界的強烈譴責與對公共場所隱私安全的擔憂。 法官在審理時指出被告嚴重背叛了同事與俱樂部成員的信任，對受害者造成了難以磨滅的精神創傷。此事件也促使紐西蘭各地公共設施與體育機構重新檢視並加強安全巡查機制，以防範類似侵犯隱私的不法行為再度發生，保障公民的基本權利。",
-        "en": "A man in New Zealand's Eastern Bay of Plenty has been sentenced by a court for secretly filming women showering at a local sports club and workplace using cameras hidden inside smoke alarm bases. The unsettling privacy violation sparked widespread public outrage and concern over the security of private spaces in community facilities. The judicial ruling underscored the severity of breaching personal trust and privacy, prompting local organizations to enhance security and surveillance checks to protect members."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-        "publishedAt": "2026-12-20T10:42:53+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 16,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-      "publishedAt": "2026-12-20T09:41:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "紐西蘭車禍悲劇，胎兒不幸喪生",
-        "en": "Tragic Road Accident in New Zealand Results in Fetal Death"
-      },
-      "summary": {
-        "zh": "紐西蘭納皮爾發生嚴重車禍，導致一名未出生的胎兒死亡，引發社會對交通安全的關注。",
-        "en": "A severe car crash in Napier, New Zealand, has resulted in the tragic death of an unborn baby, highlighting road safety concerns."
-      },
-      "content": {
-        "zh": "紐西蘭納皮爾地區近日發生一起嚴重的交通事故，導致一名未出生的胎兒不幸喪生。這起發生在埃斯克代爾(Eskdale)的車禍，不僅造成了家庭的破碎，也再次引發了當地社會對於道路安全與駕駛行為的廣泛討論。相關部門已介入調查，以釐清事故發生的具體原因。 這類悲劇事件凸顯了交通安全對於社會福祉的重要性。在醫療與社會支持體系中，如何預防此類突發性傷害並提供受害者家庭必要的心理與醫療協助，成為當地社區關注的焦點。隨著調查的深入，公眾期待政府能採取更有效的交通管理措施，以降低類似悲劇再次發生的風險，保障所有用路人的生命安全。",
-        "en": "A severe traffic accident in the Napier region of New Zealand has resulted in the tragic death of an unborn baby. The crash, which occurred in Eskdale, has devastated the local community and reignited public discourse regarding road safety and driving standards. Authorities have launched an investigation to determine the specific causes of the incident. Such tragic events underscore the critical importance of road safety for societal well-being. Within the healthcare and social support systems, the focus remains on preventing sudden trauma and providing necessary psychological and medical assistance to affected families. As the investigation proceeds, the public is calling for more effective traffic management measures to mitigate risks and ensure the safety of all road users."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "publishedAt": "2026-12-20T09:41:59+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-7",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "Global",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "publishedAt": "2026-12-19T20:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "深偽技術濫用加劇 查證真相挑戰超越造假",
-        "en": "Deepfakes Outpace Truth Verification in Digital Era"
-      },
-      "summary": {
-        "zh": "深偽技術創造的虛假影像與聲音日益逼真，導致公眾眼見為憑的信任基礎面臨瓦解。",
-        "en": "The proliferation of sophisticated deepfakes makes verifying digital truth harder than ever, challenging public trust."
-      },
-      "content": {
-        "zh": "聯合國新聞指出，當前的深偽技術(Deepfakes)已發展到令人真假難辨的地步，無論是捏造的清白受害者照片、綁架恐嚇影像，或是政要未曾說出口的談話，都讓辨識真實變得無比困難。這項技術的普及不僅侵犯個人隱私與名譽，更嚴重破壞了社會大眾對影像與聲音等客觀證據的傳統信任。隨著生成式AI工具門檻降低，如何有效查核真相已成為全球面臨的重大治理難題。 此一現象突顯出數位資訊生態系正遭受系統性威脅，當虛假訊息的製造成本遠低於查證成本時，將對民主社會、公共安全與國際外交造成深遠傷害。國際社會與相關治理機構正積極呼籲推動更具問責機制的數位規範，以遏制惡意濫用並重建公眾對數位媒介的信任。",
-        "en": "The rapid advancement of deepfake technology has made verifying digital truth increasingly difficult, outpacing the ability to detect manufactured lies. From manipulated explicit images to fabricated political speeches and kidnapping videos, deepfakes undermine the fundamental trust that society places in audio and visual evidence. As generative tools become more accessible, ordinary citizens and public officials alike are vulnerable to deceptive media that can ruin reputations and incite panic. This growing crisis demands urgent international cooperation and regulatory frameworks to establish accountability for digital content creators and restore public confidence in media sources."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "publishedAt": "2026-12-19T20:00:00+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】因為本版安全與外交新聞「烏克蘭鎖定基輔汽車炸彈案嫌犯，通緝涉恐嫌疑人」(烏克蘭當局已查明基輔一起炸彈襲擊案的嫌疑人身分，該案導致一名高級將領不幸身亡。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】因為本版能源與物價新聞「台電正式遞交核二廠再運轉計畫，強調堅守核安依法審查」(台電依規定將核二廠再運轉計畫送交核安會審查，強調程序不代表重啟，未來將秉持核安第一原則進行嚴格檢查。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】因為本版金融與貿易新聞「美國國會通過法案，擬禁止中國車輛銷售至二〇四二年」(美國國會議員投票通過立法，計畫長期禁止中國製造的車輛銷售，儘管目前已有高額關稅限制。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】透過深偽技術挑戰真相查核，若台灣民眾與企業遭受跨境AI詐騙或假訊息攻擊，將透過資安防護需求與數位治理政策傳導，影響資安產業與相關法規修訂。",
-    "conclusion": "本版重點為AI深偽技術對全球資訊真實性的衝擊，台灣需因應數位造假帶來的資安與社會信任挑戰。"
+    "security": "【間接影響】因為本版安全與外交新聞「美國歡迎日本修訂三大戰略文件以強化國防」(美國公開支持日本更新國家安全與國防戰略，旨在強化印太地區的集體防禦能力。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】因為本版能源與物價新聞「台南百貨跳電事件經查為用戶設備故障」(台電澄清台南百貨跳電非供電問題，而是用戶內部設備故障所致。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】因為本版金融與貿易新聞「行政院提名公平會新任委員人選」(行政院提名五位公平會委員人選，涵蓋法律與經濟專業，已送立法院審議。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】因為本版科技與供應鏈新聞「NASA天文圖：加州日落的一年」(NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"Taipower Submits Nuclear Plant Two Restart Plan to Safety Authority\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"U.S. Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] Because deepfakes complicate truth verification, the rising threat of AI-generated misinformation in Taiwan will drive increased demand for cybersecurity solutions and stricter digital governance policies, indirectly affecting local tech industries.",
-    "conclusion": "The main focus is the global challenge of AI deepfakes, highlighting the need for Taiwan to strengthen cybersecurity and digital verification."
+    "security": "[Indirect impact] This edition's story \"US Welcomes Japan’s Revised Strategic Defense Documents\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Tainan Department Store Power Outage Caused by Internal Equipment Failure\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"Executive Yuan Nominates New Fair Trade Commission Members\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"NASA APOD: A Year of California Sunsets\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
-  "fallbackUsed": false,
-  "fallbackCount": 0,
-  "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  "fallbackUsed": true,
+  "fallbackCount": 1,
+  "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
