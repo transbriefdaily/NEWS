@@ -6,90 +6,90 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T12:48:43+08:00",
+  "updatedAt": "2026-12-20T12:59:50+08:00",
   "date": "2026-12-20",
-  "hook": "本期重點聚焦於全球地緣政治緊張局勢、AI科技在公共服務的創新應用，以及台灣在能源與產業政策上的最新調整。",
+  "hook": "台灣行政院通過轉型正義中長程規劃,旨在將民主價值扎根社會,強化面對外部威權挑戰的文化韌性。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Romania",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "sourceIndex": 27,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+      "publishedAt": "2026-12-19T08:17:37+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "羅馬尼亞指控俄軍攻擊北約領海貨輪",
-        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        "zh": "美國國務院宣布將遣返部分索馬利亞難民",
+        "en": "US State Department to Begin Deportation of Certain Somali Refugees"
       },
       "summary": {
-        "zh": "羅馬尼亞政府指控俄羅斯軍隊在該國領海內攻擊三艘貨船，引發歐洲對俄國針對援烏國家的擔憂。",
-        "en": "Romania has accused Russian forces of attacking three cargo ships within its territorial waters, heightening European concerns over Moscow's aggression."
+        "zh": "美國國務院認定部分索馬利亞難民對國家安全構成威脅,將啟動遣返程序。",
+        "en": "The US State Department has determined that certain Somali refugees pose national security risks, initiating deportation procedures."
       },
       "content": {
-        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊在該國領海範圍內，對三艘貨船發動了攻擊。這一事件在歐洲引起了廣泛的震驚與關注，因為這不僅是針對商業航運的直接威脅，更被視為俄羅斯對北約成員國主權的挑釁。隨著俄烏衝突持續，俄羅斯對支持烏克蘭的歐洲國家採取了更具侵略性的行動，使得黑海地區的航運安全與地緣政治緊張局勢急劇升溫。 此類針對北約領海的軍事行動，凸顯了衝突外溢的風險。歐洲各國目前正密切監控局勢，並評估如何加強對關鍵基礎設施與海上貿易路線的保護。這起事件不僅考驗北約的集體防禦決心，也讓全球供應鏈對於黑海航線的穩定性感到極度不安，各界擔憂若局勢失控，將對區域能源與糧食運輸造成嚴重衝擊。",
-        "en": "Romania has officially accused Russian forces of attacking three cargo ships within its territorial waters, marking a significant escalation in regional tensions. This incident has sparked widespread alarm across Europe, as it represents a direct challenge to the sovereignty of a NATO member state. As the conflict in Ukraine persists, Russia's increasingly aggressive posture toward nations supporting Kyiv has heightened fears of potential spillover effects. The international community is now closely monitoring the situation, assessing the risks to critical maritime infrastructure and global supply chains. This provocation tests the collective defense resolve of NATO and underscores the growing instability in the Black Sea, raising concerns about the security of vital trade routes and regional energy supplies."
+        "zh": "美國國務院助理國務卿狄倫·強森發表聲明,指出國務卿馬可·盧比歐已根據《移民與國籍法》做出決定,認為部分未取得合法永久居留權的索馬利亞難民,對美國外交政策與公共安全構成嚴重威脅。此舉授權國土安全部啟動遣返程序,以維護美國國家利益。 此項政策轉變反映了美國政府在處理難民安置與國家安全平衡上的強硬立場。對於國際社會而言,這項決定可能影響美國與索馬利亞的雙邊關係,並引發關於難民人權與國家安全邊界的廣泛討論,顯示美國在邊境管理與移民政策上正採取更為嚴格的審查標準。",
+        "en": "The U.S. Department of State, through Assistant Secretary Dylan Johnson, announced that Secretary Marco Rubio has invoked the Immigration and Nationality Act to address security concerns regarding Somali nationals. The administration determined that those who failed to secure lawful permanent resident status present adverse foreign policy consequences, authorizing the Department of Homeland Security to initiate deportation proceedings. This policy shift underscores a hardening stance on immigration and national security under the current administration. The decision is significant as it highlights the tension between humanitarian commitments and domestic security priorities, potentially impacting U.S.-Somalia relations and sparking international debate over the treatment of refugees and the scope of sovereign border control measures."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T01:22:40+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-20-2",
-      "sourceIndex": 9,
+      "sourceIndex": 8,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨跳電事件：台電供電正常，用戶設備故障",
-        "en": "Power Outage at Tainan Department Store Caused by Internal Equipment Failure"
+        "zh": "國內油價連32度凍漲,政府吸收成本平穩物價",
+        "en": "Domestic Fuel Prices Frozen for 32nd Time as Government Absorbs Costs"
       },
       "summary": {
-        "zh": "台南市百貨公司發生跳電，台電經查後確認供電系統正常，主因為用戶內部設備故障所致。",
-        "en": "A power outage at a Tainan department store was confirmed by Taipower to be caused by the user's internal equipment, not grid issues."
+        "zh": "台灣中油宣布汽柴油價格維持不變,政府持續吸收成本以減輕民生負擔。",
+        "en": "CPC Taiwan announced that gasoline and diesel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
       },
       "content": {
-        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台電公司在第一時間進行了詳細調查。結果顯示，台電的外部供電系統運作完全正常，並無饋線事故。經與該百貨公司聯繫確認，此次停電的主因是百貨公司內部的自備開關設備發生跳脫，導致電力中斷。該公司已於當日下午自行修復並恢復供電。 台電進一步說明，該百貨公司今年已多次發生類似跳電情況，經查皆非台電供電問題，而是用戶內部設備維護不當所致。台電已承諾將提供必要的技術支援，並強烈建議該業者落實自有電力設備的定期檢查與維護，以確保營運穩定並提升整體供電品質，避免類似事件再次影響消費者權益。",
-        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, Taipower conducted an immediate investigation. The utility confirmed that the external power grid was functioning normally and that the incident was caused by the failure of the store's internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that the problems stem from inadequate maintenance of the user's own equipment. Taipower has offered technical support and strongly advised the management to implement regular inspections of their electrical systems to ensure operational stability and prevent future disruptions to their customers."
+        "zh": "台灣中油公司宣布,自12月21日起,國內汽、柴油價格維持不調整。面對國際原油市場因中東海域衝突與供應鏈震盪而持續不穩,政府為照顧民生並平穩物價,決定擴大貨物稅減徵,並由中油加碼吸收部分成本。此次調整後,國內油價已累計32度凍漲。 此舉對於台灣經濟至關重要,透過穩定能源價格,政府有效抑制了輸入性通膨的壓力。這項政策不僅減輕了民眾的交通與物流成本,也為國內產業提供了相對穩定的營運環境,顯示政府在面對全球能源市場動盪時,採取了積極的干預措施以保障國內經濟穩定。",
+        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility driven by Middle East tensions and supply chain concerns, the government has opted to extend tax reductions and have CPC absorb additional costs to stabilize domestic prices. This marks the 32nd time fuel prices have been frozen. This intervention is critical for Taiwan's economy, as it effectively mitigates imported inflationary pressures. By keeping energy costs stable, the government provides relief to households and businesses, ensuring a more predictable operational environment despite the turbulent global energy landscape and protecting the purchasing power of the general public."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,41 +100,41 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 24,
-      "sourceId": "tw_ey",
+      "sourceIndex": 26,
+      "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-      "publishedAt": "2026-12-17T21:33:49+08:00",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+      "publishedAt": "2026-12-18T15:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "行政院提名公平會新任委員，強化市場競爭監管",
-        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
+        "zh": "投資台灣三大方案再添動能,企業導入AI擴產節能",
+        "en": "Investment in Taiwan Program Gains Momentum with AI-Driven Industrial Upgrades"
       },
       "summary": {
-        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，旨在強化公平交易與市場監管效能。",
-        "en": "The Executive Yuan has nominated five new members to the Fair Trade Commission, bringing legal and economic expertise to market regulation."
+        "zh": "尖點與達邁科技響應投資台灣方案,透過AI技術升級產線並落實節能。",
+        "en": "Apex and Taimide Tech are investing in Taiwan, utilizing AI to upgrade production lines and improve energy efficiency."
       },
       "content": {
-        "zh": "行政院近日宣布完成公平交易委員會委員的提名作業，針對現任委員出缺及任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學背景，並擁有豐富的實務經驗，將有助於公平會未來在處理市場競爭、反壟斷及公平交易案件時，能做出更精確的判斷。 行政院發言人李慧芝指出，蔡文禎將被提名為主任委員，其餘委員則分別負責不同任期。這些新任委員將肩負起維護市場公平競爭秩序的重責大任，特別是在數位經濟與跨國貿易日益複雜的環境下，公平會的角色愈發關鍵。透過此次人事調整，政府期望能進一步提升公平會的專業監管效能，確保國內市場環境的透明與公平，保障消費者與企業的合法權益。",
-        "en": "The Executive Yuan has announced the nomination of five new members to the Fair Trade Commission (FTC) to fill vacancies and replace outgoing commissioners. The nominees, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li, were selected for their extensive expertise in law and economics. Tsai Wen-chen is nominated to serve as the Chairperson. These appointments aim to strengthen the FTC's capacity to regulate market competition and address antitrust issues effectively. As the digital economy and global trade become increasingly complex, the government emphasizes the importance of professional oversight to ensure a transparent and fair market environment, ultimately protecting the interests of both consumers and businesses."
+        "zh": "經濟部投資台灣事務所通過尖點科技與達邁科技的擴大投資案。兩家企業皆深耕高階電子材料與PCB精密加工,此次計畫導入AI智慧製造架構,優化製程數據系統,並同步設置太陽能與溶劑回收系統,達成擴產與節能雙軌並進的目標。 這項投資不僅強化了台灣在半導體與電子零組件供應鏈的競爭力,更體現了產業轉型升級的趨勢。透過AI技術的應用,企業能顯著提升生產效率並降低資源消耗,這對於台灣作為全球科技產業核心的角色至關重要,也為國內創造了數百個高技術含量的就業機會。",
+        "en": "The Ministry of Economic Affairs has approved expansion plans for Apex and Taimide Tech under the 'Investment in Taiwan' initiative. Both companies, key players in high-end electronic materials and PCB processing, plan to integrate AI-driven manufacturing architectures to optimize production data systems. Simultaneously, they are implementing solar power and solvent recycling systems to achieve both capacity expansion and energy efficiency. This investment strengthens Taiwan's position in the global semiconductor and electronics supply chain. By leveraging AI, these firms are enhancing productivity and reducing resource consumption, which is vital for Taiwan's industrial competitiveness and contributes significantly to the creation of high-skilled job opportunities within the domestic market."
       },
       "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "publishedAt": "2026-12-17T21:33:49+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "publishedAt": "2026-12-18T15:00:00+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "attribution": "行政院；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -144,128 +144,40 @@
     },
     {
       "id": "2026-12-20-4",
-      "sourceIndex": 15,
-      "sourceId": "nasa",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "publishedAt": "2026-12-19T07:22:21+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "NASA啟動小型衛星技術合作計畫",
-        "en": "NASA Launches SmallSat Technology Partnership Program"
-      },
-      "summary": {
-        "zh": "NASA發布小型衛星技術合作徵求案，旨在推動早期階段的太空技術創新與研發。",
-        "en": "NASA has released a solicitation for SmallSat technology partnerships to foster early-stage innovation in space exploration."
-      },
-      "content": {
-        "zh": "美國國家航空暨太空總署（NASA）近日正式發布了「早期階段創新—小型衛星技術合作計畫」（ESI26-STP）的徵求案。此計畫作為NASA「2026年太空技術研究、開發、演示與注入」（SpaceTech REDDI 2026）框架下的重要組成部分，旨在鼓勵學術界與產業界投入小型衛星技術的早期研發，推動太空探索領域的技術突破。 透過此項合作計畫，NASA希望能夠加速小型衛星在低成本、高效率太空任務中的應用。隨著小型衛星技術的成熟，未來將能更靈活地執行科學觀測、通訊與技術驗證任務。此舉不僅展現了NASA對於推動太空產業創新的承諾，也為全球太空科技供應鏈提供了新的發展契機，鼓勵各界共同參與，將前瞻性的技術概念轉化為實際的太空應用，進一步拓展人類對宇宙的認知。",
-        "en": "NASA has officially released the solicitation for the 'Early Stage Innovations – SmallSat Technology Partnerships' (ESI26-STP) program. As part of the broader 'SpaceTech REDDI 2026' initiative, this program aims to foster collaboration between academia and industry to drive early-stage innovation in small satellite technology. By supporting these research efforts, NASA seeks to accelerate the development of cost-effective and highly efficient small satellite missions. This initiative highlights NASA's commitment to advancing space technology and provides new opportunities for the global space supply chain. The program encourages participants to transform forward-looking technological concepts into practical space applications, ultimately expanding human understanding of the universe through more flexible and capable satellite platforms."
-      },
-      "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-        "publishedAt": "2026-12-19T07:22:21+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
-        "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 21,
-      "sourceId": "un_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-      "publishedAt": "2026-12-14T20:00:00+08:00",
+      "sourceIndex": 5,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+      "publishedAt": "2026-12-20T12:57:29+08:00",
       "category": {
         "zh": "氣候與災害",
         "en": "Climate & disasters"
       },
       "title": {
-        "zh": "蘇丹藍尼羅河州暴力升級，數十萬人流離失所",
-        "en": "Escalating Violence in Sudan’s Blue Nile State Displaces Thousands"
+        "zh": "紐西蘭但尼丁發生硫酸洩漏事故,公路緊急封鎖",
+        "en": "Sulfuric Acid Spill in Dunedin, New Zealand Leads to Highway Closure"
       },
       "summary": {
-        "zh": "蘇丹藍尼羅河州因安全局勢惡化，導致超過25萬人流離失所，其中半數為兒童，人道危機加劇。",
-        "en": "Insecurity in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for half of the victims."
+        "zh": "紐西蘭但尼丁發生大量硫酸洩漏,導致公路封鎖及建築物疏散。",
+        "en": "A major sulfuric acid spill in Dunedin, New Zealand, has resulted in highway closures and building evacuations."
       },
       "content": {
-        "zh": "聯合國兒童基金會（UNICEF）近日發布報告指出，蘇丹藍尼羅河州的安全局勢持續惡化，暴力衝突導致今年已有超過25萬7千人被迫逃離家園。令人擔憂的是，這些流離失所者中約有一半是兒童，他們正面臨極度缺乏食物、清潔水源與醫療照護的困境。衝突不僅摧毀了當地的基礎設施，更讓原本脆弱的社區陷入更深的人道危機。 氣候變遷與資源爭奪往往是加劇此類地區衝突的隱性因素，導致生存環境日益惡劣。聯合國呼籲國際社會關注蘇丹的人道需求，並強調必須立即停止暴力，確保人道救援物資能夠安全抵達受災地區。隨著流離失所人數不斷攀升，當地的人道救援壓力已達臨界點，若無法獲得足夠的國際援助，這些受影響的家庭與兒童將面臨更嚴峻的生存挑戰。",
-        "en": "UNICEF has reported that escalating violence in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for approximately half of those affected. The ongoing conflict has severely disrupted access to food, clean water, and medical care, plunging vulnerable communities into a deepening humanitarian crisis. Climate change and resource scarcity often exacerbate these regional tensions, further degrading living conditions. The UN is urging the international community to prioritize humanitarian aid for Sudan and is calling for an immediate cessation of hostilities to ensure safe access for relief supplies. With displacement numbers rising, the humanitarian situation is reaching a breaking point, leaving thousands of families and children in dire need of support."
-      },
-      "source": {
-        "id": "un_africa",
-        "name": "UN News Africa",
-        "zh": "UN News Africa",
-        "en": "UN News Africa",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-        "publishedAt": "2026-12-14T20:00:00+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 6,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-      "publishedAt": "2026-12-20T10:06:13+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "紐西蘭Ōpōtiki學童獲贈免費眼鏡，改善學習權益",
-        "en": "Free Glasses Provided to Ōpōtiki Children to Support Education"
-      },
-      "summary": {
-        "zh": "紐西蘭Painga計畫為Ōpōtiki學童提供免費眼鏡，解決視力問題對教育造成的障礙。",
-        "en": "The Painga Project is providing free glasses to children in Ōpōtiki, New Zealand, to address vision issues hindering their education."
-      },
-      "content": {
-        "zh": "在紐西蘭的Ōpōtiki地區，一項名為「Painga計畫」的公益行動正積極為當地學童提供免費眼鏡。該計畫發起人指出，許多學童因為視力問題而無法看清教室黑板，這直接影響了他們的學習成效與參與度。透過提供免費的視力檢查與眼鏡，該計畫旨在消除這些教育障礙，確保每位孩子都能享有平等的學習機會。 目前仍有數百名學童在等待協助，這凸顯了偏鄉地區在醫療與教育資源上的匱乏。視力健康不僅是生理問題，更與社會公平息息相關。Painga計畫的努力獲得了社區的廣泛支持，也引發了對兒童健康權益的重視。透過改善學童的視力，不僅能提升他們的學業表現，更能增強其自信心，為未來的發展奠定基礎。該計畫呼籲更多資源投入，以解決偏鄉地區學童的視力健康需求。",
-        "en": "In the Ōpōtiki region of New Zealand, the 'Painga Project' is actively providing free glasses to local schoolchildren. Organizers emphasize that many children struggle to see the classroom board, which significantly hinders their education and participation. By offering free vision screenings and glasses, the project aims to remove these barriers and ensure equal learning opportunities for all students. With hundreds of children still waiting for assistance, the initiative highlights the scarcity of healthcare and educational resources in rural areas. Vision health is a matter of social equity, and the project has garnered community support while raising awareness about children's health rights. Improving vision not only boosts academic performance but also enhances student confidence."
+        "zh": "紐西蘭但尼丁市發生一起嚴重的化學品洩漏事故,數百公升的硫酸傾倒在SH1公路上。當地緊急服務部門迅速介入,封鎖了該路段並疏散了附近的一棟建築物,以防止化學品對公眾健康造成危害。 這類工業化學品洩漏事故對環境與公共安全構成直接威脅。硫酸具有強腐蝕性,處理過程需要高度專業的防護與清理程序。此次事件凸顯了危險品運輸與儲存安全的重要性,當地政府正密切監控環境影響,並調查事故原因,以防止類似災害再次發生,確保交通基礎設施的安全性。",
+        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of liters of sulfuric acid were spilled onto State Highway 1. Emergency services responded immediately, closing the affected section of the highway and evacuating a nearby building to prevent public exposure to the hazardous substance. Such industrial chemical spills pose direct threats to both the environment and public safety. Sulfuric acid is highly corrosive, requiring specialized protection and cleanup procedures. This incident underscores the critical importance of safety protocols in the transport and storage of hazardous materials. Local authorities are closely monitoring environmental impacts and investigating the cause to ensure the safety of transport infrastructure and prevent future disasters."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-        "publishedAt": "2026-12-20T10:06:13+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -275,131 +187,219 @@
       }
     },
     {
-      "id": "2026-12-20-7",
-      "sourceIndex": 22,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-      "publishedAt": "2026-12-20T09:41:59+08:00",
+      "id": "2026-12-20-5",
+      "sourceIndex": 23,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T20:46:04+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "英國發生肯亞硬幣竊案,警方逮捕相關嫌疑人",
+        "en": "Millions of Kenyan Coins Stolen in the UK; Arrests Made"
+      },
+      "summary": {
+        "zh": "約六百萬枚運往肯亞的硬幣在英國遭竊,警方已展開調查並逮捕涉案人員。",
+        "en": "Nearly six million Kenyan coins destined for Kenya were stolen in the UK, leading to police arrests in the West Midlands."
+      },
+      "content": {
+        "zh": "近日,一批原定運往肯亞的貨幣在英國遭到竊取,數量高達近六百萬枚肯亞硬幣。這起罕見的貨幣竊案引起了英國警方的密切關注,經過深入調查,當局已在西密德蘭地區逮捕了相關嫌疑人,並推測這批失竊的硬幣可能被藏匿於該區域。 這起事件不僅對肯亞的貨幣供應鏈造成了干擾,也對國際物流安全提出了挑戰。目前,英國警方正與相關單位合作,試圖追回這批龐大的硬幣。此案的偵破進度備受關注,因為這涉及跨國金融資產的運輸安全,對於確保貨幣發行與流通的穩定性至關重要,相關法律程序也將隨後展開。",
+        "en": "A major investigation is underway in the United Kingdom following the theft of nearly six million Kenyan coins. The currency, which was destined for shipment to Kenya, was stolen while in transit. British police have confirmed that arrests have been made in connection with the heist, with authorities believing the stolen coins are currently hidden within the West Midlands area. This incident highlights significant vulnerabilities in international logistics and the security of high-value cargo. As the investigation continues, officials are working to recover the assets and determine how such a large quantity of currency could be compromised. The case remains a high-priority matter for both British and Kenyan authorities."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T20:46:04+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 15,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "紐西蘭納皮爾車禍導致未出生嬰兒死亡",
-        "en": "Unborn Baby Dies Following Napier Crash"
+        "zh": "肯亞癌症患者面臨沉重經濟負擔",
+        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
       },
       "summary": {
-        "zh": "紐西蘭納皮爾發生嚴重車禍，造成一名未出生的嬰兒不幸死亡，該路段一度封閉。",
-        "en": "A tragic car crash in Napier, New Zealand, has resulted in the death of an unborn baby, leading to a temporary road closure."
+        "zh": "肯亞癌症患者藥物費用高昂,雖有降價協議但仍難以負擔,專家呼籲更多支持。",
+        "en": "Despite new drug price agreements, Kenyan cancer patients continue to face overwhelming financial challenges, with experts calling for more aid."
       },
       "content": {
-        "zh": "紐西蘭納皮爾地區於週五下午發生一起嚴重交通事故，導致一名未出生的嬰兒不幸喪生。事故發生在埃斯克代爾（Eskdale）附近的國道二號公路，強大的撞擊力造成了這起令人遺憾的悲劇。事發後，當地警方緊急封鎖該路段進行現場勘查與清理。 這起事故再次引發了紐西蘭社會對於道路安全與駕駛行為的關注。相關部門已針對事故原因展開調查，並呼籲民眾在假期期間務必遵守交通規則，確保行車安全。這起悲劇不僅對受害家庭造成難以抹滅的傷痛，也提醒了公眾在繁忙交通時段保持警覺的重要性。",
-        "en": "A tragic car crash occurred in the Napier region of New Zealand on Friday afternoon, resulting in the death of an unborn baby. The accident took place on State Highway 2 near Eskdale, where the force of the collision led to this devastating outcome. Following the incident, local police temporarily closed the road to conduct a thorough investigation and clear the scene. This tragedy has reignited public concern regarding road safety and driving behavior across New Zealand. Authorities are currently investigating the cause of the crash and have urged motorists to exercise extreme caution and adhere to traffic regulations, especially during the busy holiday season."
+        "zh": "在肯亞,癌症患者正承受著巨大的經濟壓力。儘管近期達成了一項降低藥物成本的協議,旨在減輕患者負擔,但醫療專家指出,這些措施仍遠不足以應對高昂的治療費用。許多患者形容自己如同「乞丐」,必須在生存與破產之間掙扎,這種現象凸顯了肯亞醫療體系在應對重大疾病時的脆弱性。 癌症治療不僅涉及藥物成本,還包括診斷、手術與長期護理費用。對於許多低收入家庭而言,這些開銷往往是毀滅性的。專家呼籲政府與國際組織應提供更全面的醫療補助,並加強癌症篩檢與早期治療的普及率,以減輕患者的經濟負擔,並提升整體的醫療照護品質,確保每位患者都能獲得平等的生存機會。",
+        "en": "Cancer patients in Kenya are facing a severe financial crisis as the cost of life-saving treatment remains prohibitively high. While a recent agreement to provide cheaper drugs has been implemented, medical experts argue that it is insufficient to address the broader financial burden faced by families. Many patients describe their struggle as dehumanizing, often forced to choose between essential care and financial ruin. The situation highlights significant gaps in Kenya's healthcare infrastructure regarding the management of chronic and critical illnesses. Advocates are now calling for more robust government intervention, increased funding for cancer care, and improved access to early screening programs to ensure that all patients can receive the treatment they need without facing economic devastation."
       },
       "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "publishedAt": "2026-12-20T09:41:59+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-7",
+      "sourceIndex": 18,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
+      "publishedAt": "2026-12-17T17:57:51+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "卓揆主持轉型正義會報 期許民主價值扎根社會",
+        "en": "Premier Cho Chairs Transitional Justice Meeting to Root Democratic Values"
+      },
+      "summary": {
+        "zh": "行政院長卓榮泰主持轉型正義會議,通過2027至2030年中長程規劃,強調深化人權教育以穩固民主根基。",
+        "en": "Premier Cho Jung-tai presided over a transitional justice meeting, approving long-term plans to embed human rights and democratic values across society."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰於「行政院推動轉型正義會報」中,親自頒獎表揚在教育行動綱領表現優異的機關,並審議通過了2027年至2030年的中長程規劃方案。會議重點討論了中正紀念堂轉型為「民主教育園區」的空間計畫,強調在總統直選30週年之際,穩固民主根基與展現防衛韌性的重要性。卓院長指出,轉型正義不只是處理過去的歷史,更是為了讓民主價值在台灣永續發展。 這項政策的重要性在於將轉型正義從政府層級推廣至社會基層。透過教育與空間轉型,政府試圖建立一個更具包容性的歷史敘事,並強化國人對人權的集體意識。這不僅是對過去威權統治的反思,更是面對當前外部資訊操弄與威權挑戰時,提升社會民主韌性的關鍵舉措,確保「民主沒有回頭路」。",
+        "en": "Premier Cho Jung-tai recently chaired the 9th meeting of the Executive Yuan's Transitional Justice Promotion Committee. During the session, he presented awards to agencies excelling in human rights education and approved the \"Transitional Justice Mid-to-Long-term Plan (2027-2030).\" A significant portion of the discussion focused on transforming the Chiang Kai-shek Memorial Hall into a \"Democratic Education Park.\" Premier Cho emphasized that as Taiwan marks the 30th anniversary of direct presidential elections, rooting democratic values in every corner of society is essential for national resilience. By integrating historical reflection into public education and urban spaces, the government aims to fortify the nation's democratic foundation against external authoritarian threats and information manipulation, ensuring that human rights remain a collective responsibility for all citizens and that the path to democracy remains irreversible."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
+        "publishedAt": "2026-12-17T17:57:51+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
       }
     }
   ],
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Romania",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "sourceIndex": 27,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+      "publishedAt": "2026-12-19T08:17:37+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "羅馬尼亞指控俄軍攻擊北約領海貨輪",
-        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        "zh": "美國國務院宣布將遣返部分索馬利亞難民",
+        "en": "US State Department to Begin Deportation of Certain Somali Refugees"
       },
       "summary": {
-        "zh": "羅馬尼亞政府指控俄羅斯軍隊在該國領海內攻擊三艘貨船，引發歐洲對俄國針對援烏國家的擔憂。",
-        "en": "Romania has accused Russian forces of attacking three cargo ships within its territorial waters, heightening European concerns over Moscow's aggression."
+        "zh": "美國國務院認定部分索馬利亞難民對國家安全構成威脅,將啟動遣返程序。",
+        "en": "The US State Department has determined that certain Somali refugees pose national security risks, initiating deportation procedures."
       },
       "content": {
-        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊在該國領海範圍內，對三艘貨船發動了攻擊。這一事件在歐洲引起了廣泛的震驚與關注，因為這不僅是針對商業航運的直接威脅，更被視為俄羅斯對北約成員國主權的挑釁。隨著俄烏衝突持續，俄羅斯對支持烏克蘭的歐洲國家採取了更具侵略性的行動，使得黑海地區的航運安全與地緣政治緊張局勢急劇升溫。 此類針對北約領海的軍事行動，凸顯了衝突外溢的風險。歐洲各國目前正密切監控局勢，並評估如何加強對關鍵基礎設施與海上貿易路線的保護。這起事件不僅考驗北約的集體防禦決心，也讓全球供應鏈對於黑海航線的穩定性感到極度不安，各界擔憂若局勢失控，將對區域能源與糧食運輸造成嚴重衝擊。",
-        "en": "Romania has officially accused Russian forces of attacking three cargo ships within its territorial waters, marking a significant escalation in regional tensions. This incident has sparked widespread alarm across Europe, as it represents a direct challenge to the sovereignty of a NATO member state. As the conflict in Ukraine persists, Russia's increasingly aggressive posture toward nations supporting Kyiv has heightened fears of potential spillover effects. The international community is now closely monitoring the situation, assessing the risks to critical maritime infrastructure and global supply chains. This provocation tests the collective defense resolve of NATO and underscores the growing instability in the Black Sea, raising concerns about the security of vital trade routes and regional energy supplies."
+        "zh": "美國國務院助理國務卿狄倫·強森發表聲明,指出國務卿馬可·盧比歐已根據《移民與國籍法》做出決定,認為部分未取得合法永久居留權的索馬利亞難民,對美國外交政策與公共安全構成嚴重威脅。此舉授權國土安全部啟動遣返程序,以維護美國國家利益。 此項政策轉變反映了美國政府在處理難民安置與國家安全平衡上的強硬立場。對於國際社會而言,這項決定可能影響美國與索馬利亞的雙邊關係,並引發關於難民人權與國家安全邊界的廣泛討論,顯示美國在邊境管理與移民政策上正採取更為嚴格的審查標準。",
+        "en": "The U.S. Department of State, through Assistant Secretary Dylan Johnson, announced that Secretary Marco Rubio has invoked the Immigration and Nationality Act to address security concerns regarding Somali nationals. The administration determined that those who failed to secure lawful permanent resident status present adverse foreign policy consequences, authorizing the Department of Homeland Security to initiate deportation proceedings. This policy shift underscores a hardening stance on immigration and national security under the current administration. The decision is significant as it highlights the tension between humanitarian commitments and domestic security priorities, potentially impacting U.S.-Somalia relations and sparking international debate over the treatment of refugees and the scope of sovereign border control measures."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T01:22:40+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-20-2",
-      "sourceIndex": 9,
+      "sourceIndex": 8,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨跳電事件：台電供電正常，用戶設備故障",
-        "en": "Power Outage at Tainan Department Store Caused by Internal Equipment Failure"
+        "zh": "國內油價連32度凍漲,政府吸收成本平穩物價",
+        "en": "Domestic Fuel Prices Frozen for 32nd Time as Government Absorbs Costs"
       },
       "summary": {
-        "zh": "台南市百貨公司發生跳電，台電經查後確認供電系統正常，主因為用戶內部設備故障所致。",
-        "en": "A power outage at a Tainan department store was confirmed by Taipower to be caused by the user's internal equipment, not grid issues."
+        "zh": "台灣中油宣布汽柴油價格維持不變,政府持續吸收成本以減輕民生負擔。",
+        "en": "CPC Taiwan announced that gasoline and diesel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
       },
       "content": {
-        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台電公司在第一時間進行了詳細調查。結果顯示，台電的外部供電系統運作完全正常，並無饋線事故。經與該百貨公司聯繫確認，此次停電的主因是百貨公司內部的自備開關設備發生跳脫，導致電力中斷。該公司已於當日下午自行修復並恢復供電。 台電進一步說明，該百貨公司今年已多次發生類似跳電情況，經查皆非台電供電問題，而是用戶內部設備維護不當所致。台電已承諾將提供必要的技術支援，並強烈建議該業者落實自有電力設備的定期檢查與維護，以確保營運穩定並提升整體供電品質，避免類似事件再次影響消費者權益。",
-        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, Taipower conducted an immediate investigation. The utility confirmed that the external power grid was functioning normally and that the incident was caused by the failure of the store's internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that the problems stem from inadequate maintenance of the user's own equipment. Taipower has offered technical support and strongly advised the management to implement regular inspections of their electrical systems to ensure operational stability and prevent future disruptions to their customers."
+        "zh": "台灣中油公司宣布,自12月21日起,國內汽、柴油價格維持不調整。面對國際原油市場因中東海域衝突與供應鏈震盪而持續不穩,政府為照顧民生並平穩物價,決定擴大貨物稅減徵,並由中油加碼吸收部分成本。此次調整後,國內油價已累計32度凍漲。 此舉對於台灣經濟至關重要,透過穩定能源價格,政府有效抑制了輸入性通膨的壓力。這項政策不僅減輕了民眾的交通與物流成本,也為國內產業提供了相對穩定的營運環境,顯示政府在面對全球能源市場動盪時,採取了積極的干預措施以保障國內經濟穩定。",
+        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility driven by Middle East tensions and supply chain concerns, the government has opted to extend tax reductions and have CPC absorb additional costs to stabilize domestic prices. This marks the 32nd time fuel prices have been frozen. This intervention is critical for Taiwan's economy, as it effectively mitigates imported inflationary pressures. By keeping energy costs stable, the government provides relief to households and businesses, ensuring a more predictable operational environment despite the turbulent global energy landscape and protecting the purchasing power of the general public."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -410,41 +410,41 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 24,
-      "sourceId": "tw_ey",
+      "sourceIndex": 26,
+      "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-      "publishedAt": "2026-12-17T21:33:49+08:00",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+      "publishedAt": "2026-12-18T15:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "行政院提名公平會新任委員，強化市場競爭監管",
-        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
+        "zh": "投資台灣三大方案再添動能,企業導入AI擴產節能",
+        "en": "Investment in Taiwan Program Gains Momentum with AI-Driven Industrial Upgrades"
       },
       "summary": {
-        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，旨在強化公平交易與市場監管效能。",
-        "en": "The Executive Yuan has nominated five new members to the Fair Trade Commission, bringing legal and economic expertise to market regulation."
+        "zh": "尖點與達邁科技響應投資台灣方案,透過AI技術升級產線並落實節能。",
+        "en": "Apex and Taimide Tech are investing in Taiwan, utilizing AI to upgrade production lines and improve energy efficiency."
       },
       "content": {
-        "zh": "行政院近日宣布完成公平交易委員會委員的提名作業，針對現任委員出缺及任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學背景，並擁有豐富的實務經驗，將有助於公平會未來在處理市場競爭、反壟斷及公平交易案件時，能做出更精確的判斷。 行政院發言人李慧芝指出，蔡文禎將被提名為主任委員，其餘委員則分別負責不同任期。這些新任委員將肩負起維護市場公平競爭秩序的重責大任，特別是在數位經濟與跨國貿易日益複雜的環境下，公平會的角色愈發關鍵。透過此次人事調整，政府期望能進一步提升公平會的專業監管效能，確保國內市場環境的透明與公平，保障消費者與企業的合法權益。",
-        "en": "The Executive Yuan has announced the nomination of five new members to the Fair Trade Commission (FTC) to fill vacancies and replace outgoing commissioners. The nominees, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li, were selected for their extensive expertise in law and economics. Tsai Wen-chen is nominated to serve as the Chairperson. These appointments aim to strengthen the FTC's capacity to regulate market competition and address antitrust issues effectively. As the digital economy and global trade become increasingly complex, the government emphasizes the importance of professional oversight to ensure a transparent and fair market environment, ultimately protecting the interests of both consumers and businesses."
+        "zh": "經濟部投資台灣事務所通過尖點科技與達邁科技的擴大投資案。兩家企業皆深耕高階電子材料與PCB精密加工,此次計畫導入AI智慧製造架構,優化製程數據系統,並同步設置太陽能與溶劑回收系統,達成擴產與節能雙軌並進的目標。 這項投資不僅強化了台灣在半導體與電子零組件供應鏈的競爭力,更體現了產業轉型升級的趨勢。透過AI技術的應用,企業能顯著提升生產效率並降低資源消耗,這對於台灣作為全球科技產業核心的角色至關重要,也為國內創造了數百個高技術含量的就業機會。",
+        "en": "The Ministry of Economic Affairs has approved expansion plans for Apex and Taimide Tech under the 'Investment in Taiwan' initiative. Both companies, key players in high-end electronic materials and PCB processing, plan to integrate AI-driven manufacturing architectures to optimize production data systems. Simultaneously, they are implementing solar power and solvent recycling systems to achieve both capacity expansion and energy efficiency. This investment strengthens Taiwan's position in the global semiconductor and electronics supply chain. By leveraging AI, these firms are enhancing productivity and reducing resource consumption, which is vital for Taiwan's industrial competitiveness and contributes significantly to the creation of high-skilled job opportunities within the domestic market."
       },
       "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "publishedAt": "2026-12-17T21:33:49+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "publishedAt": "2026-12-18T15:00:00+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "attribution": "行政院；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -454,128 +454,40 @@
     },
     {
       "id": "2026-12-20-4",
-      "sourceIndex": 15,
-      "sourceId": "nasa",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "publishedAt": "2026-12-19T07:22:21+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "NASA啟動小型衛星技術合作計畫",
-        "en": "NASA Launches SmallSat Technology Partnership Program"
-      },
-      "summary": {
-        "zh": "NASA發布小型衛星技術合作徵求案，旨在推動早期階段的太空技術創新與研發。",
-        "en": "NASA has released a solicitation for SmallSat technology partnerships to foster early-stage innovation in space exploration."
-      },
-      "content": {
-        "zh": "美國國家航空暨太空總署（NASA）近日正式發布了「早期階段創新—小型衛星技術合作計畫」（ESI26-STP）的徵求案。此計畫作為NASA「2026年太空技術研究、開發、演示與注入」（SpaceTech REDDI 2026）框架下的重要組成部分，旨在鼓勵學術界與產業界投入小型衛星技術的早期研發，推動太空探索領域的技術突破。 透過此項合作計畫，NASA希望能夠加速小型衛星在低成本、高效率太空任務中的應用。隨著小型衛星技術的成熟，未來將能更靈活地執行科學觀測、通訊與技術驗證任務。此舉不僅展現了NASA對於推動太空產業創新的承諾，也為全球太空科技供應鏈提供了新的發展契機，鼓勵各界共同參與，將前瞻性的技術概念轉化為實際的太空應用，進一步拓展人類對宇宙的認知。",
-        "en": "NASA has officially released the solicitation for the 'Early Stage Innovations – SmallSat Technology Partnerships' (ESI26-STP) program. As part of the broader 'SpaceTech REDDI 2026' initiative, this program aims to foster collaboration between academia and industry to drive early-stage innovation in small satellite technology. By supporting these research efforts, NASA seeks to accelerate the development of cost-effective and highly efficient small satellite missions. This initiative highlights NASA's commitment to advancing space technology and provides new opportunities for the global space supply chain. The program encourages participants to transform forward-looking technological concepts into practical space applications, ultimately expanding human understanding of the universe through more flexible and capable satellite platforms."
-      },
-      "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-        "publishedAt": "2026-12-19T07:22:21+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
-        "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 21,
-      "sourceId": "un_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-      "publishedAt": "2026-12-14T20:00:00+08:00",
+      "sourceIndex": 5,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+      "publishedAt": "2026-12-20T12:57:29+08:00",
       "category": {
         "zh": "氣候與災害",
         "en": "Climate & disasters"
       },
       "title": {
-        "zh": "蘇丹藍尼羅河州暴力升級，數十萬人流離失所",
-        "en": "Escalating Violence in Sudan’s Blue Nile State Displaces Thousands"
+        "zh": "紐西蘭但尼丁發生硫酸洩漏事故,公路緊急封鎖",
+        "en": "Sulfuric Acid Spill in Dunedin, New Zealand Leads to Highway Closure"
       },
       "summary": {
-        "zh": "蘇丹藍尼羅河州因安全局勢惡化，導致超過25萬人流離失所，其中半數為兒童，人道危機加劇。",
-        "en": "Insecurity in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for half of the victims."
+        "zh": "紐西蘭但尼丁發生大量硫酸洩漏,導致公路封鎖及建築物疏散。",
+        "en": "A major sulfuric acid spill in Dunedin, New Zealand, has resulted in highway closures and building evacuations."
       },
       "content": {
-        "zh": "聯合國兒童基金會（UNICEF）近日發布報告指出，蘇丹藍尼羅河州的安全局勢持續惡化，暴力衝突導致今年已有超過25萬7千人被迫逃離家園。令人擔憂的是，這些流離失所者中約有一半是兒童，他們正面臨極度缺乏食物、清潔水源與醫療照護的困境。衝突不僅摧毀了當地的基礎設施，更讓原本脆弱的社區陷入更深的人道危機。 氣候變遷與資源爭奪往往是加劇此類地區衝突的隱性因素，導致生存環境日益惡劣。聯合國呼籲國際社會關注蘇丹的人道需求，並強調必須立即停止暴力，確保人道救援物資能夠安全抵達受災地區。隨著流離失所人數不斷攀升，當地的人道救援壓力已達臨界點，若無法獲得足夠的國際援助，這些受影響的家庭與兒童將面臨更嚴峻的生存挑戰。",
-        "en": "UNICEF has reported that escalating violence in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for approximately half of those affected. The ongoing conflict has severely disrupted access to food, clean water, and medical care, plunging vulnerable communities into a deepening humanitarian crisis. Climate change and resource scarcity often exacerbate these regional tensions, further degrading living conditions. The UN is urging the international community to prioritize humanitarian aid for Sudan and is calling for an immediate cessation of hostilities to ensure safe access for relief supplies. With displacement numbers rising, the humanitarian situation is reaching a breaking point, leaving thousands of families and children in dire need of support."
-      },
-      "source": {
-        "id": "un_africa",
-        "name": "UN News Africa",
-        "zh": "UN News Africa",
-        "en": "UN News Africa",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-        "publishedAt": "2026-12-14T20:00:00+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 6,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-      "publishedAt": "2026-12-20T10:06:13+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "紐西蘭Ōpōtiki學童獲贈免費眼鏡，改善學習權益",
-        "en": "Free Glasses Provided to Ōpōtiki Children to Support Education"
-      },
-      "summary": {
-        "zh": "紐西蘭Painga計畫為Ōpōtiki學童提供免費眼鏡，解決視力問題對教育造成的障礙。",
-        "en": "The Painga Project is providing free glasses to children in Ōpōtiki, New Zealand, to address vision issues hindering their education."
-      },
-      "content": {
-        "zh": "在紐西蘭的Ōpōtiki地區，一項名為「Painga計畫」的公益行動正積極為當地學童提供免費眼鏡。該計畫發起人指出，許多學童因為視力問題而無法看清教室黑板，這直接影響了他們的學習成效與參與度。透過提供免費的視力檢查與眼鏡，該計畫旨在消除這些教育障礙，確保每位孩子都能享有平等的學習機會。 目前仍有數百名學童在等待協助，這凸顯了偏鄉地區在醫療與教育資源上的匱乏。視力健康不僅是生理問題，更與社會公平息息相關。Painga計畫的努力獲得了社區的廣泛支持，也引發了對兒童健康權益的重視。透過改善學童的視力，不僅能提升他們的學業表現，更能增強其自信心，為未來的發展奠定基礎。該計畫呼籲更多資源投入，以解決偏鄉地區學童的視力健康需求。",
-        "en": "In the Ōpōtiki region of New Zealand, the 'Painga Project' is actively providing free glasses to local schoolchildren. Organizers emphasize that many children struggle to see the classroom board, which significantly hinders their education and participation. By offering free vision screenings and glasses, the project aims to remove these barriers and ensure equal learning opportunities for all students. With hundreds of children still waiting for assistance, the initiative highlights the scarcity of healthcare and educational resources in rural areas. Vision health is a matter of social equity, and the project has garnered community support while raising awareness about children's health rights. Improving vision not only boosts academic performance but also enhances student confidence."
+        "zh": "紐西蘭但尼丁市發生一起嚴重的化學品洩漏事故,數百公升的硫酸傾倒在SH1公路上。當地緊急服務部門迅速介入,封鎖了該路段並疏散了附近的一棟建築物,以防止化學品對公眾健康造成危害。 這類工業化學品洩漏事故對環境與公共安全構成直接威脅。硫酸具有強腐蝕性,處理過程需要高度專業的防護與清理程序。此次事件凸顯了危險品運輸與儲存安全的重要性,當地政府正密切監控環境影響,並調查事故原因,以防止類似災害再次發生,確保交通基礎設施的安全性。",
+        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of liters of sulfuric acid were spilled onto State Highway 1. Emergency services responded immediately, closing the affected section of the highway and evacuating a nearby building to prevent public exposure to the hazardous substance. Such industrial chemical spills pose direct threats to both the environment and public safety. Sulfuric acid is highly corrosive, requiring specialized protection and cleanup procedures. This incident underscores the critical importance of safety protocols in the transport and storage of hazardous materials. Local authorities are closely monitoring environmental impacts and investigating the cause to ensure the safety of transport infrastructure and prevent future disasters."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-        "publishedAt": "2026-12-20T10:06:13+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -585,63 +497,151 @@
       }
     },
     {
-      "id": "2026-12-20-7",
-      "sourceIndex": 22,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-      "publishedAt": "2026-12-20T09:41:59+08:00",
+      "id": "2026-12-20-5",
+      "sourceIndex": 23,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T20:46:04+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "英國發生肯亞硬幣竊案,警方逮捕相關嫌疑人",
+        "en": "Millions of Kenyan Coins Stolen in the UK; Arrests Made"
+      },
+      "summary": {
+        "zh": "約六百萬枚運往肯亞的硬幣在英國遭竊,警方已展開調查並逮捕涉案人員。",
+        "en": "Nearly six million Kenyan coins destined for Kenya were stolen in the UK, leading to police arrests in the West Midlands."
+      },
+      "content": {
+        "zh": "近日,一批原定運往肯亞的貨幣在英國遭到竊取,數量高達近六百萬枚肯亞硬幣。這起罕見的貨幣竊案引起了英國警方的密切關注,經過深入調查,當局已在西密德蘭地區逮捕了相關嫌疑人,並推測這批失竊的硬幣可能被藏匿於該區域。 這起事件不僅對肯亞的貨幣供應鏈造成了干擾,也對國際物流安全提出了挑戰。目前,英國警方正與相關單位合作,試圖追回這批龐大的硬幣。此案的偵破進度備受關注,因為這涉及跨國金融資產的運輸安全,對於確保貨幣發行與流通的穩定性至關重要,相關法律程序也將隨後展開。",
+        "en": "A major investigation is underway in the United Kingdom following the theft of nearly six million Kenyan coins. The currency, which was destined for shipment to Kenya, was stolen while in transit. British police have confirmed that arrests have been made in connection with the heist, with authorities believing the stolen coins are currently hidden within the West Midlands area. This incident highlights significant vulnerabilities in international logistics and the security of high-value cargo. As the investigation continues, officials are working to recover the assets and determine how such a large quantity of currency could be compromised. The case remains a high-priority matter for both British and Kenyan authorities."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T20:46:04+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 15,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "紐西蘭納皮爾車禍導致未出生嬰兒死亡",
-        "en": "Unborn Baby Dies Following Napier Crash"
+        "zh": "肯亞癌症患者面臨沉重經濟負擔",
+        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
       },
       "summary": {
-        "zh": "紐西蘭納皮爾發生嚴重車禍，造成一名未出生的嬰兒不幸死亡，該路段一度封閉。",
-        "en": "A tragic car crash in Napier, New Zealand, has resulted in the death of an unborn baby, leading to a temporary road closure."
+        "zh": "肯亞癌症患者藥物費用高昂,雖有降價協議但仍難以負擔,專家呼籲更多支持。",
+        "en": "Despite new drug price agreements, Kenyan cancer patients continue to face overwhelming financial challenges, with experts calling for more aid."
       },
       "content": {
-        "zh": "紐西蘭納皮爾地區於週五下午發生一起嚴重交通事故，導致一名未出生的嬰兒不幸喪生。事故發生在埃斯克代爾（Eskdale）附近的國道二號公路，強大的撞擊力造成了這起令人遺憾的悲劇。事發後，當地警方緊急封鎖該路段進行現場勘查與清理。 這起事故再次引發了紐西蘭社會對於道路安全與駕駛行為的關注。相關部門已針對事故原因展開調查，並呼籲民眾在假期期間務必遵守交通規則，確保行車安全。這起悲劇不僅對受害家庭造成難以抹滅的傷痛，也提醒了公眾在繁忙交通時段保持警覺的重要性。",
-        "en": "A tragic car crash occurred in the Napier region of New Zealand on Friday afternoon, resulting in the death of an unborn baby. The accident took place on State Highway 2 near Eskdale, where the force of the collision led to this devastating outcome. Following the incident, local police temporarily closed the road to conduct a thorough investigation and clear the scene. This tragedy has reignited public concern regarding road safety and driving behavior across New Zealand. Authorities are currently investigating the cause of the crash and have urged motorists to exercise extreme caution and adhere to traffic regulations, especially during the busy holiday season."
+        "zh": "在肯亞,癌症患者正承受著巨大的經濟壓力。儘管近期達成了一項降低藥物成本的協議,旨在減輕患者負擔,但醫療專家指出,這些措施仍遠不足以應對高昂的治療費用。許多患者形容自己如同「乞丐」,必須在生存與破產之間掙扎,這種現象凸顯了肯亞醫療體系在應對重大疾病時的脆弱性。 癌症治療不僅涉及藥物成本,還包括診斷、手術與長期護理費用。對於許多低收入家庭而言,這些開銷往往是毀滅性的。專家呼籲政府與國際組織應提供更全面的醫療補助,並加強癌症篩檢與早期治療的普及率,以減輕患者的經濟負擔,並提升整體的醫療照護品質,確保每位患者都能獲得平等的生存機會。",
+        "en": "Cancer patients in Kenya are facing a severe financial crisis as the cost of life-saving treatment remains prohibitively high. While a recent agreement to provide cheaper drugs has been implemented, medical experts argue that it is insufficient to address the broader financial burden faced by families. Many patients describe their struggle as dehumanizing, often forced to choose between essential care and financial ruin. The situation highlights significant gaps in Kenya's healthcare infrastructure regarding the management of chronic and critical illnesses. Advocates are now calling for more robust government intervention, increased funding for cancer care, and improved access to early screening programs to ensure that all patients can receive the treatment they need without facing economic devastation."
       },
       "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "publishedAt": "2026-12-20T09:41:59+08:00",
-        "accessedAt": "2026-12-20T12:48:43+08:00",
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
         "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-7",
+      "sourceIndex": 18,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
+      "publishedAt": "2026-12-17T17:57:51+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "卓揆主持轉型正義會報 期許民主價值扎根社會",
+        "en": "Premier Cho Chairs Transitional Justice Meeting to Root Democratic Values"
+      },
+      "summary": {
+        "zh": "行政院長卓榮泰主持轉型正義會議,通過2027至2030年中長程規劃,強調深化人權教育以穩固民主根基。",
+        "en": "Premier Cho Jung-tai presided over a transitional justice meeting, approving long-term plans to embed human rights and democratic values across society."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰於「行政院推動轉型正義會報」中,親自頒獎表揚在教育行動綱領表現優異的機關,並審議通過了2027年至2030年的中長程規劃方案。會議重點討論了中正紀念堂轉型為「民主教育園區」的空間計畫,強調在總統直選30週年之際,穩固民主根基與展現防衛韌性的重要性。卓院長指出,轉型正義不只是處理過去的歷史,更是為了讓民主價值在台灣永續發展。 這項政策的重要性在於將轉型正義從政府層級推廣至社會基層。透過教育與空間轉型,政府試圖建立一個更具包容性的歷史敘事,並強化國人對人權的集體意識。這不僅是對過去威權統治的反思,更是面對當前外部資訊操弄與威權挑戰時,提升社會民主韌性的關鍵舉措,確保「民主沒有回頭路」。",
+        "en": "Premier Cho Jung-tai recently chaired the 9th meeting of the Executive Yuan's Transitional Justice Promotion Committee. During the session, he presented awards to agencies excelling in human rights education and approved the \"Transitional Justice Mid-to-Long-term Plan (2027-2030).\" A significant portion of the discussion focused on transforming the Chiang Kai-shek Memorial Hall into a \"Democratic Education Park.\" Premier Cho emphasized that as Taiwan marks the 30th anniversary of direct presidential elections, rooting democratic values in every corner of society is essential for national resilience. By integrating historical reflection into public education and urban spaces, the government aims to fortify the nation's democratic foundation against external authoritarian threats and information manipulation, ensuring that human rights remain a collective responsibility for all citizens and that the path to democracy remains irreversible."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
+        "publishedAt": "2026-12-17T17:57:51+08:00",
+        "accessedAt": "2026-12-20T12:59:50+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//5e03ca31-0528-43b3-acf7-ef88ced412e1",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
       }
     }
   ],
   "taiwanImpact": {
-    "security": "德國對極右翼政黨的審查顯示歐洲政治極端化趨勢，台灣需密切關注此類政治變動對歐盟對中政策及區域安全合作的潛在影響。",
-    "energy": "農業部穩定雞蛋供應的措施顯示政府對民生物價的控管，台灣能源與糧食進口依賴度高，需持續監控國際供應鏈波動以維持國內穩定。",
-    "finance": "肯亞硬幣竊案凸顯國際金融物流風險，台灣作為貿易導向經濟體，應強化跨境貿易與金融資產運輸的安全性與風險管理機制。",
-    "tech": "NASA的小型衛星技術合作計畫為全球太空產業提供機會，台灣在半導體與精密製造具優勢，應積極爭取參與國際太空供應鏈合作。",
-    "conclusion": "本期新聞顯示全球面臨政治極端化、供應鏈風險與數位倫理挑戰。台灣應強化國內民生韌性，並利用科技優勢深化國際合作，以應對多變的國際局勢。"
+    "security": "本版安全與外交新聞「美國國務院宣布將遣返部分索馬利亞難民」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "energy": "本版能源與物價新聞「國內油價連32度凍漲,政府吸收成本平穩物價」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "finance": "本版金融與貿易新聞「英國發生肯亞硬幣竊案,警方逮捕相關嫌疑人」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "tech": "本版科技與供應鏈新聞「投資台灣三大方案再添動能,企業導入AI擴產節能」與台灣的關聯，請留意後續發展與原始來源的最新說明。",
+    "conclusion": "台灣正透過深化轉型正義與民主教育，從文化與價值觀層面強化社會韌性，這在面對地緣政治壓力時，是維護國家主權與民主體制的重要軟實力。"
   },
   "taiwanImpactEn": {
-    "security": "Germany's scrutiny of the far-right party reflects a trend of political polarization in Europe; Taiwan must monitor how such shifts impact EU-China policy and regional security cooperation.",
-    "energy": "The Ministry of Agriculture's efforts to stabilize egg supply demonstrate government control over livelihood prices. Given Taiwan's reliance on energy and food imports, monitoring global supply chain fluctuations is crucial.",
-    "finance": "The Kenyan coin theft highlights risks in international financial logistics. As a trade-oriented economy, Taiwan should strengthen security and risk management for cross-border trade and asset transport.",
-    "tech": "NASA's SmallSat partnership program offers global opportunities. With strengths in semiconductors and precision manufacturing, Taiwan should actively seek participation in international space supply chains.",
-    "conclusion": "This edition highlights global challenges in political polarization, supply chain risks, and digital ethics. Taiwan should enhance domestic resilience and leverage its technological strengths to deepen international cooperation."
+    "security": "Editor's Analysis: The transitional justice policy emphasizes strengthening democratic resilience against external authoritarian challenges and information manipulation, helping consolidate internal social stability and security awareness.",
+    "energy": "Editor's Analysis: This culture-themed news has no direct correlation with energy imports or power supply.",
+    "finance": "Editor's Analysis: Transitional justice primarily involves social values and historical education, with no direct economic impact on international trade or semiconductor supply chains.",
+    "tech": "Editor's Analysis: While the meeting mentioned addressing information manipulation, the focus was on social education, with no direct impact on hardware technology supply chains.",
+    "conclusion": "Taiwan is strengthening its social resilience through the deepening of transitional justice and democratic education. From a cultural and value-based perspective, this serves as crucial soft power in safeguarding national sovereignty and the democratic system amidst geopolitical pressures."
   },
   "fallbackUsed": false,
   "fallbackCount": 0,
