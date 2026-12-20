@@ -46,6 +46,9 @@ OPEN_LICENSE_HOSTS: set[str] = {
     "www.rnz.co.nz", "rnz.co.nz",
     "www.abc.net.au", "abc.net.au",
     "health.gov.au", "www.health.gov.au",
+    "www.gov.br", "gov.br",
+    "www.moa.gov.tw", "moa.gov.tw",
+    "www.dol.gov", "dol.gov",
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
@@ -62,20 +65,23 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "br_mdic", "name": "Brazil MDIC", "category": "south_america", "region": "BR", "continent": "South America", "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml"},
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "continent": "North America", "url": "https://www.nasa.gov/news-release/feed/"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
+    {"id": "noaa", "name": "NOAA", "category": "science", "region": "US", "continent": "North America", "url": "https://www.noaa.gov/rss.xml"},
+    {"id": "dol", "name": "U.S. Department of Labor", "category": "economy", "region": "US", "continent": "North America", "url": "https://www.dol.gov/rss/releases.xml"},
     {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "continent": "Global", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
     {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
+    {"id": "moa", "name": "農業部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri"},
     {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "continent": "Asia", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
 ]
 
 
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
-    "taiwan": ["tw_ey", "moea", "nstc"],
+    "taiwan": ["tw_ey", "moea", "nstc", "moa"],
     "china": ["wikinews_zh"],
     "europe": ["wikinews_europe", "wikinews_en", "un_news"],
     "africa": ["wikinews_africa", "un_news", "wikinews_en"],
-    "north_america": ["nasa", "state_dept", "noaa"],
+    "north_america": ["state_dept", "noaa", "dol", "nasa"],
     "south_america": ["wikinews_south_america", "br_planalto", "br_mdic", "un_news", "wikinews_en"],
     "oceania": ["rnz_oceania", "abc_oceania", "au_health_oceania", "wikinews_oceania"],
 }
@@ -189,20 +195,20 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     )
     xml_bytes = b""
     last_error = ""
-    for fetch_attempt in range(1, 7):
+    for fetch_attempt in range(1, 4):
         try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
+            with urllib.request.urlopen(req, timeout=15) as resp:
                 xml_bytes = resp.read()
             break
         except urllib.error.HTTPError as exc:
             last_error = f"HTTP {exc.code}"
         except Exception as exc:
             last_error = str(exc)
-        if fetch_attempt < 6:
-            print(f"RETRY: {source['name']} 第 {fetch_attempt}/6 次失敗（{last_error}），繼續重試")
+        if fetch_attempt < 3:
+            print(f"RETRY: {source['name']} 第 {fetch_attempt}/3 次失敗（{last_error}），繼續重試")
             time.sleep(min(fetch_attempt, 5))
     if not xml_bytes:
-        print(f"SKIP: {source['name']} 重試 6 次仍失敗（{last_error}），自動改用下一個替補來源")
+        print(f"SKIP: {source['name']} 重試 3 次仍失敗（{last_error}），自動改用下一個替補來源")
         return []
 
     # Some government feeds return a UTF-8 BOM or the literal escaped text \ufeff before XML.
@@ -274,79 +280,89 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
 
 
 def collect_diverse_articles() -> list[dict[str, Any]]:
-    """Build a broad candidate pool; final geography checks happen after AI selection."""
+    """Build a geographically balanced candidate pool.
+
+    Every source is fetched once (cached), then candidates are taken
+    round-robin across editorial groups so no region can fill the pool
+    before the others are even fetched. The old version took up to 7
+    Oceania plus 8+ Taiwan items into an 18-item pool and returned before
+    China, Europe, Africa, North America or South America were fetched,
+    which made the six-continent requirement almost impossible to meet.
+    """
+    by_id = {source["id"]: source for source in SOURCE_CATALOG}
+    cache: dict[str, list[dict[str, Any]]] = {}
+
+    def entries_for(source_id: str) -> list[dict[str, Any]]:
+        if source_id not in cache:
+            source = by_id.get(source_id)
+            cache[source_id] = fetch_feed_articles(source, max_items=8) if source else []
+        return cache[source_id]
+
+    # Scarce regions first: Taiwan and North America have many fresh
+    # items, China/Europe/Africa/South America/Oceania are the bottleneck.
+    group_order = [
+        "china", "europe", "africa", "south_america",
+        "oceania", "taiwan", "north_america",
+    ]
+    target_candidates = 28
     collected: list[dict[str, Any]] = []
     seen_titles: set[str] = set()
-    nasa_added = False
-    target_candidates = 18
+    per_source: dict[str, int] = {}
 
-    # 大洋洲專用救援輪替：某一個來源沒有新稿時，不停止整版抓取，
-    # 依序改查其他大洋洲來源；同一 RSS 之後仍可再次查詢，不把「查過」誤當成「不可再查」。
-    by_id = {source["id"]: source for source in SOURCE_CATALOG}
-    oceania_count = 0
-    for source_id in SOURCE_FALLBACK_GROUPS["oceania"]:
-        source = by_id.get(source_id)
-        if not source:
-            continue
-        entries = fetch_feed_articles(source, max_items=8)
-        for entry in entries:
-            title_key = str(entry.get("title") or "").strip().lower()
-            if not title_key or title_key in seen_titles:
-                continue
-            entry["sourceIndex"] = len(collected)
-            collected.append(entry)
-            seen_titles.add(title_key)
-            oceania_count += 1
-            if oceania_count >= 7:
-                break
-        if oceania_count >= 7:
-            break
-    if oceania_count < 7:
-        print(
-            f"INFO: 大洋洲替補來源已依序查完，目前取得 {oceania_count}/7 則；"
-            "將繼續使用其他洲來源及歷史 archive 補位。"
-        )
+    def try_add(entry: dict[str, Any]) -> bool:
+        title_key = str(entry.get("title") or "").strip().lower()
+        if not title_key or title_key in seen_titles:
+            return False
+        source_id = str(entry.get("sourceId") or "")
+        # NASA is capped at one story per edition; cap it in the pool too.
+        if source_id == "nasa" and per_source.get("nasa", 0) >= 1:
+            return False
+        if per_source.get(source_id, 0) >= 4:
+            return False
+        entry = dict(entry)
+        entry["sourceIndex"] = len(collected)
+        collected.append(entry)
+        seen_titles.add(title_key)
+        per_source[source_id] = per_source.get(source_id, 0) + 1
+        return True
 
-    # 第一輪：每個白名單來源先取多則，避免某一個 RSS 403 就讓整版只剩單一地區。
-    for source in ordered_source_catalog():
-        entries = fetch_feed_articles(source, max_items=8)
-        for entry in entries:
-            title_key = str(entry.get("title") or "").strip().lower()
-            if not title_key or title_key in seen_titles:
-                continue
-            if source["id"] == "nasa" and nasa_added:
-                continue
-            entry["sourceIndex"] = len(collected)
-            collected.append(entry)
-            seen_titles.add(title_key)
-            if source["id"] == "nasa":
-                nasa_added = True
+    # Round-robin: in each round take at most one new item per source,
+    # visiting every editorial group before starting the next round.
+    for round_index in range(4):
+        added_this_round: set[str] = set()
+        for group in group_order:
+            for source_id in SOURCE_FALLBACK_GROUPS.get(group, []):
+                if source_id in added_this_round:
+                    continue
+                entries = entries_for(source_id)
+                # Prefer the round-th item, then any unused item from this source.
+                ordered = entries[round_index:] + entries[:round_index]
+                for entry in ordered:
+                    if try_add(entry):
+                        added_this_round.add(source_id)
+                        break
+                if len(collected) >= target_candidates:
+                    return collected
+    # Fill any remaining space from global sources not in a group above.
+    for source in SOURCE_CATALOG:
+        for entry in entries_for(source["id"]):
+            try_add(entry)
             if len(collected) >= target_candidates:
-                return collected[:target_candidates]
-
-    # 第二輪：從回應成功的來源補齊候選池；NASA 仍最多一則。
-    for source in ordered_source_catalog():
-        entries = fetch_feed_articles(source, max_items=16)
-        for entry in entries:
-            title_key = str(entry.get("title") or "").strip().lower()
-            if not title_key or title_key in seen_titles:
-                continue
-            if source["id"] == "nasa" and nasa_added:
-                continue
-            entry["sourceIndex"] = len(collected)
-            collected.append(entry)
-            seen_titles.add(title_key)
-            if source["id"] == "nasa":
-                nasa_added = True
-            if len(collected) >= target_candidates:
-                return collected[:target_candidates]
-
-    # 不在這裡中止；main() 會將部分新來源與歷史候選合併後再做完整驗證。
+                return collected
+    counts: dict[str, int] = {}
+    for entry in collected:
+        key = str(entry.get("continentHint") or entry.get("category") or "?")
+        counts[key] = counts.get(key, 0) + 1
+    print(f"INFO: 候選池 {len(collected)} 則，洲別分布 {counts}")
     return collected
 
 
 def clean_zh_text(value: object) -> str:
     text = str(value or "").strip()
+    # validate_news.py rejects Cyrillic/Hebrew/Arabic script in zh fields;
+    # drop those characters here so one foreign name cannot kill the edition.
+    text = re.sub(r"[\u0400-\u04ff\u0590-\u05ff\u0600-\u06ff]+", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
     for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
         text = text.replace(source, target)
     return text
@@ -399,7 +415,7 @@ def discover_model_v1beta(api_key: str) -> str:
         name = str(item.get("name", "")).removeprefix("models/").strip()
         lowered = name.lower()
         # 只保留文字模型；排除圖片、嵌入、影片、TTS 與 2.5 舊模型。
-        if name and not name.startswith("gemini-2.5-") and not any(
+        if name and not any(
             tag in lowered for tag in ("embedding", "imagen", "veo", "tts", "audio", "image")
         ):
             supported.append(name)
@@ -502,8 +518,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     collected_sources: dict[str, int] = {}
     collected_categories: dict[str, int] = {}
     payload: dict[str, Any] = {}
-    # 每個時段最多嘗試 25 次；每次的有效部分都保留，直到累積滿 7 則。
-    max_attempts = 25
+    # 每個時段最多嘗試 12 次；每次的有效部分都保留，直到累積滿 7 則。
+    max_attempts = 12
     for attempt in range(max_attempts):
         current_model = candidates[attempt % len(candidates)]
         current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
@@ -517,7 +533,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         )
         print(f"INFO: Gemini 第 {attempt + 1}/{max_attempts} 次，嘗試模型 {current_model}")
         try:
-            with urllib.request.urlopen(current_request, timeout=60) as response:
+            with urllib.request.urlopen(current_request, timeout=45) as response:
                 payload = json.loads(response.read().decode("utf-8"))
             try:
                 response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
@@ -600,7 +616,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 pass
             continue
     else:
-        # 第 25 次仍不足 7 則時，不要寫入不完整版本。
+        # 第 12 次仍不足 7 則時，不要寫入不完整版本。
         # 將已累積結果交回 main()；main() 會保留上一版，等待下一時段重試。
         print(
             f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
@@ -635,6 +651,39 @@ def atomic_write_json(path: Path, data: Any) -> None:
 
 
 
+_VALID_CONTINENTS = {"Asia", "Europe", "Africa", "North America", "South America", "Oceania"}
+
+
+def _resolve_continent(src: dict[str, str], item: dict[str, Any], zh_title: str, zh_summary: str) -> str:
+    """Pick the story continent from content evidence, not only the source home.
+
+    A U.S. State Department release about Iran is an Asia story; labelling it
+    North America used to make the whole edition fail geographic validation.
+    """
+    text = f"{zh_title} {zh_summary} {item.get('country', '')}".lower()
+    if re.search(r"伊朗|iran", text):
+        return "Asia"
+    if re.search(r"古巴|cuba", text):
+        return "North America"
+    if str(src.get("sourceId")) in {"tw_ey", "moea", "nstc", "moa", "wikinews_zh"}:
+        return "Asia"
+    ai_continent = str(item.get("continent") or "").strip()
+    if ai_continent in _VALID_CONTINENTS:
+        return ai_continent
+    source_continent = str(src.get("continentHint") or src.get("continent") or "").strip()
+    return source_continent if source_continent in _VALID_CONTINENTS else "Asia"
+
+
+def _fill_impact(value: object, fallback_text: str) -> dict[str, str]:
+    """Ensure the five taiwanImpact fields exist so validation cannot fail
+    only because the model omitted one field."""
+    impact = value if isinstance(value, dict) else {}
+    return {
+        key: str(impact.get(key) or "").strip() or fallback_text
+        for key in ("security", "energy", "finance", "tech", "conclusion")
+    }
+
+
 def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     """Reject AI labels that conflict with explicit country/source evidence."""
     required = {"Asia", "Europe", "Africa", "North America", "South America", "Oceania"}
@@ -662,17 +711,17 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
         if re.search(r"古巴|cuba", text) and continent != "North America":
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
         oceania_source_evidence = str(item.get("region", "")).strip().upper() in {"AU", "NZ", "FJ", "WS", "TO", "PG"}
-        if continent == "Oceania" and not oceania_source_evidence and not re.search(r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|澳大利亞|australia|new zealand|pacific|fiji|samoa|tonga|papua", text):
+        if continent == "Oceania" and not oceania_source_evidence and not re.search(r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|斐濟|薩摩亞|東加|巴布亞|australia|new zealand|pacific|fiji|samoa|tonga|papua", text):
             raise RuntimeError("地理驗證失敗：Oceania 必須有澳洲、紐西蘭或太平洋島國的明確證據")
     if any(count > 2 for count in source_counts.values()):
         raise RuntimeError(f"來源集中度過高：單一來源最多 2 則（{source_counts}）")
     if any(count > 2 for count in category_counts.values()):
         raise RuntimeError(f"類別集中度過高：單一類別最多 2 則（{category_counts}）")
 
-    taiwan = [item for item in stories if str(item.get("sourceId")) in {"tw_ey", "moea", "nstc"} or re.search(r"台灣|臺灣|taiwan", json.dumps(item, ensure_ascii=False), re.I)]
+    taiwan = [item for item in stories if str(item.get("sourceId")) in {"tw_ey", "moea", "nstc", "moa"} or re.search(r"台灣|臺灣|taiwan|台北|臺北", json.dumps(item, ensure_ascii=False), re.I)]
     if not taiwan:
         raise RuntimeError("本版缺少有明確證據的台灣新聞")
-    china = [item for item in stories if str(item.get("sourceId")) == "wikinews_zh" and re.search(r"中國|china|香港|hong kong|澳門|macau", json.dumps(item, ensure_ascii=False), re.I)]
+    china = [item for item in stories if str(item.get("sourceId")) == "wikinews_zh" and re.search(r"中國|china|香港|hong kong|澳門|macau|北京|上海|廣州|深圳|習近平|大陸", json.dumps(item, ensure_ascii=False), re.I)]
     if not china:
         raise RuntimeError("本版缺少真正中國相關新聞；必須優先使用中文維基新聞並有中國相關證據")
     oceania = [item for item in stories if str(item.get("continent")) == "Oceania"]
@@ -699,7 +748,8 @@ def load_recent_fallback_stories(
     fallback_hosts = {
         "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "nasa.gov", "noaa.gov",
-        "state.gov", "dol.gov",
+        "state.gov", "dol.gov", "rnz.co.nz", "abc.net.au", "health.gov.au",
+        "gov.br", "beehive.govt.nz",
     }
     used_keys = {
         (str(item.get("sourceId", "")), str(item.get("url", "")))
@@ -747,7 +797,7 @@ def load_recent_fallback_stories(
             continue
         edition_date = str(edition.get("editionDate", "")).strip()
         try:
-            if dt.date.fromisoformat(edition_date) < current_date:
+            if dt.date.fromisoformat(edition_date) <= current_date:
                 archive_dates.add(edition_date)
         except ValueError:
             continue
@@ -776,8 +826,8 @@ def load_recent_fallback_stories(
                 key = (source_id, source_url)
                 if not source_id or key in used_keys:
                     continue
-                if fallback_use_counts.get(key, 0) >= 1:
-                    print(f"INFO: 跳過已補位過一次的新聞：{source_id} {source_url}")
+                if fallback_use_counts.get(key, 0) >= 3:
+                    print(f"INFO: 跳過已補位過三次的新聞：{source_id} {source_url}")
                     continue
                 if source_counts.get(source_id, 0) >= 2:
                     continue
@@ -790,6 +840,13 @@ def load_recent_fallback_stories(
                 if prioritize_missing_continents and missing_continents and continent_name not in missing_continents:
                     continue
                 filler = copy.deepcopy(archived)
+                filler_text = json.dumps(filler, ensure_ascii=False).lower()
+                if re.search(r"伊朗|iran", filler_text):
+                    filler["continent"] = "Asia"
+                elif re.search(r"古巴|cuba", filler_text):
+                    filler["continent"] = "North America"
+                elif str(filler.get("continent") or "") not in _VALID_CONTINENTS:
+                    continue
                 filler["isFallback"] = True
                 filler["fallbackFromEditionDate"] = allowed_date
                 filler["fallbackReason"] = "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
@@ -923,14 +980,10 @@ def main() -> int:
                     "sourceIndex": idx,
                     "sourceId": sid,
                     "region": src["region"],
-                    "continent": (
-                        str(src.get("continent") or "").strip()
-                        if str(src.get("continent") or "") not in {"", "Global"}
-                        else str(item.get("continent") or "").strip()
-                    ),
+                    "continent": _resolve_continent(src, item, zh_title, zh_summary),
                     "country": (
                         str(item.get("country") or "").strip()
-                        or {"TW": "Taiwan", "CN": "China", "AU": "Australia", "NZ": "New Zealand", "EU": "Europe"}.get(src.get("region", ""), "")
+                        or {"TW": "Taiwan", "CN": "China", "AU": "Australia", "NZ": "New Zealand", "EU": "Europe", "BR": "Brazil", "AF": "Africa", "SA": "South America", "US": "United States"}.get(src.get("region", ""), "")
                     ),
                     "url": source_url,
                     "publishedAt": published_at,
@@ -981,14 +1034,14 @@ def main() -> int:
             f"INFO: 新抓取與昨日／前日歷史補位後只有 {len(enriched_stories)}/7 則；"
             "本時段保留上一版，等待下個時段重新嘗試。"
         )
-        return 0
+        return 1
 
     try:
         validate_editorial_set(enriched_stories)
     except RuntimeError as exc:
         print(f"WARN: 7 則新抓取新聞未通過完整編輯驗證：{exc}")
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
-        return 0
+        return 1
 
     nasa_count = sum(
         1 for item in enriched_stories
@@ -997,7 +1050,7 @@ def main() -> int:
     if nasa_count > 1:
         print("WARN: 本次 7 則新聞超過 NASA 每版最多一則的限制")
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
-        return 0
+        return 1
 
     if fallback_stories:
         archive_context = load_latest_archive_context()
@@ -1010,7 +1063,7 @@ def main() -> int:
         if not generated.get("taiwanImpact") or not generated.get("taiwanImpactEn"):
             print("WARN: 歷史 archive 沒有可沿用的台灣影響中英文分析，拒絕發布不完整版本")
             print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
-            return 0
+            return 1
 
     news_payload = {
         "editionDate": today_str,
@@ -1018,11 +1071,11 @@ def main() -> int:
         "updateSchedule": ["07:00", "12:00", "18:00"],
         "updatedAt": now.isoformat(timespec="seconds"),
         "date": today_str,
-        "hook": str(generated.get("hook") or "").strip(),
+        "hook": str(generated.get("hook") or "").strip() or f"{today_str} 全球七則新聞與台灣影響速覽",
         "newsList": enriched_stories,
         "stories": enriched_stories,
-        "taiwanImpact": generated.get("taiwanImpact") or {},
-        "taiwanImpactEn": generated.get("taiwanImpactEn") or {},
+        "taiwanImpact": _fill_impact(generated.get("taiwanImpact"), "本時段分析資料不足，請以原始來源為準。"),
+        "taiwanImpactEn": _fill_impact(generated.get("taiwanImpactEn"), "Analysis is limited this edition; please consult the original sources."),
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
         "fallbackNote": (

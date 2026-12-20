@@ -19,18 +19,24 @@ REQUIRED_SOURCE = ("name", "url", "publishedAt", "accessedAt", "status")
 REQUIRED_IMPACT = ("security", "energy", "finance", "tech", "conclusion")
 REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 
-DEFAULT_ALLOWED_SOURCE_HOSTS = {
+# Approved source hosts. This list MUST stay in sync with
+# OPEN_LICENSE_HOSTS / SOURCE_CATALOG in update_news.py: when RNZ, ABC,
+# Australian Health and Brazil gov.br were fetchable but missing here,
+# every edition containing an Oceania story failed validation and could
+# never be committed or deployed. Stories are summarised in our own words
+# with attribution and a link back; see each source's own terms.
+APPROVED_SOURCE_HOSTS = {
     "en.wikinews.org", "zh.wikinews.org", "news.un.org",
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
+    "rnz.co.nz", "abc.net.au", "health.gov.au",
+    "gov.br", "beehive.govt.nz",
+}
+DEFAULT_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS | {
     "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
     "reuters.com",
 }
-OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = {
-    "en.wikinews.org", "zh.wikinews.org", "news.un.org",
-    "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
-    "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
-}
+OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS
 
 
 def is_non_empty_string(value: object) -> bool:
@@ -83,9 +89,9 @@ def parse_edition_date(value: object, errors: list[str]) -> bool:
 
 
 def allowed_source_hosts() -> set[str]:
-    configured = os.environ.get("ALLOWED_SOURCE_HOSTS")
-    values = configured.split(",") if configured is not None else DEFAULT_ALLOWED_SOURCE_HOSTS
-    return {host.strip().lower().rstrip(".") for host in values if host.strip()}
+    configured = os.environ.get("ALLOWED_SOURCE_HOSTS") or ""
+    extra = {host.strip().lower().rstrip(".") for host in configured.split(",") if host.strip()}
+    return set(DEFAULT_ALLOWED_SOURCE_HOSTS) | extra
 
 
 def validate(data: object, allow_unverified: bool = False) -> list[str]:

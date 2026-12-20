@@ -43,6 +43,7 @@ jobs:
           node-version: "20"
 
       - name: 安裝免費 Edge TTS
+        continue-on-error: true
         run: python3 -m pip install --disable-pip-version-check --no-input edge-tts
 
       - name: 抓取、查證並產生七則雙語新聞
@@ -50,7 +51,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 update_news.py
 
+      # 語音失敗不應阻擋新聞發布
       - name: 產生免費中文與英文女聲旁白 MP3
+        continue-on-error: true
         run: python3 generate_audio.py
 
       - name: 驗證新聞資料與重新建置網站
@@ -65,7 +68,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json news_archive.json script.txt index.html news-*.html impact.html support.html sitemap.xml manus-routes.json public/manus-routes.json assets/audio generate_audio.py app.js app.min.js
+          git add news.json news_archive.json script.txt index.html news-*.html impact.html support.html sitemap.xml manus-routes.json public/manus-routes.json generate_audio.py app.js app.min.js
+          git add assets/audio 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "本次沒有新的可發布內容，不建立空提交。"
             exit 0
