@@ -327,11 +327,22 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     target_candidates = 28
     collected: list[dict[str, Any]] = []
     seen_titles: set[str] = set()
+    # Do not re-publish stories from the last two editions.
+    try:
+        archive = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
+        for edition in (archive[:2] if isinstance(archive, list) else []):
+            for old_story in (edition.get("newsList") or []):
+                old_url = str(old_story.get("url") or "").strip().lower()
+                if old_url:
+                    seen_titles.add("url:" + old_url)
+    except (OSError, json.JSONDecodeError):
+        pass
     per_source: dict[str, int] = {}
 
     def try_add(entry: dict[str, Any]) -> bool:
         title_key = str(entry.get("title") or "").strip().lower()
-        if not title_key or title_key in seen_titles:
+        url_key = "url:" + str(entry.get("url") or "").strip().lower()
+        if not title_key or title_key in seen_titles or url_key in seen_titles:
             return False
         source_id = str(entry.get("sourceId") or "")
         # NASA is capped at one story per edition; cap it in the pool too.
@@ -343,6 +354,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
         entry["sourceIndex"] = len(collected)
         collected.append(entry)
         seen_titles.add(title_key)
+        seen_titles.add(url_key)
         per_source[source_id] = per_source.get(source_id, 0) + 1
         return True
 
@@ -482,40 +494,63 @@ def extract_json_object(text: str) -> dict[str, Any]:
 _TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa"}
 _CHINA_EVIDENCE = r"中國|china|香港|hong kong|澳門|macau|北京|上海|廣州|深圳|習近平|大陸"
 _OCEANIA_EVIDENCE = r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|斐濟|薩摩亞|東加|巴布亞|australia|new zealand|pacific|fiji|samoa|tonga|papua"
-_REQUIRED_SLOTS = ("Taiwan", "China", "Europe", "Africa", "North America", "South America", "Oceania")
+# Edition is selected by TOPIC, not by region. Regions/continents are
+# only where stories are fetched from; they are labelled for readers but
+# no longer quota'd. The first four topics mirror the Taiwan-impact
+# angles so the closing analysis follows from the stories themselves.
+TOPIC_LABELS = {
+    "security": ("安全與外交", "Security & diplomacy"),
+    "energy": ("能源與物價", "Energy & prices"),
+    "finance": ("金融與貿易", "Finance & trade"),
+    "tech": ("科技與供應鏈", "Tech & supply chains"),
+    "climate": ("氣候與災害", "Climate & disasters"),
+    "health": ("健康與社會", "Health & society"),
+    "culture": ("文化與生活", "Culture & life"),
+}
+_REQUIRED_SLOTS = tuple(TOPIC_LABELS)
+_TOPIC_ALIASES = {
+    "diplomacy": "security", "defense": "security", "defence": "security",
+    "military": "security", "politics": "security", "world": "security",
+    "economy": "finance", "business": "finance", "trade": "finance",
+    "markets": "finance", "labor": "finance", "labour": "finance",
+    "science": "tech", "space": "tech", "technology": "tech",
+    "environment": "climate", "weather": "climate", "disaster": "climate",
+    "society": "health", "education": "health",
+    "arts": "culture", "sport": "culture", "sports": "culture",
+    "taiwan": "security", "china": "security", "europe": "security",
+    "africa": "security", "oceania": "culture", "south_america": "finance",
+    "global": "security",
+}
+_TOPIC_KEYWORDS = {
+    "security": r"外交|軍事|國防|戰爭|衝突|制裁|北約|nato|軍演|飛彈|missile|war|military|defen[cs]e|sanction|diplomat|summit|峰會|難民|refugee",
+    "energy": r"能源|油價|天然氣|電力|電價|石油|再生能源|核能|energy|oil|gas price|electricity|renewable|nuclear|fuel",
+    "finance": r"金融|股市|匯率|貿易|關稅|通膨|物價|就業|失業|罷工|航空|貨運|market|stock|trade|tariff|inflation|jobs|strike|airline|cargo|econom",
+    "tech": r"半導體|晶片|供應鏈|人工智慧|\bAI\b|科技|太空|衛星|semiconductor|chip|supply chain|artificial intelligence|satellite|space|nasa|technology",
+    "climate": r"氣候|颱風|地震|洪水|乾旱|野火|暴雨|climate|typhoon|earthquake|flood|drought|wildfire|storm|hurricane",
+    "health": r"健康|醫療|疫情|病毒|疫苗|醫院|health|medical|virus|vaccine|hospital|disease|outbreak",
+    "culture": r"文化|藝術|電影|音樂|體育|奧運|教育|culture|film|music|sport|olympic|education|festival",
+}
 
 
 def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
-    """Map a candidate story to one of the seven required edition slots.
+    """Map a story to one of the seven topic slots.
 
-    The edition needs exactly: Taiwan, China, Europe, Africa,
-    North America, South America and Oceania. Accepting stories slot by
-    slot prevents the old failure where seven stories accumulated first
-    and only then turned out to miss Africa/Europe, discarding the
-    whole edition instead of asking the model for the missing regions.
+    Keyword evidence in the story itself wins over the model's category
+    label, which wins over the source's default category.
     """
-    sid = str(src.get("sourceId") or "")
-    if sid in _TAIWAN_SOURCE_IDS:
-        return "Taiwan"
-    text = json.dumps(item, ensure_ascii=False) + " " + str(src.get("title") or "") + " " + str(src.get("description") or "")
-    if sid == "bbc_china":
-        # BBC China section feed: every item is China/Hong Kong related.
-        return "China"
-    if sid == "wikinews_zh":
-        return "China" if re.search(_CHINA_EVIDENCE, text, re.I) else ""
-    continent = _resolve_continent(
-        src, item,
-        str(item.get("title") or src.get("title") or ""),
-        str(item.get("summary") or src.get("description") or ""),
-    )
-    if continent == "Asia":
-        return ""
-    if continent == "Oceania":
-        region = str(src.get("region") or "").strip().upper()
-        if region not in {"AU", "NZ", "FJ", "WS", "TO", "PG"} and not re.search(_OCEANIA_EVIDENCE, text, re.I):
-            return ""
-    return continent
-
+    text = " ".join(str(item.get(k) or "") for k in ("title", "summary", "enTitle", "enSummary")) \
+        + " " + str(src.get("title") or "") + " " + str(src.get("description") or "")
+    best, best_hits = "", 0
+    for topic, pattern in _TOPIC_KEYWORDS.items():
+        hits = len(re.findall(pattern, text, re.I))
+        if hits > best_hits:
+            best, best_hits = topic, hits
+    if best:
+        return best
+    cat = str(item.get("category") or src.get("category") or "").strip().lower()
+    if cat in TOPIC_LABELS:
+        return cat
+    return _TOPIC_ALIASES.get(cat, "culture")
 
 def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -532,12 +567,12 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         "articles": articles[:30],
         "instructions": (
             "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
-            "選出七則不同的新聞。七則必須分別涵蓋亞洲台灣、亞洲中國相關、歐洲、非洲、北美洲、南美洲與大洋洲。"
-            "NASA最多一則；如果NASA被選用，必須歸入北美洲。"
-            "每個sourceIndex只能使用一次。台灣與中國相關新聞必須分開。"
-            "不要把沒有明確地理關聯的新聞硬標成某一洲。優先遵循每篇文章提供的 continentHint；本版必須至少有一篇 continent=Oceania，且必須是真正與澳洲、紐西蘭或太平洋島國相關的文章。"
-            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。"
-            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析。"
+            "選出七則不同的新聞，依主題選稿，不要依地區配額。七個主題各一則：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。"
+            "NASA最多一則，歸入tech主題。"
+            "每個sourceIndex只能使用一次。同主題有多个候選時，優先選與台灣有關聯者（貿易、半導體與供應鏈、區域安全、能源進口、航運與旅遊）；地區只是新聞來源地，盡量讓來源地分散，但不要為了湊地區而選無關新聞。"
+            "continent依新聞實際發生地正確標示即可，沒有配額；不要把沒有明確地理關聯的新聞硬標成某一洲，優先遵循每篇文章提供的 continentHint。"
+            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。摘要一句話不超過60字；zhContent寫兩段共180到300字（發生什麼事、為什麼重要）；enContent寫90到140個英文單字。hook要具體點出本版最重要的兩三件事，不要寫空泛口號。"
+            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析，且只能根據本版七則新聞推論：security/energy/finance/tech四段分別對應同主題新聞，沒有直接關聯時明說無直接影響，不要硬湊。"
             "回傳純JSON（不要加說明文字）：盡量回傳 7 個 stories；如果本次只能找到部分合格新聞，也要先回傳目前找到的 1 到 7 則，不要捏造資料。不可重複 sourceIndex：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
@@ -757,19 +792,27 @@ def _fill_impact(value: object, fallback_text: str) -> dict[str, str]:
 
 
 def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
-    """Reject AI labels that conflict with explicit country/source evidence."""
-    required = {"Asia", "Europe", "Africa", "North America", "South America", "Oceania"}
-    actual = {str(item.get("continent", "")).strip() for item in stories}
-    if not required.issubset(actual):
-        raise RuntimeError(f"七大洲新聞不完整，缺少：{', '.join(sorted(required - actual))}")
+    """Topic-based edition checks.
 
+    Regions are only where stories are fetched from, so there is no
+    continent/Taiwan/China/Oceania quota any more. What must hold:
+    seven stories, at least five distinct topics, no topic or source
+    dominating, and stories from at least three continents so the
+    edition stays global. Geography labels must still be truthful.
+    """
+    if len(stories) != 7:
+        raise RuntimeError(f"本版必須是 7 則新聞，目前 {len(stories)} 則")
     source_counts: dict[str, int] = {}
     category_counts: dict[str, int] = {}
+    continents: set[str] = set()
     for item in stories:
         sid = str(item.get("sourceId", "")).strip()
         cat = str(item.get("category", {}).get("zh", item.get("category", ""))).strip()
         source_counts[sid] = source_counts.get(sid, 0) + 1
         category_counts[cat] = category_counts.get(cat, 0) + 1
+        continent = str(item.get("continent", "")).strip()
+        if continent:
+            continents.add(continent)
         text = " ".join([
             str(item.get("country", "")),
             str(item.get("title", {}).get("zh", "")),
@@ -777,29 +820,18 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
             str(item.get("summary", {}).get("zh", "")),
             str(item.get("content", {}).get("zh", "")),
         ]).lower()
-        continent = str(item.get("continent", "")).strip()
         if re.search(r"伊朗|iran", text) and continent != "Asia":
             raise RuntimeError("地理驗證失敗：伊朗新聞必須歸入 Asia，不可標成 Europe")
         if re.search(r"古巴|cuba", text) and continent != "North America":
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
-        oceania_source_evidence = str(item.get("region", "")).strip().upper() in {"AU", "NZ", "FJ", "WS", "TO", "PG"}
-        if continent == "Oceania" and not oceania_source_evidence and not re.search(r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|斐濟|薩摩亞|東加|巴布亞|australia|new zealand|pacific|fiji|samoa|tonga|papua", text):
-            raise RuntimeError("地理驗證失敗：Oceania 必須有澳洲、紐西蘭或太平洋島國的明確證據")
+    if len(category_counts) < 5:
+        raise RuntimeError(f"主題太集中：7 則至少要涵蓋 5 個主題（{category_counts}）")
     if any(count > 2 for count in source_counts.values()):
         raise RuntimeError(f"來源集中度過高：單一來源最多 2 則（{source_counts}）")
     if any(count > 2 for count in category_counts.values()):
-        raise RuntimeError(f"類別集中度過高：單一類別最多 2 則（{category_counts}）")
-
-    taiwan = [item for item in stories if str(item.get("sourceId")) in {"tw_ey", "moea", "nstc", "moa"} or re.search(r"台灣|臺灣|taiwan|台北|臺北", json.dumps(item, ensure_ascii=False), re.I)]
-    if not taiwan:
-        raise RuntimeError("本版缺少有明確證據的台灣新聞")
-    china = [item for item in stories if str(item.get("sourceId")) in {"wikinews_zh", "bbc_china"} or (str(item.get("continent")) == "Asia" and str(item.get("sourceId")) not in _TAIWAN_SOURCE_IDS and re.search(r"中國|china|chinese|香港|hong kong|澳門|macau|北京|beijing|上海|shanghai|廣州|深圳|習近平|xi jinping|大陸", json.dumps(item, ensure_ascii=False), re.I))]
-    if not china:
-        raise RuntimeError("本版缺少真正中國相關新聞；必須有中國相關證據")
-    oceania = [item for item in stories if str(item.get("continent")) == "Oceania"]
-    if not oceania:
-        raise RuntimeError("本版缺少真正大洋洲新聞")
-
+        raise RuntimeError(f"主題集中度過高：單一主題最多 2 則（{category_counts}）")
+    if len(continents) < 3:
+        raise RuntimeError(f"來源地太集中：至少要來自 3 個洲（{sorted(continents)}）")
 
 def load_recent_fallback_stories(
     today: str,
@@ -1014,7 +1046,7 @@ def main() -> int:
             if not src or not isinstance(idx, int) or idx in used_indices:
                 continue
             sid = str(item.get("sourceId") or src["sourceId"]).strip()
-            cat = str(item.get("category") or src["category"]).strip().lower()
+            cat = _story_slot(src, item)
             # 選稿階段就硬性限制：單一來源最多 2 則、單一類別最多 2 則。
             if source_use_counts.get(sid, 0) >= 2:
                 continue
@@ -1059,7 +1091,7 @@ def main() -> int:
                     ),
                     "url": source_url,
                     "publishedAt": published_at,
-                    "category": {"zh": cat, "en": cat},
+                    "category": {"zh": TOPIC_LABELS[cat][0], "en": TOPIC_LABELS[cat][1]},
                     "title": {"zh": zh_title, "en": en_title},
                     "summary": {"zh": zh_summary, "en": en_summary},
                     "content": {"zh": zh_body, "en": en_body},

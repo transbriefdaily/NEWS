@@ -1,264 +1,140 @@
 (() => {
   'use strict';
-  const root = document.documentElement;
-  const cards = [...document.querySelectorAll('.news-card')];
-  cards.forEach((card) => {
-    const pending = card.querySelector('.pending');
-    if (pending) card.setAttribute('aria-label', '此新聞來源待人工核對');
-  });
-  // Keep external navigation explicit and safe.
-  document.querySelectorAll('a[href]').forEach((link) => {
-    try {
-      const url = new URL(link.href, location.href);
-      if (url.protocol !== 'https:' && url.origin !== location.origin && url.protocol !== 'http:') link.removeAttribute('href');
-    } catch (_) { link.removeAttribute('href'); }
-  });
-  // Add a compact reading-progress indicator without affecting layout.
-  const bar = document.createElement('div');
-  bar.setAttribute('aria-hidden', 'true');
-  bar.style.cssText = 'position:fixed;inset:0 0 auto 0;height:3px;z-index:20;background:linear-gradient(90deg,#ef5661,#ffbd2e);transform-origin:left;transform:scaleX(0);pointer-events:none';
-  document.body.appendChild(bar);
-  let progressFrame = 0;
-  const updateProgress = () => {
-    progressFrame = 0;
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
-  };
-  const scheduleProgress = () => {
-    if (!progressFrame) progressFrame = requestAnimationFrame(updateProgress);
-  };
-  addEventListener('scroll', scheduleProgress, {passive:true});
-  addEventListener('resize', scheduleProgress, {passive:true});
-  scheduleProgress();
 
-  // Use the browser's built-in speech synthesis for the bilingual narration desk.
-  const speechButtons = [...document.querySelectorAll('[data-speak-target]')];
-  const speechStatus = document.querySelector('#speech-status');
-  let speechChunks = [];
-  let speechIndex = 0;
-  let activeLanguage = 'zh-TW';
-  let speechTarget = null;
-  let highlightTimer = null;
-  let activeAudio = null;
-  const replayCounts = new Map();
-  const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
-  const getPreferredVoice = (language) => {
-    const voices = window.speechSynthesis.getVoices();
-    const normalized = language.toLowerCase();
-    const preferred = normalized.startsWith('zh')
-      ? [
-          'Microsoft HsiaoChen Online (Natural) - Chinese (Taiwan)',
-          'Microsoft YunJhe Online (Natural) - Chinese (Taiwan)',
-          'Microsoft HsiaoChen - Chinese (Taiwan)',
-          'Microsoft YunJhe - Chinese (Taiwan)',
-        ]
-      : [
-          'Microsoft Aria Online (Natural) - English (United States)',
-          'Microsoft Jenny Online (Natural) - English (United States)',
-          'Microsoft Guy Online (Natural) - English (United States)',
-          'Microsoft Zira Desktop - English (United States)',
-        ];
-    return preferred.map((name) => voices.find((voice) => voice.name === name)).find(Boolean)
-      || voices.find((voice) => voice.lang.toLowerCase() === normalized)
-      || voices.find((voice) => voice.lang.toLowerCase().startsWith(normalized.split('-')[0]));
+  // --- Playlist player: play the whole edition continuously ---
+  const playlistEl = document.getElementById('playlist-data');
+  const player = document.getElementById('player');
+  let tracks = [];
+  try { tracks = JSON.parse(playlistEl?.textContent || '[]'); } catch (_) { tracks = []; }
+
+  const audio = new Audio();
+  audio.preload = 'auto';
+  let current = -1;
+  let lang = localStorage.getItem('tb-lang') || 'zh';
+  const speeds = [1, 1.15, 1.3, 0.9];
+  let speedIndex = Math.max(0, speeds.indexOf(Number(localStorage.getItem('tb-speed')) || 1));
+
+  const toggleBtn = document.getElementById('player-toggle');
+  const titleEl = document.getElementById('player-title');
+  const metaEl = document.getElementById('player-meta');
+  const progressEl = document.getElementById('player-progress');
+  const speedBtn = document.getElementById('player-speed');
+  const langBtn = document.getElementById('player-lang');
+
+  if (speedBtn) speedBtn.textContent = `${speeds[speedIndex]}×`;
+  const fmt = (s) => {
+    if (!Number.isFinite(s)) return '0:00';
+    const m = Math.floor(s / 60);
+    const sec = Math.floor(s % 60).toString().padStart(2, '0');
+    return `${m}:${sec}`;
   };
-  if (speechSupported) window.speechSynthesis.getVoices();
-  const setSpeechStatus = (message) => {
-    if (speechStatus) speechStatus.textContent = message;
-  };
-  const clearSpeechHighlight = () => {
-    speechTarget?.querySelectorAll('.speech-char.is-spoken').forEach((node) => node.classList.remove('is-spoken'));
-  };
-  const markSpeechHighlight = (endOffset) => {
-    if (!speechTarget) return;
-    let offset = 0;
-    speechTarget.querySelectorAll('.speech-char').forEach((node) => {
-      const length = (node.textContent || '').length;
-      node.classList.toggle('is-spoken', offset + length <= endOffset);
-      offset += length;
+
+  const updateMeta = () => {
+    if (current < 0 || !tracks[current]) return;
+    const track = tracks[current];
+    titleEl.textContent = lang === 'zh' ? track.title : track.titleEn;
+    metaEl.textContent = `${track.region} · ${current + 1}/${tracks.length} · ${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
+    document.querySelectorAll('[data-play-track]').forEach((btn) => {
+      const active = Number(btn.dataset.playTrack) === current && !audio.paused;
+      btn.textContent = active ? '⏸' : (btn.classList.contains('row-play') ? '▶' : btn.textContent.replace('⏸', '▶'));
     });
   };
-  const stopHighlightTimer = () => {
-    if (highlightTimer !== null) window.clearInterval(highlightTimer);
-    highlightTimer = null;
-  };
-  const startFallbackHighlight = (chunk) => {
-    stopHighlightTimer();
-    const startedAt = performance.now();
-    const duration = Math.max(1200, chunk.text.length * (activeLanguage === 'zh-TW' ? 85 : 65));
-    const update = () => {
-      const ratio = Math.min(1, (performance.now() - startedAt) / duration);
-      markSpeechHighlight(chunk.start + Math.floor(chunk.text.length * ratio));
-      if (ratio >= 1) stopHighlightTimer();
-    };
-    update();
-    highlightTimer = window.setInterval(update, 80);
-  };
-  const finishSpeech = () => {
-    stopHighlightTimer();
-    markSpeechHighlight(Number.MAX_SAFE_INTEGER);
-    speechChunks = [];
-    speechIndex = 0;
-    setSpeechStatus('旁白播放完成');
-  };
-  const speakNextChunk = () => {
-    if (speechIndex >= speechChunks.length) {
-      finishSpeech();
-      return;
-    }
-    const chunk = speechChunks[speechIndex];
-    const utterance = new SpeechSynthesisUtterance(chunk.text);
-    utterance.lang = activeLanguage;
-    utterance.voice = getPreferredVoice(activeLanguage) || null;
-    utterance.rate = activeLanguage === 'zh-TW' ? 0.9 : 0.88;
-    utterance.pitch = activeLanguage === 'zh-TW' ? 1.02 : 1.0;
-    utterance.onstart = () => {
-      markSpeechHighlight(chunk.start);
-      startFallbackHighlight(chunk);
-    };
-    utterance.onboundary = (event) => markSpeechHighlight(chunk.start + (event.charIndex || 0));
-    utterance.onend = () => {
-      stopHighlightTimer();
-      markSpeechHighlight(chunk.start + chunk.text.length);
-      speechIndex += 1;
-      speakNextChunk();
-    };
-    utterance.onerror = () => {
-      stopHighlightTimer();
-      speechChunks = [];
-      speechIndex = 0;
-      setSpeechStatus('瀏覽器無法播放這段旁白');
-    };
-    setSpeechStatus(`正在播放 ${activeLanguage === 'zh-TW' ? '中文' : 'English'} 旁白（${speechIndex + 1}/${speechChunks.length}）`);
-    startFallbackHighlight(chunk);
-    window.speechSynthesis.speak(utterance);
-  };
-  const startSpeech = (button) => {
-    const target = document.getElementById(button.dataset.speakTarget);
-    if (!target) return;
-    const impactCard = target.closest('.impact-card');
-    if (impactCard) {
-      const replayNote = impactCard.querySelector('[data-replay-note]');
-      const targetKey = button.dataset.speakTarget;
-      const playCount = (replayCounts.get(targetKey) || 0) + 1;
-      replayCounts.set(targetKey, playCount);
-      if (replayNote && playCount > 1) {
-        replayNote.hidden = false;
-        replayNote.textContent = `此項目已重複播放第 ${playCount} 次`;
-      }
-    }
-    if (speechSupported) window.speechSynthesis.cancel();
-    if (activeAudio) {
-      activeAudio.pause();
-      activeAudio.currentTime = 0;
-      activeAudio = null;
-    }
-    activeLanguage = button.dataset.speakLang || 'zh-TW';
-    speechTarget = target;
-    clearSpeechHighlight();
 
-    // Prefer the free, pre-generated Edge TTS MP3 on each news page.
-    const pageMatch = location.pathname.match(/news-(\d+)\.html$/);
-    if (pageMatch) {
-      const languageKey = activeLanguage.toLowerCase().startsWith('zh') ? 'zh' : 'en';
-      const audio = new Audio(`assets/audio/news-${pageMatch[1]}-${languageKey}.mp3`);
-      activeAudio = audio;
-      audio.preload = 'auto';
-      audio.onplay = () => setSpeechStatus(`正在播放 ${languageKey === 'zh' ? '中文' : 'English'} 自然旁白`);
-      audio.onended = () => { activeAudio = null; setSpeechStatus('旁白播放完成'); };
-      audio.onerror = () => {
-        activeAudio = null;
-        setSpeechStatus('音檔尚未產生，改用瀏覽器朗讀');
-        if (!speechSupported) return;
-        speakBrowserSpeech(target);
-      };
-      audio.play().catch(() => audio.onerror?.());
-      return;
+  const playTrack = (index, language) => {
+    if (!tracks.length) return;
+    lang = language || lang;
+    current = Math.max(0, Math.min(index, tracks.length - 1));
+    audio.src = tracks[current][lang];
+    audio.playbackRate = speeds[speedIndex];
+    player.hidden = false;
+    document.body.classList.add('has-player');
+    langBtn.textContent = lang === 'zh' ? 'EN' : '中文';
+    localStorage.setItem('tb-lang', lang);
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: lang === 'zh' ? tracks[current].title : tracks[current].titleEn,
+        artist: '譯界簡報 TransBrief',
+        album: tracks[current].region,
+      });
+      navigator.mediaSession.setActionHandler('play', () => audio.play());
+      navigator.mediaSession.setActionHandler('pause', () => audio.pause());
+      navigator.mediaSession.setActionHandler('previoustrack', () => playTrack(current - 1, lang));
+      navigator.mediaSession.setActionHandler('nexttrack', () => playTrack(current + 1, lang));
     }
+    audio.play().catch(() => { metaEl.textContent = '音檔尚未產生，請稍後再試'; });
+    updateMeta();
+  };
 
-    if (!speechSupported) {
-      setSpeechStatus('此頁尚未提供音檔，且瀏覽器不支援內建朗讀');
-      return;
-    }
-    speakBrowserSpeech(target);
-  };
-  const speakBrowserSpeech = (target) => {
-    const text = target.textContent || '';
-    speechChunks = [];
-    const sentencePattern = /[^。！？.!?]+[。！？.!?]?/g;
-    let match;
-    while ((match = sentencePattern.exec(text)) !== null) {
-      speechChunks.push({ text: match[0], start: match.index });
-    }
-    if (!speechChunks.length) speechChunks = [{ text, start: 0 }];
-    speechIndex = 0;
-    speakNextChunk();
-  };
-  speechButtons.forEach((button) => button.addEventListener('click', () => startSpeech(button)));
-  document.querySelector('[data-speech-stop]')?.addEventListener('click', () => {
-    if (!speechSupported) return;
-    if (speechSupported) window.speechSynthesis.cancel();
-    if (activeAudio) {
-      activeAudio.pause();
-      activeAudio.currentTime = 0;
-      activeAudio = null;
-    }
-    stopHighlightTimer();
-    speechChunks = [];
-    speechIndex = 0;
-    clearSpeechHighlight();
-    setSpeechStatus('旁白已停止');
+  toggleBtn?.addEventListener('click', () => {
+    if (current < 0) { playTrack(0, lang); return; }
+    if (audio.paused) audio.play().catch(() => {}); else audio.pause();
   });
-  if (!speechSupported && !location.pathname.match(/news-\d+\.html$/)) {
-    speechButtons.forEach((button) => { button.disabled = true; });
-    setSpeechStatus('此瀏覽器不支援內建朗讀，請使用新聞頁的音檔旁白');
-  }
+  document.getElementById('player-prev')?.addEventListener('click', () => playTrack(current - 1, lang));
+  document.getElementById('player-next')?.addEventListener('click', () => playTrack(current + 1, lang));
+  speedBtn?.addEventListener('click', () => {
+    speedIndex = (speedIndex + 1) % speeds.length;
+    audio.playbackRate = speeds[speedIndex];
+    speedBtn.textContent = `${speeds[speedIndex]}×`;
+    localStorage.setItem('tb-speed', String(speeds[speedIndex]));
+  });
+  langBtn?.addEventListener('click', () => {
+    if (current < 0) return;
+    const at = audio.currentTime;
+    playTrack(current, lang === 'zh' ? 'en' : 'zh');
+    audio.addEventListener('loadedmetadata', () => { audio.currentTime = Math.min(at, audio.duration || at); }, { once: true });
+  });
+  progressEl?.addEventListener('input', () => {
+    if (Number.isFinite(audio.duration)) audio.currentTime = (progressEl.value / 100) * audio.duration;
+  });
 
-  // Send one privacy-conscious GA4 event after five accumulated visible seconds.
+  audio.addEventListener('play', () => { toggleBtn.textContent = '⏸'; updateMeta(); });
+  audio.addEventListener('pause', () => { toggleBtn.textContent = '▶'; updateMeta(); });
+  audio.addEventListener('timeupdate', () => {
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+      progressEl.value = String((audio.currentTime / audio.duration) * 100);
+    }
+    updateMeta();
+  });
+  audio.addEventListener('ended', () => {
+    if (current < tracks.length - 1) playTrack(current + 1, lang);
+    else { toggleBtn.textContent = '▶'; metaEl.textContent = '本版播放完成'; }
+  });
+  audio.addEventListener('error', () => {
+    if (current >= 0) metaEl.textContent = '這則音檔尚未產生，已跳到下一則';
+    if (current < tracks.length - 1) setTimeout(() => playTrack(current + 1, lang), 600);
+  });
+
+  document.querySelectorAll('[data-play-all]').forEach((btn) => {
+    btn.addEventListener('click', () => playTrack(0, btn.dataset.playAll));
+  });
+  document.querySelectorAll('[data-play-track]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const index = Number(btn.dataset.playTrack);
+      const language = btn.dataset.playLang || 'zh';
+      if (index === current && language === lang && !audio.paused) audio.pause();
+      else if (index === current && language === lang && audio.paused && audio.src) audio.play().catch(() => {});
+      else playTrack(index, language);
+    });
+  });
+
+  // --- GA4: one event after five accumulated visible seconds ---
   if (window.TRANSBRIEF_GA_ENABLED !== true) return;
-  let fiveSecondEventSent = false;
-  let visibleStartedAt = document.visibilityState === 'visible' ? performance.now() : null;
-  let visibleMilliseconds = 0;
-  let fiveSecondTimer;
-  let gtagRetryCount = 0;
-  const maxGtagRetries = 10;
-  const retryDelay = 1000;
-  const accumulatedVisibleTime = () => (
-    visibleMilliseconds + (visibleStartedAt === null ? 0 : performance.now() - visibleStartedAt)
-  );
-  const sendFiveSecondEvent = () => {
-    if (fiveSecondEventSent || document.visibilityState !== 'visible') return;
-    if (typeof window.gtag !== 'function') {
-      if (gtagRetryCount < maxGtagRetries) {
-        gtagRetryCount += 1;
-        fiveSecondTimer = window.setTimeout(sendFiveSecondEvent, retryDelay);
-      }
-      return;
-    }
-    if (accumulatedVisibleTime() < 5000) {
-      scheduleFiveSecondEvent();
-      return;
-    }
-    window.gtag('event', 'stay_5_seconds', {
-      page_path: location.pathname,
-      page_title: document.title
-    });
-    fiveSecondEventSent = true;
+  let sent = false;
+  let visibleSince = document.visibilityState === 'visible' ? performance.now() : null;
+  let visibleMs = 0;
+  let timer;
+  const accumulated = () => visibleMs + (visibleSince === null ? 0 : performance.now() - visibleSince);
+  const maybeSend = () => {
+    if (sent || document.visibilityState !== 'visible') return;
+    if (typeof window.gtag !== 'function') { timer = setTimeout(maybeSend, 1000); return; }
+    if (accumulated() < 5000) { schedule(); return; }
+    window.gtag('event', 'stay_5_seconds', { page_path: location.pathname, page_title: document.title });
+    sent = true;
   };
-  const scheduleFiveSecondEvent = () => {
-    window.clearTimeout(fiveSecondTimer);
-    const remaining = Math.max(0, 5000 - accumulatedVisibleTime());
-    fiveSecondTimer = window.setTimeout(sendFiveSecondEvent, remaining);
-  };
+  const schedule = () => { clearTimeout(timer); timer = setTimeout(maybeSend, Math.max(0, 5000 - accumulated())); };
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') {
-      visibleStartedAt = performance.now();
-      scheduleFiveSecondEvent();
-    } else if (visibleStartedAt !== null) {
-      visibleMilliseconds += performance.now() - visibleStartedAt;
-      visibleStartedAt = null;
-      window.clearTimeout(fiveSecondTimer);
-    }
+    if (document.visibilityState === 'visible') { visibleSince = performance.now(); schedule(); }
+    else if (visibleSince !== null) { visibleMs += performance.now() - visibleSince; visibleSince = null; clearTimeout(timer); }
   });
-  scheduleFiveSecondEvent();
+  schedule();
 })();
