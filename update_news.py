@@ -413,9 +413,9 @@ def clean_zh_text(value: object) -> str:
     # English phrases keep their half-width marks.
     for half, full in {",": "，", ";": "；", ":": "：",
                        "?": "？", "!": "！"}.items():
-        text = re.sub(rf"(?<=[\u4e00-\u9fff』」）])\{half}(?=[\u4e00-\u9fff『「（\s]|$)",
+        text = re.sub(rf"(?<=[\u4e00-\u9fff』」）。])\{half}(?=[\u4e00-\u9fff『「（\s]|$)",
                       full, text)
-    text = re.sub(r"(?<=[\u4e00-\u9fff])\.(?=[\u4e00-\u9fff\s]|$)", "。", text)
+    text = re.sub(r"(?<=[\u4e00-\u9fff』」）])\.(?=[\u4e00-\u9fff『「（\s]|$)", "。", text)
     text = re.sub(r"\s+", " ", text).strip()
     for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
         text = text.replace(source, target)
@@ -1143,6 +1143,17 @@ def main() -> int:
                 break
         if len(enriched_stories) == 7:
             break
+
+    seen_source_names: set[str] = set()
+    deduped_stories: list[dict[str, Any]] = []
+    for story in enriched_stories:
+        name = str(story.get("source", {}).get("name", "")).strip().lower()
+        if name and name in seen_source_names:
+            print(f"INFO: 同一來源只保留一則，略過重複來源 {name}")
+            continue
+        seen_source_names.add(name)
+        deduped_stories.append(story)
+    enriched_stories = deduped_stories
 
     fallback_stories: list[dict[str, Any]] = []
     if len(enriched_stories) < 7:
