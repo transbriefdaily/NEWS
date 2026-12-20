@@ -50,11 +50,16 @@ OPEN_LICENSE_HOSTS: set[str] = {
     "www.gov.br", "gov.br",
     "www.moa.gov.tw", "moa.gov.tw",
     "www.dol.gov", "dol.gov",
+    "feeds.bbci.co.uk", "bbci.co.uk", "www.bbc.com", "bbc.com",
+    "www.bbc.co.uk", "bbc.co.uk",
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
     {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/api.php?action=feedrecentchanges&feedformat=atom&namespace=0&limit=20"},
+    {"id": "bbc_china", "name": "BBC News China", "category": "china", "region": "CN", "continent": "Asia", "url": "https://feeds.bbci.co.uk/news/world/asia/china/rss.xml"},
+    {"id": "bbc_europe", "name": "BBC News Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"},
+    {"id": "bbc_africa", "name": "BBC News Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"},
     {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
     {"id": "rnz_oceania", "name": "RNZ New Zealand", "category": "oceania", "region": "NZ", "continent": "Oceania", "url": "https://www.rnz.co.nz/rss/national.xml"},
     {"id": "abc_oceania", "name": "ABC Australia", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://www.abc.net.au/news/feed/51120/rss.xml"},
@@ -81,9 +86,9 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "nstc", "moa"],
-    "china": ["wikinews_zh"],
-    "europe": ["un_europe", "wikinews_europe", "wikinews_en", "un_news"],
-    "africa": ["un_africa", "wikinews_africa", "un_news", "wikinews_en"],
+    "china": ["bbc_china", "wikinews_zh"],
+    "europe": ["bbc_europe", "un_europe", "wikinews_europe", "wikinews_en", "un_news"],
+    "africa": ["bbc_africa", "un_africa", "wikinews_africa", "un_news", "wikinews_en"],
     "north_america": ["state_dept", "noaa", "dol", "nasa"],
     "south_america": ["wikinews_south_america", "br_planalto", "br_mdic", "un_news", "wikinews_en"],
     "oceania": ["rnz_oceania", "abc_oceania", "au_health_oceania", "wikinews_oceania"],
@@ -493,6 +498,9 @@ def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
     if sid in _TAIWAN_SOURCE_IDS:
         return "Taiwan"
     text = json.dumps(item, ensure_ascii=False) + " " + str(src.get("title") or "") + " " + str(src.get("description") or "")
+    if sid == "bbc_china":
+        # BBC China section feed: every item is China/Hong Kong related.
+        return "China"
     if sid == "wikinews_zh":
         return "China" if re.search(_CHINA_EVIDENCE, text, re.I) else ""
     continent = _resolve_continent(
@@ -785,9 +793,9 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     taiwan = [item for item in stories if str(item.get("sourceId")) in {"tw_ey", "moea", "nstc", "moa"} or re.search(r"台灣|臺灣|taiwan|台北|臺北", json.dumps(item, ensure_ascii=False), re.I)]
     if not taiwan:
         raise RuntimeError("本版缺少有明確證據的台灣新聞")
-    china = [item for item in stories if str(item.get("sourceId")) == "wikinews_zh" and re.search(r"中國|china|香港|hong kong|澳門|macau|北京|上海|廣州|深圳|習近平|大陸", json.dumps(item, ensure_ascii=False), re.I)]
+    china = [item for item in stories if str(item.get("sourceId")) in {"wikinews_zh", "bbc_china"} or (str(item.get("continent")) == "Asia" and str(item.get("sourceId")) not in _TAIWAN_SOURCE_IDS and re.search(r"中國|china|chinese|香港|hong kong|澳門|macau|北京|beijing|上海|shanghai|廣州|深圳|習近平|xi jinping|大陸", json.dumps(item, ensure_ascii=False), re.I))]
     if not china:
-        raise RuntimeError("本版缺少真正中國相關新聞；必須優先使用中文維基新聞並有中國相關證據")
+        raise RuntimeError("本版缺少真正中國相關新聞；必須有中國相關證據")
     oceania = [item for item in stories if str(item.get("continent")) == "Oceania"]
     if not oceania:
         raise RuntimeError("本版缺少真正大洋洲新聞")
@@ -813,7 +821,7 @@ def load_recent_fallback_stories(
         "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "nasa.gov", "noaa.gov",
         "state.gov", "dol.gov", "rnz.co.nz", "abc.net.au", "health.gov.au",
-        "gov.br", "beehive.govt.nz",
+        "gov.br", "beehive.govt.nz", "bbc.com", "bbc.co.uk", "bbci.co.uk",
     }
     used_keys = {
         (str(item.get("sourceId", "")), str(item.get("url", "")))

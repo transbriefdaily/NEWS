@@ -31,6 +31,7 @@ APPROVED_SOURCE_HOSTS = {
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "rnz.co.nz", "abc.net.au", "health.gov.au",
     "gov.br", "beehive.govt.nz",
+    "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
 }
 DEFAULT_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS | {
     "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
