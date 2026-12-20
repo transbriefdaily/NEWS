@@ -1,5 +1,666 @@
 [
   {
+    "editionDate": "2026-12-21",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
+    "updatedAt": "2026-12-21T07:37:35+08:00",
+    "date": "2026-12-21",
+    "hook": "本版重點：烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷；美國深化與中亞國家的民用核能合作，推動先進技術出口；台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定。",
+    "newsList": [
+      {
+        "id": "2026-12-21-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "UA",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷",
+          "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+        },
+        "summary": {
+          "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動最新攻擊，導致鐵路交通停擺，當局正全面檢查結構受損狀況。",
+          "en": "Fresh Ukrainian strikes on the Crimean Bridge have halted railway services as officials inspect the structure for potential damage."
+        },
+        "content": {
+          "zh": "烏克蘭官方於近日證實，針對俄羅斯總統普丁指標性戰略工程克里米亞大橋發動了新一波打擊行動。這起攻擊事件導致跨海橋梁的鐵路運輸被迫全面中斷，相關工程與安全官員已緊急展開結構安全檢查，以評估遭受破壞的實際程度。 此一關鍵基礎設施再次遭到攻擊，凸顯俄烏戰事持續延燒且範圍擴大，不僅直接衝擊俄軍在前線的後勤補給與人員調動能力，也再度升高黑海區域的地緣政治緊張局勢。國際社會正密切關注該橋樑修復進度與後續雙方軍事動態的發展。",
+          "en": "Ukrainian forces have launched a fresh wave of strikes against the strategic Crimean Bridge, resulting in the immediate suspension of railway traffic across the structure. Regional authorities and engineering inspectors are currently on-site to assess the extent of the structural damage caused by the blasts. This infrastructure attack highlights the ongoing escalation in the region, dealing a significant blow to logistical supply lines supporting military operations. Observers are closely monitoring how this disruption will affect broader strategic movements and regional stability as the conflict continues to unfold without immediate resolution in sight."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T06:19:15+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-2",
+        "sourceIndex": 8,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "美國深化與中亞國家的民用核能合作，推動先進技術出口",
+          "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
+        },
+        "summary": {
+          "zh": "美國副國務卿在G20峰會期間與哈薩克及烏茲別克簽署民用核能合作協議，強化商業夥伴關係並推廣先進核能技術。",
+          "en": "The U.S. has expanded civil nuclear cooperation with Kazakhstan and Uzbekistan by signing key agreements to boost advanced nuclear tech exports."
+        },
+        "content": {
+          "zh": "美國國務院宣布進一步擴大與哈薩克及烏茲別克共和國在民用核能領域的深度合作，旨在促進美國核能相關產業與技術的海外出口，並鞏固美方在全球先進核能技術領域的領導地位。 在邁阿密G20領袖峰會期間，美國副國務卿克里斯多福·蘭道與中亞國家代表正式簽署了兩項重要合作協議。此舉不僅有助於深化美國與中亞區域的經貿與戰略夥伴關係，也為全球能源供應多元化與減碳目標注入新動力，牽動國際核能產業鏈的競爭格局。",
+          "en": "The United States government has announced a significant expansion of civil nuclear cooperation with both Kazakhstan and Uzbekistan, aimed at promoting American nuclear technology exports and strengthening commercial partnerships. On the sidelines of the G20 Leaders' Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with Central Asian representatives. This diplomatic initiative underscores U.S. efforts to champion leadership in advanced nuclear technologies, secure critical supply chains, and foster long-term energy cooperation within the region amidst evolving global market dynamics."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "publishedAt": "2026-12-20T21:34:47+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-3",
+        "sourceIndex": 15,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "publishedAt": "2026-12-18T15:30:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定",
+          "en": "Taipower Wins Government Service Awards for AI-Driven Power Management"
+        },
+        "summary": {
+          "zh": "台電以「AI智慧用電驅動社會永續發展」專案脫穎而出，榮獲第9屆政府服務獎的數位加值與人工智慧應用特別獎。",
+          "en": "Taipower has won dual Government Service Awards for integrating AI into power services, energy management, and elderly care applications."
+        },
+        "content": {
+          "zh": "隨著人工智慧技術的快速發展，台電積極推動電力服務的數位轉型，並以「AI智慧用電驅動社會永續發展」創新專案，在眾多競爭機關中脫穎而出，榮獲第9屆政府服務獎的「數位加值」與「人工智慧應用特別獎」雙料殊榮。 台電透過布建超過四百萬具智慧電表，結合AI技術從用電服務、管理及關懷三面向切入，推出智能客服、虛擬櫃檯及高壓用戶智慧推估系統。這項創新不僅提升企業能源使用效率，更協助民眾節電並守護居家長者，展現科技賦能公共服務的卓越成效。",
+          "en": "Amid rapid technological advancements, Taipower has actively driven the digital transformation of its power services through the AI-driven sustainable development project, winning dual honors at the 9th Government Service Awards. By leveraging over 4.5 million smart meters and integrating artificial intelligence into customer service, energy management, and care initiatives, Taipower has enhanced operational efficiency. These innovations not only help corporate clients optimize energy usage and assist citizens with electricity conservation, but also support vulnerable groups, demonstrating the successful application of AI in public infrastructure."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+          "publishedAt": "2026-12-18T15:30:00+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-4",
+        "sourceIndex": 13,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "publishedAt": "2026-12-21T07:00:08+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
+          "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
+        },
+        "summary": {
+          "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
+          "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
+        },
+        "content": {
+          "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
+          "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "publishedAt": "2026-12-21T07:00:08+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-5",
+        "sourceIndex": 12,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
+          "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
+          "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
+        },
+        "content": {
+          "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
+          "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-fallback-1",
+        "sourceIndex": 16,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "台北金融科技展盛大開幕 鄭麗君期盼建構永續智慧金融未來",
+          "en": "Taipei FinTech 2026 Opens with a Focus on Sustainable Smart Finance"
+        },
+        "summary": {
+          "zh": "行政院副院長鄭麗君出席金融科技展時強調，將結合產官學界力量深化數位與淨零轉型，打造具競爭力的智慧金融。",
+          "en": "Vice Premier Cheng Li-chiun emphasized the importance of digital and green transformation at the Taipei FinTech opening."
+        },
+        "content": {
+          "zh": "2026台北金融科技展盛大開幕，行政院副院長鄭麗君親自出席並指出，臺灣近年經濟表現亮眼，金融界扮演了不可或缺的堅實夥伴角色。她期許匯聚國內外新創與金融機構的創新能量，持續推動國家融資保證與中小微企業振興方案，引領產業朝向數位化與永續化發展。 隨著國際經貿協議的推進及AI技術在金融領域的廣泛應用，政府正積極建構更具包容性與競爭力的智慧金融生態系。此次展覽吸引大量國內外團隊參與，展現臺灣在金融創新與跨界合作上的企圖心，未來將繼續協助產業升級，打造穩健的經濟發展基石。",
+          "en": "The Taipei FinTech exhibition opened with high-level governmental backing, as Vice Premier Cheng Li-chiun highlighted the critical partnership between the financial sector and economic growth. Officials emphasized the need to leverage emerging technologies, support small and medium enterprises, and advance digital and green transformations. The event brings together numerous domestic and international institutions to showcase innovations and strengthen Taiwan's position as a hub for financial technology."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "publishedAt": "2026-12-18T14:37:13+08:00",
+          "accessedAt": "2026-12-20T18:23:09+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-21-fallback-2",
+        "sourceIndex": 23,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Asia",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "publishedAt": "2026-12-20T16:20:23+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "雪梨驚傳孩童誤食危險物質，四歲男童送醫搶救生命垂危",
+          "en": "Four-Year-Old Boy in Critical Condition After Ingesting Hazardous Substance in Sydney"
+        },
+        "summary": {
+          "zh": "澳洲雪梨南部發生一起幼童誤食危險化學物質的嚴重意外，導致該名四歲男童送醫後情況危急，目前仍在全力搶救中。",
+          "en": "A four-year-old boy is in critical condition in Sydney after accidentally consuming a hazardous substance, prompting an emergency response from local paramedics."
+        },
+        "content": {
+          "zh": "澳洲雪梨南部於今日發生一起令人揪心的家庭意外，一名年僅四歲的男童因誤食不明危險物質，導致身體狀況急轉直下，當場陷入昏迷與危急狀態。當地警消與醫療人員接獲通報後，迅速趕赴現場進行緊急處置並將其送往醫院搶救，目前仍在加護病房與死神拔河。這起事件再度敲響居家安全的警鐘，凸顯家中有幼童的環境對於化學品、清潔劑或藥品妥善收納的重要性，避免類似悲劇再次上演。 近年來兒童誤食家庭有害物質的案例在各地時有所聞，不僅造成受害者家庭難以抹滅的傷痛，也考驗著醫療體系的緊急應變能力。澳洲警方與兒童福利機構呼籲家長務必加強家中危險物品的管理，將所有潛在威脅放置於幼童無法取得的高處或上鎖櫃中。此事件引發社會對於兒童居家安全防護機制的重新檢視，促使相關單位加強宣導防範意識，期望能有效降低幼童因誤觸危險物品而遭受傷害的風險。",
+          "en": "A serious domestic incident occurred in southern Sydney, where a four-year-old boy was rushed to the hospital in critical condition after accidentally consuming an unidentified hazardous substance. Emergency services responded swiftly to the distress call, providing immediate medical intervention at the scene before transferring the child to intensive care. This alarming event has served as a grim reminder of the critical importance of secure household storage for chemicals and medicines. Child safety advocates and local authorities are urging parents and caregivers to thoroughly inspect their homes and ensure that all potentially dangerous items are kept out of reach to protect vulnerable youngsters from preventable harm."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+          "publishedAt": "2026-12-20T16:20:23+08:00",
+          "accessedAt": "2026-12-20T18:23:09+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-21-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "UA",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷",
+          "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+        },
+        "summary": {
+          "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動最新攻擊，導致鐵路交通停擺，當局正全面檢查結構受損狀況。",
+          "en": "Fresh Ukrainian strikes on the Crimean Bridge have halted railway services as officials inspect the structure for potential damage."
+        },
+        "content": {
+          "zh": "烏克蘭官方於近日證實，針對俄羅斯總統普丁指標性戰略工程克里米亞大橋發動了新一波打擊行動。這起攻擊事件導致跨海橋梁的鐵路運輸被迫全面中斷，相關工程與安全官員已緊急展開結構安全檢查，以評估遭受破壞的實際程度。 此一關鍵基礎設施再次遭到攻擊，凸顯俄烏戰事持續延燒且範圍擴大，不僅直接衝擊俄軍在前線的後勤補給與人員調動能力，也再度升高黑海區域的地緣政治緊張局勢。國際社會正密切關注該橋樑修復進度與後續雙方軍事動態的發展。",
+          "en": "Ukrainian forces have launched a fresh wave of strikes against the strategic Crimean Bridge, resulting in the immediate suspension of railway traffic across the structure. Regional authorities and engineering inspectors are currently on-site to assess the extent of the structural damage caused by the blasts. This infrastructure attack highlights the ongoing escalation in the region, dealing a significant blow to logistical supply lines supporting military operations. Observers are closely monitoring how this disruption will affect broader strategic movements and regional stability as the conflict continues to unfold without immediate resolution in sight."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T06:19:15+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-2",
+        "sourceIndex": 8,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "美國深化與中亞國家的民用核能合作，推動先進技術出口",
+          "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
+        },
+        "summary": {
+          "zh": "美國副國務卿在G20峰會期間與哈薩克及烏茲別克簽署民用核能合作協議，強化商業夥伴關係並推廣先進核能技術。",
+          "en": "The U.S. has expanded civil nuclear cooperation with Kazakhstan and Uzbekistan by signing key agreements to boost advanced nuclear tech exports."
+        },
+        "content": {
+          "zh": "美國國務院宣布進一步擴大與哈薩克及烏茲別克共和國在民用核能領域的深度合作，旨在促進美國核能相關產業與技術的海外出口，並鞏固美方在全球先進核能技術領域的領導地位。 在邁阿密G20領袖峰會期間，美國副國務卿克里斯多福·蘭道與中亞國家代表正式簽署了兩項重要合作協議。此舉不僅有助於深化美國與中亞區域的經貿與戰略夥伴關係，也為全球能源供應多元化與減碳目標注入新動力，牽動國際核能產業鏈的競爭格局。",
+          "en": "The United States government has announced a significant expansion of civil nuclear cooperation with both Kazakhstan and Uzbekistan, aimed at promoting American nuclear technology exports and strengthening commercial partnerships. On the sidelines of the G20 Leaders' Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with Central Asian representatives. This diplomatic initiative underscores U.S. efforts to champion leadership in advanced nuclear technologies, secure critical supply chains, and foster long-term energy cooperation within the region amidst evolving global market dynamics."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "publishedAt": "2026-12-20T21:34:47+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-3",
+        "sourceIndex": 15,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "publishedAt": "2026-12-18T15:30:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定",
+          "en": "Taipower Wins Government Service Awards for AI-Driven Power Management"
+        },
+        "summary": {
+          "zh": "台電以「AI智慧用電驅動社會永續發展」專案脫穎而出，榮獲第9屆政府服務獎的數位加值與人工智慧應用特別獎。",
+          "en": "Taipower has won dual Government Service Awards for integrating AI into power services, energy management, and elderly care applications."
+        },
+        "content": {
+          "zh": "隨著人工智慧技術的快速發展，台電積極推動電力服務的數位轉型，並以「AI智慧用電驅動社會永續發展」創新專案，在眾多競爭機關中脫穎而出，榮獲第9屆政府服務獎的「數位加值」與「人工智慧應用特別獎」雙料殊榮。 台電透過布建超過四百萬具智慧電表，結合AI技術從用電服務、管理及關懷三面向切入，推出智能客服、虛擬櫃檯及高壓用戶智慧推估系統。這項創新不僅提升企業能源使用效率，更協助民眾節電並守護居家長者，展現科技賦能公共服務的卓越成效。",
+          "en": "Amid rapid technological advancements, Taipower has actively driven the digital transformation of its power services through the AI-driven sustainable development project, winning dual honors at the 9th Government Service Awards. By leveraging over 4.5 million smart meters and integrating artificial intelligence into customer service, energy management, and care initiatives, Taipower has enhanced operational efficiency. These innovations not only help corporate clients optimize energy usage and assist citizens with electricity conservation, but also support vulnerable groups, demonstrating the successful application of AI in public infrastructure."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+          "publishedAt": "2026-12-18T15:30:00+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-4",
+        "sourceIndex": 13,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "publishedAt": "2026-12-21T07:00:08+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
+          "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
+        },
+        "summary": {
+          "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
+          "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
+        },
+        "content": {
+          "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
+          "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "publishedAt": "2026-12-21T07:00:08+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-5",
+        "sourceIndex": 12,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
+          "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
+          "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
+        },
+        "content": {
+          "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
+          "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-fallback-1",
+        "sourceIndex": 16,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "台北金融科技展盛大開幕 鄭麗君期盼建構永續智慧金融未來",
+          "en": "Taipei FinTech 2026 Opens with a Focus on Sustainable Smart Finance"
+        },
+        "summary": {
+          "zh": "行政院副院長鄭麗君出席金融科技展時強調，將結合產官學界力量深化數位與淨零轉型，打造具競爭力的智慧金融。",
+          "en": "Vice Premier Cheng Li-chiun emphasized the importance of digital and green transformation at the Taipei FinTech opening."
+        },
+        "content": {
+          "zh": "2026台北金融科技展盛大開幕，行政院副院長鄭麗君親自出席並指出，臺灣近年經濟表現亮眼，金融界扮演了不可或缺的堅實夥伴角色。她期許匯聚國內外新創與金融機構的創新能量，持續推動國家融資保證與中小微企業振興方案，引領產業朝向數位化與永續化發展。 隨著國際經貿協議的推進及AI技術在金融領域的廣泛應用，政府正積極建構更具包容性與競爭力的智慧金融生態系。此次展覽吸引大量國內外團隊參與，展現臺灣在金融創新與跨界合作上的企圖心，未來將繼續協助產業升級，打造穩健的經濟發展基石。",
+          "en": "The Taipei FinTech exhibition opened with high-level governmental backing, as Vice Premier Cheng Li-chiun highlighted the critical partnership between the financial sector and economic growth. Officials emphasized the need to leverage emerging technologies, support small and medium enterprises, and advance digital and green transformations. The event brings together numerous domestic and international institutions to showcase innovations and strengthen Taiwan's position as a hub for financial technology."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "publishedAt": "2026-12-18T14:37:13+08:00",
+          "accessedAt": "2026-12-20T18:23:09+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-21-fallback-2",
+        "sourceIndex": 23,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Asia",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "publishedAt": "2026-12-20T16:20:23+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "雪梨驚傳孩童誤食危險物質，四歲男童送醫搶救生命垂危",
+          "en": "Four-Year-Old Boy in Critical Condition After Ingesting Hazardous Substance in Sydney"
+        },
+        "summary": {
+          "zh": "澳洲雪梨南部發生一起幼童誤食危險化學物質的嚴重意外，導致該名四歲男童送醫後情況危急，目前仍在全力搶救中。",
+          "en": "A four-year-old boy is in critical condition in Sydney after accidentally consuming a hazardous substance, prompting an emergency response from local paramedics."
+        },
+        "content": {
+          "zh": "澳洲雪梨南部於今日發生一起令人揪心的家庭意外，一名年僅四歲的男童因誤食不明危險物質，導致身體狀況急轉直下，當場陷入昏迷與危急狀態。當地警消與醫療人員接獲通報後，迅速趕赴現場進行緊急處置並將其送往醫院搶救，目前仍在加護病房與死神拔河。這起事件再度敲響居家安全的警鐘，凸顯家中有幼童的環境對於化學品、清潔劑或藥品妥善收納的重要性，避免類似悲劇再次上演。 近年來兒童誤食家庭有害物質的案例在各地時有所聞，不僅造成受害者家庭難以抹滅的傷痛，也考驗著醫療體系的緊急應變能力。澳洲警方與兒童福利機構呼籲家長務必加強家中危險物品的管理，將所有潛在威脅放置於幼童無法取得的高處或上鎖櫃中。此事件引發社會對於兒童居家安全防護機制的重新檢視，促使相關單位加強宣導防範意識，期望能有效降低幼童因誤觸危險物品而遭受傷害的風險。",
+          "en": "A serious domestic incident occurred in southern Sydney, where a four-year-old boy was rushed to the hospital in critical condition after accidentally consuming an unidentified hazardous substance. Emergency services responded swiftly to the distress call, providing immediate medical intervention at the scene before transferring the child to intensive care. This alarming event has served as a grim reminder of the critical importance of secure household storage for chemicals and medicines. Child safety advocates and local authorities are urging parents and caregivers to thoroughly inspect their homes and ensure that all potentially dangerous items are kept out of reach to protect vulnerable youngsters from preventable harm."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+          "publishedAt": "2026-12-20T16:20:23+08:00",
+          "accessedAt": "2026-12-20T18:23:09+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【無直接關聯】本版沒有安全與外交主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "energy": "【間接影響】「美國深化與中亞國家的民用核能合作，推動先進技術出口」與能源供應和物價有關，（美國副國務卿在G20峰會期間與哈薩克及烏茲別克簽署民用核能合作協議，強化商業夥伴關係並推廣先進核能技術。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】「烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷」涉及貿易與市場動向，（烏克蘭對俄羅斯控制的克里米亞大橋發動最新攻擊，導致鐵路交通停擺，當局正全面檢查結構受損狀況。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定」關係到科技與供應鏈布局，（台電以「AI智慧用電驅動社會永續發展」專案脫穎而出，榮獲第9屆政府服務獎的數位加值與人工智慧應用特別獎。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "本版新聞顯示台灣在區域安全、能源政策與產業升級上正處於關鍵轉型期，需密切關注國際戰略與技術趨勢的連動。"
+    },
+    "taiwanImpactEn": {
+      "security": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "energy": "[Indirect impact] This edition's story \"United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[Indirect impact] This edition's story \"Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"Taipower Wins Government Service Awards for AI-Driven Power Management\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This edition highlights that Taiwan is in a critical transition period regarding regional security, energy policy, and industrial upgrading, requiring close attention to the interplay between international strategies and technological trends."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 2,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
     "editionDate": "2026-12-20",
     "timezone": "Asia/Taipei",
     "updateSchedule": [

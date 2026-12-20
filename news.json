@@ -1,51 +1,51 @@
 {
-  "editionDate": "2026-12-20",
+  "editionDate": "2026-12-21",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T18:23:09+08:00",
-  "date": "2026-12-20",
-  "hook": "本版重點：羅馬尼亞指控俄軍襲擊黑海北約水域貨輪 歐亞安全局勢持續緊張；中油汽柴油價格維持不凍漲 國內油價寫下第32度平穩緩漲紀錄；台北金融科技展盛大開幕 鄭麗君期盼建構永續智慧金融未來。",
+  "updatedAt": "2026-12-21T07:37:35+08:00",
+  "date": "2026-12-21",
+  "hook": "本版重點：烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷；美國深化與中亞國家的民用核能合作，推動先進技術出口；台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定。",
   "newsList": [
     {
-      "id": "2026-12-20-1",
+      "id": "2026-12-21-1",
       "sourceIndex": 1,
       "sourceId": "bbc_europe",
       "region": "EU",
       "continent": "Europe",
-      "country": "RO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "country": "UA",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:19:15+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "羅馬尼亞指控俄軍襲擊黑海北約水域貨輪 歐亞安全局勢持續緊張",
-        "en": "Romania Accuses Russia of Targeting Cargo Ships in NATO Waters"
+        "zh": "烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷",
+        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
       },
       "summary": {
-        "zh": "羅馬尼亞官方指控俄羅斯在北約成員國海域內發動攻擊，造成三艘貨輪受損，加劇歐洲對烏克蘭盟國的安全擔憂。",
-        "en": "Romania stated that Russian forces attacked three cargo ships within NATO waters, intensifying European security concerns."
+        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動最新攻擊，導致鐵路交通停擺，當局正全面檢查結構受損狀況。",
+        "en": "Fresh Ukrainian strikes on the Crimean Bridge have halted railway services as officials inspect the structure for potential damage."
       },
       "content": {
-        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊，在該國領海及北約防禦範圍內發動攻擊，導致三艘過境的貨輪遭受破壞。此事件發生在歐洲持續對支援烏克蘭的盟國採取戒備之際，凸顯出區域衝突有向海上航運與周邊國家蔓延的風險，引發國際社會對地緣政治與海上貿易安全的深度焦慮。 這起攻擊事件不僅升溫了黑海地區的緊張對峙，也再次檢驗了北約集體防禦的決心。隨著衝突範圍擴大至商船航道，全球供應鏈與海上物流面臨著更大的潛在威脅，各國外交與國安決策者正密切評估後續局勢，以防範區域動盪進一步惡化為更廣泛的軍事對抗。",
-        "en": "The Romanian government has accused Russia of launching attacks against three cargo ships within its territorial waters and NATO defense zones. This incident has heightened security concerns across Europe regarding escalating threats against nations supporting Ukraine, underscoring the risks to regional stability and maritime trade routes. As maritime corridors face increasing hazards, international observers and defense analysts are closely monitoring the situation to prevent further escalation in the Black Sea region."
+        "zh": "烏克蘭官方於近日證實，針對俄羅斯總統普丁指標性戰略工程克里米亞大橋發動了新一波打擊行動。這起攻擊事件導致跨海橋梁的鐵路運輸被迫全面中斷，相關工程與安全官員已緊急展開結構安全檢查，以評估遭受破壞的實際程度。 此一關鍵基礎設施再次遭到攻擊，凸顯俄烏戰事持續延燒且範圍擴大，不僅直接衝擊俄軍在前線的後勤補給與人員調動能力，也再度升高黑海區域的地緣政治緊張局勢。國際社會正密切關注該橋樑修復進度與後續雙方軍事動態的發展。",
+        "en": "Ukrainian forces have launched a fresh wave of strikes against the strategic Crimean Bridge, resulting in the immediate suspension of railway traffic across the structure. Regional authorities and engineering inspectors are currently on-site to assess the extent of the structural damage caused by the blasts. This infrastructure attack highlights the ongoing escalation in the region, dealing a significant blow to logistical supply lines supporting military operations. Observers are closely monitoring how this disruption will affect broader strategic movements and regional stability as the conflict continues to unfold without immediate resolution in sight."
       },
       "source": {
         "id": "bbc_europe",
         "name": "BBC News Europe",
         "zh": "BBC News Europe",
         "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T01:22:40+08:00",
-        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -55,41 +55,85 @@
       }
     },
     {
-      "id": "2026-12-20-2",
+      "id": "2026-12-21-2",
       "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+      "publishedAt": "2026-12-20T21:34:47+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "中油汽柴油價格維持不凍漲 國內油價寫下第32度平穩緩漲紀錄",
-        "en": "CPC Keeps Domestic Fuel Prices Unchanged for the 32nd Time"
+        "zh": "美國深化與中亞國家的民用核能合作，推動先進技術出口",
+        "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
       },
       "summary": {
-        "zh": "因應國際油市震盪與民生需求，台灣中油宣佈汽柴油價格持續凍漲，透過貨物稅減徵與吸收價差維持亞鄰最低價。",
-        "en": "To stabilize the domestic market amid global oil volatility, CPC Corporation announced another price freeze on fuel."
+        "zh": "美國副國務卿在G20峰會期間與哈薩克及烏茲別克簽署民用核能合作協議，強化商業夥伴關係並推廣先進核能技術。",
+        "en": "The U.S. has expanded civil nuclear cooperation with Kazakhstan and Uzbekistan by signing key agreements to boost advanced nuclear tech exports."
       },
       "content": {
-        "zh": "面對國際能源總署調整全球石油預期以及中東海域油輪遇襲帶來的供應擔憂，台灣中油公司宣布啟動平穩機制，汽、柴油價格本週維持不調整。政府透過擴大貨物稅減徵以及加碼吸收價差，全力照顧國內民生並穩定物價，創下國內油價第32度凍漲的紀錄。 此項政策旨在緩解國際油價劇烈波動對國內經濟造成的衝擊，確保台灣的油品零售價格維持在鄰近亞洲國家中的最低水準。中油表示將持續關注全球政經局勢與市場供需變化，配合政府政策滾動檢討，兼顧產業營運與民眾生活負擔。",
-        "en": "Faced with ongoing fluctuations in global energy markets and supply uncertainties in the Middle East, CPC Corporation has announced that domestic fuel prices will remain unchanged. By implementing tax reductions and absorbing price differentials, the government aims to cushion the domestic market against external shocks and maintain stable living costs for citizens. This marks the thirty-second time fuel prices have been frozen under recent stabilization measures, ensuring prices remain among the lowest in the region."
+        "zh": "美國國務院宣布進一步擴大與哈薩克及烏茲別克共和國在民用核能領域的深度合作，旨在促進美國核能相關產業與技術的海外出口，並鞏固美方在全球先進核能技術領域的領導地位。 在邁阿密G20領袖峰會期間，美國副國務卿克里斯多福·蘭道與中亞國家代表正式簽署了兩項重要合作協議。此舉不僅有助於深化美國與中亞區域的經貿與戰略夥伴關係，也為全球能源供應多元化與減碳目標注入新動力，牽動國際核能產業鏈的競爭格局。",
+        "en": "The United States government has announced a significant expansion of civil nuclear cooperation with both Kazakhstan and Uzbekistan, aimed at promoting American nuclear technology exports and strengthening commercial partnerships. On the sidelines of the G20 Leaders' Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with Central Asian representatives. This diplomatic initiative underscores U.S. efforts to champion leadership in advanced nuclear technologies, secure critical supply chains, and foster long-term energy cooperation within the region amidst evolving global market dynamics."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
+        "status": "verified",
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "U.S. Department of State source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-3",
+      "sourceIndex": 15,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+      "publishedAt": "2026-12-18T15:30:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定",
+        "en": "Taipower Wins Government Service Awards for AI-Driven Power Management"
+      },
+      "summary": {
+        "zh": "台電以「AI智慧用電驅動社會永續發展」專案脫穎而出，榮獲第9屆政府服務獎的數位加值與人工智慧應用特別獎。",
+        "en": "Taipower has won dual Government Service Awards for integrating AI into power services, energy management, and elderly care applications."
+      },
+      "content": {
+        "zh": "隨著人工智慧技術的快速發展，台電積極推動電力服務的數位轉型，並以「AI智慧用電驅動社會永續發展」創新專案，在眾多競爭機關中脫穎而出，榮獲第9屆政府服務獎的「數位加值」與「人工智慧應用特別獎」雙料殊榮。 台電透過布建超過四百萬具智慧電表，結合AI技術從用電服務、管理及關懷三面向切入，推出智能客服、虛擬櫃檯及高壓用戶智慧推估系統。這項創新不僅提升企業能源使用效率，更協助民眾節電並守護居家長者，展現科技賦能公共服務的卓越成效。",
+        "en": "Amid rapid technological advancements, Taipower has actively driven the digital transformation of its power services through the AI-driven sustainable development project, winning dual honors at the 9th Government Service Awards. By leveraging over 4.5 million smart meters and integrating artificial intelligence into customer service, energy management, and care initiatives, Taipower has enhanced operational efficiency. These innovations not only help corporate clients optimize energy usage and assist citizens with electricity conservation, but also support vulnerable groups, demonstrating the successful application of AI in public infrastructure."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "publishedAt": "2026-12-18T15:30:00+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -99,7 +143,95 @@
       }
     },
     {
-      "id": "2026-12-20-3",
+      "id": "2026-12-21-4",
+      "sourceIndex": 13,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+      "publishedAt": "2026-12-21T07:00:08+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
+        "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
+      },
+      "summary": {
+        "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
+        "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
+      },
+      "content": {
+        "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
+        "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "publishedAt": "2026-12-21T07:00:08+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-5",
+      "sourceIndex": 12,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
+        "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+      },
+      "summary": {
+        "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
+        "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
+      },
+      "content": {
+        "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
+        "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-fallback-1",
       "sourceIndex": 16,
       "sourceId": "tw_ey",
       "region": "TW",
@@ -138,60 +270,19 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-20-5",
-      "sourceIndex": 3,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T09:15:27+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "肯亞登山健行熱潮持續攀升 安全隱患與意外事故引發社會關注",
-        "en": "Hiking Boom in Kenya Sparks Safety Concerns Amid Rising Accidents"
-      },
-      "summary": {
-        "zh": "隨著愈來愈多肯亞民眾熱衷於山區健行活動，隨之而來的山難與安全事故頻傳，促使當局正視戶外活動的風險管理。",
-        "en": "A surge in popular hiking activities across Kenya has led to an increase in mountain accidents and safety issues."
-      },
-      "content": {
-        "zh": "近年來肯亞國內掀起一股強勁的登山健行熱潮，越來越多民眾利用假期前往山區探索自然。然而，隨著參與人數暴增，山區發生的意外事故與救援案件也呈現上升趨勢，引發社會各界對戶外活動安全規範與山域救援能力的討論。 當地安全機構與環保團體指出，許多初學者在缺乏足夠裝備與專業嚮導的情況下貿然入山，導致風險大增。相關單位正呼籲加強登山安全教育與基礎設施建設，以確保這項休閒風氣能在兼顧民眾生命安全的前提下永續發展。",
-        "en": "A growing hiking boom in Kenya has drawn increasing numbers of citizens to mountain trails, but it has also brought a rise in accidents and fatalities. Local authorities and safety advocates are calling for better preparedness, regulated trails, and improved rescue services as outdoor recreation gains popularity. The trend highlights the challenges of balancing eco-tourism and public safety in mountainous regions."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T09:15:27+08:00",
-        "accessedAt": "2026-12-20T18:23:09+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-7",
+      "id": "2026-12-21-fallback-2",
       "sourceIndex": 23,
       "sourceId": "abc_oceania",
       "region": "AU",
-      "continent": "Oceania",
+      "continent": "Asia",
       "country": "AU",
       "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
       "publishedAt": "2026-12-20T16:20:23+08:00",
@@ -226,99 +317,8 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 10,
-      "sourceId": "dol",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.dol.gov/rss/releases.xml",
-      "publishedAt": "2026-12-17T20:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "美聯邦法院裁決撤銷前朝OSHA職場檢查新規",
-        "en": "US Department of Labor welcomes court decision invalidating OSHA rule"
-      },
-      "summary": {
-        "zh": "美國勞工部對聯邦法院裁決表示肯定，該判決正式否決了允許第三方參與職場安全檢查的舊規。",
-        "en": "The U.S. Department of Labor applauded a federal court decision striking down a previous OSHA rule that allowed third parties during inspections."
-      },
-      "content": {
-        "zh": "美國勞工部公開對德州聯邦地區法院的一項最新裁決表達支持，該判決正式廢除了前朝政府於二〇二四年頒布的「隨行規則」。原先的規定允許第三方代表陪同職業安全與衛生管理局的合規官員進行工作場所檢查，但引發了外界對法定權限與企業私有財產權的質疑。隨著法院裁定該規章無效，美國聯邦層級的勞動檢查規範將重新調整，牽動企業雇主權益與勞動法規的執行方向。",
-        "en": "The U.S. Department of Labor has expressed strong approval of a federal court ruling in Texas that invalidated a previous OSHA regulation. The contested rule had previously permitted third-party representatives to accompany compliance officers during workplace inspections, raising concerns regarding statutory authority and employers' property rights. With the court striking down the regulation, federal workplace inspection protocols will be adjusted, impacting employer rights and the enforcement framework of labor laws."
-      },
-      "source": {
-        "id": "dol",
-        "name": "U.S. Department of Labor",
-        "zh": "U.S. Department of Labor",
-        "en": "U.S. Department of Labor",
-        "url": "https://www.dol.gov/rss/releases.xml",
-        "publishedAt": "2026-12-17T20:00:00+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
-        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-20",
-      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-    },
-    {
-      "id": "2026-12-20-fallback-2",
-      "sourceIndex": 23,
-      "sourceId": "br_mdic",
-      "region": "BR",
-      "continent": "South America",
-      "country": "BR",
-      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
-      "publishedAt": "2026-12-16T04:46:00+08:00",
-      "category": {
-        "zh": "south_america",
-        "en": "south_america"
-      },
-      "title": {
-        "zh": "巴西推動航空貨運與客運連結計畫",
-        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
-      },
-      "summary": {
-        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
-        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
-      },
-      "content": {
-        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
-        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
-      },
-      "source": {
-        "id": "br_mdic",
-        "name": "Brazil MDIC",
-        "zh": "Brazil MDIC",
-        "en": "Brazil MDIC",
-        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
-        "publishedAt": "2026-12-16T04:46:00+08:00",
-        "accessedAt": "2026-12-20T11:25:51+08:00",
-        "status": "verified",
-        "license": "Brazil Government source terms，請以原始來源頁為準",
-        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
-        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "Brazil Government source terms，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-20",
@@ -327,41 +327,41 @@
   ],
   "stories": [
     {
-      "id": "2026-12-20-1",
+      "id": "2026-12-21-1",
       "sourceIndex": 1,
       "sourceId": "bbc_europe",
       "region": "EU",
       "continent": "Europe",
-      "country": "RO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "country": "UA",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:19:15+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "羅馬尼亞指控俄軍襲擊黑海北約水域貨輪 歐亞安全局勢持續緊張",
-        "en": "Romania Accuses Russia of Targeting Cargo Ships in NATO Waters"
+        "zh": "烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷",
+        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
       },
       "summary": {
-        "zh": "羅馬尼亞官方指控俄羅斯在北約成員國海域內發動攻擊，造成三艘貨輪受損，加劇歐洲對烏克蘭盟國的安全擔憂。",
-        "en": "Romania stated that Russian forces attacked three cargo ships within NATO waters, intensifying European security concerns."
+        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動最新攻擊，導致鐵路交通停擺，當局正全面檢查結構受損狀況。",
+        "en": "Fresh Ukrainian strikes on the Crimean Bridge have halted railway services as officials inspect the structure for potential damage."
       },
       "content": {
-        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊，在該國領海及北約防禦範圍內發動攻擊，導致三艘過境的貨輪遭受破壞。此事件發生在歐洲持續對支援烏克蘭的盟國採取戒備之際，凸顯出區域衝突有向海上航運與周邊國家蔓延的風險，引發國際社會對地緣政治與海上貿易安全的深度焦慮。 這起攻擊事件不僅升溫了黑海地區的緊張對峙，也再次檢驗了北約集體防禦的決心。隨著衝突範圍擴大至商船航道，全球供應鏈與海上物流面臨著更大的潛在威脅，各國外交與國安決策者正密切評估後續局勢，以防範區域動盪進一步惡化為更廣泛的軍事對抗。",
-        "en": "The Romanian government has accused Russia of launching attacks against three cargo ships within its territorial waters and NATO defense zones. This incident has heightened security concerns across Europe regarding escalating threats against nations supporting Ukraine, underscoring the risks to regional stability and maritime trade routes. As maritime corridors face increasing hazards, international observers and defense analysts are closely monitoring the situation to prevent further escalation in the Black Sea region."
+        "zh": "烏克蘭官方於近日證實，針對俄羅斯總統普丁指標性戰略工程克里米亞大橋發動了新一波打擊行動。這起攻擊事件導致跨海橋梁的鐵路運輸被迫全面中斷，相關工程與安全官員已緊急展開結構安全檢查，以評估遭受破壞的實際程度。 此一關鍵基礎設施再次遭到攻擊，凸顯俄烏戰事持續延燒且範圍擴大，不僅直接衝擊俄軍在前線的後勤補給與人員調動能力，也再度升高黑海區域的地緣政治緊張局勢。國際社會正密切關注該橋樑修復進度與後續雙方軍事動態的發展。",
+        "en": "Ukrainian forces have launched a fresh wave of strikes against the strategic Crimean Bridge, resulting in the immediate suspension of railway traffic across the structure. Regional authorities and engineering inspectors are currently on-site to assess the extent of the structural damage caused by the blasts. This infrastructure attack highlights the ongoing escalation in the region, dealing a significant blow to logistical supply lines supporting military operations. Observers are closely monitoring how this disruption will affect broader strategic movements and regional stability as the conflict continues to unfold without immediate resolution in sight."
       },
       "source": {
         "id": "bbc_europe",
         "name": "BBC News Europe",
         "zh": "BBC News Europe",
         "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T01:22:40+08:00",
-        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -371,41 +371,85 @@
       }
     },
     {
-      "id": "2026-12-20-2",
+      "id": "2026-12-21-2",
       "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+      "publishedAt": "2026-12-20T21:34:47+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "中油汽柴油價格維持不凍漲 國內油價寫下第32度平穩緩漲紀錄",
-        "en": "CPC Keeps Domestic Fuel Prices Unchanged for the 32nd Time"
+        "zh": "美國深化與中亞國家的民用核能合作，推動先進技術出口",
+        "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
       },
       "summary": {
-        "zh": "因應國際油市震盪與民生需求，台灣中油宣佈汽柴油價格持續凍漲，透過貨物稅減徵與吸收價差維持亞鄰最低價。",
-        "en": "To stabilize the domestic market amid global oil volatility, CPC Corporation announced another price freeze on fuel."
+        "zh": "美國副國務卿在G20峰會期間與哈薩克及烏茲別克簽署民用核能合作協議，強化商業夥伴關係並推廣先進核能技術。",
+        "en": "The U.S. has expanded civil nuclear cooperation with Kazakhstan and Uzbekistan by signing key agreements to boost advanced nuclear tech exports."
       },
       "content": {
-        "zh": "面對國際能源總署調整全球石油預期以及中東海域油輪遇襲帶來的供應擔憂，台灣中油公司宣布啟動平穩機制，汽、柴油價格本週維持不調整。政府透過擴大貨物稅減徵以及加碼吸收價差，全力照顧國內民生並穩定物價，創下國內油價第32度凍漲的紀錄。 此項政策旨在緩解國際油價劇烈波動對國內經濟造成的衝擊，確保台灣的油品零售價格維持在鄰近亞洲國家中的最低水準。中油表示將持續關注全球政經局勢與市場供需變化，配合政府政策滾動檢討，兼顧產業營運與民眾生活負擔。",
-        "en": "Faced with ongoing fluctuations in global energy markets and supply uncertainties in the Middle East, CPC Corporation has announced that domestic fuel prices will remain unchanged. By implementing tax reductions and absorbing price differentials, the government aims to cushion the domestic market against external shocks and maintain stable living costs for citizens. This marks the thirty-second time fuel prices have been frozen under recent stabilization measures, ensuring prices remain among the lowest in the region."
+        "zh": "美國國務院宣布進一步擴大與哈薩克及烏茲別克共和國在民用核能領域的深度合作，旨在促進美國核能相關產業與技術的海外出口，並鞏固美方在全球先進核能技術領域的領導地位。 在邁阿密G20領袖峰會期間，美國副國務卿克里斯多福·蘭道與中亞國家代表正式簽署了兩項重要合作協議。此舉不僅有助於深化美國與中亞區域的經貿與戰略夥伴關係，也為全球能源供應多元化與減碳目標注入新動力，牽動國際核能產業鏈的競爭格局。",
+        "en": "The United States government has announced a significant expansion of civil nuclear cooperation with both Kazakhstan and Uzbekistan, aimed at promoting American nuclear technology exports and strengthening commercial partnerships. On the sidelines of the G20 Leaders' Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with Central Asian representatives. This diplomatic initiative underscores U.S. efforts to champion leadership in advanced nuclear technologies, secure critical supply chains, and foster long-term energy cooperation within the region amidst evolving global market dynamics."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
+        "status": "verified",
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "U.S. Department of State source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-3",
+      "sourceIndex": 15,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+      "publishedAt": "2026-12-18T15:30:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定",
+        "en": "Taipower Wins Government Service Awards for AI-Driven Power Management"
+      },
+      "summary": {
+        "zh": "台電以「AI智慧用電驅動社會永續發展」專案脫穎而出，榮獲第9屆政府服務獎的數位加值與人工智慧應用特別獎。",
+        "en": "Taipower has won dual Government Service Awards for integrating AI into power services, energy management, and elderly care applications."
+      },
+      "content": {
+        "zh": "隨著人工智慧技術的快速發展，台電積極推動電力服務的數位轉型，並以「AI智慧用電驅動社會永續發展」創新專案，在眾多競爭機關中脫穎而出，榮獲第9屆政府服務獎的「數位加值」與「人工智慧應用特別獎」雙料殊榮。 台電透過布建超過四百萬具智慧電表，結合AI技術從用電服務、管理及關懷三面向切入，推出智能客服、虛擬櫃檯及高壓用戶智慧推估系統。這項創新不僅提升企業能源使用效率，更協助民眾節電並守護居家長者，展現科技賦能公共服務的卓越成效。",
+        "en": "Amid rapid technological advancements, Taipower has actively driven the digital transformation of its power services through the AI-driven sustainable development project, winning dual honors at the 9th Government Service Awards. By leveraging over 4.5 million smart meters and integrating artificial intelligence into customer service, energy management, and care initiatives, Taipower has enhanced operational efficiency. These innovations not only help corporate clients optimize energy usage and assist citizens with electricity conservation, but also support vulnerable groups, demonstrating the successful application of AI in public infrastructure."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
+        "publishedAt": "2026-12-18T15:30:00+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124891",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -415,7 +459,95 @@
       }
     },
     {
-      "id": "2026-12-20-3",
+      "id": "2026-12-21-4",
+      "sourceIndex": 13,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+      "publishedAt": "2026-12-21T07:00:08+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
+        "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
+      },
+      "summary": {
+        "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
+        "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
+      },
+      "content": {
+        "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
+        "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "publishedAt": "2026-12-21T07:00:08+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-5",
+      "sourceIndex": 12,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
+        "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+      },
+      "summary": {
+        "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
+        "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
+      },
+      "content": {
+        "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
+        "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-21T07:37:35+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-fallback-1",
       "sourceIndex": 16,
       "sourceId": "tw_ey",
       "region": "TW",
@@ -454,60 +586,19 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-20-5",
-      "sourceIndex": 3,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T09:15:27+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "肯亞登山健行熱潮持續攀升 安全隱患與意外事故引發社會關注",
-        "en": "Hiking Boom in Kenya Sparks Safety Concerns Amid Rising Accidents"
-      },
-      "summary": {
-        "zh": "隨著愈來愈多肯亞民眾熱衷於山區健行活動，隨之而來的山難與安全事故頻傳，促使當局正視戶外活動的風險管理。",
-        "en": "A surge in popular hiking activities across Kenya has led to an increase in mountain accidents and safety issues."
-      },
-      "content": {
-        "zh": "近年來肯亞國內掀起一股強勁的登山健行熱潮，越來越多民眾利用假期前往山區探索自然。然而，隨著參與人數暴增，山區發生的意外事故與救援案件也呈現上升趨勢，引發社會各界對戶外活動安全規範與山域救援能力的討論。 當地安全機構與環保團體指出，許多初學者在缺乏足夠裝備與專業嚮導的情況下貿然入山，導致風險大增。相關單位正呼籲加強登山安全教育與基礎設施建設，以確保這項休閒風氣能在兼顧民眾生命安全的前提下永續發展。",
-        "en": "A growing hiking boom in Kenya has drawn increasing numbers of citizens to mountain trails, but it has also brought a rise in accidents and fatalities. Local authorities and safety advocates are calling for better preparedness, regulated trails, and improved rescue services as outdoor recreation gains popularity. The trend highlights the challenges of balancing eco-tourism and public safety in mountainous regions."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T09:15:27+08:00",
-        "accessedAt": "2026-12-20T18:23:09+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-7",
+      "id": "2026-12-21-fallback-2",
       "sourceIndex": 23,
       "sourceId": "abc_oceania",
       "region": "AU",
-      "continent": "Oceania",
+      "continent": "Asia",
       "country": "AU",
       "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
       "publishedAt": "2026-12-20T16:20:23+08:00",
@@ -542,99 +633,8 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 10,
-      "sourceId": "dol",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.dol.gov/rss/releases.xml",
-      "publishedAt": "2026-12-17T20:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "美聯邦法院裁決撤銷前朝OSHA職場檢查新規",
-        "en": "US Department of Labor welcomes court decision invalidating OSHA rule"
-      },
-      "summary": {
-        "zh": "美國勞工部對聯邦法院裁決表示肯定，該判決正式否決了允許第三方參與職場安全檢查的舊規。",
-        "en": "The U.S. Department of Labor applauded a federal court decision striking down a previous OSHA rule that allowed third parties during inspections."
-      },
-      "content": {
-        "zh": "美國勞工部公開對德州聯邦地區法院的一項最新裁決表達支持，該判決正式廢除了前朝政府於二〇二四年頒布的「隨行規則」。原先的規定允許第三方代表陪同職業安全與衛生管理局的合規官員進行工作場所檢查，但引發了外界對法定權限與企業私有財產權的質疑。隨著法院裁定該規章無效，美國聯邦層級的勞動檢查規範將重新調整，牽動企業雇主權益與勞動法規的執行方向。",
-        "en": "The U.S. Department of Labor has expressed strong approval of a federal court ruling in Texas that invalidated a previous OSHA regulation. The contested rule had previously permitted third-party representatives to accompany compliance officers during workplace inspections, raising concerns regarding statutory authority and employers' property rights. With the court striking down the regulation, federal workplace inspection protocols will be adjusted, impacting employer rights and the enforcement framework of labor laws."
-      },
-      "source": {
-        "id": "dol",
-        "name": "U.S. Department of Labor",
-        "zh": "U.S. Department of Labor",
-        "en": "U.S. Department of Labor",
-        "url": "https://www.dol.gov/rss/releases.xml",
-        "publishedAt": "2026-12-17T20:00:00+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
-        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-20",
-      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-    },
-    {
-      "id": "2026-12-20-fallback-2",
-      "sourceIndex": 23,
-      "sourceId": "br_mdic",
-      "region": "BR",
-      "continent": "South America",
-      "country": "BR",
-      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
-      "publishedAt": "2026-12-16T04:46:00+08:00",
-      "category": {
-        "zh": "south_america",
-        "en": "south_america"
-      },
-      "title": {
-        "zh": "巴西推動航空貨運與客運連結計畫",
-        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
-      },
-      "summary": {
-        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
-        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
-      },
-      "content": {
-        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
-        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
-      },
-      "source": {
-        "id": "br_mdic",
-        "name": "Brazil MDIC",
-        "zh": "Brazil MDIC",
-        "en": "Brazil MDIC",
-        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
-        "publishedAt": "2026-12-16T04:46:00+08:00",
-        "accessedAt": "2026-12-20T11:25:51+08:00",
-        "status": "verified",
-        "license": "Brazil Government source terms，請以原始來源頁為準",
-        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
-        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "Brazil Government source terms，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-20",
@@ -642,18 +642,18 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【無直接關聯】羅馬尼亞指控俄羅斯攻擊黑海貨輪一事，距離台灣地理位置遙遠且缺乏直接軍事與經貿傳導路徑。",
-    "energy": "【直接影響】由於中油宣佈汽柴油價格維持不凍漲並持續執行平穩機制，直接減輕國內民眾與產業的能源支出負擔。",
-    "finance": "【直接影響】台北金融科技展的舉辦與台美相關協議的推進，直接深化台灣金融業的國際連結與智慧轉型動能。",
-    "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
-    "conclusion": "本版新聞透過能源凍漲與科技升級直接嘉惠台灣民生與產業，同時突顯國際安全、供應鏈轉型及居家健康的全球重要性。"
+    "security": "【無直接關聯】本版沒有安全與外交主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+    "energy": "【間接影響】「美國深化與中亞國家的民用核能合作，推動先進技術出口」與能源供應和物價有關，（美國副國務卿在G20峰會期間與哈薩克及烏茲別克簽署民用核能合作協議，強化商業夥伴關係並推廣先進核能技術。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷」涉及貿易與市場動向，（烏克蘭對俄羅斯控制的克里米亞大橋發動最新攻擊，導致鐵路交通停擺，當局正全面檢查結構受損狀況。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】「台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定」關係到科技與供應鏈布局，（台電以「AI智慧用電驅動社會永續發展」專案脫穎而出，榮獲第9屆政府服務獎的數位加值與人工智慧應用特別獎。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "本版新聞顯示台灣在區域安全、能源政策與產業升級上正處於關鍵轉型期，需密切關注國際戰略與技術趨勢的連動。"
   },
   "taiwanImpactEn": {
-    "security": "[No direct link] This edition's story \"Romania Accuses Russia of Targeting Cargo Ships in NATO Waters\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Direct impact] This edition's story \"CPC Keeps Domestic Fuel Prices Unchanged for the 32nd Time\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Direct impact] Direct impact on Taiwan's financial sector and international trade cooperation through the Fintech Taipei exhibition and bilateral agreements.",
-    "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
-    "conclusion": "This edition highlights critical domestic economic stabilizations and tech advancements while reflecting key global geopolitical and social issues."
+    "security": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+    "energy": "[Indirect impact] This edition's story \"United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"Taipower Wins Government Service Awards for AI-Driven Power Management\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "This edition highlights that Taiwan is in a critical transition period regarding regional security, energy policy, and industrial upgrading, requiring close attention to the interplay between international strategies and technological trends."
   },
   "fallbackUsed": true,
   "fallbackCount": 2,
