@@ -413,7 +413,7 @@ def clean_zh_text(value: object) -> str:
     # English phrases keep their half-width marks.
     for half, full in {",": "，", ";": "；", ":": "：",
                        "?": "？", "!": "！"}.items():
-        text = re.sub(rf"(?<=[\u4e00-\u9fff])\{half}(?=[\u4e00-\u9fff])",
+        text = re.sub(rf"(?<=[\u4e00-\u9fff』」）])\{half}(?=[\u4e00-\u9fff『「（\s]|$)",
                       full, text)
     text = re.sub(r"(?<=[\u4e00-\u9fff])\.(?=[\u4e00-\u9fff\s]|$)", "。", text)
     text = re.sub(r"\s+", " ", text).strip()
@@ -957,7 +957,7 @@ def load_recent_fallback_stories(
                 if fallback_use_counts.get(key, 0) >= 3:
                     print(f"INFO: 跳過已補位過三次的新聞：{source_id} {source_url}")
                     continue
-                if source_counts.get(source_id, 0) >= 2:
+                if source_counts.get(source_id, 0) >= 1:
                     continue
                 category = archived.get("category", {})
                 category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
@@ -1262,6 +1262,17 @@ def main() -> int:
             "This is this edition's Taiwan-focused summary; see the "
             "original sources for the authoritative details."
         )
+    label_en = {"【直接影響】": "[Direct impact] ", "【間接影響】": "[Indirect impact] ",
+                "【無直接關聯】": "[No direct link] "}
+    for key in topic_for:
+        zh_section = str(impact.get(key) or "")
+        for zh_label, en_label in label_en.items():
+            if zh_section.startswith(zh_label):
+                section_en = str(impact_en.get(key) or "")
+                for other in label_en.values():
+                    section_en = section_en.replace(other.strip(), "").strip()
+                impact_en[key] = en_label + section_en
+                break
     generated["taiwanImpactEn"] = impact_en
     hook = clean_zh_text(generated.get("hook") or "")
     if not any(_references(hook, s) for s in enriched_stories):

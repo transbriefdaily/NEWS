@@ -61,7 +61,13 @@
       navigator.mediaSession.setActionHandler('previoustrack', () => playTrack(current - 1, lang));
       navigator.mediaSession.setActionHandler('nexttrack', () => playTrack(current + 1, lang));
     }
-    audio.play().catch(() => { metaEl.textContent = '音檔尚未產生，請稍後再試'; });
+    audio.load();
+    const tryPlay = () => audio.play().catch(() => {
+      setTimeout(() => audio.play().catch(() => {
+        metaEl.textContent = '播放被瀏覽器擋下，請再按一次播放';
+      }), 300);
+    });
+    tryPlay();
     updateMeta();
   };
 
