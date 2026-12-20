@@ -420,6 +420,7 @@ def clean_zh_text(value: object) -> str:
     text = re.sub(r"\((?=[^)]*[\u4e00-\u9fff])", "（", text)
     text = re.sub(r"(?<=[\u4e00-\u9fff。])\)", "）", text)
     text = text.replace("。），", "），").replace("。),", "），")
+    text = re.sub(r"(?<=[\u4e00-\u9fff]),(?=（)", "，", text)
     text = re.sub(r"\s+", " ", text).strip()
     for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
         text = text.replace(source, target)
@@ -1296,7 +1297,7 @@ def main() -> int:
                 break
     generated["taiwanImpactEn"] = impact_en
     hook = clean_zh_text(generated.get("hook") or "")
-    if not any(_references(hook, s) for s in enriched_stories):
+    if sum(1 for s in enriched_stories if _references(hook, s)) < 2:
         hook = "本版重點：" + "；".join(s["title"]["zh"] for s in enriched_stories[:3]) + "。"
     generated["hook"] = hook
 
