@@ -12,7 +12,7 @@ def clean(value: object) -> str:
 _SEM = asyncio.Semaphore(4)
 async def make(text: str, voice: str, output: Path) -> None:
     async with _SEM:
-        await edge_tts.Communicate(text=text, voice=voice, rate="-5%", pitch="0Hz").save(str(output))
+        await edge_tts.Communicate(text=text, voice=voice, rate="-5%", pitch="+0Hz").save(str(output))
 async def main() -> None:
     data = json.loads((ROOT / "news.json").read_text(encoding="utf-8"))
     stories = data.get("newsList", [])
