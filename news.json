@@ -6,47 +6,47 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T12:33:30+08:00",
+  "updatedAt": "2026-12-20T12:48:43+08:00",
   "date": "2026-12-20",
-  "hook": "本期聚焦全球地緣政治與能源挑戰，包含烏克蘭戰火下的流離失所危機、德國對極右翼政黨的憲法審查，以及台灣核二廠重啟計畫的最新進展。",
+  "hook": "本期重點聚焦於全球地緣政治緊張局勢、AI科技在公共服務的創新應用，以及台灣在能源與產業政策上的最新調整。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 0,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "CN",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T16:47:52+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Romania",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美中元首年度第四度會晤展開，雙邊關係持續面臨多重關鍵考驗",
-        "en": "US and China Leaders Hold Fourth Meeting Amid Ongoing Bilateral Challenges"
+        "zh": "羅馬尼亞指控俄軍攻擊北約領海貨輪",
+        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
       },
       "summary": {
-        "zh": "美國總統與中國領導人進行本年度第四次會談，雙邊在多項國際與地緣政治議題上持續協商。",
-        "en": "The leaders of the United States and China met for their fourth and final talks of the year, addressing critical hurdles in their complex diplomatic relationship."
+        "zh": "羅馬尼亞政府指控俄羅斯軍隊在該國領海內攻擊三艘貨船，引發歐洲對俄國針對援烏國家的擔憂。",
+        "en": "Romania has accused Russian forces of attacking three cargo ships within its territorial waters, heightening European concerns over Moscow's aggression."
       },
       "content": {
-        "zh": "美國總統與中國領導人於年底進行本年度第四次的高峰會談。雙方在多項棘手的地緣政治及雙邊議題上面對重重考驗，持續尋求管控分歧與維持溝通管道的方式。 這場會晤對於亞太地區乃至全球局勢具有指標性意義。台灣作為美中角力核心區域之一，兩國領導人的互動模式與共識將直接牽動台海安全情勢與區域地緣政治的動向，備受國內外戰略觀察家的高度關注。",
-        "en": "The leaders of the United States and China convened for their fourth and final meeting of the year to address several hurdles in their bilateral relations. This high-level dialogue serves as a critical barometer for major power dynamics and global stability. For regional observers and security analysts, the outcomes and tone of this summit carry significant implications for international diplomacy, strategic competition, and overall geopolitical developments across the Asia-Pacific region as both nations navigate their complex diplomatic and economic ties."
+        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊在該國領海範圍內，對三艘貨船發動了攻擊。這一事件在歐洲引起了廣泛的震驚與關注，因為這不僅是針對商業航運的直接威脅，更被視為俄羅斯對北約成員國主權的挑釁。隨著俄烏衝突持續，俄羅斯對支持烏克蘭的歐洲國家採取了更具侵略性的行動，使得黑海地區的航運安全與地緣政治緊張局勢急劇升溫。 此類針對北約領海的軍事行動，凸顯了衝突外溢的風險。歐洲各國目前正密切監控局勢，並評估如何加強對關鍵基礎設施與海上貿易路線的保護。這起事件不僅考驗北約的集體防禦決心，也讓全球供應鏈對於黑海航線的穩定性感到極度不安，各界擔憂若局勢失控，將對區域能源與糧食運輸造成嚴重衝擊。",
+        "en": "Romania has officially accused Russian forces of attacking three cargo ships within its territorial waters, marking a significant escalation in regional tensions. This incident has sparked widespread alarm across Europe, as it represents a direct challenge to the sovereignty of a NATO member state. As the conflict in Ukraine persists, Russia's increasingly aggressive posture toward nations supporting Kyiv has heightened fears of potential spillover effects. The international community is now closely monitoring the situation, assessing the risks to critical maritime infrastructure and global supply chains. This provocation tests the collective defense resolve of NATO and underscores the growing instability in the Black Sea, raising concerns about the security of vital trade routes and regional energy supplies."
       },
       "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T16:47:52+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -56,40 +56,40 @@
     },
     {
       "id": "2026-12-20-2",
-      "sourceIndex": 25,
+      "sourceIndex": 9,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+      "publishedAt": "2026-12-18T21:59:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台電正式遞交核二廠重啟審查計畫，強調秉持最高安全標準依法辦理",
-        "en": "Taipower Submits Nuclear Plant Restart Plan to Safety Commission"
+        "zh": "台南百貨跳電事件：台電供電正常，用戶設備故障",
+        "en": "Power Outage at Tainan Department Store Caused by Internal Equipment Failure"
       },
       "summary": {
-        "zh": "台電依法向核安會提交核二廠再運轉計畫，並強調將落實自主安全檢查與嚴格審查程序。",
-        "en": "Taipower formally submitted a restart plan for the Second Nuclear Power Plant to safety regulators, emphasizing strict adherence to safety protocols."
+        "zh": "台南市百貨公司發生跳電，台電經查後確認供電系統正常，主因為用戶內部設備故障所致。",
+        "en": "A power outage at a Tainan department store was confirmed by Taipower to be caused by the user's internal equipment, not grid issues."
       },
       "content": {
-        "zh": "台電公司正式將核二廠的再運轉計畫提送至核能安全委員會進行審查。官方表示，此項程序依據相關法規辦理，並不代表廠區已獲准直接重啟，目前正進行全面的自主安全檢查。 此項能源政策的推進對國內電力供應結構與減碳目標具深遠影響。在確保核安的前提下，未來是否能順利重啟將直接衝擊台灣整體的能源供應穩定度、備用容量率以及工業與民生用電規劃。",
-        "en": "Taipower officially submitted the restart plan for the Second Nuclear Power Plant to the Nuclear Safety Commission for regulatory review. The utility stressed that submission does not equal immediate approval, as comprehensive voluntary safety inspections are currently underway. This development is a crucial step in the nation's ongoing energy policy discussions, potentially influencing future power generation capacity, reserve margins, and the overall stability of industrial and residential electricity supplies as officials balance safety standards with electricity demand."
+        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台電公司在第一時間進行了詳細調查。結果顯示，台電的外部供電系統運作完全正常，並無饋線事故。經與該百貨公司聯繫確認，此次停電的主因是百貨公司內部的自備開關設備發生跳脫，導致電力中斷。該公司已於當日下午自行修復並恢復供電。 台電進一步說明，該百貨公司今年已多次發生類似跳電情況，經查皆非台電供電問題，而是用戶內部設備維護不當所致。台電已承諾將提供必要的技術支援，並強烈建議該業者落實自有電力設備的定期檢查與維護，以確保營運穩定並提升整體供電品質，避免類似事件再次影響消費者權益。",
+        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, Taipower conducted an immediate investigation. The utility confirmed that the external power grid was functioning normally and that the incident was caused by the failure of the store's internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that the problems stem from inadequate maintenance of the user's own equipment. Taipower has offered technical support and strongly advised the management to implement regular inspections of their electrical systems to ensure operational stability and prevent future disruptions to their customers."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,40 +100,40 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 8,
+      "sourceIndex": 24,
       "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
-      "publishedAt": "2026-12-18T14:37:13+08:00",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+      "publishedAt": "2026-12-17T21:33:49+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "二〇二六台北金融科技展盛大開幕，政院期盼打造智慧永續金融未來",
-        "en": "Taipei Fintech Exhibition Opens with Focus on Smart and Sustainable Finance"
+        "zh": "行政院提名公平會新任委員，強化市場競爭監管",
+        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
       },
       "summary": {
-        "zh": "行政院副院長出席台北金融科技展，肯定金融界與科技創新結合，推動經濟持續成長。",
-        "en": "Taiwan's fintech exhibition kicked off with government leaders praising the integration of digital innovation and financial services to drive economic growth."
+        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，旨在強化公平交易與市場監管效能。",
+        "en": "The Executive Yuan has nominated five new members to the Fair Trade Commission, bringing legal and economic expertise to market regulation."
       },
       "content": {
-        "zh": "「二〇二六台北金融科技展」於台北盛大開幕，行政院副院長出席並指出，臺灣經濟近年持續穩健成長，金融界在支持國家重大投資與中小微企業數位轉型上扮演關鍵角色。 這項活動匯聚眾多國內外金融機構與新創團隊，展示各項前瞻金融應用。透過推動金融科技創新與國際合作，不僅有助於提升台灣金融市場的國際競爭力，也為產業永續發展注入全新動能。",
-        "en": "The FinTech Taipei exhibition officially opened, highlighting digital innovation and smart financial services. Government officials praised the financial sector for supporting national economic growth, small business transformation, and international trade agreements. Featuring numerous domestic and international institutions, the event showcases cutting-edge financial applications designed to foster a more competitive, inclusive, and sustainable economic future, reinforcing Taiwan's position as a key regional hub for financial technology."
+        "zh": "行政院近日宣布完成公平交易委員會委員的提名作業，針對現任委員出缺及任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學背景，並擁有豐富的實務經驗，將有助於公平會未來在處理市場競爭、反壟斷及公平交易案件時，能做出更精確的判斷。 行政院發言人李慧芝指出，蔡文禎將被提名為主任委員，其餘委員則分別負責不同任期。這些新任委員將肩負起維護市場公平競爭秩序的重責大任，特別是在數位經濟與跨國貿易日益複雜的環境下，公平會的角色愈發關鍵。透過此次人事調整，政府期望能進一步提升公平會的專業監管效能，確保國內市場環境的透明與公平，保障消費者與企業的合法權益。",
+        "en": "The Executive Yuan has announced the nomination of five new members to the Fair Trade Commission (FTC) to fill vacancies and replace outgoing commissioners. The nominees, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li, were selected for their extensive expertise in law and economics. Tsai Wen-chen is nominated to serve as the Chairperson. These appointments aim to strengthen the FTC's capacity to regulate market competition and address antitrust issues effectively. As the digital economy and global trade become increasingly complex, the government emphasizes the importance of professional oversight to ensure a transparent and fair market environment, ultimately protecting the interests of both consumers and businesses."
       },
       "source": {
         "id": "tw_ey",
         "name": "行政院",
         "zh": "行政院",
         "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
-        "publishedAt": "2026-12-18T14:37:13+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
         "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -148,36 +148,36 @@
       "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
-      "country": "US",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-19T13:05:00+08:00",
+      "country": "United States",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "publishedAt": "2026-12-19T07:22:21+08:00",
       "category": {
         "zh": "科技與供應鏈",
         "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "NASA發布最新天文攝影紀錄，透過針孔全景影像展現宇宙奧祕",
-        "en": "NASA Features Unique Pinhole Panorama Solargraph in Daily Astronomy Picture"
+        "zh": "NASA啟動小型衛星技術合作計畫",
+        "en": "NASA Launches SmallSat Technology Partnership Program"
       },
       "summary": {
-        "zh": "NASA每日天文圖片欄位展出獨特的針孔全景日照圖，持續向大眾推廣天文科學。",
-        "en": "NASA's Astronomy Picture of the Day showcased a captivating pinhole panorama solargraph, highlighting ongoing public engagement with space science."
+        "zh": "NASA發布小型衛星技術合作徵求案，旨在推動早期階段的太空技術創新與研發。",
+        "en": "NASA has released a solicitation for SmallSat technology partnerships to foster early-stage innovation in space exploration."
       },
       "content": {
-        "zh": "美國國家航空暨太空總署（NASA）在其每日天文圖片專欄中，發布了一幅名為「針孔全景日照圖」的特色影像。該影像透過獨特的攝影手法記錄時間與光影的軌跡。 這類天文與光學應用的分享，不僅激發大眾對宇宙科學的好奇心，也間接反映出精密光學與影像擷取技術在科學研究中的持續應用，為全球科研領域提供豐富的視覺與數據參考資源。",
-        "en": "NASA's Astronomy Picture of the Day featured a captivating pinhole panorama solargraph, capturing the passage of time and light through innovative photographic techniques. This daily feature continues to inspire public interest in space exploration and astronomy. By highlighting such creative scientific imagery, the agency reinforces the importance of optical technology and observational methods in deepening our understanding of the cosmos and supporting broader educational outreach initiatives."
+        "zh": "美國國家航空暨太空總署（NASA）近日正式發布了「早期階段創新—小型衛星技術合作計畫」（ESI26-STP）的徵求案。此計畫作為NASA「2026年太空技術研究、開發、演示與注入」（SpaceTech REDDI 2026）框架下的重要組成部分，旨在鼓勵學術界與產業界投入小型衛星技術的早期研發，推動太空探索領域的技術突破。 透過此項合作計畫，NASA希望能夠加速小型衛星在低成本、高效率太空任務中的應用。隨著小型衛星技術的成熟，未來將能更靈活地執行科學觀測、通訊與技術驗證任務。此舉不僅展現了NASA對於推動太空產業創新的承諾，也為全球太空科技供應鏈提供了新的發展契機，鼓勵各界共同參與，將前瞻性的技術概念轉化為實際的太空應用，進一步拓展人類對宇宙的認知。",
+        "en": "NASA has officially released the solicitation for the 'Early Stage Innovations – SmallSat Technology Partnerships' (ESI26-STP) program. As part of the broader 'SpaceTech REDDI 2026' initiative, this program aims to foster collaboration between academia and industry to drive early-stage innovation in small satellite technology. By supporting these research efforts, NASA seeks to accelerate the development of cost-effective and highly efficient small satellite missions. This initiative highlights NASA's commitment to advancing space technology and provides new opportunities for the global space supply chain. The program encourages participants to transform forward-looking technological concepts into practical space applications, ultimately expanding human understanding of the universe through more flexible and capable satellite platforms."
       },
       "source": {
         "id": "nasa",
         "name": "NASA",
         "zh": "NASA",
         "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-19T13:05:00+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "publishedAt": "2026-12-19T07:22:21+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "licenseUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
         "attribution": "NASA；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -188,46 +188,46 @@
     },
     {
       "id": "2026-12-20-5",
-      "sourceIndex": 11,
-      "sourceId": "moa",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "sourceIndex": 21,
+      "sourceId": "un_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+      "publishedAt": "2026-12-14T20:00:00+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "行政院通過老農津貼調增方案，追溯自七月起調高至新台幣一萬元",
-        "en": "Taiwan Raises Farmers' Pension to NT$10,000 with Retroactive Payments"
+        "zh": "蘇丹藍尼羅河州暴力升級，數十萬人流離失所",
+        "en": "Escalating Violence in Sudan’s Blue Nile State Displaces Thousands"
       },
       "summary": {
-        "zh": "農業部宣布老農津貼調增至一萬元並回溯補發，照顧全國超過五十萬名老年農民生活。",
-        "en": "The Cabinet approved an increase in the senior farmers' pension to NT$10,000 per month, benefiting over 500,000 elderly farmers with retroactive implementation."
+        "zh": "蘇丹藍尼羅河州因安全局勢惡化，導致超過25萬人流離失所，其中半數為兒童，人道危機加劇。",
+        "en": "Insecurity in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for half of the victims."
       },
       "content": {
-        "zh": "為落實對老年農民的生活照顧與經濟安全保障，行政院會通過相關社福津貼調增方案，將老農津貼由原先金額調高至每月一萬元，並回溯自七月起實施，預計有數十萬名農民受惠。 這項政策對於穩定農村社會經濟與提升高齡農民的生活福祉具有重要意義。透過主動撥款與預算編列，政府有效減輕基層老年人口的經濟負擔，展現對弱勢與高齡族群的實質照顧。",
-        "en": "Taiwan's Cabinet approved a policy to increase the monthly senior farmers' pension to NT$10,000, retroactive to July, benefiting over 500,000 elderly farmers. The initiative aims to enhance financial security and improve the living standards of rural elders. With funds fully budgeted and distributed automatically to eligible accounts, the measure significantly alleviates financial pressures on farming communities and demonstrates the government's ongoing commitment to social welfare support."
+        "zh": "聯合國兒童基金會（UNICEF）近日發布報告指出，蘇丹藍尼羅河州的安全局勢持續惡化，暴力衝突導致今年已有超過25萬7千人被迫逃離家園。令人擔憂的是，這些流離失所者中約有一半是兒童，他們正面臨極度缺乏食物、清潔水源與醫療照護的困境。衝突不僅摧毀了當地的基礎設施，更讓原本脆弱的社區陷入更深的人道危機。 氣候變遷與資源爭奪往往是加劇此類地區衝突的隱性因素，導致生存環境日益惡劣。聯合國呼籲國際社會關注蘇丹的人道需求，並強調必須立即停止暴力，確保人道救援物資能夠安全抵達受災地區。隨著流離失所人數不斷攀升，當地的人道救援壓力已達臨界點，若無法獲得足夠的國際援助，這些受影響的家庭與兒童將面臨更嚴峻的生存挑戰。",
+        "en": "UNICEF has reported that escalating violence in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for approximately half of those affected. The ongoing conflict has severely disrupted access to food, clean water, and medical care, plunging vulnerable communities into a deepening humanitarian crisis. Climate change and resource scarcity often exacerbate these regional tensions, further degrading living conditions. The UN is urging the international community to prioritize humanitarian aid for Sudan and is calling for an immediate cessation of hostilities to ensure safe access for relief supplies. With displacement numbers rising, the humanitarian situation is reaching a breaking point, leaving thousands of families and children in dire need of support."
       },
       "source": {
-        "id": "moa",
-        "name": "農業部",
-        "zh": "農業部",
-        "en": "農業部",
-        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
-        "publishedAt": "2026-12-17T00:00:00+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "id": "un_africa",
+        "name": "UN News Africa",
+        "zh": "UN News Africa",
+        "en": "UN News Africa",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+        "publishedAt": "2026-12-14T20:00:00+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
-        "attribution": "農業部；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     },
     {
@@ -236,36 +236,36 @@
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-      "publishedAt": "2026-12-20T10:42:53+08:00",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+      "publishedAt": "2026-12-20T10:06:13+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "紐西蘭東豐盛灣男子因非法偷拍遭判刑，隱藏式鏡頭事件引發關注",
-        "en": "New Zealand Man Sentenced for Secretly Filming Colleagues and Club Members"
+        "zh": "紐西蘭Ōpōtiki學童獲贈免費眼鏡，改善學習權益",
+        "en": "Free Glasses Provided to Ōpōtiki Children to Support Education"
       },
       "summary": {
-        "zh": "紐西蘭法院對一名在運動俱樂部與工作場所安裝隱藏鏡頭偷拍的男子進行宣判。",
-        "en": "A court in New Zealand sentenced a man who used hidden cameras disguised in smoke alarms to secretly film women in private spaces."
+        "zh": "紐西蘭Painga計畫為Ōpōtiki學童提供免費眼鏡，解決視力問題對教育造成的障礙。",
+        "en": "The Painga Project is providing free glasses to children in Ōpōtiki, New Zealand, to address vision issues hindering their education."
       },
       "content": {
-        "zh": "紐西蘭東豐盛灣地區發生一起引發社會譁然的非法偷拍案件。一名男子利用藏匿於火災警報器內的隱藏式相機，長期祕密拍攝同事與運動俱樂部成員的私密影像，遭法院依法判處刑責。 此案揭露了數位時代下隱私權遭受侵犯的嚴重問題，引發當地社會對公共場所與工作環境安全防護的深刻反思，並突顯法律對於遏止科技偷拍與保護個人隱私的必要性。",
-        "en": "A New Zealand court sentenced a man from the Eastern Bay of Plenty who used hidden cameras disguised inside smoke alarm bases to secretly film women in private facilities. The disturbing case sparked widespread community concern regarding privacy violations in sports clubs and workplaces. The legal proceedings highlight the urgent need for stringent security measures and legal protections against unauthorized surveillance, reinforcing public awareness around personal privacy rights."
+        "zh": "在紐西蘭的Ōpōtiki地區，一項名為「Painga計畫」的公益行動正積極為當地學童提供免費眼鏡。該計畫發起人指出，許多學童因為視力問題而無法看清教室黑板，這直接影響了他們的學習成效與參與度。透過提供免費的視力檢查與眼鏡，該計畫旨在消除這些教育障礙，確保每位孩子都能享有平等的學習機會。 目前仍有數百名學童在等待協助，這凸顯了偏鄉地區在醫療與教育資源上的匱乏。視力健康不僅是生理問題，更與社會公平息息相關。Painga計畫的努力獲得了社區的廣泛支持，也引發了對兒童健康權益的重視。透過改善學童的視力，不僅能提升他們的學業表現，更能增強其自信心，為未來的發展奠定基礎。該計畫呼籲更多資源投入，以解決偏鄉地區學童的視力健康需求。",
+        "en": "In the Ōpōtiki region of New Zealand, the 'Painga Project' is actively providing free glasses to local schoolchildren. Organizers emphasize that many children struggle to see the classroom board, which significantly hinders their education and participation. By offering free vision screenings and glasses, the project aims to remove these barriers and ensure equal learning opportunities for all students. With hundreds of children still waiting for assistance, the initiative highlights the scarcity of healthcare and educational resources in rural areas. Vision health is a matter of social equity, and the project has garnered community support while raising awareness about children's health rights. Improving vision not only boosts academic performance but also enhances student confidence."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-        "publishedAt": "2026-12-20T10:42:53+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+        "publishedAt": "2026-12-20T10:06:13+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -276,87 +276,87 @@
     },
     {
       "id": "2026-12-20-7",
-      "sourceIndex": 13,
-      "sourceId": "noaa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-      "publishedAt": "2026-12-16T03:27:58+08:00",
+      "sourceIndex": 22,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+      "publishedAt": "2026-12-20T09:41:59+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "NOAA回顧2026海洋科學熱門內容，推廣海洋保育",
-        "en": "NOAA Highlights Most Popular Marine Content of 2026 to Promote Conservation"
+        "zh": "紐西蘭納皮爾車禍導致未出生嬰兒死亡",
+        "en": "Unborn Baby Dies Following Napier Crash"
       },
       "summary": {
-        "zh": "美國國家海洋暨大氣總署（NOAA）整理年度最受歡迎的海洋故事與影像，藉此提升大眾對海洋生態的關注。",
-        "en": "NOAA has released a collection of its most popular marine stories and videos from 2026 to engage the public in ocean conservation."
+        "zh": "紐西蘭納皮爾發生嚴重車禍，造成一名未出生的嬰兒不幸死亡，該路段一度封閉。",
+        "en": "A tragic car crash in Napier, New Zealand, has resulted in the death of an unborn baby, leading to a temporary road closure."
       },
       "content": {
-        "zh": "美國國家海洋暨大氣總署（NOAA）近日發布了2026年度最受歡迎的海洋科學內容回顧。透過一系列精選的影像、故事與社群媒體貼文，NOAA展示了海洋生態的多樣性與科學研究的進展。這些內容不僅記錄了海獅等海洋生物的珍貴畫面，也向大眾傳遞了氣候變遷對海洋環境造成的影響。 NOAA表示，透過這些具吸引力的多媒體素材，旨在拉近科學研究與公眾之間的距離，激發大眾對海洋保育的熱情。在氣候變遷日益嚴峻的背景下，讓民眾了解海洋生態系統的脆弱性至關重要。這些熱門內容成功吸引了廣大關注，不僅提升了公眾的環保意識，也為未來的海洋科學教育與政策推廣奠定了良好的民意基礎。",
-        "en": "NOAA has released a retrospective of its most popular marine science content from 2026, featuring a collection of engaging stories, videos, and social media posts. By highlighting captivating footage of marine life, such as sea lions, and sharing insights from ongoing scientific research, NOAA aims to bridge the gap between complex oceanography and public interest. This initiative serves to raise awareness about the critical state of marine ecosystems amidst ongoing climate change. By making scientific findings more accessible and visually compelling, NOAA hopes to foster a deeper public commitment to ocean conservation and support for sustainable environmental policies in the coming years."
+        "zh": "紐西蘭納皮爾地區於週五下午發生一起嚴重交通事故，導致一名未出生的嬰兒不幸喪生。事故發生在埃斯克代爾（Eskdale）附近的國道二號公路，強大的撞擊力造成了這起令人遺憾的悲劇。事發後，當地警方緊急封鎖該路段進行現場勘查與清理。 這起事故再次引發了紐西蘭社會對於道路安全與駕駛行為的關注。相關部門已針對事故原因展開調查，並呼籲民眾在假期期間務必遵守交通規則，確保行車安全。這起悲劇不僅對受害家庭造成難以抹滅的傷痛，也提醒了公眾在繁忙交通時段保持警覺的重要性。",
+        "en": "A tragic car crash occurred in the Napier region of New Zealand on Friday afternoon, resulting in the death of an unborn baby. The accident took place on State Highway 2 near Eskdale, where the force of the collision led to this devastating outcome. Following the incident, local police temporarily closed the road to conduct a thorough investigation and clear the scene. This tragedy has reignited public concern regarding road safety and driving behavior across New Zealand. Authorities are currently investigating the cause of the crash and have urged motorists to exercise extreme caution and adhere to traffic regulations, especially during the busy holiday season."
       },
       "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-        "publishedAt": "2026-12-16T03:27:58+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+        "publishedAt": "2026-12-20T09:41:59+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "RNZ 來源條款，請以原始來源頁為準"
       }
     }
   ],
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 0,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "CN",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T16:47:52+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Romania",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美中元首年度第四度會晤展開，雙邊關係持續面臨多重關鍵考驗",
-        "en": "US and China Leaders Hold Fourth Meeting Amid Ongoing Bilateral Challenges"
+        "zh": "羅馬尼亞指控俄軍攻擊北約領海貨輪",
+        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
       },
       "summary": {
-        "zh": "美國總統與中國領導人進行本年度第四次會談，雙邊在多項國際與地緣政治議題上持續協商。",
-        "en": "The leaders of the United States and China met for their fourth and final talks of the year, addressing critical hurdles in their complex diplomatic relationship."
+        "zh": "羅馬尼亞政府指控俄羅斯軍隊在該國領海內攻擊三艘貨船，引發歐洲對俄國針對援烏國家的擔憂。",
+        "en": "Romania has accused Russian forces of attacking three cargo ships within its territorial waters, heightening European concerns over Moscow's aggression."
       },
       "content": {
-        "zh": "美國總統與中國領導人於年底進行本年度第四次的高峰會談。雙方在多項棘手的地緣政治及雙邊議題上面對重重考驗，持續尋求管控分歧與維持溝通管道的方式。 這場會晤對於亞太地區乃至全球局勢具有指標性意義。台灣作為美中角力核心區域之一，兩國領導人的互動模式與共識將直接牽動台海安全情勢與區域地緣政治的動向，備受國內外戰略觀察家的高度關注。",
-        "en": "The leaders of the United States and China convened for their fourth and final meeting of the year to address several hurdles in their bilateral relations. This high-level dialogue serves as a critical barometer for major power dynamics and global stability. For regional observers and security analysts, the outcomes and tone of this summit carry significant implications for international diplomacy, strategic competition, and overall geopolitical developments across the Asia-Pacific region as both nations navigate their complex diplomatic and economic ties."
+        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊在該國領海範圍內，對三艘貨船發動了攻擊。這一事件在歐洲引起了廣泛的震驚與關注，因為這不僅是針對商業航運的直接威脅，更被視為俄羅斯對北約成員國主權的挑釁。隨著俄烏衝突持續，俄羅斯對支持烏克蘭的歐洲國家採取了更具侵略性的行動，使得黑海地區的航運安全與地緣政治緊張局勢急劇升溫。 此類針對北約領海的軍事行動，凸顯了衝突外溢的風險。歐洲各國目前正密切監控局勢，並評估如何加強對關鍵基礎設施與海上貿易路線的保護。這起事件不僅考驗北約的集體防禦決心，也讓全球供應鏈對於黑海航線的穩定性感到極度不安，各界擔憂若局勢失控，將對區域能源與糧食運輸造成嚴重衝擊。",
+        "en": "Romania has officially accused Russian forces of attacking three cargo ships within its territorial waters, marking a significant escalation in regional tensions. This incident has sparked widespread alarm across Europe, as it represents a direct challenge to the sovereignty of a NATO member state. As the conflict in Ukraine persists, Russia's increasingly aggressive posture toward nations supporting Kyiv has heightened fears of potential spillover effects. The international community is now closely monitoring the situation, assessing the risks to critical maritime infrastructure and global supply chains. This provocation tests the collective defense resolve of NATO and underscores the growing instability in the Black Sea, raising concerns about the security of vital trade routes and regional energy supplies."
       },
       "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T16:47:52+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -366,40 +366,40 @@
     },
     {
       "id": "2026-12-20-2",
-      "sourceIndex": 25,
+      "sourceIndex": 9,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+      "publishedAt": "2026-12-18T21:59:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台電正式遞交核二廠重啟審查計畫，強調秉持最高安全標準依法辦理",
-        "en": "Taipower Submits Nuclear Plant Restart Plan to Safety Commission"
+        "zh": "台南百貨跳電事件：台電供電正常，用戶設備故障",
+        "en": "Power Outage at Tainan Department Store Caused by Internal Equipment Failure"
       },
       "summary": {
-        "zh": "台電依法向核安會提交核二廠再運轉計畫，並強調將落實自主安全檢查與嚴格審查程序。",
-        "en": "Taipower formally submitted a restart plan for the Second Nuclear Power Plant to safety regulators, emphasizing strict adherence to safety protocols."
+        "zh": "台南市百貨公司發生跳電，台電經查後確認供電系統正常，主因為用戶內部設備故障所致。",
+        "en": "A power outage at a Tainan department store was confirmed by Taipower to be caused by the user's internal equipment, not grid issues."
       },
       "content": {
-        "zh": "台電公司正式將核二廠的再運轉計畫提送至核能安全委員會進行審查。官方表示，此項程序依據相關法規辦理，並不代表廠區已獲准直接重啟，目前正進行全面的自主安全檢查。 此項能源政策的推進對國內電力供應結構與減碳目標具深遠影響。在確保核安的前提下，未來是否能順利重啟將直接衝擊台灣整體的能源供應穩定度、備用容量率以及工業與民生用電規劃。",
-        "en": "Taipower officially submitted the restart plan for the Second Nuclear Power Plant to the Nuclear Safety Commission for regulatory review. The utility stressed that submission does not equal immediate approval, as comprehensive voluntary safety inspections are currently underway. This development is a crucial step in the nation's ongoing energy policy discussions, potentially influencing future power generation capacity, reserve margins, and the overall stability of industrial and residential electricity supplies as officials balance safety standards with electricity demand."
+        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台電公司在第一時間進行了詳細調查。結果顯示，台電的外部供電系統運作完全正常，並無饋線事故。經與該百貨公司聯繫確認，此次停電的主因是百貨公司內部的自備開關設備發生跳脫，導致電力中斷。該公司已於當日下午自行修復並恢復供電。 台電進一步說明，該百貨公司今年已多次發生類似跳電情況，經查皆非台電供電問題，而是用戶內部設備維護不當所致。台電已承諾將提供必要的技術支援，並強烈建議該業者落實自有電力設備的定期檢查與維護，以確保營運穩定並提升整體供電品質，避免類似事件再次影響消費者權益。",
+        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, Taipower conducted an immediate investigation. The utility confirmed that the external power grid was functioning normally and that the incident was caused by the failure of the store's internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that the problems stem from inadequate maintenance of the user's own equipment. Taipower has offered technical support and strongly advised the management to implement regular inspections of their electrical systems to ensure operational stability and prevent future disruptions to their customers."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -410,40 +410,40 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 8,
+      "sourceIndex": 24,
       "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
-      "publishedAt": "2026-12-18T14:37:13+08:00",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+      "publishedAt": "2026-12-17T21:33:49+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "二〇二六台北金融科技展盛大開幕，政院期盼打造智慧永續金融未來",
-        "en": "Taipei Fintech Exhibition Opens with Focus on Smart and Sustainable Finance"
+        "zh": "行政院提名公平會新任委員，強化市場競爭監管",
+        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
       },
       "summary": {
-        "zh": "行政院副院長出席台北金融科技展，肯定金融界與科技創新結合，推動經濟持續成長。",
-        "en": "Taiwan's fintech exhibition kicked off with government leaders praising the integration of digital innovation and financial services to drive economic growth."
+        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，旨在強化公平交易與市場監管效能。",
+        "en": "The Executive Yuan has nominated five new members to the Fair Trade Commission, bringing legal and economic expertise to market regulation."
       },
       "content": {
-        "zh": "「二〇二六台北金融科技展」於台北盛大開幕，行政院副院長出席並指出，臺灣經濟近年持續穩健成長，金融界在支持國家重大投資與中小微企業數位轉型上扮演關鍵角色。 這項活動匯聚眾多國內外金融機構與新創團隊，展示各項前瞻金融應用。透過推動金融科技創新與國際合作，不僅有助於提升台灣金融市場的國際競爭力，也為產業永續發展注入全新動能。",
-        "en": "The FinTech Taipei exhibition officially opened, highlighting digital innovation and smart financial services. Government officials praised the financial sector for supporting national economic growth, small business transformation, and international trade agreements. Featuring numerous domestic and international institutions, the event showcases cutting-edge financial applications designed to foster a more competitive, inclusive, and sustainable economic future, reinforcing Taiwan's position as a key regional hub for financial technology."
+        "zh": "行政院近日宣布完成公平交易委員會委員的提名作業，針對現任委員出缺及任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學背景，並擁有豐富的實務經驗，將有助於公平會未來在處理市場競爭、反壟斷及公平交易案件時，能做出更精確的判斷。 行政院發言人李慧芝指出，蔡文禎將被提名為主任委員，其餘委員則分別負責不同任期。這些新任委員將肩負起維護市場公平競爭秩序的重責大任，特別是在數位經濟與跨國貿易日益複雜的環境下，公平會的角色愈發關鍵。透過此次人事調整，政府期望能進一步提升公平會的專業監管效能，確保國內市場環境的透明與公平，保障消費者與企業的合法權益。",
+        "en": "The Executive Yuan has announced the nomination of five new members to the Fair Trade Commission (FTC) to fill vacancies and replace outgoing commissioners. The nominees, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li, were selected for their extensive expertise in law and economics. Tsai Wen-chen is nominated to serve as the Chairperson. These appointments aim to strengthen the FTC's capacity to regulate market competition and address antitrust issues effectively. As the digital economy and global trade become increasingly complex, the government emphasizes the importance of professional oversight to ensure a transparent and fair market environment, ultimately protecting the interests of both consumers and businesses."
       },
       "source": {
         "id": "tw_ey",
         "name": "行政院",
         "zh": "行政院",
         "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
-        "publishedAt": "2026-12-18T14:37:13+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
         "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -458,36 +458,36 @@
       "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
-      "country": "US",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-19T13:05:00+08:00",
+      "country": "United States",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "publishedAt": "2026-12-19T07:22:21+08:00",
       "category": {
         "zh": "科技與供應鏈",
         "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "NASA發布最新天文攝影紀錄，透過針孔全景影像展現宇宙奧祕",
-        "en": "NASA Features Unique Pinhole Panorama Solargraph in Daily Astronomy Picture"
+        "zh": "NASA啟動小型衛星技術合作計畫",
+        "en": "NASA Launches SmallSat Technology Partnership Program"
       },
       "summary": {
-        "zh": "NASA每日天文圖片欄位展出獨特的針孔全景日照圖，持續向大眾推廣天文科學。",
-        "en": "NASA's Astronomy Picture of the Day showcased a captivating pinhole panorama solargraph, highlighting ongoing public engagement with space science."
+        "zh": "NASA發布小型衛星技術合作徵求案，旨在推動早期階段的太空技術創新與研發。",
+        "en": "NASA has released a solicitation for SmallSat technology partnerships to foster early-stage innovation in space exploration."
       },
       "content": {
-        "zh": "美國國家航空暨太空總署（NASA）在其每日天文圖片專欄中，發布了一幅名為「針孔全景日照圖」的特色影像。該影像透過獨特的攝影手法記錄時間與光影的軌跡。 這類天文與光學應用的分享，不僅激發大眾對宇宙科學的好奇心，也間接反映出精密光學與影像擷取技術在科學研究中的持續應用，為全球科研領域提供豐富的視覺與數據參考資源。",
-        "en": "NASA's Astronomy Picture of the Day featured a captivating pinhole panorama solargraph, capturing the passage of time and light through innovative photographic techniques. This daily feature continues to inspire public interest in space exploration and astronomy. By highlighting such creative scientific imagery, the agency reinforces the importance of optical technology and observational methods in deepening our understanding of the cosmos and supporting broader educational outreach initiatives."
+        "zh": "美國國家航空暨太空總署（NASA）近日正式發布了「早期階段創新—小型衛星技術合作計畫」（ESI26-STP）的徵求案。此計畫作為NASA「2026年太空技術研究、開發、演示與注入」（SpaceTech REDDI 2026）框架下的重要組成部分，旨在鼓勵學術界與產業界投入小型衛星技術的早期研發，推動太空探索領域的技術突破。 透過此項合作計畫，NASA希望能夠加速小型衛星在低成本、高效率太空任務中的應用。隨著小型衛星技術的成熟，未來將能更靈活地執行科學觀測、通訊與技術驗證任務。此舉不僅展現了NASA對於推動太空產業創新的承諾，也為全球太空科技供應鏈提供了新的發展契機，鼓勵各界共同參與，將前瞻性的技術概念轉化為實際的太空應用，進一步拓展人類對宇宙的認知。",
+        "en": "NASA has officially released the solicitation for the 'Early Stage Innovations – SmallSat Technology Partnerships' (ESI26-STP) program. As part of the broader 'SpaceTech REDDI 2026' initiative, this program aims to foster collaboration between academia and industry to drive early-stage innovation in small satellite technology. By supporting these research efforts, NASA seeks to accelerate the development of cost-effective and highly efficient small satellite missions. This initiative highlights NASA's commitment to advancing space technology and provides new opportunities for the global space supply chain. The program encourages participants to transform forward-looking technological concepts into practical space applications, ultimately expanding human understanding of the universe through more flexible and capable satellite platforms."
       },
       "source": {
         "id": "nasa",
         "name": "NASA",
         "zh": "NASA",
         "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-19T13:05:00+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "publishedAt": "2026-12-19T07:22:21+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "licenseUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
         "attribution": "NASA；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -498,46 +498,46 @@
     },
     {
       "id": "2026-12-20-5",
-      "sourceIndex": 11,
-      "sourceId": "moa",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "sourceIndex": 21,
+      "sourceId": "un_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+      "publishedAt": "2026-12-14T20:00:00+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "行政院通過老農津貼調增方案，追溯自七月起調高至新台幣一萬元",
-        "en": "Taiwan Raises Farmers' Pension to NT$10,000 with Retroactive Payments"
+        "zh": "蘇丹藍尼羅河州暴力升級，數十萬人流離失所",
+        "en": "Escalating Violence in Sudan’s Blue Nile State Displaces Thousands"
       },
       "summary": {
-        "zh": "農業部宣布老農津貼調增至一萬元並回溯補發，照顧全國超過五十萬名老年農民生活。",
-        "en": "The Cabinet approved an increase in the senior farmers' pension to NT$10,000 per month, benefiting over 500,000 elderly farmers with retroactive implementation."
+        "zh": "蘇丹藍尼羅河州因安全局勢惡化，導致超過25萬人流離失所，其中半數為兒童，人道危機加劇。",
+        "en": "Insecurity in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for half of the victims."
       },
       "content": {
-        "zh": "為落實對老年農民的生活照顧與經濟安全保障，行政院會通過相關社福津貼調增方案，將老農津貼由原先金額調高至每月一萬元，並回溯自七月起實施，預計有數十萬名農民受惠。 這項政策對於穩定農村社會經濟與提升高齡農民的生活福祉具有重要意義。透過主動撥款與預算編列，政府有效減輕基層老年人口的經濟負擔，展現對弱勢與高齡族群的實質照顧。",
-        "en": "Taiwan's Cabinet approved a policy to increase the monthly senior farmers' pension to NT$10,000, retroactive to July, benefiting over 500,000 elderly farmers. The initiative aims to enhance financial security and improve the living standards of rural elders. With funds fully budgeted and distributed automatically to eligible accounts, the measure significantly alleviates financial pressures on farming communities and demonstrates the government's ongoing commitment to social welfare support."
+        "zh": "聯合國兒童基金會（UNICEF）近日發布報告指出，蘇丹藍尼羅河州的安全局勢持續惡化，暴力衝突導致今年已有超過25萬7千人被迫逃離家園。令人擔憂的是，這些流離失所者中約有一半是兒童，他們正面臨極度缺乏食物、清潔水源與醫療照護的困境。衝突不僅摧毀了當地的基礎設施，更讓原本脆弱的社區陷入更深的人道危機。 氣候變遷與資源爭奪往往是加劇此類地區衝突的隱性因素，導致生存環境日益惡劣。聯合國呼籲國際社會關注蘇丹的人道需求，並強調必須立即停止暴力，確保人道救援物資能夠安全抵達受災地區。隨著流離失所人數不斷攀升，當地的人道救援壓力已達臨界點，若無法獲得足夠的國際援助，這些受影響的家庭與兒童將面臨更嚴峻的生存挑戰。",
+        "en": "UNICEF has reported that escalating violence in Sudan’s Blue Nile state has displaced over 257,000 people this year, with children accounting for approximately half of those affected. The ongoing conflict has severely disrupted access to food, clean water, and medical care, plunging vulnerable communities into a deepening humanitarian crisis. Climate change and resource scarcity often exacerbate these regional tensions, further degrading living conditions. The UN is urging the international community to prioritize humanitarian aid for Sudan and is calling for an immediate cessation of hostilities to ensure safe access for relief supplies. With displacement numbers rising, the humanitarian situation is reaching a breaking point, leaving thousands of families and children in dire need of support."
       },
       "source": {
-        "id": "moa",
-        "name": "農業部",
-        "zh": "農業部",
-        "en": "農業部",
-        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
-        "publishedAt": "2026-12-17T00:00:00+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "id": "un_africa",
+        "name": "UN News Africa",
+        "zh": "UN News Africa",
+        "en": "UN News Africa",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+        "publishedAt": "2026-12-14T20:00:00+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
-        "attribution": "農業部；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     },
     {
@@ -546,36 +546,36 @@
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-      "publishedAt": "2026-12-20T10:42:53+08:00",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+      "publishedAt": "2026-12-20T10:06:13+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "紐西蘭東豐盛灣男子因非法偷拍遭判刑，隱藏式鏡頭事件引發關注",
-        "en": "New Zealand Man Sentenced for Secretly Filming Colleagues and Club Members"
+        "zh": "紐西蘭Ōpōtiki學童獲贈免費眼鏡，改善學習權益",
+        "en": "Free Glasses Provided to Ōpōtiki Children to Support Education"
       },
       "summary": {
-        "zh": "紐西蘭法院對一名在運動俱樂部與工作場所安裝隱藏鏡頭偷拍的男子進行宣判。",
-        "en": "A court in New Zealand sentenced a man who used hidden cameras disguised in smoke alarms to secretly film women in private spaces."
+        "zh": "紐西蘭Painga計畫為Ōpōtiki學童提供免費眼鏡，解決視力問題對教育造成的障礙。",
+        "en": "The Painga Project is providing free glasses to children in Ōpōtiki, New Zealand, to address vision issues hindering their education."
       },
       "content": {
-        "zh": "紐西蘭東豐盛灣地區發生一起引發社會譁然的非法偷拍案件。一名男子利用藏匿於火災警報器內的隱藏式相機，長期祕密拍攝同事與運動俱樂部成員的私密影像，遭法院依法判處刑責。 此案揭露了數位時代下隱私權遭受侵犯的嚴重問題，引發當地社會對公共場所與工作環境安全防護的深刻反思，並突顯法律對於遏止科技偷拍與保護個人隱私的必要性。",
-        "en": "A New Zealand court sentenced a man from the Eastern Bay of Plenty who used hidden cameras disguised inside smoke alarm bases to secretly film women in private facilities. The disturbing case sparked widespread community concern regarding privacy violations in sports clubs and workplaces. The legal proceedings highlight the urgent need for stringent security measures and legal protections against unauthorized surveillance, reinforcing public awareness around personal privacy rights."
+        "zh": "在紐西蘭的Ōpōtiki地區，一項名為「Painga計畫」的公益行動正積極為當地學童提供免費眼鏡。該計畫發起人指出，許多學童因為視力問題而無法看清教室黑板，這直接影響了他們的學習成效與參與度。透過提供免費的視力檢查與眼鏡，該計畫旨在消除這些教育障礙，確保每位孩子都能享有平等的學習機會。 目前仍有數百名學童在等待協助，這凸顯了偏鄉地區在醫療與教育資源上的匱乏。視力健康不僅是生理問題，更與社會公平息息相關。Painga計畫的努力獲得了社區的廣泛支持，也引發了對兒童健康權益的重視。透過改善學童的視力，不僅能提升他們的學業表現，更能增強其自信心，為未來的發展奠定基礎。該計畫呼籲更多資源投入，以解決偏鄉地區學童的視力健康需求。",
+        "en": "In the Ōpōtiki region of New Zealand, the 'Painga Project' is actively providing free glasses to local schoolchildren. Organizers emphasize that many children struggle to see the classroom board, which significantly hinders their education and participation. By offering free vision screenings and glasses, the project aims to remove these barriers and ensure equal learning opportunities for all students. With hundreds of children still waiting for assistance, the initiative highlights the scarcity of healthcare and educational resources in rural areas. Vision health is a matter of social equity, and the project has garnered community support while raising awareness about children's health rights. Improving vision not only boosts academic performance but also enhances student confidence."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
-        "publishedAt": "2026-12-20T10:42:53+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+        "publishedAt": "2026-12-20T10:06:13+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -586,62 +586,62 @@
     },
     {
       "id": "2026-12-20-7",
-      "sourceIndex": 13,
-      "sourceId": "noaa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-      "publishedAt": "2026-12-16T03:27:58+08:00",
+      "sourceIndex": 22,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+      "publishedAt": "2026-12-20T09:41:59+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "NOAA回顧2026海洋科學熱門內容，推廣海洋保育",
-        "en": "NOAA Highlights Most Popular Marine Content of 2026 to Promote Conservation"
+        "zh": "紐西蘭納皮爾車禍導致未出生嬰兒死亡",
+        "en": "Unborn Baby Dies Following Napier Crash"
       },
       "summary": {
-        "zh": "美國國家海洋暨大氣總署（NOAA）整理年度最受歡迎的海洋故事與影像，藉此提升大眾對海洋生態的關注。",
-        "en": "NOAA has released a collection of its most popular marine stories and videos from 2026 to engage the public in ocean conservation."
+        "zh": "紐西蘭納皮爾發生嚴重車禍，造成一名未出生的嬰兒不幸死亡，該路段一度封閉。",
+        "en": "A tragic car crash in Napier, New Zealand, has resulted in the death of an unborn baby, leading to a temporary road closure."
       },
       "content": {
-        "zh": "美國國家海洋暨大氣總署（NOAA）近日發布了2026年度最受歡迎的海洋科學內容回顧。透過一系列精選的影像、故事與社群媒體貼文，NOAA展示了海洋生態的多樣性與科學研究的進展。這些內容不僅記錄了海獅等海洋生物的珍貴畫面，也向大眾傳遞了氣候變遷對海洋環境造成的影響。 NOAA表示，透過這些具吸引力的多媒體素材，旨在拉近科學研究與公眾之間的距離，激發大眾對海洋保育的熱情。在氣候變遷日益嚴峻的背景下，讓民眾了解海洋生態系統的脆弱性至關重要。這些熱門內容成功吸引了廣大關注，不僅提升了公眾的環保意識，也為未來的海洋科學教育與政策推廣奠定了良好的民意基礎。",
-        "en": "NOAA has released a retrospective of its most popular marine science content from 2026, featuring a collection of engaging stories, videos, and social media posts. By highlighting captivating footage of marine life, such as sea lions, and sharing insights from ongoing scientific research, NOAA aims to bridge the gap between complex oceanography and public interest. This initiative serves to raise awareness about the critical state of marine ecosystems amidst ongoing climate change. By making scientific findings more accessible and visually compelling, NOAA hopes to foster a deeper public commitment to ocean conservation and support for sustainable environmental policies in the coming years."
+        "zh": "紐西蘭納皮爾地區於週五下午發生一起嚴重交通事故，導致一名未出生的嬰兒不幸喪生。事故發生在埃斯克代爾（Eskdale）附近的國道二號公路，強大的撞擊力造成了這起令人遺憾的悲劇。事發後，當地警方緊急封鎖該路段進行現場勘查與清理。 這起事故再次引發了紐西蘭社會對於道路安全與駕駛行為的關注。相關部門已針對事故原因展開調查，並呼籲民眾在假期期間務必遵守交通規則，確保行車安全。這起悲劇不僅對受害家庭造成難以抹滅的傷痛，也提醒了公眾在繁忙交通時段保持警覺的重要性。",
+        "en": "A tragic car crash occurred in the Napier region of New Zealand on Friday afternoon, resulting in the death of an unborn baby. The accident took place on State Highway 2 near Eskdale, where the force of the collision led to this devastating outcome. Following the incident, local police temporarily closed the road to conduct a thorough investigation and clear the scene. This tragedy has reignited public concern regarding road safety and driving behavior across New Zealand. Authorities are currently investigating the cause of the crash and have urged motorists to exercise extreme caution and adhere to traffic regulations, especially during the busy holiday season."
       },
       "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-        "publishedAt": "2026-12-16T03:27:58+08:00",
-        "accessedAt": "2026-12-20T12:33:30+08:00",
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+        "publishedAt": "2026-12-20T09:41:59+08:00",
+        "accessedAt": "2026-12-20T12:48:43+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "RNZ 來源條款，請以原始來源頁為準"
       }
     }
   ],
   "taiwanImpact": {
-    "security": "無直接影響。烏克蘭佔領區的教育政策屬於歐洲區域衝突，與台灣的地緣政治環境無直接關聯。",
-    "energy": "台南百貨跳電事件反映出商業用戶內部設備維護的重要性，與台電供電穩定性無關，對國家整體能源政策無直接影響。",
-    "finance": "公平會委員提名案有助於維持台灣市場競爭秩序，確保產業政策與反壟斷法規的穩定執行，對金融市場監管有正面意義。",
-    "tech": "深偽技術的全球氾濫對台灣的數位資訊安全構成潛在威脅，需強化社會對假訊息的辨識能力，以維護民主社會的信任基礎。",
-    "conclusion": "本期新聞顯示台灣在能源管理與市場監管上持續精進，同時需警惕全球數位威脅對社會穩定帶來的挑戰。"
+    "security": "德國對極右翼政黨的審查顯示歐洲政治極端化趨勢，台灣需密切關注此類政治變動對歐盟對中政策及區域安全合作的潛在影響。",
+    "energy": "農業部穩定雞蛋供應的措施顯示政府對民生物價的控管，台灣能源與糧食進口依賴度高，需持續監控國際供應鏈波動以維持國內穩定。",
+    "finance": "肯亞硬幣竊案凸顯國際金融物流風險，台灣作為貿易導向經濟體，應強化跨境貿易與金融資產運輸的安全性與風險管理機制。",
+    "tech": "NASA的小型衛星技術合作計畫為全球太空產業提供機會，台灣在半導體與精密製造具優勢，應積極爭取參與國際太空供應鏈合作。",
+    "conclusion": "本期新聞顯示全球面臨政治極端化、供應鏈風險與數位倫理挑戰。台灣應強化國內民生韌性，並利用科技優勢深化國際合作，以應對多變的國際局勢。"
   },
   "taiwanImpactEn": {
-    "security": "No direct impact. The educational policies in occupied Ukraine are specific to the European conflict and do not directly affect Taiwan's geopolitical situation.",
-    "energy": "The power outage in Tainan highlights the importance of internal equipment maintenance for commercial users and does not reflect on Taipower's grid stability or national energy policy.",
-    "finance": "The nomination of new FTC members helps maintain fair market competition and ensures the stable enforcement of antitrust regulations, which is positive for financial market oversight.",
-    "tech": "The global rise of deepfake technology poses a potential threat to Taiwan's information security, necessitating stronger public awareness to protect democratic trust.",
-    "conclusion": "The news indicates that Taiwan is making progress in energy management and market regulation while remaining vigilant against global digital threats to social stability."
+    "security": "Germany's scrutiny of the far-right party reflects a trend of political polarization in Europe; Taiwan must monitor how such shifts impact EU-China policy and regional security cooperation.",
+    "energy": "The Ministry of Agriculture's efforts to stabilize egg supply demonstrate government control over livelihood prices. Given Taiwan's reliance on energy and food imports, monitoring global supply chain fluctuations is crucial.",
+    "finance": "The Kenyan coin theft highlights risks in international financial logistics. As a trade-oriented economy, Taiwan should strengthen security and risk management for cross-border trade and asset transport.",
+    "tech": "NASA's SmallSat partnership program offers global opportunities. With strengths in semiconductors and precision manufacturing, Taiwan should actively seek participation in international space supply chains.",
+    "conclusion": "This edition highlights global challenges in political polarization, supply chain risks, and digital ethics. Taiwan should enhance domestic resilience and leverage its technological strengths to deepen international cooperation."
   },
   "fallbackUsed": false,
   "fallbackCount": 0,
