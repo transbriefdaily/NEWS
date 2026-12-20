@@ -6,52 +6,52 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T13:49:48+08:00",
+  "updatedAt": "2026-12-20T13:59:04+08:00",
   "date": "2026-12-20",
-  "hook": "全球地緣政治緊張與能源供應鏈變動持續，美國對伊朗與古巴實施新制裁，同時台灣中油維持油價凍漲以平抑民生通膨。",
+  "hook": "本版聚焦全球深偽技術威脅與AI治理挑戰，反映虛擬造假氾濫對事實認定與社會信任的深刻衝擊。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 27,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "Asia",
-      "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-      "publishedAt": "2026-12-19T01:41:01+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "UA",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T23:59:59+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國擴大制裁伊朗石油貿易",
-        "en": "US Expands Sanctions on Iranian Petroleum Trade"
+        "zh": "烏克蘭鎖定基輔汽車炸彈案嫌犯，通緝涉恐嫌疑人",
+        "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
       },
       "summary": {
-        "zh": "美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。",
-        "en": "The US has imposed new sanctions on entities involved in Iran's petroleum and petrochemical trade to disrupt funding for regional instability."
+        "zh": "烏克蘭當局已查明基輔一起炸彈襲擊案的嫌疑人身分，該案導致一名高級將領不幸身亡。",
+        "en": "Ukrainian authorities have identified a suspect in the Kyiv car bombing that killed a senior military general, as terrorism charges are prepared."
       },
       "content": {
-        "zh": "美國國務院宣布針對伊朗的石油與石化產品貿易實施新一輪制裁，這是「經濟放逐行動」的一部分。美方指控伊朗政權利用這些非法貿易所得的資金，在區域內支持恐怖主義活動並壓迫國內民眾。透過切斷這些經濟命脈，美國試圖削弱伊朗政權的對外擴張能力，並對其破壞區域穩定的行為施加壓力。 此舉顯示美國在中東地區的強硬外交立場，試圖透過金融手段孤立伊朗。對於國際市場而言，此舉可能進一步加劇中東地緣政治的緊張局勢，並對全球能源供應的穩定性帶來潛在風險，各國將密切關注伊朗後續的報復措施以及對國際油價的連鎖反應。",
-        "en": "The U.S. Department of State has announced a new round of sanctions targeting Iran's petroleum and petrochemical trade as part of 'Operation Economic Outcast.' Washington accuses the Iranian regime of using illicit revenues from these exports to fund terrorism and suppress domestic dissent. By severing these economic lifelines, the U.S. aims to weaken the regime's capacity for regional aggression. This move underscores a hardening of U.S. foreign policy in the Middle East, potentially increasing geopolitical tensions. International markets are closely monitoring the situation, as the sanctions could disrupt global energy supplies and trigger retaliatory measures from Tehran, further complicating the already volatile regional security landscape."
+        "zh": "烏克蘭官方於近日宣布，已成功鎖定一起發生在首都基輔的汽車炸彈襲擊事件嫌疑人。該起爆炸事件造成一名烏克蘭高級將領不幸身亡，震動了當地社會與軍方高層。調查人員表示，雖然目前尚未公開涉案男子的真實姓名，但正準備以恐怖主義相關罪名對其實施缺席起訴。 此事件凸顯了戰時狀態下國內安全防護面臨的嚴峻考驗，也反映出敵對勢力針對高階軍政人物的定點清除威脅依然存在。烏國安全部門正加緊追查幕後主使與潛在網絡，以防範類似暗殺行動再次發生，同時對穩定前線與後方士氣具有重要政治與戰略意義。",
+        "en": "Ukrainian officials have successfully identified a suspect linked to a deadly car bombing in Kyiv that claimed the life of a senior military general. Investigators have not yet publicly released the name of the individual they intend to charge in absentia with terrorism offenses, but the incident has underscored ongoing domestic security vulnerabilities amid the ongoing conflict. Authorities are intensifying efforts to dismantle potential threat networks and prevent further targeted attacks against high-ranking military and government figures, as national security remains on high alert."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "publishedAt": "2026-12-19T01:41:01+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T23:59:59+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
@@ -61,35 +61,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+      "publishedAt": "2026-12-18T16:12:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台灣油價維持凍漲，中油吸收逾四元成本",
-        "en": "Taiwan Freezes Fuel Prices to Curb Inflation"
+        "zh": "台電正式遞交核二廠再運轉計畫，強調堅守核安依法審查",
+        "en": "Taipower Submits Nuclear Plant Two Restart Plan to Safety Authority"
       },
       "summary": {
-        "zh": "受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。",
-        "en": "CPC Corporation Taiwan has frozen fuel prices for the 32nd time this year, absorbing significant costs to maintain domestic price stability."
+        "zh": "台電依規定將核二廠再運轉計畫送交核安會審查，強調程序不代表重啟，未來將秉持核安第一原則進行嚴格檢查。",
+        "en": "Taipower has officially submitted a restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission, emphasizing safety compliance."
       },
       "content": {
-        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。儘管國際能源總署調降明年全球石油過剩量，且中東海域油輪遇襲風險增加導致油價震盪，但為照顧民生並平穩物價，政府採取擴大貨物稅減徵及中油加碼吸收措施，合計汽油每公升吸收4.5元、柴油吸收4.2元。 這是國內油價今年第32度凍漲。此政策旨在減輕民眾與企業的能源成本負擔，避免國際油價波動直接衝擊國內物價水準。中油表示將持續監控國際政經情勢，配合政府政策滾動檢討，確保國內油品市場供應穩定，並維持亞鄰最低價的競爭優勢。",
-        "en": "CPC Corporation Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Despite market volatility driven by concerns over Middle East shipping security and revised global oil supply forecasts, the government is prioritizing domestic price stability. By expanding tax reductions and having CPC absorb 4.5 TWD per liter for gasoline and 4.2 TWD for diesel, the government aims to shield consumers from inflationary pressures. This marks the 32nd fuel price freeze this year. CPC will continue to monitor global market trends to ensure a stable supply while maintaining competitive fuel prices in the region."
+        "zh": "台灣電力公司於日前正式向核能安全委員會遞交核二廠的再運轉計畫，引發社會對未來能源政策與電力供應的廣泛討論。台電對外說明，此次送審純粹是依照相關法規進行的法定程序，提交計畫並不等同於機組已經獲得重啟許可，目前廠區仍持續進行自主安全檢查。 台電強調，未來將以「核安第一」作為最高指導原則，以極端嚴謹與務實的態度完成各項設施設備的檢查、評估及必要的改善工程。唯有在所有作業程序完全符合法規與安全標準，並獲核安會審查通過且正式換發運轉執照後，機組才有可能重新投入發電行列，以兼顧供電穩定與公眾安全。",
+        "en": "Taipower has officially submitted the restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission for regulatory review. Company officials clarified that submitting this plan does not imply immediate approval for restarting the facility, as the plant is currently undergoing rigorous internal safety checks. Taipower reiterated its commitment to prioritizing nuclear safety above all else, pledging to complete all evaluations and necessary technical improvements under strict regulatory oversight before any future commercial operation can be considered."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,129 +100,41 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 20,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-      "publishedAt": "2026-12-19T04:30:13+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "美國制裁古巴金融與能源產業",
-        "en": "US Sanctions Cuban Financial and Energy Entities"
-      },
-      "summary": {
-        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
-        "en": "The U.S. has sanctioned five individuals and eleven entities in Cuba to undermine the regime's control over financial and industrial sectors."
-      },
-      "content": {
-        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
-        "en": "Secretary of State Marco Rubio has announced sanctions against five individuals and eleven entities in Cuba, pursuant to an executive order signed by President Trump. These targets are primarily involved in Cuba's financial services, industrial manufacturing, and energy sectors. The U.S. alleges that these entities facilitate the regime's control over the economy and threaten U.S. national security. This action is intended to further isolate the Cuban government and restrict its access to international financial resources. By targeting these economic pillars, the U.S. aims to pressure the regime to reform its domestic policies, potentially impacting Cuba's future international trade relations."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-        "publishedAt": "2026-12-19T04:30:13+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
-        "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-4",
-      "sourceIndex": 19,
-      "sourceId": "moea",
-      "region": "TW",
+      "sourceIndex": 12,
+      "sourceId": "bbc_china",
+      "region": "CN",
       "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-      "publishedAt": "2026-12-18T15:00:00+08:00",
+      "country": "US",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:30:26+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "投資臺灣方案助攻，尖點與達邁導入AI升級",
-        "en": "Taiwanese Firms Leverage AI for Industrial Upgrading"
+        "zh": "美國國會通過法案，擬禁止中國車輛銷售至二〇四二年",
+        "en": "U.S. Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042"
       },
       "summary": {
-        "zh": "尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。",
-        "en": "Jian Ding and Taimide Tech are expanding operations in Taiwan, integrating AI into production lines to boost efficiency and sustainability."
+        "zh": "美國國會議員投票通過立法，計畫長期禁止中國製造的車輛銷售，儘管目前已有高額關稅限制。",
+        "en": "U.S. lawmakers have approved a legislative measure aiming to ban the sale of Chinese vehicles until 2042, reinforcing existing tariff barriers."
       },
       "content": {
-        "zh": "投資臺灣事務所通過尖點科技與達邁科技的擴大投資案。尖點科技規劃於桃園與新北增設智能化產線，導入AI設計開發數據系統，以滿足高階PCB與IC載板市場需求；達邁科技則投入9.5億元升級新竹產線，並運用AI平台優化製程管理，提升聚醯亞胺薄膜的生產效率。 這兩家企業的投資案不僅強化了臺灣在電子材料與精密加工領域的供應鏈優勢，更透過導入AI技術與綠色節能設施，實現產業升級與減碳目標。截至目前，投資臺灣三大方案已吸引超過3兆元資金，創造大量就業機會，顯示臺灣科技產業在面對全球競爭時，正積極透過數位轉型與智慧製造鞏固核心競爭力。",
-        "en": "The 'Invest in Taiwan' office has approved expansion plans for Jian Ding Technology and Taimide Tech. Jian Ding plans to establish intelligent production lines in Taoyuan and New Taipei, integrating AI to meet the growing demand for high-end PCB and IC substrate manufacturing. Meanwhile, Taimide Tech is investing 950 million TWD to upgrade its Hsinchu facility, utilizing AI platforms to optimize production efficiency for polyimide films. These investments strengthen Taiwan's supply chain in electronic materials and precision manufacturing. By adopting AI and green energy solutions, these firms are enhancing their competitiveness and sustainability, contributing to the broader success of the 'Invest in Taiwan' initiative."
+        "zh": "美國國會議員於近日通過了一項備受關注的立法議案，計畫禁止中國製車輛在美國市場銷售直至二〇四二年。分析人士指出，由於美國先前已對中國汽車徵收了極高的懲罰性關稅，導致中國車輛實際上已經很難進入美國市場，因此這項立法在很大程度上被視為一項象徵性意味濃厚的政治表態。 儘管如此，此舉依然凸顯了華盛頓在汽車製造、自動駕駛技術及車載軟體供應鏈等關鍵領域，對中國科技與產業競爭力的強烈戒心。這項禁令預料將進一步鞏固中美兩國在先進交通科技與供應鏈脫鉤方面的長期對立態勢。",
+        "en": "U.S. lawmakers have voted to approve a legislative measure aiming to ban the sale of Chinese vehicles in the United States until 2042. While the measure remains largely symbolic since Chinese automobiles are already effectively blocked from the American market by high existing tariffs, it highlights ongoing legislative efforts to restrict technological integration and trade in the automotive sector. This policy stance underscores Washington's broader strategic focus on securing domestic supply chains and addressing technological competition with China."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "publishedAt": "2026-12-18T15:00:00+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 15,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重財務負擔",
-        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
-        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
-      },
-      "content": {
-        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
-        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T00:30:26+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -231,41 +143,129 @@
       }
     },
     {
-      "id": "2026-12-20-6",
+      "id": "2026-12-20-4",
+      "sourceIndex": 6,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+      "publishedAt": "2026-12-20T13:41:25+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "澳洲沿海社區舉辦衝浪紀念活動，悼念鯊魚攻擊事件罹難者",
+        "en": "Community Holds Paddle-Out Memorial for Shark Attack Victim in Australia"
+      },
+      "summary": {
+        "zh": "澳洲新南威爾斯州海岸社區舉行集體下水紀念儀式，追思日前因大白鯊攻擊而不幸身亡的當地居民。",
+        "en": "Hundreds of community members gathered on the Australian coast for a paddle-out memorial to honor a recent shark attack victim."
+      },
+      "content": {
+        "zh": "澳洲新南威爾斯州遠南海岸社區於近日舉行了一場感人的集體衝浪紀念活動，數百名居民與衝浪愛好者紛紛划著衝浪板出海，共同悼念日前在此地遭遇大白鯊襲擊身亡的菲利普·戴維斯。這起悲劇發生在本月初，當時在當地引發了極大的震撼與悲痛。 主辦活動的社區代表表示，透過這種傳統的海洋告別儀式，不僅能表達對死者的深切哀悼，也幫助當地居民在經歷創傷後凝聚彼此的力量、相互支持以度過艱難時刻。隨著夏季水上活動頻繁，該事件也再次喚起大眾對沿海生態安全及防範措施的關注與討論。",
+        "en": "Coastal communities in New South Wales, Australia, recently gathered for a large paddle-out memorial to honor Phillip Davies, who was tragically killed in a great white shark attack earlier this month. Hundreds of participants took to the water on surfboards in a traditional tribute to support the grieving community and remember the victim. The emotional gathering highlighted local solidarity in the wake of the tragedy while drawing attention to beach safety and marine wildlife management during the warmer months."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+        "publishedAt": "2026-12-20T13:41:25+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
       "sourceIndex": 5,
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
-      "country": "FJ",
-      "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-      "publishedAt": "2026-12-20T13:15:56+08:00",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+      "publishedAt": "2026-12-20T10:42:53+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "前斐濟短跑選手致力培育庫克群島新秀",
-        "en": "Former Fijian Sprinter Coaches Next Generation in Cook Islands"
+        "zh": "紐西蘭男子涉嫌在更衣室偷拍同事與俱樂部成員，遭到法院判刑",
+        "en": "New Zealand Man Sentenced for Secretly Filming Women in Sports Club"
       },
       "summary": {
-        "zh": "前斐濟短跑選手Sera Tuinalase轉任教練，專注於發掘並培育庫克群島的下一代田徑人才。",
-        "en": "Sera Tuinalase, a former Fijian sprinter, is now coaching young athletes in the Cook Islands to build a strong future for the sport."
+        "zh": "紐西蘭豐盛灣一名男子因在體育俱樂部及工作場所的煙霧偵測器中藏匿攝影機秘密拍攝女性淋浴遭判刑。",
+        "en": "A man in New Zealand's Bay of Plenty has been sentenced for hiding cameras in smoke alarms to secretly film women showering."
       },
       "content": {
-        "zh": "前斐濟短跑名將Sera Tuinalase目前在庫克群島擔任田徑教練，致力於培育當地的年輕運動員。她希望透過自身的專業經驗，協助這些年輕選手提升技術，並為庫克群島的田徑運動注入新活力，讓他們能在未來的國際賽事中傳承運動精神。 Tuinalase強調，培養運動員不僅是為了競技成績，更是為了建立他們的自信心與紀律。她正積極發掘島上的潛力新秀，並規劃系統性的訓練課程。這項計畫不僅對庫克群島的體育發展具有重要意義，也展現了太平洋島國運動員之間跨國界的經驗傳承與合作，為區域體育文化交流增添了正面影響。",
-        "en": "Former Fijian sprinter Sera Tuinalase is currently working as an athletics coach in the Cook Islands, focusing on developing the next generation of local talent. She aims to leverage her professional experience to help young athletes improve their skills and bring new energy to the sport, ensuring a strong future for Cook Islands athletics on the international stage. Tuinalase emphasizes that coaching is not just about competitive results but also about building confidence and discipline. Her systematic training programs are crucial for the development of sports in the Cook Islands and highlight the spirit of collaboration and knowledge sharing among Pacific Island athletes."
+        "zh": "紐西蘭豐盛灣地區發生一起令人髮指的偷拍隱私案件，一名男子因在當地體育俱樂部及工作場所的女性淋浴間內，利用藏匿於煙霧偵測器基座中的隱蔽攝影機祕密拍攝女性洗澡畫面，近日被法院依法判處刑罰。這起案件曝光後，在當地引發了社會各界的強烈譴責與對公共場所隱私安全的擔憂。 法官在審理時指出被告嚴重背叛了同事與俱樂部成員的信任，對受害者造成了難以磨滅的精神創傷。此事件也促使紐西蘭各地公共設施與體育機構重新檢視並加強安全巡查機制，以防範類似侵犯隱私的不法行為再度發生，保障公民的基本權利。",
+        "en": "A man in New Zealand's Eastern Bay of Plenty has been sentenced by a court for secretly filming women showering at a local sports club and workplace using cameras hidden inside smoke alarm bases. The unsettling privacy violation sparked widespread public outrage and concern over the security of private spaces in community facilities. The judicial ruling underscored the severity of breaching personal trust and privacy, prompting local organizations to enhance security and surveillance checks to protect members."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "publishedAt": "2026-12-20T13:15:56+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "publishedAt": "2026-12-20T10:42:53+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 16,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+      "publishedAt": "2026-12-20T09:41:59+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "紐西蘭車禍悲劇，胎兒不幸喪生",
+        "en": "Tragic Road Accident in New Zealand Results in Fetal Death"
+      },
+      "summary": {
+        "zh": "紐西蘭納皮爾發生嚴重車禍，導致一名未出生的胎兒死亡，引發社會對交通安全的關注。",
+        "en": "A severe car crash in Napier, New Zealand, has resulted in the tragic death of an unborn baby, highlighting road safety concerns."
+      },
+      "content": {
+        "zh": "紐西蘭納皮爾地區近日發生一起嚴重的交通事故，導致一名未出生的胎兒不幸喪生。這起發生在埃斯克代爾(Eskdale)的車禍，不僅造成了家庭的破碎，也再次引發了當地社會對於道路安全與駕駛行為的廣泛討論。相關部門已介入調查，以釐清事故發生的具體原因。 這類悲劇事件凸顯了交通安全對於社會福祉的重要性。在醫療與社會支持體系中，如何預防此類突發性傷害並提供受害者家庭必要的心理與醫療協助，成為當地社區關注的焦點。隨著調查的深入，公眾期待政府能採取更有效的交通管理措施，以降低類似悲劇再次發生的風險，保障所有用路人的生命安全。",
+        "en": "A severe traffic accident in the Napier region of New Zealand has resulted in the tragic death of an unborn baby. The crash, which occurred in Eskdale, has devastated the local community and reignited public discourse regarding road safety and driving standards. Authorities have launched an investigation to determine the specific causes of the incident. Such tragic events underscore the critical importance of road safety for societal well-being. Within the healthcare and social support systems, the focus remains on preventing sudden trauma and providing necessary psychological and medical assistance to affected families. As the investigation proceeds, the public is calling for more effective traffic management measures to mitigate risks and ensure the safety of all road users."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+        "publishedAt": "2026-12-20T09:41:59+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -276,92 +276,92 @@
     },
     {
       "id": "2026-12-20-7",
-      "sourceIndex": 16,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "publishedAt": "2026-12-20T12:57:29+08:00",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "publishedAt": "2026-12-19T20:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "紐西蘭但尼丁發生硫酸外洩事故",
-        "en": "Sulphuric Acid Spill Closes Highway in Dunedin"
+        "zh": "深偽技術濫用加劇 查證真相挑戰超越造假",
+        "en": "Deepfakes Outpace Truth Verification in Digital Era"
       },
       "summary": {
-        "zh": "紐西蘭但尼丁市發生大量硫酸外洩，導致高速公路部分路段封閉並緊急疏散周邊建築。",
-        "en": "Hundreds of litres of sulphuric acid spilled onto a major highway in Dunedin, forcing evacuations and road closures."
+        "zh": "深偽技術創造的虛假影像與聲音日益逼真，導致公眾眼見為憑的信任基礎面臨瓦解。",
+        "en": "The proliferation of sophisticated deepfakes makes verifying digital truth harder than ever, challenging public trust."
       },
       "content": {
-        "zh": "紐西蘭但尼丁市近日發生一起嚴重的化學品外洩事故，數百公升的硫酸傾倒在國道一號(SH1)路段。當地緊急救援部門迅速介入，封鎖了受影響的高速公路區域，並對周邊建築物內的民眾進行緊急疏散，以防止化學灼傷與毒氣吸入風險。 這起事故對當地交通造成嚴重干擾，相關單位正全力進行清理與環境評估工作。硫酸屬於高腐蝕性物質，處理過程極為謹慎，當局呼籲民眾避開該區域，並密切關注官方發布的環境安全警示。此次事件再次提醒了工業化學品在運輸與儲存過程中，對於公共安全與環境保護的潛在威脅。",
-        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of litres of sulphuric acid leaked onto State Highway 1. Emergency services immediately cordoned off the area and evacuated nearby buildings to mitigate the risk of chemical exposure and environmental contamination. The spill has caused significant disruption to local traffic, with authorities working to contain the hazardous material. The cleanup process is being handled with extreme caution due to the highly corrosive nature of the acid. Officials have urged the public to avoid the vicinity while environmental assessments are conducted to ensure the safety of the surrounding area and the long-term impact of the spill."
+        "zh": "聯合國新聞指出，當前的深偽技術(Deepfakes)已發展到令人真假難辨的地步，無論是捏造的清白受害者照片、綁架恐嚇影像，或是政要未曾說出口的談話，都讓辨識真實變得無比困難。這項技術的普及不僅侵犯個人隱私與名譽，更嚴重破壞了社會大眾對影像與聲音等客觀證據的傳統信任。隨著生成式AI工具門檻降低，如何有效查核真相已成為全球面臨的重大治理難題。 此一現象突顯出數位資訊生態系正遭受系統性威脅，當虛假訊息的製造成本遠低於查證成本時，將對民主社會、公共安全與國際外交造成深遠傷害。國際社會與相關治理機構正積極呼籲推動更具問責機制的數位規範，以遏制惡意濫用並重建公眾對數位媒介的信任。",
+        "en": "The rapid advancement of deepfake technology has made verifying digital truth increasingly difficult, outpacing the ability to detect manufactured lies. From manipulated explicit images to fabricated political speeches and kidnapping videos, deepfakes undermine the fundamental trust that society places in audio and visual evidence. As generative tools become more accessible, ordinary citizens and public officials alike are vulnerable to deceptive media that can ruin reputations and incite panic. This growing crisis demands urgent international cooperation and regulatory frameworks to establish accountability for digital content creators and restore public confidence in media sources."
       },
       "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "publishedAt": "2026-12-20T12:57:29+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+        "publishedAt": "2026-12-19T20:00:00+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     }
   ],
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 27,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "Asia",
-      "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-      "publishedAt": "2026-12-19T01:41:01+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "UA",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T23:59:59+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國擴大制裁伊朗石油貿易",
-        "en": "US Expands Sanctions on Iranian Petroleum Trade"
+        "zh": "烏克蘭鎖定基輔汽車炸彈案嫌犯，通緝涉恐嫌疑人",
+        "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
       },
       "summary": {
-        "zh": "美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。",
-        "en": "The US has imposed new sanctions on entities involved in Iran's petroleum and petrochemical trade to disrupt funding for regional instability."
+        "zh": "烏克蘭當局已查明基輔一起炸彈襲擊案的嫌疑人身分，該案導致一名高級將領不幸身亡。",
+        "en": "Ukrainian authorities have identified a suspect in the Kyiv car bombing that killed a senior military general, as terrorism charges are prepared."
       },
       "content": {
-        "zh": "美國國務院宣布針對伊朗的石油與石化產品貿易實施新一輪制裁，這是「經濟放逐行動」的一部分。美方指控伊朗政權利用這些非法貿易所得的資金，在區域內支持恐怖主義活動並壓迫國內民眾。透過切斷這些經濟命脈，美國試圖削弱伊朗政權的對外擴張能力，並對其破壞區域穩定的行為施加壓力。 此舉顯示美國在中東地區的強硬外交立場，試圖透過金融手段孤立伊朗。對於國際市場而言，此舉可能進一步加劇中東地緣政治的緊張局勢，並對全球能源供應的穩定性帶來潛在風險，各國將密切關注伊朗後續的報復措施以及對國際油價的連鎖反應。",
-        "en": "The U.S. Department of State has announced a new round of sanctions targeting Iran's petroleum and petrochemical trade as part of 'Operation Economic Outcast.' Washington accuses the Iranian regime of using illicit revenues from these exports to fund terrorism and suppress domestic dissent. By severing these economic lifelines, the U.S. aims to weaken the regime's capacity for regional aggression. This move underscores a hardening of U.S. foreign policy in the Middle East, potentially increasing geopolitical tensions. International markets are closely monitoring the situation, as the sanctions could disrupt global energy supplies and trigger retaliatory measures from Tehran, further complicating the already volatile regional security landscape."
+        "zh": "烏克蘭官方於近日宣布，已成功鎖定一起發生在首都基輔的汽車炸彈襲擊事件嫌疑人。該起爆炸事件造成一名烏克蘭高級將領不幸身亡，震動了當地社會與軍方高層。調查人員表示，雖然目前尚未公開涉案男子的真實姓名，但正準備以恐怖主義相關罪名對其實施缺席起訴。 此事件凸顯了戰時狀態下國內安全防護面臨的嚴峻考驗，也反映出敵對勢力針對高階軍政人物的定點清除威脅依然存在。烏國安全部門正加緊追查幕後主使與潛在網絡，以防範類似暗殺行動再次發生，同時對穩定前線與後方士氣具有重要政治與戰略意義。",
+        "en": "Ukrainian officials have successfully identified a suspect linked to a deadly car bombing in Kyiv that claimed the life of a senior military general. Investigators have not yet publicly released the name of the individual they intend to charge in absentia with terrorism offenses, but the incident has underscored ongoing domestic security vulnerabilities amid the ongoing conflict. Authorities are intensifying efforts to dismantle potential threat networks and prevent further targeted attacks against high-ranking military and government figures, as national security remains on high alert."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "publishedAt": "2026-12-19T01:41:01+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T23:59:59+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
@@ -371,35 +371,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+      "publishedAt": "2026-12-18T16:12:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台灣油價維持凍漲，中油吸收逾四元成本",
-        "en": "Taiwan Freezes Fuel Prices to Curb Inflation"
+        "zh": "台電正式遞交核二廠再運轉計畫，強調堅守核安依法審查",
+        "en": "Taipower Submits Nuclear Plant Two Restart Plan to Safety Authority"
       },
       "summary": {
-        "zh": "受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。",
-        "en": "CPC Corporation Taiwan has frozen fuel prices for the 32nd time this year, absorbing significant costs to maintain domestic price stability."
+        "zh": "台電依規定將核二廠再運轉計畫送交核安會審查，強調程序不代表重啟，未來將秉持核安第一原則進行嚴格檢查。",
+        "en": "Taipower has officially submitted a restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission, emphasizing safety compliance."
       },
       "content": {
-        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。儘管國際能源總署調降明年全球石油過剩量，且中東海域油輪遇襲風險增加導致油價震盪，但為照顧民生並平穩物價，政府採取擴大貨物稅減徵及中油加碼吸收措施，合計汽油每公升吸收4.5元、柴油吸收4.2元。 這是國內油價今年第32度凍漲。此政策旨在減輕民眾與企業的能源成本負擔，避免國際油價波動直接衝擊國內物價水準。中油表示將持續監控國際政經情勢，配合政府政策滾動檢討，確保國內油品市場供應穩定，並維持亞鄰最低價的競爭優勢。",
-        "en": "CPC Corporation Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Despite market volatility driven by concerns over Middle East shipping security and revised global oil supply forecasts, the government is prioritizing domestic price stability. By expanding tax reductions and having CPC absorb 4.5 TWD per liter for gasoline and 4.2 TWD for diesel, the government aims to shield consumers from inflationary pressures. This marks the 32nd fuel price freeze this year. CPC will continue to monitor global market trends to ensure a stable supply while maintaining competitive fuel prices in the region."
+        "zh": "台灣電力公司於日前正式向核能安全委員會遞交核二廠的再運轉計畫，引發社會對未來能源政策與電力供應的廣泛討論。台電對外說明，此次送審純粹是依照相關法規進行的法定程序，提交計畫並不等同於機組已經獲得重啟許可，目前廠區仍持續進行自主安全檢查。 台電強調，未來將以「核安第一」作為最高指導原則，以極端嚴謹與務實的態度完成各項設施設備的檢查、評估及必要的改善工程。唯有在所有作業程序完全符合法規與安全標準，並獲核安會審查通過且正式換發運轉執照後，機組才有可能重新投入發電行列，以兼顧供電穩定與公眾安全。",
+        "en": "Taipower has officially submitted the restart plan for Nuclear Power Plant Two to the Nuclear Safety Commission for regulatory review. Company officials clarified that submitting this plan does not imply immediate approval for restarting the facility, as the plant is currently undergoing rigorous internal safety checks. Taipower reiterated its commitment to prioritizing nuclear safety above all else, pledging to complete all evaluations and necessary technical improvements under strict regulatory oversight before any future commercial operation can be considered."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -410,129 +410,41 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 20,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-      "publishedAt": "2026-12-19T04:30:13+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "美國制裁古巴金融與能源產業",
-        "en": "US Sanctions Cuban Financial and Energy Entities"
-      },
-      "summary": {
-        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
-        "en": "The U.S. has sanctioned five individuals and eleven entities in Cuba to undermine the regime's control over financial and industrial sectors."
-      },
-      "content": {
-        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
-        "en": "Secretary of State Marco Rubio has announced sanctions against five individuals and eleven entities in Cuba, pursuant to an executive order signed by President Trump. These targets are primarily involved in Cuba's financial services, industrial manufacturing, and energy sectors. The U.S. alleges that these entities facilitate the regime's control over the economy and threaten U.S. national security. This action is intended to further isolate the Cuban government and restrict its access to international financial resources. By targeting these economic pillars, the U.S. aims to pressure the regime to reform its domestic policies, potentially impacting Cuba's future international trade relations."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-        "publishedAt": "2026-12-19T04:30:13+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
-        "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-4",
-      "sourceIndex": 19,
-      "sourceId": "moea",
-      "region": "TW",
+      "sourceIndex": 12,
+      "sourceId": "bbc_china",
+      "region": "CN",
       "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-      "publishedAt": "2026-12-18T15:00:00+08:00",
+      "country": "US",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:30:26+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "投資臺灣方案助攻，尖點與達邁導入AI升級",
-        "en": "Taiwanese Firms Leverage AI for Industrial Upgrading"
+        "zh": "美國國會通過法案，擬禁止中國車輛銷售至二〇四二年",
+        "en": "U.S. Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042"
       },
       "summary": {
-        "zh": "尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。",
-        "en": "Jian Ding and Taimide Tech are expanding operations in Taiwan, integrating AI into production lines to boost efficiency and sustainability."
+        "zh": "美國國會議員投票通過立法，計畫長期禁止中國製造的車輛銷售，儘管目前已有高額關稅限制。",
+        "en": "U.S. lawmakers have approved a legislative measure aiming to ban the sale of Chinese vehicles until 2042, reinforcing existing tariff barriers."
       },
       "content": {
-        "zh": "投資臺灣事務所通過尖點科技與達邁科技的擴大投資案。尖點科技規劃於桃園與新北增設智能化產線，導入AI設計開發數據系統，以滿足高階PCB與IC載板市場需求；達邁科技則投入9.5億元升級新竹產線，並運用AI平台優化製程管理，提升聚醯亞胺薄膜的生產效率。 這兩家企業的投資案不僅強化了臺灣在電子材料與精密加工領域的供應鏈優勢，更透過導入AI技術與綠色節能設施，實現產業升級與減碳目標。截至目前，投資臺灣三大方案已吸引超過3兆元資金，創造大量就業機會，顯示臺灣科技產業在面對全球競爭時，正積極透過數位轉型與智慧製造鞏固核心競爭力。",
-        "en": "The 'Invest in Taiwan' office has approved expansion plans for Jian Ding Technology and Taimide Tech. Jian Ding plans to establish intelligent production lines in Taoyuan and New Taipei, integrating AI to meet the growing demand for high-end PCB and IC substrate manufacturing. Meanwhile, Taimide Tech is investing 950 million TWD to upgrade its Hsinchu facility, utilizing AI platforms to optimize production efficiency for polyimide films. These investments strengthen Taiwan's supply chain in electronic materials and precision manufacturing. By adopting AI and green energy solutions, these firms are enhancing their competitiveness and sustainability, contributing to the broader success of the 'Invest in Taiwan' initiative."
+        "zh": "美國國會議員於近日通過了一項備受關注的立法議案，計畫禁止中國製車輛在美國市場銷售直至二〇四二年。分析人士指出，由於美國先前已對中國汽車徵收了極高的懲罰性關稅，導致中國車輛實際上已經很難進入美國市場，因此這項立法在很大程度上被視為一項象徵性意味濃厚的政治表態。 儘管如此，此舉依然凸顯了華盛頓在汽車製造、自動駕駛技術及車載軟體供應鏈等關鍵領域，對中國科技與產業競爭力的強烈戒心。這項禁令預料將進一步鞏固中美兩國在先進交通科技與供應鏈脫鉤方面的長期對立態勢。",
+        "en": "U.S. lawmakers have voted to approve a legislative measure aiming to ban the sale of Chinese vehicles in the United States until 2042. While the measure remains largely symbolic since Chinese automobiles are already effectively blocked from the American market by high existing tariffs, it highlights ongoing legislative efforts to restrict technological integration and trade in the automotive sector. This policy stance underscores Washington's broader strategic focus on securing domestic supply chains and addressing technological competition with China."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "publishedAt": "2026-12-18T15:00:00+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 15,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重財務負擔",
-        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
-        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
-      },
-      "content": {
-        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
-        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T00:30:26+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -541,41 +453,129 @@
       }
     },
     {
-      "id": "2026-12-20-6",
+      "id": "2026-12-20-4",
+      "sourceIndex": 6,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+      "publishedAt": "2026-12-20T13:41:25+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "澳洲沿海社區舉辦衝浪紀念活動，悼念鯊魚攻擊事件罹難者",
+        "en": "Community Holds Paddle-Out Memorial for Shark Attack Victim in Australia"
+      },
+      "summary": {
+        "zh": "澳洲新南威爾斯州海岸社區舉行集體下水紀念儀式，追思日前因大白鯊攻擊而不幸身亡的當地居民。",
+        "en": "Hundreds of community members gathered on the Australian coast for a paddle-out memorial to honor a recent shark attack victim."
+      },
+      "content": {
+        "zh": "澳洲新南威爾斯州遠南海岸社區於近日舉行了一場感人的集體衝浪紀念活動，數百名居民與衝浪愛好者紛紛划著衝浪板出海，共同悼念日前在此地遭遇大白鯊襲擊身亡的菲利普·戴維斯。這起悲劇發生在本月初，當時在當地引發了極大的震撼與悲痛。 主辦活動的社區代表表示，透過這種傳統的海洋告別儀式，不僅能表達對死者的深切哀悼，也幫助當地居民在經歷創傷後凝聚彼此的力量、相互支持以度過艱難時刻。隨著夏季水上活動頻繁，該事件也再次喚起大眾對沿海生態安全及防範措施的關注與討論。",
+        "en": "Coastal communities in New South Wales, Australia, recently gathered for a large paddle-out memorial to honor Phillip Davies, who was tragically killed in a great white shark attack earlier this month. Hundreds of participants took to the water on surfboards in a traditional tribute to support the grieving community and remember the victim. The emotional gathering highlighted local solidarity in the wake of the tragedy while drawing attention to beach safety and marine wildlife management during the warmer months."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+        "publishedAt": "2026-12-20T13:41:25+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
       "sourceIndex": 5,
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
-      "country": "FJ",
-      "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-      "publishedAt": "2026-12-20T13:15:56+08:00",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+      "publishedAt": "2026-12-20T10:42:53+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "前斐濟短跑選手致力培育庫克群島新秀",
-        "en": "Former Fijian Sprinter Coaches Next Generation in Cook Islands"
+        "zh": "紐西蘭男子涉嫌在更衣室偷拍同事與俱樂部成員，遭到法院判刑",
+        "en": "New Zealand Man Sentenced for Secretly Filming Women in Sports Club"
       },
       "summary": {
-        "zh": "前斐濟短跑選手Sera Tuinalase轉任教練，專注於發掘並培育庫克群島的下一代田徑人才。",
-        "en": "Sera Tuinalase, a former Fijian sprinter, is now coaching young athletes in the Cook Islands to build a strong future for the sport."
+        "zh": "紐西蘭豐盛灣一名男子因在體育俱樂部及工作場所的煙霧偵測器中藏匿攝影機秘密拍攝女性淋浴遭判刑。",
+        "en": "A man in New Zealand's Bay of Plenty has been sentenced for hiding cameras in smoke alarms to secretly film women showering."
       },
       "content": {
-        "zh": "前斐濟短跑名將Sera Tuinalase目前在庫克群島擔任田徑教練，致力於培育當地的年輕運動員。她希望透過自身的專業經驗，協助這些年輕選手提升技術，並為庫克群島的田徑運動注入新活力，讓他們能在未來的國際賽事中傳承運動精神。 Tuinalase強調，培養運動員不僅是為了競技成績，更是為了建立他們的自信心與紀律。她正積極發掘島上的潛力新秀，並規劃系統性的訓練課程。這項計畫不僅對庫克群島的體育發展具有重要意義，也展現了太平洋島國運動員之間跨國界的經驗傳承與合作，為區域體育文化交流增添了正面影響。",
-        "en": "Former Fijian sprinter Sera Tuinalase is currently working as an athletics coach in the Cook Islands, focusing on developing the next generation of local talent. She aims to leverage her professional experience to help young athletes improve their skills and bring new energy to the sport, ensuring a strong future for Cook Islands athletics on the international stage. Tuinalase emphasizes that coaching is not just about competitive results but also about building confidence and discipline. Her systematic training programs are crucial for the development of sports in the Cook Islands and highlight the spirit of collaboration and knowledge sharing among Pacific Island athletes."
+        "zh": "紐西蘭豐盛灣地區發生一起令人髮指的偷拍隱私案件，一名男子因在當地體育俱樂部及工作場所的女性淋浴間內，利用藏匿於煙霧偵測器基座中的隱蔽攝影機祕密拍攝女性洗澡畫面，近日被法院依法判處刑罰。這起案件曝光後，在當地引發了社會各界的強烈譴責與對公共場所隱私安全的擔憂。 法官在審理時指出被告嚴重背叛了同事與俱樂部成員的信任，對受害者造成了難以磨滅的精神創傷。此事件也促使紐西蘭各地公共設施與體育機構重新檢視並加強安全巡查機制，以防範類似侵犯隱私的不法行為再度發生，保障公民的基本權利。",
+        "en": "A man in New Zealand's Eastern Bay of Plenty has been sentenced by a court for secretly filming women showering at a local sports club and workplace using cameras hidden inside smoke alarm bases. The unsettling privacy violation sparked widespread public outrage and concern over the security of private spaces in community facilities. The judicial ruling underscored the severity of breaching personal trust and privacy, prompting local organizations to enhance security and surveillance checks to protect members."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "publishedAt": "2026-12-20T13:15:56+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "publishedAt": "2026-12-20T10:42:53+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 16,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+      "publishedAt": "2026-12-20T09:41:59+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "紐西蘭車禍悲劇，胎兒不幸喪生",
+        "en": "Tragic Road Accident in New Zealand Results in Fetal Death"
+      },
+      "summary": {
+        "zh": "紐西蘭納皮爾發生嚴重車禍，導致一名未出生的胎兒死亡，引發社會對交通安全的關注。",
+        "en": "A severe car crash in Napier, New Zealand, has resulted in the tragic death of an unborn baby, highlighting road safety concerns."
+      },
+      "content": {
+        "zh": "紐西蘭納皮爾地區近日發生一起嚴重的交通事故，導致一名未出生的胎兒不幸喪生。這起發生在埃斯克代爾(Eskdale)的車禍，不僅造成了家庭的破碎，也再次引發了當地社會對於道路安全與駕駛行為的廣泛討論。相關部門已介入調查，以釐清事故發生的具體原因。 這類悲劇事件凸顯了交通安全對於社會福祉的重要性。在醫療與社會支持體系中，如何預防此類突發性傷害並提供受害者家庭必要的心理與醫療協助，成為當地社區關注的焦點。隨著調查的深入，公眾期待政府能採取更有效的交通管理措施，以降低類似悲劇再次發生的風險，保障所有用路人的生命安全。",
+        "en": "A severe traffic accident in the Napier region of New Zealand has resulted in the tragic death of an unborn baby. The crash, which occurred in Eskdale, has devastated the local community and reignited public discourse regarding road safety and driving standards. Authorities have launched an investigation to determine the specific causes of the incident. Such tragic events underscore the critical importance of road safety for societal well-being. Within the healthcare and social support systems, the focus remains on preventing sudden trauma and providing necessary psychological and medical assistance to affected families. As the investigation proceeds, the public is calling for more effective traffic management measures to mitigate risks and ensure the safety of all road users."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+        "publishedAt": "2026-12-20T09:41:59+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -586,62 +586,62 @@
     },
     {
       "id": "2026-12-20-7",
-      "sourceIndex": 16,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "publishedAt": "2026-12-20T12:57:29+08:00",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "publishedAt": "2026-12-19T20:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "紐西蘭但尼丁發生硫酸外洩事故",
-        "en": "Sulphuric Acid Spill Closes Highway in Dunedin"
+        "zh": "深偽技術濫用加劇 查證真相挑戰超越造假",
+        "en": "Deepfakes Outpace Truth Verification in Digital Era"
       },
       "summary": {
-        "zh": "紐西蘭但尼丁市發生大量硫酸外洩，導致高速公路部分路段封閉並緊急疏散周邊建築。",
-        "en": "Hundreds of litres of sulphuric acid spilled onto a major highway in Dunedin, forcing evacuations and road closures."
+        "zh": "深偽技術創造的虛假影像與聲音日益逼真，導致公眾眼見為憑的信任基礎面臨瓦解。",
+        "en": "The proliferation of sophisticated deepfakes makes verifying digital truth harder than ever, challenging public trust."
       },
       "content": {
-        "zh": "紐西蘭但尼丁市近日發生一起嚴重的化學品外洩事故，數百公升的硫酸傾倒在國道一號(SH1)路段。當地緊急救援部門迅速介入，封鎖了受影響的高速公路區域，並對周邊建築物內的民眾進行緊急疏散，以防止化學灼傷與毒氣吸入風險。 這起事故對當地交通造成嚴重干擾，相關單位正全力進行清理與環境評估工作。硫酸屬於高腐蝕性物質，處理過程極為謹慎，當局呼籲民眾避開該區域，並密切關注官方發布的環境安全警示。此次事件再次提醒了工業化學品在運輸與儲存過程中，對於公共安全與環境保護的潛在威脅。",
-        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of litres of sulphuric acid leaked onto State Highway 1. Emergency services immediately cordoned off the area and evacuated nearby buildings to mitigate the risk of chemical exposure and environmental contamination. The spill has caused significant disruption to local traffic, with authorities working to contain the hazardous material. The cleanup process is being handled with extreme caution due to the highly corrosive nature of the acid. Officials have urged the public to avoid the vicinity while environmental assessments are conducted to ensure the safety of the surrounding area and the long-term impact of the spill."
+        "zh": "聯合國新聞指出，當前的深偽技術(Deepfakes)已發展到令人真假難辨的地步，無論是捏造的清白受害者照片、綁架恐嚇影像，或是政要未曾說出口的談話，都讓辨識真實變得無比困難。這項技術的普及不僅侵犯個人隱私與名譽，更嚴重破壞了社會大眾對影像與聲音等客觀證據的傳統信任。隨著生成式AI工具門檻降低，如何有效查核真相已成為全球面臨的重大治理難題。 此一現象突顯出數位資訊生態系正遭受系統性威脅，當虛假訊息的製造成本遠低於查證成本時，將對民主社會、公共安全與國際外交造成深遠傷害。國際社會與相關治理機構正積極呼籲推動更具問責機制的數位規範，以遏制惡意濫用並重建公眾對數位媒介的信任。",
+        "en": "The rapid advancement of deepfake technology has made verifying digital truth increasingly difficult, outpacing the ability to detect manufactured lies. From manipulated explicit images to fabricated political speeches and kidnapping videos, deepfakes undermine the fundamental trust that society places in audio and visual evidence. As generative tools become more accessible, ordinary citizens and public officials alike are vulnerable to deceptive media that can ruin reputations and incite panic. This growing crisis demands urgent international cooperation and regulatory frameworks to establish accountability for digital content creators and restore public confidence in media sources."
       },
       "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "publishedAt": "2026-12-20T12:57:29+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+        "publishedAt": "2026-12-19T20:00:00+08:00",
+        "accessedAt": "2026-12-20T13:59:04+08:00",
         "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】因為本版安全與外交新聞「美國制裁古巴金融與能源產業」(美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】因為本版能源與物價新聞「台灣油價維持凍漲，中油吸收逾四元成本」(受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】因為本版金融與貿易新聞「美國擴大制裁伊朗石油貿易」(美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】因為本版科技與供應鏈新聞「投資臺灣方案助攻，尖點與達邁導入AI升級」(尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "conclusion": "台灣目前主要受能源價格平穩政策保護，地緣政治風險對台影響有限。"
+    "security": "【間接影響】因為本版安全與外交新聞「烏克蘭鎖定基輔汽車炸彈案嫌犯，通緝涉恐嫌疑人」(烏克蘭當局已查明基輔一起炸彈襲擊案的嫌疑人身分，該案導致一名高級將領不幸身亡。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】因為本版能源與物價新聞「台電正式遞交核二廠再運轉計畫，強調堅守核安依法審查」(台電依規定將核二廠再運轉計畫送交核安會審查，強調程序不代表重啟，未來將秉持核安第一原則進行嚴格檢查。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】因為本版金融與貿易新聞「美國國會通過法案，擬禁止中國車輛銷售至二〇四二年」(美國國會議員投票通過立法，計畫長期禁止中國製造的車輛銷售，儘管目前已有高額關稅限制。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】透過深偽技術挑戰真相查核，若台灣民眾與企業遭受跨境AI詐騙或假訊息攻擊，將透過資安防護需求與數位治理政策傳導，影響資安產業與相關法規修訂。",
+    "conclusion": "本版重點為AI深偽技術對全球資訊真實性的衝擊，台灣需因應數位造假帶來的資安與社會信任挑戰。"
   },
   "taiwanImpactEn": {
-    "security": "This edition's story \"US Sanctions Cuban Financial and Energy Entities\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Direct impact] The CPC Corporation's price freeze policy directly mitigates inflationary pressure on transportation and production costs in Taiwan.",
-    "finance": "This edition's story \"US Expands Sanctions on Iranian Petroleum Trade\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "This edition's story \"Taiwanese Firms Leverage AI for Industrial Upgrading\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "conclusion": "Taiwan is currently protected by energy price stabilization policies, with limited direct impact from global geopolitical risks."
+    "security": "[Indirect impact] This edition's story \"Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Taipower Submits Nuclear Plant Two Restart Plan to Safety Authority\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"U.S. Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] Because deepfakes complicate truth verification, the rising threat of AI-generated misinformation in Taiwan will drive increased demand for cybersecurity solutions and stricter digital governance policies, indirectly affecting local tech industries.",
+    "conclusion": "The main focus is the global challenge of AI deepfakes, highlighting the need for Taiwan to strengthen cybersecurity and digital verification."
   },
   "fallbackUsed": false,
   "fallbackCount": 0,
