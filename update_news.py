@@ -69,6 +69,8 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "noaa", "name": "NOAA", "category": "science", "region": "US", "continent": "North America", "url": "https://www.noaa.gov/rss.xml"},
     {"id": "dol", "name": "U.S. Department of Labor", "category": "economy", "region": "US", "continent": "North America", "url": "https://www.dol.gov/rss/releases.xml"},
     {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "continent": "Global", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
+    {"id": "un_europe", "name": "UN News Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml"},
+    {"id": "un_africa", "name": "UN News Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"},
     {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
     {"id": "moa", "name": "農業部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri"},
@@ -80,8 +82,8 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "nstc", "moa"],
     "china": ["wikinews_zh"],
-    "europe": ["wikinews_europe", "wikinews_en", "un_news"],
-    "africa": ["wikinews_africa", "un_news", "wikinews_en"],
+    "europe": ["un_europe", "wikinews_europe", "wikinews_en", "un_news"],
+    "africa": ["un_africa", "wikinews_africa", "un_news", "wikinews_en"],
     "north_america": ["state_dept", "noaa", "dol", "nasa"],
     "south_america": ["wikinews_south_america", "br_planalto", "br_mdic", "un_news", "wikinews_en"],
     "oceania": ["rnz_oceania", "abc_oceania", "au_health_oceania", "wikinews_oceania"],
@@ -442,13 +444,16 @@ def discover_model_v1beta(api_key: str) -> str:
     # 只從本次 API 實際回傳的清單挑選，不呼叫猜測或過時 ID。
     preferred_order = (
         "gemini-flash-lite-latest",
-        "gemini-flash-latest",
-        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
         "gemini-3.1-flash-lite-preview",
-        "gemini-3.1-pro-preview",
+        "gemini-2.5-flash-lite",
+        "gemini-flash-latest",
+        "gemini-2.5-flash",
+        "gemini-3-flash-preview",
     )
     ordered = [name for name in preferred_order if name in supported]
-    ordered.extend(name for name in supported if name not in ordered and ("flash" in name.lower() or "pro" in name.lower()))
+    # Flash models only: pro models report free-tier limit 0 for this key.
+    ordered.extend(name for name in supported if name not in ordered and "flash" in name.lower())
     if not ordered:
         raise RuntimeError("v1beta 沒有可用的 Gemini 文字生成模型")
     DISCOVERED_MODELS[:] = ordered
@@ -565,8 +570,15 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     payload: dict[str, Any] = {}
     # 每個時段最多嘗試 12 次；每次的有效部分都保留，直到累積滿 7 則。
     max_attempts = 12
+    exhausted_models: set[str] = set()
+    model_pointer = 0
     for attempt in range(max_attempts):
-        current_model = candidates[attempt % len(candidates)]
+        available = [name for name in candidates if name not in exhausted_models]
+        if not available:
+            print("WARN: 所有 Gemini 模型額度皆已耗盡，本時段改用歷史補位", flush=True)
+            break
+        current_model = available[model_pointer % len(available)]
+        model_pointer += 1
         current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
         missing_slots = [slot for slot in _REQUIRED_SLOTS if slot not in filled_slots]
         current_request = urllib.request.Request(
@@ -634,17 +646,16 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             except Exception:
                 detail = repr(exc)
             last_detail = detail
-            if exc.code == 429 and _is_daily_token_quota_exhausted(detail):
+            if exc.code == 429:
+                # Quota is per model; one exhausted model must not
+                # abandon the edition while others may still work.
+                exhausted_models.add(current_model)
                 print(
-                    "WARN: Gemini 免費層每日 token 額度已耗盡；"
-                    f"提前停止第 {attempt + 1}/{max_attempts} 次重試：{detail}"
+                    f"WARN: 模型 {current_model} 額度耗盡（HTTP 429），"
+                    f"改用其他模型繼續補抓尚缺位置；已耗盡 {sorted(exhausted_models)}",
+                    flush=True,
                 )
-                return {
-                    "stories": collected_stories,
-                    "hook": "",
-                    "taiwanImpact": {},
-                    "taiwanImpactEn": {},
-                }
+                continue
             print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
             # 短退避後換模型，避免 12 次輪替超過 Actions 時限。
             time.sleep(min(1 + 2 ** min(attempt, 2), 6))
@@ -668,8 +679,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             except Exception:
                 pass
             continue
-    else:
-        # 第 12 次仍不足 7 則時，不要寫入不完整版本。
+    if len(collected_stories) < 7:
+        # 嘗試次數用完或額度耗盡仍不足 7 則時，不要寫入不完整版本。
         # 將已累積結果交回 main()；main() 會保留上一版，等待下一時段重試。
         print(
             f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
