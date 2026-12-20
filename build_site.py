@@ -39,6 +39,21 @@ CONTINENT_LABELS = {
 }
 
 
+CATEGORY_LABELS = {
+    "security": "安全與外交", "energy": "能源與物價", "finance": "金融與貿易",
+    "tech": "科技與供應鏈", "climate": "氣候與災害", "health": "健康與社會",
+    "culture": "文化與生活", "south_america": "文化與生活",
+    "north_america": "文化與生活", "europe": "安全與外交",
+    "africa": "健康與社會", "oceania": "文化與生活", "asia": "安全與外交",
+    "taiwan": "健康與社會", "china": "金融與貿易",
+}
+
+
+def category_label(item: dict) -> str:
+    raw = str(item.get("category", {}).get("zh", "")).strip()
+    return CATEGORY_LABELS.get(raw.lower(), raw or "文化與生活")
+
+
 def region_label(item: dict) -> str:
     return REGION_LABELS.get(str(item.get("sourceId")), CONTINENT_LABELS.get(str(item.get("continent")), "全球"))
 SEO_KEYWORDS = "全球新聞,繁體中文新聞,台灣影響,國際新聞摘要,新聞旁白"
@@ -170,7 +185,7 @@ def render_home(data: dict) -> str:
         rows.append(f'''<article class="story-row">
   <button type="button" class="row-play" data-play-track="{idx - 1}" aria-label="播放第{idx}則">▶</button>
   <div class="row-main">
-    <p class="row-meta"><span class="region-tag">{esc(item["category"]["zh"])}</span><span>{esc(region_label(item))}</span><span>{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
+    <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
     <h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>
     <p class="row-summary">{esc(item["summary"]["zh"])}</p>
   </div>
@@ -198,7 +213,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     next_href = "impact.html" if idx == 7 else f"news-{idx + 1}.html"
     next_label = "台灣影響" if idx == 7 else ORDINALS[idx]
     body = f'''<article class="story-page">
-  <p class="row-meta"><span class="region-tag">{esc(item["category"]["zh"])}</span><span>{esc(region_label(item))}</span><span>{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
+  <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
   <h1>{esc(item["title"]["zh"])}</h1>
   {fallback_note}
   <div class="play-all">
@@ -292,7 +307,7 @@ def render_feed(data: dict) -> str:
             f"<link>{PUBLIC_ORIGIN}news-{idx}.html</link>"
             f"<guid>{PUBLIC_ORIGIN}news-{idx}.html#{esc(data['editionDate'])}</guid>"
             f"<description>{esc(item['summary']['zh'])}</description>"
-            f"<category>{esc(item['category']['zh'])}</category></item>"
+            f"<category>{esc(category_label(item))}</category></item>"
         )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
