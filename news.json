@@ -6,12 +6,232 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T14:33:05+08:00",
+  "updatedAt": "2026-12-20T14:45:07+08:00",
   "date": "2026-12-20",
-  "hook": "本版重點：美國針對索馬利亞難民採取強硬驅逐政策，台電核二廠重啟計畫引發能源安全討論，以及全球AI治理與深偽技術帶來的數位信任危機。",
+  "hook": "本版重點：美國稱數千名索馬利亞難民可能遭驅逐；台南百貨公司清晨跳電 經查為用戶自備設備異常；美聯邦法院裁決撤銷前朝OSHA職場檢查新規。",
   "newsList": [
     {
       "id": "2026-12-20-1",
+      "sourceIndex": 3,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "US",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國稱數千名索馬利亞難民可能遭驅逐",
+        "en": "US says thousands of Somali refugees could be deported"
+      },
+      "summary": {
+        "zh": "美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。",
+        "en": "The US State Department claims that thousands of Somali refugees could face deportation due to persistent terrorist threats."
+      },
+      "content": {
+        "zh": "美國國務院近日公開表示，部分透過難民身分入境美國的索馬利亞國民未能取得合法永久居留身分，且對美國構成持續性的恐怖主義威脅。基於國家安全與公共利益考量，美國政府正採取必要行動，預計將有數千名相關人士面臨被驅逐出境的處置。這項政策調整顯示出美國在移民管控與國家安全防護上的立場趨於緊縮，並引發國際社會對難民人權與庇護政策走向的高度關注。",
+        "en": "The United States Department of State has declared that certain Somali nationals who entered the country as refugees but failed to secure lawful permanent resident status pose a persistent terrorist threat to national security. Consequently, the administration is moving forward with measures that could lead to the deportation of thousands of individuals. This policy shift highlights a tightening stance on immigration enforcement and national security, drawing widespread international attention to the future of global refugee protection policies."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-2",
+      "sourceIndex": 8,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台南百貨公司清晨跳電 經查為用戶自備設備異常",
+        "en": "Tainan department store experiences power outage due to internal equipment failure"
+      },
+      "summary": {
+        "zh": "台南某百貨公司發生跳電，台電澄清供電系統完全正常，主因是使用者內部設備跳脫所致。",
+        "en": "A department store in Tainan suffered a power outage, and Taipower clarified that grid supply was normal, attributing the issue to internal equipment failure."
+      },
+      "content": {
+        "zh": "位於台南市的一間百貨公司在上午時段突然發生跳電事故，引發外界對區域電力穩定性的關切。經濟部所屬台電公司隨即進行查證，確認當時整體電網供電完全正常，並無外部饋線故障。經過派員與用戶進一步了解後，證實跳電主因是該百貨公司自備的開關設備發生跳脫所引起，後續已由用戶自行修復完成。台電呼籲大型用電場所應定期檢修自有電氣設備，以共同維護供電品質。",
+        "en": "A department store located in Tainan experienced a sudden power outage during the morning hours, raising public concern over regional power stability. The Ministry of Economic Affairs and Taipower quickly investigated the incident, confirming that the external power grid was operating entirely normally. Upon further inspection with the customer, it was determined that the outage was caused by the tripping of the user's own switchgear, which was subsequently repaired. Authorities reminded large-scale power users to regularly inspect their electrical equipment to ensure safety and stability."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "sourceIndex": 10,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "publishedAt": "2026-12-17T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美聯邦法院裁決撤銷前朝OSHA職場檢查新規",
+        "en": "US Department of Labor welcomes court decision invalidating OSHA rule"
+      },
+      "summary": {
+        "zh": "美國勞工部對聯邦法院裁決表示肯定，該判決正式否決了允許第三方參與職場安全檢查的舊規。",
+        "en": "The U.S. Department of Labor applauded a federal court decision striking down a previous OSHA rule that allowed third parties during inspections."
+      },
+      "content": {
+        "zh": "美國勞工部公開對德州聯邦地區法院的一項最新裁決表達支持，該判決正式廢除了前朝政府於二〇二四年頒布的「隨行規則」。原先的規定允許第三方代表陪同職業安全與衛生管理局的合規官員進行工作場所檢查，但引發了外界對法定權限與企業私有財產權的質疑。隨著法院裁定該規章無效，美國聯邦層級的勞動檢查規範將重新調整，牽動企業雇主權益與勞動法規的執行方向。",
+        "en": "The U.S. Department of Labor has expressed strong approval of a federal court ruling in Texas that invalidated a previous OSHA regulation. The contested rule had previously permitted third-party representatives to accompany compliance officers during workplace inspections, raising concerns regarding statutory authority and employers' property rights. With the court striking down the regulation, federal workplace inspection protocols will be adjusted, impacting employer rights and the enforcement framework of labor laws."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-17T20:00:00+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 15,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+      "publishedAt": "2026-12-20T12:57:29+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭但尼丁高速公路發生大量硫酸外洩事故",
+        "en": "Hundreds of liters of sulphuric acid spill onto highway in Dunedin"
+      },
+      "summary": {
+        "zh": "紐西蘭但尼丁一處高速公路發生數百公升硫酸外洩，導致路段封鎖並緊急撤離鄰近建築。",
+        "en": "A significant spill of sulphuric acid closed a section of a highway in Dunedin, New Zealand, prompting the evacuation of a nearby building."
+      },
+      "content": {
+        "zh": "紐西蘭但尼丁發生了一起嚴重的化學物質外洩意外，數百公升的硫酸不幸傾倒在主要國道一號公路上。當地緊急應變部門獲報後迅速趕赴現場處理，並緊急封鎖了該路段以防止危害擴大，同時預防性撤離了附近的一棟建築物。這起因突發災害導致的交通與環境危機，凸顯出危險品運輸在地方基礎設施管理市場所面臨的嚴峻挑戰。",
+        "en": "A severe chemical emergency occurred in Dunedin, New Zealand, as hundreds of liters of sulphuric acid spilled onto a major section of State Highway 1. Local emergency services responded quickly, closing off the affected highway segment and evacuating a nearby building to mitigate potential health and environmental hazards. This sudden disaster highlights the ongoing safety challenges associated with hazardous material transportation and local infrastructure management."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 17,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+      "publishedAt": "2026-12-17T21:33:49+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "行政院提名公平會新任委員人選",
+        "en": "Executive Yuan Nominates New Commissioners for the Fair Trade Commission"
+      },
+      "summary": {
+        "zh": "行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。",
+        "en": "The Executive Yuan has nominated five new commissioners for the Fair Trade Commission to ensure professional oversight of market competition."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰近日完成公平交易委員會委員提名作業，共提名蔡文禎、陳和全、辛志中、李師榮及王明禮等5人。此次提名秉持專業優先與經驗傳承原則，被提名人具備法律及經濟領域的深厚背景，將負責後續市場競爭秩序的維護與公平交易法的執行。 公平會作為台灣市場競爭的核心監管機構，此次人事調整旨在填補現有缺額並確保政策延續性。新任委員將面臨數位經濟時代下的市場壟斷與競爭挑戰，透過專業的審議機制，確保台灣市場環境的公平性，並為產業發展提供穩定的法制基礎，促進整體經濟的健康競爭。",
+        "en": "Premier Cho Jung-tai has finalized the nominations for five new commissioners of the Fair Trade Commission, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li. The selection emphasizes professional expertise in law and economics to ensure robust oversight of market competition. As the primary regulatory body for fair trade in Taiwan, the commission plays a critical role in addressing challenges posed by the digital economy and potential market monopolies. These appointments aim to maintain regulatory continuity and provide a stable legal framework, fostering a fair competitive environment that supports sustainable economic growth and protects consumer interests."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 1,
       "sourceId": "bbc_europe",
       "region": "EU",
@@ -50,272 +270,55 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-20-2",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "id": "2026-12-20-fallback-2",
+      "sourceIndex": 23,
+      "sourceId": "br_mdic",
+      "region": "BR",
+      "continent": "South America",
+      "country": "BR",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+      "publishedAt": "2026-12-16T04:46:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "south_america",
+        "en": "south_america"
       },
       "title": {
-        "zh": "台電正式遞交核二廠再運轉計畫送審",
-        "en": "Taipower Submits Nuclear Plant Restart Plan to Safety Authorities"
+        "zh": "巴西推動航空貨運與客運連結計畫",
+        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
       },
       "summary": {
-        "zh": "台電已依法向核安會提交核二廠再運轉計畫，強調將堅守核安第一並進行自主安全檢查。",
-        "en": "Taipower has formally submitted a restart plan for the second nuclear power plant to regulatory authorities, emphasizing safety compliance."
+        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
       },
       "content": {
-        "zh": "台灣電力公司正式將核二廠的再運轉計畫提送至核能安全委員會進行審查程序。台電對此重申，此次依法送審並不代表機組已獲准重啟，目前廠區正積極進行全面的自主安全檢查，並將以「核安第一」為最高原則，務實完成各項設施評估與必要改善工作。 根據法規規定，該再運轉計畫涵蓋了機組現況、排程、人力訓練及定期維護等五大核心面向。即便未來獲得主管機關核定，仍須嚴格執行各項安全查核，待所有標準完全符合規範並正式換發執照後，機組才可能重新投入運轉，以兼顧供電穩定與核能安全。",
-        "en": "Taiwan Power Company has officially submitted the restart plan for its second nuclear power plant to the Nuclear Safety Commission for formal review. Taipower emphasized that this regulatory submission does not imply immediate approval for restart. The facility is currently undergoing rigorous self-safety inspections, prioritizing strict safety standards throughout all evaluations and necessary improvements. The comprehensive plan covers operational status, schedules, staffing, and maintenance protocols. Even if approved, the facility must complete all safety verifications and secure new operating licenses before any resumption of power generation."
+        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
+        "id": "br_mdic",
+        "name": "Brazil MDIC",
+        "zh": "Brazil MDIC",
+        "en": "Brazil MDIC",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-3",
-      "sourceIndex": 12,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "US",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:30:26+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "美國國會議員投票通過禁止中國車輛銷售",
-        "en": "US Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042"
-      },
-      "summary": {
-        "zh": "美國國會投票通過一項禁令，禁止中國車輛銷售至2042年，儘管目前已有高額關稅限制。",
-        "en": "U.S. lawmakers have passed a measure prohibiting the sale of Chinese vehicles through 2042, though high tariffs already restrict imports."
-      },
-      "content": {
-        "zh": "美國國會議員近日投票通過一項立法措施，決定禁止中國車輛在美銷售直至2042年。分析指出，由於現行政策已對中國汽車課徵高額關稅，導致相關車輛實質上已難以進入美國市場，因此這項禁令在很大程度上帶有象徵性意味，但仍展現出立法部門在關鍵產業上的防範立場。 這項針對車輛供應鏈與運輸科技的立法動態，反映出美中之間在關鍵製造與汽車市場上的持續角力。隨著各國加強對高科技與供應鏈安全的審查，未來跨境車輛貿易與相關技術合作將面臨更嚴格的地緣政治考驗。",
-        "en": "U.S. lawmakers have voted to pass a legislative measure banning the sale of Chinese vehicles in the United States until 2042. Analysts note that the measure is largely symbolic since high existing tariffs already effectively block Chinese cars from entering the American market. Nonetheless, this legislative action underscores ongoing concerns regarding supply chain security, industrial competition, and trade policies between major global economies, signaling continued regulatory scrutiny over automotive technologies."
-      },
-      "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T00:30:26+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-4",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "AU",
-      "url": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-      "publishedAt": "2026-12-20T14:04:32+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "死因研訊指出溝通失誤導致婦人嗎啡過量身亡",
-        "en": "Inquest Finds Miscommunication Caused Fatal Morphine Overdose"
-      },
-      "summary": {
-        "zh": "澳洲死因研訊顯示，一名祖母在進行脊椎止痛泵手術時因溝通失誤而遭致嗎啡致命過量。",
-        "en": "A coronial inquest in Australia has determined that a fatal morphine overdose during a medical procedure resulted from miscommunication."
-      },
-      "content": {
-        "zh": "澳洲一項最新的死因研訊結果顯示，一名老婦人在接受脊椎止痛泵植入醫療程序時，因醫療團隊之間的溝通失誤，導致被施予過量的致命劑量嗎啡而不幸身亡。這起發生於數年前的醫療意外透過司法研訊重新釐清了責任與過程中的漏洞。 該事件引發社會對醫療機構內部溝通機制與用藥安全的重視。專家指出，加強跨團隊交接與嚴格執行劑量複核程序，是避免類似悲劇重演、確保病人安全的關鍵所在，也促使醫療體系重新檢視相關操作規範。",
-        "en": "A coronial inquest in Australia has concluded that a grandmother's death following a spinal pain pump procedure was caused by a lethal morphine overdose resulting from medical miscommunication. The findings shed light on systemic communication gaps during patient care and procedural handovers. This tragic case has prompted renewed scrutiny regarding medication safety protocols and inter-team communication within healthcare facilities to prevent similar fatal medical errors in the future."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-        "publishedAt": "2026-12-20T14:04:32+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-      "publishedAt": "2026-12-20T13:15:56+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "前斐濟短跑選手致力培育庫克群島新秀",
-        "en": "Former Fiji Sprinter Focuses on Developing Cook Islands Athletes"
-      },
-      "summary": {
-        "zh": "前斐濟短跑好手轉任庫克群島田徑教練，專注於發掘與訓練當地下一代運動員。",
-        "en": "A former Fiji sprinter is now coaching young athletes in the Cook Islands, aiming to build the next generation of sporting talent."
-      },
-      "content": {
-        "zh": "曾代表斐濟的短跑健將塞拉·圖伊納拉塞(Sera Tuinalase)目前轉任庫克群島的田徑短跑教練，將自身豐富的競賽經驗與專業技術傾注於當地年輕一代的培育工作上。她期望透過系統化的訓練與指導，協助島上具潛力的年輕選手在大賽中接棒成長。 這項基層體育發展計畫不僅有助於提升當地青少年的運動競技水平，也促進了太平洋島國之間的體育文化交流與人才傳承。教練的投入為當地體育界注入了新活力，期盼未來能在國際舞台上看到更多新秀嶄露頭角。",
-        "en": "Former Fiji sprinter Sera Tuinalase is dedicating her expertise to coaching young athletes as the sprints coach for Cook Islands Athletics. She is focused on identifying and nurturing local youth talent, helping them develop the skills needed to carry the sporting torch into the future. This grassroots development initiative aims to elevate athletic standards and foster sports talent within the Pacific region, inspiring the next generation to excel on regional and international stages."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "publishedAt": "2026-12-20T13:15:56+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 11,
-      "sourceId": "nasa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "publishedAt": "2026-12-19T11:21:02+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "NASA發布傾轉機翼測試平台性能數據",
-        "en": "NASA Releases Performance Data for Tilt-Wing Test Rig"
-      },
-      "summary": {
-        "zh": "NASA發布傾轉機翼測試平台數據，旨在優化先進空中交通工具設計。",
-        "en": "NASA has released performance data from its Tilt-Wing Test Rig to help validate design tools for advanced air mobility aircraft."
-      },
-      "content": {
-        "zh": "美國國家航空暨太空總署(NASA)近日發布了「傾轉機翼測試平台」(TWTR1)的首批性能數據。隨著先進空中交通(Advanced Air Mobility)市場的快速發展，開發新型垂直起降(VTOL)飛行器成為航空業的重點。然而，現有的設計工具在處理傾轉機翼與吹氣機翼等複雜配置時，仍缺乏足夠的驗證數據，導致設計過程面臨挑戰。 NASA此次公開的數據，旨在為航空工程師提供更精確的參考，以驗證多旋翼飛行器的空氣動力學模型。透過這些實驗數據，研發人員能更有效地優化飛行器的穩定性與能源效率，進而加速電動垂直起降飛行器的商業化進程。這項研究不僅是航空科技的重要突破，也為未來城市空中交通的安全性與可靠性奠定了技術基礎，展現了NASA在推動航空產業創新方面的關鍵角色。",
-        "en": "NASA has released the initial performance data from its Tilt-Wing Test Rig (TWTR1), a critical step in advancing the development of the Advanced Air Mobility (AAM) market. As the industry shifts toward new vertical takeoff and landing (VTOL) aircraft, existing design tools have proven insufficient for validating complex configurations like tilt-wing and blown-wing designs. By providing this empirical data, NASA aims to help engineers refine aerodynamic models, improving the stability and energy efficiency of next-generation aircraft. This research is vital for accelerating the commercialization of electric VTOL vehicles, ensuring they meet the rigorous safety and performance standards required for future urban air transportation systems."
-      },
-      "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-        "publishedAt": "2026-12-19T11:21:02+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 15,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重財務負擔",
-        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
-        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
-      },
-      "content": {
-        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
-        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "license": "Brazil Government source terms，請以原始來源頁為準",
+        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "Brazil Government source terms，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-20",
@@ -325,6 +328,226 @@
   "stories": [
     {
       "id": "2026-12-20-1",
+      "sourceIndex": 3,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "US",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國稱數千名索馬利亞難民可能遭驅逐",
+        "en": "US says thousands of Somali refugees could be deported"
+      },
+      "summary": {
+        "zh": "美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。",
+        "en": "The US State Department claims that thousands of Somali refugees could face deportation due to persistent terrorist threats."
+      },
+      "content": {
+        "zh": "美國國務院近日公開表示，部分透過難民身分入境美國的索馬利亞國民未能取得合法永久居留身分，且對美國構成持續性的恐怖主義威脅。基於國家安全與公共利益考量，美國政府正採取必要行動，預計將有數千名相關人士面臨被驅逐出境的處置。這項政策調整顯示出美國在移民管控與國家安全防護上的立場趨於緊縮，並引發國際社會對難民人權與庇護政策走向的高度關注。",
+        "en": "The United States Department of State has declared that certain Somali nationals who entered the country as refugees but failed to secure lawful permanent resident status pose a persistent terrorist threat to national security. Consequently, the administration is moving forward with measures that could lead to the deportation of thousands of individuals. This policy shift highlights a tightening stance on immigration enforcement and national security, drawing widespread international attention to the future of global refugee protection policies."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-2",
+      "sourceIndex": 8,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台南百貨公司清晨跳電 經查為用戶自備設備異常",
+        "en": "Tainan department store experiences power outage due to internal equipment failure"
+      },
+      "summary": {
+        "zh": "台南某百貨公司發生跳電，台電澄清供電系統完全正常，主因是使用者內部設備跳脫所致。",
+        "en": "A department store in Tainan suffered a power outage, and Taipower clarified that grid supply was normal, attributing the issue to internal equipment failure."
+      },
+      "content": {
+        "zh": "位於台南市的一間百貨公司在上午時段突然發生跳電事故，引發外界對區域電力穩定性的關切。經濟部所屬台電公司隨即進行查證，確認當時整體電網供電完全正常，並無外部饋線故障。經過派員與用戶進一步了解後，證實跳電主因是該百貨公司自備的開關設備發生跳脫所引起，後續已由用戶自行修復完成。台電呼籲大型用電場所應定期檢修自有電氣設備，以共同維護供電品質。",
+        "en": "A department store located in Tainan experienced a sudden power outage during the morning hours, raising public concern over regional power stability. The Ministry of Economic Affairs and Taipower quickly investigated the incident, confirming that the external power grid was operating entirely normally. Upon further inspection with the customer, it was determined that the outage was caused by the tripping of the user's own switchgear, which was subsequently repaired. Authorities reminded large-scale power users to regularly inspect their electrical equipment to ensure safety and stability."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "sourceIndex": 10,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "publishedAt": "2026-12-17T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美聯邦法院裁決撤銷前朝OSHA職場檢查新規",
+        "en": "US Department of Labor welcomes court decision invalidating OSHA rule"
+      },
+      "summary": {
+        "zh": "美國勞工部對聯邦法院裁決表示肯定，該判決正式否決了允許第三方參與職場安全檢查的舊規。",
+        "en": "The U.S. Department of Labor applauded a federal court decision striking down a previous OSHA rule that allowed third parties during inspections."
+      },
+      "content": {
+        "zh": "美國勞工部公開對德州聯邦地區法院的一項最新裁決表達支持，該判決正式廢除了前朝政府於二〇二四年頒布的「隨行規則」。原先的規定允許第三方代表陪同職業安全與衛生管理局的合規官員進行工作場所檢查，但引發了外界對法定權限與企業私有財產權的質疑。隨著法院裁定該規章無效，美國聯邦層級的勞動檢查規範將重新調整，牽動企業雇主權益與勞動法規的執行方向。",
+        "en": "The U.S. Department of Labor has expressed strong approval of a federal court ruling in Texas that invalidated a previous OSHA regulation. The contested rule had previously permitted third-party representatives to accompany compliance officers during workplace inspections, raising concerns regarding statutory authority and employers' property rights. With the court striking down the regulation, federal workplace inspection protocols will be adjusted, impacting employer rights and the enforcement framework of labor laws."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-17T20:00:00+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 15,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+      "publishedAt": "2026-12-20T12:57:29+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭但尼丁高速公路發生大量硫酸外洩事故",
+        "en": "Hundreds of liters of sulphuric acid spill onto highway in Dunedin"
+      },
+      "summary": {
+        "zh": "紐西蘭但尼丁一處高速公路發生數百公升硫酸外洩，導致路段封鎖並緊急撤離鄰近建築。",
+        "en": "A significant spill of sulphuric acid closed a section of a highway in Dunedin, New Zealand, prompting the evacuation of a nearby building."
+      },
+      "content": {
+        "zh": "紐西蘭但尼丁發生了一起嚴重的化學物質外洩意外，數百公升的硫酸不幸傾倒在主要國道一號公路上。當地緊急應變部門獲報後迅速趕赴現場處理，並緊急封鎖了該路段以防止危害擴大，同時預防性撤離了附近的一棟建築物。這起因突發災害導致的交通與環境危機，凸顯出危險品運輸在地方基礎設施管理市場所面臨的嚴峻挑戰。",
+        "en": "A severe chemical emergency occurred in Dunedin, New Zealand, as hundreds of liters of sulphuric acid spilled onto a major section of State Highway 1. Local emergency services responded quickly, closing off the affected highway segment and evacuating a nearby building to mitigate potential health and environmental hazards. This sudden disaster highlights the ongoing safety challenges associated with hazardous material transportation and local infrastructure management."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 17,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+      "publishedAt": "2026-12-17T21:33:49+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "行政院提名公平會新任委員人選",
+        "en": "Executive Yuan Nominates New Commissioners for the Fair Trade Commission"
+      },
+      "summary": {
+        "zh": "行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。",
+        "en": "The Executive Yuan has nominated five new commissioners for the Fair Trade Commission to ensure professional oversight of market competition."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰近日完成公平交易委員會委員提名作業，共提名蔡文禎、陳和全、辛志中、李師榮及王明禮等5人。此次提名秉持專業優先與經驗傳承原則，被提名人具備法律及經濟領域的深厚背景，將負責後續市場競爭秩序的維護與公平交易法的執行。 公平會作為台灣市場競爭的核心監管機構，此次人事調整旨在填補現有缺額並確保政策延續性。新任委員將面臨數位經濟時代下的市場壟斷與競爭挑戰，透過專業的審議機制，確保台灣市場環境的公平性，並為產業發展提供穩定的法制基礎，促進整體經濟的健康競爭。",
+        "en": "Premier Cho Jung-tai has finalized the nominations for five new commissioners of the Fair Trade Commission, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li. The selection emphasizes professional expertise in law and economics to ensure robust oversight of market competition. As the primary regulatory body for fair trade in Taiwan, the commission plays a critical role in addressing challenges posed by the digital economy and potential market monopolies. These appointments aim to maintain regulatory continuity and provide a stable legal framework, fostering a fair competitive environment that supports sustainable economic growth and protects consumer interests."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 1,
       "sourceId": "bbc_europe",
       "region": "EU",
@@ -363,272 +586,55 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-20-2",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
+      "id": "2026-12-20-fallback-2",
+      "sourceIndex": 23,
+      "sourceId": "br_mdic",
+      "region": "BR",
+      "continent": "South America",
+      "country": "BR",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+      "publishedAt": "2026-12-16T04:46:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "south_america",
+        "en": "south_america"
       },
       "title": {
-        "zh": "台電正式遞交核二廠再運轉計畫送審",
-        "en": "Taipower Submits Nuclear Plant Restart Plan to Safety Authorities"
+        "zh": "巴西推動航空貨運與客運連結計畫",
+        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
       },
       "summary": {
-        "zh": "台電已依法向核安會提交核二廠再運轉計畫，強調將堅守核安第一並進行自主安全檢查。",
-        "en": "Taipower has formally submitted a restart plan for the second nuclear power plant to regulatory authorities, emphasizing safety compliance."
+        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
       },
       "content": {
-        "zh": "台灣電力公司正式將核二廠的再運轉計畫提送至核能安全委員會進行審查程序。台電對此重申，此次依法送審並不代表機組已獲准重啟，目前廠區正積極進行全面的自主安全檢查，並將以「核安第一」為最高原則，務實完成各項設施評估與必要改善工作。 根據法規規定，該再運轉計畫涵蓋了機組現況、排程、人力訓練及定期維護等五大核心面向。即便未來獲得主管機關核定，仍須嚴格執行各項安全查核，待所有標準完全符合規範並正式換發執照後，機組才可能重新投入運轉，以兼顧供電穩定與核能安全。",
-        "en": "Taiwan Power Company has officially submitted the restart plan for its second nuclear power plant to the Nuclear Safety Commission for formal review. Taipower emphasized that this regulatory submission does not imply immediate approval for restart. The facility is currently undergoing rigorous self-safety inspections, prioritizing strict safety standards throughout all evaluations and necessary improvements. The comprehensive plan covers operational status, schedules, staffing, and maintenance protocols. Even if approved, the facility must complete all safety verifications and secure new operating licenses before any resumption of power generation."
+        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
+        "id": "br_mdic",
+        "name": "Brazil MDIC",
+        "zh": "Brazil MDIC",
+        "en": "Brazil MDIC",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-3",
-      "sourceIndex": 12,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "US",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:30:26+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "美國國會議員投票通過禁止中國車輛銷售",
-        "en": "US Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042"
-      },
-      "summary": {
-        "zh": "美國國會投票通過一項禁令，禁止中國車輛銷售至2042年，儘管目前已有高額關稅限制。",
-        "en": "U.S. lawmakers have passed a measure prohibiting the sale of Chinese vehicles through 2042, though high tariffs already restrict imports."
-      },
-      "content": {
-        "zh": "美國國會議員近日投票通過一項立法措施，決定禁止中國車輛在美銷售直至2042年。分析指出，由於現行政策已對中國汽車課徵高額關稅，導致相關車輛實質上已難以進入美國市場，因此這項禁令在很大程度上帶有象徵性意味，但仍展現出立法部門在關鍵產業上的防範立場。 這項針對車輛供應鏈與運輸科技的立法動態，反映出美中之間在關鍵製造與汽車市場上的持續角力。隨著各國加強對高科技與供應鏈安全的審查，未來跨境車輛貿易與相關技術合作將面臨更嚴格的地緣政治考驗。",
-        "en": "U.S. lawmakers have voted to pass a legislative measure banning the sale of Chinese vehicles in the United States until 2042. Analysts note that the measure is largely symbolic since high existing tariffs already effectively block Chinese cars from entering the American market. Nonetheless, this legislative action underscores ongoing concerns regarding supply chain security, industrial competition, and trade policies between major global economies, signaling continued regulatory scrutiny over automotive technologies."
-      },
-      "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T00:30:26+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-4",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "AU",
-      "url": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-      "publishedAt": "2026-12-20T14:04:32+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "死因研訊指出溝通失誤導致婦人嗎啡過量身亡",
-        "en": "Inquest Finds Miscommunication Caused Fatal Morphine Overdose"
-      },
-      "summary": {
-        "zh": "澳洲死因研訊顯示，一名祖母在進行脊椎止痛泵手術時因溝通失誤而遭致嗎啡致命過量。",
-        "en": "A coronial inquest in Australia has determined that a fatal morphine overdose during a medical procedure resulted from miscommunication."
-      },
-      "content": {
-        "zh": "澳洲一項最新的死因研訊結果顯示，一名老婦人在接受脊椎止痛泵植入醫療程序時，因醫療團隊之間的溝通失誤，導致被施予過量的致命劑量嗎啡而不幸身亡。這起發生於數年前的醫療意外透過司法研訊重新釐清了責任與過程中的漏洞。 該事件引發社會對醫療機構內部溝通機制與用藥安全的重視。專家指出，加強跨團隊交接與嚴格執行劑量複核程序，是避免類似悲劇重演、確保病人安全的關鍵所在，也促使醫療體系重新檢視相關操作規範。",
-        "en": "A coronial inquest in Australia has concluded that a grandmother's death following a spinal pain pump procedure was caused by a lethal morphine overdose resulting from medical miscommunication. The findings shed light on systemic communication gaps during patient care and procedural handovers. This tragic case has prompted renewed scrutiny regarding medication safety protocols and inter-team communication within healthcare facilities to prevent similar fatal medical errors in the future."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-        "publishedAt": "2026-12-20T14:04:32+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-      "publishedAt": "2026-12-20T13:15:56+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "前斐濟短跑選手致力培育庫克群島新秀",
-        "en": "Former Fiji Sprinter Focuses on Developing Cook Islands Athletes"
-      },
-      "summary": {
-        "zh": "前斐濟短跑好手轉任庫克群島田徑教練，專注於發掘與訓練當地下一代運動員。",
-        "en": "A former Fiji sprinter is now coaching young athletes in the Cook Islands, aiming to build the next generation of sporting talent."
-      },
-      "content": {
-        "zh": "曾代表斐濟的短跑健將塞拉·圖伊納拉塞(Sera Tuinalase)目前轉任庫克群島的田徑短跑教練，將自身豐富的競賽經驗與專業技術傾注於當地年輕一代的培育工作上。她期望透過系統化的訓練與指導，協助島上具潛力的年輕選手在大賽中接棒成長。 這項基層體育發展計畫不僅有助於提升當地青少年的運動競技水平，也促進了太平洋島國之間的體育文化交流與人才傳承。教練的投入為當地體育界注入了新活力，期盼未來能在國際舞台上看到更多新秀嶄露頭角。",
-        "en": "Former Fiji sprinter Sera Tuinalase is dedicating her expertise to coaching young athletes as the sprints coach for Cook Islands Athletics. She is focused on identifying and nurturing local youth talent, helping them develop the skills needed to carry the sporting torch into the future. This grassroots development initiative aims to elevate athletic standards and foster sports talent within the Pacific region, inspiring the next generation to excel on regional and international stages."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "publishedAt": "2026-12-20T13:15:56+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 11,
-      "sourceId": "nasa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "publishedAt": "2026-12-19T11:21:02+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "NASA發布傾轉機翼測試平台性能數據",
-        "en": "NASA Releases Performance Data for Tilt-Wing Test Rig"
-      },
-      "summary": {
-        "zh": "NASA發布傾轉機翼測試平台數據，旨在優化先進空中交通工具設計。",
-        "en": "NASA has released performance data from its Tilt-Wing Test Rig to help validate design tools for advanced air mobility aircraft."
-      },
-      "content": {
-        "zh": "美國國家航空暨太空總署(NASA)近日發布了「傾轉機翼測試平台」(TWTR1)的首批性能數據。隨著先進空中交通(Advanced Air Mobility)市場的快速發展，開發新型垂直起降(VTOL)飛行器成為航空業的重點。然而，現有的設計工具在處理傾轉機翼與吹氣機翼等複雜配置時，仍缺乏足夠的驗證數據，導致設計過程面臨挑戰。 NASA此次公開的數據，旨在為航空工程師提供更精確的參考，以驗證多旋翼飛行器的空氣動力學模型。透過這些實驗數據，研發人員能更有效地優化飛行器的穩定性與能源效率，進而加速電動垂直起降飛行器的商業化進程。這項研究不僅是航空科技的重要突破，也為未來城市空中交通的安全性與可靠性奠定了技術基礎，展現了NASA在推動航空產業創新方面的關鍵角色。",
-        "en": "NASA has released the initial performance data from its Tilt-Wing Test Rig (TWTR1), a critical step in advancing the development of the Advanced Air Mobility (AAM) market. As the industry shifts toward new vertical takeoff and landing (VTOL) aircraft, existing design tools have proven insufficient for validating complex configurations like tilt-wing and blown-wing designs. By providing this empirical data, NASA aims to help engineers refine aerodynamic models, improving the stability and energy efficiency of next-generation aircraft. This research is vital for accelerating the commercialization of electric VTOL vehicles, ensuring they meet the rigorous safety and performance standards required for future urban air transportation systems."
-      },
-      "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-        "publishedAt": "2026-12-19T11:21:02+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 15,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重財務負擔",
-        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
-        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
-      },
-      "content": {
-        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
-        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-20T13:49:48+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "license": "Brazil Government source terms，請以原始來源頁為準",
+        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "Brazil Government source terms，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-20",
@@ -636,20 +642,20 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「烏克蘭鎖定基輔汽車炸彈案嫌疑人」牽動區域安全局勢,（烏克蘭當局表示已查出基輔汽車炸彈案嫌疑人身分，該案先前造成一名高級將領喪生。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【直接影響】台電核二廠再運轉計畫若獲核安會通過，將直接影響台灣的基載電力供應結構，進而對國內工業用電成本與能源轉型政策產生關鍵性影響。",
-    "finance": "【間接影響】「美國國會議員投票通過禁止中國車輛銷售」涉及貿易與市場動向,（美國國會投票通過一項禁令，禁止中國車輛銷售至2042年，儘管目前已有高額關稅限制。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【直接影響】NASA發布的傾轉機翼測試數據，將直接提供台灣航太產業在開發無人機與電動垂直起降飛行器時的關鍵技術參考，有助於提升產業研發效率。",
-    "conclusion": "本版新聞顯示台灣在能源政策與航太科技上正處於關鍵轉型期，需密切關注國際地緣政治與科技標準的變動，以確保產業競爭力與國家安全。"
+    "security": "【間接影響】「美國稱數千名索馬利亞難民可能遭驅逐」牽動區域安全局勢，（美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【無直接關聯】此新聞探討百貨公司設備跳電與台電供電，與台灣無具體傳導路徑。",
+    "finance": "【間接影響】「行政院提名公平會新任委員人選」涉及貿易與市場動向，（行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+    "conclusion": "本版新聞多聚焦於國際難民政策、美國勞動法規與地方突發事件，與台灣本地的總體經濟及產業鏈運作無直接關聯。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Direct impact] The restart plan for the second nuclear power plant directly affects Taiwan's baseload power supply structure, which will have a significant impact on domestic industrial electricity costs and energy transition policies.",
-    "finance": "[Indirect impact] This edition's story \"US Lawmakers Vote to Ban Chinese Vehicle Sales Until 2042\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Direct impact] The performance data released by NASA provides critical technical references for Taiwan's aerospace industry in developing drones and electric VTOL aircraft, directly enhancing R&D efficiency.",
-    "conclusion": "The news in this edition highlights that Taiwan is in a critical transition period regarding energy policy and aerospace technology, necessitating close monitoring of geopolitical shifts and technological standards to ensure industrial competitiveness and national security."
+    "security": "[Indirect impact] This edition's story \"US says thousands of Somali refugees could be deported\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[No direct link] This report focuses on local departmental power tripping and has no direct link to Taiwan's energy market.",
+    "finance": "[Indirect impact] This edition's story \"Executive Yuan Nominates New Commissioners for the Fair Trade Commission\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+    "conclusion": "The articles in this edition predominantly center on international policy, judicial decisions, and local incidents, presenting no direct impact on Taiwan's domestic markets or security."
   },
   "fallbackUsed": true,
-  "fallbackCount": 1,
+  "fallbackCount": 2,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }

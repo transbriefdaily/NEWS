@@ -7,6 +7,667 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-20T14:45:07+08:00",
+    "date": "2026-12-20",
+    "hook": "本版重點：美國稱數千名索馬利亞難民可能遭驅逐；台南百貨公司清晨跳電 經查為用戶自備設備異常；美聯邦法院裁決撤銷前朝OSHA職場檢查新規。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 3,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "US",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱數千名索馬利亞難民可能遭驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。",
+          "en": "The US State Department claims that thousands of Somali refugees could face deportation due to persistent terrorist threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，部分透過難民身分入境美國的索馬利亞國民未能取得合法永久居留身分，且對美國構成持續性的恐怖主義威脅。基於國家安全與公共利益考量，美國政府正採取必要行動，預計將有數千名相關人士面臨被驅逐出境的處置。這項政策調整顯示出美國在移民管控與國家安全防護上的立場趨於緊縮，並引發國際社會對難民人權與庇護政策走向的高度關注。",
+          "en": "The United States Department of State has declared that certain Somali nationals who entered the country as refugees but failed to secure lawful permanent resident status pose a persistent terrorist threat to national security. Consequently, the administration is moving forward with measures that could lead to the deportation of thousands of individuals. This policy shift highlights a tightening stance on immigration enforcement and national security, drawing widespread international attention to the future of global refugee protection policies."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台南百貨公司清晨跳電 經查為用戶自備設備異常",
+          "en": "Tainan department store experiences power outage due to internal equipment failure"
+        },
+        "summary": {
+          "zh": "台南某百貨公司發生跳電，台電澄清供電系統完全正常，主因是使用者內部設備跳脫所致。",
+          "en": "A department store in Tainan suffered a power outage, and Taipower clarified that grid supply was normal, attributing the issue to internal equipment failure."
+        },
+        "content": {
+          "zh": "位於台南市的一間百貨公司在上午時段突然發生跳電事故，引發外界對區域電力穩定性的關切。經濟部所屬台電公司隨即進行查證，確認當時整體電網供電完全正常，並無外部饋線故障。經過派員與用戶進一步了解後，證實跳電主因是該百貨公司自備的開關設備發生跳脫所引起，後續已由用戶自行修復完成。台電呼籲大型用電場所應定期檢修自有電氣設備，以共同維護供電品質。",
+          "en": "A department store located in Tainan experienced a sudden power outage during the morning hours, raising public concern over regional power stability. The Ministry of Economic Affairs and Taipower quickly investigated the incident, confirming that the external power grid was operating entirely normally. Upon further inspection with the customer, it was determined that the outage was caused by the tripping of the user's own switchgear, which was subsequently repaired. Authorities reminded large-scale power users to regularly inspect their electrical equipment to ensure safety and stability."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "publishedAt": "2026-12-18T21:59:00+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 10,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-17T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美聯邦法院裁決撤銷前朝OSHA職場檢查新規",
+          "en": "US Department of Labor welcomes court decision invalidating OSHA rule"
+        },
+        "summary": {
+          "zh": "美國勞工部對聯邦法院裁決表示肯定，該判決正式否決了允許第三方參與職場安全檢查的舊規。",
+          "en": "The U.S. Department of Labor applauded a federal court decision striking down a previous OSHA rule that allowed third parties during inspections."
+        },
+        "content": {
+          "zh": "美國勞工部公開對德州聯邦地區法院的一項最新裁決表達支持，該判決正式廢除了前朝政府於二〇二四年頒布的「隨行規則」。原先的規定允許第三方代表陪同職業安全與衛生管理局的合規官員進行工作場所檢查，但引發了外界對法定權限與企業私有財產權的質疑。隨著法院裁定該規章無效，美國聯邦層級的勞動檢查規範將重新調整，牽動企業雇主權益與勞動法規的執行方向。",
+          "en": "The U.S. Department of Labor has expressed strong approval of a federal court ruling in Texas that invalidated a previous OSHA regulation. The contested rule had previously permitted third-party representatives to accompany compliance officers during workplace inspections, raising concerns regarding statutory authority and employers' property rights. With the court striking down the regulation, federal workplace inspection protocols will be adjusted, impacting employer rights and the enforcement framework of labor laws."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/rss/releases.xml",
+          "publishedAt": "2026-12-17T20:00:00+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+          "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 15,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭但尼丁高速公路發生大量硫酸外洩事故",
+          "en": "Hundreds of liters of sulphuric acid spill onto highway in Dunedin"
+        },
+        "summary": {
+          "zh": "紐西蘭但尼丁一處高速公路發生數百公升硫酸外洩，導致路段封鎖並緊急撤離鄰近建築。",
+          "en": "A significant spill of sulphuric acid closed a section of a highway in Dunedin, New Zealand, prompting the evacuation of a nearby building."
+        },
+        "content": {
+          "zh": "紐西蘭但尼丁發生了一起嚴重的化學物質外洩意外，數百公升的硫酸不幸傾倒在主要國道一號公路上。當地緊急應變部門獲報後迅速趕赴現場處理，並緊急封鎖了該路段以防止危害擴大，同時預防性撤離了附近的一棟建築物。這起因突發災害導致的交通與環境危機，凸顯出危險品運輸在地方基礎設施管理市場所面臨的嚴峻挑戰。",
+          "en": "A severe chemical emergency occurred in Dunedin, New Zealand, as hundreds of liters of sulphuric acid spilled onto a major section of State Highway 1. Local emergency services responded quickly, closing off the affected highway segment and evacuating a nearby building to mitigate potential health and environmental hazards. This sudden disaster highlights the ongoing safety challenges associated with hazardous material transportation and local infrastructure management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "publishedAt": "2026-12-20T12:57:29+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 17,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "行政院提名公平會新任委員人選",
+          "en": "Executive Yuan Nominates New Commissioners for the Fair Trade Commission"
+        },
+        "summary": {
+          "zh": "行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。",
+          "en": "The Executive Yuan has nominated five new commissioners for the Fair Trade Commission to ensure professional oversight of market competition."
+        },
+        "content": {
+          "zh": "行政院長卓榮泰近日完成公平交易委員會委員提名作業，共提名蔡文禎、陳和全、辛志中、李師榮及王明禮等5人。此次提名秉持專業優先與經驗傳承原則，被提名人具備法律及經濟領域的深厚背景，將負責後續市場競爭秩序的維護與公平交易法的執行。 公平會作為台灣市場競爭的核心監管機構，此次人事調整旨在填補現有缺額並確保政策延續性。新任委員將面臨數位經濟時代下的市場壟斷與競爭挑戰，透過專業的審議機制，確保台灣市場環境的公平性，並為產業發展提供穩定的法制基礎，促進整體經濟的健康競爭。",
+          "en": "Premier Cho Jung-tai has finalized the nominations for five new commissioners of the Fair Trade Commission, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li. The selection emphasizes professional expertise in law and economics to ensure robust oversight of market competition. As the primary regulatory body for fair trade in Taiwan, the commission plays a critical role in addressing challenges posed by the digital economy and potential market monopolies. These appointments aim to maintain regulatory continuity and provide a stable legal framework, fostering a fair competitive environment that supports sustainable economic growth and protects consumer interests."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+          "publishedAt": "2026-12-17T21:33:49+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-fallback-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "UA",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T23:59:59+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "烏克蘭鎖定基輔汽車炸彈案嫌疑人",
+          "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
+        },
+        "summary": {
+          "zh": "烏克蘭當局表示已查出基輔汽車炸彈案嫌疑人身分，該案先前造成一名高級將領喪生。",
+          "en": "Ukrainian authorities have identified a suspect in connection with a Kyiv car bombing that killed a senior military general."
+        },
+        "content": {
+          "zh": "烏克蘭官方日前對外宣布，已經成功鎖定一起發生在基輔的汽車炸彈案嫌疑人身分。這起爆炸攻擊事件導致該國一名高級將領不幸身亡，震動了當地安全防線。調查人員指出，目前正積極準備以恐怖主義相關罪名對該名在逃嫌犯進行缺席起訴，藉此追究其法律責任。 這起高層將領遇害案凸顯出戰時國內安全面臨的嚴峻考驗與潛在威脅。面對持續的內部破壞與暗殺風險，烏克蘭安全部門正加強防範力度與反恐調查，以遏止類似暴力事件再度發生，維護核心軍政人員的安全與社會穩定。",
+          "en": "Ukrainian officials have announced that they have successfully identified a suspect involved in a deadly car bombing in Kyiv that resulted in the death of a high-ranking military general. Investigators are currently preparing in-absentia terrorism charges against the suspect as part of ongoing efforts to hold perpetrators accountable. This high-profile assassination underscores the severe security challenges and persistent targeted threats facing the country amid the ongoing conflict. Law enforcement agencies are intensifying counter-terrorism operations and tightening protective measures to safeguard military leadership and maintain domestic stability."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T23:59:59+08:00",
+          "accessedAt": "2026-12-20T14:33:05+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-20-fallback-2",
+        "sourceIndex": 23,
+        "sourceId": "br_mdic",
+        "region": "BR",
+        "continent": "South America",
+        "country": "BR",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "category": {
+          "zh": "south_america",
+          "en": "south_america"
+        },
+        "title": {
+          "zh": "巴西推動航空貨運與客運連結計畫",
+          "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+        },
+        "summary": {
+          "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+          "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+        },
+        "content": {
+          "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+          "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+        },
+        "source": {
+          "id": "br_mdic",
+          "name": "Brazil MDIC",
+          "zh": "Brazil MDIC",
+          "en": "Brazil MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "publishedAt": "2026-12-16T04:46:00+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "Brazil Government source terms，請以原始來源頁為準",
+          "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "Brazil Government source terms，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 3,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "US",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱數千名索馬利亞難民可能遭驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。",
+          "en": "The US State Department claims that thousands of Somali refugees could face deportation due to persistent terrorist threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，部分透過難民身分入境美國的索馬利亞國民未能取得合法永久居留身分，且對美國構成持續性的恐怖主義威脅。基於國家安全與公共利益考量，美國政府正採取必要行動，預計將有數千名相關人士面臨被驅逐出境的處置。這項政策調整顯示出美國在移民管控與國家安全防護上的立場趨於緊縮，並引發國際社會對難民人權與庇護政策走向的高度關注。",
+          "en": "The United States Department of State has declared that certain Somali nationals who entered the country as refugees but failed to secure lawful permanent resident status pose a persistent terrorist threat to national security. Consequently, the administration is moving forward with measures that could lead to the deportation of thousands of individuals. This policy shift highlights a tightening stance on immigration enforcement and national security, drawing widespread international attention to the future of global refugee protection policies."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台南百貨公司清晨跳電 經查為用戶自備設備異常",
+          "en": "Tainan department store experiences power outage due to internal equipment failure"
+        },
+        "summary": {
+          "zh": "台南某百貨公司發生跳電，台電澄清供電系統完全正常，主因是使用者內部設備跳脫所致。",
+          "en": "A department store in Tainan suffered a power outage, and Taipower clarified that grid supply was normal, attributing the issue to internal equipment failure."
+        },
+        "content": {
+          "zh": "位於台南市的一間百貨公司在上午時段突然發生跳電事故，引發外界對區域電力穩定性的關切。經濟部所屬台電公司隨即進行查證，確認當時整體電網供電完全正常，並無外部饋線故障。經過派員與用戶進一步了解後，證實跳電主因是該百貨公司自備的開關設備發生跳脫所引起，後續已由用戶自行修復完成。台電呼籲大型用電場所應定期檢修自有電氣設備，以共同維護供電品質。",
+          "en": "A department store located in Tainan experienced a sudden power outage during the morning hours, raising public concern over regional power stability. The Ministry of Economic Affairs and Taipower quickly investigated the incident, confirming that the external power grid was operating entirely normally. Upon further inspection with the customer, it was determined that the outage was caused by the tripping of the user's own switchgear, which was subsequently repaired. Authorities reminded large-scale power users to regularly inspect their electrical equipment to ensure safety and stability."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "publishedAt": "2026-12-18T21:59:00+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 10,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-17T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美聯邦法院裁決撤銷前朝OSHA職場檢查新規",
+          "en": "US Department of Labor welcomes court decision invalidating OSHA rule"
+        },
+        "summary": {
+          "zh": "美國勞工部對聯邦法院裁決表示肯定，該判決正式否決了允許第三方參與職場安全檢查的舊規。",
+          "en": "The U.S. Department of Labor applauded a federal court decision striking down a previous OSHA rule that allowed third parties during inspections."
+        },
+        "content": {
+          "zh": "美國勞工部公開對德州聯邦地區法院的一項最新裁決表達支持，該判決正式廢除了前朝政府於二〇二四年頒布的「隨行規則」。原先的規定允許第三方代表陪同職業安全與衛生管理局的合規官員進行工作場所檢查，但引發了外界對法定權限與企業私有財產權的質疑。隨著法院裁定該規章無效，美國聯邦層級的勞動檢查規範將重新調整，牽動企業雇主權益與勞動法規的執行方向。",
+          "en": "The U.S. Department of Labor has expressed strong approval of a federal court ruling in Texas that invalidated a previous OSHA regulation. The contested rule had previously permitted third-party representatives to accompany compliance officers during workplace inspections, raising concerns regarding statutory authority and employers' property rights. With the court striking down the regulation, federal workplace inspection protocols will be adjusted, impacting employer rights and the enforcement framework of labor laws."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/rss/releases.xml",
+          "publishedAt": "2026-12-17T20:00:00+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+          "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 15,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭但尼丁高速公路發生大量硫酸外洩事故",
+          "en": "Hundreds of liters of sulphuric acid spill onto highway in Dunedin"
+        },
+        "summary": {
+          "zh": "紐西蘭但尼丁一處高速公路發生數百公升硫酸外洩，導致路段封鎖並緊急撤離鄰近建築。",
+          "en": "A significant spill of sulphuric acid closed a section of a highway in Dunedin, New Zealand, prompting the evacuation of a nearby building."
+        },
+        "content": {
+          "zh": "紐西蘭但尼丁發生了一起嚴重的化學物質外洩意外，數百公升的硫酸不幸傾倒在主要國道一號公路上。當地緊急應變部門獲報後迅速趕赴現場處理，並緊急封鎖了該路段以防止危害擴大，同時預防性撤離了附近的一棟建築物。這起因突發災害導致的交通與環境危機，凸顯出危險品運輸在地方基礎設施管理市場所面臨的嚴峻挑戰。",
+          "en": "A severe chemical emergency occurred in Dunedin, New Zealand, as hundreds of liters of sulphuric acid spilled onto a major section of State Highway 1. Local emergency services responded quickly, closing off the affected highway segment and evacuating a nearby building to mitigate potential health and environmental hazards. This sudden disaster highlights the ongoing safety challenges associated with hazardous material transportation and local infrastructure management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "publishedAt": "2026-12-20T12:57:29+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 17,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "publishedAt": "2026-12-17T21:33:49+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "行政院提名公平會新任委員人選",
+          "en": "Executive Yuan Nominates New Commissioners for the Fair Trade Commission"
+        },
+        "summary": {
+          "zh": "行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。",
+          "en": "The Executive Yuan has nominated five new commissioners for the Fair Trade Commission to ensure professional oversight of market competition."
+        },
+        "content": {
+          "zh": "行政院長卓榮泰近日完成公平交易委員會委員提名作業，共提名蔡文禎、陳和全、辛志中、李師榮及王明禮等5人。此次提名秉持專業優先與經驗傳承原則，被提名人具備法律及經濟領域的深厚背景，將負責後續市場競爭秩序的維護與公平交易法的執行。 公平會作為台灣市場競爭的核心監管機構，此次人事調整旨在填補現有缺額並確保政策延續性。新任委員將面臨數位經濟時代下的市場壟斷與競爭挑戰，透過專業的審議機制，確保台灣市場環境的公平性，並為產業發展提供穩定的法制基礎，促進整體經濟的健康競爭。",
+          "en": "Premier Cho Jung-tai has finalized the nominations for five new commissioners of the Fair Trade Commission, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li. The selection emphasizes professional expertise in law and economics to ensure robust oversight of market competition. As the primary regulatory body for fair trade in Taiwan, the commission plays a critical role in addressing challenges posed by the digital economy and potential market monopolies. These appointments aim to maintain regulatory continuity and provide a stable legal framework, fostering a fair competitive environment that supports sustainable economic growth and protects consumer interests."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+          "publishedAt": "2026-12-17T21:33:49+08:00",
+          "accessedAt": "2026-12-20T14:45:07+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-fallback-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "UA",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T23:59:59+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "烏克蘭鎖定基輔汽車炸彈案嫌疑人",
+          "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
+        },
+        "summary": {
+          "zh": "烏克蘭當局表示已查出基輔汽車炸彈案嫌疑人身分，該案先前造成一名高級將領喪生。",
+          "en": "Ukrainian authorities have identified a suspect in connection with a Kyiv car bombing that killed a senior military general."
+        },
+        "content": {
+          "zh": "烏克蘭官方日前對外宣布，已經成功鎖定一起發生在基輔的汽車炸彈案嫌疑人身分。這起爆炸攻擊事件導致該國一名高級將領不幸身亡，震動了當地安全防線。調查人員指出，目前正積極準備以恐怖主義相關罪名對該名在逃嫌犯進行缺席起訴，藉此追究其法律責任。 這起高層將領遇害案凸顯出戰時國內安全面臨的嚴峻考驗與潛在威脅。面對持續的內部破壞與暗殺風險，烏克蘭安全部門正加強防範力度與反恐調查，以遏止類似暴力事件再度發生，維護核心軍政人員的安全與社會穩定。",
+          "en": "Ukrainian officials have announced that they have successfully identified a suspect involved in a deadly car bombing in Kyiv that resulted in the death of a high-ranking military general. Investigators are currently preparing in-absentia terrorism charges against the suspect as part of ongoing efforts to hold perpetrators accountable. This high-profile assassination underscores the severe security challenges and persistent targeted threats facing the country amid the ongoing conflict. Law enforcement agencies are intensifying counter-terrorism operations and tightening protective measures to safeguard military leadership and maintain domestic stability."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T23:59:59+08:00",
+          "accessedAt": "2026-12-20T14:33:05+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-20-fallback-2",
+        "sourceIndex": 23,
+        "sourceId": "br_mdic",
+        "region": "BR",
+        "continent": "South America",
+        "country": "BR",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "category": {
+          "zh": "south_america",
+          "en": "south_america"
+        },
+        "title": {
+          "zh": "巴西推動航空貨運與客運連結計畫",
+          "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+        },
+        "summary": {
+          "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+          "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+        },
+        "content": {
+          "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+          "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+        },
+        "source": {
+          "id": "br_mdic",
+          "name": "Brazil MDIC",
+          "zh": "Brazil MDIC",
+          "en": "Brazil MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "publishedAt": "2026-12-16T04:46:00+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "Brazil Government source terms，請以原始來源頁為準",
+          "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "Brazil Government source terms，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「美國稱數千名索馬利亞難民可能遭驅逐」牽動區域安全局勢，（美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【無直接關聯】此新聞探討百貨公司設備跳電與台電供電，與台灣無具體傳導路徑。",
+      "finance": "【間接影響】「行政院提名公平會新任委員人選」涉及貿易與市場動向，（行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "conclusion": "本版新聞多聚焦於國際難民政策、美國勞動法規與地方突發事件，與台灣本地的總體經濟及產業鏈運作無直接關聯。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"US says thousands of Somali refugees could be deported\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[No direct link] This report focuses on local departmental power tripping and has no direct link to Taiwan's energy market.",
+      "finance": "[Indirect impact] This edition's story \"Executive Yuan Nominates New Commissioners for the Fair Trade Commission\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "conclusion": "The articles in this edition predominantly center on international policy, judicial decisions, and local incidents, presenting no direct impact on Taiwan's domestic markets or security."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 2,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-20T14:33:05+08:00",
     "date": "2026-12-20",
     "hook": "本版重點：美國針對索馬利亞難民採取強硬驅逐政策，台電核二廠重啟計畫引發能源安全討論，以及全球AI治理與深偽技術帶來的數位信任危機。",
