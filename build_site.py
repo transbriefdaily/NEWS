@@ -158,7 +158,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{public_image_url}">
 <link rel="stylesheet" href="styles.min.css"><link rel="alternate" type="application/rss+xml" title="譯界簡報 TransBrief" href="feed.xml"><script type="application/ld+json">{organization_json}</script>{extra_structured_data}{analytics_tag()}
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}</nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
 <footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
@@ -210,6 +210,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     <div class="article-block">{speech_paragraphs(item["content"]["en"])}</div>
   </details>
   <footer class="story-source">
+    <button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
     <a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank">{esc(source["name"])} · 閱讀原文 ↗</a>
     {f'<small>授權：<a href="{esc(source["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(source["license"])}</a> · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}
   </footer>

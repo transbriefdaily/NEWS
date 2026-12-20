@@ -158,3 +158,31 @@
   });
   schedule();
 })();
+
+(() => {
+  const sizes = ['', 'large', 'xlarge'];
+  const labels = { '': '字體', large: '字體 大', xlarge: '字體 特大' };
+  const btn = document.getElementById('font-toggle');
+  const apply = (value) => {
+    if (value) document.documentElement.dataset.font = value;
+    else delete document.documentElement.dataset.font;
+    if (btn) btn.textContent = labels[value] || '字體';
+  };
+  apply(localStorage.getItem('transbrief-font') || '');
+  btn?.addEventListener('click', () => {
+    const next = sizes[(sizes.indexOf(document.documentElement.dataset.font || '') + 1) % sizes.length];
+    localStorage.setItem('transbrief-font', next);
+    apply(next);
+  });
+  document.querySelectorAll('.share-button').forEach((el) => {
+    el.addEventListener('click', async () => {
+      const payload = { title: el.dataset.shareTitle || document.title, url: location.href };
+      if (navigator.share) { try { await navigator.share(payload); } catch {} return; }
+      try {
+        await navigator.clipboard.writeText(payload.url);
+        el.textContent = '連結已複製';
+        setTimeout(() => { el.textContent = '分享這則'; }, 2000);
+      } catch {}
+    });
+  });
+})();
