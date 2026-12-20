@@ -136,7 +136,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}</nav><div class="edition"><b>DAILY EDITION</b><span>每日更新三次 · 台灣時間 07:00、12:00、18:00</span></div></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" srcset="assets/images/transbrief-watermark-180.png 180w" sizes="(max-width: 520px) 58px, 78px" width="180" height="176" loading="lazy" decoding="async" alt="TransBrief 譯界簡報 Logo 浮水印"></picture></div>
 <main id="main" class="wrap">{body}{support_strip}</main>
-<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p><p class="footer-meta">資料版次：{esc(edition_date)} · 本頁為預覽版本</p></div></footer><script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p></div></footer><script src="app.min.js" defer></script></body></html>'''
 
 
 def story_scripts(item: dict, idx: int) -> tuple[str, str]:
