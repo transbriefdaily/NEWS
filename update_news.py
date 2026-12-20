@@ -6,6 +6,7 @@ from __future__ import annotations
 import datetime as dt
 import copy
 import email.utils
+import gzip
 import html
 import json
 import os
@@ -199,6 +200,10 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         try:
             with urllib.request.urlopen(req, timeout=15) as resp:
                 xml_bytes = resp.read()
+                # Some feeds (e.g. UN News) return gzip even without
+                # Accept-Encoding; urllib does not decompress for us.
+                if xml_bytes[:2] == b"\x1f\x8b" or "gzip" in (resp.headers.get("Content-Encoding") or ""):
+                    xml_bytes = gzip.decompress(xml_bytes)
             break
         except urllib.error.HTTPError as exc:
             last_error = f"HTTP {exc.code}"
@@ -279,6 +284,14 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     return items
 
 
+def _log_candidate_pool(collected: list[dict[str, Any]]) -> None:
+    counts: dict[str, int] = {}
+    for entry in collected:
+        key = str(entry.get("continentHint") or entry.get("category") or "?")
+        counts[key] = counts.get(key, 0) + 1
+    print(f"INFO: 候選池 {len(collected)} 則，洲別分布 {counts}", flush=True)
+
+
 def collect_diverse_articles() -> list[dict[str, Any]]:
     """Build a geographically balanced candidate pool.
 
@@ -342,18 +355,16 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                         added_this_round.add(source_id)
                         break
                 if len(collected) >= target_candidates:
+                    _log_candidate_pool(collected)
                     return collected
     # Fill any remaining space from global sources not in a group above.
     for source in SOURCE_CATALOG:
         for entry in entries_for(source["id"]):
             try_add(entry)
             if len(collected) >= target_candidates:
+                _log_candidate_pool(collected)
                 return collected
-    counts: dict[str, int] = {}
-    for entry in collected:
-        key = str(entry.get("continentHint") or entry.get("category") or "?")
-        counts[key] = counts.get(key, 0) + 1
-    print(f"INFO: 候選池 {len(collected)} 則，洲別分布 {counts}")
+    _log_candidate_pool(collected)
     return collected
 
 
@@ -458,6 +469,41 @@ def extract_json_object(text: str) -> dict[str, Any]:
     return json.loads(cleaned[start : end + 1])
 
 
+_TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa"}
+_CHINA_EVIDENCE = r"中國|china|香港|hong kong|澳門|macau|北京|上海|廣州|深圳|習近平|大陸"
+_OCEANIA_EVIDENCE = r"澳洲|澳大利亞|紐西蘭|新西蘭|太平洋|斐濟|薩摩亞|東加|巴布亞|australia|new zealand|pacific|fiji|samoa|tonga|papua"
+_REQUIRED_SLOTS = ("Taiwan", "China", "Europe", "Africa", "North America", "South America", "Oceania")
+
+
+def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
+    """Map a candidate story to one of the seven required edition slots.
+
+    The edition needs exactly: Taiwan, China, Europe, Africa,
+    North America, South America and Oceania. Accepting stories slot by
+    slot prevents the old failure where seven stories accumulated first
+    and only then turned out to miss Africa/Europe, discarding the
+    whole edition instead of asking the model for the missing regions.
+    """
+    sid = str(src.get("sourceId") or "")
+    if sid in _TAIWAN_SOURCE_IDS:
+        return "Taiwan"
+    text = json.dumps(item, ensure_ascii=False) + " " + str(src.get("title") or "") + " " + str(src.get("description") or "")
+    if sid == "wikinews_zh":
+        return "China" if re.search(_CHINA_EVIDENCE, text, re.I) else ""
+    continent = _resolve_continent(
+        src, item,
+        str(item.get("title") or src.get("title") or ""),
+        str(item.get("summary") or src.get("description") or ""),
+    )
+    if continent == "Asia":
+        return ""
+    if continent == "Oceania":
+        region = str(src.get("region") or "").strip().upper()
+        if region not in {"AU", "NZ", "FJ", "WS", "TO", "PG"} and not re.search(_OCEANIA_EVIDENCE, text, re.I):
+            return ""
+    return continent
+
+
 def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
@@ -484,27 +530,25 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
         )
     }
-    prompt_text = json.dumps(prompt, ensure_ascii=False)
-    body = json.dumps(
-        {
-            "contents": [{"parts": [{"text": prompt_text}]}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "maxOutputTokens": 8192,
-                "temperature": 0.2,
+    def build_body(missing_slots: list[str], used_indices: set[int]) -> bytes:
+        dynamic = dict(prompt)
+        dynamic["instructions"] = (
+            prompt["instructions"]
+            + f" 本次尚缺的位置：{', '.join(missing_slots) if missing_slots else '無'}。"
+            + "請優先只回傳能補上尚缺位置的新聞；"
+            + f"不可使用已選用的 sourceIndex：{sorted(used_indices)}。"
+        )
+        return json.dumps(
+            {
+                "contents": [{"parts": [{"text": json.dumps(dynamic, ensure_ascii=False)}]}],
+                "generationConfig": {
+                    "responseMimeType": "application/json",
+                    "maxOutputTokens": 8192,
+                    "temperature": 0.2,
+                },
             },
-        },
-        ensure_ascii=False,
-    ).encode("utf-8")
-
-    request = urllib.request.Request(
-        endpoint,
-        data=body,
-        headers={
-            "Content-Type": "application/json; charset=utf-8",
-            "x-goog-api-key": api_key,
-        },
-    )
+            ensure_ascii=False,
+        ).encode("utf-8")
 
     # 只在本次 ListModels 實際回傳的文字模型中輪替；每個時段最多嘗試 25 次。
     candidates = list(dict.fromkeys([model] + DISCOVERED_MODELS))
@@ -517,15 +561,17 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     collected_indices: set[int] = set()
     collected_sources: dict[str, int] = {}
     collected_categories: dict[str, int] = {}
+    filled_slots: set[str] = set()
     payload: dict[str, Any] = {}
     # 每個時段最多嘗試 12 次；每次的有效部分都保留，直到累積滿 7 則。
     max_attempts = 12
     for attempt in range(max_attempts):
         current_model = candidates[attempt % len(candidates)]
         current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
+        missing_slots = [slot for slot in _REQUIRED_SLOTS if slot not in filled_slots]
         current_request = urllib.request.Request(
             current_endpoint,
-            data=body,
+            data=build_body(missing_slots, collected_indices),
             headers={
                 "Content-Type": "application/json; charset=utf-8",
                 "x-goog-api-key": api_key,
@@ -556,6 +602,12 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     cat = str(item.get("category") or src.get("category") or "").strip().lower()
                     if not sid or collected_sources.get(sid, 0) >= 2 or collected_categories.get(cat, 0) >= 2:
                         continue
+                    if sid == "nasa" and collected_sources.get("nasa", 0) >= 1:
+                        continue
+                    slot = _story_slot(src, item)
+                    if not slot or slot in filled_slots:
+                        continue
+                    filled_slots.add(slot)
                     collected_stories.append(item)
                     collected_indices.add(source_index)
                     collected_sources[sid] = collected_sources.get(sid, 0) + 1
@@ -565,8 +617,9 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                         parsed["stories"] = collected_stories[:7]
                         return parsed
                 if added_this_round:
-                    last_detail = f"本次新增 {added_this_round} 則，累積 {len(collected_stories)}/7"
-                    print(f"INFO: 模型 {current_model} 有效新聞累積 {len(collected_stories)}/7，繼續補抓")
+                    still_missing = [slot for slot in _REQUIRED_SLOTS if slot not in filled_slots]
+                    last_detail = f"本次新增 {added_this_round} 則，累積 {len(collected_stories)}/7，尚缺 {still_missing}"
+                    print(f"INFO: 模型 {current_model} 有效新聞累積 {len(collected_stories)}/7，尚缺位置 {still_missing}，繼續補抓", flush=True)
                 else:
                     last_detail = f"本次沒有新增有效新聞，累積 {len(collected_stories)}/7"
                     print(f"WARN: 模型 {current_model} 本次沒有新增有效新聞，繼續下一次")
