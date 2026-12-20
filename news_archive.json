@@ -1,5 +1,654 @@
 [
   {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
+    "updatedAt": "2026-12-20T11:25:51+08:00",
+    "date": "2026-12-20",
+    "hook": "全球焦點新聞摘要：涵蓋七大洲的關鍵動態與台灣影響分析。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 9,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+        "publishedAt": "2026-12-18T15:58:48+08:00",
+        "category": {
+          "zh": "taiwan",
+          "en": "taiwan"
+        },
+        "title": {
+          "zh": "行政院推動公共服務創新與AI應用",
+          "en": "Executive Yuan Promotes Public Service Innovation and AI Integration"
+        },
+        "summary": {
+          "zh": "行政院長卓榮泰強調政府服務應結合AI科技，並深化對民眾的關懷，以提升公共服務效能。",
+          "en": "Premier Cho Jung-tai emphasizes the integration of AI in public services to enhance efficiency and deepen care for citizens."
+        },
+        "content": {
+          "zh": "行政院長卓榮泰出席政府服務獎頒獎典禮，期勉公務人員善用AI科技解決民眾問題，並將服務視為核心志業，透過跨機關合作提升公共服務品質。",
+          "en": "Premier Cho Jung-tai attended the Government Service Awards, urging civil servants to utilize AI technology to solve public issues and treat service as a core mission to improve the quality of public administration through inter-agency collaboration."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+          "publishedAt": "2026-12-18T15:58:48+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T07:01:59+08:00",
+        "category": {
+          "zh": "china",
+          "en": "china"
+        },
+        "title": {
+          "zh": "香港社運人士黃之鋒獄中近況",
+          "en": "Update on Hong Kong Activist Joshua Wong in Prison"
+        },
+        "summary": {
+          "zh": "入獄十年的黃之鋒透過書信與外界聯繫，表達對被遺忘的擔憂。",
+          "en": "Serving a ten-year sentence, Joshua Wong uses letters to maintain connection with the outside world, expressing fears of being forgotten."
+        },
+        "content": {
+          "zh": "香港社運人士黃之鋒在服刑期間，透過書信與友人保持聯繫，這些信件成為他與外界連結的重要管道，反映出他在高牆內對被社會遺忘的焦慮。",
+          "en": "Hong Kong activist Joshua Wong maintains contact with friends through letters during his imprisonment, which serve as a vital link to the outside world and reflect his anxiety about being forgotten by society."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T07:01:59+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "RO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "category": {
+          "zh": "europe",
+          "en": "europe"
+        },
+        "title": {
+          "zh": "羅馬尼亞指控俄羅斯攻擊北約水域貨船",
+          "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        },
+        "summary": {
+          "zh": "羅馬尼亞政府指控俄軍攻擊其領海內的貨船，引發歐洲對區域安全的擔憂。",
+          "en": "The Romanian government accuses Russian forces of attacking cargo ships within its territorial waters, sparking regional security concerns."
+        },
+        "content": {
+          "zh": "羅馬尼亞近期指控俄羅斯攻擊了三艘位於其領海內的貨船，此舉加劇了歐洲各國對於俄羅斯針對支持烏克蘭國家的軍事威脅擔憂。",
+          "en": "Romania has accused Russia of attacking three cargo ships within its territorial waters, heightening concerns among European nations regarding Russian military threats against countries supporting Ukraine."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T01:22:40+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 4,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "africa",
+          "en": "africa"
+        },
+        "title": {
+          "zh": "美國擬驅逐數千名索馬利亞難民",
+          "en": "US Plans to Deport Thousands of Somali Refugees"
+        },
+        "summary": {
+          "zh": "美國國務院以安全威脅為由，計畫驅逐數千名索馬利亞難民。",
+          "en": "The US State Department plans to deport thousands of Somali refugees, citing security threats."
+        },
+        "content": {
+          "zh": "美國國務院聲稱索馬利亞難民對美國構成持續性的恐怖主義威脅，因此計畫採取行動驅逐數千名相關人士。",
+          "en": "The US State Department claims that Somali refugees pose a persistent terrorist threat to the US, leading to plans to deport thousands of individuals."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 13,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "category": {
+          "zh": "diplomacy",
+          "en": "diplomacy"
+        },
+        "title": {
+          "zh": "美國歡迎日本修訂戰略文件",
+          "en": "US Welcomes Japan's Revised Strategic Documents"
+        },
+        "summary": {
+          "zh": "美國對日本更新國家安全與國防戰略表示支持，認為有助於印太地區和平。",
+          "en": "The US supports Japan's updated national security and defense strategies, viewing them as beneficial for peace in the Indo-Pacific."
+        },
+        "content": {
+          "zh": "美國政府公開歡迎日本修訂國家安全保障戰略等三份戰略文件，認為此舉能強化美日同盟，並對印太地區的和平與穩定具有正面意義。",
+          "en": "The US government has publicly welcomed Japan's revision of its three strategic documents, including the National Security Strategy, viewing it as a move to strengthen the US-Japan alliance and promote peace and stability in the Indo-Pacific."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+          "publishedAt": "2026-12-20T00:14:54+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 23,
+        "sourceId": "br_mdic",
+        "region": "BR",
+        "continent": "South America",
+        "country": "BR",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "category": {
+          "zh": "south_america",
+          "en": "south_america"
+        },
+        "title": {
+          "zh": "巴西推動航空貨運與客運連結計畫",
+          "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+        },
+        "summary": {
+          "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+          "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+        },
+        "content": {
+          "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+          "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+        },
+        "source": {
+          "id": "br_mdic",
+          "name": "Brazil MDIC",
+          "zh": "Brazil MDIC",
+          "en": "Brazil MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "publishedAt": "2026-12-16T04:46:00+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "Brazil Government source terms，請以原始來源頁為準",
+          "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Brazil Government source terms，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 8,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "publishedAt": "2026-12-20T10:09:19+08:00",
+        "category": {
+          "zh": "oceania",
+          "en": "oceania"
+        },
+        "title": {
+          "zh": "澳洲QantasLink飛行員發動罷工",
+          "en": "QantasLink Pilots Begin Week-Long Industrial Action"
+        },
+        "summary": {
+          "zh": "澳洲航空子公司飛行員展開為期一週的工業行動，導致大量航班取消。",
+          "en": "Pilots at the Qantas subsidiary have launched a week-long industrial action, resulting in numerous flight cancellations."
+        },
+        "content": {
+          "zh": "澳洲航空旗下的QantasLink飛行員開始進行為期一週的工業行動，造成多個航班被迫取消，旅客行程受到嚴重影響。",
+          "en": "Pilots at QantasLink, a subsidiary of Qantas, have begun a week-long industrial action, leading to the cancellation of numerous flights and causing significant disruption to passenger travel."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+          "publishedAt": "2026-12-20T10:09:19+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 9,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+        "publishedAt": "2026-12-18T15:58:48+08:00",
+        "category": {
+          "zh": "taiwan",
+          "en": "taiwan"
+        },
+        "title": {
+          "zh": "行政院推動公共服務創新與AI應用",
+          "en": "Executive Yuan Promotes Public Service Innovation and AI Integration"
+        },
+        "summary": {
+          "zh": "行政院長卓榮泰強調政府服務應結合AI科技，並深化對民眾的關懷，以提升公共服務效能。",
+          "en": "Premier Cho Jung-tai emphasizes the integration of AI in public services to enhance efficiency and deepen care for citizens."
+        },
+        "content": {
+          "zh": "行政院長卓榮泰出席政府服務獎頒獎典禮，期勉公務人員善用AI科技解決民眾問題，並將服務視為核心志業，透過跨機關合作提升公共服務品質。",
+          "en": "Premier Cho Jung-tai attended the Government Service Awards, urging civil servants to utilize AI technology to solve public issues and treat service as a core mission to improve the quality of public administration through inter-agency collaboration."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+          "publishedAt": "2026-12-18T15:58:48+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T07:01:59+08:00",
+        "category": {
+          "zh": "china",
+          "en": "china"
+        },
+        "title": {
+          "zh": "香港社運人士黃之鋒獄中近況",
+          "en": "Update on Hong Kong Activist Joshua Wong in Prison"
+        },
+        "summary": {
+          "zh": "入獄十年的黃之鋒透過書信與外界聯繫，表達對被遺忘的擔憂。",
+          "en": "Serving a ten-year sentence, Joshua Wong uses letters to maintain connection with the outside world, expressing fears of being forgotten."
+        },
+        "content": {
+          "zh": "香港社運人士黃之鋒在服刑期間，透過書信與友人保持聯繫，這些信件成為他與外界連結的重要管道，反映出他在高牆內對被社會遺忘的焦慮。",
+          "en": "Hong Kong activist Joshua Wong maintains contact with friends through letters during his imprisonment, which serve as a vital link to the outside world and reflect his anxiety about being forgotten by society."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T07:01:59+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "RO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "category": {
+          "zh": "europe",
+          "en": "europe"
+        },
+        "title": {
+          "zh": "羅馬尼亞指控俄羅斯攻擊北約水域貨船",
+          "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        },
+        "summary": {
+          "zh": "羅馬尼亞政府指控俄軍攻擊其領海內的貨船，引發歐洲對區域安全的擔憂。",
+          "en": "The Romanian government accuses Russian forces of attacking cargo ships within its territorial waters, sparking regional security concerns."
+        },
+        "content": {
+          "zh": "羅馬尼亞近期指控俄羅斯攻擊了三艘位於其領海內的貨船，此舉加劇了歐洲各國對於俄羅斯針對支持烏克蘭國家的軍事威脅擔憂。",
+          "en": "Romania has accused Russia of attacking three cargo ships within its territorial waters, heightening concerns among European nations regarding Russian military threats against countries supporting Ukraine."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T01:22:40+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 4,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "africa",
+          "en": "africa"
+        },
+        "title": {
+          "zh": "美國擬驅逐數千名索馬利亞難民",
+          "en": "US Plans to Deport Thousands of Somali Refugees"
+        },
+        "summary": {
+          "zh": "美國國務院以安全威脅為由，計畫驅逐數千名索馬利亞難民。",
+          "en": "The US State Department plans to deport thousands of Somali refugees, citing security threats."
+        },
+        "content": {
+          "zh": "美國國務院聲稱索馬利亞難民對美國構成持續性的恐怖主義威脅，因此計畫採取行動驅逐數千名相關人士。",
+          "en": "The US State Department claims that Somali refugees pose a persistent terrorist threat to the US, leading to plans to deport thousands of individuals."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 13,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "category": {
+          "zh": "diplomacy",
+          "en": "diplomacy"
+        },
+        "title": {
+          "zh": "美國歡迎日本修訂戰略文件",
+          "en": "US Welcomes Japan's Revised Strategic Documents"
+        },
+        "summary": {
+          "zh": "美國對日本更新國家安全與國防戰略表示支持，認為有助於印太地區和平。",
+          "en": "The US supports Japan's updated national security and defense strategies, viewing them as beneficial for peace in the Indo-Pacific."
+        },
+        "content": {
+          "zh": "美國政府公開歡迎日本修訂國家安全保障戰略等三份戰略文件，認為此舉能強化美日同盟，並對印太地區的和平與穩定具有正面意義。",
+          "en": "The US government has publicly welcomed Japan's revision of its three strategic documents, including the National Security Strategy, viewing it as a move to strengthen the US-Japan alliance and promote peace and stability in the Indo-Pacific."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+          "publishedAt": "2026-12-20T00:14:54+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 23,
+        "sourceId": "br_mdic",
+        "region": "BR",
+        "continent": "South America",
+        "country": "BR",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "category": {
+          "zh": "south_america",
+          "en": "south_america"
+        },
+        "title": {
+          "zh": "巴西推動航空貨運與客運連結計畫",
+          "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+        },
+        "summary": {
+          "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+          "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+        },
+        "content": {
+          "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+          "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+        },
+        "source": {
+          "id": "br_mdic",
+          "name": "Brazil MDIC",
+          "zh": "Brazil MDIC",
+          "en": "Brazil MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "publishedAt": "2026-12-16T04:46:00+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "Brazil Government source terms，請以原始來源頁為準",
+          "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Brazil Government source terms，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 8,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "publishedAt": "2026-12-20T10:09:19+08:00",
+        "category": {
+          "zh": "oceania",
+          "en": "oceania"
+        },
+        "title": {
+          "zh": "澳洲QantasLink飛行員發動罷工",
+          "en": "QantasLink Pilots Begin Week-Long Industrial Action"
+        },
+        "summary": {
+          "zh": "澳洲航空子公司飛行員展開為期一週的工業行動，導致大量航班取消。",
+          "en": "Pilots at the Qantas subsidiary have launched a week-long industrial action, resulting in numerous flight cancellations."
+        },
+        "content": {
+          "zh": "澳洲航空旗下的QantasLink飛行員開始進行為期一週的工業行動，造成多個航班被迫取消，旅客行程受到嚴重影響。",
+          "en": "Pilots at QantasLink, a subsidiary of Qantas, have begun a week-long industrial action, leading to the cancellation of numerous flights and causing significant disruption to passenger travel."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+          "publishedAt": "2026-12-20T10:09:19+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "日本戰略調整與美日同盟強化，有助於維持印太區域穩定，間接保障台灣周邊安全。",
+      "energy": "中油持續凍漲油價以平穩物價，顯示政府在國際能源震盪下，優先考量民生經濟穩定。",
+      "finance": "金融科技展展現台灣在數位轉型與國際金融合作的潛力，有助於提升產業競爭力。",
+      "tech": "政府積極導入AI科技於公共服務，推動數位轉型，提升行政效率。",
+      "conclusion": "台灣在國際地緣政治與經濟變動中，透過強化區域合作與內部數位升級，維持穩定發展。"
+    },
+    "taiwanImpactEn": {
+      "security": "Japan's strategic adjustments and the strengthening of the US-Japan alliance contribute to regional stability, indirectly safeguarding Taiwan's security.",
+      "energy": "CPC Corporation's continued fuel price freeze demonstrates the government's priority on maintaining economic stability amidst global energy volatility.",
+      "finance": "The Fintech exhibition highlights Taiwan's potential in digital transformation and international financial cooperation, boosting industrial competitiveness.",
+      "tech": "The government's active integration of AI into public services promotes digital transformation and enhances administrative efficiency.",
+      "conclusion": "Amidst geopolitical and economic shifts, Taiwan maintains stable development through regional cooperation and internal digital upgrades."
+    },
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  },
+  {
     "editionDate": "2026-12-19",
     "timezone": "Asia/Taipei",
     "updateSchedule": [

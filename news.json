@@ -1,639 +1,649 @@
 {
-  "editionDate": "2026-12-19",
+  "editionDate": "2026-12-20",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-19T15:23:22+08:00",
-  "date": "2026-12-19",
-  "hook": "本期聚焦全球地緣政治與科技治理，美國針對古巴與伊朗祭出新制裁並緊縮太空出口管制，聯合國互聯網治理論壇呼籲推動具包容性的AI治理，同時各國科學與太空計畫持續推進。",
+  "updatedAt": "2026-12-20T11:25:51+08:00",
+  "date": "2026-12-20",
+  "hook": "全球焦點新聞摘要：涵蓋七大洲的關鍵動態與台灣影響分析。",
   "newsList": [
     {
-      "id": "2026-12-19-1",
-      "sourceIndex": 3,
-      "sourceId": "nstc",
+      "id": "2026-12-20-1",
+      "sourceIndex": 9,
+      "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
-      "country": "台灣",
-      "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
-      "publishedAt": "2026-12-15T14:00:00+08:00",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+      "publishedAt": "2026-12-18T15:58:48+08:00",
       "category": {
-        "zh": "science",
-        "en": "science"
+        "zh": "taiwan",
+        "en": "taiwan"
       },
       "title": {
-        "zh": "台灣國科會公布最新海外短期研究補助名單",
-        "en": "NSTC Announces Latest Grants for Overseas Short-Term Research"
+        "zh": "行政院推動公共服務創新與AI應用",
+        "en": "Executive Yuan Promotes Public Service Innovation and AI Integration"
       },
       "summary": {
-        "zh": "國家科學及技術委員會正式發布年度科學與技術人員赴國外短期研究的核定名單，並提醒相關申請與經費核銷規範。",
-        "en": "Taiwan's National Science and Technology Committee has released the approved list of grants for science and technology personnel pursuing short-term research abroad."
+        "zh": "行政院長卓榮泰強調政府服務應結合AI科技，並深化對民眾的關懷，以提升公共服務效能。",
+        "en": "Premier Cho Jung-tai emphasizes the integration of AI in public services to enhance efficiency and deepen care for citizens."
       },
       "content": {
-        "zh": "國家科學及技術委員會近日公告了最新一年度的補助科學與技術人員國外短期研究核定名單。相關申請人可參閱官方公布的附件檔案以確認審查結果，並留意經費支用與相關作業要點之規定，若有行政或系統操作疑問亦有專線可供諮詢。",
-        "en": "Taiwan's National Science and Technology Committee (NSTC) has officially announced the approved list for its annual overseas short-term research grants for science and technology personnel. Applicants can check the attached documentation for the review results and are advised to follow relevant operational guidelines and funding regulations."
+        "zh": "行政院長卓榮泰出席政府服務獎頒獎典禮，期勉公務人員善用AI科技解決民眾問題，並將服務視為核心志業，透過跨機關合作提升公共服務品質。",
+        "en": "Premier Cho Jung-tai attended the Government Service Awards, urging civil servants to utilize AI technology to solve public issues and treat service as a core mission to improve the quality of public administration through inter-agency collaboration."
       },
       "source": {
-        "id": "nstc",
-        "name": "國家科學及技術委員會",
-        "zh": "國家科學及技術委員會",
-        "en": "國家科學及技術委員會",
-        "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
-        "publishedAt": "2026-12-15T14:00:00+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+        "publishedAt": "2026-12-18T15:58:48+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "國家科學及技術委員會 (RSS)"
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
       }
     },
     {
-      "id": "2026-12-19-2",
-      "sourceIndex": 1,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "美國",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-      "publishedAt": "2026-12-19T08:17:37+08:00",
-      "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
-      },
-      "title": {
-        "zh": "美國務院宣布針對索馬利亞難民身份的國安新舉措",
-        "en": "U.S. Department of State Announces Public Safety Measures Regarding Certain Somali Nationals"
-      },
-      "summary": {
-        "zh": "美國政府依據移民法採取相應安全行動，評估部分未能取得永久居留權的索馬利亞籍人士可能對外交政策構成風險。",
-        "en": "The U.S. government is implementing security actions under the Immigration and Nationality Act, determining that certain Somali refugees who failed to gain lawful permanent residence present foreign policy challenges."
-      },
-      "content": {
-        "zh": "美國國務院助理署長迪倫·強森發表聲明指出，國務卿馬可·魯比歐依據移民與國籍法權限作出認定，部分曾以難民身分入境美國但未能獲得合法永久居留權的索馬利亞國民，對美國的外交政策與國家利益構成了潛在的安全挑戰，相關部門將據此推動後續管制程序。",
-        "en": "Assistant Secretary Dylan Johnson issued a statement noting that Secretary of State Marco Rubio, using authorities under the Immigration and Nationality Act, determined that certain Somali nationals admitted as refugees who failed to secure lawful permanent residency present serious adverse foreign policy consequences for the United States, prompting further administrative steps by the Department of Homeland Security."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-        "publishedAt": "2026-12-19T08:17:37+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
-        "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
-      }
-    },
-    {
-      "id": "2026-12-19-3",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Africa",
-      "country": "肯亞",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
-      "category": {
-        "zh": "global",
-        "en": "global"
-      },
-      "title": {
-        "zh": "聯合國互聯網治理論壇於奈洛比閉幕 聚焦人工智慧包容性",
-        "en": "UN Internet Governance Forum Concludes in Nairobi with Calls for Inclusive AI"
-      },
-      "summary": {
-        "zh": "在人工智慧快速發展的背景下，聯合國互聯網治理論壇在肯亞首都閉幕，各界呼籲建立更具包容性與人本導向的數位治理機制。",
-        "en": "As artificial intelligence reshapes the digital world, the UN Internet Governance Forum wrapped up in Nairobi, emphasizing inclusive, accountable, and human-centric tech governance."
-      },
-      "content": {
-        "zh": "聯合國互聯網治理論壇在肯亞首都奈洛比圓滿落幕。面對人工智慧技術在全球的急速擴張，與此同時世界上仍有龐大人口處於離線狀態，與會代表強調整體數位與新興科技的治理必須更加注重包容性、當責性以及以人為本的核心價值。",
-        "en": "The Internet Governance Forum concluded in Nairobi, Kenya. As artificial intelligence transforms the global digital landscape while millions remain offline, participants emphasized the urgent need for more inclusive, accountable, and human-centred approaches to governing emerging technologies."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
-        "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "UN News (RSS)"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
-      }
-    },
-    {
-      "id": "2026-12-19-4",
+      "id": "2026-12-20-2",
       "sourceIndex": 0,
-      "sourceId": "nasa",
+      "sourceId": "bbc_china",
+      "region": "CN",
+      "continent": "Asia",
+      "country": "CN",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:01:59+08:00",
+      "category": {
+        "zh": "china",
+        "en": "china"
+      },
+      "title": {
+        "zh": "香港社運人士黃之鋒獄中近況",
+        "en": "Update on Hong Kong Activist Joshua Wong in Prison"
+      },
+      "summary": {
+        "zh": "入獄十年的黃之鋒透過書信與外界聯繫，表達對被遺忘的擔憂。",
+        "en": "Serving a ten-year sentence, Joshua Wong uses letters to maintain connection with the outside world, expressing fears of being forgotten."
+      },
+      "content": {
+        "zh": "香港社運人士黃之鋒在服刑期間，透過書信與友人保持聯繫，這些信件成為他與外界連結的重要管道，反映出他在高牆內對被社會遺忘的焦慮。",
+        "en": "Hong Kong activist Joshua Wong maintains contact with friends through letters during his imprisonment, which serve as a vital link to the outside world and reflect his anxiety about being forgotten by society."
+      },
+      "source": {
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T07:01:59+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "RO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "category": {
+        "zh": "europe",
+        "en": "europe"
+      },
+      "title": {
+        "zh": "羅馬尼亞指控俄羅斯攻擊北約水域貨船",
+        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+      },
+      "summary": {
+        "zh": "羅馬尼亞政府指控俄軍攻擊其領海內的貨船，引發歐洲對區域安全的擔憂。",
+        "en": "The Romanian government accuses Russian forces of attacking cargo ships within its territorial waters, sparking regional security concerns."
+      },
+      "content": {
+        "zh": "羅馬尼亞近期指控俄羅斯攻擊了三艘位於其領海內的貨船，此舉加劇了歐洲各國對於俄羅斯針對支持烏克蘭國家的軍事威脅擔憂。",
+        "en": "Romania has accused Russia of attacking three cargo ships within its territorial waters, heightening concerns among European nations regarding Russian military threats against countries supporting Ukraine."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-4",
+      "sourceIndex": 4,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "SO",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "category": {
+        "zh": "africa",
+        "en": "africa"
+      },
+      "title": {
+        "zh": "美國擬驅逐數千名索馬利亞難民",
+        "en": "US Plans to Deport Thousands of Somali Refugees"
+      },
+      "summary": {
+        "zh": "美國國務院以安全威脅為由，計畫驅逐數千名索馬利亞難民。",
+        "en": "The US State Department plans to deport thousands of Somali refugees, citing security threats."
+      },
+      "content": {
+        "zh": "美國國務院聲稱索馬利亞難民對美國構成持續性的恐怖主義威脅，因此計畫採取行動驅逐數千名相關人士。",
+        "en": "The US State Department claims that Somali refugees pose a persistent terrorist threat to the US, leading to plans to deport thousands of individuals."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 13,
+      "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
-      "country": "美國",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-19T13:05:00+08:00",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+      "publishedAt": "2026-12-20T00:14:54+08:00",
       "category": {
-        "zh": "space",
-        "en": "space"
+        "zh": "diplomacy",
+        "en": "diplomacy"
       },
       "title": {
-        "zh": "美國航太總署發布針孔全景太陽全天紀錄影像",
-        "en": "NASA Features Pinhole Panorama Solargraph as Astronomy Picture of the Day"
+        "zh": "美國歡迎日本修訂戰略文件",
+        "en": "US Welcomes Japan's Revised Strategic Documents"
       },
       "summary": {
-        "zh": "NASA每日天文圖片最新展示了一幅結合特殊針孔攝影技術與長期曝光的太陽全景攝影作品。",
-        "en": "NASA's Astronomy Picture of the Day showcases an innovative pinhole panorama solargraph capturing the Sun's trajectory over an extended duration."
+        "zh": "美國對日本更新國家安全與國防戰略表示支持，認為有助於印太地區和平。",
+        "en": "The US supports Japan's updated national security and defense strategies, viewing them as beneficial for peace in the Indo-Pacific."
       },
       "content": {
-        "zh": "美國航太總署（NASA）今日的每日天文圖片（APOD）公開了一張名為「針孔全景太陽全天紀錄」的特色影像。該作品利用針孔攝影的長時間感光原理，生動地記錄了太陽在天空中運行的軌跡與獨特光影變化，向大眾推廣天文之美與科學觀察。",
-        "en": "NASA's Astronomy Picture of the Day (APOD) featured a pinhole panorama solargraph, highlighting a creative photographic technique that tracks the Sun's path across the sky over an extended period to showcase cosmic phenomena."
+        "zh": "美國政府公開歡迎日本修訂國家安全保障戰略等三份戰略文件，認為此舉能強化美日同盟，並對印太地區的和平與穩定具有正面意義。",
+        "en": "The US government has publicly welcomed Japan's revision of its three strategic documents, including the National Security Strategy, viewing it as a move to strengthen the US-Japan alliance and promote peace and stability in the Indo-Pacific."
       },
       "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-19T13:05:00+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "NASA (RSS)"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
-      "id": "2026-12-19-5",
-      "sourceIndex": 4,
-      "sourceId": "state_dept",
-      "region": "US",
+      "id": "2026-12-20-6",
+      "sourceIndex": 23,
+      "sourceId": "br_mdic",
+      "region": "BR",
       "continent": "South America",
-      "country": "古巴",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-      "publishedAt": "2026-12-19T04:30:13+08:00",
+      "country": "BR",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+      "publishedAt": "2026-12-16T04:46:00+08:00",
       "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
+        "zh": "south_america",
+        "en": "south_america"
       },
       "title": {
-        "zh": "美國擴大對古巴經濟支柱與金融網絡的制裁",
-        "en": "U.S. Expands Sanctions on Cuba's Financial and Economic Enablers"
+        "zh": "巴西推動航空貨運與客運連結計畫",
+        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
       },
       "summary": {
-        "zh": "美方依據總統行政命令，針對古巴政權在金融、工業與能源領域的多個實體與個人實施進一步制裁。",
-        "en": "Invoking a presidential executive order, the United States has sanctioned multiple individuals and entities tied to Cuba's financial, manufacturing, and energy sectors."
+        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
       },
       "content": {
-        "zh": "美國國務卿馬可·魯比歐宣布，依據總統川普簽署的行政命令，對多名與古巴政權密切相關的個人及實體展開新一輪制裁。本次制裁鎖定了解鞏固古巴當局對金融服務、工業製造與能源領域掌控權的關鍵財務協力者與經濟推動者。",
-        "en": "Secretary of State Marco Rubio announced new sanctions pursuant to a presidential executive order, targeting individuals and entities that perpetuate the Cuban regime's control over its financial services, industrial manufacturing, and energy sectors to curb actions threatening U.S. national security."
+        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-        "publishedAt": "2026-12-19T04:30:13+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "br_mdic",
+        "name": "Brazil MDIC",
+        "zh": "Brazil MDIC",
+        "en": "Brazil MDIC",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
+        "license": "Brazil Government source terms，請以原始來源頁為準",
+        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "Brazil Government source terms，請以原始來源頁為準"
       }
     },
     {
-      "id": "2026-12-19-6",
-      "sourceIndex": 5,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "Europe",
-      "country": "伊朗",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-      "publishedAt": "2026-12-19T01:41:01+08:00",
-      "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
-      },
-      "title": {
-        "zh": "美國針對伊朗石油與石化產品貿易祭出新一波制裁",
-        "en": "U.S. Targets Iran's Petroleum and Petrochemical Trade with New Sanctions"
-      },
-      "summary": {
-        "zh": "作為經濟逐底行動的一部分，美國對涉及伊朗石油與石化產品交易的多個目標實施制裁，以切斷其資金來源。",
-        "en": "As part of Operation Economic Outcast, the U.S. has sanctioned entities involved in Iran's petroleum and petrochemical trade to cut off the regime's financial lifelines."
-      },
-      "content": {
-        "zh": "美國國務院針對伊朗的石油與石化產品貿易網絡發布新制裁措施。美方指出，德黑蘭當局利用這些貿易所產生的非法資金支持區域衝突、資助恐怖主義並壓迫國內人民，這項行動屬於美國全面切斷伊朗經濟命脈的戰略環節之一。",
-        "en": "The United States imposed sanctions on entities involved in Iran's petroleum and petrochemical product trade. According to the State Department, the Iranian regime uses illicit funds generated from this trade to back regional aggression and terrorism, forming part of a broader campaign to sever the regime's economic lifelines."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "publishedAt": "2026-12-19T01:41:01+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
-        "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
-      }
-    },
-    {
-      "id": "2026-12-19-7",
-      "sourceIndex": 6,
-      "sourceId": "state_dept",
-      "region": "US",
+      "id": "2026-12-20-7",
+      "sourceIndex": 8,
+      "sourceId": "abc_oceania",
+      "region": "AU",
       "continent": "Oceania",
-      "country": "澳洲",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
-      "publishedAt": "2026-12-19T00:40:38+08:00",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+      "publishedAt": "2026-12-20T10:09:19+08:00",
       "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
+        "zh": "oceania",
+        "en": "oceania"
       },
       "title": {
-        "zh": "美方與盟友同步推進太空國防出口管制現代化",
-        "en": "United States Modernizes Space-Related Export Controls and ITAR Categories"
+        "zh": "澳洲QantasLink飛行員發動罷工",
+        "en": "QantasLink Pilots Begin Week-Long Industrial Action"
       },
       "summary": {
-        "zh": "美國國務院聯手國防與商務部門修訂國際武器管制條例，調整太空科技與衛星項目的出口審查規範。",
-        "en": "The U.S. State Department, alongside defense and commerce partners, has updated space technology export controls under ITAR to streamline security and cooperation."
+        "zh": "澳洲航空子公司飛行員展開為期一週的工業行動，導致大量航班取消。",
+        "en": "Pilots at the Qantas subsidiary have launched a week-long industrial action, resulting in numerous flight cancellations."
       },
       "content": {
-        "zh": "美國國務院會同國防與商務部針對太空科技出口管制進行現代化改革，發布臨時最終規則修訂國際武器管制條例（ITAR）中的第四類與第十五類項目。這項涵蓋火箭、發射系統與航太載具的政策調整，旨在因應包含印太區域在內的全球戰略盟友合作與科技安全需求。",
-        "en": "The U.S. Department of State, partnering with defense and commerce agencies, modernized export controls on space technologies by revising ITAR categories for rockets, launch systems, and spacecraft, reflecting international stakeholder inputs and strategic alignment with allies."
+        "zh": "澳洲航空旗下的QantasLink飛行員開始進行為期一週的工業行動，造成多個航班被迫取消，旅客行程受到嚴重影響。",
+        "en": "Pilots at QantasLink, a subsidiary of Qantas, have begun a week-long industrial action, leading to the cancellation of numerous flights and causing significant disruption to passenger travel."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
-        "publishedAt": "2026-12-19T00:40:38+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "publishedAt": "2026-12-20T10:09:19+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
       }
     }
   ],
   "stories": [
     {
-      "id": "2026-12-19-1",
-      "sourceIndex": 3,
-      "sourceId": "nstc",
+      "id": "2026-12-20-1",
+      "sourceIndex": 9,
+      "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
-      "country": "台灣",
-      "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
-      "publishedAt": "2026-12-15T14:00:00+08:00",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+      "publishedAt": "2026-12-18T15:58:48+08:00",
       "category": {
-        "zh": "science",
-        "en": "science"
+        "zh": "taiwan",
+        "en": "taiwan"
       },
       "title": {
-        "zh": "台灣國科會公布最新海外短期研究補助名單",
-        "en": "NSTC Announces Latest Grants for Overseas Short-Term Research"
+        "zh": "行政院推動公共服務創新與AI應用",
+        "en": "Executive Yuan Promotes Public Service Innovation and AI Integration"
       },
       "summary": {
-        "zh": "國家科學及技術委員會正式發布年度科學與技術人員赴國外短期研究的核定名單，並提醒相關申請與經費核銷規範。",
-        "en": "Taiwan's National Science and Technology Committee has released the approved list of grants for science and technology personnel pursuing short-term research abroad."
+        "zh": "行政院長卓榮泰強調政府服務應結合AI科技，並深化對民眾的關懷，以提升公共服務效能。",
+        "en": "Premier Cho Jung-tai emphasizes the integration of AI in public services to enhance efficiency and deepen care for citizens."
       },
       "content": {
-        "zh": "國家科學及技術委員會近日公告了最新一年度的補助科學與技術人員國外短期研究核定名單。相關申請人可參閱官方公布的附件檔案以確認審查結果，並留意經費支用與相關作業要點之規定，若有行政或系統操作疑問亦有專線可供諮詢。",
-        "en": "Taiwan's National Science and Technology Committee (NSTC) has officially announced the approved list for its annual overseas short-term research grants for science and technology personnel. Applicants can check the attached documentation for the review results and are advised to follow relevant operational guidelines and funding regulations."
+        "zh": "行政院長卓榮泰出席政府服務獎頒獎典禮，期勉公務人員善用AI科技解決民眾問題，並將服務視為核心志業，透過跨機關合作提升公共服務品質。",
+        "en": "Premier Cho Jung-tai attended the Government Service Awards, urging civil servants to utilize AI technology to solve public issues and treat service as a core mission to improve the quality of public administration through inter-agency collaboration."
       },
       "source": {
-        "id": "nstc",
-        "name": "國家科學及技術委員會",
-        "zh": "國家科學及技術委員會",
-        "en": "國家科學及技術委員會",
-        "url": "https://www.nstc.gov.tw/folksonomy/detail/220a04c5-c280-401e-905e-d30f371c2195?l=CH&utm_source=rss",
-        "publishedAt": "2026-12-15T14:00:00+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+        "publishedAt": "2026-12-18T15:58:48+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "國家科學及技術委員會 (RSS)"
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a20dbfdf-0487-437f-b89b-ac470372025d",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
       }
     },
     {
-      "id": "2026-12-19-2",
-      "sourceIndex": 1,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "美國",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-      "publishedAt": "2026-12-19T08:17:37+08:00",
-      "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
-      },
-      "title": {
-        "zh": "美國務院宣布針對索馬利亞難民身份的國安新舉措",
-        "en": "U.S. Department of State Announces Public Safety Measures Regarding Certain Somali Nationals"
-      },
-      "summary": {
-        "zh": "美國政府依據移民法採取相應安全行動，評估部分未能取得永久居留權的索馬利亞籍人士可能對外交政策構成風險。",
-        "en": "The U.S. government is implementing security actions under the Immigration and Nationality Act, determining that certain Somali refugees who failed to gain lawful permanent residence present foreign policy challenges."
-      },
-      "content": {
-        "zh": "美國國務院助理署長迪倫·強森發表聲明指出，國務卿馬可·魯比歐依據移民與國籍法權限作出認定，部分曾以難民身分入境美國但未能獲得合法永久居留權的索馬利亞國民，對美國的外交政策與國家利益構成了潛在的安全挑戰，相關部門將據此推動後續管制程序。",
-        "en": "Assistant Secretary Dylan Johnson issued a statement noting that Secretary of State Marco Rubio, using authorities under the Immigration and Nationality Act, determined that certain Somali nationals admitted as refugees who failed to secure lawful permanent residency present serious adverse foreign policy consequences for the United States, prompting further administrative steps by the Department of Homeland Security."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
-        "publishedAt": "2026-12-19T08:17:37+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
-        "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
-      }
-    },
-    {
-      "id": "2026-12-19-3",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Africa",
-      "country": "肯亞",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
-      "category": {
-        "zh": "global",
-        "en": "global"
-      },
-      "title": {
-        "zh": "聯合國互聯網治理論壇於奈洛比閉幕 聚焦人工智慧包容性",
-        "en": "UN Internet Governance Forum Concludes in Nairobi with Calls for Inclusive AI"
-      },
-      "summary": {
-        "zh": "在人工智慧快速發展的背景下，聯合國互聯網治理論壇在肯亞首都閉幕，各界呼籲建立更具包容性與人本導向的數位治理機制。",
-        "en": "As artificial intelligence reshapes the digital world, the UN Internet Governance Forum wrapped up in Nairobi, emphasizing inclusive, accountable, and human-centric tech governance."
-      },
-      "content": {
-        "zh": "聯合國互聯網治理論壇在肯亞首都奈洛比圓滿落幕。面對人工智慧技術在全球的急速擴張，與此同時世界上仍有龐大人口處於離線狀態，與會代表強調整體數位與新興科技的治理必須更加注重包容性、當責性以及以人為本的核心價值。",
-        "en": "The Internet Governance Forum concluded in Nairobi, Kenya. As artificial intelligence transforms the global digital landscape while millions remain offline, participants emphasized the urgent need for more inclusive, accountable, and human-centred approaches to governing emerging technologies."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
-        "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "UN News (RSS)"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
-      }
-    },
-    {
-      "id": "2026-12-19-4",
+      "id": "2026-12-20-2",
       "sourceIndex": 0,
-      "sourceId": "nasa",
+      "sourceId": "bbc_china",
+      "region": "CN",
+      "continent": "Asia",
+      "country": "CN",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:01:59+08:00",
+      "category": {
+        "zh": "china",
+        "en": "china"
+      },
+      "title": {
+        "zh": "香港社運人士黃之鋒獄中近況",
+        "en": "Update on Hong Kong Activist Joshua Wong in Prison"
+      },
+      "summary": {
+        "zh": "入獄十年的黃之鋒透過書信與外界聯繫，表達對被遺忘的擔憂。",
+        "en": "Serving a ten-year sentence, Joshua Wong uses letters to maintain connection with the outside world, expressing fears of being forgotten."
+      },
+      "content": {
+        "zh": "香港社運人士黃之鋒在服刑期間，透過書信與友人保持聯繫，這些信件成為他與外界連結的重要管道，反映出他在高牆內對被社會遺忘的焦慮。",
+        "en": "Hong Kong activist Joshua Wong maintains contact with friends through letters during his imprisonment, which serve as a vital link to the outside world and reflect his anxiety about being forgotten by society."
+      },
+      "source": {
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T07:01:59+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "RO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "category": {
+        "zh": "europe",
+        "en": "europe"
+      },
+      "title": {
+        "zh": "羅馬尼亞指控俄羅斯攻擊北約水域貨船",
+        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+      },
+      "summary": {
+        "zh": "羅馬尼亞政府指控俄軍攻擊其領海內的貨船，引發歐洲對區域安全的擔憂。",
+        "en": "The Romanian government accuses Russian forces of attacking cargo ships within its territorial waters, sparking regional security concerns."
+      },
+      "content": {
+        "zh": "羅馬尼亞近期指控俄羅斯攻擊了三艘位於其領海內的貨船，此舉加劇了歐洲各國對於俄羅斯針對支持烏克蘭國家的軍事威脅擔憂。",
+        "en": "Romania has accused Russia of attacking three cargo ships within its territorial waters, heightening concerns among European nations regarding Russian military threats against countries supporting Ukraine."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-4",
+      "sourceIndex": 4,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "SO",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "category": {
+        "zh": "africa",
+        "en": "africa"
+      },
+      "title": {
+        "zh": "美國擬驅逐數千名索馬利亞難民",
+        "en": "US Plans to Deport Thousands of Somali Refugees"
+      },
+      "summary": {
+        "zh": "美國國務院以安全威脅為由，計畫驅逐數千名索馬利亞難民。",
+        "en": "The US State Department plans to deport thousands of Somali refugees, citing security threats."
+      },
+      "content": {
+        "zh": "美國國務院聲稱索馬利亞難民對美國構成持續性的恐怖主義威脅，因此計畫採取行動驅逐數千名相關人士。",
+        "en": "The US State Department claims that Somali refugees pose a persistent terrorist threat to the US, leading to plans to deport thousands of individuals."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 13,
+      "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
-      "country": "美國",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-19T13:05:00+08:00",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+      "publishedAt": "2026-12-20T00:14:54+08:00",
       "category": {
-        "zh": "space",
-        "en": "space"
+        "zh": "diplomacy",
+        "en": "diplomacy"
       },
       "title": {
-        "zh": "美國航太總署發布針孔全景太陽全天紀錄影像",
-        "en": "NASA Features Pinhole Panorama Solargraph as Astronomy Picture of the Day"
+        "zh": "美國歡迎日本修訂戰略文件",
+        "en": "US Welcomes Japan's Revised Strategic Documents"
       },
       "summary": {
-        "zh": "NASA每日天文圖片最新展示了一幅結合特殊針孔攝影技術與長期曝光的太陽全景攝影作品。",
-        "en": "NASA's Astronomy Picture of the Day showcases an innovative pinhole panorama solargraph capturing the Sun's trajectory over an extended duration."
+        "zh": "美國對日本更新國家安全與國防戰略表示支持，認為有助於印太地區和平。",
+        "en": "The US supports Japan's updated national security and defense strategies, viewing them as beneficial for peace in the Indo-Pacific."
       },
       "content": {
-        "zh": "美國航太總署（NASA）今日的每日天文圖片（APOD）公開了一張名為「針孔全景太陽全天紀錄」的特色影像。該作品利用針孔攝影的長時間感光原理，生動地記錄了太陽在天空中運行的軌跡與獨特光影變化，向大眾推廣天文之美與科學觀察。",
-        "en": "NASA's Astronomy Picture of the Day (APOD) featured a pinhole panorama solargraph, highlighting a creative photographic technique that tracks the Sun's path across the sky over an extended period to showcase cosmic phenomena."
+        "zh": "美國政府公開歡迎日本修訂國家安全保障戰略等三份戰略文件，認為此舉能強化美日同盟，並對印太地區的和平與穩定具有正面意義。",
+        "en": "The US government has publicly welcomed Japan's revision of its three strategic documents, including the National Security Strategy, viewing it as a move to strengthen the US-Japan alliance and promote peace and stability in the Indo-Pacific."
       },
       "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-19T13:05:00+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "publishedAt": "2026-12-20T00:14:54+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "NASA (RSS)"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
-      "id": "2026-12-19-5",
-      "sourceIndex": 4,
-      "sourceId": "state_dept",
-      "region": "US",
+      "id": "2026-12-20-6",
+      "sourceIndex": 23,
+      "sourceId": "br_mdic",
+      "region": "BR",
       "continent": "South America",
-      "country": "古巴",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-      "publishedAt": "2026-12-19T04:30:13+08:00",
+      "country": "BR",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+      "publishedAt": "2026-12-16T04:46:00+08:00",
       "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
+        "zh": "south_america",
+        "en": "south_america"
       },
       "title": {
-        "zh": "美國擴大對古巴經濟支柱與金融網絡的制裁",
-        "en": "U.S. Expands Sanctions on Cuba's Financial and Economic Enablers"
+        "zh": "巴西推動航空貨運與客運連結計畫",
+        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
       },
       "summary": {
-        "zh": "美方依據總統行政命令，針對古巴政權在金融、工業與能源領域的多個實體與個人實施進一步制裁。",
-        "en": "Invoking a presidential executive order, the United States has sanctioned multiple individuals and entities tied to Cuba's financial, manufacturing, and energy sectors."
+        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
       },
       "content": {
-        "zh": "美國國務卿馬可·魯比歐宣布，依據總統川普簽署的行政命令，對多名與古巴政權密切相關的個人及實體展開新一輪制裁。本次制裁鎖定了解鞏固古巴當局對金融服務、工業製造與能源領域掌控權的關鍵財務協力者與經濟推動者。",
-        "en": "Secretary of State Marco Rubio announced new sanctions pursuant to a presidential executive order, targeting individuals and entities that perpetuate the Cuban regime's control over its financial services, industrial manufacturing, and energy sectors to curb actions threatening U.S. national security."
+        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-        "publishedAt": "2026-12-19T04:30:13+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "br_mdic",
+        "name": "Brazil MDIC",
+        "zh": "Brazil MDIC",
+        "en": "Brazil MDIC",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
+        "license": "Brazil Government source terms，請以原始來源頁為準",
+        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "Brazil Government source terms，請以原始來源頁為準"
       }
     },
     {
-      "id": "2026-12-19-6",
-      "sourceIndex": 5,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "Europe",
-      "country": "伊朗",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-      "publishedAt": "2026-12-19T01:41:01+08:00",
-      "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
-      },
-      "title": {
-        "zh": "美國針對伊朗石油與石化產品貿易祭出新一波制裁",
-        "en": "U.S. Targets Iran's Petroleum and Petrochemical Trade with New Sanctions"
-      },
-      "summary": {
-        "zh": "作為經濟逐底行動的一部分，美國對涉及伊朗石油與石化產品交易的多個目標實施制裁，以切斷其資金來源。",
-        "en": "As part of Operation Economic Outcast, the U.S. has sanctioned entities involved in Iran's petroleum and petrochemical trade to cut off the regime's financial lifelines."
-      },
-      "content": {
-        "zh": "美國國務院針對伊朗的石油與石化產品貿易網絡發布新制裁措施。美方指出，德黑蘭當局利用這些貿易所產生的非法資金支持區域衝突、資助恐怖主義並壓迫國內人民，這項行動屬於美國全面切斷伊朗經濟命脈的戰略環節之一。",
-        "en": "The United States imposed sanctions on entities involved in Iran's petroleum and petrochemical product trade. According to the State Department, the Iranian regime uses illicit funds generated from this trade to back regional aggression and terrorism, forming part of a broader campaign to sever the regime's economic lifelines."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "publishedAt": "2026-12-19T01:41:01+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
-        "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
-      }
-    },
-    {
-      "id": "2026-12-19-7",
-      "sourceIndex": 6,
-      "sourceId": "state_dept",
-      "region": "US",
+      "id": "2026-12-20-7",
+      "sourceIndex": 8,
+      "sourceId": "abc_oceania",
+      "region": "AU",
       "continent": "Oceania",
-      "country": "澳洲",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
-      "publishedAt": "2026-12-19T00:40:38+08:00",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+      "publishedAt": "2026-12-20T10:09:19+08:00",
       "category": {
-        "zh": "diplomacy",
-        "en": "diplomacy"
+        "zh": "oceania",
+        "en": "oceania"
       },
       "title": {
-        "zh": "美方與盟友同步推進太空國防出口管制現代化",
-        "en": "United States Modernizes Space-Related Export Controls and ITAR Categories"
+        "zh": "澳洲QantasLink飛行員發動罷工",
+        "en": "QantasLink Pilots Begin Week-Long Industrial Action"
       },
       "summary": {
-        "zh": "美國國務院聯手國防與商務部門修訂國際武器管制條例，調整太空科技與衛星項目的出口審查規範。",
-        "en": "The U.S. State Department, alongside defense and commerce partners, has updated space technology export controls under ITAR to streamline security and cooperation."
+        "zh": "澳洲航空子公司飛行員展開為期一週的工業行動，導致大量航班取消。",
+        "en": "Pilots at the Qantas subsidiary have launched a week-long industrial action, resulting in numerous flight cancellations."
       },
       "content": {
-        "zh": "美國國務院會同國防與商務部針對太空科技出口管制進行現代化改革，發布臨時最終規則修訂國際武器管制條例（ITAR）中的第四類與第十五類項目。這項涵蓋火箭、發射系統與航太載具的政策調整，旨在因應包含印太區域在內的全球戰略盟友合作與科技安全需求。",
-        "en": "The U.S. Department of State, partnering with defense and commerce agencies, modernized export controls on space technologies by revising ITAR categories for rockets, launch systems, and spacecraft, reflecting international stakeholder inputs and strategic alignment with allies."
+        "zh": "澳洲航空旗下的QantasLink飛行員開始進行為期一週的工業行動，造成多個航班被迫取消，旅客行程受到嚴重影響。",
+        "en": "Pilots at QantasLink, a subsidiary of Qantas, have begun a week-long industrial action, leading to the cancellation of numerous flights and causing significant disruption to passenger travel."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
-        "publishedAt": "2026-12-19T00:40:38+08:00",
-        "accessedAt": "2026-12-19T15:23:22+08:00",
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "publishedAt": "2026-12-20T10:09:19+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
         "status": "verified",
-        "license": "open-source-rss",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "U.S. Department of State (RSS)"
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "open-source-rss"
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
       }
     }
   ],
   "taiwanImpact": {
-    "security": "美國針對伊朗與古巴擴大制裁，並完成太空相關出口管制（ITAR）的修訂，將進一步牽動全球高科技供應鏈與國防物資的流通審查，台灣的航太與精密機械產業在對美合作與原物料合規上需密切關注法規變動。",
-    "energy": "美方持續封鎖伊朗石油與石化產品貿易，國際能源市場的供應鏈重組壓力增加，台灣在進口能源與石化原料成本上面臨潛在的價格波動風險。",
-    "finance": "美國強化對多國金融協力者的制裁行動，跨國企業在進行涉及美洲與中東地區的跨境匯款與貿易融資時，合規審查的嚴格程度將持續提高。",
-    "tech": "聯合國互聯網治理論壇強調AI應具備包容性與人本導向，加上美國對太空科技出口管制的更新，台灣作為全球科技供應鏈樞紐，未來在發展人工智慧治理與太空衛星零組件研發時，需同步對齊國際標準。",
-    "conclusion": "整體而言，美國的外交與出口管制新政對台灣的科技研發與經貿合規帶來新的挑戰，產官學界應強化風險管控並深化與理念相近國家的技術合作。"
-  }
+    "security": "日本戰略調整與美日同盟強化，有助於維持印太區域穩定，間接保障台灣周邊安全。",
+    "energy": "中油持續凍漲油價以平穩物價，顯示政府在國際能源震盪下，優先考量民生經濟穩定。",
+    "finance": "金融科技展展現台灣在數位轉型與國際金融合作的潛力，有助於提升產業競爭力。",
+    "tech": "政府積極導入AI科技於公共服務，推動數位轉型，提升行政效率。",
+    "conclusion": "台灣在國際地緣政治與經濟變動中，透過強化區域合作與內部數位升級，維持穩定發展。"
+  },
+  "taiwanImpactEn": {
+    "security": "Japan's strategic adjustments and the strengthening of the US-Japan alliance contribute to regional stability, indirectly safeguarding Taiwan's security.",
+    "energy": "CPC Corporation's continued fuel price freeze demonstrates the government's priority on maintaining economic stability amidst global energy volatility.",
+    "finance": "The Fintech exhibition highlights Taiwan's potential in digital transformation and international financial cooperation, boosting industrial competitiveness.",
+    "tech": "The government's active integration of AI into public services promotes digital transformation and enhances administrative efficiency.",
+    "conclusion": "Amidst geopolitical and economic shifts, Taiwan maintains stable development through regional cooperation and internal digital upgrades."
+  },
+  "fallbackUsed": false,
+  "fallbackCount": 0,
+  "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
 }
