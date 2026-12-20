@@ -408,6 +408,14 @@ def clean_zh_text(value: object) -> str:
         if not unicodedata.combining(ch)
     )
     text = re.sub(r"([一二三四五六七八九])0(?=[週周年歲])", r"\1十", text)
+    # Half-width punctuation inside Chinese text (e.g. "凍漲,政府") reads
+    # as a typo; convert it when it touches a CJK character. Decimals and
+    # English phrases keep their half-width marks.
+    for half, full in {",": "，", ";": "；", ":": "：",
+                       "?": "？", "!": "！"}.items():
+        text = re.sub(rf"(?<=[\u4e00-\u9fff])\{half}(?=[\u4e00-\u9fff])",
+                      full, text)
+    text = re.sub(r"(?<=[\u4e00-\u9fff])\.(?=[\u4e00-\u9fff\s]|$)", "。", text)
     text = re.sub(r"\s+", " ", text).strip()
     for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
         text = text.replace(source, target)
@@ -588,7 +596,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "每個sourceIndex只能使用一次。同主題有多个候選時，優先選與台灣有關聯者（貿易、半導體與供應鏈、區域安全、能源進口、航運與旅遊）；地區只是新聞來源地，盡量讓來源地分散，但不要為了湊地區而選無關新聞。"
             "continent依新聞實際發生地正確標示即可，沒有配額；不要把沒有明確地理關聯的新聞硬標成某一洲，優先遵循每篇文章提供的 continentHint。"
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。摘要一句話不超過60字；zhContent寫兩段共180到300字（發生什麼事、為什麼重要）；enContent寫90到140個英文單字。hook要具體點出本版最重要的兩三件事，不要寫空泛口號。"
-            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析，且只能根據本版七則新聞推論：security/energy/finance/tech四段分別對應同主題新聞，沒有直接關聯時明說無直接影響，不要硬湊。"
+            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析，且只能根據本版七則新聞推論：security/energy/finance/tech四段分別對應同主題新聞。每段開頭必須標關聯強度，三選一：【直接影響】（事件直接作用於台灣，如台灣政策、物價、產業）、【間接影響】（透過進口成本、供應鏈、航運、匯率等路徑傳導，必須寫明傳導路徑）、【無直接關聯】（與台灣無具體傳導路徑時就這樣標，一句話說明即可，不要硬湊分析、不要寫空泛套話）。taiwanImpactEn同樣以[Direct impact]/[Indirect impact]/[No direct link]開頭。每段都必須寫出關聯原因，用一句話講清楚因果：因為發生了什麼，透過什麼路徑，所以對台灣的什麼（物價、產業、供應鏈、安全、匯率、旅遊）造成什麼影響；標【無直接關聯】時也要寫原因，說明為什麼沒有傳導路徑。只寫結論不寫原因不合格。"
             "回傳純JSON（不要加說明文字）：盡量回傳 7 個 stories；如果本次只能找到部分合格新聞，也要先回傳目前找到的 1 到 7 則，不要捏造資料。不可重複 sourceIndex：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
@@ -1199,7 +1207,54 @@ def main() -> int:
                 impact[key] = f"本版沒有{label}主題新聞，對台灣無直接影響。"
     if not str(impact.get("conclusion") or "").strip():
         impact["conclusion"] = "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    for key in list(impact):
+        impact[key] = clean_zh_text(impact.get(key) or "")
+    # Enforce a strength label on every section so readers can tell a
+    # real transmission path from a forced connection.
+    for key, label in topic_for.items():
+        section = str(impact.get(key) or "")
+        if section.startswith(("【直接影響】", "【間接影響】", "【無直接關聯】")):
+            continue
+        story = by_topic.get(label)
+        if "無直接" in section or not story:
+            impact[key] = "【無直接關聯】" + section
+        elif story.get("continent") == "Asia" and "台灣" in str(story.get("title", {}).get("zh", "")):
+            impact[key] = "【直接影響】" + section
+        else:
+            impact[key] = "【間接影響】" + section
     generated["taiwanImpact"] = impact
+    # Same check for the English analysis: each section must reference
+    # its topic story's English title, otherwise rebuild it from that
+    # story instead of publishing analysis about another topic.
+    def _references_en(section: str, story: dict[str, Any] | None) -> bool:
+        if not section or not story:
+            return False
+        title = str(story.get("title", {}).get("en", "")).lower()
+        words = [w for w in re.findall(r"[a-z]{4,}", title)]
+        lowered = section.lower()
+        return sum(1 for w in words if w in lowered) >= 2
+
+    impact_en = generated.get("taiwanImpactEn") if isinstance(generated.get("taiwanImpactEn"), dict) else {}
+    for key, label in topic_for.items():
+        story = by_topic.get(label)
+        if not _references_en(str(impact_en.get(key) or ""), story):
+            if story:
+                impact_en[key] = (
+                    f"This edition's story \"{story['title']['en']}\" is the "
+                    "one to watch for Taiwan; follow the original source "
+                    "for the latest developments."
+                )
+            else:
+                impact_en[key] = (
+                    "This edition has no story on this topic, so there is "
+                    "no direct impact on Taiwan."
+                )
+    if not str(impact_en.get("conclusion") or "").strip():
+        impact_en["conclusion"] = (
+            "This is this edition's Taiwan-focused summary; see the "
+            "original sources for the authoritative details."
+        )
+    generated["taiwanImpactEn"] = impact_en
     hook = clean_zh_text(generated.get("hook") or "")
     if not any(_references(hook, s) for s in enriched_stories):
         hook = "本版重點：" + "；".join(s["title"]["zh"] for s in enriched_stories[:3]) + "。"
