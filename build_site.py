@@ -225,7 +225,11 @@ def render_impact(data: dict) -> str:
         {f'<details class="english-fold" lang="en"><summary>English</summary><p>{esc(english[key])}</p></details>' if english.get(key) else ''}
         </article>'''
         for key, label in (("security", "安全與外交"), ("energy", "能源與物價"), ("finance", "金融市場"), ("tech", "科技與供應鏈"))
+        # Hide topics with no Taiwan link instead of showing filler.
+        if not str(impact.get(key) or "").startswith("【無直接關聯】")
     )
+    if not cards:
+        cards = '<article class="impact-card"><p>本版新聞對台灣無直接影響。</p></article>' 
     body = f'''<section class="story-page">
   <p class="eyebrow">TAIWAN LENS · 在地影響</p>
   <h1>今天的國際變化，如何影響台灣？</h1>
