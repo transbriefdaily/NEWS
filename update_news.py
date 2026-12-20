@@ -9,6 +9,7 @@ import email.utils
 import gzip
 import html
 import json
+import unicodedata
 import os
 import re
 import sys
@@ -344,6 +345,14 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
         url_key = "url:" + str(entry.get("url") or "").strip().lower()
         if not title_key or title_key in seen_titles or url_key in seen_titles:
             return False
+        try:
+            published = dt.datetime.fromisoformat(str(entry.get("publishedAt") or ""))
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=TZ_TPE)
+            if (dt.datetime.now(TZ_TPE) - published).total_seconds() > 72 * 3600:
+                return False
+        except ValueError:
+            pass
         source_id = str(entry.get("sourceId") or "")
         # NASA is capped at one story per edition; cap it in the pool too.
         if source_id == "nasa" and per_source.get("nasa", 0) >= 1:
@@ -392,6 +401,13 @@ def clean_zh_text(value: object) -> str:
     # validate_news.py rejects Cyrillic/Hebrew/Arabic script in zh fields;
     # drop those characters here so one foreign name cannot kill the edition.
     text = re.sub(r"[\u0400-\u04ff\u0590-\u05ff\u0600-\u06ff]+", "", text)
+    # Strip Latin diacritics (Ōpōtiki -> Opotiki): macrons read as garbled
+    # text to readers and break TTS pronunciation.
+    text = "".join(
+        ch for ch in unicodedata.normalize("NFKD", text)
+        if not unicodedata.combining(ch)
+    )
+    text = re.sub(r"([一二三四五六七八九])0(?=[週周年歲])", r"\1十", text)
     text = re.sub(r"\s+", " ", text).strip()
     for source, target in {"奈洛بي": "奈洛比", "奈洛بى": "奈洛比"}.items():
         text = text.replace(source, target)
@@ -1156,18 +1172,38 @@ def main() -> int:
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
         return 1
 
-    if fallback_stories:
-        archive_context = load_latest_archive_context()
-        if not generated.get("hook"):
-            generated["hook"] = archive_context.get("hook", "本時段部分採用歷史新聞補位。")
-        if not isinstance(generated.get("taiwanImpact"), dict) or not generated.get("taiwanImpact"):
-            generated["taiwanImpact"] = archive_context.get("taiwanImpact", {})
-        if not isinstance(generated.get("taiwanImpactEn"), dict) or not generated.get("taiwanImpactEn"):
-            generated["taiwanImpactEn"] = archive_context.get("taiwanImpactEn", {})
-        if not generated.get("taiwanImpact") or not generated.get("taiwanImpactEn"):
-            print("WARN: 歷史 archive 沒有可沿用的台灣影響中英文分析，拒絕發布不完整版本")
-            print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
-            return 1
+    # Hook and Taiwan-impact must describe THIS edition. The model
+    # sometimes writes them from unselected candidates, and the old code
+    # reused the previous edition's analysis; both produced analysis
+    # about stories that are not on the page. Rebuild any section that
+    # does not reference its topic story.
+    def _references(section: str, story: dict[str, Any] | None) -> bool:
+        if not section or not story:
+            return False
+        title = str(story.get("title", {}).get("zh", ""))
+        grams = {title[i:i + 3] for i in range(max(0, len(title) - 2))}
+        return any(g in section for g in grams if len(g) == 3)
+
+    by_topic = {}
+    for story in enriched_stories:
+        by_topic.setdefault(str(story.get("category", {}).get("zh", "")), story)
+    topic_for = {"security": "安全與外交", "energy": "能源與物價",
+                 "finance": "金融與貿易", "tech": "科技與供應鏈"}
+    impact = generated.get("taiwanImpact") if isinstance(generated.get("taiwanImpact"), dict) else {}
+    for key, label in topic_for.items():
+        story = by_topic.get(label)
+        if not _references(str(impact.get(key) or ""), story):
+            if story:
+                impact[key] = f"本版{label}新聞「{story['title']['zh']}」與台灣的關聯，請留意後續發展與原始來源的最新說明。"
+            else:
+                impact[key] = f"本版沒有{label}主題新聞，對台灣無直接影響。"
+    if not str(impact.get("conclusion") or "").strip():
+        impact["conclusion"] = "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    generated["taiwanImpact"] = impact
+    hook = clean_zh_text(generated.get("hook") or "")
+    if not any(_references(hook, s) for s in enriched_stories):
+        hook = "本版重點：" + "；".join(s["title"]["zh"] for s in enriched_stories[:3]) + "。"
+    generated["hook"] = hook
 
     news_payload = {
         "editionDate": today_str,
