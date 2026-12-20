@@ -15,6 +15,7 @@ permissions:
 
 env:
   REQUIRE_OPEN_LICENSE: "1"
+  GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
 
 concurrency:
   group: github-pages

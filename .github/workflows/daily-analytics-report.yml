@@ -1,0 +1,36 @@
+name: TransBrief daily analytics email
+
+on:
+  # 00:00 UTC = 08:00 Asia/Taipei; reports yesterday (GA4 data is delayed,
+  # so a same-day report would be incomplete).
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 下載網站原始碼
+        uses: actions/checkout@v4
+
+      - name: 設定 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝 GA4 用戶端
+        run: python3 -m pip install --disable-pip-version-check --no-input google-analytics-data
+
+      - name: 寄出昨日瀏覽報表
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python3 send_ga4_report.py

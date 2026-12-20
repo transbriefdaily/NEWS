@@ -16,6 +16,7 @@ permissions:
 
 env:
   REQUIRE_OPEN_LICENSE: "1"
+  GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
 
 concurrency:
   group: transbrief-news-update
@@ -68,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json news_archive.json script.txt index.html news-*.html impact.html support.html sitemap.xml manus-routes.json public/manus-routes.json generate_audio.py app.js app.min.js
+          git add news.json news_archive.json script.txt feed.xml index.html news-*.html impact.html support.html sitemap.xml manus-routes.json public/manus-routes.json generate_audio.py app.js app.min.js
           git add assets/audio 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "本次沒有新的可發布內容，不建立空提交。"
