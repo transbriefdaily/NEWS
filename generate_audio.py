@@ -21,8 +21,12 @@ async def main() -> None:
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     impact = data.get("taiwanImpact") or {}
     impact_en = data.get("taiwanImpactEn") or {}
-    zh_impact = "台灣視角。" + "。".join(str(impact.get(k, "")) for k in ("security", "energy", "finance", "tech")) + "。結語。" + str(impact.get("conclusion", ""))
-    en_impact = "Taiwan lens. " + " ".join(str(impact_en.get(k, "")) for k in ("security", "energy", "finance", "tech")) + " Conclusion. " + str(impact_en.get("conclusion", ""))
+    # Match the page: sections labelled no-link are hidden there, so
+    # the narration must not read them either.
+    visible = [k for k in ("security", "energy", "finance", "tech")
+               if not str(impact.get(k, "")).startswith("【無直接關聯】")]
+    zh_impact = "台灣視角。" + "。".join(str(impact.get(k, "")) for k in visible) + "。結語。" + str(impact.get("conclusion", ""))
+    en_impact = "Taiwan lens. " + " ".join(str(impact_en.get(k, "")) for k in visible) + " Conclusion. " + str(impact_en.get("conclusion", ""))
     jobs = [
         make(clean(zh_impact), ZH_VOICE, AUDIO_DIR / "impact-zh.mp3"),
         make(clean(en_impact), EN_VOICE, AUDIO_DIR / "impact-en.mp3"),
