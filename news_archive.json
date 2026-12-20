@@ -7,6 +7,673 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-20T14:28:39+08:00",
+    "date": "2026-12-20",
+    "hook": "本版重點：羅馬尼亞指控俄軍攻擊黑海貨輪；中油汽柴油價格維持不調整；台北金融科技展聚焦智慧金融未來。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "RO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪",
+          "en": "Romania accuses Russia of attacking cargo ships"
+        },
+        "summary": {
+          "zh": "羅馬尼亞政府指控俄羅斯在北約成員國海域襲擊三艘貨輪，加劇歐洲對莫斯科威脅的擔憂。",
+          "en": "Romania stated that Russian forces targeted three cargo ships in NATO waters, escalating regional tensions."
+        },
+        "content": {
+          "zh": "羅馬尼亞官方近日公開指控，俄羅斯在該國領海內對三艘商用貨輪發動攻擊，引發區域安全的高度警戒。隨著俄烏衝突持續延燒，莫斯科針對烏克蘭支持國家的海上與軍事動作頻頻，不僅對黑海航運安全造成嚴重威脅，也讓周邊歐洲國家感受到迫在眉睫的安全壓力。 這起事件凸顯出地緣政治衝突正不斷向外溢擴，特別是海上交通線與關鍵基礎設施面臨的潛在危機正在加劇。北約盟國正密切評估局勢發展，研擬進一步加強東翼防衛的具體措施，以防範衝突進一步失控並確保國際航運暢通。",
+          "en": "Romania recently accused Russia of attacking three cargo ships operating within the territorial waters of a NATO member state, significantly escalating regional security concerns. As the conflict involving Ukraine continues, Moscow's hostile maneuvers against nations supporting Kyiv are intensifying, posing a severe threat to maritime safety and commercial shipping in the Black Sea region. This incident highlights the growing spillover risks of geopolitical conflicts, particularly regarding vital maritime trade routes and infrastructure. NATO allies are closely monitoring the situation and evaluating potential measures to bolster eastern flank defenses and prevent further escalation."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T01:22:40+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "中油汽柴油價格維持不調整",
+          "en": "CPC keeps domestic fuel prices unchanged"
+        },
+        "summary": {
+          "zh": "台灣中油考量國際油價波動及民生照顧，宣布國內汽柴油價格維持不調整，持續配合平穩機制。",
+          "en": "Taiwan CPC announced that domestic fuel prices will remain unchanged to cushion consumer costs amid global oil fluctuations."
+        },
+        "content": {
+          "zh": "受國際能源總署調整石油預估過剩量及中東局勢影響，國際油價近期持續震盪。為照顧國內民生並落實平穩物價政策，台灣中油公司宣布自本週起汽、柴油價格維持不調整，各項油品參考零售價格將繼續維持亞鄰最低價水準。 政府透過擴大貨物稅減徵並執行專案平穩機制，有效吸收大部分漲幅，減輕國內各行各業與民眾的負擔。此舉展現政府穩定國內物價的決心，透過主動干預市場價格機制，防止國際能源波動直接衝擊基層百姓的生活成本與整體通膨預期。",
+          "en": "Influenced by global energy market shifts and geopolitical tensions in the Middle East, international oil prices have experienced continuous volatility. To support domestic livelihoods and stabilize consumer prices, CPC Corporation Taiwan announced that retail prices for gasoline and diesel will remain unchanged, preserving the lowest rates in the region. Through targeted tax reductions and dedicated stabilization mechanisms, the government absorbed a substantial portion of the price hike to ease financial burdens on the public and businesses. This intervention demonstrates Taiwan's commitment to curbing inflationary pressures and protecting citizens from direct shocks caused by fluctuating global energy markets."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 17,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "台北金融科技展聚焦智慧金融未來",
+          "en": "Taipei Fintech Expo focuses on smart future"
+        },
+        "summary": {
+          "zh": "行政院副院長鄭麗君出席台北金融科技展，期盼建構更具競爭力與永續性的智慧金融生態系。",
+          "en": "Taiwan's Vice Premier attended the Taipei Fintech Expo, emphasizing the development of a competitive and sustainable smart financial sector."
+        },
+        "content": {
+          "zh": "台北金融科技展盛大開展，吸引眾多國內外金融機構與新創團隊參與，展出多項前瞻性金融科技應用。行政院副院長鄭麗君出席開幕典禮時表示，臺灣近年經濟表現亮眼，金融界在其中扮演關鍵支柱，不僅全力支持政府各項重大投資與產業轉型方案，更積極推動數位與淨零雙軸轉型。 隨著人工智慧與數位科技快速發展，臺灣金融業正加速跨領域合作與創新服務。政府將持續建構更具包容性與永續性的智慧金融未來，協助中小微企業因應全球供應鏈變局，進一步鞏固臺灣在國際經貿體系中的關鍵戰略地位與產業競爭優勢。",
+          "en": "The Taipei Fintech Exhibition kicked off with broad participation from domestic and international financial institutions and innovative startups, showcasing cutting-edge technological applications. Attending the opening ceremony, Vice Premier Su-Chien Cheng highlighted Taiwan's robust economic growth and praised the financial sector for driving industrial upgrades and supporting government strategic initiatives. As artificial intelligence and digital innovations rapidly evolve, Taiwan's financial industry is accelerating cross-sector collaboration. The administration remains committed to building a competitive, inclusive, and sustainable smart financial ecosystem to empower small businesses and strengthen global market competitiveness."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "publishedAt": "2026-12-18T14:37:13+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 6,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+        "publishedAt": "2026-12-20T14:18:11+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "澳洲卡車翻覆引發有毒化學品洩漏",
+          "en": "Truck rollover triggers toxic chemical spill"
+        },
+        "summary": {
+          "zh": "澳洲太平洋高速公路發生卡車翻覆事故，洩漏大量易燃有毒液體，導致道路封鎖並出動防化小組處理。",
+          "en": "A truck rollover on an Australian highway leaked hazardous liquid, forcing road closures and a major emergency response."
+        },
+        "content": {
+          "zh": "澳洲太平洋高速公路發生重大交通事故，一輛載運危險液體的卡車不幸翻覆，導致數千公升高度易燃的有害化學物質外洩。當地警消部門隨即封鎖交通要道，並派遣專門的危險品處理小組前往現場進行緊急清理與環境檢測。 由於正值假期旅遊的高峰期，這起事故造成主要交通幹道嚴重堵塞，大批旅客行程受阻。當局呼籲民眾配合交通管制並繞道行駛，專業人員則持續加緊作業，以防止化學物質對周遭環境與水源造成進一步的長期汙染。",
+          "en": "A major traffic incident occurred on the Australian Pacific Highway when a truck transporting hazardous material overturned, spilling thousands of liters of flammable and toxic liquid. Emergency services swiftly closed the highway sections and deployed specialized hazmat teams to contain and clean up the dangerous spill. Occurring during a peak travel period, the accident caused severe traffic disruptions and delayed holiday travelers. Authorities urged the public to avoid the area while cleanup crews worked intensively to prevent long-term environmental and water contamination."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+          "publishedAt": "2026-12-20T14:18:11+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-fallback-1",
+        "sourceIndex": 11,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-20T13:05:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA天文圖：加州日落的一年",
+          "en": "NASA APOD: A Year of California Sunsets"
+        },
+        "summary": {
+          "zh": "NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。",
+          "en": "NASA's Astronomy Picture of the Day features a year-long compilation of California sunsets, highlighting the beauty of the cosmos and Earth."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署(NASA)今日發布了「每日天文圖」(APOD),主題為「冬至：加州日落的一年」。這張影像作品透過長時間的觀測與記錄，將加州一年四季的日落變化濃縮於單一畫面中，不僅展示了地球大氣層與太陽光影的交互作用，也體現了天文攝影在記錄自然現象上的科學價值。 NASA透過每日發布天文影像，旨在激發大眾對宇宙探索的興趣，並由專業天文學家撰寫簡短說明，普及天文知識。此次選用的加州日落影像，提醒了人們在忙碌的科技發展中，仍應關注地球環境與自然規律。這類科普活動不僅是科學傳播的重要一環，也為全球天文愛好者提供了珍貴的視覺資料庫，促進了科學教育的普及與發展。",
+          "en": "NASA has released its Astronomy Picture of the Day (APOD) for December 20, 2026, titled 'Solstice: A Year of California Sunsets.' This composite image captures the seasonal variations of sunsets in California over the course of a year, illustrating the interaction between Earth's atmosphere and solar light. Through the APOD initiative, NASA aims to inspire public interest in space exploration by featuring a different astronomical image each day, accompanied by explanations from professional astronomers. This effort serves as a vital tool for science communication, encouraging global audiences to appreciate the natural phenomena of our planet while fostering a deeper understanding of the cosmos and the importance of scientific observation."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "publishedAt": "2026-12-20T13:05:00+08:00",
+          "accessedAt": "2026-12-20T14:08:14+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-20-fallback-2",
+        "sourceIndex": 15,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔",
+          "en": "Kenyan Cancer Patients Struggle with Financial Burden"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+          "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
+        },
+        "content": {
+          "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+          "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-20-fallback-3",
+        "sourceIndex": 23,
+        "sourceId": "br_mdic",
+        "region": "BR",
+        "continent": "South America",
+        "country": "BR",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "category": {
+          "zh": "south_america",
+          "en": "south_america"
+        },
+        "title": {
+          "zh": "巴西推動航空貨運與客運連結計畫",
+          "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+        },
+        "summary": {
+          "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+          "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+        },
+        "content": {
+          "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+          "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+        },
+        "source": {
+          "id": "br_mdic",
+          "name": "Brazil MDIC",
+          "zh": "Brazil MDIC",
+          "en": "Brazil MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "publishedAt": "2026-12-16T04:46:00+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "Brazil Government source terms，請以原始來源頁為準",
+          "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "Brazil Government source terms，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "RO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪",
+          "en": "Romania accuses Russia of attacking cargo ships"
+        },
+        "summary": {
+          "zh": "羅馬尼亞政府指控俄羅斯在北約成員國海域襲擊三艘貨輪，加劇歐洲對莫斯科威脅的擔憂。",
+          "en": "Romania stated that Russian forces targeted three cargo ships in NATO waters, escalating regional tensions."
+        },
+        "content": {
+          "zh": "羅馬尼亞官方近日公開指控，俄羅斯在該國領海內對三艘商用貨輪發動攻擊，引發區域安全的高度警戒。隨著俄烏衝突持續延燒，莫斯科針對烏克蘭支持國家的海上與軍事動作頻頻，不僅對黑海航運安全造成嚴重威脅，也讓周邊歐洲國家感受到迫在眉睫的安全壓力。 這起事件凸顯出地緣政治衝突正不斷向外溢擴，特別是海上交通線與關鍵基礎設施面臨的潛在危機正在加劇。北約盟國正密切評估局勢發展，研擬進一步加強東翼防衛的具體措施，以防範衝突進一步失控並確保國際航運暢通。",
+          "en": "Romania recently accused Russia of attacking three cargo ships operating within the territorial waters of a NATO member state, significantly escalating regional security concerns. As the conflict involving Ukraine continues, Moscow's hostile maneuvers against nations supporting Kyiv are intensifying, posing a severe threat to maritime safety and commercial shipping in the Black Sea region. This incident highlights the growing spillover risks of geopolitical conflicts, particularly regarding vital maritime trade routes and infrastructure. NATO allies are closely monitoring the situation and evaluating potential measures to bolster eastern flank defenses and prevent further escalation."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T01:22:40+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "中油汽柴油價格維持不調整",
+          "en": "CPC keeps domestic fuel prices unchanged"
+        },
+        "summary": {
+          "zh": "台灣中油考量國際油價波動及民生照顧，宣布國內汽柴油價格維持不調整，持續配合平穩機制。",
+          "en": "Taiwan CPC announced that domestic fuel prices will remain unchanged to cushion consumer costs amid global oil fluctuations."
+        },
+        "content": {
+          "zh": "受國際能源總署調整石油預估過剩量及中東局勢影響，國際油價近期持續震盪。為照顧國內民生並落實平穩物價政策，台灣中油公司宣布自本週起汽、柴油價格維持不調整，各項油品參考零售價格將繼續維持亞鄰最低價水準。 政府透過擴大貨物稅減徵並執行專案平穩機制，有效吸收大部分漲幅，減輕國內各行各業與民眾的負擔。此舉展現政府穩定國內物價的決心，透過主動干預市場價格機制，防止國際能源波動直接衝擊基層百姓的生活成本與整體通膨預期。",
+          "en": "Influenced by global energy market shifts and geopolitical tensions in the Middle East, international oil prices have experienced continuous volatility. To support domestic livelihoods and stabilize consumer prices, CPC Corporation Taiwan announced that retail prices for gasoline and diesel will remain unchanged, preserving the lowest rates in the region. Through targeted tax reductions and dedicated stabilization mechanisms, the government absorbed a substantial portion of the price hike to ease financial burdens on the public and businesses. This intervention demonstrates Taiwan's commitment to curbing inflationary pressures and protecting citizens from direct shocks caused by fluctuating global energy markets."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 17,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "台北金融科技展聚焦智慧金融未來",
+          "en": "Taipei Fintech Expo focuses on smart future"
+        },
+        "summary": {
+          "zh": "行政院副院長鄭麗君出席台北金融科技展，期盼建構更具競爭力與永續性的智慧金融生態系。",
+          "en": "Taiwan's Vice Premier attended the Taipei Fintech Expo, emphasizing the development of a competitive and sustainable smart financial sector."
+        },
+        "content": {
+          "zh": "台北金融科技展盛大開展，吸引眾多國內外金融機構與新創團隊參與，展出多項前瞻性金融科技應用。行政院副院長鄭麗君出席開幕典禮時表示，臺灣近年經濟表現亮眼，金融界在其中扮演關鍵支柱，不僅全力支持政府各項重大投資與產業轉型方案，更積極推動數位與淨零雙軸轉型。 隨著人工智慧與數位科技快速發展，臺灣金融業正加速跨領域合作與創新服務。政府將持續建構更具包容性與永續性的智慧金融未來，協助中小微企業因應全球供應鏈變局，進一步鞏固臺灣在國際經貿體系中的關鍵戰略地位與產業競爭優勢。",
+          "en": "The Taipei Fintech Exhibition kicked off with broad participation from domestic and international financial institutions and innovative startups, showcasing cutting-edge technological applications. Attending the opening ceremony, Vice Premier Su-Chien Cheng highlighted Taiwan's robust economic growth and praised the financial sector for driving industrial upgrades and supporting government strategic initiatives. As artificial intelligence and digital innovations rapidly evolve, Taiwan's financial industry is accelerating cross-sector collaboration. The administration remains committed to building a competitive, inclusive, and sustainable smart financial ecosystem to empower small businesses and strengthen global market competitiveness."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "publishedAt": "2026-12-18T14:37:13+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 6,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+        "publishedAt": "2026-12-20T14:18:11+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "澳洲卡車翻覆引發有毒化學品洩漏",
+          "en": "Truck rollover triggers toxic chemical spill"
+        },
+        "summary": {
+          "zh": "澳洲太平洋高速公路發生卡車翻覆事故，洩漏大量易燃有毒液體，導致道路封鎖並出動防化小組處理。",
+          "en": "A truck rollover on an Australian highway leaked hazardous liquid, forcing road closures and a major emergency response."
+        },
+        "content": {
+          "zh": "澳洲太平洋高速公路發生重大交通事故，一輛載運危險液體的卡車不幸翻覆，導致數千公升高度易燃的有害化學物質外洩。當地警消部門隨即封鎖交通要道，並派遣專門的危險品處理小組前往現場進行緊急清理與環境檢測。 由於正值假期旅遊的高峰期，這起事故造成主要交通幹道嚴重堵塞，大批旅客行程受阻。當局呼籲民眾配合交通管制並繞道行駛，專業人員則持續加緊作業，以防止化學物質對周遭環境與水源造成進一步的長期汙染。",
+          "en": "A major traffic incident occurred on the Australian Pacific Highway when a truck transporting hazardous material overturned, spilling thousands of liters of flammable and toxic liquid. Emergency services swiftly closed the highway sections and deployed specialized hazmat teams to contain and clean up the dangerous spill. Occurring during a peak travel period, the accident caused severe traffic disruptions and delayed holiday travelers. Authorities urged the public to avoid the area while cleanup crews worked intensively to prevent long-term environmental and water contamination."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+          "publishedAt": "2026-12-20T14:18:11+08:00",
+          "accessedAt": "2026-12-20T14:28:39+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-fallback-1",
+        "sourceIndex": 11,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-20T13:05:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA天文圖：加州日落的一年",
+          "en": "NASA APOD: A Year of California Sunsets"
+        },
+        "summary": {
+          "zh": "NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。",
+          "en": "NASA's Astronomy Picture of the Day features a year-long compilation of California sunsets, highlighting the beauty of the cosmos and Earth."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署(NASA)今日發布了「每日天文圖」(APOD),主題為「冬至：加州日落的一年」。這張影像作品透過長時間的觀測與記錄，將加州一年四季的日落變化濃縮於單一畫面中，不僅展示了地球大氣層與太陽光影的交互作用，也體現了天文攝影在記錄自然現象上的科學價值。 NASA透過每日發布天文影像，旨在激發大眾對宇宙探索的興趣，並由專業天文學家撰寫簡短說明，普及天文知識。此次選用的加州日落影像，提醒了人們在忙碌的科技發展中，仍應關注地球環境與自然規律。這類科普活動不僅是科學傳播的重要一環，也為全球天文愛好者提供了珍貴的視覺資料庫，促進了科學教育的普及與發展。",
+          "en": "NASA has released its Astronomy Picture of the Day (APOD) for December 20, 2026, titled 'Solstice: A Year of California Sunsets.' This composite image captures the seasonal variations of sunsets in California over the course of a year, illustrating the interaction between Earth's atmosphere and solar light. Through the APOD initiative, NASA aims to inspire public interest in space exploration by featuring a different astronomical image each day, accompanied by explanations from professional astronomers. This effort serves as a vital tool for science communication, encouraging global audiences to appreciate the natural phenomena of our planet while fostering a deeper understanding of the cosmos and the importance of scientific observation."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "publishedAt": "2026-12-20T13:05:00+08:00",
+          "accessedAt": "2026-12-20T14:08:14+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-20-fallback-2",
+        "sourceIndex": 15,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔",
+          "en": "Kenyan Cancer Patients Struggle with Financial Burden"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+          "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
+        },
+        "content": {
+          "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+          "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-20-fallback-3",
+        "sourceIndex": 23,
+        "sourceId": "br_mdic",
+        "region": "BR",
+        "continent": "South America",
+        "country": "BR",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "category": {
+          "zh": "south_america",
+          "en": "south_america"
+        },
+        "title": {
+          "zh": "巴西推動航空貨運與客運連結計畫",
+          "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+        },
+        "summary": {
+          "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+          "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+        },
+        "content": {
+          "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+          "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+        },
+        "source": {
+          "id": "br_mdic",
+          "name": "Brazil MDIC",
+          "zh": "Brazil MDIC",
+          "en": "Brazil MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "publishedAt": "2026-12-16T04:46:00+08:00",
+          "accessedAt": "2026-12-20T11:25:51+08:00",
+          "status": "verified",
+          "license": "Brazil Government source terms，請以原始來源頁為準",
+          "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+          "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "Brazil Government source terms，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-20",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】因為本版安全與外交新聞「羅馬尼亞指控俄軍攻擊黑海貨輪」（羅馬尼亞政府指控俄羅斯在北約成員國海域襲擊三艘貨輪，加劇歐洲對莫斯科威脅的擔憂。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】因為本版能源與物價新聞「中油汽柴油價格維持不調整」（台灣中油考量國際油價波動及民生照顧，宣布國內汽柴油價格維持不調整，持續配合平穩機制。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】因為本版金融與貿易新聞「台北金融科技展聚焦智慧金融未來」（行政院副院長鄭麗君出席台北金融科技展，期盼建構更具競爭力與永續性的智慧金融生態系。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】因為本版科技與供應鏈新聞「NASA天文圖：加州日落的一年」（NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"Romania accuses Russia of attacking cargo ships\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"CPC keeps domestic fuel prices unchanged\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[Indirect impact] This edition's story \"Taipei Fintech Expo focuses on smart future\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"NASA APOD: A Year of California Sunsets\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 3,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-20T14:08:14+08:00",
     "date": "2026-12-20",
     "hook": "本版重點：美國歡迎日本修訂三大戰略文件以強化國防；台南百貨跳電事件經查為用戶設備故障；行政院提名公平會新任委員人選。",

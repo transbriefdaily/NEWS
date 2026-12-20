@@ -6,52 +6,52 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T14:08:14+08:00",
+  "updatedAt": "2026-12-20T14:28:39+08:00",
   "date": "2026-12-20",
-  "hook": "本版重點：美國歡迎日本修訂三大戰略文件以強化國防；台南百貨跳電事件經查為用戶設備故障；行政院提名公平會新任委員人選。",
+  "hook": "本版重點：羅馬尼亞指控俄軍攻擊黑海貨輪；中油汽柴油價格維持不調整；台北金融科技展聚焦智慧金融未來。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 19,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "Asia",
-      "country": "JP",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
-      "publishedAt": "2026-12-20T00:14:54+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "RO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國歡迎日本修訂三大戰略文件以強化國防",
-        "en": "US Welcomes Japan’s Revised Strategic Defense Documents"
+        "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪",
+        "en": "Romania accuses Russia of attacking cargo ships"
       },
       "summary": {
-        "zh": "美國公開支持日本更新國家安全與國防戰略，旨在強化印太地區的集體防禦能力。",
-        "en": "The United States has officially endorsed Japan's updated national security and defense strategies, aiming to bolster collective defense in the Indo-Pacific."
+        "zh": "羅馬尼亞政府指控俄羅斯在北約成員國海域襲擊三艘貨輪，加劇歐洲對莫斯科威脅的擔憂。",
+        "en": "Romania stated that Russian forces targeted three cargo ships in NATO waters, escalating regional tensions."
       },
       "content": {
-        "zh": "美國國務院近日發表聲明，對日本政府正式採納修訂後的《國家安全保障戰略》、《國家防衛戰略》及《防衛力整備計畫》表示歡迎。美方強調，日本致力於提升防衛能力，是鞏固美日同盟關係的重要舉措，對於維護印太地區的和平與穩定具有關鍵意義。 此舉反映出在當前區域安全環境日益複雜的背景下，美日兩國正進一步深化軍事協調。透過戰略文件的更新，日本將能更靈活地應對區域內的潛在威脅，而美國則將此視為確保印太地區基於規則的國際秩序之基石，雙方將持續加強在國防技術與戰略部署上的緊密合作。",
-        "en": "The U.S. Department of State has issued a formal statement welcoming Japan's adoption of its revised Three Strategic Documents, including the National Security Strategy and the National Defense Strategy. This move underscores Japan's commitment to enhancing its defense capabilities, which the U.S. views as a vital step in reinforcing the U.S.-Japan Alliance. As the Indo-Pacific region faces increasing security challenges, this strategic alignment is seen as a cornerstone for maintaining peace and stability. The U.S. commends these updates, noting that they will facilitate deeper military coordination and strategic cooperation between the two nations, ultimately ensuring a more robust and responsive defense posture against evolving regional threats."
+        "zh": "羅馬尼亞官方近日公開指控，俄羅斯在該國領海內對三艘商用貨輪發動攻擊，引發區域安全的高度警戒。隨著俄烏衝突持續延燒，莫斯科針對烏克蘭支持國家的海上與軍事動作頻頻，不僅對黑海航運安全造成嚴重威脅，也讓周邊歐洲國家感受到迫在眉睫的安全壓力。 這起事件凸顯出地緣政治衝突正不斷向外溢擴，特別是海上交通線與關鍵基礎設施面臨的潛在危機正在加劇。北約盟國正密切評估局勢發展，研擬進一步加強東翼防衛的具體措施，以防範衝突進一步失控並確保國際航運暢通。",
+        "en": "Romania recently accused Russia of attacking three cargo ships operating within the territorial waters of a NATO member state, significantly escalating regional security concerns. As the conflict involving Ukraine continues, Moscow's hostile maneuvers against nations supporting Kyiv are intensifying, posing a severe threat to maritime safety and commercial shipping in the Black Sea region. This incident highlights the growing spillover risks of geopolitical conflicts, particularly regarding vital maritime trade routes and infrastructure. NATO allies are closely monitoring the situation and evaluating potential measures to bolster eastern flank defenses and prevent further escalation."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
-        "publishedAt": "2026-12-20T00:14:54+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
@@ -61,35 +61,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨跳電事件經查為用戶設備故障",
-        "en": "Tainan Department Store Power Outage Caused by Internal Equipment Failure"
+        "zh": "中油汽柴油價格維持不調整",
+        "en": "CPC keeps domestic fuel prices unchanged"
       },
       "summary": {
-        "zh": "台電澄清台南百貨跳電非供電問題，而是用戶內部設備故障所致。",
-        "en": "Taipower confirmed that the power outage at a Tainan department store was due to the user's own equipment failure, not a grid issue."
+        "zh": "台灣中油考量國際油價波動及民生照顧，宣布國內汽柴油價格維持不調整，持續配合平穩機制。",
+        "en": "Taiwan CPC announced that domestic fuel prices will remain unchanged to cushion consumer costs amid global oil fluctuations."
       },
       "content": {
-        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台灣電力公司迅速進行調查並對外說明。經台電技術人員現場勘查，確認台電供電系統運作完全正常，跳電主因為該百貨公司用戶自備的開關設備發生跳脫，導致內部電力中斷。該百貨公司已於當日下午自行完成修復並恢復供電。 台電進一步指出，該百貨公司今年已發生多次類似跳電情況，經分析皆與用戶內部設備維護不當有關。台電呼籲大型商業用戶應落實自有電力設備的定期檢查與維護，以確保營運穩定。台電亦表示將持續提供必要的技術支援，協助用戶提升用電品質，避免因內部設備故障影響公共用電環境。",
-        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, the Taiwan Power Company (Taipower) conducted an investigation and clarified that the grid supply was functioning normally. The outage was attributed to a failure in the department store's own internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that all previous incidents were also linked to internal equipment maintenance failures. Taipower has urged large commercial users to conduct regular inspections of their electrical systems to ensure operational stability and is offering technical support to prevent future disruptions."
+        "zh": "受國際能源總署調整石油預估過剩量及中東局勢影響，國際油價近期持續震盪。為照顧國內民生並落實平穩物價政策，台灣中油公司宣布自本週起汽、柴油價格維持不調整，各項油品參考零售價格將繼續維持亞鄰最低價水準。 政府透過擴大貨物稅減徵並執行專案平穩機制，有效吸收大部分漲幅，減輕國內各行各業與民眾的負擔。此舉展現政府穩定國內物價的決心，透過主動干預市場價格機制，防止國際能源波動直接衝擊基層百姓的生活成本與整體通膨預期。",
+        "en": "Influenced by global energy market shifts and geopolitical tensions in the Middle East, international oil prices have experienced continuous volatility. To support domestic livelihoods and stabilize consumer prices, CPC Corporation Taiwan announced that retail prices for gasoline and diesel will remain unchanged, preserving the lowest rates in the region. Through targeted tax reductions and dedicated stabilization mechanisms, the government absorbed a substantial portion of the price hike to ease financial burdens on the public and businesses. This intervention demonstrates Taiwan's commitment to curbing inflationary pressures and protecting citizens from direct shocks caused by fluctuating global energy markets."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,40 +100,40 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 25,
+      "sourceIndex": 17,
       "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-      "publishedAt": "2026-12-17T21:33:49+08:00",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+      "publishedAt": "2026-12-18T14:37:13+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "行政院提名公平會新任委員人選",
-        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
+        "zh": "台北金融科技展聚焦智慧金融未來",
+        "en": "Taipei Fintech Expo focuses on smart future"
       },
       "summary": {
-        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，已送立法院審議。",
-        "en": "The Executive Yuan has nominated five new members for the Fair Trade Commission, bringing expertise in law and economics for legislative review."
+        "zh": "行政院副院長鄭麗君出席台北金融科技展，期盼建構更具競爭力與永續性的智慧金融生態系。",
+        "en": "Taiwan's Vice Premier attended the Taipei Fintech Expo, emphasizing the development of a competitive and sustainable smart financial sector."
       },
       "content": {
-        "zh": "行政院近日宣布公平交易委員會委員提名名單，針對目前兩名委員出缺及三名委員任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學術背景，並擁有豐富的實務經驗，符合公平會組織法之專業要求。 行政院發言人表示，相關提名案已正式函送立法院進行審查。新任委員將肩負維護市場競爭秩序、審理公平交易案件等重要職責。透過此次人事調整，行政院期望能強化公平會的專業審議能力，確保台灣市場在面對全球經濟變動時，仍能維持公平、透明且具競爭力的商業環境，保障消費者與企業的合法權益。",
-        "en": "The Executive Yuan has announced its nominations for the Fair Trade Commission (FTC) to fill two vacancies and replace three members whose terms are expiring. The nominees—Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li—possess extensive backgrounds in law and economics, meeting the professional requirements mandated by the FTC Organization Act. The nominations have been submitted to the Legislative Yuan for review. These new members will be responsible for upholding market competition and adjudicating fair trade cases. The Executive Yuan aims to strengthen the commission's expertise, ensuring that Taiwan's market remains fair, transparent, and competitive amid global economic shifts, thereby protecting both consumer and business interests."
+        "zh": "台北金融科技展盛大開展，吸引眾多國內外金融機構與新創團隊參與，展出多項前瞻性金融科技應用。行政院副院長鄭麗君出席開幕典禮時表示，臺灣近年經濟表現亮眼，金融界在其中扮演關鍵支柱，不僅全力支持政府各項重大投資與產業轉型方案，更積極推動數位與淨零雙軸轉型。 隨著人工智慧與數位科技快速發展，臺灣金融業正加速跨領域合作與創新服務。政府將持續建構更具包容性與永續性的智慧金融未來，協助中小微企業因應全球供應鏈變局，進一步鞏固臺灣在國際經貿體系中的關鍵戰略地位與產業競爭優勢。",
+        "en": "The Taipei Fintech Exhibition kicked off with broad participation from domestic and international financial institutions and innovative startups, showcasing cutting-edge technological applications. Attending the opening ceremony, Vice Premier Su-Chien Cheng highlighted Taiwan's robust economic growth and praised the financial sector for driving industrial upgrades and supporting government strategic initiatives. As artificial intelligence and digital innovations rapidly evolve, Taiwan's financial industry is accelerating cross-sector collaboration. The administration remains committed to building a competitive, inclusive, and sustainable smart financial ecosystem to empower small businesses and strengthen global market competitiveness."
       },
       "source": {
         "id": "tw_ey",
         "name": "行政院",
         "zh": "行政院",
         "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "publishedAt": "2026-12-17T21:33:49+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
         "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -143,7 +143,51 @@
       }
     },
     {
-      "id": "2026-12-20-4",
+      "id": "2026-12-20-5",
+      "sourceIndex": 6,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+      "publishedAt": "2026-12-20T14:18:11+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "澳洲卡車翻覆引發有毒化學品洩漏",
+        "en": "Truck rollover triggers toxic chemical spill"
+      },
+      "summary": {
+        "zh": "澳洲太平洋高速公路發生卡車翻覆事故，洩漏大量易燃有毒液體，導致道路封鎖並出動防化小組處理。",
+        "en": "A truck rollover on an Australian highway leaked hazardous liquid, forcing road closures and a major emergency response."
+      },
+      "content": {
+        "zh": "澳洲太平洋高速公路發生重大交通事故，一輛載運危險液體的卡車不幸翻覆，導致數千公升高度易燃的有害化學物質外洩。當地警消部門隨即封鎖交通要道，並派遣專門的危險品處理小組前往現場進行緊急清理與環境檢測。 由於正值假期旅遊的高峰期，這起事故造成主要交通幹道嚴重堵塞，大批旅客行程受阻。當局呼籲民眾配合交通管制並繞道行駛，專業人員則持續加緊作業，以防止化學物質對周遭環境與水源造成進一步的長期汙染。",
+        "en": "A major traffic incident occurred on the Australian Pacific Highway when a truck transporting hazardous material overturned, spilling thousands of liters of flammable and toxic liquid. Emergency services swiftly closed the highway sections and deployed specialized hazmat teams to contain and clean up the dangerous spill. Occurring during a peak travel period, the accident caused severe traffic disruptions and delayed holiday travelers. Authorities urged the public to avoid the area while cleanup crews worked intensively to prevent long-term environmental and water contamination."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+        "publishedAt": "2026-12-20T14:18:11+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 11,
       "sourceId": "nasa",
       "region": "US",
@@ -182,140 +226,102 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-20-5",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "PS",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "id": "2026-12-20-fallback-2",
+      "sourceIndex": 15,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "加薩風暴肆虐，新生兒因極端寒冷死亡",
-        "en": "Newborn Dies from Extreme Cold in Gaza Displacement Sites"
+        "zh": "肯亞癌症患者面臨沉重財務負擔",
+        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
       },
       "summary": {
-        "zh": "加薩地區風暴導致氣溫驟降，聯合國證實有新生兒因暴露於極端寒冷中死亡。",
-        "en": "A newborn has died from exposure to extreme cold in Gaza, as storms exacerbate the humanitarian crisis in displacement sites."
+        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
       },
       "content": {
-        "zh": "聯合國人道事務協調廳(OCHA)近日發布報告指出，加薩地區近期遭受強烈風暴襲擊，導致氣溫急劇下降，造成嚴重的人道災難。一名僅11天大的新生兒因在臨時安置點暴露於極端寒冷環境中不幸死亡，這是該地區入冬以來發生的第二起類似悲劇，凸顯了流離失所者在惡劣氣候下的生存困境。 目前加薩地區的基礎設施因衝突嚴重受損，難民營缺乏足夠的保暖物資與醫療資源，面對寒冬的侵襲，脆弱群體如嬰幼兒與長者面臨極高的生命風險。聯合國呼籲國際社會儘速提供緊急援助，並確保人道救援物資能安全進入該地區，以防止更多因氣候與環境因素導致的 preventable 死亡事件發生，減緩這場正在惡化的人道危機。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has reported a tragic death in Gaza, where an 11-day-old baby died from exposure to extreme cold during recent storms. This marks the second such death this winter, highlighting the dire conditions faced by displaced persons living in inadequate shelters. With infrastructure severely damaged by ongoing conflict, refugees lack essential heating and medical supplies, leaving vulnerable groups like infants at critical risk. The UN is urgently calling for international assistance and unimpeded access for humanitarian aid to prevent further loss of life and to mitigate the worsening humanitarian crisis caused by the harsh winter weather."
+        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
       },
       "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 12,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "DE",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:16:49+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "德國多州支持評估禁止極右翼政黨AfD",
-        "en": "German States Back Commission to Assess Ban on Far-Right AfD"
-      },
-      "summary": {
-        "zh": "德國16州中有12州支持啟動憲法程序，評估是否應禁止極右翼政黨AfD。",
-        "en": "Twelve of Germany's 16 states have moved to assess whether the far-right AfD party can be banned under the constitution."
-      },
-      "content": {
-        "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立委員會，正式評估是否應根據德國憲法禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉旨在探討該黨的政治主張是否違反德國民主憲政秩序，並評估若採取禁令是否具備法律依據與政治可行性。 AfD近年來在德國的影響力不斷擴大，其激進的移民與民族主義立場引發了社會廣泛爭議。支持禁令的州政府認為，該黨的言論已威脅到德國的民主根基，必須採取果斷行動。然而，此舉也引發了關於言論自由與政治多元性的激烈辯論。這項評估過程將極為漫長且複雜，不僅考驗德國的司法體系，也反映出歐洲當前在面對極右翼民粹主義崛起時，所面臨的深刻社會分裂與價值觀挑戰。",
-        "en": "Twelve of Germany's 16 federal states have backed a move to establish a commission to assess whether the far-right Alternative for Germany (AfD) party should be banned under the constitution. This initiative aims to determine if the party's political platform poses a threat to Germany's democratic order. The AfD's growing influence and radical stance on immigration have sparked intense national debate, with proponents of the ban arguing that the party undermines democratic foundations. However, the move has also ignited concerns regarding freedom of speech and political pluralism. The assessment process will be legally complex, reflecting the broader challenges European nations face in addressing the rise of far-right populism."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:16:49+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "AU",
-      "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-      "publishedAt": "2026-12-20T13:41:25+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "澳洲沿海社區舉辦衝浪紀念活動，悼念鯊魚攻擊事件罹難者",
-        "en": "Community Holds Paddle-Out Memorial for Shark Attack Victim in Australia"
-      },
-      "summary": {
-        "zh": "澳洲新南威爾斯州海岸社區舉行集體下水紀念儀式，追思日前因大白鯊攻擊而不幸身亡的當地居民。",
-        "en": "Hundreds of community members gathered on the Australian coast for a paddle-out memorial to honor a recent shark attack victim."
-      },
-      "content": {
-        "zh": "澳洲新南威爾斯州遠南海岸社區於近日舉行了一場感人的集體衝浪紀念活動，數百名居民與衝浪愛好者紛紛划著衝浪板出海，共同悼念日前在此地遭遇大白鯊襲擊身亡的菲利普·戴維斯。這起悲劇發生在本月初，當時在當地引發了極大的震撼與悲痛。 主辦活動的社區代表表示，透過這種傳統的海洋告別儀式，不僅能表達對死者的深切哀悼，也幫助當地居民在經歷創傷後凝聚彼此的力量、相互支持以度過艱難時刻。隨著夏季水上活動頻繁，該事件也再次喚起大眾對沿海生態安全及防範措施的關注與討論。",
-        "en": "Coastal communities in New South Wales, Australia, recently gathered for a large paddle-out memorial to honor Phillip Davies, who was tragically killed in a great white shark attack earlier this month. Hundreds of participants took to the water on surfboards in a traditional tribute to support the grieving community and remember the victim. The emotional gathering highlighted local solidarity in the wake of the tragedy while drawing attention to beach safety and marine wildlife management during the warmer months."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-        "publishedAt": "2026-12-20T13:41:25+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+    },
+    {
+      "id": "2026-12-20-fallback-3",
+      "sourceIndex": 23,
+      "sourceId": "br_mdic",
+      "region": "BR",
+      "continent": "South America",
+      "country": "BR",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+      "publishedAt": "2026-12-16T04:46:00+08:00",
+      "category": {
+        "zh": "south_america",
+        "en": "south_america"
+      },
+      "title": {
+        "zh": "巴西推動航空貨運與客運連結計畫",
+        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+      },
+      "summary": {
+        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+      },
+      "content": {
+        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+      },
+      "source": {
+        "id": "br_mdic",
+        "name": "Brazil MDIC",
+        "zh": "Brazil MDIC",
+        "en": "Brazil MDIC",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "Brazil Government source terms，請以原始來源頁為準",
+        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+        "license": "Brazil Government source terms，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-20",
@@ -325,46 +331,46 @@
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 19,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "Asia",
-      "country": "JP",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
-      "publishedAt": "2026-12-20T00:14:54+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "RO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國歡迎日本修訂三大戰略文件以強化國防",
-        "en": "US Welcomes Japan’s Revised Strategic Defense Documents"
+        "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪",
+        "en": "Romania accuses Russia of attacking cargo ships"
       },
       "summary": {
-        "zh": "美國公開支持日本更新國家安全與國防戰略，旨在強化印太地區的集體防禦能力。",
-        "en": "The United States has officially endorsed Japan's updated national security and defense strategies, aiming to bolster collective defense in the Indo-Pacific."
+        "zh": "羅馬尼亞政府指控俄羅斯在北約成員國海域襲擊三艘貨輪，加劇歐洲對莫斯科威脅的擔憂。",
+        "en": "Romania stated that Russian forces targeted three cargo ships in NATO waters, escalating regional tensions."
       },
       "content": {
-        "zh": "美國國務院近日發表聲明，對日本政府正式採納修訂後的《國家安全保障戰略》、《國家防衛戰略》及《防衛力整備計畫》表示歡迎。美方強調，日本致力於提升防衛能力，是鞏固美日同盟關係的重要舉措，對於維護印太地區的和平與穩定具有關鍵意義。 此舉反映出在當前區域安全環境日益複雜的背景下，美日兩國正進一步深化軍事協調。透過戰略文件的更新，日本將能更靈活地應對區域內的潛在威脅，而美國則將此視為確保印太地區基於規則的國際秩序之基石，雙方將持續加強在國防技術與戰略部署上的緊密合作。",
-        "en": "The U.S. Department of State has issued a formal statement welcoming Japan's adoption of its revised Three Strategic Documents, including the National Security Strategy and the National Defense Strategy. This move underscores Japan's commitment to enhancing its defense capabilities, which the U.S. views as a vital step in reinforcing the U.S.-Japan Alliance. As the Indo-Pacific region faces increasing security challenges, this strategic alignment is seen as a cornerstone for maintaining peace and stability. The U.S. commends these updates, noting that they will facilitate deeper military coordination and strategic cooperation between the two nations, ultimately ensuring a more robust and responsive defense posture against evolving regional threats."
+        "zh": "羅馬尼亞官方近日公開指控，俄羅斯在該國領海內對三艘商用貨輪發動攻擊，引發區域安全的高度警戒。隨著俄烏衝突持續延燒，莫斯科針對烏克蘭支持國家的海上與軍事動作頻頻，不僅對黑海航運安全造成嚴重威脅，也讓周邊歐洲國家感受到迫在眉睫的安全壓力。 這起事件凸顯出地緣政治衝突正不斷向外溢擴，特別是海上交通線與關鍵基礎設施面臨的潛在危機正在加劇。北約盟國正密切評估局勢發展，研擬進一步加強東翼防衛的具體措施，以防範衝突進一步失控並確保國際航運暢通。",
+        "en": "Romania recently accused Russia of attacking three cargo ships operating within the territorial waters of a NATO member state, significantly escalating regional security concerns. As the conflict involving Ukraine continues, Moscow's hostile maneuvers against nations supporting Kyiv are intensifying, posing a severe threat to maritime safety and commercial shipping in the Black Sea region. This incident highlights the growing spillover risks of geopolitical conflicts, particularly regarding vital maritime trade routes and infrastructure. NATO allies are closely monitoring the situation and evaluating potential measures to bolster eastern flank defenses and prevent further escalation."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
-        "publishedAt": "2026-12-20T00:14:54+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
@@ -374,35 +380,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨跳電事件經查為用戶設備故障",
-        "en": "Tainan Department Store Power Outage Caused by Internal Equipment Failure"
+        "zh": "中油汽柴油價格維持不調整",
+        "en": "CPC keeps domestic fuel prices unchanged"
       },
       "summary": {
-        "zh": "台電澄清台南百貨跳電非供電問題，而是用戶內部設備故障所致。",
-        "en": "Taipower confirmed that the power outage at a Tainan department store was due to the user's own equipment failure, not a grid issue."
+        "zh": "台灣中油考量國際油價波動及民生照顧，宣布國內汽柴油價格維持不調整，持續配合平穩機制。",
+        "en": "Taiwan CPC announced that domestic fuel prices will remain unchanged to cushion consumer costs amid global oil fluctuations."
       },
       "content": {
-        "zh": "針對台南市某百貨公司於18日上午發生的跳電事件，台灣電力公司迅速進行調查並對外說明。經台電技術人員現場勘查，確認台電供電系統運作完全正常，跳電主因為該百貨公司用戶自備的開關設備發生跳脫，導致內部電力中斷。該百貨公司已於當日下午自行完成修復並恢復供電。 台電進一步指出，該百貨公司今年已發生多次類似跳電情況，經分析皆與用戶內部設備維護不當有關。台電呼籲大型商業用戶應落實自有電力設備的定期檢查與維護，以確保營運穩定。台電亦表示將持續提供必要的技術支援，協助用戶提升用電品質，避免因內部設備故障影響公共用電環境。",
-        "en": "Following a power outage at a department store in Tainan on the morning of the 18th, the Taiwan Power Company (Taipower) conducted an investigation and clarified that the grid supply was functioning normally. The outage was attributed to a failure in the department store's own internal switchgear. The facility managed to restore power by the afternoon. Taipower noted that this is not the first time the store has experienced such issues this year, emphasizing that all previous incidents were also linked to internal equipment maintenance failures. Taipower has urged large commercial users to conduct regular inspections of their electrical systems to ensure operational stability and is offering technical support to prevent future disruptions."
+        "zh": "受國際能源總署調整石油預估過剩量及中東局勢影響，國際油價近期持續震盪。為照顧國內民生並落實平穩物價政策，台灣中油公司宣布自本週起汽、柴油價格維持不調整，各項油品參考零售價格將繼續維持亞鄰最低價水準。 政府透過擴大貨物稅減徵並執行專案平穩機制，有效吸收大部分漲幅，減輕國內各行各業與民眾的負擔。此舉展現政府穩定國內物價的決心，透過主動干預市場價格機制，防止國際能源波動直接衝擊基層百姓的生活成本與整體通膨預期。",
+        "en": "Influenced by global energy market shifts and geopolitical tensions in the Middle East, international oil prices have experienced continuous volatility. To support domestic livelihoods and stabilize consumer prices, CPC Corporation Taiwan announced that retail prices for gasoline and diesel will remain unchanged, preserving the lowest rates in the region. Through targeted tax reductions and dedicated stabilization mechanisms, the government absorbed a substantial portion of the price hike to ease financial burdens on the public and businesses. This intervention demonstrates Taiwan's commitment to curbing inflationary pressures and protecting citizens from direct shocks caused by fluctuating global energy markets."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -413,40 +419,40 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 25,
+      "sourceIndex": 17,
       "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-      "publishedAt": "2026-12-17T21:33:49+08:00",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+      "publishedAt": "2026-12-18T14:37:13+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "行政院提名公平會新任委員人選",
-        "en": "Executive Yuan Nominates New Fair Trade Commission Members"
+        "zh": "台北金融科技展聚焦智慧金融未來",
+        "en": "Taipei Fintech Expo focuses on smart future"
       },
       "summary": {
-        "zh": "行政院提名五位公平會委員人選，涵蓋法律與經濟專業，已送立法院審議。",
-        "en": "The Executive Yuan has nominated five new members for the Fair Trade Commission, bringing expertise in law and economics for legislative review."
+        "zh": "行政院副院長鄭麗君出席台北金融科技展，期盼建構更具競爭力與永續性的智慧金融生態系。",
+        "en": "Taiwan's Vice Premier attended the Taipei Fintech Expo, emphasizing the development of a competitive and sustainable smart financial sector."
       },
       "content": {
-        "zh": "行政院近日宣布公平交易委員會委員提名名單，針對目前兩名委員出缺及三名委員任期屆滿的情況，提名蔡文禎、陳和全、辛志中、李師榮及王明禮等五人。此次提名秉持專業優先與經驗傳承原則，被提名人皆具備深厚的法律或經濟學術背景，並擁有豐富的實務經驗，符合公平會組織法之專業要求。 行政院發言人表示，相關提名案已正式函送立法院進行審查。新任委員將肩負維護市場競爭秩序、審理公平交易案件等重要職責。透過此次人事調整，行政院期望能強化公平會的專業審議能力，確保台灣市場在面對全球經濟變動時，仍能維持公平、透明且具競爭力的商業環境，保障消費者與企業的合法權益。",
-        "en": "The Executive Yuan has announced its nominations for the Fair Trade Commission (FTC) to fill two vacancies and replace three members whose terms are expiring. The nominees—Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li—possess extensive backgrounds in law and economics, meeting the professional requirements mandated by the FTC Organization Act. The nominations have been submitted to the Legislative Yuan for review. These new members will be responsible for upholding market competition and adjudicating fair trade cases. The Executive Yuan aims to strengthen the commission's expertise, ensuring that Taiwan's market remains fair, transparent, and competitive amid global economic shifts, thereby protecting both consumer and business interests."
+        "zh": "台北金融科技展盛大開展，吸引眾多國內外金融機構與新創團隊參與，展出多項前瞻性金融科技應用。行政院副院長鄭麗君出席開幕典禮時表示，臺灣近年經濟表現亮眼，金融界在其中扮演關鍵支柱，不僅全力支持政府各項重大投資與產業轉型方案，更積極推動數位與淨零雙軸轉型。 隨著人工智慧與數位科技快速發展，臺灣金融業正加速跨領域合作與創新服務。政府將持續建構更具包容性與永續性的智慧金融未來，協助中小微企業因應全球供應鏈變局，進一步鞏固臺灣在國際經貿體系中的關鍵戰略地位與產業競爭優勢。",
+        "en": "The Taipei Fintech Exhibition kicked off with broad participation from domestic and international financial institutions and innovative startups, showcasing cutting-edge technological applications. Attending the opening ceremony, Vice Premier Su-Chien Cheng highlighted Taiwan's robust economic growth and praised the financial sector for driving industrial upgrades and supporting government strategic initiatives. As artificial intelligence and digital innovations rapidly evolve, Taiwan's financial industry is accelerating cross-sector collaboration. The administration remains committed to building a competitive, inclusive, and sustainable smart financial ecosystem to empower small businesses and strengthen global market competitiveness."
       },
       "source": {
         "id": "tw_ey",
         "name": "行政院",
         "zh": "行政院",
         "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "publishedAt": "2026-12-17T21:33:49+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
         "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -456,7 +462,51 @@
       }
     },
     {
-      "id": "2026-12-20-4",
+      "id": "2026-12-20-5",
+      "sourceIndex": 6,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+      "publishedAt": "2026-12-20T14:18:11+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "澳洲卡車翻覆引發有毒化學品洩漏",
+        "en": "Truck rollover triggers toxic chemical spill"
+      },
+      "summary": {
+        "zh": "澳洲太平洋高速公路發生卡車翻覆事故，洩漏大量易燃有毒液體，導致道路封鎖並出動防化小組處理。",
+        "en": "A truck rollover on an Australian highway leaked hazardous liquid, forcing road closures and a major emergency response."
+      },
+      "content": {
+        "zh": "澳洲太平洋高速公路發生重大交通事故，一輛載運危險液體的卡車不幸翻覆，導致數千公升高度易燃的有害化學物質外洩。當地警消部門隨即封鎖交通要道，並派遣專門的危險品處理小組前往現場進行緊急清理與環境檢測。 由於正值假期旅遊的高峰期，這起事故造成主要交通幹道嚴重堵塞，大批旅客行程受阻。當局呼籲民眾配合交通管制並繞道行駛，專業人員則持續加緊作業，以防止化學物質對周遭環境與水源造成進一步的長期汙染。",
+        "en": "A major traffic incident occurred on the Australian Pacific Highway when a truck transporting hazardous material overturned, spilling thousands of liters of flammable and toxic liquid. Emergency services swiftly closed the highway sections and deployed specialized hazmat teams to contain and clean up the dangerous spill. Occurring during a peak travel period, the accident caused severe traffic disruptions and delayed holiday travelers. Authorities urged the public to avoid the area while cleanup crews worked intensively to prevent long-term environmental and water contamination."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+        "publishedAt": "2026-12-20T14:18:11+08:00",
+        "accessedAt": "2026-12-20T14:28:39+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 11,
       "sourceId": "nasa",
       "region": "US",
@@ -495,140 +545,102 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-20-5",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "PS",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "id": "2026-12-20-fallback-2",
+      "sourceIndex": 15,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "加薩風暴肆虐，新生兒因極端寒冷死亡",
-        "en": "Newborn Dies from Extreme Cold in Gaza Displacement Sites"
+        "zh": "肯亞癌症患者面臨沉重財務負擔",
+        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
       },
       "summary": {
-        "zh": "加薩地區風暴導致氣溫驟降，聯合國證實有新生兒因暴露於極端寒冷中死亡。",
-        "en": "A newborn has died from exposure to extreme cold in Gaza, as storms exacerbate the humanitarian crisis in displacement sites."
+        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
       },
       "content": {
-        "zh": "聯合國人道事務協調廳(OCHA)近日發布報告指出，加薩地區近期遭受強烈風暴襲擊，導致氣溫急劇下降，造成嚴重的人道災難。一名僅11天大的新生兒因在臨時安置點暴露於極端寒冷環境中不幸死亡，這是該地區入冬以來發生的第二起類似悲劇，凸顯了流離失所者在惡劣氣候下的生存困境。 目前加薩地區的基礎設施因衝突嚴重受損，難民營缺乏足夠的保暖物資與醫療資源，面對寒冬的侵襲，脆弱群體如嬰幼兒與長者面臨極高的生命風險。聯合國呼籲國際社會儘速提供緊急援助，並確保人道救援物資能安全進入該地區，以防止更多因氣候與環境因素導致的 preventable 死亡事件發生，減緩這場正在惡化的人道危機。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has reported a tragic death in Gaza, where an 11-day-old baby died from exposure to extreme cold during recent storms. This marks the second such death this winter, highlighting the dire conditions faced by displaced persons living in inadequate shelters. With infrastructure severely damaged by ongoing conflict, refugees lack essential heating and medical supplies, leaving vulnerable groups like infants at critical risk. The UN is urgently calling for international assistance and unimpeded access for humanitarian aid to prevent further loss of life and to mitigate the worsening humanitarian crisis caused by the harsh winter weather."
+        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
       },
       "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 12,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "DE",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:16:49+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "德國多州支持評估禁止極右翼政黨AfD",
-        "en": "German States Back Commission to Assess Ban on Far-Right AfD"
-      },
-      "summary": {
-        "zh": "德國16州中有12州支持啟動憲法程序，評估是否應禁止極右翼政黨AfD。",
-        "en": "Twelve of Germany's 16 states have moved to assess whether the far-right AfD party can be banned under the constitution."
-      },
-      "content": {
-        "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立委員會，正式評估是否應根據德國憲法禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉旨在探討該黨的政治主張是否違反德國民主憲政秩序，並評估若採取禁令是否具備法律依據與政治可行性。 AfD近年來在德國的影響力不斷擴大，其激進的移民與民族主義立場引發了社會廣泛爭議。支持禁令的州政府認為，該黨的言論已威脅到德國的民主根基，必須採取果斷行動。然而，此舉也引發了關於言論自由與政治多元性的激烈辯論。這項評估過程將極為漫長且複雜，不僅考驗德國的司法體系，也反映出歐洲當前在面對極右翼民粹主義崛起時，所面臨的深刻社會分裂與價值觀挑戰。",
-        "en": "Twelve of Germany's 16 federal states have backed a move to establish a commission to assess whether the far-right Alternative for Germany (AfD) party should be banned under the constitution. This initiative aims to determine if the party's political platform poses a threat to Germany's democratic order. The AfD's growing influence and radical stance on immigration have sparked intense national debate, with proponents of the ban arguing that the party undermines democratic foundations. However, the move has also ignited concerns regarding freedom of speech and political pluralism. The assessment process will be legally complex, reflecting the broader challenges European nations face in addressing the rise of far-right populism."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:16:49+08:00",
-        "accessedAt": "2026-12-20T14:08:14+08:00",
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "AU",
-      "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-      "publishedAt": "2026-12-20T13:41:25+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "澳洲沿海社區舉辦衝浪紀念活動，悼念鯊魚攻擊事件罹難者",
-        "en": "Community Holds Paddle-Out Memorial for Shark Attack Victim in Australia"
-      },
-      "summary": {
-        "zh": "澳洲新南威爾斯州海岸社區舉行集體下水紀念儀式，追思日前因大白鯊攻擊而不幸身亡的當地居民。",
-        "en": "Hundreds of community members gathered on the Australian coast for a paddle-out memorial to honor a recent shark attack victim."
-      },
-      "content": {
-        "zh": "澳洲新南威爾斯州遠南海岸社區於近日舉行了一場感人的集體衝浪紀念活動，數百名居民與衝浪愛好者紛紛划著衝浪板出海，共同悼念日前在此地遭遇大白鯊襲擊身亡的菲利普·戴維斯。這起悲劇發生在本月初，當時在當地引發了極大的震撼與悲痛。 主辦活動的社區代表表示，透過這種傳統的海洋告別儀式，不僅能表達對死者的深切哀悼，也幫助當地居民在經歷創傷後凝聚彼此的力量、相互支持以度過艱難時刻。隨著夏季水上活動頻繁，該事件也再次喚起大眾對沿海生態安全及防範措施的關注與討論。",
-        "en": "Coastal communities in New South Wales, Australia, recently gathered for a large paddle-out memorial to honor Phillip Davies, who was tragically killed in a great white shark attack earlier this month. Hundreds of participants took to the water on surfboards in a traditional tribute to support the grieving community and remember the victim. The emotional gathering highlighted local solidarity in the wake of the tragedy while drawing attention to beach safety and marine wildlife management during the warmer months."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-        "publishedAt": "2026-12-20T13:41:25+08:00",
-        "accessedAt": "2026-12-20T13:59:04+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-20",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+    },
+    {
+      "id": "2026-12-20-fallback-3",
+      "sourceIndex": 23,
+      "sourceId": "br_mdic",
+      "region": "BR",
+      "continent": "South America",
+      "country": "BR",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+      "publishedAt": "2026-12-16T04:46:00+08:00",
+      "category": {
+        "zh": "south_america",
+        "en": "south_america"
+      },
+      "title": {
+        "zh": "巴西推動航空貨運與客運連結計畫",
+        "en": "Brazil Promotes Connectivity Plan for Air Cargo and Passenger Transport"
+      },
+      "summary": {
+        "zh": "巴西政府整合資源以提升航空業競爭力，促進貨運與客運發展。",
+        "en": "The Brazilian government is integrating resources to enhance the competitiveness of the aviation sector, fostering growth in cargo and passenger transport."
+      },
+      "content": {
+        "zh": "巴西工業與貿易部參與了一項旨在擴大航空連結性的協議，該計畫旨在提升巴西航空業的競爭力，並促進貨運與客運市場的發展。",
+        "en": "The Brazilian Ministry of Development, Industry, Trade and Services has joined an agreement to expand air connectivity, aiming to enhance the competitiveness of Brazil's aviation sector and foster growth in both cargo and passenger markets."
+      },
+      "source": {
+        "id": "br_mdic",
+        "name": "Brazil MDIC",
+        "zh": "Brazil MDIC",
+        "en": "Brazil MDIC",
+        "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "publishedAt": "2026-12-16T04:46:00+08:00",
+        "accessedAt": "2026-12-20T11:25:51+08:00",
+        "status": "verified",
+        "license": "Brazil Government source terms，請以原始來源頁為準",
+        "licenseUrl": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml",
+        "attribution": "Brazil MDIC；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+        "license": "Brazil Government source terms，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-20",
@@ -636,20 +648,20 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】因為本版安全與外交新聞「美國歡迎日本修訂三大戰略文件以強化國防」(美國公開支持日本更新國家安全與國防戰略，旨在強化印太地區的集體防禦能力。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】因為本版能源與物價新聞「台南百貨跳電事件經查為用戶設備故障」(台電澄清台南百貨跳電非供電問題，而是用戶內部設備故障所致。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】因為本版金融與貿易新聞「行政院提名公平會新任委員人選」(行政院提名五位公平會委員人選，涵蓋法律與經濟專業，已送立法院審議。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】因為本版科技與供應鏈新聞「NASA天文圖：加州日落的一年」(NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【間接影響】因為本版安全與外交新聞「羅馬尼亞指控俄軍攻擊黑海貨輪」（羅馬尼亞政府指控俄羅斯在北約成員國海域襲擊三艘貨輪，加劇歐洲對莫斯科威脅的擔憂。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】因為本版能源與物價新聞「中油汽柴油價格維持不調整」（台灣中油考量國際油價波動及民生照顧，宣布國內汽柴油價格維持不調整，持續配合平穩機制。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】因為本版金融與貿易新聞「台北金融科技展聚焦智慧金融未來」（行政院副院長鄭麗君出席台北金融科技展，期盼建構更具競爭力與永續性的智慧金融生態系。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】因為本版科技與供應鏈新聞「NASA天文圖：加州日落的一年」（NASA發布天文圖，記錄加州一年四季的日落景觀，展現宇宙與地球之美。）,其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"US Welcomes Japan’s Revised Strategic Defense Documents\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"Tainan Department Store Power Outage Caused by Internal Equipment Failure\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"Executive Yuan Nominates New Fair Trade Commission Members\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[Indirect impact] This edition's story \"Romania accuses Russia of attacking cargo ships\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"CPC keeps domestic fuel prices unchanged\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"Taipei Fintech Expo focuses on smart future\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "tech": "[Indirect impact] This edition's story \"NASA APOD: A Year of California Sunsets\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 1,
+  "fallbackCount": 3,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
