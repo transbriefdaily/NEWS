@@ -6,47 +6,47 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T14:45:07+08:00",
+  "updatedAt": "2026-12-20T18:23:09+08:00",
   "date": "2026-12-20",
-  "hook": "本版重點：美國稱數千名索馬利亞難民可能遭驅逐；台南百貨公司清晨跳電 經查為用戶自備設備異常；美聯邦法院裁決撤銷前朝OSHA職場檢查新規。",
+  "hook": "本版重點：羅馬尼亞指控俄軍襲擊黑海北約水域貨輪 歐亞安全局勢持續緊張；中油汽柴油價格維持不凍漲 國內油價寫下第32度平穩緩漲紀錄；台北金融科技展盛大開幕 鄭麗君期盼建構永續智慧金融未來。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 3,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "US",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "RO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國稱數千名索馬利亞難民可能遭驅逐",
-        "en": "US says thousands of Somali refugees could be deported"
+        "zh": "羅馬尼亞指控俄軍襲擊黑海北約水域貨輪 歐亞安全局勢持續緊張",
+        "en": "Romania Accuses Russia of Targeting Cargo Ships in NATO Waters"
       },
       "summary": {
-        "zh": "美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。",
-        "en": "The US State Department claims that thousands of Somali refugees could face deportation due to persistent terrorist threats."
+        "zh": "羅馬尼亞官方指控俄羅斯在北約成員國海域內發動攻擊，造成三艘貨輪受損，加劇歐洲對烏克蘭盟國的安全擔憂。",
+        "en": "Romania stated that Russian forces attacked three cargo ships within NATO waters, intensifying European security concerns."
       },
       "content": {
-        "zh": "美國國務院近日公開表示，部分透過難民身分入境美國的索馬利亞國民未能取得合法永久居留身分，且對美國構成持續性的恐怖主義威脅。基於國家安全與公共利益考量，美國政府正採取必要行動，預計將有數千名相關人士面臨被驅逐出境的處置。這項政策調整顯示出美國在移民管控與國家安全防護上的立場趨於緊縮，並引發國際社會對難民人權與庇護政策走向的高度關注。",
-        "en": "The United States Department of State has declared that certain Somali nationals who entered the country as refugees but failed to secure lawful permanent resident status pose a persistent terrorist threat to national security. Consequently, the administration is moving forward with measures that could lead to the deportation of thousands of individuals. This policy shift highlights a tightening stance on immigration enforcement and national security, drawing widespread international attention to the future of global refugee protection policies."
+        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊，在該國領海及北約防禦範圍內發動攻擊，導致三艘過境的貨輪遭受破壞。此事件發生在歐洲持續對支援烏克蘭的盟國採取戒備之際，凸顯出區域衝突有向海上航運與周邊國家蔓延的風險，引發國際社會對地緣政治與海上貿易安全的深度焦慮。 這起攻擊事件不僅升溫了黑海地區的緊張對峙，也再次檢驗了北約集體防禦的決心。隨著衝突範圍擴大至商船航道，全球供應鏈與海上物流面臨著更大的潛在威脅，各國外交與國安決策者正密切評估後續局勢，以防範區域動盪進一步惡化為更廣泛的軍事對抗。",
+        "en": "The Romanian government has accused Russia of launching attacks against three cargo ships within its territorial waters and NATO defense zones. This incident has heightened security concerns across Europe regarding escalating threats against nations supporting Ukraine, underscoring the risks to regional stability and maritime trade routes. As maritime corridors face increasing hazards, international observers and defense analysts are closely monitoring the situation to prevent further escalation in the Black Sea region."
       },
       "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T15:27:23+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -61,35 +61,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨公司清晨跳電 經查為用戶自備設備異常",
-        "en": "Tainan department store experiences power outage due to internal equipment failure"
+        "zh": "中油汽柴油價格維持不凍漲 國內油價寫下第32度平穩緩漲紀錄",
+        "en": "CPC Keeps Domestic Fuel Prices Unchanged for the 32nd Time"
       },
       "summary": {
-        "zh": "台南某百貨公司發生跳電，台電澄清供電系統完全正常，主因是使用者內部設備跳脫所致。",
-        "en": "A department store in Tainan suffered a power outage, and Taipower clarified that grid supply was normal, attributing the issue to internal equipment failure."
+        "zh": "因應國際油市震盪與民生需求，台灣中油宣佈汽柴油價格持續凍漲，透過貨物稅減徵與吸收價差維持亞鄰最低價。",
+        "en": "To stabilize the domestic market amid global oil volatility, CPC Corporation announced another price freeze on fuel."
       },
       "content": {
-        "zh": "位於台南市的一間百貨公司在上午時段突然發生跳電事故，引發外界對區域電力穩定性的關切。經濟部所屬台電公司隨即進行查證，確認當時整體電網供電完全正常，並無外部饋線故障。經過派員與用戶進一步了解後，證實跳電主因是該百貨公司自備的開關設備發生跳脫所引起，後續已由用戶自行修復完成。台電呼籲大型用電場所應定期檢修自有電氣設備，以共同維護供電品質。",
-        "en": "A department store located in Tainan experienced a sudden power outage during the morning hours, raising public concern over regional power stability. The Ministry of Economic Affairs and Taipower quickly investigated the incident, confirming that the external power grid was operating entirely normally. Upon further inspection with the customer, it was determined that the outage was caused by the tripping of the user's own switchgear, which was subsequently repaired. Authorities reminded large-scale power users to regularly inspect their electrical equipment to ensure safety and stability."
+        "zh": "面對國際能源總署調整全球石油預期以及中東海域油輪遇襲帶來的供應擔憂，台灣中油公司宣布啟動平穩機制，汽、柴油價格本週維持不調整。政府透過擴大貨物稅減徵以及加碼吸收價差，全力照顧國內民生並穩定物價，創下國內油價第32度凍漲的紀錄。 此項政策旨在緩解國際油價劇烈波動對國內經濟造成的衝擊，確保台灣的油品零售價格維持在鄰近亞洲國家中的最低水準。中油表示將持續關注全球政經局勢與市場供需變化，配合政府政策滾動檢討，兼顧產業營運與民眾生活負擔。",
+        "en": "Faced with ongoing fluctuations in global energy markets and supply uncertainties in the Middle East, CPC Corporation has announced that domestic fuel prices will remain unchanged. By implementing tax reductions and absorbing price differentials, the government aims to cushion the domestic market against external shocks and maintain stable living costs for citizens. This marks the thirty-second time fuel prices have been frozen under recent stabilization measures, ensuring prices remain among the lowest in the region."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,6 +100,138 @@
     },
     {
       "id": "2026-12-20-3",
+      "sourceIndex": 16,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+      "publishedAt": "2026-12-18T14:37:13+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "台北金融科技展盛大開幕 鄭麗君期盼建構永續智慧金融未來",
+        "en": "Taipei FinTech 2026 Opens with a Focus on Sustainable Smart Finance"
+      },
+      "summary": {
+        "zh": "行政院副院長鄭麗君出席金融科技展時強調，將結合產官學界力量深化數位與淨零轉型，打造具競爭力的智慧金融。",
+        "en": "Vice Premier Cheng Li-chiun emphasized the importance of digital and green transformation at the Taipei FinTech opening."
+      },
+      "content": {
+        "zh": "2026台北金融科技展盛大開幕，行政院副院長鄭麗君親自出席並指出，臺灣近年經濟表現亮眼，金融界扮演了不可或缺的堅實夥伴角色。她期許匯聚國內外新創與金融機構的創新能量，持續推動國家融資保證與中小微企業振興方案，引領產業朝向數位化與永續化發展。 隨著國際經貿協議的推進及AI技術在金融領域的廣泛應用，政府正積極建構更具包容性與競爭力的智慧金融生態系。此次展覽吸引大量國內外團隊參與，展現臺灣在金融創新與跨界合作上的企圖心，未來將繼續協助產業升級，打造穩健的經濟發展基石。",
+        "en": "The Taipei FinTech exhibition opened with high-level governmental backing, as Vice Premier Cheng Li-chiun highlighted the critical partnership between the financial sector and economic growth. Officials emphasized the need to leverage emerging technologies, support small and medium enterprises, and advance digital and green transformations. The event brings together numerous domestic and international institutions to showcase innovations and strengthen Taiwan's position as a hub for financial technology."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 3,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T09:15:27+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "肯亞登山健行熱潮持續攀升 安全隱患與意外事故引發社會關注",
+        "en": "Hiking Boom in Kenya Sparks Safety Concerns Amid Rising Accidents"
+      },
+      "summary": {
+        "zh": "隨著愈來愈多肯亞民眾熱衷於山區健行活動，隨之而來的山難與安全事故頻傳，促使當局正視戶外活動的風險管理。",
+        "en": "A surge in popular hiking activities across Kenya has led to an increase in mountain accidents and safety issues."
+      },
+      "content": {
+        "zh": "近年來肯亞國內掀起一股強勁的登山健行熱潮，越來越多民眾利用假期前往山區探索自然。然而，隨著參與人數暴增，山區發生的意外事故與救援案件也呈現上升趨勢，引發社會各界對戶外活動安全規範與山域救援能力的討論。 當地安全機構與環保團體指出，許多初學者在缺乏足夠裝備與專業嚮導的情況下貿然入山，導致風險大增。相關單位正呼籲加強登山安全教育與基礎設施建設，以確保這項休閒風氣能在兼顧民眾生命安全的前提下永續發展。",
+        "en": "A growing hiking boom in Kenya has drawn increasing numbers of citizens to mountain trails, but it has also brought a rise in accidents and fatalities. Local authorities and safety advocates are calling for better preparedness, regulated trails, and improved rescue services as outdoor recreation gains popularity. The trend highlights the challenges of balancing eco-tourism and public safety in mountainous regions."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T09:15:27+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-7",
+      "sourceIndex": 23,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+      "publishedAt": "2026-12-20T16:20:23+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "雪梨驚傳孩童誤食危險物質，四歲男童送醫搶救生命垂危",
+        "en": "Four-Year-Old Boy in Critical Condition After Ingesting Hazardous Substance in Sydney"
+      },
+      "summary": {
+        "zh": "澳洲雪梨南部發生一起幼童誤食危險化學物質的嚴重意外，導致該名四歲男童送醫後情況危急，目前仍在全力搶救中。",
+        "en": "A four-year-old boy is in critical condition in Sydney after accidentally consuming a hazardous substance, prompting an emergency response from local paramedics."
+      },
+      "content": {
+        "zh": "澳洲雪梨南部於今日發生一起令人揪心的家庭意外，一名年僅四歲的男童因誤食不明危險物質，導致身體狀況急轉直下，當場陷入昏迷與危急狀態。當地警消與醫療人員接獲通報後，迅速趕赴現場進行緊急處置並將其送往醫院搶救，目前仍在加護病房與死神拔河。這起事件再度敲響居家安全的警鐘，凸顯家中有幼童的環境對於化學品、清潔劑或藥品妥善收納的重要性，避免類似悲劇再次上演。 近年來兒童誤食家庭有害物質的案例在各地時有所聞，不僅造成受害者家庭難以抹滅的傷痛，也考驗著醫療體系的緊急應變能力。澳洲警方與兒童福利機構呼籲家長務必加強家中危險物品的管理，將所有潛在威脅放置於幼童無法取得的高處或上鎖櫃中。此事件引發社會對於兒童居家安全防護機制的重新檢視，促使相關單位加強宣導防範意識，期望能有效降低幼童因誤觸危險物品而遭受傷害的風險。",
+        "en": "A serious domestic incident occurred in southern Sydney, where a four-year-old boy was rushed to the hospital in critical condition after accidentally consuming an unidentified hazardous substance. Emergency services responded swiftly to the distress call, providing immediate medical intervention at the scene before transferring the child to intensive care. This alarming event has served as a grim reminder of the critical importance of secure household storage for chemicals and medicines. Child safety advocates and local authorities are urging parents and caregivers to thoroughly inspect their homes and ensure that all potentially dangerous items are kept out of reach to protect vulnerable youngsters from preventable harm."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "publishedAt": "2026-12-20T16:20:23+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 10,
       "sourceId": "dol",
       "region": "US",
@@ -135,138 +267,6 @@
         "license": "來源網站條款，請以原始來源頁為準",
         "licenseUrl": "https://www.dol.gov/rss/releases.xml",
         "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 15,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "publishedAt": "2026-12-20T12:57:29+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭但尼丁高速公路發生大量硫酸外洩事故",
-        "en": "Hundreds of liters of sulphuric acid spill onto highway in Dunedin"
-      },
-      "summary": {
-        "zh": "紐西蘭但尼丁一處高速公路發生數百公升硫酸外洩，導致路段封鎖並緊急撤離鄰近建築。",
-        "en": "A significant spill of sulphuric acid closed a section of a highway in Dunedin, New Zealand, prompting the evacuation of a nearby building."
-      },
-      "content": {
-        "zh": "紐西蘭但尼丁發生了一起嚴重的化學物質外洩意外，數百公升的硫酸不幸傾倒在主要國道一號公路上。當地緊急應變部門獲報後迅速趕赴現場處理，並緊急封鎖了該路段以防止危害擴大，同時預防性撤離了附近的一棟建築物。這起因突發災害導致的交通與環境危機，凸顯出危險品運輸在地方基礎設施管理市場所面臨的嚴峻挑戰。",
-        "en": "A severe chemical emergency occurred in Dunedin, New Zealand, as hundreds of liters of sulphuric acid spilled onto a major section of State Highway 1. Local emergency services responded quickly, closing off the affected highway segment and evacuating a nearby building to mitigate potential health and environmental hazards. This sudden disaster highlights the ongoing safety challenges associated with hazardous material transportation and local infrastructure management."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "publishedAt": "2026-12-20T12:57:29+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 17,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-      "publishedAt": "2026-12-17T21:33:49+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "行政院提名公平會新任委員人選",
-        "en": "Executive Yuan Nominates New Commissioners for the Fair Trade Commission"
-      },
-      "summary": {
-        "zh": "行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。",
-        "en": "The Executive Yuan has nominated five new commissioners for the Fair Trade Commission to ensure professional oversight of market competition."
-      },
-      "content": {
-        "zh": "行政院長卓榮泰近日完成公平交易委員會委員提名作業，共提名蔡文禎、陳和全、辛志中、李師榮及王明禮等5人。此次提名秉持專業優先與經驗傳承原則，被提名人具備法律及經濟領域的深厚背景，將負責後續市場競爭秩序的維護與公平交易法的執行。 公平會作為台灣市場競爭的核心監管機構，此次人事調整旨在填補現有缺額並確保政策延續性。新任委員將面臨數位經濟時代下的市場壟斷與競爭挑戰，透過專業的審議機制，確保台灣市場環境的公平性，並為產業發展提供穩定的法制基礎，促進整體經濟的健康競爭。",
-        "en": "Premier Cho Jung-tai has finalized the nominations for five new commissioners of the Fair Trade Commission, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li. The selection emphasizes professional expertise in law and economics to ensure robust oversight of market competition. As the primary regulatory body for fair trade in Taiwan, the commission plays a critical role in addressing challenges posed by the digital economy and potential market monopolies. These appointments aim to maintain regulatory continuity and provide a stable legal framework, fostering a fair competitive environment that supports sustainable economic growth and protects consumer interests."
-      },
-      "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "publishedAt": "2026-12-17T21:33:49+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "attribution": "行政院；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:59:59+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "烏克蘭鎖定基輔汽車炸彈案嫌疑人",
-        "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
-      },
-      "summary": {
-        "zh": "烏克蘭當局表示已查出基輔汽車炸彈案嫌疑人身分，該案先前造成一名高級將領喪生。",
-        "en": "Ukrainian authorities have identified a suspect in connection with a Kyiv car bombing that killed a senior military general."
-      },
-      "content": {
-        "zh": "烏克蘭官方日前對外宣布，已經成功鎖定一起發生在基輔的汽車炸彈案嫌疑人身分。這起爆炸攻擊事件導致該國一名高級將領不幸身亡，震動了當地安全防線。調查人員指出，目前正積極準備以恐怖主義相關罪名對該名在逃嫌犯進行缺席起訴，藉此追究其法律責任。 這起高層將領遇害案凸顯出戰時國內安全面臨的嚴峻考驗與潛在威脅。面對持續的內部破壞與暗殺風險，烏克蘭安全部門正加強防範力度與反恐調查，以遏止類似暴力事件再度發生，維護核心軍政人員的安全與社會穩定。",
-        "en": "Ukrainian officials have announced that they have successfully identified a suspect involved in a deadly car bombing in Kyiv that resulted in the death of a high-ranking military general. Investigators are currently preparing in-absentia terrorism charges against the suspect as part of ongoing efforts to hold perpetrators accountable. This high-profile assassination underscores the severe security challenges and persistent targeted threats facing the country amid the ongoing conflict. Law enforcement agencies are intensifying counter-terrorism operations and tightening protective measures to safeguard military leadership and maintain domestic stability."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T23:59:59+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -328,41 +328,41 @@
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 3,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "US",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "RO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國稱數千名索馬利亞難民可能遭驅逐",
-        "en": "US says thousands of Somali refugees could be deported"
+        "zh": "羅馬尼亞指控俄軍襲擊黑海北約水域貨輪 歐亞安全局勢持續緊張",
+        "en": "Romania Accuses Russia of Targeting Cargo Ships in NATO Waters"
       },
       "summary": {
-        "zh": "美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。",
-        "en": "The US State Department claims that thousands of Somali refugees could face deportation due to persistent terrorist threats."
+        "zh": "羅馬尼亞官方指控俄羅斯在北約成員國海域內發動攻擊，造成三艘貨輪受損，加劇歐洲對烏克蘭盟國的安全擔憂。",
+        "en": "Romania stated that Russian forces attacked three cargo ships within NATO waters, intensifying European security concerns."
       },
       "content": {
-        "zh": "美國國務院近日公開表示，部分透過難民身分入境美國的索馬利亞國民未能取得合法永久居留身分，且對美國構成持續性的恐怖主義威脅。基於國家安全與公共利益考量，美國政府正採取必要行動，預計將有數千名相關人士面臨被驅逐出境的處置。這項政策調整顯示出美國在移民管控與國家安全防護上的立場趨於緊縮，並引發國際社會對難民人權與庇護政策走向的高度關注。",
-        "en": "The United States Department of State has declared that certain Somali nationals who entered the country as refugees but failed to secure lawful permanent resident status pose a persistent terrorist threat to national security. Consequently, the administration is moving forward with measures that could lead to the deportation of thousands of individuals. This policy shift highlights a tightening stance on immigration enforcement and national security, drawing widespread international attention to the future of global refugee protection policies."
+        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊，在該國領海及北約防禦範圍內發動攻擊，導致三艘過境的貨輪遭受破壞。此事件發生在歐洲持續對支援烏克蘭的盟國採取戒備之際，凸顯出區域衝突有向海上航運與周邊國家蔓延的風險，引發國際社會對地緣政治與海上貿易安全的深度焦慮。 這起攻擊事件不僅升溫了黑海地區的緊張對峙，也再次檢驗了北約集體防禦的決心。隨著衝突範圍擴大至商船航道，全球供應鏈與海上物流面臨著更大的潛在威脅，各國外交與國安決策者正密切評估後續局勢，以防範區域動盪進一步惡化為更廣泛的軍事對抗。",
+        "en": "The Romanian government has accused Russia of launching attacks against three cargo ships within its territorial waters and NATO defense zones. This incident has heightened security concerns across Europe regarding escalating threats against nations supporting Ukraine, underscoring the risks to regional stability and maritime trade routes. As maritime corridors face increasing hazards, international observers and defense analysts are closely monitoring the situation to prevent further escalation in the Black Sea region."
       },
       "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T15:27:23+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -377,35 +377,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨公司清晨跳電 經查為用戶自備設備異常",
-        "en": "Tainan department store experiences power outage due to internal equipment failure"
+        "zh": "中油汽柴油價格維持不凍漲 國內油價寫下第32度平穩緩漲紀錄",
+        "en": "CPC Keeps Domestic Fuel Prices Unchanged for the 32nd Time"
       },
       "summary": {
-        "zh": "台南某百貨公司發生跳電，台電澄清供電系統完全正常，主因是使用者內部設備跳脫所致。",
-        "en": "A department store in Tainan suffered a power outage, and Taipower clarified that grid supply was normal, attributing the issue to internal equipment failure."
+        "zh": "因應國際油市震盪與民生需求，台灣中油宣佈汽柴油價格持續凍漲，透過貨物稅減徵與吸收價差維持亞鄰最低價。",
+        "en": "To stabilize the domestic market amid global oil volatility, CPC Corporation announced another price freeze on fuel."
       },
       "content": {
-        "zh": "位於台南市的一間百貨公司在上午時段突然發生跳電事故，引發外界對區域電力穩定性的關切。經濟部所屬台電公司隨即進行查證，確認當時整體電網供電完全正常，並無外部饋線故障。經過派員與用戶進一步了解後，證實跳電主因是該百貨公司自備的開關設備發生跳脫所引起，後續已由用戶自行修復完成。台電呼籲大型用電場所應定期檢修自有電氣設備，以共同維護供電品質。",
-        "en": "A department store located in Tainan experienced a sudden power outage during the morning hours, raising public concern over regional power stability. The Ministry of Economic Affairs and Taipower quickly investigated the incident, confirming that the external power grid was operating entirely normally. Upon further inspection with the customer, it was determined that the outage was caused by the tripping of the user's own switchgear, which was subsequently repaired. Authorities reminded large-scale power users to regularly inspect their electrical equipment to ensure safety and stability."
+        "zh": "面對國際能源總署調整全球石油預期以及中東海域油輪遇襲帶來的供應擔憂，台灣中油公司宣布啟動平穩機制，汽、柴油價格本週維持不調整。政府透過擴大貨物稅減徵以及加碼吸收價差，全力照顧國內民生並穩定物價，創下國內油價第32度凍漲的紀錄。 此項政策旨在緩解國際油價劇烈波動對國內經濟造成的衝擊，確保台灣的油品零售價格維持在鄰近亞洲國家中的最低水準。中油表示將持續關注全球政經局勢與市場供需變化，配合政府政策滾動檢討，兼顧產業營運與民眾生活負擔。",
+        "en": "Faced with ongoing fluctuations in global energy markets and supply uncertainties in the Middle East, CPC Corporation has announced that domestic fuel prices will remain unchanged. By implementing tax reductions and absorbing price differentials, the government aims to cushion the domestic market against external shocks and maintain stable living costs for citizens. This marks the thirty-second time fuel prices have been frozen under recent stabilization measures, ensuring prices remain among the lowest in the region."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -416,6 +416,138 @@
     },
     {
       "id": "2026-12-20-3",
+      "sourceIndex": 16,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+      "publishedAt": "2026-12-18T14:37:13+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "台北金融科技展盛大開幕 鄭麗君期盼建構永續智慧金融未來",
+        "en": "Taipei FinTech 2026 Opens with a Focus on Sustainable Smart Finance"
+      },
+      "summary": {
+        "zh": "行政院副院長鄭麗君出席金融科技展時強調，將結合產官學界力量深化數位與淨零轉型，打造具競爭力的智慧金融。",
+        "en": "Vice Premier Cheng Li-chiun emphasized the importance of digital and green transformation at the Taipei FinTech opening."
+      },
+      "content": {
+        "zh": "2026台北金融科技展盛大開幕，行政院副院長鄭麗君親自出席並指出，臺灣近年經濟表現亮眼，金融界扮演了不可或缺的堅實夥伴角色。她期許匯聚國內外新創與金融機構的創新能量，持續推動國家融資保證與中小微企業振興方案，引領產業朝向數位化與永續化發展。 隨著國際經貿協議的推進及AI技術在金融領域的廣泛應用，政府正積極建構更具包容性與競爭力的智慧金融生態系。此次展覽吸引大量國內外團隊參與，展現臺灣在金融創新與跨界合作上的企圖心，未來將繼續協助產業升級，打造穩健的經濟發展基石。",
+        "en": "The Taipei FinTech exhibition opened with high-level governmental backing, as Vice Premier Cheng Li-chiun highlighted the critical partnership between the financial sector and economic growth. Officials emphasized the need to leverage emerging technologies, support small and medium enterprises, and advance digital and green transformations. The event brings together numerous domestic and international institutions to showcase innovations and strengthen Taiwan's position as a hub for financial technology."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "attribution": "行政院；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-5",
+      "sourceIndex": 3,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T09:15:27+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "肯亞登山健行熱潮持續攀升 安全隱患與意外事故引發社會關注",
+        "en": "Hiking Boom in Kenya Sparks Safety Concerns Amid Rising Accidents"
+      },
+      "summary": {
+        "zh": "隨著愈來愈多肯亞民眾熱衷於山區健行活動，隨之而來的山難與安全事故頻傳，促使當局正視戶外活動的風險管理。",
+        "en": "A surge in popular hiking activities across Kenya has led to an increase in mountain accidents and safety issues."
+      },
+      "content": {
+        "zh": "近年來肯亞國內掀起一股強勁的登山健行熱潮，越來越多民眾利用假期前往山區探索自然。然而，隨著參與人數暴增，山區發生的意外事故與救援案件也呈現上升趨勢，引發社會各界對戶外活動安全規範與山域救援能力的討論。 當地安全機構與環保團體指出，許多初學者在缺乏足夠裝備與專業嚮導的情況下貿然入山，導致風險大增。相關單位正呼籲加強登山安全教育與基礎設施建設，以確保這項休閒風氣能在兼顧民眾生命安全的前提下永續發展。",
+        "en": "A growing hiking boom in Kenya has drawn increasing numbers of citizens to mountain trails, but it has also brought a rise in accidents and fatalities. Local authorities and safety advocates are calling for better preparedness, regulated trails, and improved rescue services as outdoor recreation gains popularity. The trend highlights the challenges of balancing eco-tourism and public safety in mountainous regions."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T09:15:27+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-7",
+      "sourceIndex": 23,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+      "publishedAt": "2026-12-20T16:20:23+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "雪梨驚傳孩童誤食危險物質，四歲男童送醫搶救生命垂危",
+        "en": "Four-Year-Old Boy in Critical Condition After Ingesting Hazardous Substance in Sydney"
+      },
+      "summary": {
+        "zh": "澳洲雪梨南部發生一起幼童誤食危險化學物質的嚴重意外，導致該名四歲男童送醫後情況危急，目前仍在全力搶救中。",
+        "en": "A four-year-old boy is in critical condition in Sydney after accidentally consuming a hazardous substance, prompting an emergency response from local paramedics."
+      },
+      "content": {
+        "zh": "澳洲雪梨南部於今日發生一起令人揪心的家庭意外，一名年僅四歲的男童因誤食不明危險物質，導致身體狀況急轉直下，當場陷入昏迷與危急狀態。當地警消與醫療人員接獲通報後，迅速趕赴現場進行緊急處置並將其送往醫院搶救，目前仍在加護病房與死神拔河。這起事件再度敲響居家安全的警鐘，凸顯家中有幼童的環境對於化學品、清潔劑或藥品妥善收納的重要性，避免類似悲劇再次上演。 近年來兒童誤食家庭有害物質的案例在各地時有所聞，不僅造成受害者家庭難以抹滅的傷痛，也考驗著醫療體系的緊急應變能力。澳洲警方與兒童福利機構呼籲家長務必加強家中危險物品的管理，將所有潛在威脅放置於幼童無法取得的高處或上鎖櫃中。此事件引發社會對於兒童居家安全防護機制的重新檢視，促使相關單位加強宣導防範意識，期望能有效降低幼童因誤觸危險物品而遭受傷害的風險。",
+        "en": "A serious domestic incident occurred in southern Sydney, where a four-year-old boy was rushed to the hospital in critical condition after accidentally consuming an unidentified hazardous substance. Emergency services responded swiftly to the distress call, providing immediate medical intervention at the scene before transferring the child to intensive care. This alarming event has served as a grim reminder of the critical importance of secure household storage for chemicals and medicines. Child safety advocates and local authorities are urging parents and caregivers to thoroughly inspect their homes and ensure that all potentially dangerous items are kept out of reach to protect vulnerable youngsters from preventable harm."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "publishedAt": "2026-12-20T16:20:23+08:00",
+        "accessedAt": "2026-12-20T18:23:09+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-fallback-1",
       "sourceIndex": 10,
       "sourceId": "dol",
       "region": "US",
@@ -451,138 +583,6 @@
         "license": "來源網站條款，請以原始來源頁為準",
         "licenseUrl": "https://www.dol.gov/rss/releases.xml",
         "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 15,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "publishedAt": "2026-12-20T12:57:29+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭但尼丁高速公路發生大量硫酸外洩事故",
-        "en": "Hundreds of liters of sulphuric acid spill onto highway in Dunedin"
-      },
-      "summary": {
-        "zh": "紐西蘭但尼丁一處高速公路發生數百公升硫酸外洩，導致路段封鎖並緊急撤離鄰近建築。",
-        "en": "A significant spill of sulphuric acid closed a section of a highway in Dunedin, New Zealand, prompting the evacuation of a nearby building."
-      },
-      "content": {
-        "zh": "紐西蘭但尼丁發生了一起嚴重的化學物質外洩意外，數百公升的硫酸不幸傾倒在主要國道一號公路上。當地緊急應變部門獲報後迅速趕赴現場處理，並緊急封鎖了該路段以防止危害擴大，同時預防性撤離了附近的一棟建築物。這起因突發災害導致的交通與環境危機，凸顯出危險品運輸在地方基礎設施管理市場所面臨的嚴峻挑戰。",
-        "en": "A severe chemical emergency occurred in Dunedin, New Zealand, as hundreds of liters of sulphuric acid spilled onto a major section of State Highway 1. Local emergency services responded quickly, closing off the affected highway segment and evacuating a nearby building to mitigate potential health and environmental hazards. This sudden disaster highlights the ongoing safety challenges associated with hazardous material transportation and local infrastructure management."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "publishedAt": "2026-12-20T12:57:29+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
-      "sourceIndex": 17,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-      "publishedAt": "2026-12-17T21:33:49+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "行政院提名公平會新任委員人選",
-        "en": "Executive Yuan Nominates New Commissioners for the Fair Trade Commission"
-      },
-      "summary": {
-        "zh": "行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。",
-        "en": "The Executive Yuan has nominated five new commissioners for the Fair Trade Commission to ensure professional oversight of market competition."
-      },
-      "content": {
-        "zh": "行政院長卓榮泰近日完成公平交易委員會委員提名作業，共提名蔡文禎、陳和全、辛志中、李師榮及王明禮等5人。此次提名秉持專業優先與經驗傳承原則，被提名人具備法律及經濟領域的深厚背景，將負責後續市場競爭秩序的維護與公平交易法的執行。 公平會作為台灣市場競爭的核心監管機構，此次人事調整旨在填補現有缺額並確保政策延續性。新任委員將面臨數位經濟時代下的市場壟斷與競爭挑戰，透過專業的審議機制，確保台灣市場環境的公平性，並為產業發展提供穩定的法制基礎，促進整體經濟的健康競爭。",
-        "en": "Premier Cho Jung-tai has finalized the nominations for five new commissioners of the Fair Trade Commission, including Tsai Wen-chen, Chen Ho-chuan, Hsin Chih-chung, Li Shih-jung, and Wang Ming-li. The selection emphasizes professional expertise in law and economics to ensure robust oversight of market competition. As the primary regulatory body for fair trade in Taiwan, the commission plays a critical role in addressing challenges posed by the digital economy and potential market monopolies. These appointments aim to maintain regulatory continuity and provide a stable legal framework, fostering a fair competitive environment that supports sustainable economic growth and protects consumer interests."
-      },
-      "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "publishedAt": "2026-12-17T21:33:49+08:00",
-        "accessedAt": "2026-12-20T14:45:07+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//6392a297-8522-437f-b26a-f5eb48bbd243",
-        "attribution": "行政院；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-fallback-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:59:59+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "烏克蘭鎖定基輔汽車炸彈案嫌疑人",
-        "en": "Ukraine Identifies Suspect in Kyiv Car Bombing That Killed Senior General"
-      },
-      "summary": {
-        "zh": "烏克蘭當局表示已查出基輔汽車炸彈案嫌疑人身分，該案先前造成一名高級將領喪生。",
-        "en": "Ukrainian authorities have identified a suspect in connection with a Kyiv car bombing that killed a senior military general."
-      },
-      "content": {
-        "zh": "烏克蘭官方日前對外宣布，已經成功鎖定一起發生在基輔的汽車炸彈案嫌疑人身分。這起爆炸攻擊事件導致該國一名高級將領不幸身亡，震動了當地安全防線。調查人員指出，目前正積極準備以恐怖主義相關罪名對該名在逃嫌犯進行缺席起訴，藉此追究其法律責任。 這起高層將領遇害案凸顯出戰時國內安全面臨的嚴峻考驗與潛在威脅。面對持續的內部破壞與暗殺風險，烏克蘭安全部門正加強防範力度與反恐調查，以遏止類似暴力事件再度發生，維護核心軍政人員的安全與社會穩定。",
-        "en": "Ukrainian officials have announced that they have successfully identified a suspect involved in a deadly car bombing in Kyiv that resulted in the death of a high-ranking military general. Investigators are currently preparing in-absentia terrorism charges against the suspect as part of ongoing efforts to hold perpetrators accountable. This high-profile assassination underscores the severe security challenges and persistent targeted threats facing the country amid the ongoing conflict. Law enforcement agencies are intensifying counter-terrorism operations and tightening protective measures to safeguard military leadership and maintain domestic stability."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T23:59:59+08:00",
-        "accessedAt": "2026-12-20T14:33:05+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -642,18 +642,18 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「美國稱數千名索馬利亞難民可能遭驅逐」牽動區域安全局勢，（美國國務院指出，索馬利亞難民對美國構成持久恐怖主義威脅，數千人面臨遣返命運。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【無直接關聯】此新聞探討百貨公司設備跳電與台電供電，與台灣無具體傳導路徑。",
-    "finance": "【間接影響】「行政院提名公平會新任委員人選」涉及貿易與市場動向，（行政院完成公平交易委員會委員提名，涵蓋法律與經濟領域專家以強化市場監管。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【無直接關聯】羅馬尼亞指控俄羅斯攻擊黑海貨輪一事，距離台灣地理位置遙遠且缺乏直接軍事與經貿傳導路徑。",
+    "energy": "【直接影響】由於中油宣佈汽柴油價格維持不凍漲並持續執行平穩機制，直接減輕國內民眾與產業的能源支出負擔。",
+    "finance": "【直接影響】台北金融科技展的舉辦與台美相關協議的推進，直接深化台灣金融業的國際連結與智慧轉型動能。",
     "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
-    "conclusion": "本版新聞多聚焦於國際難民政策、美國勞動法規與地方突發事件，與台灣本地的總體經濟及產業鏈運作無直接關聯。"
+    "conclusion": "本版新聞透過能源凍漲與科技升級直接嘉惠台灣民生與產業，同時突顯國際安全、供應鏈轉型及居家健康的全球重要性。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"US says thousands of Somali refugees could be deported\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[No direct link] This report focuses on local departmental power tripping and has no direct link to Taiwan's energy market.",
-    "finance": "[Indirect impact] This edition's story \"Executive Yuan Nominates New Commissioners for the Fair Trade Commission\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[No direct link] This edition's story \"Romania Accuses Russia of Targeting Cargo Ships in NATO Waters\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Direct impact] This edition's story \"CPC Keeps Domestic Fuel Prices Unchanged for the 32nd Time\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Direct impact] Direct impact on Taiwan's financial sector and international trade cooperation through the Fintech Taipei exhibition and bilateral agreements.",
     "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
-    "conclusion": "The articles in this edition predominantly center on international policy, judicial decisions, and local incidents, presenting no direct impact on Taiwan's domestic markets or security."
+    "conclusion": "This edition highlights critical domestic economic stabilizations and tech advancements while reflecting key global geopolitical and social issues."
   },
   "fallbackUsed": true,
   "fallbackCount": 2,
