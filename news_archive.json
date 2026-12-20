@@ -7,6 +7,655 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-20T12:33:30+08:00",
+    "date": "2026-12-20",
+    "hook": "本期聚焦全球地緣政治與能源挑戰，包含烏克蘭戰火下的流離失所危機、德國對極右翼政黨的憲法審查，以及台灣核二廠重啟計畫的最新進展。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T16:47:52+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美中元首年度第四度會晤展開，雙邊關係持續面臨多重關鍵考驗",
+          "en": "US and China Leaders Hold Fourth Meeting Amid Ongoing Bilateral Challenges"
+        },
+        "summary": {
+          "zh": "美國總統與中國領導人進行本年度第四次會談，雙邊在多項國際與地緣政治議題上持續協商。",
+          "en": "The leaders of the United States and China met for their fourth and final talks of the year, addressing critical hurdles in their complex diplomatic relationship."
+        },
+        "content": {
+          "zh": "美國總統與中國領導人於年底進行本年度第四次的高峰會談。雙方在多項棘手的地緣政治及雙邊議題上面對重重考驗，持續尋求管控分歧與維持溝通管道的方式。 這場會晤對於亞太地區乃至全球局勢具有指標性意義。台灣作為美中角力核心區域之一，兩國領導人的互動模式與共識將直接牽動台海安全情勢與區域地緣政治的動向，備受國內外戰略觀察家的高度關注。",
+          "en": "The leaders of the United States and China convened for their fourth and final meeting of the year to address several hurdles in their bilateral relations. This high-level dialogue serves as a critical barometer for major power dynamics and global stability. For regional observers and security analysts, the outcomes and tone of this summit carry significant implications for international diplomacy, strategic competition, and overall geopolitical developments across the Asia-Pacific region as both nations navigate their complex diplomatic and economic ties."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T16:47:52+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 25,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台電正式遞交核二廠重啟審查計畫，強調秉持最高安全標準依法辦理",
+          "en": "Taipower Submits Nuclear Plant Restart Plan to Safety Commission"
+        },
+        "summary": {
+          "zh": "台電依法向核安會提交核二廠再運轉計畫，並強調將落實自主安全檢查與嚴格審查程序。",
+          "en": "Taipower formally submitted a restart plan for the Second Nuclear Power Plant to safety regulators, emphasizing strict adherence to safety protocols."
+        },
+        "content": {
+          "zh": "台電公司正式將核二廠的再運轉計畫提送至核能安全委員會進行審查。官方表示，此項程序依據相關法規辦理，並不代表廠區已獲准直接重啟，目前正進行全面的自主安全檢查。 此項能源政策的推進對國內電力供應結構與減碳目標具深遠影響。在確保核安的前提下，未來是否能順利重啟將直接衝擊台灣整體的能源供應穩定度、備用容量率以及工業與民生用電規劃。",
+          "en": "Taipower officially submitted the restart plan for the Second Nuclear Power Plant to the Nuclear Safety Commission for regulatory review. The utility stressed that submission does not equal immediate approval, as comprehensive voluntary safety inspections are currently underway. This development is a crucial step in the nation's ongoing energy policy discussions, potentially influencing future power generation capacity, reserve margins, and the overall stability of industrial and residential electricity supplies as officials balance safety standards with electricity demand."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "publishedAt": "2026-12-18T16:12:00+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 8,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "二〇二六台北金融科技展盛大開幕，政院期盼打造智慧永續金融未來",
+          "en": "Taipei Fintech Exhibition Opens with Focus on Smart and Sustainable Finance"
+        },
+        "summary": {
+          "zh": "行政院副院長出席台北金融科技展，肯定金融界與科技創新結合，推動經濟持續成長。",
+          "en": "Taiwan's fintech exhibition kicked off with government leaders praising the integration of digital innovation and financial services to drive economic growth."
+        },
+        "content": {
+          "zh": "「二〇二六台北金融科技展」於台北盛大開幕，行政院副院長出席並指出，臺灣經濟近年持續穩健成長，金融界在支持國家重大投資與中小微企業數位轉型上扮演關鍵角色。 這項活動匯聚眾多國內外金融機構與新創團隊，展示各項前瞻金融應用。透過推動金融科技創新與國際合作，不僅有助於提升台灣金融市場的國際競爭力，也為產業永續發展注入全新動能。",
+          "en": "The FinTech Taipei exhibition officially opened, highlighting digital innovation and smart financial services. Government officials praised the financial sector for supporting national economic growth, small business transformation, and international trade agreements. Featuring numerous domestic and international institutions, the event showcases cutting-edge financial applications designed to foster a more competitive, inclusive, and sustainable economic future, reinforcing Taiwan's position as a key regional hub for financial technology."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "publishedAt": "2026-12-18T14:37:13+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 15,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-19T13:05:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA發布最新天文攝影紀錄，透過針孔全景影像展現宇宙奧祕",
+          "en": "NASA Features Unique Pinhole Panorama Solargraph in Daily Astronomy Picture"
+        },
+        "summary": {
+          "zh": "NASA每日天文圖片欄位展出獨特的針孔全景日照圖，持續向大眾推廣天文科學。",
+          "en": "NASA's Astronomy Picture of the Day showcased a captivating pinhole panorama solargraph, highlighting ongoing public engagement with space science."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署（NASA）在其每日天文圖片專欄中，發布了一幅名為「針孔全景日照圖」的特色影像。該影像透過獨特的攝影手法記錄時間與光影的軌跡。 這類天文與光學應用的分享，不僅激發大眾對宇宙科學的好奇心，也間接反映出精密光學與影像擷取技術在科學研究中的持續應用，為全球科研領域提供豐富的視覺與數據參考資源。",
+          "en": "NASA's Astronomy Picture of the Day featured a captivating pinhole panorama solargraph, capturing the passage of time and light through innovative photographic techniques. This daily feature continues to inspire public interest in space exploration and astronomy. By highlighting such creative scientific imagery, the agency reinforces the importance of optical technology and observational methods in deepening our understanding of the cosmos and supporting broader educational outreach initiatives."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "publishedAt": "2026-12-19T13:05:00+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 11,
+        "sourceId": "moa",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
+        "publishedAt": "2026-12-17T00:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "行政院通過老農津貼調增方案，追溯自七月起調高至新台幣一萬元",
+          "en": "Taiwan Raises Farmers' Pension to NT$10,000 with Retroactive Payments"
+        },
+        "summary": {
+          "zh": "農業部宣布老農津貼調增至一萬元並回溯補發，照顧全國超過五十萬名老年農民生活。",
+          "en": "The Cabinet approved an increase in the senior farmers' pension to NT$10,000 per month, benefiting over 500,000 elderly farmers with retroactive implementation."
+        },
+        "content": {
+          "zh": "為落實對老年農民的生活照顧與經濟安全保障，行政院會通過相關社福津貼調增方案，將老農津貼由原先金額調高至每月一萬元，並回溯自七月起實施，預計有數十萬名農民受惠。 這項政策對於穩定農村社會經濟與提升高齡農民的生活福祉具有重要意義。透過主動撥款與預算編列，政府有效減輕基層老年人口的經濟負擔，展現對弱勢與高齡族群的實質照顧。",
+          "en": "Taiwan's Cabinet approved a policy to increase the monthly senior farmers' pension to NT$10,000, retroactive to July, benefiting over 500,000 elderly farmers. The initiative aims to enhance financial security and improve the living standards of rural elders. With funds fully budgeted and distributed automatically to eligible accounts, the measure significantly alleviates financial pressures on farming communities and demonstrates the government's ongoing commitment to social welfare support."
+        },
+        "source": {
+          "id": "moa",
+          "name": "農業部",
+          "zh": "農業部",
+          "en": "農業部",
+          "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
+          "publishedAt": "2026-12-17T00:00:00+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
+          "attribution": "農業部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 6,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "publishedAt": "2026-12-20T10:42:53+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "紐西蘭東豐盛灣男子因非法偷拍遭判刑，隱藏式鏡頭事件引發關注",
+          "en": "New Zealand Man Sentenced for Secretly Filming Colleagues and Club Members"
+        },
+        "summary": {
+          "zh": "紐西蘭法院對一名在運動俱樂部與工作場所安裝隱藏鏡頭偷拍的男子進行宣判。",
+          "en": "A court in New Zealand sentenced a man who used hidden cameras disguised in smoke alarms to secretly film women in private spaces."
+        },
+        "content": {
+          "zh": "紐西蘭東豐盛灣地區發生一起引發社會譁然的非法偷拍案件。一名男子利用藏匿於火災警報器內的隱藏式相機，長期祕密拍攝同事與運動俱樂部成員的私密影像，遭法院依法判處刑責。 此案揭露了數位時代下隱私權遭受侵犯的嚴重問題，引發當地社會對公共場所與工作環境安全防護的深刻反思，並突顯法律對於遏止科技偷拍與保護個人隱私的必要性。",
+          "en": "A New Zealand court sentenced a man from the Eastern Bay of Plenty who used hidden cameras disguised inside smoke alarm bases to secretly film women in private facilities. The disturbing case sparked widespread community concern regarding privacy violations in sports clubs and workplaces. The legal proceedings highlight the urgent need for stringent security measures and legal protections against unauthorized surveillance, reinforcing public awareness around personal privacy rights."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+          "publishedAt": "2026-12-20T10:42:53+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 13,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+        "publishedAt": "2026-12-16T03:27:58+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "NOAA回顧2026海洋科學熱門內容，推廣海洋保育",
+          "en": "NOAA Highlights Most Popular Marine Content of 2026 to Promote Conservation"
+        },
+        "summary": {
+          "zh": "美國國家海洋暨大氣總署（NOAA）整理年度最受歡迎的海洋故事與影像，藉此提升大眾對海洋生態的關注。",
+          "en": "NOAA has released a collection of its most popular marine stories and videos from 2026 to engage the public in ocean conservation."
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署（NOAA）近日發布了2026年度最受歡迎的海洋科學內容回顧。透過一系列精選的影像、故事與社群媒體貼文，NOAA展示了海洋生態的多樣性與科學研究的進展。這些內容不僅記錄了海獅等海洋生物的珍貴畫面，也向大眾傳遞了氣候變遷對海洋環境造成的影響。 NOAA表示，透過這些具吸引力的多媒體素材，旨在拉近科學研究與公眾之間的距離，激發大眾對海洋保育的熱情。在氣候變遷日益嚴峻的背景下，讓民眾了解海洋生態系統的脆弱性至關重要。這些熱門內容成功吸引了廣大關注，不僅提升了公眾的環保意識，也為未來的海洋科學教育與政策推廣奠定了良好的民意基礎。",
+          "en": "NOAA has released a retrospective of its most popular marine science content from 2026, featuring a collection of engaging stories, videos, and social media posts. By highlighting captivating footage of marine life, such as sea lions, and sharing insights from ongoing scientific research, NOAA aims to bridge the gap between complex oceanography and public interest. This initiative serves to raise awareness about the critical state of marine ecosystems amidst ongoing climate change. By making scientific findings more accessible and visually compelling, NOAA hopes to foster a deeper public commitment to ocean conservation and support for sustainable environmental policies in the coming years."
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+          "publishedAt": "2026-12-16T03:27:58+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T16:47:52+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美中元首年度第四度會晤展開，雙邊關係持續面臨多重關鍵考驗",
+          "en": "US and China Leaders Hold Fourth Meeting Amid Ongoing Bilateral Challenges"
+        },
+        "summary": {
+          "zh": "美國總統與中國領導人進行本年度第四次會談，雙邊在多項國際與地緣政治議題上持續協商。",
+          "en": "The leaders of the United States and China met for their fourth and final talks of the year, addressing critical hurdles in their complex diplomatic relationship."
+        },
+        "content": {
+          "zh": "美國總統與中國領導人於年底進行本年度第四次的高峰會談。雙方在多項棘手的地緣政治及雙邊議題上面對重重考驗，持續尋求管控分歧與維持溝通管道的方式。 這場會晤對於亞太地區乃至全球局勢具有指標性意義。台灣作為美中角力核心區域之一，兩國領導人的互動模式與共識將直接牽動台海安全情勢與區域地緣政治的動向，備受國內外戰略觀察家的高度關注。",
+          "en": "The leaders of the United States and China convened for their fourth and final meeting of the year to address several hurdles in their bilateral relations. This high-level dialogue serves as a critical barometer for major power dynamics and global stability. For regional observers and security analysts, the outcomes and tone of this summit carry significant implications for international diplomacy, strategic competition, and overall geopolitical developments across the Asia-Pacific region as both nations navigate their complex diplomatic and economic ties."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T16:47:52+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 25,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台電正式遞交核二廠重啟審查計畫，強調秉持最高安全標準依法辦理",
+          "en": "Taipower Submits Nuclear Plant Restart Plan to Safety Commission"
+        },
+        "summary": {
+          "zh": "台電依法向核安會提交核二廠再運轉計畫，並強調將落實自主安全檢查與嚴格審查程序。",
+          "en": "Taipower formally submitted a restart plan for the Second Nuclear Power Plant to safety regulators, emphasizing strict adherence to safety protocols."
+        },
+        "content": {
+          "zh": "台電公司正式將核二廠的再運轉計畫提送至核能安全委員會進行審查。官方表示，此項程序依據相關法規辦理，並不代表廠區已獲准直接重啟，目前正進行全面的自主安全檢查。 此項能源政策的推進對國內電力供應結構與減碳目標具深遠影響。在確保核安的前提下，未來是否能順利重啟將直接衝擊台灣整體的能源供應穩定度、備用容量率以及工業與民生用電規劃。",
+          "en": "Taipower officially submitted the restart plan for the Second Nuclear Power Plant to the Nuclear Safety Commission for regulatory review. The utility stressed that submission does not equal immediate approval, as comprehensive voluntary safety inspections are currently underway. This development is a crucial step in the nation's ongoing energy policy discussions, potentially influencing future power generation capacity, reserve margins, and the overall stability of industrial and residential electricity supplies as officials balance safety standards with electricity demand."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "publishedAt": "2026-12-18T16:12:00+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 8,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+        "publishedAt": "2026-12-18T14:37:13+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "二〇二六台北金融科技展盛大開幕，政院期盼打造智慧永續金融未來",
+          "en": "Taipei Fintech Exhibition Opens with Focus on Smart and Sustainable Finance"
+        },
+        "summary": {
+          "zh": "行政院副院長出席台北金融科技展，肯定金融界與科技創新結合，推動經濟持續成長。",
+          "en": "Taiwan's fintech exhibition kicked off with government leaders praising the integration of digital innovation and financial services to drive economic growth."
+        },
+        "content": {
+          "zh": "「二〇二六台北金融科技展」於台北盛大開幕，行政院副院長出席並指出，臺灣經濟近年持續穩健成長，金融界在支持國家重大投資與中小微企業數位轉型上扮演關鍵角色。 這項活動匯聚眾多國內外金融機構與新創團隊，展示各項前瞻金融應用。透過推動金融科技創新與國際合作，不僅有助於提升台灣金融市場的國際競爭力，也為產業永續發展注入全新動能。",
+          "en": "The FinTech Taipei exhibition officially opened, highlighting digital innovation and smart financial services. Government officials praised the financial sector for supporting national economic growth, small business transformation, and international trade agreements. Featuring numerous domestic and international institutions, the event showcases cutting-edge financial applications designed to foster a more competitive, inclusive, and sustainable economic future, reinforcing Taiwan's position as a key regional hub for financial technology."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "publishedAt": "2026-12-18T14:37:13+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//7d25bf8b-50e4-44b0-bad9-6cf6c8862e00",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 15,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-19T13:05:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA發布最新天文攝影紀錄，透過針孔全景影像展現宇宙奧祕",
+          "en": "NASA Features Unique Pinhole Panorama Solargraph in Daily Astronomy Picture"
+        },
+        "summary": {
+          "zh": "NASA每日天文圖片欄位展出獨特的針孔全景日照圖，持續向大眾推廣天文科學。",
+          "en": "NASA's Astronomy Picture of the Day showcased a captivating pinhole panorama solargraph, highlighting ongoing public engagement with space science."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署（NASA）在其每日天文圖片專欄中，發布了一幅名為「針孔全景日照圖」的特色影像。該影像透過獨特的攝影手法記錄時間與光影的軌跡。 這類天文與光學應用的分享，不僅激發大眾對宇宙科學的好奇心，也間接反映出精密光學與影像擷取技術在科學研究中的持續應用，為全球科研領域提供豐富的視覺與數據參考資源。",
+          "en": "NASA's Astronomy Picture of the Day featured a captivating pinhole panorama solargraph, capturing the passage of time and light through innovative photographic techniques. This daily feature continues to inspire public interest in space exploration and astronomy. By highlighting such creative scientific imagery, the agency reinforces the importance of optical technology and observational methods in deepening our understanding of the cosmos and supporting broader educational outreach initiatives."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "publishedAt": "2026-12-19T13:05:00+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 11,
+        "sourceId": "moa",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
+        "publishedAt": "2026-12-17T00:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "行政院通過老農津貼調增方案，追溯自七月起調高至新台幣一萬元",
+          "en": "Taiwan Raises Farmers' Pension to NT$10,000 with Retroactive Payments"
+        },
+        "summary": {
+          "zh": "農業部宣布老農津貼調增至一萬元並回溯補發，照顧全國超過五十萬名老年農民生活。",
+          "en": "The Cabinet approved an increase in the senior farmers' pension to NT$10,000 per month, benefiting over 500,000 elderly farmers with retroactive implementation."
+        },
+        "content": {
+          "zh": "為落實對老年農民的生活照顧與經濟安全保障，行政院會通過相關社福津貼調增方案，將老農津貼由原先金額調高至每月一萬元，並回溯自七月起實施，預計有數十萬名農民受惠。 這項政策對於穩定農村社會經濟與提升高齡農民的生活福祉具有重要意義。透過主動撥款與預算編列，政府有效減輕基層老年人口的經濟負擔，展現對弱勢與高齡族群的實質照顧。",
+          "en": "Taiwan's Cabinet approved a policy to increase the monthly senior farmers' pension to NT$10,000, retroactive to July, benefiting over 500,000 elderly farmers. The initiative aims to enhance financial security and improve the living standards of rural elders. With funds fully budgeted and distributed automatically to eligible accounts, the measure significantly alleviates financial pressures on farming communities and demonstrates the government's ongoing commitment to social welfare support."
+        },
+        "source": {
+          "id": "moa",
+          "name": "農業部",
+          "zh": "農業部",
+          "en": "農業部",
+          "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
+          "publishedAt": "2026-12-17T00:00:00+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366",
+          "attribution": "農業部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 6,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+        "publishedAt": "2026-12-20T10:42:53+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "紐西蘭東豐盛灣男子因非法偷拍遭判刑，隱藏式鏡頭事件引發關注",
+          "en": "New Zealand Man Sentenced for Secretly Filming Colleagues and Club Members"
+        },
+        "summary": {
+          "zh": "紐西蘭法院對一名在運動俱樂部與工作場所安裝隱藏鏡頭偷拍的男子進行宣判。",
+          "en": "A court in New Zealand sentenced a man who used hidden cameras disguised in smoke alarms to secretly film women in private spaces."
+        },
+        "content": {
+          "zh": "紐西蘭東豐盛灣地區發生一起引發社會譁然的非法偷拍案件。一名男子利用藏匿於火災警報器內的隱藏式相機，長期祕密拍攝同事與運動俱樂部成員的私密影像，遭法院依法判處刑責。 此案揭露了數位時代下隱私權遭受侵犯的嚴重問題，引發當地社會對公共場所與工作環境安全防護的深刻反思，並突顯法律對於遏止科技偷拍與保護個人隱私的必要性。",
+          "en": "A New Zealand court sentenced a man from the Eastern Bay of Plenty who used hidden cameras disguised inside smoke alarm bases to secretly film women in private facilities. The disturbing case sparked widespread community concern regarding privacy violations in sports clubs and workplaces. The legal proceedings highlight the urgent need for stringent security measures and legal protections against unauthorized surveillance, reinforcing public awareness around personal privacy rights."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+          "publishedAt": "2026-12-20T10:42:53+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 13,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+        "publishedAt": "2026-12-16T03:27:58+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "NOAA回顧2026海洋科學熱門內容，推廣海洋保育",
+          "en": "NOAA Highlights Most Popular Marine Content of 2026 to Promote Conservation"
+        },
+        "summary": {
+          "zh": "美國國家海洋暨大氣總署（NOAA）整理年度最受歡迎的海洋故事與影像，藉此提升大眾對海洋生態的關注。",
+          "en": "NOAA has released a collection of its most popular marine stories and videos from 2026 to engage the public in ocean conservation."
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署（NOAA）近日發布了2026年度最受歡迎的海洋科學內容回顧。透過一系列精選的影像、故事與社群媒體貼文，NOAA展示了海洋生態的多樣性與科學研究的進展。這些內容不僅記錄了海獅等海洋生物的珍貴畫面，也向大眾傳遞了氣候變遷對海洋環境造成的影響。 NOAA表示，透過這些具吸引力的多媒體素材，旨在拉近科學研究與公眾之間的距離，激發大眾對海洋保育的熱情。在氣候變遷日益嚴峻的背景下，讓民眾了解海洋生態系統的脆弱性至關重要。這些熱門內容成功吸引了廣大關注，不僅提升了公眾的環保意識，也為未來的海洋科學教育與政策推廣奠定了良好的民意基礎。",
+          "en": "NOAA has released a retrospective of its most popular marine science content from 2026, featuring a collection of engaging stories, videos, and social media posts. By highlighting captivating footage of marine life, such as sea lions, and sharing insights from ongoing scientific research, NOAA aims to bridge the gap between complex oceanography and public interest. This initiative serves to raise awareness about the critical state of marine ecosystems amidst ongoing climate change. By making scientific findings more accessible and visually compelling, NOAA hopes to foster a deeper public commitment to ocean conservation and support for sustainable environmental policies in the coming years."
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+          "publishedAt": "2026-12-16T03:27:58+08:00",
+          "accessedAt": "2026-12-20T12:33:30+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "無直接影響。烏克蘭佔領區的教育政策屬於歐洲區域衝突，與台灣的地緣政治環境無直接關聯。",
+      "energy": "台南百貨跳電事件反映出商業用戶內部設備維護的重要性，與台電供電穩定性無關，對國家整體能源政策無直接影響。",
+      "finance": "公平會委員提名案有助於維持台灣市場競爭秩序，確保產業政策與反壟斷法規的穩定執行，對金融市場監管有正面意義。",
+      "tech": "深偽技術的全球氾濫對台灣的數位資訊安全構成潛在威脅，需強化社會對假訊息的辨識能力，以維護民主社會的信任基礎。",
+      "conclusion": "本期新聞顯示台灣在能源管理與市場監管上持續精進，同時需警惕全球數位威脅對社會穩定帶來的挑戰。"
+    },
+    "taiwanImpactEn": {
+      "security": "No direct impact. The educational policies in occupied Ukraine are specific to the European conflict and do not directly affect Taiwan's geopolitical situation.",
+      "energy": "The power outage in Tainan highlights the importance of internal equipment maintenance for commercial users and does not reflect on Taipower's grid stability or national energy policy.",
+      "finance": "The nomination of new FTC members helps maintain fair market competition and ensures the stable enforcement of antitrust regulations, which is positive for financial market oversight.",
+      "tech": "The global rise of deepfake technology poses a potential threat to Taiwan's information security, necessitating stronger public awareness to protect democratic trust.",
+      "conclusion": "The news indicates that Taiwan is making progress in energy management and market regulation while remaining vigilant against global digital threats to social stability."
+    },
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  },
+  {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-20T12:17:13+08:00",
     "date": "2026-12-20",
     "hook": "本期重點聚焦烏克蘭局勢與國際安全威脅，同時關注台灣金融科技展的創新動能及老農津貼政策的落實。",
