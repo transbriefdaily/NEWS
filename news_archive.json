@@ -7,6 +7,655 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-20T13:31:49+08:00",
+    "date": "2026-12-20",
+    "hook": "本版重點：美國制裁伊朗與古巴影響全球能源與金融局勢，同時台灣行政院推動AI公共服務創新，並針對市售滑板進行安全檢測以保障消費者權益。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "RO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪 引發歐洲地緣政治高度緊張",
+          "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        },
+        "summary": {
+          "zh": "羅馬尼亞政府指控俄羅斯在北約領海內攻擊三艘貨輪，加劇歐洲對烏克蘭盟國的安全擔憂。",
+          "en": "Romania has accused Russia of targeting three cargo ships within NATO territorial waters, escalating security tensions across Europe regarding support for Ukraine."
+        },
+        "content": {
+          "zh": "羅馬尼亞官方近日公開指控，俄羅斯軍方在該國領海內對三艘商用貨輪發動攻擊。此一事件打破了以往衝突多局限於烏克蘭本土的態勢，首次直接波及北約成員國的領海水域，引發歐洲各國高度警惕與強烈譴責，擔憂莫斯科當局正在擴大對挺烏國家的軍事施壓與海上封鎖行動。 這起攻擊事件凸顯了黑海航行安全正遭受嚴重威脅，不僅對區域內的國際航運與貿易造成實質阻礙，更大幅升高了北約與俄羅斯之間正面衝突的風險。隨著局勢不斷惡化，西方盟國正研擬更嚴厲的防禦與因應措施，以遏止類似侵犯主權與國際法的水域攻擊再度發生。",
+          "en": "Romanian authorities have publicly accused the Russian military of attacking three commercial cargo ships within the country's territorial waters. This incident marks a significant escalation by extending the conflict beyond Ukraine's immediate borders into NATO waters, triggering severe security concerns across Europe. Western allies are closely monitoring the situation as maritime safety in the Black Sea deteriorates, posing direct challenges to international shipping routes and raising the stakes in the ongoing confrontation between NATO and Moscow."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T01:22:40+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "台南百貨公司發生無預警跳電 經濟部證實為用戶內部設備故障",
+          "en": "Department of Economic Affairs Clarifies Tainan Department Store Power Outage"
+        },
+        "summary": {
+          "zh": "台南市一間百貨公司傳出跳電事故，經濟部與台電查證後確認供電正常，主因係用戶自備開關設備跳脫所致。",
+          "en": "The Ministry of Economic Affairs confirmed that a power outage at a Tainan department store was caused by internal equipment failure rather than grid issues."
+        },
+        "content": {
+          "zh": "台南市某大型百貨公司於上午突發跳電事故，引發外界對局部供電穩定性的關注。經濟部隨即透過台電展開調查，並對外澄清台電整體的供電系統完全正常。經實地了解與技術檢測後，確認跳電原因並非台電輸配電網出問題，而是該百貨公司內部自備的開關設備發生跳脫所致，隨後由業者自行完成修復並恢復供電。 經濟部同時指出，該百貨公司在過去一年內已多次發生類似內部設備故障導致的停電狀況，因此特別呼籲各大型營業場所應落實自有電力與開關設備的定期檢查及維護工作。這不僅有助於保障營業場所自身的用電安全與消費品質，也能避免因內部設備問題而引發不必要的社會大眾疑慮。",
+          "en": "A department store in Tainan experienced a sudden power outage, prompting immediate investigation by the Ministry of Economic Affairs and Taipower. Authorities confirmed that the regional power grid was operating normally and that the incident was triggered by the failure of the store's own internal switchgear rather than a supply disruption. The issue was resolved after the user repaired the equipment. Officials emphasized the importance of regular private facility maintenance to prevent similar internal incidents from recurring."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "publishedAt": "2026-12-18T21:59:00+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 6,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+        "publishedAt": "2026-12-20T12:59:12+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "澳洲內政部線上服務遭網路攻擊 官方強調核心系統未受影響",
+          "en": "Australia's Home Affairs Hit by Cyber Attack Affecting Online Services"
+        },
+        "summary": {
+          "zh": "澳洲內政部網站傳出遭受網路安全事件波及，部分非核心線上服務暫時受到干擾並正全力修復中。",
+          "en": "Australia's Department of Home Affairs confirmed a cyber incident impacting a limited number of non-core online services, with investigations ongoing."
+        },
+        "content": {
+          "zh": "澳洲內政部官方網站與相關線上服務驚傳遭到網路攻擊，導致部分數位功能運作受阻。事件發生後，相關資安與技術團隊已第一時間介入處理，並對外發布聲明指出，目前受影響的範圍僅限於少數非核心的線上服務，關鍵政府系統與機敏資料庫並未遭到突破或破壞。 這起事件再次凸顯全球政府機關與關鍵基礎設施正面臨嚴峻的網路安全威脅。澳洲當局正積極追查此次網攻的來源與手法，以評估其潛在風險，並強化整體的數位防禦網，確保民眾在使用政府數位服務時的資料安全與系統穩定。",
+          "en": "Australia's Department of Home Affairs confirmed that its website and certain digital platforms were targeted in a cyber incident. Officials stated that the disruption was contained to a limited number of non-core online services, while core government databases and sensitive networks remained secure. Cybersecurity teams are actively responding to the incident to restore full functionality and prevent potential future vulnerabilities."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+          "publishedAt": "2026-12-20T12:59:12+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 14,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "PS",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "加薩走廊寒流侵襲釀悲劇 聯合國證實再傳嬰兒因極端低溫喪生",
+          "en": "Newborn Dies from Extreme Cold as Storms Batter Displacement Sites in Gaza"
+        },
+        "summary": {
+          "zh": "加薩地區流離失所營地遭惡劣天候與極端低溫侵襲，聯合國證實一名十一大嬰兒因失溫不幸夭折。",
+          "en": "The UN reported the tragic death of an 11-day-old baby due to extreme cold exposure in Gaza, marking the second such fatality this winter."
+        },
+        "content": {
+          "zh": "聯合國人道事務協調廳(OCHA)發布最新報告指出，受強烈暴風雨與極端低溫侵襲，加薩走廊內的流離失所營地環境持續惡化。一名僅出生十一天的嬰兒日前因無法抵禦嚴寒而因失溫不幸過世，這也是當地入冬以來發生的第二起類似的兒童凍死悲劇，凸顯出戰亂與惡劣氣候交織下的人道災難。 國際人道組織對此表達高度憂慮，並警告數以萬計生活在簡陋帳篷與臨時避難所的難民，正全面暴露在嚴冬與疾病的雙重威脅中。聯合國持續呼籲外界儘速提供緊急禦寒物資與醫療支援，並保障人道救援物資能夠安全、無礙地送達受災民眾手中。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs reported that an 11-day-old baby died from extreme cold exposure in Gaza, marking the second winter child fatality amid severe storms. Displaced families living in makeshift shelters face dire conditions as harsh weather and inadequate heating threaten thousands of vulnerable lives. The UN continues to press for urgent humanitarian aid access and winter supplies to prevent further tragedies."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "publishedAt": "2026-12-18T20:00:00+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 16,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+        "publishedAt": "2026-12-20T10:06:13+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "紐西蘭偏遠地區推動學童免費視力檢測 專家憂心視力問題影響學習",
+          "en": "Opotiki Children Get Free Glasses as Hundreds Wait for Help with Vision"
+        },
+        "summary": {
+          "zh": "紐西蘭一處社區計畫為當地學童提供免費眼鏡，倡議團體指出視力不良已成為阻礙孩童教育發展的潛在危機。",
+          "en": "A community project in New Zealand is providing free glasses to schoolchildren, highlighting widespread and unaddressed vision problems."
+        },
+        "content": {
+          "zh": "紐西蘭奧波蒂基(Opotiki)地區的一項社區公益計畫近期為當地學童發放免費眼鏡，幫助許多因家境或資源不足而無法進行視力矯正的孩子。然而，推動該計畫的組織也敲響警鐘，指出目前仍有數百名學童在等待視力援助，顯示出校園內普遍存在的視力健康問題未獲得足夠重視。 專家與倡議人士強調，視力不良將直接影響學童在課堂上的學習表現與日常參與度。「看不清楚黑板就無法完整參與教育」,這不僅是單純的健康議題，更攸關教育機會的公平性。相關團體呼籲政府與社會各界應擴大對偏鄉兒童醫療與視力保健資源的投入，避免孩童因可治癒的視力問題而喪失學習競爭力。",
+          "en": "A community project in New Zealand's Opotiki area has provided free glasses to local children while raising alarms over widespread, unaddressed vision issues. Organizers noted that hundreds of students are still waiting for help, warning that poor eyesight severely hinders children's ability to participate fully in education. Advocates are calling for greater public health intervention and resources to support underprivileged students facing vision challenges."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+          "publishedAt": "2026-12-20T10:06:13+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 19,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+        "publishedAt": "2026-12-18T11:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "經濟部標準局公布市售滑板檢測結果",
+          "en": "MOEA Bureau of Standards Releases Skateboard Safety Test Results"
+        },
+        "summary": {
+          "zh": "經濟部標準局與消基會合作檢測市售滑板，確保商品品質與標示符合國家標準。",
+          "en": "The Bureau of Standards, Metrology and Inspection has tested skateboards for safety and labeling compliance to protect consumer rights."
+        },
+        "content": {
+          "zh": "經濟部標準檢驗局近期與消費者文教基金會合作，針對市售滑板進行抽樣檢測。檢測結果顯示，所有滑板在品質項目上均符合國家標準，但在商品檢驗標識與中文標示方面，各有三件商品不符規定。標準局已要求業者限期改正，並對未完成檢驗程序者處以罰鍰。 此類檢測對於保障消費者安全至關重要，特別是針對青少年常用的休閒運動器材。標準局同時呼籲民眾選購時應認明檢驗標識，並配戴適當護具，以降低運動傷害風險。政府透過嚴格的市場監督機制，確保市售商品符合安全規範，維護消費者的權益與健康。",
+          "en": "The Bureau of Standards, Metrology and Inspection (BSMI) in Taiwan, in collaboration with the Consumers' Foundation, recently conducted safety tests on various skateboard brands. While all tested products met national quality standards, several failed to comply with mandatory labeling and inspection mark requirements. The BSMI has ordered manufacturers to rectify these issues and imposed fines on those who failed to complete the necessary certification processes. This initiative is vital for ensuring the safety of recreational equipment used by the public. The government continues to enforce strict market surveillance to protect consumers, urging citizens to verify inspection marks and wear protective gear to minimize injury risks during use."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+          "publishedAt": "2026-12-18T11:00:00+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 21,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "DE",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:16:49+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "德國各邦支持評估極右翼政黨AfD禁令",
+          "en": "German States Back Commission to Assess AfD Ban"
+        },
+        "summary": {
+          "zh": "德國16個邦中有12個支持成立委員會，評估憲法框架下禁止極右翼AfD政黨的可能性。",
+          "en": "Twelve of Germany's 16 states have agreed to form a commission to explore the constitutional feasibility of banning the far-right AfD party."
+        },
+        "content": {
+          "zh": "德國16個邦中有12個邦政府，近期表態支持成立一個專門委員會，旨在評估在現行憲法框架下，是否有足夠的法律依據禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉反映了德國政界對於該黨政治言論及其對民主體制潛在威脅的深切擔憂。 該委員會將進行嚴謹的法律評估，探討AfD的活動是否觸犯了德國憲法對於民主秩序的保護條款。這項程序凸顯了德國在維護政治自由與捍衛民主價值之間所面臨的艱難平衡。評估結果將對德國未來的政治版圖產生重大影響，並成為歐洲各國處理極右翼勢力崛起的重要參考案例。",
+          "en": "Twelve out of Germany's 16 federal states have officially backed the formation of a commission to investigate whether a ban on the far-right Alternative for Germany (AfD) party is constitutionally permissible. This move comes amid growing concerns regarding the party's political rhetoric and its impact on democratic institutions. The commission will conduct a thorough legal assessment to determine if the AfD's activities violate the German constitution. This process highlights the ongoing debate within Germany about how to balance political freedom with the protection of democratic values. The outcome of this assessment could have significant implications for the country's political landscape and the future of far-right movements in Europe."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:16:49+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "RO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪 引發歐洲地緣政治高度緊張",
+          "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        },
+        "summary": {
+          "zh": "羅馬尼亞政府指控俄羅斯在北約領海內攻擊三艘貨輪，加劇歐洲對烏克蘭盟國的安全擔憂。",
+          "en": "Romania has accused Russia of targeting three cargo ships within NATO territorial waters, escalating security tensions across Europe regarding support for Ukraine."
+        },
+        "content": {
+          "zh": "羅馬尼亞官方近日公開指控，俄羅斯軍方在該國領海內對三艘商用貨輪發動攻擊。此一事件打破了以往衝突多局限於烏克蘭本土的態勢，首次直接波及北約成員國的領海水域，引發歐洲各國高度警惕與強烈譴責，擔憂莫斯科當局正在擴大對挺烏國家的軍事施壓與海上封鎖行動。 這起攻擊事件凸顯了黑海航行安全正遭受嚴重威脅，不僅對區域內的國際航運與貿易造成實質阻礙，更大幅升高了北約與俄羅斯之間正面衝突的風險。隨著局勢不斷惡化，西方盟國正研擬更嚴厲的防禦與因應措施，以遏止類似侵犯主權與國際法的水域攻擊再度發生。",
+          "en": "Romanian authorities have publicly accused the Russian military of attacking three commercial cargo ships within the country's territorial waters. This incident marks a significant escalation by extending the conflict beyond Ukraine's immediate borders into NATO waters, triggering severe security concerns across Europe. Western allies are closely monitoring the situation as maritime safety in the Black Sea deteriorates, posing direct challenges to international shipping routes and raising the stakes in the ongoing confrontation between NATO and Moscow."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T01:22:40+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "publishedAt": "2026-12-18T21:59:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "台南百貨公司發生無預警跳電 經濟部證實為用戶內部設備故障",
+          "en": "Department of Economic Affairs Clarifies Tainan Department Store Power Outage"
+        },
+        "summary": {
+          "zh": "台南市一間百貨公司傳出跳電事故，經濟部與台電查證後確認供電正常，主因係用戶自備開關設備跳脫所致。",
+          "en": "The Ministry of Economic Affairs confirmed that a power outage at a Tainan department store was caused by internal equipment failure rather than grid issues."
+        },
+        "content": {
+          "zh": "台南市某大型百貨公司於上午突發跳電事故，引發外界對局部供電穩定性的關注。經濟部隨即透過台電展開調查，並對外澄清台電整體的供電系統完全正常。經實地了解與技術檢測後，確認跳電原因並非台電輸配電網出問題，而是該百貨公司內部自備的開關設備發生跳脫所致，隨後由業者自行完成修復並恢復供電。 經濟部同時指出，該百貨公司在過去一年內已多次發生類似內部設備故障導致的停電狀況，因此特別呼籲各大型營業場所應落實自有電力與開關設備的定期檢查及維護工作。這不僅有助於保障營業場所自身的用電安全與消費品質，也能避免因內部設備問題而引發不必要的社會大眾疑慮。",
+          "en": "A department store in Tainan experienced a sudden power outage, prompting immediate investigation by the Ministry of Economic Affairs and Taipower. Authorities confirmed that the regional power grid was operating normally and that the incident was triggered by the failure of the store's own internal switchgear rather than a supply disruption. The issue was resolved after the user repaired the equipment. Officials emphasized the importance of regular private facility maintenance to prevent similar internal incidents from recurring."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "publishedAt": "2026-12-18T21:59:00+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 6,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "AU",
+        "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+        "publishedAt": "2026-12-20T12:59:12+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "澳洲內政部線上服務遭網路攻擊 官方強調核心系統未受影響",
+          "en": "Australia's Home Affairs Hit by Cyber Attack Affecting Online Services"
+        },
+        "summary": {
+          "zh": "澳洲內政部網站傳出遭受網路安全事件波及，部分非核心線上服務暫時受到干擾並正全力修復中。",
+          "en": "Australia's Department of Home Affairs confirmed a cyber incident impacting a limited number of non-core online services, with investigations ongoing."
+        },
+        "content": {
+          "zh": "澳洲內政部官方網站與相關線上服務驚傳遭到網路攻擊，導致部分數位功能運作受阻。事件發生後，相關資安與技術團隊已第一時間介入處理，並對外發布聲明指出，目前受影響的範圍僅限於少數非核心的線上服務，關鍵政府系統與機敏資料庫並未遭到突破或破壞。 這起事件再次凸顯全球政府機關與關鍵基礎設施正面臨嚴峻的網路安全威脅。澳洲當局正積極追查此次網攻的來源與手法，以評估其潛在風險，並強化整體的數位防禦網，確保民眾在使用政府數位服務時的資料安全與系統穩定。",
+          "en": "Australia's Department of Home Affairs confirmed that its website and certain digital platforms were targeted in a cyber incident. Officials stated that the disruption was contained to a limited number of non-core online services, while core government databases and sensitive networks remained secure. Cybersecurity teams are actively responding to the incident to restore full functionality and prevent potential future vulnerabilities."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+          "publishedAt": "2026-12-20T12:59:12+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 14,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "PS",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "加薩走廊寒流侵襲釀悲劇 聯合國證實再傳嬰兒因極端低溫喪生",
+          "en": "Newborn Dies from Extreme Cold as Storms Batter Displacement Sites in Gaza"
+        },
+        "summary": {
+          "zh": "加薩地區流離失所營地遭惡劣天候與極端低溫侵襲，聯合國證實一名十一大嬰兒因失溫不幸夭折。",
+          "en": "The UN reported the tragic death of an 11-day-old baby due to extreme cold exposure in Gaza, marking the second such fatality this winter."
+        },
+        "content": {
+          "zh": "聯合國人道事務協調廳(OCHA)發布最新報告指出，受強烈暴風雨與極端低溫侵襲，加薩走廊內的流離失所營地環境持續惡化。一名僅出生十一天的嬰兒日前因無法抵禦嚴寒而因失溫不幸過世，這也是當地入冬以來發生的第二起類似的兒童凍死悲劇，凸顯出戰亂與惡劣氣候交織下的人道災難。 國際人道組織對此表達高度憂慮，並警告數以萬計生活在簡陋帳篷與臨時避難所的難民，正全面暴露在嚴冬與疾病的雙重威脅中。聯合國持續呼籲外界儘速提供緊急禦寒物資與醫療支援，並保障人道救援物資能夠安全、無礙地送達受災民眾手中。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs reported that an 11-day-old baby died from extreme cold exposure in Gaza, marking the second winter child fatality amid severe storms. Displaced families living in makeshift shelters face dire conditions as harsh weather and inadequate heating threaten thousands of vulnerable lives. The UN continues to press for urgent humanitarian aid access and winter supplies to prevent further tragedies."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "publishedAt": "2026-12-18T20:00:00+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 16,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+        "publishedAt": "2026-12-20T10:06:13+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "紐西蘭偏遠地區推動學童免費視力檢測 專家憂心視力問題影響學習",
+          "en": "Opotiki Children Get Free Glasses as Hundreds Wait for Help with Vision"
+        },
+        "summary": {
+          "zh": "紐西蘭一處社區計畫為當地學童提供免費眼鏡，倡議團體指出視力不良已成為阻礙孩童教育發展的潛在危機。",
+          "en": "A community project in New Zealand is providing free glasses to schoolchildren, highlighting widespread and unaddressed vision problems."
+        },
+        "content": {
+          "zh": "紐西蘭奧波蒂基(Opotiki)地區的一項社區公益計畫近期為當地學童發放免費眼鏡，幫助許多因家境或資源不足而無法進行視力矯正的孩子。然而，推動該計畫的組織也敲響警鐘，指出目前仍有數百名學童在等待視力援助，顯示出校園內普遍存在的視力健康問題未獲得足夠重視。 專家與倡議人士強調，視力不良將直接影響學童在課堂上的學習表現與日常參與度。「看不清楚黑板就無法完整參與教育」,這不僅是單純的健康議題，更攸關教育機會的公平性。相關團體呼籲政府與社會各界應擴大對偏鄉兒童醫療與視力保健資源的投入，避免孩童因可治癒的視力問題而喪失學習競爭力。",
+          "en": "A community project in New Zealand's Opotiki area has provided free glasses to local children while raising alarms over widespread, unaddressed vision issues. Organizers noted that hundreds of students are still waiting for help, warning that poor eyesight severely hinders children's ability to participate fully in education. Advocates are calling for greater public health intervention and resources to support underprivileged students facing vision challenges."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+          "publishedAt": "2026-12-20T10:06:13+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 19,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+        "publishedAt": "2026-12-18T11:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "經濟部標準局公布市售滑板檢測結果",
+          "en": "MOEA Bureau of Standards Releases Skateboard Safety Test Results"
+        },
+        "summary": {
+          "zh": "經濟部標準局與消基會合作檢測市售滑板，確保商品品質與標示符合國家標準。",
+          "en": "The Bureau of Standards, Metrology and Inspection has tested skateboards for safety and labeling compliance to protect consumer rights."
+        },
+        "content": {
+          "zh": "經濟部標準檢驗局近期與消費者文教基金會合作，針對市售滑板進行抽樣檢測。檢測結果顯示，所有滑板在品質項目上均符合國家標準，但在商品檢驗標識與中文標示方面，各有三件商品不符規定。標準局已要求業者限期改正，並對未完成檢驗程序者處以罰鍰。 此類檢測對於保障消費者安全至關重要，特別是針對青少年常用的休閒運動器材。標準局同時呼籲民眾選購時應認明檢驗標識，並配戴適當護具，以降低運動傷害風險。政府透過嚴格的市場監督機制，確保市售商品符合安全規範，維護消費者的權益與健康。",
+          "en": "The Bureau of Standards, Metrology and Inspection (BSMI) in Taiwan, in collaboration with the Consumers' Foundation, recently conducted safety tests on various skateboard brands. While all tested products met national quality standards, several failed to comply with mandatory labeling and inspection mark requirements. The BSMI has ordered manufacturers to rectify these issues and imposed fines on those who failed to complete the necessary certification processes. This initiative is vital for ensuring the safety of recreational equipment used by the public. The government continues to enforce strict market surveillance to protect consumers, urging citizens to verify inspection marks and wear protective gear to minimize injury risks during use."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+          "publishedAt": "2026-12-18T11:00:00+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 21,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "DE",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:16:49+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "德國各邦支持評估極右翼政黨AfD禁令",
+          "en": "German States Back Commission to Assess AfD Ban"
+        },
+        "summary": {
+          "zh": "德國16個邦中有12個支持成立委員會，評估憲法框架下禁止極右翼AfD政黨的可能性。",
+          "en": "Twelve of Germany's 16 states have agreed to form a commission to explore the constitutional feasibility of banning the far-right AfD party."
+        },
+        "content": {
+          "zh": "德國16個邦中有12個邦政府，近期表態支持成立一個專門委員會，旨在評估在現行憲法框架下，是否有足夠的法律依據禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉反映了德國政界對於該黨政治言論及其對民主體制潛在威脅的深切擔憂。 該委員會將進行嚴謹的法律評估，探討AfD的活動是否觸犯了德國憲法對於民主秩序的保護條款。這項程序凸顯了德國在維護政治自由與捍衛民主價值之間所面臨的艱難平衡。評估結果將對德國未來的政治版圖產生重大影響，並成為歐洲各國處理極右翼勢力崛起的重要參考案例。",
+          "en": "Twelve out of Germany's 16 federal states have officially backed the formation of a commission to investigate whether a ban on the far-right Alternative for Germany (AfD) party is constitutionally permissible. This move comes amid growing concerns regarding the party's political rhetoric and its impact on democratic institutions. The commission will conduct a thorough legal assessment to determine if the AfD's activities violate the German constitution. This process highlights the ongoing debate within Germany about how to balance political freedom with the protection of democratic values. The outcome of this assessment could have significant implications for the country's political landscape and the future of far-right movements in Europe."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:16:49+08:00",
+          "accessedAt": "2026-12-20T13:31:49+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】美國對伊朗實施能源制裁，可能導致國際油價波動，進而影響台灣能源進口成本與物價穩定。",
+      "energy": "【直接影響】政府推動滑板安全檢測，直接保障台灣消費者的運動安全，並規範業者提升商品品質。",
+      "finance": "【無直接關聯】美國對古巴的制裁主要針對其內部金融與工業部門，與台灣的貿易往來路徑極少，無直接經濟傳導。",
+      "tech": "【直接影響】行政院推動AI導入公共服務，直接提升台灣政府行政效率，並帶動國內AI產業技術應用與發展。",
+      "conclusion": "本版新聞顯示台灣在能源成本與科技應用上受國際局勢與政策推動影響，政府透過嚴格監管與技術升級，積極應對外部挑戰並提升內部服務效能。"
+    },
+    "taiwanImpactEn": {
+      "security": "This edition's story \"Romania Accuses Russia of Attacking Cargo Ships in NATO Waters\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Direct impact] The government's safety testing of skateboards directly protects Taiwanese consumers and forces manufacturers to improve product quality.",
+      "finance": "This edition's story \"Department of Economic Affairs Clarifies Tainan Department Store Power Outage\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "This edition's story \"Australia's Home Affairs Hit by Cyber Attack Affecting Online Services\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "The news indicates that Taiwan is influenced by global geopolitical shifts in energy costs and domestic policy-driven technological advancements, with the government actively addressing challenges through regulation and innovation."
+    },
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  },
+  {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-20T13:24:11+08:00",
     "date": "2026-12-20",
     "hook": "本版重點：美國國務院肯定日本修訂三大戰略文件深化同盟防衛；台電正式遞交核二廠再運轉計畫強調堅守最高核安標準；行政院副院長出席台北金融科技展期盼打造智慧永續金融。",
