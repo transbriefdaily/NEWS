@@ -1,14 +1,8 @@
-name: TransBrief scheduled news update
+name: TransBrief manual news update (no audio)
 
 on:
-  # GitHub Actions 使用 UTC；台灣時間固定為 UTC+8。
-  # 23:00 UTC = 台灣隔日 07:00
-  # 04:00 UTC = 台灣當日 12:00
-  # 10:00 UTC = 台灣當日 18:00
-  schedule:
-    - cron: "0 23 * * *"
-    - cron: "0 4 * * *"
-    - cron: "0 10 * * *"
+  # 手動備用流程，不排程。排程只由 transbrief-scheduled-news-update.yml
+  # 負責；兩個同名同時間的排程會互相排隊、重複抓取並可能互相覆蓋提交。
   workflow_dispatch:
 
 permissions:
@@ -24,7 +18,7 @@ concurrency:
 jobs:
   update-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
 
     steps:
       - name: 下載網站原始碼
