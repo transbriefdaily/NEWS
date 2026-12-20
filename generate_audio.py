@@ -7,8 +7,18 @@ ROOT = Path(__file__).resolve().parent
 AUDIO_DIR = ROOT / "assets" / "audio"
 ZH_VOICE = "zh-TW-HsiaoChenNeural"
 EN_VOICE = "en-US-AriaNeural"
+import re
+_DIGITS = {"0": "零", "1": "一", "2": "二", "3": "三", "4": "四",
+           "5": "五", "6": "六", "7": "七", "8": "八", "9": "九"}
 def clean(value: object) -> str:
-    return " ".join(str(value or "").replace("奈洛بي", "奈洛比").split())
+    text = str(value or "").replace("奈洛بي", "奈洛比")
+    # Years read digit by digit: 2042年 -> 二零四二年
+    text = re.sub(r"(\d{4})年", lambda m: "".join(_DIGITS[d] for d in m.group(1)) + "年", text)
+    # Percentages: 5% -> 百分之五 (leave complex numbers to the voice)
+    text = re.sub(r"(\d+(?:\.\d+)?)%", r"百分之\1", text)
+    # Paragraph breaks become a longer pause; title already ends with 。
+    text = re.sub(r"\n\s*\n", "。。", text)
+    return " ".join(text.split())
 _SEM = asyncio.Semaphore(4)
 async def make(text: str, voice: str, output: Path) -> None:
     async with _SEM:

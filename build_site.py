@@ -58,7 +58,7 @@ def speech_paragraphs(value: str) -> str:
         text = block.strip()
         if text:
             rendered.append(
-                f'<p><span class="speech-text">{esc(text)}</span></p>'
+                f'<p class="narrate-para"><span class="speech-text">{esc(text)}</span></p>'
             )
 
     return "".join(rendered)

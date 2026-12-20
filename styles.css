@@ -65,3 +65,6 @@
 .player-info input{width:100%;accent-color:var(--gold)}
 body.has-player{padding-bottom:96px}
 @media(max-width:520px){.story-row{gap:10px}.row-play{width:34px;height:34px}.play-all-button{flex:1}}
+
+.narrate-para{border-radius:8px;padding:2px 6px;transition:background .3s}
+.narrate-para.reading{background:rgba(255,189,46,.16)}

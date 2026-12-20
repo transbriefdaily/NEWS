@@ -89,7 +89,27 @@
 
   audio.addEventListener('play', () => { toggleBtn.textContent = '⏸'; updateMeta(); });
   audio.addEventListener('pause', () => { toggleBtn.textContent = '▶'; updateMeta(); });
+  const paras = [...document.querySelectorAll('.narrate-para')];
+  const pageTrackBtn = document.querySelector('[data-play-track]');
+  const highlightPara = () => {
+    if (!paras.length || !pageTrackBtn) return;
+    const onThisPage = Number(pageTrackBtn.dataset.playTrack) === current && !audio.paused
+      && pageTrackBtn.dataset.playLang === lang;
+    if (!onThisPage || !Number.isFinite(audio.duration) || !audio.duration) {
+      paras.forEach((el) => el.classList.remove('reading'));
+      return;
+    }
+    const total = paras.reduce((sum, el) => sum + el.textContent.length, 0) || 1;
+    let target = (audio.currentTime / audio.duration) * total;
+    let active = paras[paras.length - 1];
+    for (const el of paras) {
+      target -= el.textContent.length;
+      if (target <= 0) { active = el; break; }
+    }
+    paras.forEach((el) => el.classList.toggle('reading', el === active));
+  };
   audio.addEventListener('timeupdate', () => {
+    highlightPara();
     if (Number.isFinite(audio.duration) && audio.duration > 0) {
       progressEl.value = String((audio.currentTime / audio.duration) * 100);
     }
