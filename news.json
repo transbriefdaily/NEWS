@@ -6,52 +6,52 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-20T13:31:49+08:00",
+  "updatedAt": "2026-12-20T13:49:48+08:00",
   "date": "2026-12-20",
-  "hook": "本版重點：美國制裁伊朗與古巴影響全球能源與金融局勢，同時台灣行政院推動AI公共服務創新，並針對市售滑板進行安全檢測以保障消費者權益。",
+  "hook": "全球地緣政治緊張與能源供應鏈變動持續，美國對伊朗與古巴實施新制裁，同時台灣中油維持油價凍漲以平抑民生通膨。",
   "newsList": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "RO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "sourceIndex": 27,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Asia",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+      "publishedAt": "2026-12-19T01:41:01+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪 引發歐洲地緣政治高度緊張",
-        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        "zh": "美國擴大制裁伊朗石油貿易",
+        "en": "US Expands Sanctions on Iranian Petroleum Trade"
       },
       "summary": {
-        "zh": "羅馬尼亞政府指控俄羅斯在北約領海內攻擊三艘貨輪，加劇歐洲對烏克蘭盟國的安全擔憂。",
-        "en": "Romania has accused Russia of targeting three cargo ships within NATO territorial waters, escalating security tensions across Europe regarding support for Ukraine."
+        "zh": "美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。",
+        "en": "The US has imposed new sanctions on entities involved in Iran's petroleum and petrochemical trade to disrupt funding for regional instability."
       },
       "content": {
-        "zh": "羅馬尼亞官方近日公開指控，俄羅斯軍方在該國領海內對三艘商用貨輪發動攻擊。此一事件打破了以往衝突多局限於烏克蘭本土的態勢，首次直接波及北約成員國的領海水域，引發歐洲各國高度警惕與強烈譴責，擔憂莫斯科當局正在擴大對挺烏國家的軍事施壓與海上封鎖行動。 這起攻擊事件凸顯了黑海航行安全正遭受嚴重威脅，不僅對區域內的國際航運與貿易造成實質阻礙，更大幅升高了北約與俄羅斯之間正面衝突的風險。隨著局勢不斷惡化，西方盟國正研擬更嚴厲的防禦與因應措施，以遏止類似侵犯主權與國際法的水域攻擊再度發生。",
-        "en": "Romanian authorities have publicly accused the Russian military of attacking three commercial cargo ships within the country's territorial waters. This incident marks a significant escalation by extending the conflict beyond Ukraine's immediate borders into NATO waters, triggering severe security concerns across Europe. Western allies are closely monitoring the situation as maritime safety in the Black Sea deteriorates, posing direct challenges to international shipping routes and raising the stakes in the ongoing confrontation between NATO and Moscow."
+        "zh": "美國國務院宣布針對伊朗的石油與石化產品貿易實施新一輪制裁，這是「經濟放逐行動」的一部分。美方指控伊朗政權利用這些非法貿易所得的資金，在區域內支持恐怖主義活動並壓迫國內民眾。透過切斷這些經濟命脈，美國試圖削弱伊朗政權的對外擴張能力，並對其破壞區域穩定的行為施加壓力。 此舉顯示美國在中東地區的強硬外交立場，試圖透過金融手段孤立伊朗。對於國際市場而言，此舉可能進一步加劇中東地緣政治的緊張局勢，並對全球能源供應的穩定性帶來潛在風險，各國將密切關注伊朗後續的報復措施以及對國際油價的連鎖反應。",
+        "en": "The U.S. Department of State has announced a new round of sanctions targeting Iran's petroleum and petrochemical trade as part of 'Operation Economic Outcast.' Washington accuses the Iranian regime of using illicit revenues from these exports to fund terrorism and suppress domestic dissent. By severing these economic lifelines, the U.S. aims to weaken the regime's capacity for regional aggression. This move underscores a hardening of U.S. foreign policy in the Middle East, potentially increasing geopolitical tensions. International markets are closely monitoring the situation, as the sanctions could disrupt global energy supplies and trigger retaliatory measures from Tehran, further complicating the already volatile regional security landscape."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T01:22:40+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+        "publishedAt": "2026-12-19T01:41:01+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
@@ -61,35 +61,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "能源與物價",
+        "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨公司發生無預警跳電 經濟部證實為用戶內部設備故障",
-        "en": "Department of Economic Affairs Clarifies Tainan Department Store Power Outage"
+        "zh": "台灣油價維持凍漲，中油吸收逾四元成本",
+        "en": "Taiwan Freezes Fuel Prices to Curb Inflation"
       },
       "summary": {
-        "zh": "台南市一間百貨公司傳出跳電事故，經濟部與台電查證後確認供電正常，主因係用戶自備開關設備跳脫所致。",
-        "en": "The Ministry of Economic Affairs confirmed that a power outage at a Tainan department store was caused by internal equipment failure rather than grid issues."
+        "zh": "受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。",
+        "en": "CPC Corporation Taiwan has frozen fuel prices for the 32nd time this year, absorbing significant costs to maintain domestic price stability."
       },
       "content": {
-        "zh": "台南市某大型百貨公司於上午突發跳電事故，引發外界對局部供電穩定性的關注。經濟部隨即透過台電展開調查，並對外澄清台電整體的供電系統完全正常。經實地了解與技術檢測後，確認跳電原因並非台電輸配電網出問題，而是該百貨公司內部自備的開關設備發生跳脫所致，隨後由業者自行完成修復並恢復供電。 經濟部同時指出，該百貨公司在過去一年內已多次發生類似內部設備故障導致的停電狀況，因此特別呼籲各大型營業場所應落實自有電力與開關設備的定期檢查及維護工作。這不僅有助於保障營業場所自身的用電安全與消費品質，也能避免因內部設備問題而引發不必要的社會大眾疑慮。",
-        "en": "A department store in Tainan experienced a sudden power outage, prompting immediate investigation by the Ministry of Economic Affairs and Taipower. Authorities confirmed that the regional power grid was operating normally and that the incident was triggered by the failure of the store's own internal switchgear rather than a supply disruption. The issue was resolved after the user repaired the equipment. Officials emphasized the importance of regular private facility maintenance to prevent similar internal incidents from recurring."
+        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。儘管國際能源總署調降明年全球石油過剩量，且中東海域油輪遇襲風險增加導致油價震盪，但為照顧民生並平穩物價，政府採取擴大貨物稅減徵及中油加碼吸收措施，合計汽油每公升吸收4.5元、柴油吸收4.2元。 這是國內油價今年第32度凍漲。此政策旨在減輕民眾與企業的能源成本負擔，避免國際油價波動直接衝擊國內物價水準。中油表示將持續監控國際政經情勢，配合政府政策滾動檢討，確保國內油品市場供應穩定，並維持亞鄰最低價的競爭優勢。",
+        "en": "CPC Corporation Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Despite market volatility driven by concerns over Middle East shipping security and revised global oil supply forecasts, the government is prioritizing domestic price stability. By expanding tax reductions and having CPC absorb 4.5 TWD per liter for gasoline and 4.2 TWD for diesel, the government aims to shield consumers from inflationary pressures. This marks the 32nd fuel price freeze this year. CPC will continue to monitor global market trends to ensure a stable supply while maintaining competitive fuel prices in the region."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -100,172 +100,84 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "AU",
-      "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-      "publishedAt": "2026-12-20T12:59:12+08:00",
+      "sourceIndex": 20,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+      "publishedAt": "2026-12-19T04:30:13+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "澳洲內政部線上服務遭網路攻擊 官方強調核心系統未受影響",
-        "en": "Australia's Home Affairs Hit by Cyber Attack Affecting Online Services"
+        "zh": "美國制裁古巴金融與能源產業",
+        "en": "US Sanctions Cuban Financial and Energy Entities"
       },
       "summary": {
-        "zh": "澳洲內政部網站傳出遭受網路安全事件波及，部分非核心線上服務暫時受到干擾並正全力修復中。",
-        "en": "Australia's Department of Home Affairs confirmed a cyber incident impacting a limited number of non-core online services, with investigations ongoing."
+        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+        "en": "The U.S. has sanctioned five individuals and eleven entities in Cuba to undermine the regime's control over financial and industrial sectors."
       },
       "content": {
-        "zh": "澳洲內政部官方網站與相關線上服務驚傳遭到網路攻擊，導致部分數位功能運作受阻。事件發生後，相關資安與技術團隊已第一時間介入處理，並對外發布聲明指出，目前受影響的範圍僅限於少數非核心的線上服務，關鍵政府系統與機敏資料庫並未遭到突破或破壞。 這起事件再次凸顯全球政府機關與關鍵基礎設施正面臨嚴峻的網路安全威脅。澳洲當局正積極追查此次網攻的來源與手法，以評估其潛在風險，並強化整體的數位防禦網，確保民眾在使用政府數位服務時的資料安全與系統穩定。",
-        "en": "Australia's Department of Home Affairs confirmed that its website and certain digital platforms were targeted in a cyber incident. Officials stated that the disruption was contained to a limited number of non-core online services, while core government databases and sensitive networks remained secure. Cybersecurity teams are actively responding to the incident to restore full functionality and prevent potential future vulnerabilities."
+        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+        "en": "Secretary of State Marco Rubio has announced sanctions against five individuals and eleven entities in Cuba, pursuant to an executive order signed by President Trump. These targets are primarily involved in Cuba's financial services, industrial manufacturing, and energy sectors. The U.S. alleges that these entities facilitate the regime's control over the economy and threaten U.S. national security. This action is intended to further isolate the Cuban government and restrict its access to international financial resources. By targeting these economic pillars, the U.S. aims to pressure the regime to reform its domestic policies, potentially impacting Cuba's future international trade relations."
       },
       "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-        "publishedAt": "2026-12-20T12:59:12+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "publishedAt": "2026-12-19T04:30:13+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-20-4",
-      "sourceIndex": 14,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "PS",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "加薩走廊寒流侵襲釀悲劇 聯合國證實再傳嬰兒因極端低溫喪生",
-        "en": "Newborn Dies from Extreme Cold as Storms Batter Displacement Sites in Gaza"
-      },
-      "summary": {
-        "zh": "加薩地區流離失所營地遭惡劣天候與極端低溫侵襲，聯合國證實一名十一大嬰兒因失溫不幸夭折。",
-        "en": "The UN reported the tragic death of an 11-day-old baby due to extreme cold exposure in Gaza, marking the second such fatality this winter."
-      },
-      "content": {
-        "zh": "聯合國人道事務協調廳(OCHA)發布最新報告指出，受強烈暴風雨與極端低溫侵襲，加薩走廊內的流離失所營地環境持續惡化。一名僅出生十一天的嬰兒日前因無法抵禦嚴寒而因失溫不幸過世，這也是當地入冬以來發生的第二起類似的兒童凍死悲劇，凸顯出戰亂與惡劣氣候交織下的人道災難。 國際人道組織對此表達高度憂慮，並警告數以萬計生活在簡陋帳篷與臨時避難所的難民，正全面暴露在嚴冬與疾病的雙重威脅中。聯合國持續呼籲外界儘速提供緊急禦寒物資與醫療支援，並保障人道救援物資能夠安全、無礙地送達受災民眾手中。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs reported that an 11-day-old baby died from extreme cold exposure in Gaza, marking the second winter child fatality amid severe storms. Displaced families living in makeshift shelters face dire conditions as harsh weather and inadequate heating threaten thousands of vulnerable lives. The UN continues to press for urgent humanitarian aid access and winter supplies to prevent further tragedies."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 16,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-      "publishedAt": "2026-12-20T10:06:13+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "紐西蘭偏遠地區推動學童免費視力檢測 專家憂心視力問題影響學習",
-        "en": "Opotiki Children Get Free Glasses as Hundreds Wait for Help with Vision"
-      },
-      "summary": {
-        "zh": "紐西蘭一處社區計畫為當地學童提供免費眼鏡，倡議團體指出視力不良已成為阻礙孩童教育發展的潛在危機。",
-        "en": "A community project in New Zealand is providing free glasses to schoolchildren, highlighting widespread and unaddressed vision problems."
-      },
-      "content": {
-        "zh": "紐西蘭奧波蒂基(Opotiki)地區的一項社區公益計畫近期為當地學童發放免費眼鏡，幫助許多因家境或資源不足而無法進行視力矯正的孩子。然而，推動該計畫的組織也敲響警鐘，指出目前仍有數百名學童在等待視力援助，顯示出校園內普遍存在的視力健康問題未獲得足夠重視。 專家與倡議人士強調，視力不良將直接影響學童在課堂上的學習表現與日常參與度。「看不清楚黑板就無法完整參與教育」,這不僅是單純的健康議題，更攸關教育機會的公平性。相關團體呼籲政府與社會各界應擴大對偏鄉兒童醫療與視力保健資源的投入，避免孩童因可治癒的視力問題而喪失學習競爭力。",
-        "en": "A community project in New Zealand's Opotiki area has provided free glasses to local children while raising alarms over widespread, unaddressed vision issues. Organizers noted that hundreds of students are still waiting for help, warning that poor eyesight severely hinders children's ability to participate fully in education. Advocates are calling for greater public health intervention and resources to support underprivileged students facing vision challenges."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-        "publishedAt": "2026-12-20T10:06:13+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
       "sourceIndex": 19,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
-      "publishedAt": "2026-12-18T11:00:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+      "publishedAt": "2026-12-18T15:00:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "經濟部標準局公布市售滑板檢測結果",
-        "en": "MOEA Bureau of Standards Releases Skateboard Safety Test Results"
+        "zh": "投資臺灣方案助攻，尖點與達邁導入AI升級",
+        "en": "Taiwanese Firms Leverage AI for Industrial Upgrading"
       },
       "summary": {
-        "zh": "經濟部標準局與消基會合作檢測市售滑板，確保商品品質與標示符合國家標準。",
-        "en": "The Bureau of Standards, Metrology and Inspection has tested skateboards for safety and labeling compliance to protect consumer rights."
+        "zh": "尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。",
+        "en": "Jian Ding and Taimide Tech are expanding operations in Taiwan, integrating AI into production lines to boost efficiency and sustainability."
       },
       "content": {
-        "zh": "經濟部標準檢驗局近期與消費者文教基金會合作，針對市售滑板進行抽樣檢測。檢測結果顯示，所有滑板在品質項目上均符合國家標準，但在商品檢驗標識與中文標示方面，各有三件商品不符規定。標準局已要求業者限期改正，並對未完成檢驗程序者處以罰鍰。 此類檢測對於保障消費者安全至關重要，特別是針對青少年常用的休閒運動器材。標準局同時呼籲民眾選購時應認明檢驗標識，並配戴適當護具，以降低運動傷害風險。政府透過嚴格的市場監督機制，確保市售商品符合安全規範，維護消費者的權益與健康。",
-        "en": "The Bureau of Standards, Metrology and Inspection (BSMI) in Taiwan, in collaboration with the Consumers' Foundation, recently conducted safety tests on various skateboard brands. While all tested products met national quality standards, several failed to comply with mandatory labeling and inspection mark requirements. The BSMI has ordered manufacturers to rectify these issues and imposed fines on those who failed to complete the necessary certification processes. This initiative is vital for ensuring the safety of recreational equipment used by the public. The government continues to enforce strict market surveillance to protect consumers, urging citizens to verify inspection marks and wear protective gear to minimize injury risks during use."
+        "zh": "投資臺灣事務所通過尖點科技與達邁科技的擴大投資案。尖點科技規劃於桃園與新北增設智能化產線，導入AI設計開發數據系統，以滿足高階PCB與IC載板市場需求；達邁科技則投入9.5億元升級新竹產線，並運用AI平台優化製程管理，提升聚醯亞胺薄膜的生產效率。 這兩家企業的投資案不僅強化了臺灣在電子材料與精密加工領域的供應鏈優勢，更透過導入AI技術與綠色節能設施，實現產業升級與減碳目標。截至目前，投資臺灣三大方案已吸引超過3兆元資金，創造大量就業機會，顯示臺灣科技產業在面對全球競爭時，正積極透過數位轉型與智慧製造鞏固核心競爭力。",
+        "en": "The 'Invest in Taiwan' office has approved expansion plans for Jian Ding Technology and Taimide Tech. Jian Ding plans to establish intelligent production lines in Taoyuan and New Taipei, integrating AI to meet the growing demand for high-end PCB and IC substrate manufacturing. Meanwhile, Taimide Tech is investing 950 million TWD to upgrade its Hsinchu facility, utilizing AI platforms to optimize production efficiency for polyimide films. These investments strengthen Taiwan's supply chain in electronic materials and precision manufacturing. By adopting AI and green energy solutions, these firms are enhancing their competitiveness and sustainability, contributing to the broader success of the 'Invest in Taiwan' initiative."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
-        "publishedAt": "2026-12-18T11:00:00+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "publishedAt": "2026-12-18T15:00:00+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -275,93 +187,181 @@
       }
     },
     {
-      "id": "2026-12-20-7",
-      "sourceIndex": 21,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "DE",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:16:49+08:00",
+      "id": "2026-12-20-5",
+      "sourceIndex": 15,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "德國各邦支持評估極右翼政黨AfD禁令",
-        "en": "German States Back Commission to Assess AfD Ban"
+        "zh": "肯亞癌症患者面臨沉重財務負擔",
+        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
       },
       "summary": {
-        "zh": "德國16個邦中有12個支持成立委員會，評估憲法框架下禁止極右翼AfD政黨的可能性。",
-        "en": "Twelve of Germany's 16 states have agreed to form a commission to explore the constitutional feasibility of banning the far-right AfD party."
+        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
       },
       "content": {
-        "zh": "德國16個邦中有12個邦政府，近期表態支持成立一個專門委員會，旨在評估在現行憲法框架下，是否有足夠的法律依據禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉反映了德國政界對於該黨政治言論及其對民主體制潛在威脅的深切擔憂。 該委員會將進行嚴謹的法律評估，探討AfD的活動是否觸犯了德國憲法對於民主秩序的保護條款。這項程序凸顯了德國在維護政治自由與捍衛民主價值之間所面臨的艱難平衡。評估結果將對德國未來的政治版圖產生重大影響，並成為歐洲各國處理極右翼勢力崛起的重要參考案例。",
-        "en": "Twelve out of Germany's 16 federal states have officially backed the formation of a commission to investigate whether a ban on the far-right Alternative for Germany (AfD) party is constitutionally permissible. This move comes amid growing concerns regarding the party's political rhetoric and its impact on democratic institutions. The commission will conduct a thorough legal assessment to determine if the AfD's activities violate the German constitution. This process highlights the ongoing debate within Germany about how to balance political freedom with the protection of democratic values. The outcome of this assessment could have significant implications for the country's political landscape and the future of far-right movements in Europe."
+        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:16:49+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
         "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 5,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "FJ",
+      "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+      "publishedAt": "2026-12-20T13:15:56+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "前斐濟短跑選手致力培育庫克群島新秀",
+        "en": "Former Fijian Sprinter Coaches Next Generation in Cook Islands"
+      },
+      "summary": {
+        "zh": "前斐濟短跑選手Sera Tuinalase轉任教練，專注於發掘並培育庫克群島的下一代田徑人才。",
+        "en": "Sera Tuinalase, a former Fijian sprinter, is now coaching young athletes in the Cook Islands to build a strong future for the sport."
+      },
+      "content": {
+        "zh": "前斐濟短跑名將Sera Tuinalase目前在庫克群島擔任田徑教練，致力於培育當地的年輕運動員。她希望透過自身的專業經驗，協助這些年輕選手提升技術，並為庫克群島的田徑運動注入新活力，讓他們能在未來的國際賽事中傳承運動精神。 Tuinalase強調，培養運動員不僅是為了競技成績，更是為了建立他們的自信心與紀律。她正積極發掘島上的潛力新秀，並規劃系統性的訓練課程。這項計畫不僅對庫克群島的體育發展具有重要意義，也展現了太平洋島國運動員之間跨國界的經驗傳承與合作，為區域體育文化交流增添了正面影響。",
+        "en": "Former Fijian sprinter Sera Tuinalase is currently working as an athletics coach in the Cook Islands, focusing on developing the next generation of local talent. She aims to leverage her professional experience to help young athletes improve their skills and bring new energy to the sport, ensuring a strong future for Cook Islands athletics on the international stage. Tuinalase emphasizes that coaching is not just about competitive results but also about building confidence and discipline. Her systematic training programs are crucial for the development of sports in the Cook Islands and highlight the spirit of collaboration and knowledge sharing among Pacific Island athletes."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "publishedAt": "2026-12-20T13:15:56+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-7",
+      "sourceIndex": 16,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+      "publishedAt": "2026-12-20T12:57:29+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭但尼丁發生硫酸外洩事故",
+        "en": "Sulphuric Acid Spill Closes Highway in Dunedin"
+      },
+      "summary": {
+        "zh": "紐西蘭但尼丁市發生大量硫酸外洩，導致高速公路部分路段封閉並緊急疏散周邊建築。",
+        "en": "Hundreds of litres of sulphuric acid spilled onto a major highway in Dunedin, forcing evacuations and road closures."
+      },
+      "content": {
+        "zh": "紐西蘭但尼丁市近日發生一起嚴重的化學品外洩事故，數百公升的硫酸傾倒在國道一號(SH1)路段。當地緊急救援部門迅速介入，封鎖了受影響的高速公路區域，並對周邊建築物內的民眾進行緊急疏散，以防止化學灼傷與毒氣吸入風險。 這起事故對當地交通造成嚴重干擾，相關單位正全力進行清理與環境評估工作。硫酸屬於高腐蝕性物質，處理過程極為謹慎，當局呼籲民眾避開該區域，並密切關注官方發布的環境安全警示。此次事件再次提醒了工業化學品在運輸與儲存過程中，對於公共安全與環境保護的潛在威脅。",
+        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of litres of sulphuric acid leaked onto State Highway 1. Emergency services immediately cordoned off the area and evacuated nearby buildings to mitigate the risk of chemical exposure and environmental contamination. The spill has caused significant disruption to local traffic, with authorities working to contain the hazardous material. The cleanup process is being handled with extreme caution due to the highly corrosive nature of the acid. Officials have urged the public to avoid the vicinity while environmental assessments are conducted to ensure the safety of the surrounding area and the long-term impact of the spill."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
       }
     }
   ],
   "stories": [
     {
       "id": "2026-12-20-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "RO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "sourceIndex": 27,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Asia",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+      "publishedAt": "2026-12-19T01:41:01+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "羅馬尼亞指控俄軍攻擊黑海貨輪 引發歐洲地緣政治高度緊張",
-        "en": "Romania Accuses Russia of Attacking Cargo Ships in NATO Waters"
+        "zh": "美國擴大制裁伊朗石油貿易",
+        "en": "US Expands Sanctions on Iranian Petroleum Trade"
       },
       "summary": {
-        "zh": "羅馬尼亞政府指控俄羅斯在北約領海內攻擊三艘貨輪，加劇歐洲對烏克蘭盟國的安全擔憂。",
-        "en": "Romania has accused Russia of targeting three cargo ships within NATO territorial waters, escalating security tensions across Europe regarding support for Ukraine."
+        "zh": "美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。",
+        "en": "The US has imposed new sanctions on entities involved in Iran's petroleum and petrochemical trade to disrupt funding for regional instability."
       },
       "content": {
-        "zh": "羅馬尼亞官方近日公開指控，俄羅斯軍方在該國領海內對三艘商用貨輪發動攻擊。此一事件打破了以往衝突多局限於烏克蘭本土的態勢，首次直接波及北約成員國的領海水域，引發歐洲各國高度警惕與強烈譴責，擔憂莫斯科當局正在擴大對挺烏國家的軍事施壓與海上封鎖行動。 這起攻擊事件凸顯了黑海航行安全正遭受嚴重威脅，不僅對區域內的國際航運與貿易造成實質阻礙，更大幅升高了北約與俄羅斯之間正面衝突的風險。隨著局勢不斷惡化，西方盟國正研擬更嚴厲的防禦與因應措施，以遏止類似侵犯主權與國際法的水域攻擊再度發生。",
-        "en": "Romanian authorities have publicly accused the Russian military of attacking three commercial cargo ships within the country's territorial waters. This incident marks a significant escalation by extending the conflict beyond Ukraine's immediate borders into NATO waters, triggering severe security concerns across Europe. Western allies are closely monitoring the situation as maritime safety in the Black Sea deteriorates, posing direct challenges to international shipping routes and raising the stakes in the ongoing confrontation between NATO and Moscow."
+        "zh": "美國國務院宣布針對伊朗的石油與石化產品貿易實施新一輪制裁，這是「經濟放逐行動」的一部分。美方指控伊朗政權利用這些非法貿易所得的資金，在區域內支持恐怖主義活動並壓迫國內民眾。透過切斷這些經濟命脈，美國試圖削弱伊朗政權的對外擴張能力，並對其破壞區域穩定的行為施加壓力。 此舉顯示美國在中東地區的強硬外交立場，試圖透過金融手段孤立伊朗。對於國際市場而言，此舉可能進一步加劇中東地緣政治的緊張局勢，並對全球能源供應的穩定性帶來潛在風險，各國將密切關注伊朗後續的報復措施以及對國際油價的連鎖反應。",
+        "en": "The U.S. Department of State has announced a new round of sanctions targeting Iran's petroleum and petrochemical trade as part of 'Operation Economic Outcast.' Washington accuses the Iranian regime of using illicit revenues from these exports to fund terrorism and suppress domestic dissent. By severing these economic lifelines, the U.S. aims to weaken the regime's capacity for regional aggression. This move underscores a hardening of U.S. foreign policy in the Middle East, potentially increasing geopolitical tensions. International markets are closely monitoring the situation, as the sanctions could disrupt global energy supplies and trigger retaliatory measures from Tehran, further complicating the already volatile regional security landscape."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T01:22:40+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+        "publishedAt": "2026-12-19T01:41:01+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
@@ -371,35 +371,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-      "publishedAt": "2026-12-18T21:59:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "能源與物價",
+        "en": "Energy & prices"
       },
       "title": {
-        "zh": "台南百貨公司發生無預警跳電 經濟部證實為用戶內部設備故障",
-        "en": "Department of Economic Affairs Clarifies Tainan Department Store Power Outage"
+        "zh": "台灣油價維持凍漲，中油吸收逾四元成本",
+        "en": "Taiwan Freezes Fuel Prices to Curb Inflation"
       },
       "summary": {
-        "zh": "台南市一間百貨公司傳出跳電事故，經濟部與台電查證後確認供電正常，主因係用戶自備開關設備跳脫所致。",
-        "en": "The Ministry of Economic Affairs confirmed that a power outage at a Tainan department store was caused by internal equipment failure rather than grid issues."
+        "zh": "受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。",
+        "en": "CPC Corporation Taiwan has frozen fuel prices for the 32nd time this year, absorbing significant costs to maintain domestic price stability."
       },
       "content": {
-        "zh": "台南市某大型百貨公司於上午突發跳電事故，引發外界對局部供電穩定性的關注。經濟部隨即透過台電展開調查，並對外澄清台電整體的供電系統完全正常。經實地了解與技術檢測後，確認跳電原因並非台電輸配電網出問題，而是該百貨公司內部自備的開關設備發生跳脫所致，隨後由業者自行完成修復並恢復供電。 經濟部同時指出，該百貨公司在過去一年內已多次發生類似內部設備故障導致的停電狀況，因此特別呼籲各大型營業場所應落實自有電力與開關設備的定期檢查及維護工作。這不僅有助於保障營業場所自身的用電安全與消費品質，也能避免因內部設備問題而引發不必要的社會大眾疑慮。",
-        "en": "A department store in Tainan experienced a sudden power outage, prompting immediate investigation by the Ministry of Economic Affairs and Taipower. Authorities confirmed that the regional power grid was operating normally and that the incident was triggered by the failure of the store's own internal switchgear rather than a supply disruption. The issue was resolved after the user repaired the equipment. Officials emphasized the importance of regular private facility maintenance to prevent similar internal incidents from recurring."
+        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。儘管國際能源總署調降明年全球石油過剩量，且中東海域油輪遇襲風險增加導致油價震盪，但為照顧民生並平穩物價，政府採取擴大貨物稅減徵及中油加碼吸收措施，合計汽油每公升吸收4.5元、柴油吸收4.2元。 這是國內油價今年第32度凍漲。此政策旨在減輕民眾與企業的能源成本負擔，避免國際油價波動直接衝擊國內物價水準。中油表示將持續監控國際政經情勢，配合政府政策滾動檢討，確保國內油品市場供應穩定，並維持亞鄰最低價的競爭優勢。",
+        "en": "CPC Corporation Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Despite market volatility driven by concerns over Middle East shipping security and revised global oil supply forecasts, the government is prioritizing domestic price stability. By expanding tax reductions and having CPC absorb 4.5 TWD per liter for gasoline and 4.2 TWD for diesel, the government aims to shield consumers from inflationary pressures. This marks the 32nd fuel price freeze this year. CPC will continue to monitor global market trends to ensure a stable supply while maintaining competitive fuel prices in the region."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
-        "publishedAt": "2026-12-18T21:59:00+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124895",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -410,172 +410,84 @@
     },
     {
       "id": "2026-12-20-3",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "AU",
-      "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-      "publishedAt": "2026-12-20T12:59:12+08:00",
+      "sourceIndex": 20,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+      "publishedAt": "2026-12-19T04:30:13+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "澳洲內政部線上服務遭網路攻擊 官方強調核心系統未受影響",
-        "en": "Australia's Home Affairs Hit by Cyber Attack Affecting Online Services"
+        "zh": "美國制裁古巴金融與能源產業",
+        "en": "US Sanctions Cuban Financial and Energy Entities"
       },
       "summary": {
-        "zh": "澳洲內政部網站傳出遭受網路安全事件波及，部分非核心線上服務暫時受到干擾並正全力修復中。",
-        "en": "Australia's Department of Home Affairs confirmed a cyber incident impacting a limited number of non-core online services, with investigations ongoing."
+        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+        "en": "The U.S. has sanctioned five individuals and eleven entities in Cuba to undermine the regime's control over financial and industrial sectors."
       },
       "content": {
-        "zh": "澳洲內政部官方網站與相關線上服務驚傳遭到網路攻擊，導致部分數位功能運作受阻。事件發生後，相關資安與技術團隊已第一時間介入處理，並對外發布聲明指出，目前受影響的範圍僅限於少數非核心的線上服務，關鍵政府系統與機敏資料庫並未遭到突破或破壞。 這起事件再次凸顯全球政府機關與關鍵基礎設施正面臨嚴峻的網路安全威脅。澳洲當局正積極追查此次網攻的來源與手法，以評估其潛在風險，並強化整體的數位防禦網，確保民眾在使用政府數位服務時的資料安全與系統穩定。",
-        "en": "Australia's Department of Home Affairs confirmed that its website and certain digital platforms were targeted in a cyber incident. Officials stated that the disruption was contained to a limited number of non-core online services, while core government databases and sensitive networks remained secure. Cybersecurity teams are actively responding to the incident to restore full functionality and prevent potential future vulnerabilities."
+        "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+        "en": "Secretary of State Marco Rubio has announced sanctions against five individuals and eleven entities in Cuba, pursuant to an executive order signed by President Trump. These targets are primarily involved in Cuba's financial services, industrial manufacturing, and energy sectors. The U.S. alleges that these entities facilitate the regime's control over the economy and threaten U.S. national security. This action is intended to further isolate the Cuban government and restrict its access to international financial resources. By targeting these economic pillars, the U.S. aims to pressure the regime to reform its domestic policies, potentially impacting Cuba's future international trade relations."
       },
       "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-        "publishedAt": "2026-12-20T12:59:12+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "publishedAt": "2026-12-19T04:30:13+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-20-4",
-      "sourceIndex": 14,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "PS",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "加薩走廊寒流侵襲釀悲劇 聯合國證實再傳嬰兒因極端低溫喪生",
-        "en": "Newborn Dies from Extreme Cold as Storms Batter Displacement Sites in Gaza"
-      },
-      "summary": {
-        "zh": "加薩地區流離失所營地遭惡劣天候與極端低溫侵襲，聯合國證實一名十一大嬰兒因失溫不幸夭折。",
-        "en": "The UN reported the tragic death of an 11-day-old baby due to extreme cold exposure in Gaza, marking the second such fatality this winter."
-      },
-      "content": {
-        "zh": "聯合國人道事務協調廳(OCHA)發布最新報告指出，受強烈暴風雨與極端低溫侵襲，加薩走廊內的流離失所營地環境持續惡化。一名僅出生十一天的嬰兒日前因無法抵禦嚴寒而因失溫不幸過世，這也是當地入冬以來發生的第二起類似的兒童凍死悲劇，凸顯出戰亂與惡劣氣候交織下的人道災難。 國際人道組織對此表達高度憂慮，並警告數以萬計生活在簡陋帳篷與臨時避難所的難民，正全面暴露在嚴冬與疾病的雙重威脅中。聯合國持續呼籲外界儘速提供緊急禦寒物資與醫療支援，並保障人道救援物資能夠安全、無礙地送達受災民眾手中。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs reported that an 11-day-old baby died from extreme cold exposure in Gaza, marking the second winter child fatality amid severe storms. Displaced families living in makeshift shelters face dire conditions as harsh weather and inadequate heating threaten thousands of vulnerable lives. The UN continues to press for urgent humanitarian aid access and winter supplies to prevent further tragedies."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-5",
-      "sourceIndex": 16,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-      "publishedAt": "2026-12-20T10:06:13+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "紐西蘭偏遠地區推動學童免費視力檢測 專家憂心視力問題影響學習",
-        "en": "Opotiki Children Get Free Glasses as Hundreds Wait for Help with Vision"
-      },
-      "summary": {
-        "zh": "紐西蘭一處社區計畫為當地學童提供免費眼鏡，倡議團體指出視力不良已成為阻礙孩童教育發展的潛在危機。",
-        "en": "A community project in New Zealand is providing free glasses to schoolchildren, highlighting widespread and unaddressed vision problems."
-      },
-      "content": {
-        "zh": "紐西蘭奧波蒂基(Opotiki)地區的一項社區公益計畫近期為當地學童發放免費眼鏡，幫助許多因家境或資源不足而無法進行視力矯正的孩子。然而，推動該計畫的組織也敲響警鐘，指出目前仍有數百名學童在等待視力援助，顯示出校園內普遍存在的視力健康問題未獲得足夠重視。 專家與倡議人士強調，視力不良將直接影響學童在課堂上的學習表現與日常參與度。「看不清楚黑板就無法完整參與教育」,這不僅是單純的健康議題，更攸關教育機會的公平性。相關團體呼籲政府與社會各界應擴大對偏鄉兒童醫療與視力保健資源的投入，避免孩童因可治癒的視力問題而喪失學習競爭力。",
-        "en": "A community project in New Zealand's Opotiki area has provided free glasses to local children while raising alarms over widespread, unaddressed vision issues. Organizers noted that hundreds of students are still waiting for help, warning that poor eyesight severely hinders children's ability to participate fully in education. Advocates are calling for greater public health intervention and resources to support underprivileged students facing vision challenges."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-        "publishedAt": "2026-12-20T10:06:13+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-20-6",
       "sourceIndex": 19,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
-      "publishedAt": "2026-12-18T11:00:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+      "publishedAt": "2026-12-18T15:00:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "經濟部標準局公布市售滑板檢測結果",
-        "en": "MOEA Bureau of Standards Releases Skateboard Safety Test Results"
+        "zh": "投資臺灣方案助攻，尖點與達邁導入AI升級",
+        "en": "Taiwanese Firms Leverage AI for Industrial Upgrading"
       },
       "summary": {
-        "zh": "經濟部標準局與消基會合作檢測市售滑板，確保商品品質與標示符合國家標準。",
-        "en": "The Bureau of Standards, Metrology and Inspection has tested skateboards for safety and labeling compliance to protect consumer rights."
+        "zh": "尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。",
+        "en": "Jian Ding and Taimide Tech are expanding operations in Taiwan, integrating AI into production lines to boost efficiency and sustainability."
       },
       "content": {
-        "zh": "經濟部標準檢驗局近期與消費者文教基金會合作，針對市售滑板進行抽樣檢測。檢測結果顯示，所有滑板在品質項目上均符合國家標準，但在商品檢驗標識與中文標示方面，各有三件商品不符規定。標準局已要求業者限期改正，並對未完成檢驗程序者處以罰鍰。 此類檢測對於保障消費者安全至關重要，特別是針對青少年常用的休閒運動器材。標準局同時呼籲民眾選購時應認明檢驗標識，並配戴適當護具，以降低運動傷害風險。政府透過嚴格的市場監督機制，確保市售商品符合安全規範，維護消費者的權益與健康。",
-        "en": "The Bureau of Standards, Metrology and Inspection (BSMI) in Taiwan, in collaboration with the Consumers' Foundation, recently conducted safety tests on various skateboard brands. While all tested products met national quality standards, several failed to comply with mandatory labeling and inspection mark requirements. The BSMI has ordered manufacturers to rectify these issues and imposed fines on those who failed to complete the necessary certification processes. This initiative is vital for ensuring the safety of recreational equipment used by the public. The government continues to enforce strict market surveillance to protect consumers, urging citizens to verify inspection marks and wear protective gear to minimize injury risks during use."
+        "zh": "投資臺灣事務所通過尖點科技與達邁科技的擴大投資案。尖點科技規劃於桃園與新北增設智能化產線，導入AI設計開發數據系統，以滿足高階PCB與IC載板市場需求；達邁科技則投入9.5億元升級新竹產線，並運用AI平台優化製程管理，提升聚醯亞胺薄膜的生產效率。 這兩家企業的投資案不僅強化了臺灣在電子材料與精密加工領域的供應鏈優勢，更透過導入AI技術與綠色節能設施，實現產業升級與減碳目標。截至目前，投資臺灣三大方案已吸引超過3兆元資金，創造大量就業機會，顯示臺灣科技產業在面對全球競爭時，正積極透過數位轉型與智慧製造鞏固核心競爭力。",
+        "en": "The 'Invest in Taiwan' office has approved expansion plans for Jian Ding Technology and Taimide Tech. Jian Ding plans to establish intelligent production lines in Taoyuan and New Taipei, integrating AI to meet the growing demand for high-end PCB and IC substrate manufacturing. Meanwhile, Taimide Tech is investing 950 million TWD to upgrade its Hsinchu facility, utilizing AI platforms to optimize production efficiency for polyimide films. These investments strengthen Taiwan's supply chain in electronic materials and precision manufacturing. By adopting AI and green energy solutions, these firms are enhancing their competitiveness and sustainability, contributing to the broader success of the 'Invest in Taiwan' initiative."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
-        "publishedAt": "2026-12-18T11:00:00+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "publishedAt": "2026-12-18T15:00:00+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124886",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -585,63 +497,151 @@
       }
     },
     {
-      "id": "2026-12-20-7",
-      "sourceIndex": 21,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "DE",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:16:49+08:00",
+      "id": "2026-12-20-5",
+      "sourceIndex": 15,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:28:59+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "德國各邦支持評估極右翼政黨AfD禁令",
-        "en": "German States Back Commission to Assess AfD Ban"
+        "zh": "肯亞癌症患者面臨沉重財務負擔",
+        "en": "Kenyan Cancer Patients Struggle with Financial Burden"
       },
       "summary": {
-        "zh": "德國16個邦中有12個支持成立委員會，評估憲法框架下禁止極右翼AfD政黨的可能性。",
-        "en": "Twelve of Germany's 16 states have agreed to form a commission to explore the constitutional feasibility of banning the far-right AfD party."
+        "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+        "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
       },
       "content": {
-        "zh": "德國16個邦中有12個邦政府，近期表態支持成立一個專門委員會，旨在評估在現行憲法框架下，是否有足夠的法律依據禁止極右翼政黨「德國另類選擇黨」(AfD)。此舉反映了德國政界對於該黨政治言論及其對民主體制潛在威脅的深切擔憂。 該委員會將進行嚴謹的法律評估，探討AfD的活動是否觸犯了德國憲法對於民主秩序的保護條款。這項程序凸顯了德國在維護政治自由與捍衛民主價值之間所面臨的艱難平衡。評估結果將對德國未來的政治版圖產生重大影響，並成為歐洲各國處理極右翼勢力崛起的重要參考案例。",
-        "en": "Twelve out of Germany's 16 federal states have officially backed the formation of a commission to investigate whether a ban on the far-right Alternative for Germany (AfD) party is constitutionally permissible. This move comes amid growing concerns regarding the party's political rhetoric and its impact on democratic institutions. The commission will conduct a thorough legal assessment to determine if the AfD's activities violate the German constitution. This process highlights the ongoing debate within Germany about how to balance political freedom with the protection of democratic values. The outcome of this assessment could have significant implications for the country's political landscape and the future of far-right movements in Europe."
+        "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+        "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:16:49+08:00",
-        "accessedAt": "2026-12-20T13:31:49+08:00",
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
         "license": "來源網站條款，請以原始來源頁為準"
       }
+    },
+    {
+      "id": "2026-12-20-6",
+      "sourceIndex": 5,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "FJ",
+      "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+      "publishedAt": "2026-12-20T13:15:56+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "前斐濟短跑選手致力培育庫克群島新秀",
+        "en": "Former Fijian Sprinter Coaches Next Generation in Cook Islands"
+      },
+      "summary": {
+        "zh": "前斐濟短跑選手Sera Tuinalase轉任教練，專注於發掘並培育庫克群島的下一代田徑人才。",
+        "en": "Sera Tuinalase, a former Fijian sprinter, is now coaching young athletes in the Cook Islands to build a strong future for the sport."
+      },
+      "content": {
+        "zh": "前斐濟短跑名將Sera Tuinalase目前在庫克群島擔任田徑教練，致力於培育當地的年輕運動員。她希望透過自身的專業經驗，協助這些年輕選手提升技術，並為庫克群島的田徑運動注入新活力，讓他們能在未來的國際賽事中傳承運動精神。 Tuinalase強調，培養運動員不僅是為了競技成績，更是為了建立他們的自信心與紀律。她正積極發掘島上的潛力新秀，並規劃系統性的訓練課程。這項計畫不僅對庫克群島的體育發展具有重要意義，也展現了太平洋島國運動員之間跨國界的經驗傳承與合作，為區域體育文化交流增添了正面影響。",
+        "en": "Former Fijian sprinter Sera Tuinalase is currently working as an athletics coach in the Cook Islands, focusing on developing the next generation of local talent. She aims to leverage her professional experience to help young athletes improve their skills and bring new energy to the sport, ensuring a strong future for Cook Islands athletics on the international stage. Tuinalase emphasizes that coaching is not just about competitive results but also about building confidence and discipline. Her systematic training programs are crucial for the development of sports in the Cook Islands and highlight the spirit of collaboration and knowledge sharing among Pacific Island athletes."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "publishedAt": "2026-12-20T13:15:56+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-20-7",
+      "sourceIndex": 16,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+      "publishedAt": "2026-12-20T12:57:29+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭但尼丁發生硫酸外洩事故",
+        "en": "Sulphuric Acid Spill Closes Highway in Dunedin"
+      },
+      "summary": {
+        "zh": "紐西蘭但尼丁市發生大量硫酸外洩，導致高速公路部分路段封閉並緊急疏散周邊建築。",
+        "en": "Hundreds of litres of sulphuric acid spilled onto a major highway in Dunedin, forcing evacuations and road closures."
+      },
+      "content": {
+        "zh": "紐西蘭但尼丁市近日發生一起嚴重的化學品外洩事故，數百公升的硫酸傾倒在國道一號(SH1)路段。當地緊急救援部門迅速介入，封鎖了受影響的高速公路區域，並對周邊建築物內的民眾進行緊急疏散，以防止化學灼傷與毒氣吸入風險。 這起事故對當地交通造成嚴重干擾，相關單位正全力進行清理與環境評估工作。硫酸屬於高腐蝕性物質，處理過程極為謹慎，當局呼籲民眾避開該區域，並密切關注官方發布的環境安全警示。此次事件再次提醒了工業化學品在運輸與儲存過程中，對於公共安全與環境保護的潛在威脅。",
+        "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of litres of sulphuric acid leaked onto State Highway 1. Emergency services immediately cordoned off the area and evacuated nearby buildings to mitigate the risk of chemical exposure and environmental contamination. The spill has caused significant disruption to local traffic, with authorities working to contain the hazardous material. The cleanup process is being handled with extreme caution due to the highly corrosive nature of the acid. Officials have urged the public to avoid the vicinity while environmental assessments are conducted to ensure the safety of the surrounding area and the long-term impact of the spill."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "accessedAt": "2026-12-20T13:49:48+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】美國對伊朗實施能源制裁，可能導致國際油價波動，進而影響台灣能源進口成本與物價穩定。",
-    "energy": "【直接影響】政府推動滑板安全檢測，直接保障台灣消費者的運動安全，並規範業者提升商品品質。",
-    "finance": "【無直接關聯】美國對古巴的制裁主要針對其內部金融與工業部門，與台灣的貿易往來路徑極少，無直接經濟傳導。",
-    "tech": "【直接影響】行政院推動AI導入公共服務，直接提升台灣政府行政效率，並帶動國內AI產業技術應用與發展。",
-    "conclusion": "本版新聞顯示台灣在能源成本與科技應用上受國際局勢與政策推動影響，政府透過嚴格監管與技術升級，積極應對外部挑戰並提升內部服務效能。"
+    "security": "【間接影響】因為本版安全與外交新聞「美國制裁古巴金融與能源產業」(美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】因為本版能源與物價新聞「台灣油價維持凍漲，中油吸收逾四元成本」(受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】因為本版金融與貿易新聞「美國擴大制裁伊朗石油貿易」(美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】因為本版科技與供應鏈新聞「投資臺灣方案助攻，尖點與達邁導入AI升級」(尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "台灣目前主要受能源價格平穩政策保護，地緣政治風險對台影響有限。"
   },
   "taiwanImpactEn": {
-    "security": "This edition's story \"Romania Accuses Russia of Attacking Cargo Ships in NATO Waters\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Direct impact] The government's safety testing of skateboards directly protects Taiwanese consumers and forces manufacturers to improve product quality.",
-    "finance": "This edition's story \"Department of Economic Affairs Clarifies Tainan Department Store Power Outage\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "This edition's story \"Australia's Home Affairs Hit by Cyber Attack Affecting Online Services\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "conclusion": "The news indicates that Taiwan is influenced by global geopolitical shifts in energy costs and domestic policy-driven technological advancements, with the government actively addressing challenges through regulation and innovation."
+    "security": "This edition's story \"US Sanctions Cuban Financial and Energy Entities\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Direct impact] The CPC Corporation's price freeze policy directly mitigates inflationary pressure on transportation and production costs in Taiwan.",
+    "finance": "This edition's story \"US Expands Sanctions on Iranian Petroleum Trade\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "This edition's story \"Taiwanese Firms Leverage AI for Industrial Upgrading\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "Taiwan is currently protected by energy price stabilization policies, with limited direct impact from global geopolitical risks."
   },
   "fallbackUsed": false,
   "fallbackCount": 0,

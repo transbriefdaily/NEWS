@@ -7,6 +7,655 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-20T13:49:48+08:00",
+    "date": "2026-12-20",
+    "hook": "全球地緣政治緊張與能源供應鏈變動持續，美國對伊朗與古巴實施新制裁，同時台灣中油維持油價凍漲以平抑民生通膨。",
+    "newsList": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 27,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "Asia",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+        "publishedAt": "2026-12-19T01:41:01+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國擴大制裁伊朗石油貿易",
+          "en": "US Expands Sanctions on Iranian Petroleum Trade"
+        },
+        "summary": {
+          "zh": "美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。",
+          "en": "The US has imposed new sanctions on entities involved in Iran's petroleum and petrochemical trade to disrupt funding for regional instability."
+        },
+        "content": {
+          "zh": "美國國務院宣布針對伊朗的石油與石化產品貿易實施新一輪制裁，這是「經濟放逐行動」的一部分。美方指控伊朗政權利用這些非法貿易所得的資金，在區域內支持恐怖主義活動並壓迫國內民眾。透過切斷這些經濟命脈，美國試圖削弱伊朗政權的對外擴張能力，並對其破壞區域穩定的行為施加壓力。 此舉顯示美國在中東地區的強硬外交立場，試圖透過金融手段孤立伊朗。對於國際市場而言，此舉可能進一步加劇中東地緣政治的緊張局勢，並對全球能源供應的穩定性帶來潛在風險，各國將密切關注伊朗後續的報復措施以及對國際油價的連鎖反應。",
+          "en": "The U.S. Department of State has announced a new round of sanctions targeting Iran's petroleum and petrochemical trade as part of 'Operation Economic Outcast.' Washington accuses the Iranian regime of using illicit revenues from these exports to fund terrorism and suppress domestic dissent. By severing these economic lifelines, the U.S. aims to weaken the regime's capacity for regional aggression. This move underscores a hardening of U.S. foreign policy in the Middle East, potentially increasing geopolitical tensions. International markets are closely monitoring the situation, as the sanctions could disrupt global energy supplies and trigger retaliatory measures from Tehran, further complicating the already volatile regional security landscape."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+          "publishedAt": "2026-12-19T01:41:01+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台灣油價維持凍漲，中油吸收逾四元成本",
+          "en": "Taiwan Freezes Fuel Prices to Curb Inflation"
+        },
+        "summary": {
+          "zh": "受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。",
+          "en": "CPC Corporation Taiwan has frozen fuel prices for the 32nd time this year, absorbing significant costs to maintain domestic price stability."
+        },
+        "content": {
+          "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。儘管國際能源總署調降明年全球石油過剩量，且中東海域油輪遇襲風險增加導致油價震盪，但為照顧民生並平穩物價，政府採取擴大貨物稅減徵及中油加碼吸收措施，合計汽油每公升吸收4.5元、柴油吸收4.2元。 這是國內油價今年第32度凍漲。此政策旨在減輕民眾與企業的能源成本負擔，避免國際油價波動直接衝擊國內物價水準。中油表示將持續監控國際政經情勢，配合政府政策滾動檢討，確保國內油品市場供應穩定，並維持亞鄰最低價的競爭優勢。",
+          "en": "CPC Corporation Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Despite market volatility driven by concerns over Middle East shipping security and revised global oil supply forecasts, the government is prioritizing domestic price stability. By expanding tax reductions and having CPC absorb 4.5 TWD per liter for gasoline and 4.2 TWD for diesel, the government aims to shield consumers from inflationary pressures. This marks the 32nd fuel price freeze this year. CPC will continue to monitor global market trends to ensure a stable supply while maintaining competitive fuel prices in the region."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 20,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "publishedAt": "2026-12-19T04:30:13+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國制裁古巴金融與能源產業",
+          "en": "US Sanctions Cuban Financial and Energy Entities"
+        },
+        "summary": {
+          "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+          "en": "The U.S. has sanctioned five individuals and eleven entities in Cuba to undermine the regime's control over financial and industrial sectors."
+        },
+        "content": {
+          "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+          "en": "Secretary of State Marco Rubio has announced sanctions against five individuals and eleven entities in Cuba, pursuant to an executive order signed by President Trump. These targets are primarily involved in Cuba's financial services, industrial manufacturing, and energy sectors. The U.S. alleges that these entities facilitate the regime's control over the economy and threaten U.S. national security. This action is intended to further isolate the Cuban government and restrict its access to international financial resources. By targeting these economic pillars, the U.S. aims to pressure the regime to reform its domestic policies, potentially impacting Cuba's future international trade relations."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+          "publishedAt": "2026-12-19T04:30:13+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 19,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "publishedAt": "2026-12-18T15:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "投資臺灣方案助攻，尖點與達邁導入AI升級",
+          "en": "Taiwanese Firms Leverage AI for Industrial Upgrading"
+        },
+        "summary": {
+          "zh": "尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。",
+          "en": "Jian Ding and Taimide Tech are expanding operations in Taiwan, integrating AI into production lines to boost efficiency and sustainability."
+        },
+        "content": {
+          "zh": "投資臺灣事務所通過尖點科技與達邁科技的擴大投資案。尖點科技規劃於桃園與新北增設智能化產線，導入AI設計開發數據系統，以滿足高階PCB與IC載板市場需求；達邁科技則投入9.5億元升級新竹產線，並運用AI平台優化製程管理，提升聚醯亞胺薄膜的生產效率。 這兩家企業的投資案不僅強化了臺灣在電子材料與精密加工領域的供應鏈優勢，更透過導入AI技術與綠色節能設施，實現產業升級與減碳目標。截至目前，投資臺灣三大方案已吸引超過3兆元資金，創造大量就業機會，顯示臺灣科技產業在面對全球競爭時，正積極透過數位轉型與智慧製造鞏固核心競爭力。",
+          "en": "The 'Invest in Taiwan' office has approved expansion plans for Jian Ding Technology and Taimide Tech. Jian Ding plans to establish intelligent production lines in Taoyuan and New Taipei, integrating AI to meet the growing demand for high-end PCB and IC substrate manufacturing. Meanwhile, Taimide Tech is investing 950 million TWD to upgrade its Hsinchu facility, utilizing AI platforms to optimize production efficiency for polyimide films. These investments strengthen Taiwan's supply chain in electronic materials and precision manufacturing. By adopting AI and green energy solutions, these firms are enhancing their competitiveness and sustainability, contributing to the broader success of the 'Invest in Taiwan' initiative."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+          "publishedAt": "2026-12-18T15:00:00+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 15,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔",
+          "en": "Kenyan Cancer Patients Struggle with Financial Burden"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+          "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
+        },
+        "content": {
+          "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+          "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 5,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "FJ",
+        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "publishedAt": "2026-12-20T13:15:56+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "前斐濟短跑選手致力培育庫克群島新秀",
+          "en": "Former Fijian Sprinter Coaches Next Generation in Cook Islands"
+        },
+        "summary": {
+          "zh": "前斐濟短跑選手Sera Tuinalase轉任教練，專注於發掘並培育庫克群島的下一代田徑人才。",
+          "en": "Sera Tuinalase, a former Fijian sprinter, is now coaching young athletes in the Cook Islands to build a strong future for the sport."
+        },
+        "content": {
+          "zh": "前斐濟短跑名將Sera Tuinalase目前在庫克群島擔任田徑教練，致力於培育當地的年輕運動員。她希望透過自身的專業經驗，協助這些年輕選手提升技術，並為庫克群島的田徑運動注入新活力，讓他們能在未來的國際賽事中傳承運動精神。 Tuinalase強調，培養運動員不僅是為了競技成績，更是為了建立他們的自信心與紀律。她正積極發掘島上的潛力新秀，並規劃系統性的訓練課程。這項計畫不僅對庫克群島的體育發展具有重要意義，也展現了太平洋島國運動員之間跨國界的經驗傳承與合作，為區域體育文化交流增添了正面影響。",
+          "en": "Former Fijian sprinter Sera Tuinalase is currently working as an athletics coach in the Cook Islands, focusing on developing the next generation of local talent. She aims to leverage her professional experience to help young athletes improve their skills and bring new energy to the sport, ensuring a strong future for Cook Islands athletics on the international stage. Tuinalase emphasizes that coaching is not just about competitive results but also about building confidence and discipline. Her systematic training programs are crucial for the development of sports in the Cook Islands and highlight the spirit of collaboration and knowledge sharing among Pacific Island athletes."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+          "publishedAt": "2026-12-20T13:15:56+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 16,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭但尼丁發生硫酸外洩事故",
+          "en": "Sulphuric Acid Spill Closes Highway in Dunedin"
+        },
+        "summary": {
+          "zh": "紐西蘭但尼丁市發生大量硫酸外洩，導致高速公路部分路段封閉並緊急疏散周邊建築。",
+          "en": "Hundreds of litres of sulphuric acid spilled onto a major highway in Dunedin, forcing evacuations and road closures."
+        },
+        "content": {
+          "zh": "紐西蘭但尼丁市近日發生一起嚴重的化學品外洩事故，數百公升的硫酸傾倒在國道一號(SH1)路段。當地緊急救援部門迅速介入，封鎖了受影響的高速公路區域，並對周邊建築物內的民眾進行緊急疏散，以防止化學灼傷與毒氣吸入風險。 這起事故對當地交通造成嚴重干擾，相關單位正全力進行清理與環境評估工作。硫酸屬於高腐蝕性物質，處理過程極為謹慎，當局呼籲民眾避開該區域，並密切關注官方發布的環境安全警示。此次事件再次提醒了工業化學品在運輸與儲存過程中，對於公共安全與環境保護的潛在威脅。",
+          "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of litres of sulphuric acid leaked onto State Highway 1. Emergency services immediately cordoned off the area and evacuated nearby buildings to mitigate the risk of chemical exposure and environmental contamination. The spill has caused significant disruption to local traffic, with authorities working to contain the hazardous material. The cleanup process is being handled with extreme caution due to the highly corrosive nature of the acid. Officials have urged the public to avoid the vicinity while environmental assessments are conducted to ensure the safety of the surrounding area and the long-term impact of the spill."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "publishedAt": "2026-12-20T12:57:29+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-20-1",
+        "sourceIndex": 27,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "Asia",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+        "publishedAt": "2026-12-19T01:41:01+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國擴大制裁伊朗石油貿易",
+          "en": "US Expands Sanctions on Iranian Petroleum Trade"
+        },
+        "summary": {
+          "zh": "美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。",
+          "en": "The US has imposed new sanctions on entities involved in Iran's petroleum and petrochemical trade to disrupt funding for regional instability."
+        },
+        "content": {
+          "zh": "美國國務院宣布針對伊朗的石油與石化產品貿易實施新一輪制裁，這是「經濟放逐行動」的一部分。美方指控伊朗政權利用這些非法貿易所得的資金，在區域內支持恐怖主義活動並壓迫國內民眾。透過切斷這些經濟命脈，美國試圖削弱伊朗政權的對外擴張能力，並對其破壞區域穩定的行為施加壓力。 此舉顯示美國在中東地區的強硬外交立場，試圖透過金融手段孤立伊朗。對於國際市場而言，此舉可能進一步加劇中東地緣政治的緊張局勢，並對全球能源供應的穩定性帶來潛在風險，各國將密切關注伊朗後續的報復措施以及對國際油價的連鎖反應。",
+          "en": "The U.S. Department of State has announced a new round of sanctions targeting Iran's petroleum and petrochemical trade as part of 'Operation Economic Outcast.' Washington accuses the Iranian regime of using illicit revenues from these exports to fund terrorism and suppress domestic dissent. By severing these economic lifelines, the U.S. aims to weaken the regime's capacity for regional aggression. This move underscores a hardening of U.S. foreign policy in the Middle East, potentially increasing geopolitical tensions. International markets are closely monitoring the situation, as the sanctions could disrupt global energy supplies and trigger retaliatory measures from Tehran, further complicating the already volatile regional security landscape."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+          "publishedAt": "2026-12-19T01:41:01+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台灣油價維持凍漲，中油吸收逾四元成本",
+          "en": "Taiwan Freezes Fuel Prices to Curb Inflation"
+        },
+        "summary": {
+          "zh": "受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。",
+          "en": "CPC Corporation Taiwan has frozen fuel prices for the 32nd time this year, absorbing significant costs to maintain domestic price stability."
+        },
+        "content": {
+          "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。儘管國際能源總署調降明年全球石油過剩量，且中東海域油輪遇襲風險增加導致油價震盪，但為照顧民生並平穩物價，政府採取擴大貨物稅減徵及中油加碼吸收措施，合計汽油每公升吸收4.5元、柴油吸收4.2元。 這是國內油價今年第32度凍漲。此政策旨在減輕民眾與企業的能源成本負擔，避免國際油價波動直接衝擊國內物價水準。中油表示將持續監控國際政經情勢，配合政府政策滾動檢討，確保國內油品市場供應穩定，並維持亞鄰最低價的競爭優勢。",
+          "en": "CPC Corporation Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Despite market volatility driven by concerns over Middle East shipping security and revised global oil supply forecasts, the government is prioritizing domestic price stability. By expanding tax reductions and having CPC absorb 4.5 TWD per liter for gasoline and 4.2 TWD for diesel, the government aims to shield consumers from inflationary pressures. This marks the 32nd fuel price freeze this year. CPC will continue to monitor global market trends to ensure a stable supply while maintaining competitive fuel prices in the region."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-3",
+        "sourceIndex": 20,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "publishedAt": "2026-12-19T04:30:13+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國制裁古巴金融與能源產業",
+          "en": "US Sanctions Cuban Financial and Energy Entities"
+        },
+        "summary": {
+          "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+          "en": "The U.S. has sanctioned five individuals and eleven entities in Cuba to undermine the regime's control over financial and industrial sectors."
+        },
+        "content": {
+          "zh": "美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。",
+          "en": "Secretary of State Marco Rubio has announced sanctions against five individuals and eleven entities in Cuba, pursuant to an executive order signed by President Trump. These targets are primarily involved in Cuba's financial services, industrial manufacturing, and energy sectors. The U.S. alleges that these entities facilitate the regime's control over the economy and threaten U.S. national security. This action is intended to further isolate the Cuban government and restrict its access to international financial resources. By targeting these economic pillars, the U.S. aims to pressure the regime to reform its domestic policies, potentially impacting Cuba's future international trade relations."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+          "publishedAt": "2026-12-19T04:30:13+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-4",
+        "sourceIndex": 19,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+        "publishedAt": "2026-12-18T15:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "投資臺灣方案助攻，尖點與達邁導入AI升級",
+          "en": "Taiwanese Firms Leverage AI for Industrial Upgrading"
+        },
+        "summary": {
+          "zh": "尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。",
+          "en": "Jian Ding and Taimide Tech are expanding operations in Taiwan, integrating AI into production lines to boost efficiency and sustainability."
+        },
+        "content": {
+          "zh": "投資臺灣事務所通過尖點科技與達邁科技的擴大投資案。尖點科技規劃於桃園與新北增設智能化產線，導入AI設計開發數據系統，以滿足高階PCB與IC載板市場需求；達邁科技則投入9.5億元升級新竹產線，並運用AI平台優化製程管理，提升聚醯亞胺薄膜的生產效率。 這兩家企業的投資案不僅強化了臺灣在電子材料與精密加工領域的供應鏈優勢，更透過導入AI技術與綠色節能設施，實現產業升級與減碳目標。截至目前，投資臺灣三大方案已吸引超過3兆元資金，創造大量就業機會，顯示臺灣科技產業在面對全球競爭時，正積極透過數位轉型與智慧製造鞏固核心競爭力。",
+          "en": "The 'Invest in Taiwan' office has approved expansion plans for Jian Ding Technology and Taimide Tech. Jian Ding plans to establish intelligent production lines in Taoyuan and New Taipei, integrating AI to meet the growing demand for high-end PCB and IC substrate manufacturing. Meanwhile, Taimide Tech is investing 950 million TWD to upgrade its Hsinchu facility, utilizing AI platforms to optimize production efficiency for polyimide films. These investments strengthen Taiwan's supply chain in electronic materials and precision manufacturing. By adopting AI and green energy solutions, these firms are enhancing their competitiveness and sustainability, contributing to the broader success of the 'Invest in Taiwan' initiative."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+          "publishedAt": "2026-12-18T15:00:00+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124890",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-5",
+        "sourceIndex": 15,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔",
+          "en": "Kenyan Cancer Patients Struggle with Financial Burden"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因藥物昂貴陷入財務困境，儘管有降價協議，專家認為仍不足以解決醫療可負擔性問題。",
+          "en": "High drug costs continue to cripple cancer patients in Kenya, with experts arguing that current price reduction deals are insufficient."
+        },
+        "content": {
+          "zh": "肯亞的癌症患者正承受巨大的財務壓力，許多人因無法負擔昂貴的治療費用而陷入貧困。儘管近期達成了一項藥物降價協議，旨在減輕部分患者的負擔，但醫療專家指出，這項措施僅是杯水車薪，無法從根本上解決醫療資源分配不均與藥物可負擔性的問題。 癌症治療在肯亞不僅費用高昂，且醫療設施集中在城市，偏遠地區患者更面臨交通與住宿的雙重開銷。專家呼籲政府應擴大全民健康保險覆蓋範圍，並加強對癌症藥物的補貼與供應鏈管理。若無法改善醫療經濟環境，許多患者將被迫中斷治療，這對肯亞的公共衛生體系構成嚴峻挑戰。",
+          "en": "Cancer patients in Kenya are facing severe financial hardship due to the exorbitant costs of treatment. While a recent deal to lower drug prices has been implemented, medical experts argue it is insufficient to address the broader issues of healthcare affordability and accessibility. Beyond the cost of medication, patients in rural areas face additional burdens related to travel and accommodation. Experts are calling on the government to expand universal health coverage and increase subsidies for cancer drugs. Without systemic improvements to the healthcare economic environment, many patients will be forced to abandon treatment, posing a significant challenge to Kenya's public health system."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-6",
+        "sourceIndex": 5,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "FJ",
+        "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+        "publishedAt": "2026-12-20T13:15:56+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "前斐濟短跑選手致力培育庫克群島新秀",
+          "en": "Former Fijian Sprinter Coaches Next Generation in Cook Islands"
+        },
+        "summary": {
+          "zh": "前斐濟短跑選手Sera Tuinalase轉任教練，專注於發掘並培育庫克群島的下一代田徑人才。",
+          "en": "Sera Tuinalase, a former Fijian sprinter, is now coaching young athletes in the Cook Islands to build a strong future for the sport."
+        },
+        "content": {
+          "zh": "前斐濟短跑名將Sera Tuinalase目前在庫克群島擔任田徑教練，致力於培育當地的年輕運動員。她希望透過自身的專業經驗，協助這些年輕選手提升技術，並為庫克群島的田徑運動注入新活力，讓他們能在未來的國際賽事中傳承運動精神。 Tuinalase強調，培養運動員不僅是為了競技成績，更是為了建立他們的自信心與紀律。她正積極發掘島上的潛力新秀，並規劃系統性的訓練課程。這項計畫不僅對庫克群島的體育發展具有重要意義，也展現了太平洋島國運動員之間跨國界的經驗傳承與合作，為區域體育文化交流增添了正面影響。",
+          "en": "Former Fijian sprinter Sera Tuinalase is currently working as an athletics coach in the Cook Islands, focusing on developing the next generation of local talent. She aims to leverage her professional experience to help young athletes improve their skills and bring new energy to the sport, ensuring a strong future for Cook Islands athletics on the international stage. Tuinalase emphasizes that coaching is not just about competitive results but also about building confidence and discipline. Her systematic training programs are crucial for the development of sports in the Cook Islands and highlight the spirit of collaboration and knowledge sharing among Pacific Island athletes."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+          "publishedAt": "2026-12-20T13:15:56+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-20-7",
+        "sourceIndex": 16,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+        "publishedAt": "2026-12-20T12:57:29+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭但尼丁發生硫酸外洩事故",
+          "en": "Sulphuric Acid Spill Closes Highway in Dunedin"
+        },
+        "summary": {
+          "zh": "紐西蘭但尼丁市發生大量硫酸外洩，導致高速公路部分路段封閉並緊急疏散周邊建築。",
+          "en": "Hundreds of litres of sulphuric acid spilled onto a major highway in Dunedin, forcing evacuations and road closures."
+        },
+        "content": {
+          "zh": "紐西蘭但尼丁市近日發生一起嚴重的化學品外洩事故，數百公升的硫酸傾倒在國道一號(SH1)路段。當地緊急救援部門迅速介入，封鎖了受影響的高速公路區域，並對周邊建築物內的民眾進行緊急疏散，以防止化學灼傷與毒氣吸入風險。 這起事故對當地交通造成嚴重干擾，相關單位正全力進行清理與環境評估工作。硫酸屬於高腐蝕性物質，處理過程極為謹慎，當局呼籲民眾避開該區域，並密切關注官方發布的環境安全警示。此次事件再次提醒了工業化學品在運輸與儲存過程中，對於公共安全與環境保護的潛在威脅。",
+          "en": "A major chemical spill occurred in Dunedin, New Zealand, when hundreds of litres of sulphuric acid leaked onto State Highway 1. Emergency services immediately cordoned off the area and evacuated nearby buildings to mitigate the risk of chemical exposure and environmental contamination. The spill has caused significant disruption to local traffic, with authorities working to contain the hazardous material. The cleanup process is being handled with extreme caution due to the highly corrosive nature of the acid. Officials have urged the public to avoid the vicinity while environmental assessments are conducted to ensure the safety of the surrounding area and the long-term impact of the spill."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "publishedAt": "2026-12-20T12:57:29+08:00",
+          "accessedAt": "2026-12-20T13:49:48+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】因為本版安全與外交新聞「美國制裁古巴金融與能源產業」(美國依據行政命令制裁古巴五名個人與十一間實體，以打擊其對金融與能源部門的控制。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】因為本版能源與物價新聞「台灣油價維持凍漲，中油吸收逾四元成本」(受國際油價震盪影響，台灣中油宣布汽柴油價格維持不調整，並加碼吸收成本以平穩國內物價。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】因為本版金融與貿易新聞「美國擴大制裁伊朗石油貿易」(美國發起「經濟放逐行動」,針對伊朗石油與石化產品貿易實施制裁，旨在切斷其資助恐怖主義的資金鏈。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】因為本版科技與供應鏈新聞「投資臺灣方案助攻，尖點與達邁導入AI升級」(尖點科技與達邁科技透過投資臺灣方案擴大產能，並導入AI智慧製造以提升產業競爭力。),其後續發展可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "台灣目前主要受能源價格平穩政策保護，地緣政治風險對台影響有限。"
+    },
+    "taiwanImpactEn": {
+      "security": "This edition's story \"US Sanctions Cuban Financial and Energy Entities\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Direct impact] The CPC Corporation's price freeze policy directly mitigates inflationary pressure on transportation and production costs in Taiwan.",
+      "finance": "This edition's story \"US Expands Sanctions on Iranian Petroleum Trade\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "This edition's story \"Taiwanese Firms Leverage AI for Industrial Upgrading\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "Taiwan is currently protected by energy price stabilization policies, with limited direct impact from global geopolitical risks."
+    },
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+  },
+  {
+    "editionDate": "2026-12-20",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-20T13:31:49+08:00",
     "date": "2026-12-20",
     "hook": "本版重點：美國制裁伊朗與古巴影響全球能源與金融局勢，同時台灣行政院推動AI公共服務創新，並針對市售滑板進行安全檢測以保障消費者權益。",
