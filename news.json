@@ -6,90 +6,46 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-21T12:54:18+08:00",
+  "updatedAt": "2026-12-21T18:35:25+08:00",
   "date": "2026-12-21",
-  "hook": "本版重點：烏克蘭戰事升級影響區域安全，美國擴大中亞核能合作牽動能源布局，以及台灣科技業導入AI提升產能。",
+  "hook": "本版重點：美國國務院宣布對古巴政權實施新制裁；經濟部公布2026年企業綠電需求調查；嚴寒風暴侵襲加薩流離失所營地致新生兒死亡。",
   "newsList": [
     {
       "id": "2026-12-21-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:19:15+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
-        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
-      },
-      "summary": {
-        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
-        "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
-      },
-      "content": {
-        "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
-        "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T06:19:15+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-2",
-      "sourceIndex": 9,
+      "sourceIndex": 25,
       "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
       "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-      "publishedAt": "2026-12-20T21:34:47+08:00",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+      "publishedAt": "2026-12-19T04:30:13+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國深化與哈薩克及烏茲別克之民用核能合作",
-        "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
+        "zh": "美國國務院宣布對古巴政權實施新制裁",
+        "en": "US Announces Further Sanctions on Cuban Regime Facilitators"
       },
       "summary": {
-        "zh": "美國副國務卿蘭道在G20峰會期間與哈薩克、烏茲別克簽署協議，擴大民用核能合作與技術輸出。",
-        "en": "The United States has signed agreements with Kazakhstan and Uzbekistan to expand civil nuclear cooperation and promote advanced technologies."
+        "zh": "美國依據總統行政命令，針對古巴金融、製造與能源等部門的11個實體與5名個人實施制裁。",
+        "en": "The United States Department of State has imposed new sanctions targeting individuals and entities that enable the Cuban regime's control over key economic sectors."
       },
       "content": {
-        "zh": "美國國務院宣布擴大與中亞國家哈薩克及烏茲別克的民用核能合作夥伴關係，旨在積極推動美國核能技術出口、鞏固商業鏈結，並確立美國在先進核能技術領域的領導地位。在邁阿密G20領導人峰會期間，美國副國務卿克里斯多福·蘭道與兩國原子能機構代表正式簽署了兩項重要合作協議，象徵雙方在能源供應與高科技應用上的進一步結合。 這項合作有助於美國拓展海外能源市場，同時也為中亞國家的清潔能源轉型提供技術支援。透過深化民用核能領域的夥伴關係，美方不僅加強了對關鍵礦產與地緣經濟的佈局，也為全球減碳目標與核能安全標準的推廣奠定更穩固的基礎，對未來國際能源供應格局產生實質影響。",
-        "en": "The United States is broadening its civil nuclear cooperation with Kazakhstan and Uzbekistan to boost American nuclear technology exports, build robust commercial partnerships, and lead in advanced nuclear innovations. On the sidelines of the G20 Leaders’ Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with senior nuclear officials from both nations. This strategic initiative aims to support the clean energy transitions of Central Asian countries while expanding American influence in global energy markets. By fostering deeper cooperation in civil nuclear applications, Washington seeks to secure long-term technological partnerships and reinforce high standards for nuclear safety and non-proliferation."
+        "zh": "美國國務院於日前宣布，依據美國總統川普簽署的行政命令，正式對古巴政權的金融服務、工業製造及能源部門等相關經濟推動者實施進一步制裁。此次行動共計制裁了5名個人以及11個實體，旨在切斷維持該政權統治與壓迫的資金來源。 此項外交與安全措施凸顯了美國持續對古巴施壓的政策方向。被制裁的目標主要涉及古巴國內掌控經濟命脈的關鍵機構，美國政府希望透過經濟封鎖與金融打擊，進一步削弱該政權對內控制力及對外影響美國國家安全的行為。",
+        "en": "The United States Department of State has announced further sanctions targeting key financial facilitators and economic enablers of the Cuban regime. Acting pursuant to presidential executive orders, the measures sanction five individuals and eleven entities whose activities sustain the regime's control over crucial sectors such as financial services, industrial manufacturing, and energy. This policy aims to restrict the regime's resources and increase accountability for regional security and human rights concerns."
       },
       "source": {
         "id": "state_dept",
         "name": "U.S. Department of State",
         "zh": "U.S. Department of State",
         "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-        "publishedAt": "2026-12-20T21:34:47+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "publishedAt": "2026-12-19T04:30:13+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
         "status": "verified",
         "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
         "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -99,7 +55,183 @@
       }
     },
     {
-      "id": "2026-12-21-3",
+      "id": "2026-12-21-2",
+      "sourceIndex": 17,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+      "publishedAt": "2026-12-21T17:02:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "經濟部公布2026年企業綠電需求調查",
+        "en": "MOEA Releases 2026 Corporate Green Electricity Demand Survey"
+      },
+      "summary": {
+        "zh": "經濟部公布最新綠電需求調查，預估2030年企業綠電需求將達497億度，其中以電子資訊業需求最為迫切。",
+        "en": "Taiwan's Ministry of Economic Affairs has released its 2026 corporate green energy survey, projecting significant growth in renewable electricity demand by 2030."
+      },
+      "content": {
+        "zh": "為掌握產業界對於再生能源的實際需求，經濟部於今日公布「2026年企業綠電需求調查」結果。統計顯示，隨著國際供應鏈減碳要求與國內碳費徵收機制的推動，我國企業的綠電需求持續上升，預估2030年總需求將達到497億度,2035年更將攀升至833億度。 在各產業中，又以電子資訊業對綠電的需求最為孔急。經濟部指出，企業使用綠電主要是為了因應國際客戶的RE100與SBTi等碳中和倡議目標，並符合國內法規要求。政府將透過定期調查與政策工具，協助產業順利取得綠電，維持我國出口產業的國際競爭力。",
+        "en": "The Ministry of Economic Affairs has released the results of its 2026 corporate green electricity demand survey, projecting that Taiwan's corporate demand for renewable energy will reach 49.7 billion kilowatt-hours by 2030 and 83.3 billion by 2035. Driven by domestic regulations and international net-zero commitments such as RE100, the electronic information sector shows the most urgent demand. The ministry emphasizes that regular tracking helps align energy supply with industrial transformation needs."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "publishedAt": "2026-12-21T17:02:00+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-4",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Palestine",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "嚴寒風暴侵襲加薩流離失所營地致新生兒死亡",
+        "en": "Newborn Dies from Extreme Cold in Gaza Displacement Sites"
+      },
+      "summary": {
+        "zh": "聯合國人道機構通報加薩流離失所營地因極端寒冷天氣與風暴侵襲，導致一名11大嬰兒不幸因失溫死亡。",
+        "en": "The United Nations reports the tragic death of an 11-day-old infant due to extreme cold and severe winter storms battering displacement camps in Gaza."
+      },
+      "content": {
+        "zh": "聯合國人道主義事務協調廳(OCHA)於日前發布報告指出，受到嚴寒風暴侵襲影響，加薩地區的流離失所營地環境急劇惡化。一名僅出生11天的嬰兒因不堪極端低溫與露宿露天環境的暴露，不幸於12月10日因失溫過世。 這是當地入冬以來發生的第二起兒童因極端氣候與物資匱乏而死亡的悲劇。聯合國官員呼籲各方立即提供人道救援物資與保暖設施，以防範更多脆弱群體在嚴冬中面臨生命危險。",
+        "en": "The UN Office for the Coordination of Humanitarian Affairs has reported the death of an 11-day-old infant due to extreme cold in Gaza's displacement sites. As severe winter storms batter the region, vulnerable families lack adequate shelter and heating, marking the second such child death this winter and underscoring the urgent need for humanitarian assistance."
+      },
+      "source": {
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "UN News source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-5",
+      "sourceIndex": 10,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "publishedAt": "2026-12-21T13:05:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "NASA捕捉NGC 1365棒旋星系影像",
+        "en": "NASA Features NGC 1365: The Great Barred Spiral Galaxy"
+      },
+      "summary": {
+        "zh": "NASA發布壯觀的棒旋星系影像，展示宇宙深處的結構之美。",
+        "en": "NASA's Astronomy Picture of the Day showcases the stunning structure of the NGC 1365 barred spiral galaxy."
+      },
+      "content": {
+        "zh": "NASA今日發布了名為「NGC 1365:大棒旋星系」的影像，作為每日天文圖(APOD)。這張影像展示了該星系壯觀的螺旋結構與中心棒狀區域，為天文學家研究星系演化提供了珍貴的視覺數據。 NGC 1365位於天爐座，是宇宙中極具代表性的棒旋星系之一。透過NASA的先進觀測技術，公眾得以一窺數千萬光年外的宇宙奧秘。這類影像不僅推動了天文科學的普及，也激發了全球對太空探索與宇宙起源的持續好奇心。",
+        "en": "NASA has featured the 'NGC 1365: The Great Barred Spiral Galaxy' as its Astronomy Picture of the Day (APOD). The image highlights the spectacular spiral arms and the prominent central bar structure of this galaxy, providing valuable visual data for astronomers studying galactic evolution. Located in the Fornax constellation, NGC 1365 is one of the most iconic barred spiral galaxies in the universe. Through NASA's advanced imaging technology, the public is granted a glimpse into the mysteries of the cosmos millions of light-years away. Such features not only promote astronomical science but also inspire global curiosity regarding space exploration and the origins of our universe."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-21T13:05:00+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-6",
+      "sourceIndex": 11,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "IT",
+      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T13:57:02+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "二戰最後一位女性間諜分享傳奇經歷",
+        "en": "Last Surviving Female WWII Spy Recounts Her Story"
+      },
+      "summary": {
+        "zh": "103歲的二戰間諜Paola Del Din分享當年走私情報的驚險故事。",
+        "en": "103-year-old Paola Del Din shares her experiences of smuggling secrets past the Nazis during WWII."
+      },
+      "content": {
+        "zh": "現年103歲的Paola Del Din,是邱吉爾時期最後一位在世的女性間諜。她近日接受BBC專訪，回憶二戰期間如何冒險將關鍵情報走私過納粹防線，為盟軍的勝利做出貢獻。 Del Din女士表達了對現代社會逐漸遺忘二戰歷史教訓的擔憂。透過她的親身經歷，不僅讓世人重溫那段艱困的歷史，也提醒現代人和平的得來不易。她的故事不僅是個人的傳奇，更是人類歷史中關於勇氣與犧牲的重要見證，對於維護歷史記憶具有深遠意義。",
+        "en": "Paola Del Din, 103, the last surviving female spy from the Churchill era, recently shared her harrowing experiences with the BBC. During World War II, she risked her life smuggling vital intelligence past Nazi lines, playing a crucial role in the Allied victory. Del Din expressed deep concern that the lessons of the war are being forgotten by modern society. Her firsthand account serves as a poignant reminder of the sacrifices made for peace. Her story is not only a personal legend but also a significant testament to courage and resilience, emphasizing the importance of preserving historical memory for future generations."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T13:57:02+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-fallback-6-bbc_africa",
       "sourceIndex": 13,
       "sourceId": "bbc_africa",
       "region": "AF",
@@ -138,56 +270,15 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-21-4",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "publishedAt": "2026-12-19T20:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "聯合國關注深度偽造危機，直言查證真相難度超越造假",
-        "en": "Deepfakes: When proving the truth becomes harder than creating a lie"
-      },
-      "summary": {
-        "zh": "深度偽造技術氾濫，從偽造影像到政治人物談話，使公眾對眼見耳聞的真實性失去基本信任。",
-        "en": "The rise of deepfakes has made verifying the truth far harder than fabricating lies, challenging trust in audio and visual evidence."
-      },
-      "content": {
-        "zh": "聯合國新聞報導指出，隨著人工智慧技術的飛速演進，深度偽造(Deepfakes)已對全球資訊生態構成嚴峻挑戰。從學生遭合成不雅照片、家長誤信綁架虛假影片，到外長遭偽造發言，這類技術讓公眾對親眼所見、親耳所聞的證據不再具有信心。要向大眾證明真相的成本與難度，遠遠超過惡意製造謊言的門檻，引發社會對數位信任危機的深切擔憂。 這項現象突顯了數位治理與法規防範的迫切性。各國政府與國際組織正積極尋求應對之道，試圖在推動AI創新與遏制虛假訊息散布之間取得平衡。若缺乏有效的技術鑑識與法律規範，深度偽造恐將進一步腐蝕民主制度、公眾信任及社會穩定，成為未來幾年全球面臨的重大非傳統安全挑戰。",
-        "en": "A recent United Nations report highlights the escalating crisis of deepfakes, noting that proving the truth has become significantly harder than fabricating lies. Instances range from manipulated explicit images of students and fake kidnapping videos distressing parents to fabricated speeches by foreign officials, eroding the reliability of audio-visual evidence. This technological surge threatens societal trust and undermines the fundamental integrity of digital communication. As generative AI advances rapidly, policymakers and international bodies are grappling with the urgent need for robust regulatory frameworks, forensic verification tools, and global standards to curb malicious manipulation and restore public confidence in digital media."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "publishedAt": "2026-12-19T20:00:00+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-5",
+      "id": "2026-12-21-fallback-7-rnz_oceania",
       "sourceIndex": 4,
       "sourceId": "rnz_oceania",
       "region": "NZ",
@@ -226,96 +317,8 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-6",
-      "sourceIndex": 15,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "US",
-      "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-      "publishedAt": "2026-12-21T12:39:40+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
-        "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
-      },
-      "summary": {
-        "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
-        "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
-      },
-      "content": {
-        "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
-        "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "publishedAt": "2026-12-21T12:39:40+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-fallback-7-moea",
-      "sourceIndex": 7,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
-      "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
-      },
-      "title": {
-        "zh": "國內油價連續32度凍漲",
-        "en": "Domestic fuel prices frozen for the 32nd time"
-      },
-      "summary": {
-        "zh": "台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。",
-        "en": "CPC Taiwan has announced that fuel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
-      },
-      "content": {
-        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。面對國際原油市場因中東局勢震盪及供應鏈不確定性，政府為減輕民眾生活負擔並平穩物價，決定擴大吸收汽、柴油價格漲幅，合計分別吸收4.5元及4.2元。 此次凍漲是國內油價今年第32度採取平穩機制。政府透過貨物稅減徵及中油加碼吸收，確保國內油價維持在亞鄰最低水準，有效緩解了國際能源價格波動對國內通膨的直接衝擊，展現政府穩定民生物價的決心。",
-        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility caused by geopolitical tensions in the Middle East, the government has decided to absorb significant price hikes to protect domestic consumers from inflationary pressures. By subsidizing 4.5 TWD for gasoline and 4.2 TWD for diesel, the government aims to keep fuel costs at the lowest level among neighboring Asian countries. This marks the 32nd time this year that such price-stabilization measures have been implemented, demonstrating a firm commitment to mitigating the impact of global energy fluctuations on the local economy and household expenses."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-21T09:49:28+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        "license": "RNZ 來源條款，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-21",
@@ -325,84 +328,40 @@
   "stories": [
     {
       "id": "2026-12-21-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:19:15+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
-        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
-      },
-      "summary": {
-        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
-        "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
-      },
-      "content": {
-        "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
-        "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T06:19:15+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-2",
-      "sourceIndex": 9,
+      "sourceIndex": 25,
       "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
       "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-      "publishedAt": "2026-12-20T21:34:47+08:00",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+      "publishedAt": "2026-12-19T04:30:13+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國深化與哈薩克及烏茲別克之民用核能合作",
-        "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
+        "zh": "美國國務院宣布對古巴政權實施新制裁",
+        "en": "US Announces Further Sanctions on Cuban Regime Facilitators"
       },
       "summary": {
-        "zh": "美國副國務卿蘭道在G20峰會期間與哈薩克、烏茲別克簽署協議，擴大民用核能合作與技術輸出。",
-        "en": "The United States has signed agreements with Kazakhstan and Uzbekistan to expand civil nuclear cooperation and promote advanced technologies."
+        "zh": "美國依據總統行政命令，針對古巴金融、製造與能源等部門的11個實體與5名個人實施制裁。",
+        "en": "The United States Department of State has imposed new sanctions targeting individuals and entities that enable the Cuban regime's control over key economic sectors."
       },
       "content": {
-        "zh": "美國國務院宣布擴大與中亞國家哈薩克及烏茲別克的民用核能合作夥伴關係，旨在積極推動美國核能技術出口、鞏固商業鏈結，並確立美國在先進核能技術領域的領導地位。在邁阿密G20領導人峰會期間，美國副國務卿克里斯多福·蘭道與兩國原子能機構代表正式簽署了兩項重要合作協議，象徵雙方在能源供應與高科技應用上的進一步結合。 這項合作有助於美國拓展海外能源市場，同時也為中亞國家的清潔能源轉型提供技術支援。透過深化民用核能領域的夥伴關係，美方不僅加強了對關鍵礦產與地緣經濟的佈局，也為全球減碳目標與核能安全標準的推廣奠定更穩固的基礎，對未來國際能源供應格局產生實質影響。",
-        "en": "The United States is broadening its civil nuclear cooperation with Kazakhstan and Uzbekistan to boost American nuclear technology exports, build robust commercial partnerships, and lead in advanced nuclear innovations. On the sidelines of the G20 Leaders’ Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with senior nuclear officials from both nations. This strategic initiative aims to support the clean energy transitions of Central Asian countries while expanding American influence in global energy markets. By fostering deeper cooperation in civil nuclear applications, Washington seeks to secure long-term technological partnerships and reinforce high standards for nuclear safety and non-proliferation."
+        "zh": "美國國務院於日前宣布，依據美國總統川普簽署的行政命令，正式對古巴政權的金融服務、工業製造及能源部門等相關經濟推動者實施進一步制裁。此次行動共計制裁了5名個人以及11個實體，旨在切斷維持該政權統治與壓迫的資金來源。 此項外交與安全措施凸顯了美國持續對古巴施壓的政策方向。被制裁的目標主要涉及古巴國內掌控經濟命脈的關鍵機構，美國政府希望透過經濟封鎖與金融打擊，進一步削弱該政權對內控制力及對外影響美國國家安全的行為。",
+        "en": "The United States Department of State has announced further sanctions targeting key financial facilitators and economic enablers of the Cuban regime. Acting pursuant to presidential executive orders, the measures sanction five individuals and eleven entities whose activities sustain the regime's control over crucial sectors such as financial services, industrial manufacturing, and energy. This policy aims to restrict the regime's resources and increase accountability for regional security and human rights concerns."
       },
       "source": {
         "id": "state_dept",
         "name": "U.S. Department of State",
         "zh": "U.S. Department of State",
         "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-        "publishedAt": "2026-12-20T21:34:47+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+        "publishedAt": "2026-12-19T04:30:13+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
         "status": "verified",
         "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
         "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -412,7 +371,183 @@
       }
     },
     {
-      "id": "2026-12-21-3",
+      "id": "2026-12-21-2",
+      "sourceIndex": 17,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+      "publishedAt": "2026-12-21T17:02:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "經濟部公布2026年企業綠電需求調查",
+        "en": "MOEA Releases 2026 Corporate Green Electricity Demand Survey"
+      },
+      "summary": {
+        "zh": "經濟部公布最新綠電需求調查，預估2030年企業綠電需求將達497億度，其中以電子資訊業需求最為迫切。",
+        "en": "Taiwan's Ministry of Economic Affairs has released its 2026 corporate green energy survey, projecting significant growth in renewable electricity demand by 2030."
+      },
+      "content": {
+        "zh": "為掌握產業界對於再生能源的實際需求，經濟部於今日公布「2026年企業綠電需求調查」結果。統計顯示，隨著國際供應鏈減碳要求與國內碳費徵收機制的推動，我國企業的綠電需求持續上升，預估2030年總需求將達到497億度,2035年更將攀升至833億度。 在各產業中，又以電子資訊業對綠電的需求最為孔急。經濟部指出，企業使用綠電主要是為了因應國際客戶的RE100與SBTi等碳中和倡議目標，並符合國內法規要求。政府將透過定期調查與政策工具，協助產業順利取得綠電，維持我國出口產業的國際競爭力。",
+        "en": "The Ministry of Economic Affairs has released the results of its 2026 corporate green electricity demand survey, projecting that Taiwan's corporate demand for renewable energy will reach 49.7 billion kilowatt-hours by 2030 and 83.3 billion by 2035. Driven by domestic regulations and international net-zero commitments such as RE100, the electronic information sector shows the most urgent demand. The ministry emphasizes that regular tracking helps align energy supply with industrial transformation needs."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "publishedAt": "2026-12-21T17:02:00+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-4",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Palestine",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "嚴寒風暴侵襲加薩流離失所營地致新生兒死亡",
+        "en": "Newborn Dies from Extreme Cold in Gaza Displacement Sites"
+      },
+      "summary": {
+        "zh": "聯合國人道機構通報加薩流離失所營地因極端寒冷天氣與風暴侵襲，導致一名11大嬰兒不幸因失溫死亡。",
+        "en": "The United Nations reports the tragic death of an 11-day-old infant due to extreme cold and severe winter storms battering displacement camps in Gaza."
+      },
+      "content": {
+        "zh": "聯合國人道主義事務協調廳(OCHA)於日前發布報告指出，受到嚴寒風暴侵襲影響，加薩地區的流離失所營地環境急劇惡化。一名僅出生11天的嬰兒因不堪極端低溫與露宿露天環境的暴露，不幸於12月10日因失溫過世。 這是當地入冬以來發生的第二起兒童因極端氣候與物資匱乏而死亡的悲劇。聯合國官員呼籲各方立即提供人道救援物資與保暖設施，以防範更多脆弱群體在嚴冬中面臨生命危險。",
+        "en": "The UN Office for the Coordination of Humanitarian Affairs has reported the death of an 11-day-old infant due to extreme cold in Gaza's displacement sites. As severe winter storms batter the region, vulnerable families lack adequate shelter and heating, marking the second such child death this winter and underscoring the urgent need for humanitarian assistance."
+      },
+      "source": {
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "UN News source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-5",
+      "sourceIndex": 10,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "publishedAt": "2026-12-21T13:05:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "NASA捕捉NGC 1365棒旋星系影像",
+        "en": "NASA Features NGC 1365: The Great Barred Spiral Galaxy"
+      },
+      "summary": {
+        "zh": "NASA發布壯觀的棒旋星系影像，展示宇宙深處的結構之美。",
+        "en": "NASA's Astronomy Picture of the Day showcases the stunning structure of the NGC 1365 barred spiral galaxy."
+      },
+      "content": {
+        "zh": "NASA今日發布了名為「NGC 1365:大棒旋星系」的影像，作為每日天文圖(APOD)。這張影像展示了該星系壯觀的螺旋結構與中心棒狀區域，為天文學家研究星系演化提供了珍貴的視覺數據。 NGC 1365位於天爐座，是宇宙中極具代表性的棒旋星系之一。透過NASA的先進觀測技術，公眾得以一窺數千萬光年外的宇宙奧秘。這類影像不僅推動了天文科學的普及，也激發了全球對太空探索與宇宙起源的持續好奇心。",
+        "en": "NASA has featured the 'NGC 1365: The Great Barred Spiral Galaxy' as its Astronomy Picture of the Day (APOD). The image highlights the spectacular spiral arms and the prominent central bar structure of this galaxy, providing valuable visual data for astronomers studying galactic evolution. Located in the Fornax constellation, NGC 1365 is one of the most iconic barred spiral galaxies in the universe. Through NASA's advanced imaging technology, the public is granted a glimpse into the mysteries of the cosmos millions of light-years away. Such features not only promote astronomical science but also inspire global curiosity regarding space exploration and the origins of our universe."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-21T13:05:00+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-6",
+      "sourceIndex": 11,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "IT",
+      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T13:57:02+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "二戰最後一位女性間諜分享傳奇經歷",
+        "en": "Last Surviving Female WWII Spy Recounts Her Story"
+      },
+      "summary": {
+        "zh": "103歲的二戰間諜Paola Del Din分享當年走私情報的驚險故事。",
+        "en": "103-year-old Paola Del Din shares her experiences of smuggling secrets past the Nazis during WWII."
+      },
+      "content": {
+        "zh": "現年103歲的Paola Del Din,是邱吉爾時期最後一位在世的女性間諜。她近日接受BBC專訪，回憶二戰期間如何冒險將關鍵情報走私過納粹防線，為盟軍的勝利做出貢獻。 Del Din女士表達了對現代社會逐漸遺忘二戰歷史教訓的擔憂。透過她的親身經歷，不僅讓世人重溫那段艱困的歷史，也提醒現代人和平的得來不易。她的故事不僅是個人的傳奇，更是人類歷史中關於勇氣與犧牲的重要見證，對於維護歷史記憶具有深遠意義。",
+        "en": "Paola Del Din, 103, the last surviving female spy from the Churchill era, recently shared her harrowing experiences with the BBC. During World War II, she risked her life smuggling vital intelligence past Nazi lines, playing a crucial role in the Allied victory. Del Din expressed deep concern that the lessons of the war are being forgotten by modern society. Her firsthand account serves as a poignant reminder of the sacrifices made for peace. Her story is not only a personal legend but also a significant testament to courage and resilience, emphasizing the importance of preserving historical memory for future generations."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T13:57:02+08:00",
+        "accessedAt": "2026-12-21T18:35:25+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-fallback-6-bbc_africa",
       "sourceIndex": 13,
       "sourceId": "bbc_africa",
       "region": "AF",
@@ -451,56 +586,15 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-21-4",
-      "sourceIndex": 2,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "publishedAt": "2026-12-19T20:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "聯合國關注深度偽造危機，直言查證真相難度超越造假",
-        "en": "Deepfakes: When proving the truth becomes harder than creating a lie"
-      },
-      "summary": {
-        "zh": "深度偽造技術氾濫，從偽造影像到政治人物談話，使公眾對眼見耳聞的真實性失去基本信任。",
-        "en": "The rise of deepfakes has made verifying the truth far harder than fabricating lies, challenging trust in audio and visual evidence."
-      },
-      "content": {
-        "zh": "聯合國新聞報導指出，隨著人工智慧技術的飛速演進，深度偽造(Deepfakes)已對全球資訊生態構成嚴峻挑戰。從學生遭合成不雅照片、家長誤信綁架虛假影片，到外長遭偽造發言，這類技術讓公眾對親眼所見、親耳所聞的證據不再具有信心。要向大眾證明真相的成本與難度，遠遠超過惡意製造謊言的門檻，引發社會對數位信任危機的深切擔憂。 這項現象突顯了數位治理與法規防範的迫切性。各國政府與國際組織正積極尋求應對之道，試圖在推動AI創新與遏制虛假訊息散布之間取得平衡。若缺乏有效的技術鑑識與法律規範，深度偽造恐將進一步腐蝕民主制度、公眾信任及社會穩定，成為未來幾年全球面臨的重大非傳統安全挑戰。",
-        "en": "A recent United Nations report highlights the escalating crisis of deepfakes, noting that proving the truth has become significantly harder than fabricating lies. Instances range from manipulated explicit images of students and fake kidnapping videos distressing parents to fabricated speeches by foreign officials, eroding the reliability of audio-visual evidence. This technological surge threatens societal trust and undermines the fundamental integrity of digital communication. As generative AI advances rapidly, policymakers and international bodies are grappling with the urgent need for robust regulatory frameworks, forensic verification tools, and global standards to curb malicious manipulation and restore public confidence in digital media."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "publishedAt": "2026-12-19T20:00:00+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-5",
+      "id": "2026-12-21-fallback-7-rnz_oceania",
       "sourceIndex": 4,
       "sourceId": "rnz_oceania",
       "region": "NZ",
@@ -539,96 +633,8 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-6",
-      "sourceIndex": 15,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "US",
-      "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-      "publishedAt": "2026-12-21T12:39:40+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
-        "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
-      },
-      "summary": {
-        "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
-        "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
-      },
-      "content": {
-        "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
-        "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "publishedAt": "2026-12-21T12:39:40+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-fallback-7-moea",
-      "sourceIndex": 7,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-      "publishedAt": "2026-12-19T17:00:00+08:00",
-      "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
-      },
-      "title": {
-        "zh": "國內油價連續32度凍漲",
-        "en": "Domestic fuel prices frozen for the 32nd time"
-      },
-      "summary": {
-        "zh": "台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。",
-        "en": "CPC Taiwan has announced that fuel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
-      },
-      "content": {
-        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。面對國際原油市場因中東局勢震盪及供應鏈不確定性，政府為減輕民眾生活負擔並平穩物價，決定擴大吸收汽、柴油價格漲幅，合計分別吸收4.5元及4.2元。 此次凍漲是國內油價今年第32度採取平穩機制。政府透過貨物稅減徵及中油加碼吸收，確保國內油價維持在亞鄰最低水準，有效緩解了國際能源價格波動對國內通膨的直接衝擊，展現政府穩定民生物價的決心。",
-        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility caused by geopolitical tensions in the Middle East, the government has decided to absorb significant price hikes to protect domestic consumers from inflationary pressures. By subsidizing 4.5 TWD for gasoline and 4.2 TWD for diesel, the government aims to keep fuel costs at the lowest level among neighboring Asian countries. This marks the 32nd time this year that such price-stabilization measures have been implemented, demonstrating a firm commitment to mitigating the impact of global energy fluctuations on the local economy and household expenses."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "publishedAt": "2026-12-19T17:00:00+08:00",
-        "accessedAt": "2026-12-21T09:49:28+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        "license": "RNZ 來源條款，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-21",
@@ -636,20 +642,20 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐」影響區域安全與供應鏈風險，（美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】美國擴大中亞核能合作，透過全球能源市場的技術標準與供應鏈重組，可能間接影響台灣未來在能源採購與核能技術合作的選擇空間。",
-    "finance": "【間接影響】「克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷」涉及貿易與市場動向，（烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】「聯合國關注深度偽造危機，直言查證真相難度超越造假」關係到科技與供應鏈布局，（深度偽造技術氾濫，從偽造影像到政治人物談話，使公眾對眼見耳聞的真實性失去基本信任。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "conclusion": "本版新聞顯示台灣在科技與金融領域正積極透過AI轉型以提升競爭力，同時需密切關注國際地緣政治與能源政策變動帶來的間接經濟影響。"
+    "security": "【間接影響】「美國國務院宣布對古巴政權實施新制裁」影響區域安全與供應鏈風險，（美國依據總統行政命令，針對古巴金融、製造與能源等部門的11個實體與5名個人實施制裁。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「經濟部公布2026年企業綠電需求調查」與能源供應和物價有關，（經濟部公布最新綠電需求調查，預估2030年企業綠電需求將達497億度，其中以電子資訊業需求最為迫切。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【無直接關聯】本版沒有金融與貿易主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+    "tech": "【間接影響】「NASA捕捉NGC 1365棒旋星系影像」關係到科技與供應鏈布局，（NASA發布壯觀的棒旋星系影像，展示宇宙深處的結構之美。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"US says thousands of Somali refugees could be deported\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] The expansion of U.S. civil nuclear cooperation in Central Asia may indirectly influence Taiwan's future options for energy procurement and international technical collaboration by shaping global energy standards and supply chain dynamics.",
-    "finance": "[Indirect impact] This edition's story \"Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] This edition's story \"Deepfakes: When proving the truth becomes harder than creating a lie\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "conclusion": "This edition highlights Taiwan's proactive efforts in leveraging AI for industrial and financial transformation, while emphasizing the need to monitor indirect economic impacts stemming from international geopolitical and energy policy shifts."
+    "security": "[Indirect impact] This edition's story \"US Announces Further Sanctions on Cuban Regime Facilitators\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"MOEA Releases 2026 Corporate Green Electricity Demand Survey\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+    "tech": "[Indirect impact] This edition's story \"NASA Features NGC 1365: The Great Barred Spiral Galaxy\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 1,
+  "fallbackCount": 2,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
