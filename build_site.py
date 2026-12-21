@@ -117,6 +117,8 @@ def nav(active: str) -> str:
         links.append(f'<a class="nav-link{state}"{current} href="{href}">{label}</a>')
     return "".join(links)
 
+SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤譯界簡報"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=1562807353573953" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>'
+
 PLAYLIST: list[dict] = []
 
 
@@ -162,7 +164,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/icon-256.webp"
     og_type = "website" if active in {"home", "support"} else "article"
     organization_json = json.dumps(
-        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN},
+        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=1562807353573953", "https://www.instagram.com/transbrief/"]},
         ensure_ascii=False,
     )
     return f'''<!doctype html>
@@ -175,7 +177,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}</div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def render_home(data: dict) -> str:
@@ -198,10 +200,10 @@ def render_home(data: dict) -> str:
   <div class="play-all">
     <button type="button" class="play-all-button" data-play-all="zh">▶ 播放本版中文</button>
     <button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>
-    <a class="impact-link" href="impact.html">台灣影響 →</a>
+    <a class="impact-link" href="impact.html">台灣影響 →</a><a class="impact-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 今日短片</a>
   </div>
 </section>
-<section class="story-list" aria-label="本版七則新聞">{"".join(rows)}</section>'''
+{SOCIAL_LINKS}<section class="story-list" aria-label="本版七則新聞">{"".join(rows)}</section>'''
     return page_shell("TransBrief 譯界簡報｜全球新聞與台灣影響速覽｜每日更新", "TransBrief 譯界簡報以繁體中文整理全球焦點新聞，提供中英文摘要、完整新聞內容、語音朗讀與台灣影響分析。", body, "home", "/", data["editionDate"])
 
 def render_story(data: dict, idx: int, item: dict) -> str:
@@ -225,7 +227,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     <div class="article-block">{speech_paragraphs(item["content"]["en"])}</div>
   </details>
   <footer class="story-source">
-    <button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
+    <a class="source-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 看今日短片</a><button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
     <a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank">{esc(source["name"])} · 閱讀原文 ↗</a>
     {f'<small>授權：<a href="{esc(source["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(source["license"])}</a> · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}
   </footer>
@@ -253,7 +255,7 @@ def render_impact(data: dict) -> str:
     <button type="button" class="play-all-button" data-play-track="7" data-play-lang="zh">▶ 中文旁白</button>
     <button type="button" class="play-all-button play-all-en" data-play-track="7" data-play-lang="en">▶ English</button>
   </div>
-  <div class="impact-grid">{cards}</div>
+  <div class="impact-grid">{cards}</div><article class="conclusion"><span>今日短片</span><p>每天一分鐘，看懂國際新聞對台灣的影響。</p><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ 到 YouTube 看短片</a></article>
   <article class="conclusion"><span>編輯室結語</span><p>{esc(impact["conclusion"])}</p>
   {f'<details class="english-fold" lang="en"><summary>English conclusion</summary><p>{esc(english["conclusion"])}</p></details>' if english.get("conclusion") else ''}
   </article>

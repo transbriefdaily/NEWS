@@ -551,7 +551,7 @@ _TOPIC_ALIASES = {
     "global": "security",
 }
 _TOPIC_KEYWORDS = {
-    "security": r"外交|軍事|國防|戰爭|衝突|制裁|北約|nato|軍演|飛彈|missile|war|military|defen[cs]e|sanction|diplomat|summit|峰會|難民|refugee",
+    "security": r"外交|軍事|國防|戰爭|衝突|攻擊|襲擊|爆炸|入侵|停火|和談|軍隊|武器|制裁|北約|nato|軍演|飛彈|missile|war|military|defen[cs]e|sanction|diplomat|summit|峰會|難民|refugee|attack|explosion|invasion|ceasefire|troops|weapon|bombing",
     "energy": r"能源|油價|天然氣|電力|電價|石油|再生能源|核能|energy|oil|gas price|electricity|renewable|nuclear|fuel",
     "finance": r"金融|股市|匯率|貿易|關稅|通膨|物價|就業|失業|罷工|航空|貨運|market|stock|trade|tariff|inflation|jobs|strike|airline|cargo|econom",
     "tech": r"半導體|晶片|供應鏈|人工智慧|\bAI\b|科技|太空|衛星|semiconductor|chip|supply chain|artificial intelligence|satellite|space|nasa|technology",

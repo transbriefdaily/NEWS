@@ -74,3 +74,5 @@ body{padding-bottom:110px}
 html[data-font="large"] body{font-size:18px}
 html[data-font="xlarge"] body{font-size:20px}
 .share-button{padding:6px 14px;border:1px solid var(--gold);border-radius:999px;background:none;color:var(--gold);cursor:pointer;font:inherit;font-size:.8rem}
+.social-links{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.social-links a{font-size:13px;padding:5px 12px;border:1px solid var(--border,#334);border-radius:999px;text-decoration:none;color:inherit}
