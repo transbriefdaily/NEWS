@@ -601,7 +601,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "每個sourceIndex只能使用一次。選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。同主題候選重要性接近時，再優先選與台灣有關聯者（貿易、半導體與供應鏈、區域安全、能源進口、航運與旅遊）；台灣政府來源不自動加分，內容重要才選。地區只是新聞來源地，盡量讓來源地分散，但不要為了湊地區而選無關新聞。同一來源一版最多一則。"
             "continent依新聞實際發生地正確標示即可，沒有配額；不要把沒有明確地理關聯的新聞硬標成某一洲，優先遵循每篇文章提供的 continentHint。"
             "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。摘要一句話不超過60字；zhContent寫兩段共180到300字（發生什麼事、為什麼重要）；enContent寫90到140個英文單字。hook要具體點出本版最重要的兩三件事，不要寫空泛口號。"
-            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析，且只能根據本版七則新聞推論：security/energy/finance/tech四段分別對應同主題新聞。每段開頭必須標關聯強度，三選一：【直接影響】（事件直接作用於台灣，如台灣政策、物價、產業）、【間接影響】（透過進口成本、供應鏈、航運、匯率等路徑傳導，必須寫明傳導路徑）、【無直接關聯】（與台灣無具體傳導路徑時就這樣標，一句話說明即可，不要硬湊分析、不要寫空泛套話）。taiwanImpactEn同樣以[Direct impact]/[Indirect impact]/[No direct link]開頭。每段開頭寫法要自然多變，不要每段都用「因為本版」開頭；必須先引用該主題新聞的標題關鍵詞（讓讀者知道在分析哪一則），再寫出關聯原因，用一句話講清楚因果：因為發生了什麼，透過什麼路徑，所以對台灣的什麼（物價、產業、供應鏈、安全、匯率、旅遊）造成什麼影響；標【無直接關聯】時也要寫原因，說明為什麼沒有傳導路徑。只寫結論不寫原因不合格。"
+            "保留sourceIndex與sourceId；台灣影響必須明確標為編輯分析，且只能根據本版七則新聞推論：security/energy/finance/tech四段分別對應同主題新聞。每段開頭必須標關聯強度，三選一：【直接影響】（事件直接作用於台灣，如台灣政策、物價、產業）、【間接影響】（透過進口成本、供應鏈、航運、匯率等路徑傳導，必須寫明傳導路徑）、【無直接關聯】（與台灣無具體傳導路徑時就這樣標，一句話說明即可，不要硬湊分析、不要寫空泛套話）。taiwanImpactEn同樣以[Direct impact]/[Indirect impact]/[No direct link]開頭。每段開頭寫法要自然多變，不要每段都用「因為本版」開頭；必須先引用該主題新聞的標題關鍵詞（讓讀者知道在分析哪一則），再寫出關聯原因，用一句話講清楚因果：因為發生了什麼，透過什麼路徑，所以對台灣的什麼（物價、產業、供應鏈、安全、匯率、旅遊）造成什麼影響；標【無直接關聯】時也要寫原因，說明為什麼沒有傳導路徑。只寫結論不寫原因不合格。必須寫具體數字、價格、產業或路徑，禁止空話如牽動局勢、有關動向；無具體影響就標無直接關聯。"
             "回傳純JSON（不要加說明文字）：盡量回傳 7 個 stories；如果本次只能找到部分合格新聞，也要先回傳目前找到的 1 到 7 則，不要捏造資料。不可重複 sourceIndex：hook, stories[{sourceIndex,sourceId,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
             "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
             "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
@@ -930,7 +930,7 @@ def load_recent_fallback_stories(
             continue
         edition_date = str(edition.get("editionDate", "")).strip()
         try:
-            if dt.date.fromisoformat(edition_date) <= current_date:
+            if current_date - dt.timedelta(days=2) <= dt.date.fromisoformat(edition_date) <= current_date:
                 archive_dates.add(edition_date)
         except ValueError:
             continue
@@ -1222,7 +1222,7 @@ def main() -> int:
             if story:
                 summary = str(story.get("summary", {}).get("zh", "")).strip()
                 openings = {
-                    "security": "【間接影響】「{title}」牽動區域安全局勢，",
+                    "security": "【間接影響】「{title}」影響區域安全與供應鏈風險，",
                     "energy": "【間接影響】「{title}」與能源供應和物價有關，",
                     "finance": "【間接影響】「{title}」涉及貿易與市場動向，",
                     "tech": "【間接影響】「{title}」關係到科技與供應鏈布局，",
