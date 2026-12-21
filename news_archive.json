@@ -1,5 +1,660 @@
 [
   {
+    "editionDate": "2026-12-22",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
+    "updatedAt": "2026-12-22T07:12:22+08:00",
+    "date": "2026-12-22",
+    "hook": "本版重點：美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐；美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本；經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊。",
+    "newsList": [
+      {
+        "id": "2026-12-22-1",
+        "sourceIndex": 10,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "publishedAt": "2026-12-22T01:52:46+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐",
+          "en": "US Imposes Visa Restrictions on Hemisphere Partners to Counter CCP Coercion"
+        },
+        "summary": {
+          "zh": "美國國務卿盧比歐宣布對貝里斯、牙買加、潘拿馬及千里達及托巴哥的相關人士實施簽證限制。",
+          "en": "Secretary of State Marco Rubio announced visa restrictions on nationals of Belize, Jamaica, Panama, and Trinidad and Tobago to combat Beijing's regional coercion."
+        },
+        "content": {
+          "zh": "美國國務院於2026年12月21日宣布，為保護美國在西半球的國家安全利益並對抗中國共產黨的脅迫與貪腐，美國政府正式對貝里斯、牙買加、潘拿馬及千里達及托巴哥等國的相關人員實施額外簽證限制。這項政策由國務卿馬可·盧比歐主導，旨在反制北京在美洲地區擴大經濟與政治影響力的企圖。 此舉凸顯華府持續在拉丁美洲與加勒比海地區鞏固傳統盟友關係，並嚴防具中國官方背景的行動損害區域安全與治理。這項針對性制裁也向長期依賴美國安全與經濟合作的區域夥伴發出明確信號，強調美方將採取具體外交與法律手段，遏止北京在該半球的滲透行為。",
+          "en": "The United States Department of State announced additional visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio stated that these actions affect nationals of Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's ongoing efforts to coerce and corrupt regional partners. Washington emphasized its commitment to protecting regional stability and reinforcing alliances against external malign influence, ensuring that partner nations resist pressure from foreign actors attempting to expand their geopolitical footprint in the region."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "publishedAt": "2026-12-22T01:52:46+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-2",
+        "sourceIndex": 12,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本",
+          "en": "US Department of Labor Proposes Association Health Plans to Lower Small Business Healthcare Costs"
+        },
+        "summary": {
+          "zh": "美國勞動部透過員工福利安全管理局提案，協助小型企業與自營商取得經濟實惠的健康保障。",
+          "en": "The U.S. DOL proposed a rule to allow small businesses and self-employed individuals to join association health plans for better purchasing power."
+        },
+        "content": {
+          "zh": "美國勞動部於2026年12月21日發布一項擬議規則，旨在透過協會健康計畫(Association Health Plans),使小型企業及自營工作者能夠更容易聯合起來提供負擔得起的健康保險。該提案由勞動部屬下的員工福利安全管理局負責推動，期盼藉此擴大中小企業的採購優勢與行政效率。 長期以來，大型企業享有更具彈性的團體健康保險方案，而小企業與個體戶則常面臨高昂保費負擔。新規若順利落實，將賦予小型雇主類同大企業的議價能力與方案設計彈性，有助於減輕美國基層企業的營運成本壓力，並提升勞工的醫療保障覆蓋率。",
+          "en": "The U.S. Department of Labor announced a proposed rule to help small businesses and self-employed individuals secure affordable health coverage through association health plans. Issued by the Employee Benefits Security Administration, the proposal grants smaller employers the purchasing power and administrative efficiencies typically reserved for larger corporations. By allowing small businesses to pool resources, the initiative aims to lower healthcare costs and provide greater plan-design flexibility, easing financial burdens for self-employed workers and small business owners across the nation."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/rss/releases.xml",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+          "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-3",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
+        "publishedAt": "2026-12-21T17:39:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊",
+          "en": "MOEA Reports Implementation Progress of NT$46B Support Measures to Counter US Tariffs"
+        },
+        "summary": {
+          "zh": "經濟部公布四大支應措施辦理進度，涵蓋外銷貸款優惠保證、中小微企業專案貸款與研發轉型補助。",
+          "en": "Taiwan's Ministry of Economic Affairs reported on the disbursement of NT$46 billion in special funds to help domestic industries offset U.S. tariff impacts."
+        },
+        "content": {
+          "zh": "為即時協助國內產業與國人因應美國關稅所帶來的衝擊，經濟部編列約460億元相關特別預算推動四大支持措施，並於2026年12月17日統計最新辦理情形。相關政策包含外銷貸款優惠保證加碼、中小微企業多元發展專案貸款加碼，以及提供受影響業者的研發轉型補助，全方位協助企業解決資金周轉困境並強化海外市場布局。 在各項具體執行數據方面，外銷貸款已承保264件且金額達15.98億元，以金屬製品與機械設備業居多；中小微企業專案貸款則已核准2,463件、金額高達229.5億元。經濟部透過資金挹注與技術升級補助，期盼降低短期國際貿易政策變動對台灣製造業及出口供應鏈造成的實質衝擊。",
+          "en": "Taiwan's Ministry of Economic Affairs reported progress on its NT$46 billion special budget initiatives designed to help local industries navigate the impacts of U.S. tariffs. As of December 17, 2026, the four major support measures—including subsidized export loan guarantees, preferential loans for micro and small enterprises, and R&D transformation grants—have actively assisted businesses facing liquidity pressures. Key sectors such as metal products and machinery manufacturing have heavily utilized these funds to upgrade technologies and restructure overseas supply chains, mitigating short-term shocks from shifting global trade policies."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
+          "publishedAt": "2026-12-21T17:39:00+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-4",
+        "sourceIndex": 13,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+        "publishedAt": "2026-12-22T06:06:50+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國航太總署(NASA)批出合約，擴大推動月球基地基礎設施建設",
+          "en": "NASA Awards $160 Million Contract to Expand Lunar South Pole Base Development"
+        },
+        "summary": {
+          "zh": "NASA與企業簽署總值約1.6億美元合約，將月球基礎設施示範酬載運送至月球南極地區。",
+          "en": "NASA awarded a contract to deliver the LID-1 lunar infrastructure payload to the South Pole region, advancing moon base development."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署(NASA)於2026年12月22日宣布，已正式將一項總值約1.6億美元的合約授予相關航太企業，用以執行月球基礎設施示範第一階段任務。此項計畫主要包含將由諾斯洛普·格魯門公司開發的LID-1酬載系統進行整合、測試，並最終運送至月球南極地區。 該合約的簽署標誌著美國重返月球並建立長期基地計畫的重要里程碑。隨著阿提米絲計畫持續推進，月球南部極區的地形探勘與基礎設施建置成為國際太空科技競爭的焦點，此次酬載運輸任務將為未來人類在月球表面進行可持續性駐留奠定關鍵技術基礎。",
+          "en": "NASA has awarded a contract valued at approximately $160 million to expand lunar base development at the Moon's South Pole. The agreement involves delivering the Lunar Infrastructure Demonstration-1 payload, developed by Northrop Grumman, for integration and testing before its deployment to the lunar surface. This mission marks a vital step in NASA's long-term strategy to establish a permanent human presence on the Moon, driving advancements in space exploration technologies and international lunar infrastructure partnerships."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "publishedAt": "2026-12-22T06:06:50+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-5",
+        "sourceIndex": 11,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+        "publishedAt": "2026-12-22T02:36:45+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "美國氣象局推出實驗性高潮水淹水預報系統，可提前半年預測海水倒灌",
+          "en": "NOAA Unveils Experimental High-Tide Flooding Outlook Predicting Up to Six Months Ahead"
+        },
+        "summary": {
+          "zh": "NOAA發表全新實驗性質的高潮水淹水展望系統，協助沿海地區提前因應極端潮汐與海平面上升。",
+          "en": "NOAA introduced an experimental high-tide flooding forecast tool to help coastal communities prepare for extreme sea level events months in advance."
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署(NOAA)於2026年12月21日發表一項全新的實驗性高潮水淹水展望系統，能夠為沿海城市與居民提供最長達6個月的提前預報。這項工具旨在應對因氣候變遷與海平面上升日益頻繁的高潮淹水現象，讓當地基礎設施管理者與商業設施能及早做好防災準備。 隨著聖地牙哥等美洲沿海地區頻繁遭受強浪與高潮侵襲，傳統短期氣象預警已難以滿足長期調適需求。NOAA透過這項長期預報模型的推出，期望能顯著提升沿海社群對極端海洋氣候的韌性，減少因突發性海水倒灌對交通、經濟與居民安全造成的損害。",
+          "en": "The National Oceanic and Atmospheric Administration has introduced an experimental high-tide flooding outlook capable of predicting coastal inundation up to six months in advance. Designed to address the growing risks of rising sea levels and extreme tides, the tool provides coastal communities and infrastructure managers with extended lead times for emergency preparedness. By offering a clearer window into future tidal anomalies, the experimental outlook aims to protect vulnerable coastal economies and bolster resilience against climate-driven marine hazards."
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "publishedAt": "2026-12-22T02:36:45+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-6",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+          "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
+        },
+        "summary": {
+          "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+          "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
+        },
+        "content": {
+          "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+          "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-fallback-7-bbc_europe",
+        "sourceIndex": 11,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "IT",
+        "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T13:57:02+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "二戰最後一位女性間諜分享傳奇經歷",
+          "en": "Last Surviving Female WWII Spy Recounts Her Story"
+        },
+        "summary": {
+          "zh": "103歲的二戰間諜Paola Del Din分享當年走私情報的驚險故事。",
+          "en": "103-year-old Paola Del Din shares her experiences of smuggling secrets past the Nazis during WWII."
+        },
+        "content": {
+          "zh": "現年103歲的Paola Del Din,是邱吉爾時期最後一位在世的女性間諜。她近日接受BBC專訪，回憶二戰期間如何冒險將關鍵情報走私過納粹防線，為盟軍的勝利做出貢獻。 Del Din女士表達了對現代社會逐漸遺忘二戰歷史教訓的擔憂。透過她的親身經歷，不僅讓世人重溫那段艱困的歷史，也提醒現代人和平的得來不易。她的故事不僅是個人的傳奇，更是人類歷史中關於勇氣與犧牲的重要見證，對於維護歷史記憶具有深遠意義。",
+          "en": "Paola Del Din, 103, the last surviving female spy from the Churchill era, recently shared her harrowing experiences with the BBC. During World War II, she risked her life smuggling vital intelligence past Nazi lines, playing a crucial role in the Allied victory. Del Din expressed deep concern that the lessons of the war are being forgotten by modern society. Her firsthand account serves as a poignant reminder of the sacrifices made for peace. Her story is not only a personal legend but also a significant testament to courage and resilience, emphasizing the importance of preserving historical memory for future generations."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T13:57:02+08:00",
+          "accessedAt": "2026-12-21T18:35:25+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-22-1",
+        "sourceIndex": 10,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "publishedAt": "2026-12-22T01:52:46+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐",
+          "en": "US Imposes Visa Restrictions on Hemisphere Partners to Counter CCP Coercion"
+        },
+        "summary": {
+          "zh": "美國國務卿盧比歐宣布對貝里斯、牙買加、潘拿馬及千里達及托巴哥的相關人士實施簽證限制。",
+          "en": "Secretary of State Marco Rubio announced visa restrictions on nationals of Belize, Jamaica, Panama, and Trinidad and Tobago to combat Beijing's regional coercion."
+        },
+        "content": {
+          "zh": "美國國務院於2026年12月21日宣布，為保護美國在西半球的國家安全利益並對抗中國共產黨的脅迫與貪腐，美國政府正式對貝里斯、牙買加、潘拿馬及千里達及托巴哥等國的相關人員實施額外簽證限制。這項政策由國務卿馬可·盧比歐主導，旨在反制北京在美洲地區擴大經濟與政治影響力的企圖。 此舉凸顯華府持續在拉丁美洲與加勒比海地區鞏固傳統盟友關係，並嚴防具中國官方背景的行動損害區域安全與治理。這項針對性制裁也向長期依賴美國安全與經濟合作的區域夥伴發出明確信號，強調美方將採取具體外交與法律手段，遏止北京在該半球的滲透行為。",
+          "en": "The United States Department of State announced additional visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio stated that these actions affect nationals of Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's ongoing efforts to coerce and corrupt regional partners. Washington emphasized its commitment to protecting regional stability and reinforcing alliances against external malign influence, ensuring that partner nations resist pressure from foreign actors attempting to expand their geopolitical footprint in the region."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "publishedAt": "2026-12-22T01:52:46+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-2",
+        "sourceIndex": 12,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本",
+          "en": "US Department of Labor Proposes Association Health Plans to Lower Small Business Healthcare Costs"
+        },
+        "summary": {
+          "zh": "美國勞動部透過員工福利安全管理局提案，協助小型企業與自營商取得經濟實惠的健康保障。",
+          "en": "The U.S. DOL proposed a rule to allow small businesses and self-employed individuals to join association health plans for better purchasing power."
+        },
+        "content": {
+          "zh": "美國勞動部於2026年12月21日發布一項擬議規則，旨在透過協會健康計畫(Association Health Plans),使小型企業及自營工作者能夠更容易聯合起來提供負擔得起的健康保險。該提案由勞動部屬下的員工福利安全管理局負責推動，期盼藉此擴大中小企業的採購優勢與行政效率。 長期以來，大型企業享有更具彈性的團體健康保險方案，而小企業與個體戶則常面臨高昂保費負擔。新規若順利落實，將賦予小型雇主類同大企業的議價能力與方案設計彈性，有助於減輕美國基層企業的營運成本壓力，並提升勞工的醫療保障覆蓋率。",
+          "en": "The U.S. Department of Labor announced a proposed rule to help small businesses and self-employed individuals secure affordable health coverage through association health plans. Issued by the Employee Benefits Security Administration, the proposal grants smaller employers the purchasing power and administrative efficiencies typically reserved for larger corporations. By allowing small businesses to pool resources, the initiative aims to lower healthcare costs and provide greater plan-design flexibility, easing financial burdens for self-employed workers and small business owners across the nation."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/rss/releases.xml",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+          "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-3",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
+        "publishedAt": "2026-12-21T17:39:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊",
+          "en": "MOEA Reports Implementation Progress of NT$46B Support Measures to Counter US Tariffs"
+        },
+        "summary": {
+          "zh": "經濟部公布四大支應措施辦理進度，涵蓋外銷貸款優惠保證、中小微企業專案貸款與研發轉型補助。",
+          "en": "Taiwan's Ministry of Economic Affairs reported on the disbursement of NT$46 billion in special funds to help domestic industries offset U.S. tariff impacts."
+        },
+        "content": {
+          "zh": "為即時協助國內產業與國人因應美國關稅所帶來的衝擊，經濟部編列約460億元相關特別預算推動四大支持措施，並於2026年12月17日統計最新辦理情形。相關政策包含外銷貸款優惠保證加碼、中小微企業多元發展專案貸款加碼，以及提供受影響業者的研發轉型補助，全方位協助企業解決資金周轉困境並強化海外市場布局。 在各項具體執行數據方面，外銷貸款已承保264件且金額達15.98億元，以金屬製品與機械設備業居多；中小微企業專案貸款則已核准2,463件、金額高達229.5億元。經濟部透過資金挹注與技術升級補助，期盼降低短期國際貿易政策變動對台灣製造業及出口供應鏈造成的實質衝擊。",
+          "en": "Taiwan's Ministry of Economic Affairs reported progress on its NT$46 billion special budget initiatives designed to help local industries navigate the impacts of U.S. tariffs. As of December 17, 2026, the four major support measures—including subsidized export loan guarantees, preferential loans for micro and small enterprises, and R&D transformation grants—have actively assisted businesses facing liquidity pressures. Key sectors such as metal products and machinery manufacturing have heavily utilized these funds to upgrade technologies and restructure overseas supply chains, mitigating short-term shocks from shifting global trade policies."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
+          "publishedAt": "2026-12-21T17:39:00+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-4",
+        "sourceIndex": 13,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+        "publishedAt": "2026-12-22T06:06:50+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國航太總署(NASA)批出合約，擴大推動月球基地基礎設施建設",
+          "en": "NASA Awards $160 Million Contract to Expand Lunar South Pole Base Development"
+        },
+        "summary": {
+          "zh": "NASA與企業簽署總值約1.6億美元合約，將月球基礎設施示範酬載運送至月球南極地區。",
+          "en": "NASA awarded a contract to deliver the LID-1 lunar infrastructure payload to the South Pole region, advancing moon base development."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署(NASA)於2026年12月22日宣布，已正式將一項總值約1.6億美元的合約授予相關航太企業，用以執行月球基礎設施示範第一階段任務。此項計畫主要包含將由諾斯洛普·格魯門公司開發的LID-1酬載系統進行整合、測試，並最終運送至月球南極地區。 該合約的簽署標誌著美國重返月球並建立長期基地計畫的重要里程碑。隨著阿提米絲計畫持續推進，月球南部極區的地形探勘與基礎設施建置成為國際太空科技競爭的焦點，此次酬載運輸任務將為未來人類在月球表面進行可持續性駐留奠定關鍵技術基礎。",
+          "en": "NASA has awarded a contract valued at approximately $160 million to expand lunar base development at the Moon's South Pole. The agreement involves delivering the Lunar Infrastructure Demonstration-1 payload, developed by Northrop Grumman, for integration and testing before its deployment to the lunar surface. This mission marks a vital step in NASA's long-term strategy to establish a permanent human presence on the Moon, driving advancements in space exploration technologies and international lunar infrastructure partnerships."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "publishedAt": "2026-12-22T06:06:50+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-5",
+        "sourceIndex": 11,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+        "publishedAt": "2026-12-22T02:36:45+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "美國氣象局推出實驗性高潮水淹水預報系統，可提前半年預測海水倒灌",
+          "en": "NOAA Unveils Experimental High-Tide Flooding Outlook Predicting Up to Six Months Ahead"
+        },
+        "summary": {
+          "zh": "NOAA發表全新實驗性質的高潮水淹水展望系統，協助沿海地區提前因應極端潮汐與海平面上升。",
+          "en": "NOAA introduced an experimental high-tide flooding forecast tool to help coastal communities prepare for extreme sea level events months in advance."
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署(NOAA)於2026年12月21日發表一項全新的實驗性高潮水淹水展望系統，能夠為沿海城市與居民提供最長達6個月的提前預報。這項工具旨在應對因氣候變遷與海平面上升日益頻繁的高潮淹水現象，讓當地基礎設施管理者與商業設施能及早做好防災準備。 隨著聖地牙哥等美洲沿海地區頻繁遭受強浪與高潮侵襲，傳統短期氣象預警已難以滿足長期調適需求。NOAA透過這項長期預報模型的推出，期望能顯著提升沿海社群對極端海洋氣候的韌性，減少因突發性海水倒灌對交通、經濟與居民安全造成的損害。",
+          "en": "The National Oceanic and Atmospheric Administration has introduced an experimental high-tide flooding outlook capable of predicting coastal inundation up to six months in advance. Designed to address the growing risks of rising sea levels and extreme tides, the tool provides coastal communities and infrastructure managers with extended lead times for emergency preparedness. By offering a clearer window into future tidal anomalies, the experimental outlook aims to protect vulnerable coastal economies and bolster resilience against climate-driven marine hazards."
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "publishedAt": "2026-12-22T02:36:45+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-6",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+          "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
+        },
+        "summary": {
+          "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+          "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
+        },
+        "content": {
+          "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+          "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-fallback-7-bbc_europe",
+        "sourceIndex": 11,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "IT",
+        "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T13:57:02+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "二戰最後一位女性間諜分享傳奇經歷",
+          "en": "Last Surviving Female WWII Spy Recounts Her Story"
+        },
+        "summary": {
+          "zh": "103歲的二戰間諜Paola Del Din分享當年走私情報的驚險故事。",
+          "en": "103-year-old Paola Del Din shares her experiences of smuggling secrets past the Nazis during WWII."
+        },
+        "content": {
+          "zh": "現年103歲的Paola Del Din,是邱吉爾時期最後一位在世的女性間諜。她近日接受BBC專訪，回憶二戰期間如何冒險將關鍵情報走私過納粹防線，為盟軍的勝利做出貢獻。 Del Din女士表達了對現代社會逐漸遺忘二戰歷史教訓的擔憂。透過她的親身經歷，不僅讓世人重溫那段艱困的歷史，也提醒現代人和平的得來不易。她的故事不僅是個人的傳奇，更是人類歷史中關於勇氣與犧牲的重要見證，對於維護歷史記憶具有深遠意義。",
+          "en": "Paola Del Din, 103, the last surviving female spy from the Churchill era, recently shared her harrowing experiences with the BBC. During World War II, she risked her life smuggling vital intelligence past Nazi lines, playing a crucial role in the Allied victory. Del Din expressed deep concern that the lessons of the war are being forgotten by modern society. Her firsthand account serves as a poignant reminder of the sacrifices made for peace. Her story is not only a personal legend but also a significant testament to courage and resilience, emphasizing the importance of preserving historical memory for future generations."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T13:57:02+08:00",
+          "accessedAt": "2026-12-21T18:35:25+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐」影響區域安全與供應鏈風險，（美國國務卿盧比歐宣布對貝里斯、牙買加、潘拿馬及千里達及托巴哥的相關人士實施簽證限制。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "finance": "【間接影響】「經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊」涉及貿易與市場動向，（經濟部公布四大支應措施辦理進度，涵蓋外銷貸款優惠保證、中小微企業專案貸款與研發轉型補助。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「美國航太總署(NASA)批出合約，擴大推動月球基地基礎設施建設」關係到科技與供應鏈布局，（NASA與企業簽署總值約1.6億美元合約，將月球基礎設施示範酬載運送至月球南極地區。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"US Imposes Visa Restrictions on Hemisphere Partners to Counter CCP Coercion\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "finance": "[Indirect impact] This edition's story \"MOEA Reports Implementation Progress of NT$46B Support Measures to Counter US Tariffs\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"NASA Awards $160 Million Contract to Expand Lunar South Pole Base Development\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 1,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
     "editionDate": "2026-12-21",
     "timezone": "Asia/Taipei",
     "updateSchedule": [
