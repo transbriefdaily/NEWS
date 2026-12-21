@@ -7,6 +7,667 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-21T08:46:26+08:00",
+    "date": "2026-12-21",
+    "hook": "本版重點：美國國務院宣布針對索馬利亞難民之國家安全防護措施；台電正式遞交核二廠再運轉計畫至核安會展開審查；加薩流離失所營地遭極端天候侵襲釀成嬰兒凍死悲劇。",
+    "newsList": [
+      {
+        "id": "2026-12-21-1",
+        "sourceIndex": 25,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國國務院宣布針對索馬利亞難民之國家安全防護措施",
+          "en": "US Department of State Announces National Security Measures for Somali Refugees"
+        },
+        "summary": {
+          "zh": "美國國務院依據移民與國籍法，認定部分未獲合法永久居民身分的索馬利亞難民構成外交與國安風險，將配合國土安全部展開後續處置。",
+          "en": "The U.S. State Department has determined that certain Somali refugees without permanent resident status pose foreign policy and security risks, prompting upcoming DHS actions."
+        },
+        "content": {
+          "zh": "美國國務院近期針對國內的索馬利亞難民政策做出重大調整。國務院官員指出，部分先前以難民身分入境美國但未能取得合法永久居民身分的索馬利亞國民，恐對美國國家安全與外交利益帶來持續性的隱患與風險。 基於移民與國籍法相關授權，美國政府決定採取嚴格應對措施，授權國土安全部著手推進相關境內安置審查與遣返程序。此項決策凸顯出華府在當前地緣政治與邊境安全考量下，正逐步收緊特定群體的移民庇護政策，引發國際社會對於人道救援與國安平衡的廣泛討論。",
+          "en": "The United States Department of State has announced significant adjustments regarding Somali refugees within the country. Officials stated that certain Somali nationals who entered as refugees but failed to secure lawful permanent residency may pose persistent security and foreign policy risks to the nation.\n\nUtilizing authorities under the Immigration and Nationality Act, the U.S. government has decided to implement strict measures, empowering the Department of Homeland Security to initiate screening and potential deportation procedures. This decision highlights Washington's tightening of immigration and asylum policies driven by border security priorities, sparking widespread international debate on balancing humanitarian aid with national security."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+          "publishedAt": "2026-12-19T08:17:37+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-2",
+        "sourceIndex": 17,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台電正式遞交核二廠再運轉計畫至核安會展開審查",
+          "en": "Taipower Submits Second Nuclear Power Plant Restart Plan to Safety Commission"
+        },
+        "summary": {
+          "zh": "台電依法向核安會提交核二廠再運轉計畫，強調將秉持核安第一原則，在完成自主安全檢查及嚴格審查前不代表獲准重啟。",
+          "en": "Taipower has officially submitted the restart plan for the second nuclear plant to safety regulators, emphasizing that rigorous checks and approval are mandatory before any resumption."
+        },
+        "content": {
+          "zh": "台灣電力公司正式將核二廠的再運轉計畫送交給核能安全委員會進行實質審查。台電強調，此次送審完全是依循相關法規程序辦理，並不代表機組已經獲得重啟許可，目前廠區正進行全面的自主安全檢查。 根據台電規劃，再運轉計畫涵蓋機組現況、人力配置、設施維護及品質查證等多個面向。未來必須在完全符合法規與安全標準，並經核安會審查通過及換發執照後，才會考慮恢復運轉。這項舉措展現台電在推動能源多元化與穩定供電的同時，仍將核安至上視為不可妥協的核心原則。",
+          "en": "Taiwan Power Company has officially submitted the restart plan for the second nuclear power plant to the Nuclear Safety Commission for substantial review. Taipower emphasized that this submission follows statutory regulatory procedures and does not imply that the units have been approved for restart, as comprehensive voluntary safety inspections are currently underway.\n\nAccording to Taipower, the restart plan covers multiple aspects including unit status, staffing, facility maintenance, and quality assurance. Resumption of operations will only be considered after full compliance with safety standards, regulatory approval, and license renewal. This move demonstrates Taipower's commitment to prioritizing nuclear safety as a non-negotiable principle while pursuing stable energy supplies."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "publishedAt": "2026-12-18T16:12:00+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-4",
+        "sourceIndex": 20,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "PS",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "加薩流離失所營地遭極端天候侵襲釀成嬰兒凍死悲劇",
+          "en": "Newborn Infant Dies from Extreme Cold Amid Severe Storms in Gaza Camps"
+        },
+        "summary": {
+          "zh": "聯合國人道機構通報加薩走廊因冬季風暴與極端低溫，導致一名十一日大的嬰兒不幸因失溫喪生。",
+          "en": "UN humanitarian agencies report that severe winter storms and extreme cold in Gaza displacement sites have resulted in the tragic death of an eleven-day-old infant."
+        },
+        "content": {
+          "zh": "聯合國人道事務協調廳(OCHA)發布最新通報指出，冬季風暴與嚴寒氣候近日持續侵襲加薩走廊的各個流離失所營地，導致慘重的人道危機。一名出生僅十一天的嬰兒不幸在極端低溫中因暴露於嚴寒而喪生。 這是當地入冬以來發生的第二起類似幼童因氣候失溫死亡的悲劇。聯合國官員強烈呼籲國際社會關注加薩地區脆弱群體在惡劣天候下的生存困境，並急需各界提供保暖物資與醫療援助，以避免類似的氣候災害災難再度擴大。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs has reported a severe humanitarian crisis as winter storms and extreme cold continue to batter displacement sites across the Gaza Strip. An eleven-day-old infant tragically lost its life due to exposure to freezing temperatures.\n\nThis marks the second such child death from weather exposure this winter. UN officials urgently called on the international community to address the survival plight of vulnerable populations in Gaza under harsh weather conditions, emphasizing the critical need for winter supplies and medical aid to prevent further weather-related tragedies."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "publishedAt": "2026-12-18T20:00:00+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-6",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "中國大陸多地影院取消《沙丘：第三部》首映與預售",
+          "en": "Chinese Premiere and Advance Screenings of Dune Part Three Cancelled"
+        },
+        "summary": {
+          "zh": "好萊塢科幻大片《沙丘：第三部》在中國大陸的預定首映與預售活動突遭取消，引發影迷關注。",
+          "en": "The scheduled premiere and advance screenings of the sci-fi blockbuster Dune: Part Three have been abruptly cancelled in several Chinese cities, drawing fan attention."
+        },
+        "content": {
+          "zh": "好萊塢備受矚目的科幻系列電影《沙丘：第三部》在中國大陸市場的宣傳與發行計畫出現變數。多個城市的戲院與售票平台陸續取消了該片的預定首映場次以及相關的預售活動。 這項突如其來的調整在影迷社群中引發了廣泛討論與揣測。作為在全球市場擁有龐大觀影群體的知名IP,該片在中國大陸市場的上映動向備受文娛產業與發行商的高度關注，後續是否能重新安排檔期仍有待官方進一步公布。",
+          "en": "The promotional and distribution plans for the anticipated sci-fi blockbuster Dune: Part Three have encountered setbacks in the Chinese mainland market. Cinemas and ticketing platforms in several cities have successively cancelled scheduled premiere screenings and advance ticket sales.\n\nThis sudden adjustment has sparked widespread discussion and speculation among movie fans. As a well-known IP with a massive global audience, the release status of the film in mainland China is closely monitored by the entertainment industry and distributors, with future rescheduling remaining subject to official announcements."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-7",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Germany",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:16:49+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "德國多州支持評估禁止極右翼政黨AfD",
+          "en": "German States Back Assessment on Potential AfD Ban"
+        },
+        "summary": {
+          "zh": "德國16州中有12州支持啟動評估，研議是否依憲法禁止AfD政黨。",
+          "en": "Twelve out of 16 German states have supported a move to assess whether a ban on the far-right AfD is constitutionally possible."
+        },
+        "content": {
+          "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立專門委員會，針對極右翼政黨「德國另類選擇黨」(AfD)進行憲法評估。此舉旨在釐清該黨的政治活動是否違反德國憲法精神，並研議在法律框架下實施政黨禁令的可行性。這項行動反映了德國主流政黨對於極右翼勢力崛起的高度警惕。 德國憲法設有嚴格的「防衛性民主」機制，旨在防止任何政黨利用民主程序破壞民主制度。此次評估過程將極為嚴謹，需證明該黨對憲政秩序構成實質威脅。若最終確認違憲，這將是德國戰後政壇罕見的重大決策。此事件不僅牽動德國國內的政治穩定，也引發了歐洲各國對於如何應對民粹主義與極右翼政黨挑戰的廣泛討論，成為觀察歐洲政治走向的重要指標。",
+          "en": "A significant shift is occurring in German politics, as 12 of the 16 federal states have backed the creation of a commission to assess the constitutionality of the far-right Alternative for Germany (AfD) party. The move aims to determine whether the party's activities violate the German constitution and to evaluate the feasibility of a potential ban. This action reflects the growing concern among mainstream parties regarding the rise of far-right influence. Germany’s 'defensive democracy' framework is designed to prevent parties from undermining democratic institutions. The assessment process will be rigorous, requiring proof of a substantial threat to the constitutional order. This development is a key indicator of how European nations are grappling with the challenges posed by populism and the far-right."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:16:49+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-fallback-1",
+        "sourceIndex": 13,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "publishedAt": "2026-12-21T07:00:08+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
+          "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
+        },
+        "summary": {
+          "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
+          "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
+        },
+        "content": {
+          "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
+          "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "publishedAt": "2026-12-21T07:00:08+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-21-fallback-2",
+        "sourceIndex": 12,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
+          "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
+          "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
+        },
+        "content": {
+          "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
+          "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-21-1",
+        "sourceIndex": 25,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+        "publishedAt": "2026-12-19T08:17:37+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國國務院宣布針對索馬利亞難民之國家安全防護措施",
+          "en": "US Department of State Announces National Security Measures for Somali Refugees"
+        },
+        "summary": {
+          "zh": "美國國務院依據移民與國籍法，認定部分未獲合法永久居民身分的索馬利亞難民構成外交與國安風險，將配合國土安全部展開後續處置。",
+          "en": "The U.S. State Department has determined that certain Somali refugees without permanent resident status pose foreign policy and security risks, prompting upcoming DHS actions."
+        },
+        "content": {
+          "zh": "美國國務院近期針對國內的索馬利亞難民政策做出重大調整。國務院官員指出，部分先前以難民身分入境美國但未能取得合法永久居民身分的索馬利亞國民，恐對美國國家安全與外交利益帶來持續性的隱患與風險。 基於移民與國籍法相關授權，美國政府決定採取嚴格應對措施，授權國土安全部著手推進相關境內安置審查與遣返程序。此項決策凸顯出華府在當前地緣政治與邊境安全考量下，正逐步收緊特定群體的移民庇護政策，引發國際社會對於人道救援與國安平衡的廣泛討論。",
+          "en": "The United States Department of State has announced significant adjustments regarding Somali refugees within the country. Officials stated that certain Somali nationals who entered as refugees but failed to secure lawful permanent residency may pose persistent security and foreign policy risks to the nation.\n\nUtilizing authorities under the Immigration and Nationality Act, the U.S. government has decided to implement strict measures, empowering the Department of Homeland Security to initiate screening and potential deportation procedures. This decision highlights Washington's tightening of immigration and asylum policies driven by border security priorities, sparking widespread international debate on balancing humanitarian aid with national security."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+          "publishedAt": "2026-12-19T08:17:37+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-2",
+        "sourceIndex": 17,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+        "publishedAt": "2026-12-18T16:12:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台電正式遞交核二廠再運轉計畫至核安會展開審查",
+          "en": "Taipower Submits Second Nuclear Power Plant Restart Plan to Safety Commission"
+        },
+        "summary": {
+          "zh": "台電依法向核安會提交核二廠再運轉計畫，強調將秉持核安第一原則，在完成自主安全檢查及嚴格審查前不代表獲准重啟。",
+          "en": "Taipower has officially submitted the restart plan for the second nuclear plant to safety regulators, emphasizing that rigorous checks and approval are mandatory before any resumption."
+        },
+        "content": {
+          "zh": "台灣電力公司正式將核二廠的再運轉計畫送交給核能安全委員會進行實質審查。台電強調，此次送審完全是依循相關法規程序辦理，並不代表機組已經獲得重啟許可，目前廠區正進行全面的自主安全檢查。 根據台電規劃，再運轉計畫涵蓋機組現況、人力配置、設施維護及品質查證等多個面向。未來必須在完全符合法規與安全標準，並經核安會審查通過及換發執照後，才會考慮恢復運轉。這項舉措展現台電在推動能源多元化與穩定供電的同時，仍將核安至上視為不可妥協的核心原則。",
+          "en": "Taiwan Power Company has officially submitted the restart plan for the second nuclear power plant to the Nuclear Safety Commission for substantial review. Taipower emphasized that this submission follows statutory regulatory procedures and does not imply that the units have been approved for restart, as comprehensive voluntary safety inspections are currently underway.\n\nAccording to Taipower, the restart plan covers multiple aspects including unit status, staffing, facility maintenance, and quality assurance. Resumption of operations will only be considered after full compliance with safety standards, regulatory approval, and license renewal. This move demonstrates Taipower's commitment to prioritizing nuclear safety as a non-negotiable principle while pursuing stable energy supplies."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "publishedAt": "2026-12-18T16:12:00+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-4",
+        "sourceIndex": 20,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "PS",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+        "publishedAt": "2026-12-18T20:00:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "加薩流離失所營地遭極端天候侵襲釀成嬰兒凍死悲劇",
+          "en": "Newborn Infant Dies from Extreme Cold Amid Severe Storms in Gaza Camps"
+        },
+        "summary": {
+          "zh": "聯合國人道機構通報加薩走廊因冬季風暴與極端低溫，導致一名十一日大的嬰兒不幸因失溫喪生。",
+          "en": "UN humanitarian agencies report that severe winter storms and extreme cold in Gaza displacement sites have resulted in the tragic death of an eleven-day-old infant."
+        },
+        "content": {
+          "zh": "聯合國人道事務協調廳(OCHA)發布最新通報指出，冬季風暴與嚴寒氣候近日持續侵襲加薩走廊的各個流離失所營地，導致慘重的人道危機。一名出生僅十一天的嬰兒不幸在極端低溫中因暴露於嚴寒而喪生。 這是當地入冬以來發生的第二起類似幼童因氣候失溫死亡的悲劇。聯合國官員強烈呼籲國際社會關注加薩地區脆弱群體在惡劣天候下的生存困境，並急需各界提供保暖物資與醫療援助，以避免類似的氣候災害災難再度擴大。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs has reported a severe humanitarian crisis as winter storms and extreme cold continue to batter displacement sites across the Gaza Strip. An eleven-day-old infant tragically lost its life due to exposure to freezing temperatures.\n\nThis marks the second such child death from weather exposure this winter. UN officials urgently called on the international community to address the survival plight of vulnerable populations in Gaza under harsh weather conditions, emphasizing the critical need for winter supplies and medical aid to prevent further weather-related tragedies."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "publishedAt": "2026-12-18T20:00:00+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-6",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "中國大陸多地影院取消《沙丘：第三部》首映與預售",
+          "en": "Chinese Premiere and Advance Screenings of Dune Part Three Cancelled"
+        },
+        "summary": {
+          "zh": "好萊塢科幻大片《沙丘：第三部》在中國大陸的預定首映與預售活動突遭取消，引發影迷關注。",
+          "en": "The scheduled premiere and advance screenings of the sci-fi blockbuster Dune: Part Three have been abruptly cancelled in several Chinese cities, drawing fan attention."
+        },
+        "content": {
+          "zh": "好萊塢備受矚目的科幻系列電影《沙丘：第三部》在中國大陸市場的宣傳與發行計畫出現變數。多個城市的戲院與售票平台陸續取消了該片的預定首映場次以及相關的預售活動。 這項突如其來的調整在影迷社群中引發了廣泛討論與揣測。作為在全球市場擁有龐大觀影群體的知名IP,該片在中國大陸市場的上映動向備受文娛產業與發行商的高度關注，後續是否能重新安排檔期仍有待官方進一步公布。",
+          "en": "The promotional and distribution plans for the anticipated sci-fi blockbuster Dune: Part Three have encountered setbacks in the Chinese mainland market. Cinemas and ticketing platforms in several cities have successively cancelled scheduled premiere screenings and advance ticket sales.\n\nThis sudden adjustment has sparked widespread discussion and speculation among movie fans. As a well-known IP with a massive global audience, the release status of the film in mainland China is closely monitored by the entertainment industry and distributors, with future rescheduling remaining subject to official announcements."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-7",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Germany",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:16:49+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "德國多州支持評估禁止極右翼政黨AfD",
+          "en": "German States Back Assessment on Potential AfD Ban"
+        },
+        "summary": {
+          "zh": "德國16州中有12州支持啟動評估，研議是否依憲法禁止AfD政黨。",
+          "en": "Twelve out of 16 German states have supported a move to assess whether a ban on the far-right AfD is constitutionally possible."
+        },
+        "content": {
+          "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立專門委員會，針對極右翼政黨「德國另類選擇黨」(AfD)進行憲法評估。此舉旨在釐清該黨的政治活動是否違反德國憲法精神，並研議在法律框架下實施政黨禁令的可行性。這項行動反映了德國主流政黨對於極右翼勢力崛起的高度警惕。 德國憲法設有嚴格的「防衛性民主」機制，旨在防止任何政黨利用民主程序破壞民主制度。此次評估過程將極為嚴謹，需證明該黨對憲政秩序構成實質威脅。若最終確認違憲，這將是德國戰後政壇罕見的重大決策。此事件不僅牽動德國國內的政治穩定，也引發了歐洲各國對於如何應對民粹主義與極右翼政黨挑戰的廣泛討論，成為觀察歐洲政治走向的重要指標。",
+          "en": "A significant shift is occurring in German politics, as 12 of the 16 federal states have backed the creation of a commission to assess the constitutionality of the far-right Alternative for Germany (AfD) party. The move aims to determine whether the party's activities violate the German constitution and to evaluate the feasibility of a potential ban. This action reflects the growing concern among mainstream parties regarding the rise of far-right influence. Germany’s 'defensive democracy' framework is designed to prevent parties from undermining democratic institutions. The assessment process will be rigorous, requiring proof of a substantial threat to the constitutional order. This development is a key indicator of how European nations are grappling with the challenges posed by populism and the far-right."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:16:49+08:00",
+          "accessedAt": "2026-12-21T08:46:26+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-fallback-1",
+        "sourceIndex": 13,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+        "publishedAt": "2026-12-21T07:00:08+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
+          "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
+        },
+        "summary": {
+          "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
+          "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
+        },
+        "content": {
+          "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
+          "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "publishedAt": "2026-12-21T07:00:08+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-21-fallback-2",
+        "sourceIndex": 12,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "KE",
+        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T08:28:59+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
+          "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+        },
+        "summary": {
+          "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
+          "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
+        },
+        "content": {
+          "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
+          "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T08:28:59+08:00",
+          "accessedAt": "2026-12-21T07:37:35+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「美國國務院宣布針對索馬利亞難民之國家安全防護措施」牽動區域安全局勢，（美國國務院依據移民與國籍法，認定部分未獲合法永久居民身分的索馬利亞難民構成外交與國安風險，將配合國土安全部展開後續處置。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】「台電正式遞交核二廠再運轉計畫至核安會展開審查」與能源供應和物價有關，（台電依法向核安會提交核二廠再運轉計畫，強調將秉持核安第一原則，在完成自主安全檢查及嚴格審查前不代表獲准重啟。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【無直接關聯】德國多州支持評估禁止極右翼政黨AfD,屬於德國國內憲政與政治議題，與台灣的金融市場、貿易往來或匯率政策無直接傳導路徑。",
+      "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "conclusion": "本版新聞顯示全球地緣政治與安全環境變化迅速，台灣需持續關注美日戰略對接對區域安全的影響，同時強化國內基礎設施維護與科技教育發展。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"US Department of State Announces National Security Measures for Somali Refugees\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"Taipower Submits Second Nuclear Power Plant Restart Plan to Safety Commission\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[No direct link] The assessment of a potential ban on the AfD in Germany is an internal constitutional matter with no direct impact on Taiwan's financial markets or trade.",
+      "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "conclusion": "The news highlights rapid shifts in global geopolitics and security, suggesting that Taiwan should closely monitor US-Japan strategic alignment while prioritizing infrastructure maintenance and technological education."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 2,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-21",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-21T07:37:35+08:00",
     "date": "2026-12-21",
     "hook": "本版重點：烏克蘭發動攻擊重創克里米亞大橋，鐵路交通全面中斷；美國深化與中亞國家的民用核能合作，推動先進技術出口；台電推動AI智慧用電與數位服務，榮獲政府服務獎雙料肯定。",
