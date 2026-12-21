@@ -27,6 +27,10 @@ MAX_RETRIES = 2
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
+MAX_FALLBACK_STORIES = 3  # 補位超過 3 則就保留上一版，不降低品質門檻
+GEMINI_TIME_BUDGET_SECONDS = 12 * 60
+SOURCE_FETCH_BUDGET_SECONDS = 3 * 60
+SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
 
 ROOT_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -864,14 +868,107 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     if len(continents) < 3:
         raise RuntimeError(f"來源地太集中：至少要來自 3 個洲（{sorted(continents)}）")
 
+def _category_zh(item: dict[str, Any]) -> str:
+    category = item.get("category", {})
+    return str(category.get("zh", category) if isinstance(category, dict) else category).strip()
+
+
+def select_fallback_candidates(
+    existing_stories: list[dict[str, Any]],
+    candidates: list[dict[str, Any]],
+    needed: int,
+) -> list[dict[str, Any]]:
+    """Greedy topic-first fallback selection with validation pre-check.
+
+    Candidates are pre-filtered dicts carrying ``_filler`` (the story to
+    publish), ``_date_rank`` (0 = newest) and ``_order``.  Missing topics
+    outrank missing continents, which outrank recency.  Several greedy
+    orderings are simulated; the first whose completed set passes
+    ``validate_editorial_set`` wins.  If none can pass, return [] so the
+    caller keeps the previous edition instead of publishing a set that
+    validation would reject anyway.
+    """
+    if needed <= 0 or needed > MAX_FALLBACK_STORIES:
+        return []
+    all_topics = {label[0] for label in TOPIC_LABELS.values()}
+
+    def greedy(topic_weight: int, continent_weight: int) -> list[dict[str, Any]]:
+        picked: list[dict[str, Any]] = []
+        used_keys = {
+            (str(i.get("sourceId", "")), str(i.get("url", "")))
+            for i in existing_stories
+        }
+        pool = list(candidates)
+        while len(picked) < needed and pool:
+            current = existing_stories + [c["_filler"] for c in picked]
+            topics = {_category_zh(i) for i in current}
+            continents = {str(i.get("continent", "")).strip() for i in current}
+            source_counts: dict[str, int] = {}
+            category_counts: dict[str, int] = {}
+            for i in current:
+                source_counts[str(i.get("sourceId", ""))] = source_counts.get(str(i.get("sourceId", "")), 0) + 1
+                category_counts[_category_zh(i)] = category_counts.get(_category_zh(i), 0) + 1
+
+            def score(c: dict[str, Any]) -> tuple:
+                filler = c["_filler"]
+                cat = _category_zh(filler)
+                cont = str(filler.get("continent", "")).strip()
+                return (
+                    topic_weight if cat in (all_topics - topics) else 0,
+                    continent_weight if cont and cont not in continents else 0,
+                    -category_counts.get(cat, 0),
+                    -int(c.get("_date_rank", 0)),
+                    -int(c.get("_order", 0)),
+                )
+
+            best = None
+            for c in pool:
+                filler = c["_filler"]
+                key = (str(filler.get("sourceId", "")), str(filler.get("url", "")))
+                if key in used_keys:
+                    continue
+                if source_counts.get(key[0], 0) >= 1:
+                    continue
+                if category_counts.get(_category_zh(filler), 0) >= 2:
+                    continue
+                if best is None or score(c) > score(best):
+                    best = c
+            if best is None:
+                break
+            picked.append(best)
+            pool.remove(best)
+            used_keys.add((str(best["_filler"].get("sourceId", "")), str(best["_filler"].get("url", ""))))
+        return [c["_filler"] for c in picked]
+
+    for topic_weight, continent_weight in ((100, 10), (100, 0), (10, 100), (0, 0)):
+        fillers = greedy(topic_weight, continent_weight)
+        if len(fillers) < needed:
+            continue
+        try:
+            validate_editorial_set(existing_stories + fillers)
+        except RuntimeError:
+            continue
+        return fillers
+    return []
+
+
 def load_recent_fallback_stories(
     today: str,
     existing_stories: list[dict[str, Any]],
     needed: int,
     prioritize_missing_continents: bool = True,
 ) -> list[dict[str, Any]]:
-    """Use recent verified archive stories only as transparent last-resort fillers."""
-    if needed <= 0 or not ARCHIVE_JSON_PATH.exists():
+    """Use recent verified archive stories only as transparent last-resort fillers.
+
+    Topic-first: fillers first cover topics missing from the new stories,
+    then missing continents, then recency (48 hours, newest first).  At
+    most MAX_FALLBACK_STORIES fillers; more than that keeps the previous
+    edition.  A pre-check simulates the completed set against
+    ``validate_editorial_set`` before anything is published.
+    """
+    if needed <= 0 or needed > MAX_FALLBACK_STORIES or not ARCHIVE_JSON_PATH.exists():
+        if needed > MAX_FALLBACK_STORIES:
+            print(f"WARN: 需要補位 {needed} 則，超過上限 {MAX_FALLBACK_STORIES} 則，保留上一版")
         return []
     try:
         archive = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
@@ -879,7 +976,6 @@ def load_recent_fallback_stories(
         return []
     if not isinstance(archive, list):
         return []
-    # 只接受 validate_news.py 的開放授權白名單，避免 fallback 讓 Actions 驗證失敗。
     fallback_hosts = {
         "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "nasa.gov", "noaa.gov",
@@ -890,9 +986,6 @@ def load_recent_fallback_stories(
         (str(item.get("sourceId", "")), str(item.get("url", "")))
         for item in existing_stories
     }
-    source_counts: dict[str, int] = {}
-    category_counts: dict[str, int] = {}
-    continent_counts: dict[str, int] = {}
     fallback_use_counts: dict[tuple[str, str], int] = {}
     for edition in archive:
         if not isinstance(edition, dict):
@@ -907,25 +1000,10 @@ def load_recent_fallback_stories(
             )
             if archived_key[0] and archived_key[1] and archived.get("isFallback"):
                 fallback_use_counts[archived_key] = fallback_use_counts.get(archived_key, 0) + 1
-    for item in existing_stories:
-        source_counts[str(item.get("sourceId", ""))] = source_counts.get(str(item.get("sourceId", "")), 0) + 1
-        category = item.get("category", {})
-        category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
-        category_counts[category_name] = category_counts.get(category_name, 0) + 1
-        continent_name = str(item.get("continent", "")).strip()
-        if continent_name:
-            continent_counts[continent_name] = continent_counts.get(continent_name, 0) + 1
-
-    required_continents = {
-        "Asia", "Europe", "Africa", "North America", "South America", "Oceania"
-    }
-
     try:
         current_date = dt.date.fromisoformat(today)
     except ValueError:
         return []
-    # 由近到遠尋找：昨天 → 前天 → 大前天……；不使用今天或未來日期。
-    # 這樣昨天候選不足時才會進入前天，不會因 archive 清單順序而跳號。
     archive_dates: set[str] = set()
     for edition in archive:
         if not isinstance(edition, dict):
@@ -940,78 +1018,65 @@ def load_recent_fallback_stories(
         archive_dates,
         key=lambda value: current_date - dt.date.fromisoformat(value),
     )
+    date_rank = {value: index for index, value in enumerate(ordered_dates)}
 
-    fillers: list[dict[str, Any]] = []
-    for allowed_date in ordered_dates:
-        for edition in archive:
-            if not isinstance(edition, dict) or str(edition.get("editionDate", "")) != allowed_date:
+    candidates: list[dict[str, Any]] = []
+    order = 0
+    for edition in archive:
+        if not isinstance(edition, dict):
+            continue
+        allowed_date = str(edition.get("editionDate", ""))
+        if allowed_date not in date_rank:
+            continue
+        archived_stories = edition.get("newsList") or edition.get("stories") or []
+        if not isinstance(archived_stories, list):
+            continue
+        for archived in archived_stories:
+            order += 1
+            if not isinstance(archived, dict):
                 continue
-            archived_stories = edition.get("newsList") or edition.get("stories") or []
-            if not isinstance(archived_stories, list):
+            source = archived.get("source") if isinstance(archived.get("source"), dict) else {}
+            source_url = str(archived.get("url") or source.get("url") or "").strip()
+            parsed_host = (urllib.parse.urlparse(source_url).hostname or "").lower()
+            if not any(parsed_host == host or parsed_host.endswith("." + host) for host in fallback_hosts):
                 continue
-            for archived in archived_stories:
-                if not isinstance(archived, dict):
-                    continue
-                source = archived.get("source") if isinstance(archived.get("source"), dict) else {}
-                source_url = str(archived.get("url") or source.get("url") or "").strip()
-                parsed_host = (urllib.parse.urlparse(source_url).hostname or "").lower()
-                if not any(parsed_host == host or parsed_host.endswith("." + host) for host in fallback_hosts):
-                    continue
-                source_id = str(archived.get("sourceId") or source.get("id") or "").strip()
-                key = (source_id, source_url)
-                if not source_id or key in used_keys:
-                    continue
-                if fallback_use_counts.get(key, 0) >= 3:
-                    print(f"INFO: 跳過已補位過三次的新聞：{source_id} {source_url}")
-                    continue
-                if source_counts.get(source_id, 0) >= 1:
-                    continue
-                category = archived.get("category", {})
-                category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
-                if category_counts.get(category_name, 0) >= 2:
-                    continue
-                continent_name = str(archived.get("continent", "")).strip()
-                missing_continents = required_continents - set(continent_counts)
-                if prioritize_missing_continents and missing_continents and continent_name not in missing_continents:
-                    continue
-                filler = copy.deepcopy(archived)
-                filler_text = json.dumps(filler, ensure_ascii=False).lower()
-                if re.search(r"伊朗|iran", filler_text):
-                    filler["continent"] = "Asia"
-                elif re.search(r"古巴|cuba", filler_text):
-                    filler["continent"] = "North America"
-                elif str(filler.get("continent") or "") not in _VALID_CONTINENTS:
-                    continue
-                filler["isFallback"] = True
-                filler["fallbackFromEditionDate"] = allowed_date
-                filler["fallbackReason"] = "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-                filler["id"] = f"{today}-fallback-{len(existing_stories)+len(fillers)+1}-{source_id}"
-                filler["url"] = source_url
-                filler_source = filler.get("source") if isinstance(filler.get("source"), dict) else {}
-                filler_source["url"] = source_url
-                filler_source["status"] = "verified"
-                filler["source"] = filler_source
-                editorial = filler.get("editorial") if isinstance(filler.get("editorial"), dict) else {}
-                editorial["verified"] = True
-                editorial["note"] = "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。"
-                filler["editorial"] = editorial
-                fillers.append(filler)
-                used_keys.add(key)
-                source_counts[source_id] = source_counts.get(source_id, 0) + 1
-                category_counts[category_name] = category_counts.get(category_name, 0) + 1
-                if continent_name:
-                    continent_counts[continent_name] = continent_counts.get(continent_name, 0) + 1
-                if len(fillers) >= needed:
-                    return fillers
-    if prioritize_missing_continents and len(fillers) < needed:
-        # 缺洲候選已優先找完後，再用同樣的日期順序補其他位置。
-        additional = load_recent_fallback_stories(
-            today,
-            existing_stories + fillers,
-            needed - len(fillers),
-            prioritize_missing_continents=False,
-        )
-        return fillers + additional
+            source_id = str(archived.get("sourceId") or source.get("id") or "").strip()
+            key = (source_id, source_url)
+            if not source_id or key in used_keys:
+                continue
+            if fallback_use_counts.get(key, 0) >= 3:
+                continue
+            filler = copy.deepcopy(archived)
+            filler_text = json.dumps(filler, ensure_ascii=False).lower()
+            if re.search(r"伊朗|iran", filler_text):
+                filler["continent"] = "Asia"
+            elif re.search(r"古巴|cuba", filler_text):
+                filler["continent"] = "North America"
+            elif str(filler.get("continent") or "") not in _VALID_CONTINENTS:
+                continue
+            filler["isFallback"] = True
+            filler["fallbackFromEditionDate"] = allowed_date
+            filler["fallbackReason"] = "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+            filler["sourceId"] = source_id
+            filler["url"] = source_url
+            filler_source = filler.get("source") if isinstance(filler.get("source"), dict) else {}
+            filler_source["url"] = source_url
+            filler_source["status"] = "verified"
+            filler["source"] = filler_source
+            editorial = filler.get("editorial") if isinstance(filler.get("editorial"), dict) else {}
+            editorial["verified"] = True
+            editorial["note"] = "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。"
+            filler["editorial"] = editorial
+            candidates.append({"_filler": filler, "_date_rank": date_rank[allowed_date], "_order": order})
+
+    fillers = select_fallback_candidates(existing_stories, candidates, needed)
+    if not fillers:
+        print("WARN: 補位預檢無法通過編輯驗證（主題/來源/洲別），保留上一版")
+        return []
+    for index, filler in enumerate(fillers):
+        filler["id"] = f"{today}-fallback-{len(existing_stories)+index+1}-{filler.get('sourceId','')}"
+    topics = sorted({_category_zh(i) for i in existing_stories + fillers})
+    print(f"INFO: 補位 {len(fillers)} 則（主題優先），補完主題 {topics}")
     return fillers
 
 def load_latest_archive_context() -> dict[str, Any]:
@@ -1163,6 +1228,12 @@ def main() -> int:
     enriched_stories = deduped_stories
 
     fallback_stories: list[dict[str, Any]] = []
+    if len(enriched_stories) < 7 - MAX_FALLBACK_STORIES:
+        print(
+            f"WARN: 新新聞只有 {len(enriched_stories)}/7 則，補位需超過上限 "
+            f"{MAX_FALLBACK_STORIES} 則，本時段保留上一版，不降低品質門檻。"
+        )
+        return 1
     if len(enriched_stories) < 7:
         fallback_stories = load_recent_fallback_stories(
             today_str,
