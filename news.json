@@ -6,12 +6,232 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-21T08:46:26+08:00",
+  "updatedAt": "2026-12-21T09:49:28+08:00",
   "date": "2026-12-21",
-  "hook": "本版重點：美國國務院宣布針對索馬利亞難民之國家安全防護措施；台電正式遞交核二廠再運轉計畫至核安會展開審查；加薩流離失所營地遭極端天候侵襲釀成嬰兒凍死悲劇。",
+  "hook": "本版重點：羅馬尼亞指控俄軍攻擊北約水域貨船；國內油價連續32度凍漲；紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物。",
   "newsList": [
     {
       "id": "2026-12-21-1",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Romania",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "羅馬尼亞指控俄軍攻擊北約水域貨船",
+        "en": "Romania accuses Russia of attacking cargo ships in Nato waters"
+      },
+      "summary": {
+        "zh": "羅馬尼亞指控俄羅斯攻擊三艘位於北約水域的貨船，引發歐洲對俄國針對援烏國家的擔憂。",
+        "en": "Romania has accused Russia of targeting three cargo ships in Nato waters, heightening regional security concerns."
+      },
+      "content": {
+        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊在北約成員國領海內，對三艘民用貨船發動攻擊。此舉被視為俄羅斯對支持烏克蘭的北約國家採取更激進的挑釁手段，導致黑海周邊的安全局勢急劇升溫。 這起事件不僅威脅到區域航運安全，更引發了北約盟國對於衝突擴大的高度警戒。隨著俄烏戰事持續，此類針對海上物流的攻擊行為，已成為歐洲安全架構中極不穩定的因素，各國正密切評估是否需要加強海上防禦措施以保障航道暢通。",
+        "en": "Romania has formally accused Russian forces of attacking three cargo ships within the territorial waters of a Nato member state. This aggressive maneuver has significantly escalated regional tensions, as it marks a direct challenge to the security of Nato-aligned maritime routes. The incident has prompted widespread concern among European leaders, who fear that Russia is increasingly targeting nations that provide support to Ukraine. As the conflict persists, the safety of commercial shipping in the Black Sea remains precarious, forcing Nato to re-evaluate its defensive posture in the region to prevent further escalation and ensure the protection of vital supply chains against potential Russian interference."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-2",
+      "sourceIndex": 7,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "國內油價連續32度凍漲",
+        "en": "Domestic fuel prices frozen for the 32nd time"
+      },
+      "summary": {
+        "zh": "台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。",
+        "en": "CPC Taiwan has announced that fuel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
+      },
+      "content": {
+        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。面對國際原油市場因中東局勢震盪及供應鏈不確定性，政府為減輕民眾生活負擔並平穩物價，決定擴大吸收汽、柴油價格漲幅，合計分別吸收4.5元及4.2元。 此次凍漲是國內油價今年第32度採取平穩機制。政府透過貨物稅減徵及中油加碼吸收，確保國內油價維持在亞鄰最低水準，有效緩解了國際能源價格波動對國內通膨的直接衝擊，展現政府穩定民生物價的決心。",
+        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility caused by geopolitical tensions in the Middle East, the government has decided to absorb significant price hikes to protect domestic consumers from inflationary pressures. By subsidizing 4.5 TWD for gasoline and 4.2 TWD for diesel, the government aims to keep fuel costs at the lowest level among neighboring Asian countries. This marks the 32nd time this year that such price-stabilization measures have been implemented, demonstrating a firm commitment to mitigating the impact of global energy fluctuations on the local economy and household expenses."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-5",
+      "sourceIndex": 14,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+      "publishedAt": "2026-12-21T09:05:29+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物",
+        "en": "New Zealand Border Authorities Intercept Millions in Unapproved Peptides"
+      },
+      "summary": {
+        "zh": "紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。",
+        "en": "New Zealand customs seized over 1,400 parcels of unapproved peptides, highlighting challenges in regulating illicit pharmaceutical trade."
+      },
+      "content": {
+        "zh": "紐西蘭邊境管理部門近期查獲大量未經核准的胜肽(peptides)藥物，總價值高達數百萬美元。據統計，僅在今年9月至11月期間，就有約1443個包裹在邊境被攔截。這些藥物通常透過網路非法銷售，未經嚴格的醫療審核與品質控管，對消費者健康構成潛在威脅，也對紐西蘭的藥品監管體系帶來巨大挑戰。 此類非法貿易活動的猖獗，反映了全球跨境電子商務在藥品監管上的漏洞。胜肽類藥物因其在健身與抗衰老領域的非法用途，需求量持續上升，導致黑市交易頻繁。紐西蘭當局表示，將加強與國際執法機構的合作，並提升邊境檢測技術，以遏止非法藥物流入國內市場。此事件提醒各國政府，在數位化貿易時代，必須建立更完善的跨境物流監控機制，以保障公眾健康與市場秩序。",
+        "en": "New Zealand border authorities have intercepted millions of dollars worth of unapproved peptides between September and November, with approximately 1,443 parcels seized. These substances, often sold illegally online without medical oversight or quality control, pose significant health risks to consumers. The surge in illicit trade highlights the challenges of regulating pharmaceutical products in the era of global e-commerce. New Zealand officials are now strengthening international law enforcement cooperation and upgrading border detection technologies to curb the influx of these illicit substances. This incident serves as a reminder of the urgent need for robust cross-border logistics monitoring to protect public health and maintain market integrity."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "publishedAt": "2026-12-21T09:05:29+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-6",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "publishedAt": "2026-12-20T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "聯合國強調捍衛人權勇氣，呼籲建立公平包容社會",
+        "en": "UN Highlights Courage in Defending Human Rights for an Inclusive Society"
+      },
+      "summary": {
+        "zh": "聯合國報導指出，同理心是推動社會公平與包容性發展的核心動力。",
+        "en": "UN reports emphasize that empathy is the driving force behind advocating for a fair and inclusive society."
+      },
+      "content": {
+        "zh": "聯合國新聞報導指出，捍衛人權需要極大的勇氣與同理心。以人權捍衛者馬塞拉·德·赫蘇斯·納塔利亞(Marcela de Jesus Natalia)為例，她致力於推動一個更加公平與包容的社會，其核心理念在於透過理解與關懷，解決社會中的不平等問題。聯合國強調，在當前全球局勢動盪的背景下，保護弱勢群體權益與促進社會正義顯得尤為重要。 這項倡議不僅是對個人的表彰，更是對全球社會的呼籲。聯合國指出，一個健康的社會必須建立在尊重人權與多元價值的基礎上。透過教育與政策倡導，各國應致力於消除歧視，確保每個人都能享有平等的發展機會。這種以人為本的發展模式，是實現永續發展目標的關鍵，也為全球面臨的社會分裂與衝突提供了緩解之道，鼓勵各界共同參與人權保護工作。",
+        "en": "UN News highlights the courage and empathy required to defend human rights, citing the work of advocates like Marcela de Jesús Natalia, who strives for a fair and inclusive society. The UN emphasizes that in a volatile global climate, protecting the rights of vulnerable groups and promoting social justice is paramount. This initiative calls on the international community to build societies based on respect for human rights and diversity. By fostering education and policy advocacy, nations can work to eliminate discrimination and ensure equal opportunities for all. This human-centric approach is essential for achieving sustainable development goals and addressing global social divisions."
+      },
+      "source": {
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+        "publishedAt": "2026-12-20T20:00:00+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "UN News source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-7",
+      "sourceIndex": 3,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T09:15:27+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "肯亞山林健行熱潮升溫 意外頻傳促使各界推動高山安全規範",
+        "en": "Hiking Craze in Kenya Highlights Mountain Safety Concerns Amid Rising Accidents"
+      },
+      "summary": {
+        "zh": "肯亞近年掀起戶外健行熱潮，但高山意外事件大幅增加，促使當地專家呼籲強化山林安全教育與應變機制。",
+        "en": "Growing enthusiasm for mountain trekking in Kenya has led to more accidents, prompting calls for improved safety protocols and outdoor risk management."
+      },
+      "content": {
+        "zh": "肯亞近年興起戶外健行熱潮，越來越多民眾在週末深入攀登肯亞山等高海拔山區，享受自然風光並追求健康生活。然而，隨著攀登人數遽增，山區意外受傷與不幸罹難的事故頻率大幅攀升。許多缺乏經驗的登山者因裝備不足、忽視高山症預防或低估氣候變化而陷入險境，暴露出當地戶外活動安全教育與救援機制的短缺。 這股健行熱潮反映出東非新興中產階級對健康休閒活動的需求成長，同時也考驗當地政府與旅遊業者的山林管理能力。戶外團體與安全專家正積極推動完善的登山指引、強制防護配備規範及緊急通報機制，期盼在推廣戶外休閒風氣的同時，有效降低山難風險，建立可持續且安全的戶外運動環境。",
+        "en": "Kenya is experiencing a surge in the popularity of hiking and mountain trekking, with an increasing number of residents exploring high-altitude trails for recreation and wellness. However, this outdoor boom has been accompanied by a troubling rise in mountain accidents and fatal incidents. Many novice hikers hit the trails without adequate preparation, proper gear, or awareness of altitude sickness and unpredictable alpine weather conditions, leaving local emergency services strained. This trend highlights the shifting lifestyle preferences of the growing middle class in East Africa, while exposing significant gaps in outdoor safety education and search-and-rescue infrastructure. In response, local hiking communities and safety experts are advocating for standardized safety protocols, mandatory equipment checks, and mandatory guide requirements to foster a safer outdoor environment."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T09:15:27+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-fallback-6-state_dept",
       "sourceIndex": 25,
       "sourceId": "state_dept",
       "region": "US",
@@ -50,100 +270,15 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-21-2",
-      "sourceIndex": 17,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
-      "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
-      },
-      "title": {
-        "zh": "台電正式遞交核二廠再運轉計畫至核安會展開審查",
-        "en": "Taipower Submits Second Nuclear Power Plant Restart Plan to Safety Commission"
-      },
-      "summary": {
-        "zh": "台電依法向核安會提交核二廠再運轉計畫，強調將秉持核安第一原則，在完成自主安全檢查及嚴格審查前不代表獲准重啟。",
-        "en": "Taipower has officially submitted the restart plan for the second nuclear plant to safety regulators, emphasizing that rigorous checks and approval are mandatory before any resumption."
-      },
-      "content": {
-        "zh": "台灣電力公司正式將核二廠的再運轉計畫送交給核能安全委員會進行實質審查。台電強調，此次送審完全是依循相關法規程序辦理，並不代表機組已經獲得重啟許可，目前廠區正進行全面的自主安全檢查。 根據台電規劃，再運轉計畫涵蓋機組現況、人力配置、設施維護及品質查證等多個面向。未來必須在完全符合法規與安全標準，並經核安會審查通過及換發執照後，才會考慮恢復運轉。這項舉措展現台電在推動能源多元化與穩定供電的同時，仍將核安至上視為不可妥協的核心原則。",
-        "en": "Taiwan Power Company has officially submitted the restart plan for the second nuclear power plant to the Nuclear Safety Commission for substantial review. Taipower emphasized that this submission follows statutory regulatory procedures and does not imply that the units have been approved for restart, as comprehensive voluntary safety inspections are currently underway.\n\nAccording to Taipower, the restart plan covers multiple aspects including unit status, staffing, facility maintenance, and quality assurance. Resumption of operations will only be considered after full compliance with safety standards, regulatory approval, and license renewal. This move demonstrates Taipower's commitment to prioritizing nuclear safety as a non-negotiable principle while pursuing stable energy supplies."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-21T08:46:26+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-4",
-      "sourceIndex": 20,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "PS",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "加薩流離失所營地遭極端天候侵襲釀成嬰兒凍死悲劇",
-        "en": "Newborn Infant Dies from Extreme Cold Amid Severe Storms in Gaza Camps"
-      },
-      "summary": {
-        "zh": "聯合國人道機構通報加薩走廊因冬季風暴與極端低溫，導致一名十一日大的嬰兒不幸因失溫喪生。",
-        "en": "UN humanitarian agencies report that severe winter storms and extreme cold in Gaza displacement sites have resulted in the tragic death of an eleven-day-old infant."
-      },
-      "content": {
-        "zh": "聯合國人道事務協調廳(OCHA)發布最新通報指出，冬季風暴與嚴寒氣候近日持續侵襲加薩走廊的各個流離失所營地，導致慘重的人道危機。一名出生僅十一天的嬰兒不幸在極端低溫中因暴露於嚴寒而喪生。 這是當地入冬以來發生的第二起類似幼童因氣候失溫死亡的悲劇。聯合國官員強烈呼籲國際社會關注加薩地區脆弱群體在惡劣天候下的生存困境，並急需各界提供保暖物資與醫療援助，以避免類似的氣候災害災難再度擴大。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs has reported a severe humanitarian crisis as winter storms and extreme cold continue to batter displacement sites across the Gaza Strip. An eleven-day-old infant tragically lost its life due to exposure to freezing temperatures.\n\nThis marks the second such child death from weather exposure this winter. UN officials urgently called on the international community to address the survival plight of vulnerable populations in Gaza under harsh weather conditions, emphasizing the critical need for winter supplies and medical aid to prevent further weather-related tragedies."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-21T08:46:26+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-6",
+      "id": "2026-12-21-fallback-7-bbc_china",
       "sourceIndex": 0,
       "sourceId": "bbc_china",
       "region": "CN",
@@ -179,141 +314,6 @@
         "license": "來源網站條款，請以原始來源頁為準",
         "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
         "attribution": "BBC News China；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-7",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Germany",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:16:49+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "德國多州支持評估禁止極右翼政黨AfD",
-        "en": "German States Back Assessment on Potential AfD Ban"
-      },
-      "summary": {
-        "zh": "德國16州中有12州支持啟動評估，研議是否依憲法禁止AfD政黨。",
-        "en": "Twelve out of 16 German states have supported a move to assess whether a ban on the far-right AfD is constitutionally possible."
-      },
-      "content": {
-        "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立專門委員會，針對極右翼政黨「德國另類選擇黨」(AfD)進行憲法評估。此舉旨在釐清該黨的政治活動是否違反德國憲法精神，並研議在法律框架下實施政黨禁令的可行性。這項行動反映了德國主流政黨對於極右翼勢力崛起的高度警惕。 德國憲法設有嚴格的「防衛性民主」機制，旨在防止任何政黨利用民主程序破壞民主制度。此次評估過程將極為嚴謹，需證明該黨對憲政秩序構成實質威脅。若最終確認違憲，這將是德國戰後政壇罕見的重大決策。此事件不僅牽動德國國內的政治穩定，也引發了歐洲各國對於如何應對民粹主義與極右翼政黨挑戰的廣泛討論，成為觀察歐洲政治走向的重要指標。",
-        "en": "A significant shift is occurring in German politics, as 12 of the 16 federal states have backed the creation of a commission to assess the constitutionality of the far-right Alternative for Germany (AfD) party. The move aims to determine whether the party's activities violate the German constitution and to evaluate the feasibility of a potential ban. This action reflects the growing concern among mainstream parties regarding the rise of far-right influence. Germany’s 'defensive democracy' framework is designed to prevent parties from undermining democratic institutions. The assessment process will be rigorous, requiring proof of a substantial threat to the constitutional order. This development is a key indicator of how European nations are grappling with the challenges posed by populism and the far-right."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:16:49+08:00",
-        "accessedAt": "2026-12-21T08:46:26+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-fallback-1",
-      "sourceIndex": 13,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
-      "publishedAt": "2026-12-21T07:00:08+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
-        "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
-      },
-      "summary": {
-        "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
-        "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
-      },
-      "content": {
-        "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
-        "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
-        "publishedAt": "2026-12-21T07:00:08+08:00",
-        "accessedAt": "2026-12-21T07:37:35+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
-      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-    },
-    {
-      "id": "2026-12-21-fallback-2",
-      "sourceIndex": 12,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
-        "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
-        "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
-      },
-      "content": {
-        "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
-        "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-21T07:37:35+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -328,6 +328,226 @@
   "stories": [
     {
       "id": "2026-12-21-1",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Romania",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:22:40+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "羅馬尼亞指控俄軍攻擊北約水域貨船",
+        "en": "Romania accuses Russia of attacking cargo ships in Nato waters"
+      },
+      "summary": {
+        "zh": "羅馬尼亞指控俄羅斯攻擊三艘位於北約水域的貨船，引發歐洲對俄國針對援烏國家的擔憂。",
+        "en": "Romania has accused Russia of targeting three cargo ships in Nato waters, heightening regional security concerns."
+      },
+      "content": {
+        "zh": "羅馬尼亞政府近日公開指控俄羅斯軍隊在北約成員國領海內，對三艘民用貨船發動攻擊。此舉被視為俄羅斯對支持烏克蘭的北約國家採取更激進的挑釁手段，導致黑海周邊的安全局勢急劇升溫。 這起事件不僅威脅到區域航運安全，更引發了北約盟國對於衝突擴大的高度警戒。隨著俄烏戰事持續，此類針對海上物流的攻擊行為，已成為歐洲安全架構中極不穩定的因素，各國正密切評估是否需要加強海上防禦措施以保障航道暢通。",
+        "en": "Romania has formally accused Russian forces of attacking three cargo ships within the territorial waters of a Nato member state. This aggressive maneuver has significantly escalated regional tensions, as it marks a direct challenge to the security of Nato-aligned maritime routes. The incident has prompted widespread concern among European leaders, who fear that Russia is increasingly targeting nations that provide support to Ukraine. As the conflict persists, the safety of commercial shipping in the Black Sea remains precarious, forcing Nato to re-evaluate its defensive posture in the region to prevent further escalation and ensure the protection of vital supply chains against potential Russian interference."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T01:22:40+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-2",
+      "sourceIndex": 7,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "國內油價連續32度凍漲",
+        "en": "Domestic fuel prices frozen for the 32nd time"
+      },
+      "summary": {
+        "zh": "台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。",
+        "en": "CPC Taiwan has announced that fuel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
+      },
+      "content": {
+        "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。面對國際原油市場因中東局勢震盪及供應鏈不確定性，政府為減輕民眾生活負擔並平穩物價，決定擴大吸收汽、柴油價格漲幅，合計分別吸收4.5元及4.2元。 此次凍漲是國內油價今年第32度採取平穩機制。政府透過貨物稅減徵及中油加碼吸收，確保國內油價維持在亞鄰最低水準，有效緩解了國際能源價格波動對國內通膨的直接衝擊，展現政府穩定民生物價的決心。",
+        "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility caused by geopolitical tensions in the Middle East, the government has decided to absorb significant price hikes to protect domestic consumers from inflationary pressures. By subsidizing 4.5 TWD for gasoline and 4.2 TWD for diesel, the government aims to keep fuel costs at the lowest level among neighboring Asian countries. This marks the 32nd time this year that such price-stabilization measures have been implemented, demonstrating a firm commitment to mitigating the impact of global energy fluctuations on the local economy and household expenses."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-5",
+      "sourceIndex": 14,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+      "publishedAt": "2026-12-21T09:05:29+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物",
+        "en": "New Zealand Border Authorities Intercept Millions in Unapproved Peptides"
+      },
+      "summary": {
+        "zh": "紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。",
+        "en": "New Zealand customs seized over 1,400 parcels of unapproved peptides, highlighting challenges in regulating illicit pharmaceutical trade."
+      },
+      "content": {
+        "zh": "紐西蘭邊境管理部門近期查獲大量未經核准的胜肽(peptides)藥物，總價值高達數百萬美元。據統計，僅在今年9月至11月期間，就有約1443個包裹在邊境被攔截。這些藥物通常透過網路非法銷售，未經嚴格的醫療審核與品質控管，對消費者健康構成潛在威脅，也對紐西蘭的藥品監管體系帶來巨大挑戰。 此類非法貿易活動的猖獗，反映了全球跨境電子商務在藥品監管上的漏洞。胜肽類藥物因其在健身與抗衰老領域的非法用途，需求量持續上升，導致黑市交易頻繁。紐西蘭當局表示，將加強與國際執法機構的合作，並提升邊境檢測技術，以遏止非法藥物流入國內市場。此事件提醒各國政府，在數位化貿易時代，必須建立更完善的跨境物流監控機制，以保障公眾健康與市場秩序。",
+        "en": "New Zealand border authorities have intercepted millions of dollars worth of unapproved peptides between September and November, with approximately 1,443 parcels seized. These substances, often sold illegally online without medical oversight or quality control, pose significant health risks to consumers. The surge in illicit trade highlights the challenges of regulating pharmaceutical products in the era of global e-commerce. New Zealand officials are now strengthening international law enforcement cooperation and upgrading border detection technologies to curb the influx of these illicit substances. This incident serves as a reminder of the urgent need for robust cross-border logistics monitoring to protect public health and maintain market integrity."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "publishedAt": "2026-12-21T09:05:29+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-6",
+      "sourceIndex": 2,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "publishedAt": "2026-12-20T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "聯合國強調捍衛人權勇氣，呼籲建立公平包容社會",
+        "en": "UN Highlights Courage in Defending Human Rights for an Inclusive Society"
+      },
+      "summary": {
+        "zh": "聯合國報導指出，同理心是推動社會公平與包容性發展的核心動力。",
+        "en": "UN reports emphasize that empathy is the driving force behind advocating for a fair and inclusive society."
+      },
+      "content": {
+        "zh": "聯合國新聞報導指出，捍衛人權需要極大的勇氣與同理心。以人權捍衛者馬塞拉·德·赫蘇斯·納塔利亞(Marcela de Jesus Natalia)為例，她致力於推動一個更加公平與包容的社會，其核心理念在於透過理解與關懷，解決社會中的不平等問題。聯合國強調，在當前全球局勢動盪的背景下，保護弱勢群體權益與促進社會正義顯得尤為重要。 這項倡議不僅是對個人的表彰，更是對全球社會的呼籲。聯合國指出，一個健康的社會必須建立在尊重人權與多元價值的基礎上。透過教育與政策倡導，各國應致力於消除歧視，確保每個人都能享有平等的發展機會。這種以人為本的發展模式，是實現永續發展目標的關鍵，也為全球面臨的社會分裂與衝突提供了緩解之道，鼓勵各界共同參與人權保護工作。",
+        "en": "UN News highlights the courage and empathy required to defend human rights, citing the work of advocates like Marcela de Jesús Natalia, who strives for a fair and inclusive society. The UN emphasizes that in a volatile global climate, protecting the rights of vulnerable groups and promoting social justice is paramount. This initiative calls on the international community to build societies based on respect for human rights and diversity. By fostering education and policy advocacy, nations can work to eliminate discrimination and ensure equal opportunities for all. This human-centric approach is essential for achieving sustainable development goals and addressing global social divisions."
+      },
+      "source": {
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+        "publishedAt": "2026-12-20T20:00:00+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "UN News source terms，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-7",
+      "sourceIndex": 3,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "KE",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T09:15:27+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "肯亞山林健行熱潮升溫 意外頻傳促使各界推動高山安全規範",
+        "en": "Hiking Craze in Kenya Highlights Mountain Safety Concerns Amid Rising Accidents"
+      },
+      "summary": {
+        "zh": "肯亞近年掀起戶外健行熱潮，但高山意外事件大幅增加，促使當地專家呼籲強化山林安全教育與應變機制。",
+        "en": "Growing enthusiasm for mountain trekking in Kenya has led to more accidents, prompting calls for improved safety protocols and outdoor risk management."
+      },
+      "content": {
+        "zh": "肯亞近年興起戶外健行熱潮，越來越多民眾在週末深入攀登肯亞山等高海拔山區，享受自然風光並追求健康生活。然而，隨著攀登人數遽增，山區意外受傷與不幸罹難的事故頻率大幅攀升。許多缺乏經驗的登山者因裝備不足、忽視高山症預防或低估氣候變化而陷入險境，暴露出當地戶外活動安全教育與救援機制的短缺。 這股健行熱潮反映出東非新興中產階級對健康休閒活動的需求成長，同時也考驗當地政府與旅遊業者的山林管理能力。戶外團體與安全專家正積極推動完善的登山指引、強制防護配備規範及緊急通報機制，期盼在推廣戶外休閒風氣的同時，有效降低山難風險，建立可持續且安全的戶外運動環境。",
+        "en": "Kenya is experiencing a surge in the popularity of hiking and mountain trekking, with an increasing number of residents exploring high-altitude trails for recreation and wellness. However, this outdoor boom has been accompanied by a troubling rise in mountain accidents and fatal incidents. Many novice hikers hit the trails without adequate preparation, proper gear, or awareness of altitude sickness and unpredictable alpine weather conditions, leaving local emergency services strained. This trend highlights the shifting lifestyle preferences of the growing middle class in East Africa, while exposing significant gaps in outdoor safety education and search-and-rescue infrastructure. In response, local hiking communities and safety experts are advocating for standardized safety protocols, mandatory equipment checks, and mandatory guide requirements to foster a safer outdoor environment."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T09:15:27+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-21-fallback-6-state_dept",
       "sourceIndex": 25,
       "sourceId": "state_dept",
       "region": "US",
@@ -366,100 +586,15 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     },
     {
-      "id": "2026-12-21-2",
-      "sourceIndex": 17,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-      "publishedAt": "2026-12-18T16:12:00+08:00",
-      "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
-      },
-      "title": {
-        "zh": "台電正式遞交核二廠再運轉計畫至核安會展開審查",
-        "en": "Taipower Submits Second Nuclear Power Plant Restart Plan to Safety Commission"
-      },
-      "summary": {
-        "zh": "台電依法向核安會提交核二廠再運轉計畫，強調將秉持核安第一原則，在完成自主安全檢查及嚴格審查前不代表獲准重啟。",
-        "en": "Taipower has officially submitted the restart plan for the second nuclear plant to safety regulators, emphasizing that rigorous checks and approval are mandatory before any resumption."
-      },
-      "content": {
-        "zh": "台灣電力公司正式將核二廠的再運轉計畫送交給核能安全委員會進行實質審查。台電強調，此次送審完全是依循相關法規程序辦理，並不代表機組已經獲得重啟許可，目前廠區正進行全面的自主安全檢查。 根據台電規劃，再運轉計畫涵蓋機組現況、人力配置、設施維護及品質查證等多個面向。未來必須在完全符合法規與安全標準，並經核安會審查通過及換發執照後，才會考慮恢復運轉。這項舉措展現台電在推動能源多元化與穩定供電的同時，仍將核安至上視為不可妥協的核心原則。",
-        "en": "Taiwan Power Company has officially submitted the restart plan for the second nuclear power plant to the Nuclear Safety Commission for substantial review. Taipower emphasized that this submission follows statutory regulatory procedures and does not imply that the units have been approved for restart, as comprehensive voluntary safety inspections are currently underway.\n\nAccording to Taipower, the restart plan covers multiple aspects including unit status, staffing, facility maintenance, and quality assurance. Resumption of operations will only be considered after full compliance with safety standards, regulatory approval, and license renewal. This move demonstrates Taipower's commitment to prioritizing nuclear safety as a non-negotiable principle while pursuing stable energy supplies."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "publishedAt": "2026-12-18T16:12:00+08:00",
-        "accessedAt": "2026-12-21T08:46:26+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124893",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-4",
-      "sourceIndex": 20,
-      "sourceId": "un_news",
-      "region": "UN",
-      "continent": "Asia",
-      "country": "PS",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "publishedAt": "2026-12-18T20:00:00+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "加薩流離失所營地遭極端天候侵襲釀成嬰兒凍死悲劇",
-        "en": "Newborn Infant Dies from Extreme Cold Amid Severe Storms in Gaza Camps"
-      },
-      "summary": {
-        "zh": "聯合國人道機構通報加薩走廊因冬季風暴與極端低溫，導致一名十一日大的嬰兒不幸因失溫喪生。",
-        "en": "UN humanitarian agencies report that severe winter storms and extreme cold in Gaza displacement sites have resulted in the tragic death of an eleven-day-old infant."
-      },
-      "content": {
-        "zh": "聯合國人道事務協調廳(OCHA)發布最新通報指出，冬季風暴與嚴寒氣候近日持續侵襲加薩走廊的各個流離失所營地，導致慘重的人道危機。一名出生僅十一天的嬰兒不幸在極端低溫中因暴露於嚴寒而喪生。 這是當地入冬以來發生的第二起類似幼童因氣候失溫死亡的悲劇。聯合國官員強烈呼籲國際社會關注加薩地區脆弱群體在惡劣天候下的生存困境，並急需各界提供保暖物資與醫療援助，以避免類似的氣候災害災難再度擴大。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs has reported a severe humanitarian crisis as winter storms and extreme cold continue to batter displacement sites across the Gaza Strip. An eleven-day-old infant tragically lost its life due to exposure to freezing temperatures.\n\nThis marks the second such child death from weather exposure this winter. UN officials urgently called on the international community to address the survival plight of vulnerable populations in Gaza under harsh weather conditions, emphasizing the critical need for winter supplies and medical aid to prevent further weather-related tragedies."
-      },
-      "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "publishedAt": "2026-12-18T20:00:00+08:00",
-        "accessedAt": "2026-12-21T08:46:26+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-6",
+      "id": "2026-12-21-fallback-7-bbc_china",
       "sourceIndex": 0,
       "sourceId": "bbc_china",
       "region": "CN",
@@ -498,141 +633,6 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-7",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Germany",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:16:49+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "德國多州支持評估禁止極右翼政黨AfD",
-        "en": "German States Back Assessment on Potential AfD Ban"
-      },
-      "summary": {
-        "zh": "德國16州中有12州支持啟動評估，研議是否依憲法禁止AfD政黨。",
-        "en": "Twelve out of 16 German states have supported a move to assess whether a ban on the far-right AfD is constitutionally possible."
-      },
-      "content": {
-        "zh": "德國政壇近期出現重大轉折，全國16個聯邦州中，已有12個州表態支持成立專門委員會，針對極右翼政黨「德國另類選擇黨」(AfD)進行憲法評估。此舉旨在釐清該黨的政治活動是否違反德國憲法精神，並研議在法律框架下實施政黨禁令的可行性。這項行動反映了德國主流政黨對於極右翼勢力崛起的高度警惕。 德國憲法設有嚴格的「防衛性民主」機制，旨在防止任何政黨利用民主程序破壞民主制度。此次評估過程將極為嚴謹，需證明該黨對憲政秩序構成實質威脅。若最終確認違憲，這將是德國戰後政壇罕見的重大決策。此事件不僅牽動德國國內的政治穩定，也引發了歐洲各國對於如何應對民粹主義與極右翼政黨挑戰的廣泛討論，成為觀察歐洲政治走向的重要指標。",
-        "en": "A significant shift is occurring in German politics, as 12 of the 16 federal states have backed the creation of a commission to assess the constitutionality of the far-right Alternative for Germany (AfD) party. The move aims to determine whether the party's activities violate the German constitution and to evaluate the feasibility of a potential ban. This action reflects the growing concern among mainstream parties regarding the rise of far-right influence. Germany’s 'defensive democracy' framework is designed to prevent parties from undermining democratic institutions. The assessment process will be rigorous, requiring proof of a substantial threat to the constitutional order. This development is a key indicator of how European nations are grappling with the challenges posed by populism and the far-right."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:16:49+08:00",
-        "accessedAt": "2026-12-21T08:46:26+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-21-fallback-1",
-      "sourceIndex": 13,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "NZ",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
-      "publishedAt": "2026-12-21T07:00:08+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭坎特伯雷地區因乾旱風險升高，實施限火令與煙火禁令",
-        "en": "Restricted fire season, fireworks bans for Canterbury amid increasingly dry conditions"
-      },
-      "summary": {
-        "zh": "鑑於天乾物燥且火災易燃性增加，紐西蘭坎特伯雷地區宣布實施限制性生火季節與全面煙火禁令。",
-        "en": "Canterbury has implemented a restricted fire season and fireworks bans due to heightened wildfire risks amid dry weather conditions."
-      },
-      "content": {
-        "zh": "面對持續且日益嚴峻的乾燥氣候條件，紐西蘭坎特伯雷地區消防當局正式宣布實施限制性生火季節，並對公眾發布煙火販售與使用禁令。先前發生在北坎特伯雷的叢林火災，充分暴露了當前環境下極易引發火苗且蔓延迅速的氣候特徵。 為防範 catastrophic 的野火災情發生，當地緊急服務部門呼籲居民與遊客高度配合各項戶外用火限制。此舉反映出全球氣候變遷下，大洋洲部分地區正面臨更具挑戰性的乾旱與季節性火災威脅，促使防災管理機構採取更為嚴格的預防措施。",
-        "en": "In response to increasingly dry weather conditions and heightened fire risks, authorities in New Zealand's Canterbury region have implemented a restricted fire season alongside strict fireworks bans. Recent wildfire incidents in North Canterbury clearly demonstrated the extreme ease of ignition and rapid rate of spread under current environmental stresses. Emergency management agencies are urging public cooperation to prevent potential disasters, highlighting how climate-related dry spells continue to challenge local disaster preparedness and prompt proactive regulatory responses across the region."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
-        "publishedAt": "2026-12-21T07:00:08+08:00",
-        "accessedAt": "2026-12-21T07:37:35+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3293818/restricted-fire-season-fireworks-bans-for-canterbury-amid-increasingly-dry-conditions",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
-      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-    },
-    {
-      "id": "2026-12-21-fallback-2",
-      "sourceIndex": 12,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "KE",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:28:59+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "肯亞癌症患者面臨沉重財務負擔，專家指藥品降價協議仍顯不足",
-        "en": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
-      },
-      "summary": {
-        "zh": "肯亞癌症患者因高昂醫療費用陷入經濟困境，專家指出儘管有平價藥品協議，但援助範圍仍遠遠不夠。",
-        "en": "Cancer patients in Kenya face severe financial hardship and high medical costs, with experts warning that drug discount deals fall short."
-      },
-      "content": {
-        "zh": "在肯亞，許多癌症患者正面臨令人窒息的龐大財務負擔，病患形容高昂的醫療開支讓他們感到自己如同乞丐般無助。儘管當地近期達成了一項旨在提供較便宜癌症藥物的協議，試圖減輕部分病患的經濟壓力，但醫療專家與倡議人士普遍認為這項措施仍遠遠不夠。 高昂的診療費用與藥品短缺問題持續嚴重影響低收入患者的生存權益，暴露出當地公共衛生體系的結構性漏洞。這則報導凸顯了發展中國家在應對非傳染性疾病時，醫療資源分配不均與社會安全網不足的嚴峻挑戰。",
-        "en": "Cancer patients in Kenya continue to struggle with crushing financial burdens and exorbitant medical costs, with many describing the agonizing experience of seeking treatment. Although a recent agreement aims to provide cheaper pharmaceuticals to help some patients, healthcare experts emphasize that these measures fall woefully short of addressing the systemic crisis. The ongoing struggle highlights severe gaps in public health infrastructure and affordability, leaving vulnerable populations in developing nations exposed to devastating out-of-pocket expenses for critical care."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T08:28:59+08:00",
-        "accessedAt": "2026-12-21T07:37:35+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
       },
@@ -642,18 +642,18 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「美國國務院宣布針對索馬利亞難民之國家安全防護措施」牽動區域安全局勢，（美國國務院依據移民與國籍法，認定部分未獲合法永久居民身分的索馬利亞難民構成外交與國安風險，將配合國土安全部展開後續處置。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】「台電正式遞交核二廠再運轉計畫至核安會展開審查」與能源供應和物價有關，（台電依法向核安會提交核二廠再運轉計畫，強調將秉持核安第一原則，在完成自主安全檢查及嚴格審查前不代表獲准重啟。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【無直接關聯】德國多州支持評估禁止極右翼政黨AfD,屬於德國國內憲政與政治議題，與台灣的金融市場、貿易往來或匯率政策無直接傳導路徑。",
+    "security": "【間接影響】「羅馬尼亞指控俄軍攻擊北約水域貨船」影響區域安全與供應鏈風險，（羅馬尼亞指控俄羅斯攻擊三艘位於北約水域的貨船，引發歐洲對俄國針對援烏國家的擔憂。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「國內油價連續32度凍漲」與能源供應和物價有關，（台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物」涉及貿易與市場動向，（紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
-    "conclusion": "本版新聞顯示全球地緣政治與安全環境變化迅速，台灣需持續關注美日戰略對接對區域安全的影響，同時強化國內基礎設施維護與科技教育發展。"
+    "conclusion": "本期成功補齊文化與生活類別新聞，聚焦肯亞戶外健行熱潮與山林安全議題，全項評估對台灣政經、安全與產業發展均【無直接關聯】。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"US Department of State Announces National Security Measures for Somali Refugees\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"Taipower Submits Second Nuclear Power Plant Restart Plan to Safety Commission\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[No direct link] The assessment of a potential ban on the AfD in Germany is an internal constitutional matter with no direct impact on Taiwan's financial markets or trade.",
+    "security": "[Indirect impact] This edition's story \"Romania accuses Russia of attacking cargo ships in Nato waters\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Domestic fuel prices frozen for the 32nd time\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"New Zealand Border Authorities Intercept Millions in Unapproved Peptides\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
-    "conclusion": "The news highlights rapid shifts in global geopolitics and security, suggesting that Taiwan should closely monitor US-Japan strategic alignment while prioritizing infrastructure maintenance and technological education."
+    "conclusion": "This update successfully completes the missing culture story by reporting on Kenya's hiking trend and mountain safety awareness, presenting no direct link to Taiwan's core national interests."
   },
   "fallbackUsed": true,
   "fallbackCount": 2,
