@@ -6,9 +6,9 @@ on:
   # 04:00 UTC = 台灣當日 12:00
   # 10:00 UTC = 台灣當日 18:00
   schedule:
-    - cron: "0 23 * * *"
-    - cron: "0 4 * * *"
-    - cron: "0 10 * * *"
+    - cron: "45 22 * * *"
+    - cron: "45 3 * * *"
+    - cron: "45 9 * * *"
   workflow_dispatch:
 
 permissions:
