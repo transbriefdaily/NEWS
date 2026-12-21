@@ -983,7 +983,7 @@ def load_recent_fallback_stories(
                 filler["isFallback"] = True
                 filler["fallbackFromEditionDate"] = allowed_date
                 filler["fallbackReason"] = "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-                filler["id"] = f"{today}-fallback-{len(fillers) + 1}"
+                filler["id"] = f"{today}-fallback-{len(existing_stories)+len(fillers)+1}-{source_id}"
                 filler["url"] = source_url
                 filler_source = filler.get("source") if isinstance(filler.get("source"), dict) else {}
                 filler_source["url"] = source_url

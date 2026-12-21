@@ -109,7 +109,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("impact", "impact.html", "台灣影響"), ("support", "support.html", "支持")]
+    items = [("home", "index.html", "首頁"), ("impact", "impact.html", "台灣影響"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""
@@ -117,7 +117,7 @@ def nav(active: str) -> str:
         links.append(f'<a class="nav-link{state}"{current} href="{href}">{label}</a>')
     return "".join(links)
 
-SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤譯界簡報"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=1562807353573953" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>'
+SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤譯界簡報"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>'
 
 PLAYLIST: list[dict] = []
 
@@ -164,7 +164,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/icon-256.webp"
     og_type = "website" if active in {"home", "support"} else "article"
     organization_json = json.dumps(
-        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=1562807353573953", "https://www.instagram.com/transbrief/"]},
+        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/"]},
         ensure_ascii=False,
     )
     return f'''<!doctype html>
@@ -200,7 +200,7 @@ def render_home(data: dict) -> str:
   <div class="play-all">
     <button type="button" class="play-all-button" data-play-all="zh">▶ 播放本版中文</button>
     <button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>
-    <a class="impact-link" href="impact.html">台灣影響 →</a><a class="impact-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 今日短片</a>
+    <a class="impact-link" href="impact.html">台灣影響 →</a><a class="impact-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 昨日重點短片</a>
   </div>
 </section>
 {SOCIAL_LINKS}<section class="story-list" aria-label="本版七則新聞">{"".join(rows)}</section>'''
@@ -227,7 +227,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     <div class="article-block">{speech_paragraphs(item["content"]["en"])}</div>
   </details>
   <footer class="story-source">
-    <a class="source-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 看今日短片</a><button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
+    <a class="source-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 看昨日重點短片</a><button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
     <a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank">{esc(source["name"])} · 閱讀原文 ↗</a>
     {f'<small>授權：<a href="{esc(source["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(source["license"])}</a> · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}
   </footer>
@@ -255,13 +255,18 @@ def render_impact(data: dict) -> str:
     <button type="button" class="play-all-button" data-play-track="7" data-play-lang="zh">▶ 中文旁白</button>
     <button type="button" class="play-all-button play-all-en" data-play-track="7" data-play-lang="en">▶ English</button>
   </div>
-  <div class="impact-grid">{cards}</div><article class="conclusion"><span>今日短片</span><p>每天一分鐘，看懂國際新聞對台灣的影響。</p><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ 到 YouTube 看短片</a></article>
+  <div class="impact-grid">{cards}</div><article class="conclusion"><span>昨日重點短片</span><p>每天一分鐘，看懂國際新聞對台灣的影響。</p><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ 到 YouTube 看短片</a></article>
   <article class="conclusion"><span>編輯室結語</span><p>{esc(impact["conclusion"])}</p>
   {f'<details class="english-fold" lang="en"><summary>English conclusion</summary><p>{esc(english["conclusion"])}</p></details>' if english.get("conclusion") else ''}
   </article>
 </section>
 <nav class="page-pagination" aria-label="台灣影響導覽"><a href="news-7.html">← 第七則</a><a href="index.html">回到首頁</a></nav>'''
     return page_shell("譯界簡報｜台灣視角與在地影響", "整理今日國際新聞對台灣安全、能源、金融與科技供應鏈的觀察。", body, "impact", "/impact.html", data["editionDate"])
+
+
+def render_yesterday(data: dict) -> str:
+    body = """<section class="story-page"><p class="eyebrow">YESTERDAY SHORT · 昨日重點短片</p><h1>昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a></div><p>今日最新新聞請看<a href="index.html">首頁</a>。</p></section>"""
+    return page_shell("譯界簡報｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
     body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報</span></section><section class="story-page-head support-head"><p class="eyebrow">SUPPORT TRANSBRIEF · 支持譯界簡報</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">A SMALL WAY TO HELP · 一點支持</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 ↗</a></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
@@ -333,6 +338,7 @@ def main() -> int:
             write_atomically(ROOT / f"news-{idx}.html", render_story(data, idx, item))
         write_atomically(ROOT / "impact.html", render_impact(data))
         write_atomically(ROOT / "support.html", render_support(data))
+        write_atomically(ROOT / "yesterday.html", render_yesterday(data))
         write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         write_atomically(ROOT / "feed.xml", render_feed(data))
         routes = {"routes": [{"path": "/", "title": "譯界簡報首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報"}]}
