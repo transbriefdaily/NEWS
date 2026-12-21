@@ -11,6 +11,7 @@ import html
 import json
 import unicodedata
 import os
+import random
 import re
 import sys
 import tempfile
@@ -453,6 +454,46 @@ def source_license(source: dict[str, str]) -> tuple[str, str]:
         return "Brazil Government source terms，請以原始來源頁為準", source["url"]
     return "來源網站條款，請以原始來源頁為準", source["url"]
 
+BUILTIN_GEMINI_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-4-hydrogen",
+    "gemini-flash-lite-latest",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-flash-latest",
+    "gemini-3-flash-preview",
+)
+
+
+def classify_http_error(code: int) -> str:
+    """429=quota (switch model), 404=dead model, 5xx/408=overload (back off)."""
+    if code == 429:
+        return "quota"
+    if code == 404:
+        return "dead"
+    if code in (408, 500, 502, 503, 504):
+        return "overload"
+    return "other"
+
+
+def parse_retry_after(detail: str) -> float | None:
+    match = re.search(r"retry-after['\"]?\s*[:=]\s*['\"]?(\d+(?:\.\d+)?)", str(detail), re.I)
+    if not match:
+        match = re.search(r"retry in (\d+(?:\.\d+)?)s", str(detail), re.I)
+    return float(match.group(1)) if match else None
+
+
+def backoff_seconds(step: int, retry_after: float | None = None, jitter: float | None = None) -> float:
+    """Exponential backoff 5->15->30->60s; Retry-After wins (capped 90s)."""
+    if retry_after is not None and retry_after > 0:
+        return min(retry_after, 90.0)
+    base = (5.0, 15.0, 30.0, 60.0)[min(max(step, 0), 3)]
+    return base + (random.uniform(0, 5) if jitter is None else jitter)
+
+
+
 def discover_model_v1beta(api_key: str) -> str:
     """Query v1beta and return only a currently listed text-generation model."""
     api_version = "v1beta"
@@ -464,8 +505,13 @@ def discover_model_v1beta(api_key: str) -> str:
     try:
         payload = _request_json(request)
     except RuntimeError as exc:
-        print(f"ERROR: v1beta ListModels 失敗：{exc}")
-        raise
+        # ListModels failing must not abandon the edition: fall back to
+        # the built-in known model list (dead ones are excluded on 404).
+        print(f"WARN: v1beta ListModels 失敗，改用內建模型清單：{exc}")
+        global DISCOVERED_MODELS
+        DISCOVERED_MODELS = list(BUILTIN_GEMINI_MODELS)
+        preferred = os.environ.get("GEMINI_MODEL", "").strip()
+        return preferred if preferred in DISCOVERED_MODELS else DISCOVERED_MODELS[0]
 
     models = payload.get("models", [])
     supported: list[str] = []
@@ -492,17 +538,7 @@ def discover_model_v1beta(api_key: str) -> str:
         return preferred
 
     # 只從本次 API 實際回傳的清單挑選，不呼叫猜測或過時 ID。
-    preferred_order = (
-        "gemini-3.5-flash-lite",
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-4-hydrogen",
-        "gemini-flash-lite-latest",
-        "gemini-3.1-flash-lite-preview",
-        "gemini-3.1-flash-lite",
-        "gemini-flash-latest",
-        "gemini-3-flash-preview",
-    )
+    preferred_order = BUILTIN_GEMINI_MODELS
     ordered = [name for name in preferred_order if name in supported]
     # Backup: other flash models except known 404/429 omni and 2.5 series.
     ordered.extend(name for name in supported if name not in ordered and "flash" in name.lower() and "omni" not in name.lower() and "2.5" not in name)
@@ -621,14 +657,39 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             + "請優先只回傳能補上尚缺位置的新聞；"
             + f"不可使用已選用的 sourceIndex：{sorted(used_indices)}。"
         )
+        generation_config: dict[str, Any] = {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 8192,
+            "temperature": 0.2,
+        }
+        if schema_enabled:
+            # Structured output lowers malformed-JSON failures; a model
+            # that rejects the schema (HTTP 400) turns this off below.
+            generation_config["responseSchema"] = {
+                "type": "OBJECT",
+                "properties": {
+                    "hook": {"type": "STRING"},
+                    "stories": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+                        "sourceIndex": {"type": "INTEGER"},
+                        "sourceId": {"type": "STRING"},
+                        "continent": {"type": "STRING"},
+                        "country": {"type": "STRING"},
+                        "category": {"type": "STRING"},
+                        "title": {"type": "STRING"},
+                        "summary": {"type": "STRING"},
+                        "enTitle": {"type": "STRING"},
+                        "enSummary": {"type": "STRING"},
+                        "zhContent": {"type": "STRING"},
+                        "enContent": {"type": "STRING"},
+                    }}},
+                    "taiwanImpact": {"type": "OBJECT"},
+                    "taiwanImpactEn": {"type": "OBJECT"},
+                },
+            }
         return json.dumps(
             {
                 "contents": [{"parts": [{"text": json.dumps(dynamic, ensure_ascii=False)}]}],
-                "generationConfig": {
-                    "responseMimeType": "application/json",
-                    "maxOutputTokens": 8192,
-                    "temperature": 0.2,
-                },
+                "generationConfig": generation_config,
             },
             ensure_ascii=False,
         ).encode("utf-8")
@@ -649,11 +710,20 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     # 每個時段最多嘗試 12 次；每次的有效部分都保留，直到累積滿 7 則。
     max_attempts = 12
     exhausted_models: set[str] = set()
+    dead_models: set[str] = set()
+    overload_retried: set[str] = set()
+    schema_enabled = True
+    backoff_step = 0
+    attempt_log: list[str] = []
+    deadline = time.monotonic() + GEMINI_TIME_BUDGET_SECONDS
     model_pointer = 0
     for attempt in range(max_attempts):
-        available = [name for name in candidates if name not in exhausted_models]
+        available = [name for name in candidates if name not in exhausted_models and name not in dead_models]
         if not available:
-            print("WARN: 所有 Gemini 模型額度皆已耗盡，本時段改用歷史補位", flush=True)
+            print("WARN: 所有 Gemini 模型額度皆已耗盡或不存在，本時段改用歷史補位", flush=True)
+            break
+        if time.monotonic() > deadline:
+            print(f"WARN: Gemini 階段超過總預算 {GEMINI_TIME_BUDGET_SECONDS} 秒，停止重試，改用補位/保留上一版", flush=True)
             break
         current_model = available[model_pointer % len(available)]
         model_pointer += 1
@@ -724,7 +794,14 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             except Exception:
                 detail = repr(exc)
             last_detail = detail
-            if exc.code == 429:
+            kind = classify_http_error(exc.code)
+            attempt_log.append(f"{current_model}:HTTP{exc.code}/{kind}")
+            if exc.code == 400 and schema_enabled:
+                schema_enabled = False
+                model_pointer -= 1
+                print(f"WARN: 模型 {current_model} 不支援結構化輸出（HTTP 400），關閉 responseSchema 重試", flush=True)
+                continue
+            if kind == "quota":
                 # Quota is per model; one exhausted model must not
                 # abandon the edition while others may still work.
                 exhausted_models.add(current_model)
@@ -734,14 +811,28 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     flush=True,
                 )
                 continue
+            if kind == "dead":
+                dead_models.add(current_model)
+                print(f"WARN: 模型 {current_model} 不存在（HTTP 404），本時段永久排除", flush=True)
+                continue
+            if kind == "overload":
+                wait = backoff_seconds(backoff_step, parse_retry_after(detail))
+                backoff_step += 1
+                retry_same = current_model not in overload_retried
+                if retry_same:
+                    overload_retried.add(current_model)
+                    model_pointer -= 1
+                print(f"WARN: 模型 {current_model} 塞車（HTTP {exc.code}），退避 {wait:.0f} 秒後{'重試同模型' if retry_same else '換模型'}", flush=True)
+                time.sleep(min(wait, max(0.0, deadline - time.monotonic())))
+                continue
             print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
-            # 短退避後換模型，避免 12 次輪替超過 Actions 時限。
-            time.sleep(min(1 + 2 ** min(attempt, 2), 6))
             continue
         except (urllib.error.URLError, TimeoutError) as exc:
             last_detail = str(exc)
-            print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
-            time.sleep(min(1 + 2 ** min(attempt, 2), 6))
+            print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），退避後換下一個模型：{exc}")
+            attempt_log.append(f"{current_model}:network")
+            time.sleep(min(backoff_seconds(backoff_step), max(0.0, deadline - time.monotonic())))
+            backoff_step += 1
             continue
         except json.JSONDecodeError as exc:
             last_detail = str(exc)
@@ -753,13 +844,15 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             last_detail = repr(exc)
             print(f"WARN: 模型 {current_model} 發生未預期錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
             try:
-                time.sleep(min(1 + 2 ** min(attempt, 2), 6))
+                time.sleep(min(backoff_seconds(backoff_step), max(0.0, deadline - time.monotonic())))
+                backoff_step += 1
             except Exception:
                 pass
             continue
     if len(collected_stories) < 7:
         # 嘗試次數用完或額度耗盡仍不足 7 則時，不要寫入不完整版本。
         # 將已累積結果交回 main()；main() 會保留上一版，等待下一時段重試。
+        print(f"INFO: Gemini 嘗試摘要：{' '.join(attempt_log) or '無失敗紀錄'}；耗盡={sorted(exhausted_models)} 不存在={sorted(dead_models)}", flush=True)
         print(
             f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
             f"{len(collected_stories)}/7 則；本時段不發布，保留上一版。最後狀態：{last_detail}"
