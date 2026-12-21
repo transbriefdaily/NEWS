@@ -489,17 +489,19 @@ def discover_model_v1beta(api_key: str) -> str:
 
     # 只從本次 API 實際回傳的清單挑選，不呼叫猜測或過時 ID。
     preferred_order = (
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-4-hydrogen",
         "gemini-flash-lite-latest",
-        "gemini-3.1-flash-lite",
         "gemini-3.1-flash-lite-preview",
-        "gemini-2.5-flash-lite",
+        "gemini-3.1-flash-lite",
         "gemini-flash-latest",
-        "gemini-2.5-flash",
         "gemini-3-flash-preview",
     )
     ordered = [name for name in preferred_order if name in supported]
-    # Flash models only: pro models report free-tier limit 0 for this key.
-    ordered.extend(name for name in supported if name not in ordered and "flash" in name.lower())
+    # Backup: other flash models except known 404/429 omni and 2.5 series.
+    ordered.extend(name for name in supported if name not in ordered and "flash" in name.lower() and "omni" not in name.lower() and "2.5" not in name)
     if not ordered:
         raise RuntimeError("v1beta 沒有可用的 Gemini 文字生成模型")
     DISCOVERED_MODELS[:] = ordered
