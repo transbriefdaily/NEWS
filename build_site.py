@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "news.json"
 SCRIPT_PATH = ROOT / "script.txt"
 OUTPUT_PATH = ROOT / "index.html"
-GA_MEASUREMENT_ID = os.environ.get("GA_MEASUREMENT_ID", "G-XXXXXXXXXX")
+GA_MEASUREMENT_ID = os.environ.get("GA_MEASUREMENT_ID", "G-5TQD846Z7R")
 TAIPEI = ZoneInfo("Asia/Taipei")
 ORDINALS = (
     "第一則",
