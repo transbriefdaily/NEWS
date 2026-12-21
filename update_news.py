@@ -209,9 +209,9 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     )
     xml_bytes = b""
     last_error = ""
-    for fetch_attempt in range(1, 4):
+    for fetch_attempt in range(1, 3):
         try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
+            with urllib.request.urlopen(req, timeout=10) as resp:
                 xml_bytes = resp.read()
                 # Some feeds (e.g. UN News) return gzip even without
                 # Accept-Encoding; urllib does not decompress for us.
@@ -220,13 +220,15 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
             break
         except urllib.error.HTTPError as exc:
             last_error = f"HTTP {exc.code}"
+            if exc.code < 500 and exc.code != 429:
+                break  # 4xx 重抓也一樣，直接用替補來源
         except Exception as exc:
             last_error = str(exc)
-        if fetch_attempt < 3:
-            print(f"RETRY: {source['name']} 第 {fetch_attempt}/3 次失敗（{last_error}），繼續重試")
-            time.sleep(min(fetch_attempt, 5))
+        if fetch_attempt < 2:
+            print(f"RETRY: {source['name']} 第 {fetch_attempt}/2 次失敗（{last_error}），繼續重試")
+            time.sleep(2)
     if not xml_bytes:
-        print(f"SKIP: {source['name']} 重試 3 次仍失敗（{last_error}），自動改用下一個替補來源")
+        print(f"SKIP: {source['name']} 重試後仍失敗（{last_error}），自動改用下一個替補來源")
         return []
 
     # Some government feeds return a UTF-8 BOM or the literal escaped text \ufeff before XML.
@@ -305,6 +307,12 @@ def _log_candidate_pool(collected: list[dict[str, Any]]) -> None:
     print(f"INFO: 候選池 {len(collected)} 則，洲別分布 {counts}", flush=True)
 
 
+def source_health_summary(health: dict[str, dict[str, Any]]) -> str:
+    ok = [f"{name}:{info.get('count', 0)}" for name, info in health.items() if info.get("ok")]
+    bad = [name for name, info in health.items() if not info.get("ok")]
+    return f"來源健康摘要：成功 {len(ok)} 個（{'、'.join(ok) or '無'}）；失敗/略過 {len(bad)} 個（{'、'.join(bad) or '無'}）"
+
+
 def collect_diverse_articles() -> list[dict[str, Any]]:
     """Build a geographically balanced candidate pool.
 
@@ -317,12 +325,39 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     """
     by_id = {source["id"]: source for source in SOURCE_CATALOG}
     cache: dict[str, list[dict[str, Any]]] = {}
+    deadline = time.monotonic() + SOURCE_FETCH_BUDGET_SECONDS
+    SOURCE_HEALTH.clear()
 
     def entries_for(source_id: str) -> list[dict[str, Any]]:
         if source_id not in cache:
             source = by_id.get(source_id)
-            cache[source_id] = fetch_feed_articles(source, max_items=8) if source else []
+            if source is None:
+                cache[source_id] = []
+            elif time.monotonic() > deadline:
+                print(f"WARN: 來源抓取超過總預算 {SOURCE_FETCH_BUDGET_SECONDS} 秒，略過 {source['name']}，用已抓到的候選池繼續")
+                SOURCE_HEALTH[source["name"]] = {"ok": False, "count": 0, "reason": "budget"}
+                cache[source_id] = []
+            else:
+                cache[source_id] = fetch_feed_articles(source, max_items=8)
+                SOURCE_HEALTH[source["name"]] = {
+                    "ok": bool(cache[source_id]),
+                    "count": len(cache[source_id]),
+                }
         return cache[source_id]
+
+    def finish() -> list[dict[str, Any]]:
+        _log_candidate_pool(collected)
+        print(f"INFO: {source_health_summary(SOURCE_HEALTH)}", flush=True)
+        if len(collected) < 14:
+            print(f"WARN: 候選池只有 {len(collected)} 則（低於 14），本版可能需要補位或保留上一版", flush=True)
+        summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "").strip()
+        if summary_path:
+            try:
+                with open(summary_path, "a", encoding="utf-8") as fh:
+                    fh.write(f"- 候選池 {len(collected)} 則\n- {source_health_summary(SOURCE_HEALTH)}\n")
+            except OSError:
+                pass
+        return collected
 
     # Scarce regions first: Taiwan and North America have many fresh
     # items, China/Europe/Africa/South America/Oceania are the bottleneck.
@@ -388,17 +423,14 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                         added_this_round.add(source_id)
                         break
                 if len(collected) >= target_candidates:
-                    _log_candidate_pool(collected)
-                    return collected
+                    return finish()
     # Fill any remaining space from global sources not in a group above.
     for source in SOURCE_CATALOG:
         for entry in entries_for(source["id"]):
             try_add(entry)
             if len(collected) >= target_candidates:
-                _log_candidate_pool(collected)
-                return collected
-    _log_candidate_pool(collected)
-    return collected
+                return finish()
+    return finish()
 
 
 def clean_zh_text(value: object) -> str:
