@@ -7,6 +7,661 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-21T12:54:18+08:00",
+    "date": "2026-12-21",
+    "hook": "本版重點：烏克蘭戰事升級影響區域安全，美國擴大中亞核能合作牽動能源布局，以及台灣科技業導入AI提升產能。",
+    "newsList": [
+      {
+        "id": "2026-12-21-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "UA",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
+          "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+        },
+        "summary": {
+          "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
+          "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
+        },
+        "content": {
+          "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
+          "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T06:19:15+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-2",
+        "sourceIndex": 9,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "美國深化與哈薩克及烏茲別克之民用核能合作",
+          "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
+        },
+        "summary": {
+          "zh": "美國副國務卿蘭道在G20峰會期間與哈薩克、烏茲別克簽署協議，擴大民用核能合作與技術輸出。",
+          "en": "The United States has signed agreements with Kazakhstan and Uzbekistan to expand civil nuclear cooperation and promote advanced technologies."
+        },
+        "content": {
+          "zh": "美國國務院宣布擴大與中亞國家哈薩克及烏茲別克的民用核能合作夥伴關係，旨在積極推動美國核能技術出口、鞏固商業鏈結，並確立美國在先進核能技術領域的領導地位。在邁阿密G20領導人峰會期間，美國副國務卿克里斯多福·蘭道與兩國原子能機構代表正式簽署了兩項重要合作協議，象徵雙方在能源供應與高科技應用上的進一步結合。 這項合作有助於美國拓展海外能源市場，同時也為中亞國家的清潔能源轉型提供技術支援。透過深化民用核能領域的夥伴關係，美方不僅加強了對關鍵礦產與地緣經濟的佈局，也為全球減碳目標與核能安全標準的推廣奠定更穩固的基礎，對未來國際能源供應格局產生實質影響。",
+          "en": "The United States is broadening its civil nuclear cooperation with Kazakhstan and Uzbekistan to boost American nuclear technology exports, build robust commercial partnerships, and lead in advanced nuclear innovations. On the sidelines of the G20 Leaders’ Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with senior nuclear officials from both nations. This strategic initiative aims to support the clean energy transitions of Central Asian countries while expanding American influence in global energy markets. By fostering deeper cooperation in civil nuclear applications, Washington seeks to secure long-term technological partnerships and reinforce high standards for nuclear safety and non-proliferation."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "publishedAt": "2026-12-20T21:34:47+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-3",
+        "sourceIndex": 13,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+          "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+          "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-4",
+        "sourceIndex": 2,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "UN",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+        "publishedAt": "2026-12-19T20:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "聯合國關注深度偽造危機，直言查證真相難度超越造假",
+          "en": "Deepfakes: When proving the truth becomes harder than creating a lie"
+        },
+        "summary": {
+          "zh": "深度偽造技術氾濫，從偽造影像到政治人物談話，使公眾對眼見耳聞的真實性失去基本信任。",
+          "en": "The rise of deepfakes has made verifying the truth far harder than fabricating lies, challenging trust in audio and visual evidence."
+        },
+        "content": {
+          "zh": "聯合國新聞報導指出，隨著人工智慧技術的飛速演進，深度偽造(Deepfakes)已對全球資訊生態構成嚴峻挑戰。從學生遭合成不雅照片、家長誤信綁架虛假影片，到外長遭偽造發言，這類技術讓公眾對親眼所見、親耳所聞的證據不再具有信心。要向大眾證明真相的成本與難度，遠遠超過惡意製造謊言的門檻，引發社會對數位信任危機的深切擔憂。 這項現象突顯了數位治理與法規防範的迫切性。各國政府與國際組織正積極尋求應對之道，試圖在推動AI創新與遏制虛假訊息散布之間取得平衡。若缺乏有效的技術鑑識與法律規範，深度偽造恐將進一步腐蝕民主制度、公眾信任及社會穩定，成為未來幾年全球面臨的重大非傳統安全挑戰。",
+          "en": "A recent United Nations report highlights the escalating crisis of deepfakes, noting that proving the truth has become significantly harder than fabricating lies. Instances range from manipulated explicit images of students and fake kidnapping videos distressing parents to fabricated speeches by foreign officials, eroding the reliability of audio-visual evidence. This technological surge threatens societal trust and undermines the fundamental integrity of digital communication. As generative AI advances rapidly, policymakers and international bodies are grappling with the urgent need for robust regulatory frameworks, forensic verification tools, and global standards to curb malicious manipulation and restore public confidence in digital media."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+          "publishedAt": "2026-12-19T20:00:00+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-5",
+        "sourceIndex": 4,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "publishedAt": "2026-12-21T12:11:15+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭南島暴雨重創多條知名步道，護林員全力搶修迎客",
+          "en": "Storm-damaged Great Walks reopen ahead of summer rush"
+        },
+        "summary": {
+          "zh": "南島先前遭強風暴雨侵襲,Kepler、Routeburn等知名步道受損，經護林員搶修已陸續重新開放。",
+          "en": "Storm-damaged Great Walks in New Zealand's South Island have reopened ahead of the summer rush thanks to intensive ranger efforts."
+        },
+        "content": {
+          "zh": "紐西蘭南島先前遭受強烈暴雨與強風侵襲，導致多條指標性的登山步道，包括Kepler、Routeburn及Milford等「Great Walks」大受損害。為了迎接即將到來的夏季旅遊旺季，來自全國各地的護林員與工程團隊全力投入修復作業，清淤、修繕橋樑及清除倒樹，確保步道安全性達到開放標準。 此次風災與隨後的修復行動，凸顯了極端天氣事件對戶外旅遊基建的直接衝擊。隨著步道在夏季旅遊高峰前夕順利重開，不僅恢復了當地生態旅遊的運作動能，也再次提醒外界氣候變遷對自然保育區與觀光經濟帶來的維護挑戰，相關單位正持續檢視基礎設施的抗災韌性。",
+          "en": "Following intense rain and severe gales that lashed New Zealand's South Island, several iconic Great Walks—including the Kepler, Routeburn, and Milford tracks—suffered significant damage. Rangers and maintenance crews from across the country mobilized swiftly to clear debris, repair washed-out sections, and restore safety to these vital tourism routes just in time for the summer rush. This rapid recovery effort highlights both the vulnerability of natural infrastructure to extreme weather events and the critical importance of timely maintenance. Reopening these tracks safeguards the local eco-tourism economy while emphasizing the ongoing need to build climate resilience into national park management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "publishedAt": "2026-12-21T12:11:15+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-6",
+        "sourceIndex": 15,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "US",
+        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+        "publishedAt": "2026-12-21T12:39:40+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
+          "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
+        },
+        "summary": {
+          "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
+          "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
+        },
+        "content": {
+          "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
+          "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+          "publishedAt": "2026-12-21T12:39:40+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-fallback-7-moea",
+        "sourceIndex": 7,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "國內油價連續32度凍漲",
+          "en": "Domestic fuel prices frozen for the 32nd time"
+        },
+        "summary": {
+          "zh": "台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。",
+          "en": "CPC Taiwan has announced that fuel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
+        },
+        "content": {
+          "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。面對國際原油市場因中東局勢震盪及供應鏈不確定性，政府為減輕民眾生活負擔並平穩物價，決定擴大吸收汽、柴油價格漲幅，合計分別吸收4.5元及4.2元。 此次凍漲是國內油價今年第32度採取平穩機制。政府透過貨物稅減徵及中油加碼吸收，確保國內油價維持在亞鄰最低水準，有效緩解了國際能源價格波動對國內通膨的直接衝擊，展現政府穩定民生物價的決心。",
+          "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility caused by geopolitical tensions in the Middle East, the government has decided to absorb significant price hikes to protect domestic consumers from inflationary pressures. By subsidizing 4.5 TWD for gasoline and 4.2 TWD for diesel, the government aims to keep fuel costs at the lowest level among neighboring Asian countries. This marks the 32nd time this year that such price-stabilization measures have been implemented, demonstrating a firm commitment to mitigating the impact of global energy fluctuations on the local economy and household expenses."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-21T09:49:28+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-21-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "UA",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
+          "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+        },
+        "summary": {
+          "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
+          "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
+        },
+        "content": {
+          "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
+          "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T06:19:15+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-2",
+        "sourceIndex": 9,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "美國深化與哈薩克及烏茲別克之民用核能合作",
+          "en": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan"
+        },
+        "summary": {
+          "zh": "美國副國務卿蘭道在G20峰會期間與哈薩克、烏茲別克簽署協議，擴大民用核能合作與技術輸出。",
+          "en": "The United States has signed agreements with Kazakhstan and Uzbekistan to expand civil nuclear cooperation and promote advanced technologies."
+        },
+        "content": {
+          "zh": "美國國務院宣布擴大與中亞國家哈薩克及烏茲別克的民用核能合作夥伴關係，旨在積極推動美國核能技術出口、鞏固商業鏈結，並確立美國在先進核能技術領域的領導地位。在邁阿密G20領導人峰會期間，美國副國務卿克里斯多福·蘭道與兩國原子能機構代表正式簽署了兩項重要合作協議，象徵雙方在能源供應與高科技應用上的進一步結合。 這項合作有助於美國拓展海外能源市場，同時也為中亞國家的清潔能源轉型提供技術支援。透過深化民用核能領域的夥伴關係，美方不僅加強了對關鍵礦產與地緣經濟的佈局，也為全球減碳目標與核能安全標準的推廣奠定更穩固的基礎，對未來國際能源供應格局產生實質影響。",
+          "en": "The United States is broadening its civil nuclear cooperation with Kazakhstan and Uzbekistan to boost American nuclear technology exports, build robust commercial partnerships, and lead in advanced nuclear innovations. On the sidelines of the G20 Leaders’ Summit in Miami, Deputy Secretary of State Christopher Landau officially signed two bilateral agreements with senior nuclear officials from both nations. This strategic initiative aims to support the clean energy transitions of Central Asian countries while expanding American influence in global energy markets. By fostering deeper cooperation in civil nuclear applications, Washington seeks to secure long-term technological partnerships and reinforce high standards for nuclear safety and non-proliferation."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "publishedAt": "2026-12-20T21:34:47+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-3",
+        "sourceIndex": 13,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+          "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+          "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-4",
+        "sourceIndex": 2,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "UN",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+        "publishedAt": "2026-12-19T20:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "聯合國關注深度偽造危機，直言查證真相難度超越造假",
+          "en": "Deepfakes: When proving the truth becomes harder than creating a lie"
+        },
+        "summary": {
+          "zh": "深度偽造技術氾濫，從偽造影像到政治人物談話，使公眾對眼見耳聞的真實性失去基本信任。",
+          "en": "The rise of deepfakes has made verifying the truth far harder than fabricating lies, challenging trust in audio and visual evidence."
+        },
+        "content": {
+          "zh": "聯合國新聞報導指出，隨著人工智慧技術的飛速演進，深度偽造(Deepfakes)已對全球資訊生態構成嚴峻挑戰。從學生遭合成不雅照片、家長誤信綁架虛假影片，到外長遭偽造發言，這類技術讓公眾對親眼所見、親耳所聞的證據不再具有信心。要向大眾證明真相的成本與難度，遠遠超過惡意製造謊言的門檻，引發社會對數位信任危機的深切擔憂。 這項現象突顯了數位治理與法規防範的迫切性。各國政府與國際組織正積極尋求應對之道，試圖在推動AI創新與遏制虛假訊息散布之間取得平衡。若缺乏有效的技術鑑識與法律規範，深度偽造恐將進一步腐蝕民主制度、公眾信任及社會穩定，成為未來幾年全球面臨的重大非傳統安全挑戰。",
+          "en": "A recent United Nations report highlights the escalating crisis of deepfakes, noting that proving the truth has become significantly harder than fabricating lies. Instances range from manipulated explicit images of students and fake kidnapping videos distressing parents to fabricated speeches by foreign officials, eroding the reliability of audio-visual evidence. This technological surge threatens societal trust and undermines the fundamental integrity of digital communication. As generative AI advances rapidly, policymakers and international bodies are grappling with the urgent need for robust regulatory frameworks, forensic verification tools, and global standards to curb malicious manipulation and restore public confidence in digital media."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+          "publishedAt": "2026-12-19T20:00:00+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-5",
+        "sourceIndex": 4,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "publishedAt": "2026-12-21T12:11:15+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭南島暴雨重創多條知名步道，護林員全力搶修迎客",
+          "en": "Storm-damaged Great Walks reopen ahead of summer rush"
+        },
+        "summary": {
+          "zh": "南島先前遭強風暴雨侵襲,Kepler、Routeburn等知名步道受損，經護林員搶修已陸續重新開放。",
+          "en": "Storm-damaged Great Walks in New Zealand's South Island have reopened ahead of the summer rush thanks to intensive ranger efforts."
+        },
+        "content": {
+          "zh": "紐西蘭南島先前遭受強烈暴雨與強風侵襲，導致多條指標性的登山步道，包括Kepler、Routeburn及Milford等「Great Walks」大受損害。為了迎接即將到來的夏季旅遊旺季，來自全國各地的護林員與工程團隊全力投入修復作業，清淤、修繕橋樑及清除倒樹，確保步道安全性達到開放標準。 此次風災與隨後的修復行動，凸顯了極端天氣事件對戶外旅遊基建的直接衝擊。隨著步道在夏季旅遊高峰前夕順利重開，不僅恢復了當地生態旅遊的運作動能，也再次提醒外界氣候變遷對自然保育區與觀光經濟帶來的維護挑戰，相關單位正持續檢視基礎設施的抗災韌性。",
+          "en": "Following intense rain and severe gales that lashed New Zealand's South Island, several iconic Great Walks—including the Kepler, Routeburn, and Milford tracks—suffered significant damage. Rangers and maintenance crews from across the country mobilized swiftly to clear debris, repair washed-out sections, and restore safety to these vital tourism routes just in time for the summer rush. This rapid recovery effort highlights both the vulnerability of natural infrastructure to extreme weather events and the critical importance of timely maintenance. Reopening these tracks safeguards the local eco-tourism economy while emphasizing the ongoing need to build climate resilience into national park management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "publishedAt": "2026-12-21T12:11:15+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-6",
+        "sourceIndex": 15,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "US",
+        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+        "publishedAt": "2026-12-21T12:39:40+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
+          "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
+        },
+        "summary": {
+          "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
+          "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
+        },
+        "content": {
+          "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
+          "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+          "publishedAt": "2026-12-21T12:39:40+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-21-fallback-7-moea",
+        "sourceIndex": 7,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "國內油價連續32度凍漲",
+          "en": "Domestic fuel prices frozen for the 32nd time"
+        },
+        "summary": {
+          "zh": "台灣中油宣布汽柴油價格維持不調整，政府透過吸收成本平穩物價。",
+          "en": "CPC Taiwan has announced that fuel prices will remain unchanged, with the government absorbing costs to stabilize inflation."
+        },
+        "content": {
+          "zh": "台灣中油公司宣布，自12月21日起國內汽、柴油價格維持不調整。面對國際原油市場因中東局勢震盪及供應鏈不確定性，政府為減輕民眾生活負擔並平穩物價，決定擴大吸收汽、柴油價格漲幅，合計分別吸收4.5元及4.2元。 此次凍漲是國內油價今年第32度採取平穩機制。政府透過貨物稅減徵及中油加碼吸收，確保國內油價維持在亞鄰最低水準，有效緩解了國際能源價格波動對國內通膨的直接衝擊，展現政府穩定民生物價的決心。",
+          "en": "CPC Taiwan has announced that domestic gasoline and diesel prices will remain unchanged starting December 21. Amidst global oil market volatility caused by geopolitical tensions in the Middle East, the government has decided to absorb significant price hikes to protect domestic consumers from inflationary pressures. By subsidizing 4.5 TWD for gasoline and 4.2 TWD for diesel, the government aims to keep fuel costs at the lowest level among neighboring Asian countries. This marks the 32nd time this year that such price-stabilization measures have been implemented, demonstrating a firm commitment to mitigating the impact of global energy fluctuations on the local economy and household expenses."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-21T09:49:28+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐」影響區域安全與供應鏈風險，（美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】美國擴大中亞核能合作，透過全球能源市場的技術標準與供應鏈重組，可能間接影響台灣未來在能源採購與核能技術合作的選擇空間。",
+      "finance": "【間接影響】「克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷」涉及貿易與市場動向，（烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「聯合國關注深度偽造危機，直言查證真相難度超越造假」關係到科技與供應鏈布局，（深度偽造技術氾濫，從偽造影像到政治人物談話，使公眾對眼見耳聞的真實性失去基本信任。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "本版新聞顯示台灣在科技與金融領域正積極透過AI轉型以提升競爭力，同時需密切關注國際地緣政治與能源政策變動帶來的間接經濟影響。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"US says thousands of Somali refugees could be deported\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] The expansion of U.S. civil nuclear cooperation in Central Asia may indirectly influence Taiwan's future options for energy procurement and international technical collaboration by shaping global energy standards and supply chain dynamics.",
+      "finance": "[Indirect impact] This edition's story \"Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"Deepfakes: When proving the truth becomes harder than creating a lie\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This edition highlights Taiwan's proactive efforts in leveraging AI for industrial and financial transformation, while emphasizing the need to monitor indirect economic impacts stemming from international geopolitical and energy policy shifts."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 1,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-21",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-21T09:49:28+08:00",
     "date": "2026-12-21",
     "hook": "本版重點：羅馬尼亞指控俄軍攻擊北約水域貨船；國內油價連續32度凍漲；紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物。",
