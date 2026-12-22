@@ -21,6 +21,7 @@ concurrency:
 
 jobs:
   update-news:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -112,6 +113,14 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           BRANCH_NAME: ${{ github.ref_name }}
         run: |
+          if ! EXISTING=$(gh issue list --repo "${GITHUB_REPOSITORY}" --state open --search "新聞更新失敗：${BRANCH_NAME} in:title" --json number --jq 'length'); then
+            echo "::error::gh issue list 搜尋失敗"
+            exit 1
+          fi
+          if [ "$EXISTING" -gt 0 ]; then
+            echo "已有相同分支未結案失敗 Issue，不重複建立"
+            exit 0
+          fi
           gh issue create \
             --repo "${GITHUB_REPOSITORY}" \
             --title "新聞更新失敗：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
