@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "news.json"
 SCRIPT_PATH = ROOT / "script.txt"
 OUTPUT_PATH = ROOT / "index.html"
-GA_MEASUREMENT_ID = os.environ.get("GA_MEASUREMENT_ID", "G-5TQD846Z7R")
+_ga_raw = os.environ.get("GA_MEASUREMENT_ID", "").strip()
+GA_MEASUREMENT_ID = _ga_raw if re.fullmatch(r"G-[A-Z0-9]+", _ga_raw) and _ga_raw != "G-XXXXXXXXXX" else "G-5TQD846Z7R"
 TAIPEI = ZoneInfo("Asia/Taipei")
 ORDINALS = (
     "第一則",

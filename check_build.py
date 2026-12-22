@@ -167,7 +167,8 @@ def check(
                     f"新聞 {story.get('id', '?')} 缺少欄位 {field}"
                 )
 
-    ga_id = os.environ.get("GA_MEASUREMENT_ID", "").strip()
+    _ga_raw = os.environ.get("GA_MEASUREMENT_ID", "").strip()
+    ga_id = "" if "GA_MEASUREMENT_ID" not in os.environ else (_ga_raw if re.fullmatch(r"G-[A-Z0-9]+", _ga_raw) and _ga_raw != "G-XXXXXXXXXX" else "G-5TQD846Z7R")
 
     for html_file in sorted(dist.glob("*.html")):
         html_text = html_file.read_text(
