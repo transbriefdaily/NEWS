@@ -30,6 +30,8 @@ jobs:
         with:
           ref: ${{ github.ref }}
           fetch-depth: 0
+      - name: 記錄起始版本
+        run: echo "BASE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: 設定 Python
         uses: actions/setup-python@v5
@@ -62,7 +64,7 @@ jobs:
           REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
           python3 -m py_compile build_site.py update_news.py validate_news.py generate_audio.py check_build.py
           npm run build
-          python3 check_build.py --dist dist --news news.json
+          python3 check_build.py --dist dist --news news.json --max-age-minutes 180
           python3 -m json.tool public/manus-routes.json >/dev/null
 
       - name: 提交本次更新
@@ -80,6 +82,23 @@ jobs:
           fi
 
           git commit -m "chore: update TransBrief news and narration"
+          git fetch origin "${GITHUB_REF_NAME}"
+          REMOTE_SHA=$(git rev-parse "origin/${GITHUB_REF_NAME}")
+          if [ "$REMOTE_SHA" != "$BASE_SHA" ]; then
+            if ! CHANGED_FILES=$(git diff --name-only "$BASE_SHA" "$REMOTE_SHA"); then
+              echo "git diff 失敗，停止推送"
+              exit 1
+            fi
+            if printf '%s\n' "$CHANGED_FILES" | grep -E '^(news\.json|news_archive\.json)$'; then
+              echo "遠端已有更新版新聞，停止推送，避免舊覆新"
+              exit 1
+            fi
+            if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+              echo "rebase 衝突，停止推送"
+              exit 1
+            fi
+          fi
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
   notify-failure:
