@@ -1,0 +1,61 @@
+name: TransBrief offline tests
+
+on:
+  push:
+    branches:
+      - feature/video-pipeline
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: transbrief-offline-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: 下載目前分支原始碼
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: 設定 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 設定 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 執行離線單元測試
+        run: npm test
+
+      - name: 檢查 Python 語法
+        run: |
+          python3 -m py_compile \
+            build_site.py \
+            update_news.py \
+            validate_news.py \
+            check_build.py
+
+      - name: 驗證新聞資料
+        run: REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
+
+      - name: 建置網站
+        run: npm run build
+
+      - name: 檢查建置成果
+        run: python3 check_build.py --dist dist --news news.json
+
+      - name: 驗證 Manus 路由 JSON
+        run: python3 -m json.tool public/manus-routes.json >/dev/null
