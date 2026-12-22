@@ -32,6 +32,15 @@ EXPECTED_AUDIO = (
 BASE_PATH = "/NEWS"
 
 
+def _has_valid_instagram_link(html_text: str) -> bool:
+    for url in re.findall(r'https?://[^\s"\'<>]+', html_text):
+        parsed = urlsplit(url if '://' in url else 'https://' + url)
+        if parsed.hostname in ("instagram.com", "www.instagram.com"):
+            if parsed.path.rstrip("/") == "/transbrief":
+                return True
+    return False
+
+
 def _parse_time(value: str) -> datetime | None:
     try:
         parsed = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
@@ -206,6 +215,8 @@ def check(
         for marker in SOCIAL_MARKERS:
             if marker not in html_text:
                 errors.append(f"index.html 缺少社群連結 {marker}")
+        if not _has_valid_instagram_link(html_text):
+            errors.append("index.html 缺少正確 Instagram 連結 instagram.com/transbrief")
 
     audio_dir = dist / "assets" / "audio"
 
