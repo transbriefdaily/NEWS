@@ -119,6 +119,39 @@ class CheckBuildTests(unittest.TestCase):
             errors, _ = check_build.check(dist, root / "news.json")
             self.assertEqual(errors, [])
 
+    def test_updated_at_must_be_this_run_when_max_age_set(self):
+        from datetime import datetime, timezone
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dist = self._make_dist(root, [story(i) for i in range(7)])
+            now = datetime(2026, 12, 22, 12, 0, tzinfo=timezone.utc)  # 20:00 Taipei
+            errors, _ = check_build.check(dist, root / "news.json", now=now,
+                                          max_age_minutes=180)
+            self.assertTrue(any("不是本次更新" in e for e in errors))
+            errors, _ = check_build.check(dist, root / "news.json", now=now)
+            self.assertEqual(errors, [])  # deploy of older edition not blocked
+            fresh = datetime(2026, 12, 22, 0, 30, tzinfo=timezone.utc)  # 08:30 Taipei, 90 min after updatedAt
+            errors, _ = check_build.check(dist, root / "news.json", now=fresh,
+                                          max_age_minutes=180)
+            self.assertEqual(errors, [])  # valid this-run news passes
+
+    def test_per_story_audio_warnings_name_missing_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dist = self._make_dist(root, [story(i) for i in range(7)])
+            audio = dist / "assets" / "audio"
+            audio.mkdir(parents=True)
+            for name in check_build.EXPECTED_AUDIO:
+                if name not in ("news-3-en.mp3", "impact-zh.mp3"):
+                    (audio / name).write_bytes(b"x")
+            (audio / "impact-zh.mp3").write_bytes(b"")  # empty counts as missing
+            errors, warnings = check_build.check(dist, root / "news.json")
+            self.assertEqual(errors, [])
+            joined = " ".join(warnings)
+            self.assertIn("news-3-en.mp3", joined)
+            self.assertIn("impact-zh.mp3", joined)
+            self.assertNotIn("news-1-zh.mp3", joined)
+
     def test_missing_file_and_fallback_cap_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

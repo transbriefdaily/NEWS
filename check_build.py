@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 REQUIRED_FILES = [
@@ -24,7 +25,22 @@ SOCIAL_MARKERS = ("youtube.com/@TransBriefDaily", "facebook.com/profile.php?id=6
                   "instagram.com/transbrief")
 
 
-def check(dist: Path, news_path: Path) -> tuple[list[str], list[str]]:
+EXPECTED_AUDIO = (
+    [f"news-{i}-{lang}.mp3" for i in range(1, 8) for lang in ("zh", "en")]
+    + ["impact-zh.mp3", "impact-en.mp3"]
+)
+
+
+def _parse_time(value: str) -> datetime | None:
+    try:
+        parsed = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return parsed if parsed.tzinfo is not None else None
+
+
+def check(dist: Path, news_path: Path, now: datetime | None = None,
+          max_age_minutes: float | None = None) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
     for name in REQUIRED_FILES:
@@ -43,8 +59,24 @@ def check(dist: Path, news_path: Path) -> tuple[list[str], list[str]]:
         errors.append(f"fallbackCount={data.get('fallbackCount')} 與實際補位 {fallback_actual} 不一致")
     if fallback_actual > 3:
         errors.append(f"補位 {fallback_actual} 則超過上限 3 則")
-    if not str(data.get("updatedAt") or "").strip():
+    updated_raw = str(data.get("updatedAt") or "").strip()
+    if not updated_raw:
         errors.append("news.json 缺少 updatedAt")
+    else:
+        updated_at = _parse_time(updated_raw)
+        if updated_at is None:
+            errors.append(f"news.json updatedAt 格式錯誤或缺少時區：{updated_raw}")
+        else:
+            current = now or datetime.now(timezone.utc)
+            age = current - updated_at
+            if age < timedelta(minutes=-10):
+                errors.append(f"news.json updatedAt 是未來時間：{updated_raw}")
+            elif max_age_minutes is not None and age > timedelta(minutes=max_age_minutes):
+                errors.append(
+                    f"news.json updatedAt 不是本次更新（{updated_raw}，"
+                    f"距今 {age.total_seconds() / 60:.0f} 分鐘，上限 {max_age_minutes:.0f} 分鐘）")
+            elif age > timedelta(hours=24):
+                warnings.append(f"news.json updatedAt 距今超過 24 小時：{updated_raw}")
     for story in stories:
         if not isinstance(story, dict):
             errors.append("news.json 有非物件的新聞項目")
@@ -76,10 +108,14 @@ def check(dist: Path, news_path: Path) -> tuple[list[str], list[str]]:
             if marker not in text:
                 errors.append(f"index.html 缺少社群連結 {marker}")
     audio_dir = dist / "assets" / "audio"
-    mp3s = list(audio_dir.glob("*.mp3")) if audio_dir.is_dir() else []
-    nonempty = [f for f in mp3s if f.stat().st_size > 0]
-    if len(nonempty) < len(mp3s) or not nonempty:
-        warnings.append(f"音檔警告：assets/audio 有 {len(nonempty)}/{len(mp3s)} 個非空 MP3（不擋發布）")
+    missing_audio = [
+        name for name in EXPECTED_AUDIO
+        if not (audio_dir / name).is_file() or (audio_dir / name).stat().st_size == 0
+    ]
+    if missing_audio:
+        warnings.append(
+            f"音檔警告：應有 {len(EXPECTED_AUDIO)} 個（7 則中英文＋台灣影響中英文），"
+            f"缺少或空白 {len(missing_audio)} 個：{', '.join(missing_audio)}（不擋發布）")
     return errors, warnings
 
 
@@ -87,8 +123,11 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dist", default="dist")
     parser.add_argument("--news", default="news.json")
+    parser.add_argument("--max-age-minutes", type=float, default=None,
+                        help="新聞更新流程使用：updatedAt 超過此分鐘數視為非本次更新")
     args = parser.parse_args()
-    errors, warnings = check(Path(args.dist), Path(args.news))
+    errors, warnings = check(Path(args.dist), Path(args.news),
+                             max_age_minutes=args.max_age_minutes)
     for warning in warnings:
         print(f"WARN: {warning}")
     summary = os.environ.get("GITHUB_STEP_SUMMARY", "").strip()

@@ -528,6 +528,7 @@ def backoff_seconds(step: int, retry_after: float | None = None, jitter: float |
 
 def discover_model_v1beta(api_key: str) -> str:
     """Query v1beta and return only a currently listed text-generation model."""
+    global DISCOVERED_MODELS
     api_version = "v1beta"
     list_url = f"{GEMINI_BASE_URL}/{api_version}/models?pageSize=1000"
     request = urllib.request.Request(
@@ -540,7 +541,6 @@ def discover_model_v1beta(api_key: str) -> str:
         # ListModels failing must not abandon the edition: fall back to
         # the built-in known model list (dead ones are excluded on 404).
         print(f"WARN: v1beta ListModels 失敗，改用內建模型清單：{exc}")
-        global DISCOVERED_MODELS
         DISCOVERED_MODELS = list(BUILTIN_GEMINI_MODELS)
         preferred = os.environ.get("GEMINI_MODEL", "").strip()
         return preferred if preferred in DISCOVERED_MODELS else DISCOVERED_MODELS[0]
@@ -561,7 +561,6 @@ def discover_model_v1beta(api_key: str) -> str:
         ):
             supported.append(name)
 
-    global DISCOVERED_MODELS
     DISCOVERED_MODELS = supported[:]
     print(f"INFO: v1beta 可用 generateContent 模型數={len(supported)} -> {supported[:15]}")
 
