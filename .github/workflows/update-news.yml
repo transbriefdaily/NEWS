@@ -1,8 +1,7 @@
 name: TransBrief manual news update (no audio)
 
 on:
-  # 手動備用流程，不排程。排程只由 transbrief-scheduled-news-update.yml
-  # 負責；兩個同名同時間的排程會互相排隊、重複抓取並可能互相覆蓋提交。
+  # 手動備用流程，不排程
   workflow_dispatch:
 
 permissions:
@@ -12,18 +11,20 @@ env:
   REQUIRE_OPEN_LICENSE: "1"
 
 concurrency:
-  group: transbrief-news-update
+  group: transbrief-manual-news-update-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   update-news:
+    if: github.ref == 'refs/heads/feature/video-pipeline' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
     steps:
-      - name: 下載網站原始碼
+      - name: 下載目前選擇分支的原始碼
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: 設定 Python
@@ -45,18 +46,20 @@ jobs:
         run: |
           REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
           python3 -m py_compile build_site.py update_news.py validate_news.py
+          npm test
           npm run build
+          python3 check_build.py --dist dist --news news.json
           python3 -m json.tool public/manus-routes.json >/dev/null
 
-      - name: 提交本次更新
+      - name: 提交本次更新到目前分支
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news.json news_archive.json script.txt index.html news-*.html impact.html public/manus-routes.json
           if git diff --cached --quiet; then
-            echo "本次沒有新的可發布內容，不建立空提交。"
+            echo "本次沒有新的可提交內容，不建立空提交。"
             exit 0
           fi
           git commit -m "chore: update TransBrief news"
-          git push origin HEAD:${GITHUB_REF_NAME}
+          git push origin "HEAD:${GITHUB_REF_NAME}"
