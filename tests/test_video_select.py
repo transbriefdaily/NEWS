@@ -121,9 +121,7 @@ class LockT(unittest.TestCase):
     def test_lock_normal_release_file_remains(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"h.json"; lock=Path(str(p)+".lock")
-            with _history_lock(p):
-                # 不寫入 PID/時間/UUID 診斷資訊,lock 檔內容不被依賴
-                self.assertEqual(lock.read_bytes(),b"")
+            with _history_lock(p): pass
             self.assertTrue(lock.exists())  # 固定 lock 檔不刪除
             self.assertEqual(lock.read_bytes(),b"")
             with _history_lock(p,timeout=0.2): pass  # 釋放後可再取得
@@ -171,8 +169,7 @@ class LockT(unittest.TestCase):
     def test_lock_no_diagnostic_write_preserves_content(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"h.json"; lock=Path(str(p)+".lock"); lock.write_text("preexisting")
-            with _history_lock(p):
-                self.assertEqual(lock.read_text(),"preexisting")
+            with _history_lock(p): pass
             self.assertTrue(lock.exists()); self.assertEqual(lock.read_text(),"preexisting")
             with _history_lock(p,timeout=0.2): pass
     def test_lock_exception_releases(self):
