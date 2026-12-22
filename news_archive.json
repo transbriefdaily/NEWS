@@ -7,6 +7,661 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-22T12:32:34+08:00",
+    "date": "2026-12-22",
+    "hook": "本版重點：聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡；美國擴大與哈薩克及烏茲別克的民用核能合作；經濟部公布2026年企業綠電需求調查報告。",
+    "newsList": [
+      {
+        "id": "2026-12-22-1",
+        "sourceIndex": 1,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Europe",
+        "country": "Ukraine",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡",
+          "en": "UN Reports Deadly Attacks and Casualties in Zaporizhzhia"
+        },
+        "summary": {
+          "zh": "聯合國人道事務協調辦公室指出，烏克蘭東南部城市札波羅熱近三日內遭受密集攻擊，造成嚴重死傷。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs reported that southeastern Ukrainian city Zaporizhzhia suffered heavy casualties following recent deadly attacks over three days."
+        },
+        "content": {
+          "zh": "聯合國人道事務協調辦公室於週一指出，位於烏克蘭前線附近的東南部城市札波羅熱在過去三天內遭受猛烈攻擊，造成超過10人死亡、逾70人受傷。這起事件凸顯了該地區日益嚴峻的安全局勢與平民面臨的持續威脅。 國際社會對於衝突區的平民安全表達高度關注，並呼籲各方遵守國際人道法。隨著前線城市的防空與人道救援壓力加劇，這類攻擊也持續牽動全球對於區域安全與地緣政治穩定發展的評估。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs stated on Monday that the southeastern Ukrainian city of Zaporizhzhia suffered over 10 deaths and more than 70 injuries from intense attacks over the past three days. This situation underscores the severe security crisis and continuous threats faced by civilians near the frontline. International bodies expressed deep concern over civilian safety in conflict zones and urged compliance with international humanitarian law. As air defense and humanitarian assistance pressures mount, these attacks continue to influence global assessments of regional security and geopolitical stability."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-2",
+        "sourceIndex": 19,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "Asia",
+        "country": "Kazakhstan",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "美國擴大與哈薩克及烏茲別克的民用核能合作",
+          "en": "United States Expands Civil Nuclear Cooperation with Central Asia"
+        },
+        "summary": {
+          "zh": "美國副國務卿克里斯多福·蘭道簽署協議，深化美方與中亞國家的核能技術與商業夥伴關係。",
+          "en": "Deputy Secretary of State Christopher Landau signed agreements in Miami to expand civil nuclear cooperation with Kazakhstan and Uzbekistan, championing American advanced nuclear technologies."
+        },
+        "content": {
+          "zh": "美國國務院宣布，副國務卿克里斯多福·蘭道於G20領袖峰會期間與哈薩克及烏茲別克代表簽署兩項重要協議，旨在擴大民用核能合作。此舉有助於推動美國核能出口、強化商業夥伴關係，並鞏固美國在先進核能技術領域的全球領導地位。 隨著國際社會尋求多元且低碳的能源供應來源，中亞國家豐富的鈾資源與核能發展潛力備受矚目。這項合作不僅拓展了雙邊經貿連結，也為全球清潔能源轉型與核能供應鏈格局帶來深遠影響。",
+          "en": "The U.S. Department of State announced that Deputy Secretary Christopher Landau signed two agreements with Kazakhstan and Uzbekistan during the G20 Leaders’ Summit to expand civil nuclear cooperation. This initiative promotes U.S. nuclear exports, strengthens commercial partnerships, and solidifies American leadership in advanced nuclear technologies. As the international community seeks diversified and low-carbon energy supplies, the uranium resources and nuclear development potential of Central Asian nations have drawn significant attention. This collaboration expands bilateral economic ties and profoundly impacts global clean energy transition and nuclear supply chain dynamics."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "publishedAt": "2026-12-20T21:34:47+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-3",
+        "sourceIndex": 18,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "publishedAt": "2026-12-21T17:02:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "經濟部公布2026年企業綠電需求調查報告",
+          "en": "Taiwan's Ministry of Economic Affairs Releases 2026 Corporate Green Power Demand Survey"
+        },
+        "summary": {
+          "zh": "經濟部發布最新調查指出，受國際減碳與法規驅動，台灣企業對於綠電的需求將持續呈現顯著成長。",
+          "en": "The Ministry of Economic Affairs published its 2026 survey results, projecting that Taiwan's corporate green power demand will continue to rise significantly driven by international carbon reduction and regulations."
+        },
+        "content": {
+          "zh": "經濟部於21日公布「2026年企業綠電需求調查」結果，預估至2030年台灣企業綠電需求將達497億度,2035年更將攀升至833億度，其中以電子資訊業的需求最為迫切。調查顯示，綠電需求受國內碳費徵收與國際RE100等減碳倡議雙重驅動，呈現連續兩年持續上升的趨勢。 這項數據反映出國內產業在因應全球供應鏈去碳化及國際貿易規範時的急迫性。經濟部未來將持續定期調查以協助掌握企業最新需求，確保國內再生能源市場機能與產業界的綠色競爭力。",
+          "en": "The Ministry of Economic Affairs released the 2026 corporate green power demand survey results on December 21, projecting that Taiwan's corporate green power demand will reach 49.7 billion kWh by 2030 and 83.3 billion kWh by 2035, with the electronics and information sector experiencing the most urgent demand. The survey indicates that green power demand is driven by both domestic carbon fee collections and international decarbonization initiatives like RE100, showing a continuous upward trend for two consecutive years. This data reflects the urgency for domestic industries in coping with global supply chain decarbonization and international trade regulations."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+          "publishedAt": "2026-12-21T17:02:00+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-4",
+        "sourceIndex": 10,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-22T07:43:48+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測",
+          "en": "NASA Curiosity Rover Continues Scientific Observations in Gale Crater"
+        },
+        "summary": {
+          "zh": "NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。",
+          "en": "The NASA Curiosity team utilized limited winter power on Mars to image sedimentological features in the Valle Grande region as part of its ongoing exploration."
+        },
+        "content": {
+          "zh": "美國太空總署(NASA)的好奇號火星探測車團隊近日持續在火星蓋爾撞擊坑的「瓦爾德格蘭德」特徵進行攀爬與科學探索。由於目前正值火星冬季，任務團隊必須審慎評估並管理每日可用的電力資源，以確保各項探測儀器正常運作。 這項長期的火星地質任務透過對沉積學特徵的精密成像與分析，有助於科學家深入了解火星古環境的演變歷史。相關太空技術與數據分析經驗，也持續推動深空探測科技與工程應用的創新發展。",
+          "en": "The NASA Curiosity rover team continued its climb and scientific exploration of the 'Valle Grande' feature within Gale crater on Mars. As it is currently winter on Mars, the mission team must carefully evaluate and manage available daily power resources to ensure instruments operate properly. This long-term Martian geological mission utilizes precise imaging and analysis of sedimentological features to help scientists better understand the evolutionary history of Mars' ancient environments. Related space technology and data analysis experiences continuously drive innovation in deep space exploration and engineering applications."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "publishedAt": "2026-12-22T07:43:48+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-5",
+        "sourceIndex": 4,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+        "publishedAt": "2026-12-22T12:16:52+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭消防與緊急部門因應聖嬰現象夏季野火風險",
+          "en": "New Zealand Fire and Emergency Prepared for El Niño Summer Wildfire Risks"
+        },
+        "summary": {
+          "zh": "紐西蘭正嚴陣以待聖嬰夏季帶來的乾旱與高溫，防範全國各地可能爆發的野火危機。",
+          "en": "New Zealand's Fire and Emergency services are bracing for increased wildfire risks during the El Niño summer, following uncontrolled blazes that have already caused widespread havoc."
+        },
+        "content": {
+          "zh": "紐西蘭消防與緊急部門正高度警戒由聖嬰現象所帶來的夏季野火風險。由於當地今年夏季已經傳出多起不受控制的野火災情，對各地社區與自然環境造成嚴重破壞與混亂，當局呼籲民眾加強防範極端天候引發的災害。 隨著氣候變遷與聖嬰效應加劇季節性乾旱，跨國防救災體系面臨更大的應變挑戰。這類氣候災害不僅考驗國家的緊急應變能力，也對全球氣候風險管理與農業生態保護帶來警示。",
+          "en": "New Zealand's Fire and Emergency services are on high alert for wildfire risks brought on by the El Niño summer. As the country has already experienced uncontrolled blazes causing widespread havoc and disruption to local communities and natural environments, authorities are urging citizens to heighten precautions against extreme weather disasters. With climate change and El Niño effects intensifying seasonal droughts, cross-sector emergency response systems face greater operational challenges. Such climate disasters test national emergency response capabilities and serve as a warning for global climate risk management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+          "publishedAt": "2026-12-22T12:16:52+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-6",
+        "sourceIndex": 11,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Greece",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T01:59:27+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "希臘亞里斯多德學園遺址出土古典時期精美馬賽克鑲嵌畫",
+          "en": "Large Classical-Era Mosaic Unearthed at Aristotle's School Site in Greece"
+        },
+        "summary": {
+          "zh": "希臘文化部長宣布在歷史遺址中發現極具藝術價值的古典時期馬賽克藝術品。",
+          "en": "Greece's culture minister announced the discovery of a magnificent Classical-era mosaic at the historical school where Aristotle taught Alexander the Great."
+        },
+        "content": {
+          "zh": "希臘文化部長近日宣布，在一處古代歷史遺跡、即哲學家亞里斯多德曾指導亞歷山大大帝的學校遺址中，出土了一幅大型且保存完好的馬賽克鑲嵌畫。考古學家認為這是古典時期最為精美的藝術發現之一，對於研究古希臘歷史與文化遺產具有重大意義。 這項重要的考古發現吸引了全球學術界與大眾的目光，豐富了人類對古代文明教育與藝術成就的理解。各界也正積極研擬後續的文物保護與展示計畫，以延續珍貴的文化資產價值。",
+          "en": "Greece's culture minister recently announced the unearthing of a large and well-preserved mosaic at the historical school site where Aristotle taught Alexander the Great. Archaeologists consider this discovery to be one of the most beautiful mosaic artworks from the Classical era, holding significant value for studying ancient Greek history and cultural heritage. This important archaeological find has drawn global scholarly and public attention, enriching human understanding of ancient civilizational education and artistic achievements. Plans for artifact preservation and exhibition are currently underway."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T01:59:27+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-fallback-7-bbc_africa",
+        "sourceIndex": 13,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+          "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+          "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-22",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-22-1",
+        "sourceIndex": 1,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Europe",
+        "country": "Ukraine",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡",
+          "en": "UN Reports Deadly Attacks and Casualties in Zaporizhzhia"
+        },
+        "summary": {
+          "zh": "聯合國人道事務協調辦公室指出，烏克蘭東南部城市札波羅熱近三日內遭受密集攻擊，造成嚴重死傷。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs reported that southeastern Ukrainian city Zaporizhzhia suffered heavy casualties following recent deadly attacks over three days."
+        },
+        "content": {
+          "zh": "聯合國人道事務協調辦公室於週一指出，位於烏克蘭前線附近的東南部城市札波羅熱在過去三天內遭受猛烈攻擊，造成超過10人死亡、逾70人受傷。這起事件凸顯了該地區日益嚴峻的安全局勢與平民面臨的持續威脅。 國際社會對於衝突區的平民安全表達高度關注，並呼籲各方遵守國際人道法。隨著前線城市的防空與人道救援壓力加劇，這類攻擊也持續牽動全球對於區域安全與地緣政治穩定發展的評估。",
+          "en": "The UN Office for the Coordination of Humanitarian Affairs stated on Monday that the southeastern Ukrainian city of Zaporizhzhia suffered over 10 deaths and more than 70 injuries from intense attacks over the past three days. This situation underscores the severe security crisis and continuous threats faced by civilians near the frontline. International bodies expressed deep concern over civilian safety in conflict zones and urged compliance with international humanitarian law. As air defense and humanitarian assistance pressures mount, these attacks continue to influence global assessments of regional security and geopolitical stability."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-2",
+        "sourceIndex": 19,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "Asia",
+        "country": "Kazakhstan",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+        "publishedAt": "2026-12-20T21:34:47+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "美國擴大與哈薩克及烏茲別克的民用核能合作",
+          "en": "United States Expands Civil Nuclear Cooperation with Central Asia"
+        },
+        "summary": {
+          "zh": "美國副國務卿克里斯多福·蘭道簽署協議，深化美方與中亞國家的核能技術與商業夥伴關係。",
+          "en": "Deputy Secretary of State Christopher Landau signed agreements in Miami to expand civil nuclear cooperation with Kazakhstan and Uzbekistan, championing American advanced nuclear technologies."
+        },
+        "content": {
+          "zh": "美國國務院宣布，副國務卿克里斯多福·蘭道於G20領袖峰會期間與哈薩克及烏茲別克代表簽署兩項重要協議，旨在擴大民用核能合作。此舉有助於推動美國核能出口、強化商業夥伴關係，並鞏固美國在先進核能技術領域的全球領導地位。 隨著國際社會尋求多元且低碳的能源供應來源，中亞國家豐富的鈾資源與核能發展潛力備受矚目。這項合作不僅拓展了雙邊經貿連結，也為全球清潔能源轉型與核能供應鏈格局帶來深遠影響。",
+          "en": "The U.S. Department of State announced that Deputy Secretary Christopher Landau signed two agreements with Kazakhstan and Uzbekistan during the G20 Leaders’ Summit to expand civil nuclear cooperation. This initiative promotes U.S. nuclear exports, strengthens commercial partnerships, and solidifies American leadership in advanced nuclear technologies. As the international community seeks diversified and low-carbon energy supplies, the uranium resources and nuclear development potential of Central Asian nations have drawn significant attention. This collaboration expands bilateral economic ties and profoundly impacts global clean energy transition and nuclear supply chain dynamics."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "publishedAt": "2026-12-20T21:34:47+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-3",
+        "sourceIndex": 18,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "publishedAt": "2026-12-21T17:02:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "經濟部公布2026年企業綠電需求調查報告",
+          "en": "Taiwan's Ministry of Economic Affairs Releases 2026 Corporate Green Power Demand Survey"
+        },
+        "summary": {
+          "zh": "經濟部發布最新調查指出，受國際減碳與法規驅動，台灣企業對於綠電的需求將持續呈現顯著成長。",
+          "en": "The Ministry of Economic Affairs published its 2026 survey results, projecting that Taiwan's corporate green power demand will continue to rise significantly driven by international carbon reduction and regulations."
+        },
+        "content": {
+          "zh": "經濟部於21日公布「2026年企業綠電需求調查」結果，預估至2030年台灣企業綠電需求將達497億度,2035年更將攀升至833億度，其中以電子資訊業的需求最為迫切。調查顯示，綠電需求受國內碳費徵收與國際RE100等減碳倡議雙重驅動，呈現連續兩年持續上升的趨勢。 這項數據反映出國內產業在因應全球供應鏈去碳化及國際貿易規範時的急迫性。經濟部未來將持續定期調查以協助掌握企業最新需求，確保國內再生能源市場機能與產業界的綠色競爭力。",
+          "en": "The Ministry of Economic Affairs released the 2026 corporate green power demand survey results on December 21, projecting that Taiwan's corporate green power demand will reach 49.7 billion kWh by 2030 and 83.3 billion kWh by 2035, with the electronics and information sector experiencing the most urgent demand. The survey indicates that green power demand is driven by both domestic carbon fee collections and international decarbonization initiatives like RE100, showing a continuous upward trend for two consecutive years. This data reflects the urgency for domestic industries in coping with global supply chain decarbonization and international trade regulations."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+          "publishedAt": "2026-12-21T17:02:00+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-4",
+        "sourceIndex": 10,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "publishedAt": "2026-12-22T07:43:48+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測",
+          "en": "NASA Curiosity Rover Continues Scientific Observations in Gale Crater"
+        },
+        "summary": {
+          "zh": "NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。",
+          "en": "The NASA Curiosity team utilized limited winter power on Mars to image sedimentological features in the Valle Grande region as part of its ongoing exploration."
+        },
+        "content": {
+          "zh": "美國太空總署(NASA)的好奇號火星探測車團隊近日持續在火星蓋爾撞擊坑的「瓦爾德格蘭德」特徵進行攀爬與科學探索。由於目前正值火星冬季，任務團隊必須審慎評估並管理每日可用的電力資源，以確保各項探測儀器正常運作。 這項長期的火星地質任務透過對沉積學特徵的精密成像與分析，有助於科學家深入了解火星古環境的演變歷史。相關太空技術與數據分析經驗，也持續推動深空探測科技與工程應用的創新發展。",
+          "en": "The NASA Curiosity rover team continued its climb and scientific exploration of the 'Valle Grande' feature within Gale crater on Mars. As it is currently winter on Mars, the mission team must carefully evaluate and manage available daily power resources to ensure instruments operate properly. This long-term Martian geological mission utilizes precise imaging and analysis of sedimentological features to help scientists better understand the evolutionary history of Mars' ancient environments. Related space technology and data analysis experiences continuously drive innovation in deep space exploration and engineering applications."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "publishedAt": "2026-12-22T07:43:48+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-5",
+        "sourceIndex": 4,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+        "publishedAt": "2026-12-22T12:16:52+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭消防與緊急部門因應聖嬰現象夏季野火風險",
+          "en": "New Zealand Fire and Emergency Prepared for El Niño Summer Wildfire Risks"
+        },
+        "summary": {
+          "zh": "紐西蘭正嚴陣以待聖嬰夏季帶來的乾旱與高溫，防範全國各地可能爆發的野火危機。",
+          "en": "New Zealand's Fire and Emergency services are bracing for increased wildfire risks during the El Niño summer, following uncontrolled blazes that have already caused widespread havoc."
+        },
+        "content": {
+          "zh": "紐西蘭消防與緊急部門正高度警戒由聖嬰現象所帶來的夏季野火風險。由於當地今年夏季已經傳出多起不受控制的野火災情，對各地社區與自然環境造成嚴重破壞與混亂，當局呼籲民眾加強防範極端天候引發的災害。 隨著氣候變遷與聖嬰效應加劇季節性乾旱，跨國防救災體系面臨更大的應變挑戰。這類氣候災害不僅考驗國家的緊急應變能力，也對全球氣候風險管理與農業生態保護帶來警示。",
+          "en": "New Zealand's Fire and Emergency services are on high alert for wildfire risks brought on by the El Niño summer. As the country has already experienced uncontrolled blazes causing widespread havoc and disruption to local communities and natural environments, authorities are urging citizens to heighten precautions against extreme weather disasters. With climate change and El Niño effects intensifying seasonal droughts, cross-sector emergency response systems face greater operational challenges. Such climate disasters test national emergency response capabilities and serve as a warning for global climate risk management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+          "publishedAt": "2026-12-22T12:16:52+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-6",
+        "sourceIndex": 11,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Greece",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T01:59:27+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "希臘亞里斯多德學園遺址出土古典時期精美馬賽克鑲嵌畫",
+          "en": "Large Classical-Era Mosaic Unearthed at Aristotle's School Site in Greece"
+        },
+        "summary": {
+          "zh": "希臘文化部長宣布在歷史遺址中發現極具藝術價值的古典時期馬賽克藝術品。",
+          "en": "Greece's culture minister announced the discovery of a magnificent Classical-era mosaic at the historical school where Aristotle taught Alexander the Great."
+        },
+        "content": {
+          "zh": "希臘文化部長近日宣布，在一處古代歷史遺跡、即哲學家亞里斯多德曾指導亞歷山大大帝的學校遺址中，出土了一幅大型且保存完好的馬賽克鑲嵌畫。考古學家認為這是古典時期最為精美的藝術發現之一，對於研究古希臘歷史與文化遺產具有重大意義。 這項重要的考古發現吸引了全球學術界與大眾的目光，豐富了人類對古代文明教育與藝術成就的理解。各界也正積極研擬後續的文物保護與展示計畫，以延續珍貴的文化資產價值。",
+          "en": "Greece's culture minister recently announced the unearthing of a large and well-preserved mosaic at the historical school site where Aristotle taught Alexander the Great. Archaeologists consider this discovery to be one of the most beautiful mosaic artworks from the Classical era, holding significant value for studying ancient Greek history and cultural heritage. This important archaeological find has drawn global scholarly and public attention, enriching human understanding of ancient civilizational education and artistic achievements. Plans for artifact preservation and exhibition are currently underway."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T01:59:27+08:00",
+          "accessedAt": "2026-12-22T12:32:34+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-fallback-7-bbc_africa",
+        "sourceIndex": 13,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+          "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+          "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-22",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡」影響區域安全與供應鏈風險，（聯合國人道事務協調辦公室指出，烏克蘭東南部城市札波羅熱近三日內遭受密集攻擊，造成嚴重死傷。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】「美國擴大與哈薩克及烏茲別克的民用核能合作」與能源供應和物價有關，（美國副國務卿克里斯多福·蘭道簽署協議，深化美方與中亞國家的核能技術與商業夥伴關係。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】「經濟部公布2026年企業綠電需求調查報告」涉及貿易與市場動向，（經濟部發布最新調查指出，受國際減碳與法規驅動，台灣企業對於綠電的需求將持續呈現顯著成長。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測」關係到科技與供應鏈布局，（NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"UN Reports Deadly Attacks and Casualties in Zaporizhzhia\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"United States Expands Civil Nuclear Cooperation with Central Asia\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[Indirect impact] This edition's story \"Taiwan's Ministry of Economic Affairs Releases 2026 Corporate Green Power Demand Survey\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"NASA Curiosity Rover Continues Scientific Observations in Gale Crater\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 1,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-22",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-22T12:12:01+08:00",
     "date": "2026-12-22",
     "hook": "本版重點：聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長；台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價；冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論。",
