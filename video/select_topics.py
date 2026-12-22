@@ -16,9 +16,19 @@ AI_KW=("AI","人工智慧","半導體","晶片","輝達","NVIDIA","台積電")
 TW_KW=("台灣","台股","台幣","央行","經濟部","台電","油價","物價")
 GLOBAL_KW=("戰爭","停火","地震","颱風","選舉","峰會","制裁","攻擊")
 MIN_SCORE=5
-def _zh(v): return v.get("zh","") if isinstance(v,dict) else str(v or "")
-def story_text(s): return _zh(s.get("title"))+_zh(s.get("summary"))+_zh(s.get("content"))
+def _zh(v):
+    # 新聞欄位只接受 str 或 {"zh": str};其他型別視為缺失,不轉字串、不拋錯。
+    if isinstance(v,str): return v
+    if isinstance(v,dict):
+        zh=v.get("zh","")
+        return zh if isinstance(zh,str) else ""
+    return ""
+def story_text(s):
+    if not isinstance(s,dict): return ""
+    return _zh(s.get("title"))+_zh(s.get("summary"))+_zh(s.get("content"))
 def score_story(s,cat):
+    if cat not in ("global","taiwan_finance","ai_tech"): raise ValueError(f"未知分類:{cat!r}")
+    if not isinstance(s,dict): return 0
     text=story_text(s); c=_zh(s.get("category")); score=0
     if len(_zh(s.get("content")))>=100: score+=2
     elif len(_zh(s.get("content")))>=50: score+=1
@@ -29,31 +39,55 @@ def score_story(s,cat):
         if c in TECH_CATS: score+=3
         if any(k in text for k in AI_KW): score+=4
     else:
-        if any(k in text for k in GLOBAL_KW): score+=4
+        # global 必須有全球重大事件關聯:無 GLOBAL_KW 時即使內文長、
+        # 有分類、提及台灣,也封頂在門檻之下,不得湊數入選。
+        if not any(k in text for k in GLOBAL_KW): return min(score,MIN_SCORE-1)
+        score+=4
         if c: score+=2
         if any(k in text for k in TW_KW): score+=1
     return min(score,10)
 def _title_hash(s):
+    if not isinstance(s,dict): return ""
     t=re.sub(r"[^\w\u4e00-\u9fff]","",_zh(s.get("title"))).lower()
     return hashlib.sha256(t.encode()).hexdigest()[:16] if t else ""
 def _event_keywords(s):
+    if not isinstance(s,dict): return set()
     t=_zh(s.get("title"))
     return {k for k in AI_KW+TW_KW+GLOBAL_KW if k in t}
 class HistoryError(RuntimeError): pass
 def _empty_history(): return {"produced_ids":[],"produced_hashes":[],"produced_keywords":[],"reserved":[],"version":0}
+_RESERVED_STATUSES={"reserved","selected","completed","produced","cancelled","failed"}
+def _str_list(v,name):
+    if not isinstance(v,list) or not all(isinstance(x,str) for x in v):
+        raise ValueError(f"{name} 必須是字串清單")
+    return list(v)
 def _validate_history(d):
-    if not isinstance(d,dict): raise ValueError("not dict")
+    if not isinstance(d,dict): raise ValueError("history 必須是 dict")
     h=_empty_history()
-    for k in ("produced_ids","produced_hashes","produced_keywords","reserved"):
-        v=d.get(k,[] if k!="produced_hashes" else d.get("produced_events",[]))
-        if not isinstance(v,list): raise ValueError(k)
-        h[k]=v
+    h["produced_ids"]=_str_list(d.get("produced_ids",[]),"produced_ids")
+    # 舊欄位 produced_events 與 produced_hashes 同時存在時合併去重
+    # (保序),舊資料不得被忽略。
+    merged=[]
+    for x in _str_list(d.get("produced_hashes",[]),"produced_hashes")+_str_list(d.get("produced_events",[]),"produced_events"):
+        if x not in merged: merged.append(x)
+    h["produced_hashes"]=merged
+    h["produced_keywords"]=_str_list(d.get("produced_keywords",[]),"produced_keywords")
+    reserved=d.get("reserved",[])
+    if not isinstance(reserved,list): raise ValueError("reserved 必須是清單")
+    h["reserved"]=[]
+    for r in reserved:
+        if not isinstance(r,dict) or not all(isinstance(r.get(k),str) and r.get(k) for k in ("task_id","news_id","category","created_at","status")):
+            raise ValueError("reserved entry")
+        if r["status"] not in _RESERVED_STATUSES: raise ValueError(f"reserved status 不合法:{r['status']!r}")
+        entry=dict(r)
+        if "title_hash" in entry and not isinstance(entry["title_hash"],str):
+            raise ValueError("reserved title_hash 必須是字串")
+        if "keywords" in entry:
+            entry["keywords"]=_str_list(entry["keywords"],"reserved keywords")
+        h["reserved"].append(entry)
     v=d.get("version",0)
     if not isinstance(v,int) or isinstance(v,bool) or v<0: raise ValueError("version")
     h["version"]=v
-    for r in h["reserved"]:
-        if not isinstance(r,dict) or not all(isinstance(r.get(k),str) and r.get(k) for k in ("task_id","news_id","category","created_at","status")):
-            raise ValueError("reserved entry")
     return h
 def load_history(path):
     p=Path(path)
@@ -63,7 +97,13 @@ def load_history(path):
     except Exception as e:
         bak=Path(str(p)+".corrupt.bak")
         if bak.exists(): bak=Path(str(p)+f".corrupt.{int(time.time()*1000)}.{uuid.uuid4().hex[:8]}.bak")
-        shutil.copy2(p,bak); raise HistoryError(f"history損毀已備份{bak.name}停止選題:{e}")
+        try:
+            shutil.copy2(p,bak)
+        except Exception as copy_error:
+            # 備份失敗不得掩蓋原始損毀錯誤:兩者都寫入訊息,並以
+            # 原始錯誤為 __cause__ 串接。
+            raise HistoryError(f"history損毀停止選題:{e};備份至{bak.name}亦失敗:{copy_error}") from e
+        raise HistoryError(f"history損毀已備份{bak.name}停止選題:{e}") from e
 # Linux flock 競爭:EWOULDBLOCK(==EAGAIN) 為文件化行為;EACCES 為部分
 # 平台/檔案系統回報的鎖衝突。Windows msvcrt.locking(LK_NBLCK) 鎖衝突
 # 時 CRT 設定 errno=EACCES,底層 Win32 錯誤為 ERROR_LOCK_VIOLATION(33);
@@ -190,22 +230,43 @@ def _atomic_write(path,history):
         try: os.unlink(tmp)
         except OSError: pass
         raise
-def save_history(path,history,timeout=5):
+def save_history(path,history,timeout=5,expected_version=None):
+    """在同一把鎖內讀磁碟版本、比對、寫入,防舊 History 覆蓋新資料。
+
+    expected_version 未給時,以呼叫者 history 的 version(缺欄位視為 0)
+    為預期版本;與磁碟現行版本不符即拋 HistoryError 且不寫入。
+    檔案不存在時磁碟版本視為 0。成功回傳新版本號(舊呼叫端忽略
+    回傳值不受影響)。
+    """
+    if expected_version is not None and (not isinstance(expected_version,int) or isinstance(expected_version,bool) or expected_version<0):
+        raise ValueError("expected_version 必須是非負整數")
     with _history_lock(path,timeout):
-        h=_validate_history(history); h["version"]=h.get("version",0)+1; _atomic_write(path,h)
+        h=_validate_history(history)
+        expected=h["version"] if expected_version is None else expected_version
+        disk=load_history(path)
+        if disk["version"]!=expected:
+            raise HistoryError(f"history版本衝突:磁碟版本{disk['version']},預期版本{expected},停止寫入")
+        h["version"]=disk["version"]+1; _atomic_write(path,h); return h["version"]
 def select_topics(stories,history=None):
-    history=history or {"produced_ids":[],"produced_hashes":[],"produced_keywords":[]}
-    pids=set(history.get("produced_ids",[])); ph=set(history.get("produced_hashes",history.get("produced_events",[]))); pkw=set(history.get("produced_keywords",[]))
-    for r in history.get("reserved",[]) or []:
-        if isinstance(r,dict) and r.get("status") in ("reserved","selected","completed","produced"):
-            pids.add(r.get("news_id"))
+    if stories is None or isinstance(stories,(str,bytes,dict)):
+        raise ValueError("stories 必須是新聞清單")
+    stories=list(stories)
+    # history=None 才用空 history;空 dict 是合法的空 history,不得被
+    # `or` 替換;傳入的 history 一律先驗證(含舊欄位合併)。
+    history=_empty_history() if history is None else _validate_history(history)
+    pids=set(history["produced_ids"]); ph=set(history["produced_hashes"]); pkw=set(history["produced_keywords"])
+    for r in history["reserved"]:
+        if r["status"] in ("reserved","selected","completed","produced"):
+            pids.add(r["news_id"])
             if r.get("title_hash"): ph.add(r["title_hash"])
             pkw|=set(r.get("keywords") or [])
     used_ids,used_h,used_kw,result=set(),set(),set(),{}
     seen_ids=set()
     def eligible(s,cat):
+        if not isinstance(s,dict): return False
         sid=s.get("id")
-        if not sid or not _zh(s.get("title")).strip(): return False
+        # ID 必須是非空白字串;int/list/bool/None 等一律不合格,不拋錯。
+        if not isinstance(sid,str) or not sid.strip() or not _zh(s.get("title")).strip(): return False
         if sid in pids or sid in used_ids: return False
         h=_title_hash(s)
         if h in ph or h in used_h: return False
@@ -215,6 +276,7 @@ def select_topics(stories,history=None):
         c=_zh(s.get("category")); text=story_text(s)
         if cat=="taiwan_finance" and c not in FINANCE_CATS and not any(k in text for k in TW_KW): return False
         if cat=="ai_tech" and not any(k in text for k in AI_KW): return False
+        if cat=="global" and not any(k in text for k in GLOBAL_KW): return False
         return score_story(s,cat)>=MIN_SCORE
     for cat in ("taiwan_finance","ai_tech","global"):
         cands=[s for s in stories if eligible(s,cat)]

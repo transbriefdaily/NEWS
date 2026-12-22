@@ -340,6 +340,81 @@ class LockErrorT(unittest.TestCase):
             with self.assertRaises(HistoryError):
                 with _history_lock(blocker/"h.json",timeout=5): pass
 
+class Fix7T(unittest.TestCase):
+    def setUp(self): self.s=[story("1","安全與外交","全球戰爭停火事件"),story("2","金融與貿易","台股油價物價新聞"),story("3","科技與供應鏈","AI半導體晶片突破")]
+    # 1. global 無重大事件關鍵詞不得達到門檻
+    def test_global_requires_major_keyword(self):
+        s={"id":"g1","category":{"zh":"文化與生活"},"title":{"zh":"台灣地方慶典熱鬧登場"},
+           "summary":{"zh":"台灣民眾參與"},"content":{"zh":"台灣活動內容說明"*30}}
+        self.assertLess(score_story(s,"global"),5)
+        self.assertIsNone(select_topics([s])["global"])
+        s2=dict(s); s2["title"]={"zh":"國際峰會達成共識"}
+        self.assertGreaterEqual(score_story(s2,"global"),5)
+    # 2. 空 dict 是合法空 history;history 一律驗證
+    def test_empty_dict_history_and_validation(self):
+        r=select_topics(self.s,{}); self.assertEqual(r["global"]["story"]["id"],"1")
+        with self.assertRaises(ValueError): select_topics(self.s,{"produced_ids":"2"})
+        with self.assertRaises(ValueError): select_topics(self.s,["not","dict"])
+        with self.assertRaises(ValueError): select_topics(self.s,{"version":-1})
+    # 3. History list 元素與 reserved 子欄位型別驗證
+    def test_history_element_types(self):
+        for bad in ({"produced_ids":[1]},{"produced_ids":[True]},{"produced_hashes":[None]},
+                    {"produced_keywords":[123]},{"produced_events":[1.5]},
+                    {"reserved":[{"task_id":"t","news_id":"1","category":"global","created_at":"x","status":"bogus"}]},
+                    {"reserved":[{"task_id":"t","news_id":"1","category":"global","created_at":"x","status":"reserved","keywords":"AI"}]},
+                    {"reserved":[{"task_id":"t","news_id":"1","category":"global","created_at":"x","status":"reserved","keywords":[1]}]},
+                    {"reserved":[{"task_id":"t","news_id":"1","category":"global","created_at":"x","status":"reserved","title_hash":123}]}):
+            with self.assertRaises(ValueError,msg=str(bad)): select_topics(self.s,bad)
+        ok={"reserved":[{"task_id":"t","news_id":"9","category":"global","created_at":"x","status":"reserved"}]}
+        self.assertEqual(select_topics(self.s,ok)["global"]["story"]["id"],"1")  # 舊格式缺 keywords/title_hash 相容
+    # 4. produced_hashes 與 produced_events 合併
+    def test_produced_events_merged(self):
+        from video.select_topics import _title_hash,_validate_history
+        h=_validate_history({"produced_hashes":["a"],"produced_events":["b","a"]})
+        self.assertEqual(h["produced_hashes"],["a","b"])
+        r=select_topics(self.s,{"produced_hashes":[],"produced_events":[_title_hash(self.s[0])]})
+        self.assertIsNone(r["global"])  # 舊欄位 hash 仍去重,不被忽略
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"h.json"; p.write_text(json.dumps({"produced_hashes":["a"],"produced_events":["b"]}))
+            self.assertEqual(load_history(p)["produced_hashes"],["a","b"])
+    # 5. save_history 版本衝突保護
+    def test_save_history_version_conflict(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"h.json"
+            self.assertEqual(save_history(p,{"produced_ids":["1"]}),1)
+            with self.assertRaises(HistoryError): save_history(p,{"produced_ids":["stale"]})  # version 缺欄位=0,已過期
+            self.assertEqual(load_history(p)["produced_ids"],["1"])  # 未被覆蓋
+            self.assertEqual(save_history(p,{"produced_ids":["1","2"],"version":1}),2)
+            with self.assertRaises(HistoryError): save_history(p,{"produced_ids":[],"version":2},expected_version=1)
+            self.assertEqual(save_history(p,{"produced_ids":["1","2","3"]},expected_version=2),3)
+            with self.assertRaises(ValueError): save_history(p,{},expected_version=-1)
+            p2=Path(d)/"new.json"
+            with self.assertRaises(HistoryError): save_history(p2,{"version":5})  # 檔案不存在磁碟版本為 0
+            self.assertFalse(p2.exists())
+    # 6. 備份失敗不掩蓋原始損毀錯誤
+    def test_corrupt_backup_failure_keeps_original_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"h.json"; p.write_text("{bad")
+            with mock.patch.object(st.shutil,"copy2",side_effect=OSError("disk full")):
+                with self.assertRaises(HistoryError) as cm: load_history(p)
+            msg=str(cm.exception)
+            self.assertIn("損毀",msg); self.assertIn("備份",msg); self.assertIn("disk full",msg)
+            self.assertIsNotNone(cm.exception.__cause__)
+    # 7. 新聞欄位/ID 型別驗證,不拋 TypeError
+    def test_malformed_stories_no_typeerror(self):
+        bads=[{"id":1,"title":{"zh":"戰爭"}},{"id":["1"],"title":{"zh":"戰爭"}},
+              {"id":True,"title":{"zh":"戰爭"}},{"id":None,"title":{"zh":"戰爭"}},
+              {"id":"  ","title":{"zh":"戰爭"}},{"id":"x","title":{"zh":123}},
+              {"id":"x","title":["戰爭"],"category":{"zh":"安全與外交"},"content":{"zh":"戰爭"*60}},
+              "not-a-dict",None,123]
+        r=select_topics(bads)
+        self.assertTrue(all(v is None for v in r.values()))
+        self.assertEqual(score_story(None,"global"),0)
+        self.assertEqual(score_story({"content":123,"category":["x"],"title":None},"global"),0)
+        with self.assertRaises(ValueError): score_story(self.s[0],"unknown_cat")
+        with self.assertRaises(ValueError): select_topics(None)
+        with self.assertRaises(ValueError): select_topics("stories")
+
 class WinCaseT(unittest.TestCase):
     @unittest.skipUnless(__import__("os").name=="nt","Windows only")
     def test_windows_case_path(self):
