@@ -11,6 +11,7 @@ import html
 import json
 import unicodedata
 import os
+import random
 import re
 import sys
 import tempfile
@@ -27,6 +28,10 @@ MAX_RETRIES = 2
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
+MAX_FALLBACK_STORIES = 3  # 補位超過 3 則就保留上一版，不降低品質門檻
+GEMINI_TIME_BUDGET_SECONDS = 12 * 60
+SOURCE_FETCH_BUDGET_SECONDS = 3 * 60
+SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
 
 ROOT_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -204,9 +209,9 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     )
     xml_bytes = b""
     last_error = ""
-    for fetch_attempt in range(1, 4):
+    for fetch_attempt in range(1, 3):
         try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
+            with urllib.request.urlopen(req, timeout=10) as resp:
                 xml_bytes = resp.read()
                 # Some feeds (e.g. UN News) return gzip even without
                 # Accept-Encoding; urllib does not decompress for us.
@@ -215,13 +220,15 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
             break
         except urllib.error.HTTPError as exc:
             last_error = f"HTTP {exc.code}"
+            if exc.code < 500 and exc.code != 429:
+                break  # 4xx 重抓也一樣，直接用替補來源
         except Exception as exc:
             last_error = str(exc)
-        if fetch_attempt < 3:
-            print(f"RETRY: {source['name']} 第 {fetch_attempt}/3 次失敗（{last_error}），繼續重試")
-            time.sleep(min(fetch_attempt, 5))
+        if fetch_attempt < 2:
+            print(f"RETRY: {source['name']} 第 {fetch_attempt}/2 次失敗（{last_error}），繼續重試")
+            time.sleep(2)
     if not xml_bytes:
-        print(f"SKIP: {source['name']} 重試 3 次仍失敗（{last_error}），自動改用下一個替補來源")
+        print(f"SKIP: {source['name']} 重試後仍失敗（{last_error}），自動改用下一個替補來源")
         return []
 
     # Some government feeds return a UTF-8 BOM or the literal escaped text \ufeff before XML.
@@ -300,6 +307,12 @@ def _log_candidate_pool(collected: list[dict[str, Any]]) -> None:
     print(f"INFO: 候選池 {len(collected)} 則，洲別分布 {counts}", flush=True)
 
 
+def source_health_summary(health: dict[str, dict[str, Any]]) -> str:
+    ok = [f"{name}:{info.get('count', 0)}" for name, info in health.items() if info.get("ok")]
+    bad = [name for name, info in health.items() if not info.get("ok")]
+    return f"來源健康摘要：成功 {len(ok)} 個（{'、'.join(ok) or '無'}）；失敗/略過 {len(bad)} 個（{'、'.join(bad) or '無'}）"
+
+
 def collect_diverse_articles() -> list[dict[str, Any]]:
     """Build a geographically balanced candidate pool.
 
@@ -312,12 +325,39 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     """
     by_id = {source["id"]: source for source in SOURCE_CATALOG}
     cache: dict[str, list[dict[str, Any]]] = {}
+    deadline = time.monotonic() + SOURCE_FETCH_BUDGET_SECONDS
+    SOURCE_HEALTH.clear()
 
     def entries_for(source_id: str) -> list[dict[str, Any]]:
         if source_id not in cache:
             source = by_id.get(source_id)
-            cache[source_id] = fetch_feed_articles(source, max_items=8) if source else []
+            if source is None:
+                cache[source_id] = []
+            elif time.monotonic() > deadline:
+                print(f"WARN: 來源抓取超過總預算 {SOURCE_FETCH_BUDGET_SECONDS} 秒，略過 {source['name']}，用已抓到的候選池繼續")
+                SOURCE_HEALTH[source["name"]] = {"ok": False, "count": 0, "reason": "budget"}
+                cache[source_id] = []
+            else:
+                cache[source_id] = fetch_feed_articles(source, max_items=8)
+                SOURCE_HEALTH[source["name"]] = {
+                    "ok": bool(cache[source_id]),
+                    "count": len(cache[source_id]),
+                }
         return cache[source_id]
+
+    def finish() -> list[dict[str, Any]]:
+        _log_candidate_pool(collected)
+        print(f"INFO: {source_health_summary(SOURCE_HEALTH)}", flush=True)
+        if len(collected) < 14:
+            print(f"WARN: 候選池只有 {len(collected)} 則（低於 14），本版可能需要補位或保留上一版", flush=True)
+        summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "").strip()
+        if summary_path:
+            try:
+                with open(summary_path, "a", encoding="utf-8") as fh:
+                    fh.write(f"- 候選池 {len(collected)} 則\n- {source_health_summary(SOURCE_HEALTH)}\n")
+            except OSError:
+                pass
+        return collected
 
     # Scarce regions first: Taiwan and North America have many fresh
     # items, China/Europe/Africa/South America/Oceania are the bottleneck.
@@ -383,17 +423,14 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                         added_this_round.add(source_id)
                         break
                 if len(collected) >= target_candidates:
-                    _log_candidate_pool(collected)
-                    return collected
+                    return finish()
     # Fill any remaining space from global sources not in a group above.
     for source in SOURCE_CATALOG:
         for entry in entries_for(source["id"]):
             try_add(entry)
             if len(collected) >= target_candidates:
-                _log_candidate_pool(collected)
-                return collected
-    _log_candidate_pool(collected)
-    return collected
+                return finish()
+    return finish()
 
 
 def clean_zh_text(value: object) -> str:
@@ -449,8 +486,49 @@ def source_license(source: dict[str, str]) -> tuple[str, str]:
         return "Brazil Government source terms，請以原始來源頁為準", source["url"]
     return "來源網站條款，請以原始來源頁為準", source["url"]
 
+BUILTIN_GEMINI_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-4-hydrogen",
+    "gemini-flash-lite-latest",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-flash-latest",
+    "gemini-3-flash-preview",
+)
+
+
+def classify_http_error(code: int) -> str:
+    """429=quota (switch model), 404=dead model, 5xx/408=overload (back off)."""
+    if code == 429:
+        return "quota"
+    if code == 404:
+        return "dead"
+    if code in (408, 500, 502, 503, 504):
+        return "overload"
+    return "other"
+
+
+def parse_retry_after(detail: str) -> float | None:
+    match = re.search(r"retry-after['\"]?\s*[:=]\s*['\"]?(\d+(?:\.\d+)?)", str(detail), re.I)
+    if not match:
+        match = re.search(r"retry in (\d+(?:\.\d+)?)s", str(detail), re.I)
+    return float(match.group(1)) if match else None
+
+
+def backoff_seconds(step: int, retry_after: float | None = None, jitter: float | None = None) -> float:
+    """Exponential backoff 5->15->30->60s; Retry-After wins (capped 90s)."""
+    if retry_after is not None and retry_after > 0:
+        return min(retry_after, 90.0)
+    base = (5.0, 15.0, 30.0, 60.0)[min(max(step, 0), 3)]
+    return base + (random.uniform(0, 5) if jitter is None else jitter)
+
+
+
 def discover_model_v1beta(api_key: str) -> str:
     """Query v1beta and return only a currently listed text-generation model."""
+    global DISCOVERED_MODELS
     api_version = "v1beta"
     list_url = f"{GEMINI_BASE_URL}/{api_version}/models?pageSize=1000"
     request = urllib.request.Request(
@@ -460,8 +538,12 @@ def discover_model_v1beta(api_key: str) -> str:
     try:
         payload = _request_json(request)
     except RuntimeError as exc:
-        print(f"ERROR: v1beta ListModels 失敗：{exc}")
-        raise
+        # ListModels failing must not abandon the edition: fall back to
+        # the built-in known model list (dead ones are excluded on 404).
+        print(f"WARN: v1beta ListModels 失敗，改用內建模型清單：{exc}")
+        DISCOVERED_MODELS = list(BUILTIN_GEMINI_MODELS)
+        preferred = os.environ.get("GEMINI_MODEL", "").strip()
+        return preferred if preferred in DISCOVERED_MODELS else DISCOVERED_MODELS[0]
 
     models = payload.get("models", [])
     supported: list[str] = []
@@ -479,7 +561,6 @@ def discover_model_v1beta(api_key: str) -> str:
         ):
             supported.append(name)
 
-    global DISCOVERED_MODELS
     DISCOVERED_MODELS = supported[:]
     print(f"INFO: v1beta 可用 generateContent 模型數={len(supported)} -> {supported[:15]}")
 
@@ -488,17 +569,7 @@ def discover_model_v1beta(api_key: str) -> str:
         return preferred
 
     # 只從本次 API 實際回傳的清單挑選，不呼叫猜測或過時 ID。
-    preferred_order = (
-        "gemini-3.5-flash-lite",
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-4-hydrogen",
-        "gemini-flash-lite-latest",
-        "gemini-3.1-flash-lite-preview",
-        "gemini-3.1-flash-lite",
-        "gemini-flash-latest",
-        "gemini-3-flash-preview",
-    )
+    preferred_order = BUILTIN_GEMINI_MODELS
     ordered = [name for name in preferred_order if name in supported]
     # Backup: other flash models except known 404/429 omni and 2.5 series.
     ordered.extend(name for name in supported if name not in ordered and "flash" in name.lower() and "omni" not in name.lower() and "2.5" not in name)
@@ -617,14 +688,39 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             + "請優先只回傳能補上尚缺位置的新聞；"
             + f"不可使用已選用的 sourceIndex：{sorted(used_indices)}。"
         )
+        generation_config: dict[str, Any] = {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 8192,
+            "temperature": 0.2,
+        }
+        if schema_enabled:
+            # Structured output lowers malformed-JSON failures; a model
+            # that rejects the schema (HTTP 400) turns this off below.
+            generation_config["responseSchema"] = {
+                "type": "OBJECT",
+                "properties": {
+                    "hook": {"type": "STRING"},
+                    "stories": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+                        "sourceIndex": {"type": "INTEGER"},
+                        "sourceId": {"type": "STRING"},
+                        "continent": {"type": "STRING"},
+                        "country": {"type": "STRING"},
+                        "category": {"type": "STRING"},
+                        "title": {"type": "STRING"},
+                        "summary": {"type": "STRING"},
+                        "enTitle": {"type": "STRING"},
+                        "enSummary": {"type": "STRING"},
+                        "zhContent": {"type": "STRING"},
+                        "enContent": {"type": "STRING"},
+                    }}},
+                    "taiwanImpact": {"type": "OBJECT"},
+                    "taiwanImpactEn": {"type": "OBJECT"},
+                },
+            }
         return json.dumps(
             {
                 "contents": [{"parts": [{"text": json.dumps(dynamic, ensure_ascii=False)}]}],
-                "generationConfig": {
-                    "responseMimeType": "application/json",
-                    "maxOutputTokens": 8192,
-                    "temperature": 0.2,
-                },
+                "generationConfig": generation_config,
             },
             ensure_ascii=False,
         ).encode("utf-8")
@@ -645,11 +741,20 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     # 每個時段最多嘗試 12 次；每次的有效部分都保留，直到累積滿 7 則。
     max_attempts = 12
     exhausted_models: set[str] = set()
+    dead_models: set[str] = set()
+    overload_retried: set[str] = set()
+    schema_enabled = True
+    backoff_step = 0
+    attempt_log: list[str] = []
+    deadline = time.monotonic() + GEMINI_TIME_BUDGET_SECONDS
     model_pointer = 0
     for attempt in range(max_attempts):
-        available = [name for name in candidates if name not in exhausted_models]
+        available = [name for name in candidates if name not in exhausted_models and name not in dead_models]
         if not available:
-            print("WARN: 所有 Gemini 模型額度皆已耗盡，本時段改用歷史補位", flush=True)
+            print("WARN: 所有 Gemini 模型額度皆已耗盡或不存在，本時段改用歷史補位", flush=True)
+            break
+        if time.monotonic() > deadline:
+            print(f"WARN: Gemini 階段超過總預算 {GEMINI_TIME_BUDGET_SECONDS} 秒，停止重試，改用補位/保留上一版", flush=True)
             break
         current_model = available[model_pointer % len(available)]
         model_pointer += 1
@@ -720,7 +825,14 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             except Exception:
                 detail = repr(exc)
             last_detail = detail
-            if exc.code == 429:
+            kind = classify_http_error(exc.code)
+            attempt_log.append(f"{current_model}:HTTP{exc.code}/{kind}")
+            if exc.code == 400 and schema_enabled:
+                schema_enabled = False
+                model_pointer -= 1
+                print(f"WARN: 模型 {current_model} 不支援結構化輸出（HTTP 400），關閉 responseSchema 重試", flush=True)
+                continue
+            if kind == "quota":
                 # Quota is per model; one exhausted model must not
                 # abandon the edition while others may still work.
                 exhausted_models.add(current_model)
@@ -730,14 +842,28 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     flush=True,
                 )
                 continue
+            if kind == "dead":
+                dead_models.add(current_model)
+                print(f"WARN: 模型 {current_model} 不存在（HTTP 404），本時段永久排除", flush=True)
+                continue
+            if kind == "overload":
+                wait = backoff_seconds(backoff_step, parse_retry_after(detail))
+                backoff_step += 1
+                retry_same = current_model not in overload_retried
+                if retry_same:
+                    overload_retried.add(current_model)
+                    model_pointer -= 1
+                print(f"WARN: 模型 {current_model} 塞車（HTTP {exc.code}），退避 {wait:.0f} 秒後{'重試同模型' if retry_same else '換模型'}", flush=True)
+                time.sleep(min(wait, max(0.0, deadline - time.monotonic())))
+                continue
             print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
-            # 短退避後換模型，避免 12 次輪替超過 Actions 時限。
-            time.sleep(min(1 + 2 ** min(attempt, 2), 6))
             continue
         except (urllib.error.URLError, TimeoutError) as exc:
             last_detail = str(exc)
-            print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
-            time.sleep(min(1 + 2 ** min(attempt, 2), 6))
+            print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），退避後換下一個模型：{exc}")
+            attempt_log.append(f"{current_model}:network")
+            time.sleep(min(backoff_seconds(backoff_step), max(0.0, deadline - time.monotonic())))
+            backoff_step += 1
             continue
         except json.JSONDecodeError as exc:
             last_detail = str(exc)
@@ -749,13 +875,15 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             last_detail = repr(exc)
             print(f"WARN: 模型 {current_model} 發生未預期錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
             try:
-                time.sleep(min(1 + 2 ** min(attempt, 2), 6))
+                time.sleep(min(backoff_seconds(backoff_step), max(0.0, deadline - time.monotonic())))
+                backoff_step += 1
             except Exception:
                 pass
             continue
     if len(collected_stories) < 7:
         # 嘗試次數用完或額度耗盡仍不足 7 則時，不要寫入不完整版本。
         # 將已累積結果交回 main()；main() 會保留上一版，等待下一時段重試。
+        print(f"INFO: Gemini 嘗試摘要：{' '.join(attempt_log) or '無失敗紀錄'}；耗盡={sorted(exhausted_models)} 不存在={sorted(dead_models)}", flush=True)
         print(
             f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
             f"{len(collected_stories)}/7 則；本時段不發布，保留上一版。最後狀態：{last_detail}"
@@ -864,14 +992,107 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     if len(continents) < 3:
         raise RuntimeError(f"來源地太集中：至少要來自 3 個洲（{sorted(continents)}）")
 
+def _category_zh(item: dict[str, Any]) -> str:
+    category = item.get("category", {})
+    return str(category.get("zh", category) if isinstance(category, dict) else category).strip()
+
+
+def select_fallback_candidates(
+    existing_stories: list[dict[str, Any]],
+    candidates: list[dict[str, Any]],
+    needed: int,
+) -> list[dict[str, Any]]:
+    """Greedy topic-first fallback selection with validation pre-check.
+
+    Candidates are pre-filtered dicts carrying ``_filler`` (the story to
+    publish), ``_date_rank`` (0 = newest) and ``_order``.  Missing topics
+    outrank missing continents, which outrank recency.  Several greedy
+    orderings are simulated; the first whose completed set passes
+    ``validate_editorial_set`` wins.  If none can pass, return [] so the
+    caller keeps the previous edition instead of publishing a set that
+    validation would reject anyway.
+    """
+    if needed <= 0 or needed > MAX_FALLBACK_STORIES:
+        return []
+    all_topics = {label[0] for label in TOPIC_LABELS.values()}
+
+    def greedy(topic_weight: int, continent_weight: int) -> list[dict[str, Any]]:
+        picked: list[dict[str, Any]] = []
+        used_keys = {
+            (str(i.get("sourceId", "")), str(i.get("url", "")))
+            for i in existing_stories
+        }
+        pool = list(candidates)
+        while len(picked) < needed and pool:
+            current = existing_stories + [c["_filler"] for c in picked]
+            topics = {_category_zh(i) for i in current}
+            continents = {str(i.get("continent", "")).strip() for i in current}
+            source_counts: dict[str, int] = {}
+            category_counts: dict[str, int] = {}
+            for i in current:
+                source_counts[str(i.get("sourceId", ""))] = source_counts.get(str(i.get("sourceId", "")), 0) + 1
+                category_counts[_category_zh(i)] = category_counts.get(_category_zh(i), 0) + 1
+
+            def score(c: dict[str, Any]) -> tuple:
+                filler = c["_filler"]
+                cat = _category_zh(filler)
+                cont = str(filler.get("continent", "")).strip()
+                return (
+                    topic_weight if cat in (all_topics - topics) else 0,
+                    continent_weight if cont and cont not in continents else 0,
+                    -category_counts.get(cat, 0),
+                    -int(c.get("_date_rank", 0)),
+                    -int(c.get("_order", 0)),
+                )
+
+            best = None
+            for c in pool:
+                filler = c["_filler"]
+                key = (str(filler.get("sourceId", "")), str(filler.get("url", "")))
+                if key in used_keys:
+                    continue
+                if source_counts.get(key[0], 0) >= 1:
+                    continue
+                if category_counts.get(_category_zh(filler), 0) >= 2:
+                    continue
+                if best is None or score(c) > score(best):
+                    best = c
+            if best is None:
+                break
+            picked.append(best)
+            pool.remove(best)
+            used_keys.add((str(best["_filler"].get("sourceId", "")), str(best["_filler"].get("url", ""))))
+        return [c["_filler"] for c in picked]
+
+    for topic_weight, continent_weight in ((100, 10), (100, 0), (10, 100), (0, 0)):
+        fillers = greedy(topic_weight, continent_weight)
+        if len(fillers) < needed:
+            continue
+        try:
+            validate_editorial_set(existing_stories + fillers)
+        except RuntimeError:
+            continue
+        return fillers
+    return []
+
+
 def load_recent_fallback_stories(
     today: str,
     existing_stories: list[dict[str, Any]],
     needed: int,
     prioritize_missing_continents: bool = True,
 ) -> list[dict[str, Any]]:
-    """Use recent verified archive stories only as transparent last-resort fillers."""
-    if needed <= 0 or not ARCHIVE_JSON_PATH.exists():
+    """Use recent verified archive stories only as transparent last-resort fillers.
+
+    Topic-first: fillers first cover topics missing from the new stories,
+    then missing continents, then recency (48 hours, newest first).  At
+    most MAX_FALLBACK_STORIES fillers; more than that keeps the previous
+    edition.  A pre-check simulates the completed set against
+    ``validate_editorial_set`` before anything is published.
+    """
+    if needed <= 0 or needed > MAX_FALLBACK_STORIES or not ARCHIVE_JSON_PATH.exists():
+        if needed > MAX_FALLBACK_STORIES:
+            print(f"WARN: 需要補位 {needed} 則，超過上限 {MAX_FALLBACK_STORIES} 則，保留上一版")
         return []
     try:
         archive = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
@@ -879,7 +1100,6 @@ def load_recent_fallback_stories(
         return []
     if not isinstance(archive, list):
         return []
-    # 只接受 validate_news.py 的開放授權白名單，避免 fallback 讓 Actions 驗證失敗。
     fallback_hosts = {
         "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "nasa.gov", "noaa.gov",
@@ -890,9 +1110,6 @@ def load_recent_fallback_stories(
         (str(item.get("sourceId", "")), str(item.get("url", "")))
         for item in existing_stories
     }
-    source_counts: dict[str, int] = {}
-    category_counts: dict[str, int] = {}
-    continent_counts: dict[str, int] = {}
     fallback_use_counts: dict[tuple[str, str], int] = {}
     for edition in archive:
         if not isinstance(edition, dict):
@@ -907,25 +1124,10 @@ def load_recent_fallback_stories(
             )
             if archived_key[0] and archived_key[1] and archived.get("isFallback"):
                 fallback_use_counts[archived_key] = fallback_use_counts.get(archived_key, 0) + 1
-    for item in existing_stories:
-        source_counts[str(item.get("sourceId", ""))] = source_counts.get(str(item.get("sourceId", "")), 0) + 1
-        category = item.get("category", {})
-        category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
-        category_counts[category_name] = category_counts.get(category_name, 0) + 1
-        continent_name = str(item.get("continent", "")).strip()
-        if continent_name:
-            continent_counts[continent_name] = continent_counts.get(continent_name, 0) + 1
-
-    required_continents = {
-        "Asia", "Europe", "Africa", "North America", "South America", "Oceania"
-    }
-
     try:
         current_date = dt.date.fromisoformat(today)
     except ValueError:
         return []
-    # 由近到遠尋找：昨天 → 前天 → 大前天……；不使用今天或未來日期。
-    # 這樣昨天候選不足時才會進入前天，不會因 archive 清單順序而跳號。
     archive_dates: set[str] = set()
     for edition in archive:
         if not isinstance(edition, dict):
@@ -940,78 +1142,65 @@ def load_recent_fallback_stories(
         archive_dates,
         key=lambda value: current_date - dt.date.fromisoformat(value),
     )
+    date_rank = {value: index for index, value in enumerate(ordered_dates)}
 
-    fillers: list[dict[str, Any]] = []
-    for allowed_date in ordered_dates:
-        for edition in archive:
-            if not isinstance(edition, dict) or str(edition.get("editionDate", "")) != allowed_date:
+    candidates: list[dict[str, Any]] = []
+    order = 0
+    for edition in archive:
+        if not isinstance(edition, dict):
+            continue
+        allowed_date = str(edition.get("editionDate", ""))
+        if allowed_date not in date_rank:
+            continue
+        archived_stories = edition.get("newsList") or edition.get("stories") or []
+        if not isinstance(archived_stories, list):
+            continue
+        for archived in archived_stories:
+            order += 1
+            if not isinstance(archived, dict):
                 continue
-            archived_stories = edition.get("newsList") or edition.get("stories") or []
-            if not isinstance(archived_stories, list):
+            source = archived.get("source") if isinstance(archived.get("source"), dict) else {}
+            source_url = str(archived.get("url") or source.get("url") or "").strip()
+            parsed_host = (urllib.parse.urlparse(source_url).hostname or "").lower()
+            if not any(parsed_host == host or parsed_host.endswith("." + host) for host in fallback_hosts):
                 continue
-            for archived in archived_stories:
-                if not isinstance(archived, dict):
-                    continue
-                source = archived.get("source") if isinstance(archived.get("source"), dict) else {}
-                source_url = str(archived.get("url") or source.get("url") or "").strip()
-                parsed_host = (urllib.parse.urlparse(source_url).hostname or "").lower()
-                if not any(parsed_host == host or parsed_host.endswith("." + host) for host in fallback_hosts):
-                    continue
-                source_id = str(archived.get("sourceId") or source.get("id") or "").strip()
-                key = (source_id, source_url)
-                if not source_id or key in used_keys:
-                    continue
-                if fallback_use_counts.get(key, 0) >= 3:
-                    print(f"INFO: 跳過已補位過三次的新聞：{source_id} {source_url}")
-                    continue
-                if source_counts.get(source_id, 0) >= 1:
-                    continue
-                category = archived.get("category", {})
-                category_name = str(category.get("zh", category) if isinstance(category, dict) else category)
-                if category_counts.get(category_name, 0) >= 2:
-                    continue
-                continent_name = str(archived.get("continent", "")).strip()
-                missing_continents = required_continents - set(continent_counts)
-                if prioritize_missing_continents and missing_continents and continent_name not in missing_continents:
-                    continue
-                filler = copy.deepcopy(archived)
-                filler_text = json.dumps(filler, ensure_ascii=False).lower()
-                if re.search(r"伊朗|iran", filler_text):
-                    filler["continent"] = "Asia"
-                elif re.search(r"古巴|cuba", filler_text):
-                    filler["continent"] = "North America"
-                elif str(filler.get("continent") or "") not in _VALID_CONTINENTS:
-                    continue
-                filler["isFallback"] = True
-                filler["fallbackFromEditionDate"] = allowed_date
-                filler["fallbackReason"] = "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
-                filler["id"] = f"{today}-fallback-{len(existing_stories)+len(fillers)+1}-{source_id}"
-                filler["url"] = source_url
-                filler_source = filler.get("source") if isinstance(filler.get("source"), dict) else {}
-                filler_source["url"] = source_url
-                filler_source["status"] = "verified"
-                filler["source"] = filler_source
-                editorial = filler.get("editorial") if isinstance(filler.get("editorial"), dict) else {}
-                editorial["verified"] = True
-                editorial["note"] = "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。"
-                filler["editorial"] = editorial
-                fillers.append(filler)
-                used_keys.add(key)
-                source_counts[source_id] = source_counts.get(source_id, 0) + 1
-                category_counts[category_name] = category_counts.get(category_name, 0) + 1
-                if continent_name:
-                    continent_counts[continent_name] = continent_counts.get(continent_name, 0) + 1
-                if len(fillers) >= needed:
-                    return fillers
-    if prioritize_missing_continents and len(fillers) < needed:
-        # 缺洲候選已優先找完後，再用同樣的日期順序補其他位置。
-        additional = load_recent_fallback_stories(
-            today,
-            existing_stories + fillers,
-            needed - len(fillers),
-            prioritize_missing_continents=False,
-        )
-        return fillers + additional
+            source_id = str(archived.get("sourceId") or source.get("id") or "").strip()
+            key = (source_id, source_url)
+            if not source_id or key in used_keys:
+                continue
+            if fallback_use_counts.get(key, 0) >= 3:
+                continue
+            filler = copy.deepcopy(archived)
+            filler_text = json.dumps(filler, ensure_ascii=False).lower()
+            if re.search(r"伊朗|iran", filler_text):
+                filler["continent"] = "Asia"
+            elif re.search(r"古巴|cuba", filler_text):
+                filler["continent"] = "North America"
+            elif str(filler.get("continent") or "") not in _VALID_CONTINENTS:
+                continue
+            filler["isFallback"] = True
+            filler["fallbackFromEditionDate"] = allowed_date
+            filler["fallbackReason"] = "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+            filler["sourceId"] = source_id
+            filler["url"] = source_url
+            filler_source = filler.get("source") if isinstance(filler.get("source"), dict) else {}
+            filler_source["url"] = source_url
+            filler_source["status"] = "verified"
+            filler["source"] = filler_source
+            editorial = filler.get("editorial") if isinstance(filler.get("editorial"), dict) else {}
+            editorial["verified"] = True
+            editorial["note"] = "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。"
+            filler["editorial"] = editorial
+            candidates.append({"_filler": filler, "_date_rank": date_rank[allowed_date], "_order": order})
+
+    fillers = select_fallback_candidates(existing_stories, candidates, needed)
+    if not fillers:
+        print("WARN: 補位預檢無法通過編輯驗證（主題/來源/洲別），保留上一版")
+        return []
+    for index, filler in enumerate(fillers):
+        filler["id"] = f"{today}-fallback-{len(existing_stories)+index+1}-{filler.get('sourceId','')}"
+    topics = sorted({_category_zh(i) for i in existing_stories + fillers})
+    print(f"INFO: 補位 {len(fillers)} 則（主題優先），補完主題 {topics}")
     return fillers
 
 def load_latest_archive_context() -> dict[str, Any]:
@@ -1163,6 +1352,12 @@ def main() -> int:
     enriched_stories = deduped_stories
 
     fallback_stories: list[dict[str, Any]] = []
+    if len(enriched_stories) < 7 - MAX_FALLBACK_STORIES:
+        print(
+            f"WARN: 新新聞只有 {len(enriched_stories)}/7 則，補位需超過上限 "
+            f"{MAX_FALLBACK_STORIES} 則，本時段保留上一版，不降低品質門檻。"
+        )
+        return 1
     if len(enriched_stories) < 7:
         fallback_stories = load_recent_fallback_stories(
             today_str,

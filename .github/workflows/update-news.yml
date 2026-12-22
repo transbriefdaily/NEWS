@@ -1,62 +1,117 @@
 name: TransBrief manual news update (no audio)
 
 on:
-  # 手動備用流程，不排程。排程只由 transbrief-scheduled-news-update.yml
-  # 負責；兩個同名同時間的排程會互相排隊、重複抓取並可能互相覆蓋提交。
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write
 
 env:
   REQUIRE_OPEN_LICENSE: "1"
+  GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
 
 concurrency:
-  group: transbrief-news-update
+  group: transbrief-manual-news-update-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   update-news:
+    if: github.ref == 'refs/heads/feature/video-pipeline'
     runs-on: ubuntu-latest
     timeout-minutes: 30
-
     steps:
-      - name: 下載網站原始碼
+      - name: 下載目前選擇分支的原始碼
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
-
+      - name: 記錄起始版本
+        run: echo "BASE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: 設定 Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: 設定 Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-
       - name: 抓取、查證並產生七則雙語新聞
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 update_news.py
-
       - name: 驗證新聞資料與重新建置網站
         run: |
           REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
-          python3 -m py_compile build_site.py update_news.py validate_news.py
+          python3 -m py_compile build_site.py update_news.py validate_news.py check_build.py
+          npm test
           npm run build
+          python3 check_build.py --dist dist --news news.json --max-age-minutes 180
           python3 -m json.tool public/manus-routes.json >/dev/null
-
-      - name: 提交本次更新
+      - name: 提交本次更新到目前分支
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json news_archive.json script.txt index.html news-*.html impact.html public/manus-routes.json
+          for f in news.json news_archive.json script.txt feed.xml index.html impact.html support.html sitemap.xml robots.txt manus-routes.json public/manus-routes.json; do
+            if [ ! -e "$f" ]; then
+              echo "::error::必要檔案缺失：$f"
+              exit 1
+            fi
+            git add "$f"
+          done
+          shopt -s nullglob
+          news_pages=(news-*.html)
+          if [ "${#news_pages[@]}" -eq 0 ]; then
+            echo "::error::必要檔案缺失：news-*.html（無匹配檔案）"
+            exit 1
+          fi
+          git add "${news_pages[@]}"
+          [ -e yesterday.html ] && git add yesterday.html
           if git diff --cached --quiet; then
-            echo "本次沒有新的可發布內容，不建立空提交。"
+            echo "本次沒有新的可提交內容，不建立空提交。"
             exit 0
           fi
           git commit -m "chore: update TransBrief news"
-          git push origin HEAD:${GITHUB_REF_NAME}
+          git fetch origin "${GITHUB_REF_NAME}"
+          REMOTE_SHA=$(git rev-parse "origin/${GITHUB_REF_NAME}")
+          if [ "$REMOTE_SHA" != "$BASE_SHA" ]; then
+            if ! CHANGED_FILES=$(git diff --name-only "$BASE_SHA" "$REMOTE_SHA"); then
+              echo "::error::git diff 失敗，停止推送"
+              exit 1
+            fi
+            if printf '%s\n' "$CHANGED_FILES" | grep -E '^(news\.json|news_archive\.json)$'; then
+              echo "::error::遠端已有更新版新聞，停止推送，避免舊覆新"
+              exit 1
+            fi
+            if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+              echo "::error::rebase 衝突，停止推送"
+              exit 1
+            fi
+          fi
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  notify-failure:
+    needs: update-news
+    if: ${{ always() && needs.update-news.result == 'failure' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 建立 GitHub Issue 失敗通知
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BRANCH_NAME: ${{ github.ref_name }}
+        run: |
+          if ! EXISTING=$(gh issue list --repo "${GITHUB_REPOSITORY}" --state open --search "手動新聞更新失敗：${BRANCH_NAME} in:title" --json number --jq 'length'); then
+            echo "::error::gh issue list 搜尋失敗"
+            exit 1
+          fi
+          if [ "$EXISTING" -gt 0 ]; then
+            echo "已有相同分支未結案失敗 Issue，不重複建立"
+            exit 0
+          fi
+          gh issue create \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "手動新聞更新失敗：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
+            --body "TransBrief 手動新聞更新流程執行失敗。分支：${BRANCH_NAME}。請查看執行紀錄：${RUN_URL}"

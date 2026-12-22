@@ -1,10 +1,6 @@
 name: TransBrief daily analytics email
 
 on:
-  # 00:00 UTC = 08:00 Asia/Taipei; reports yesterday (GA4 data is delayed,
-  # so a same-day report would be incomplete).
-  schedule:
-    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:

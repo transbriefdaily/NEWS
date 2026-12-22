@@ -2,10 +2,14 @@ name: Deploy TransBrief to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches:
+      - main
   workflow_run:
-    workflows: ["TransBrief scheduled news update"]
-    types: [completed]
+    workflows:
+      - TransBrief scheduled news update
+      - TransBrief manual news update (no audio)
+    types:
+      - completed
   workflow_dispatch:
 
 permissions:
@@ -18,36 +22,46 @@ env:
   GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
 
 concurrency:
-  group: github-pages
-  cancel-in-progress: false
+  group: github-pages-${{ github.event.workflow_run.head_branch || github.ref_name }}
+  cancel-in-progress: true
 
 jobs:
   build:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: >-
+      (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main') ||
+      (github.event_name == 'workflow_dispatch' &&
+       github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     steps:
-      - name: 下載網站原始碼
+      - name: 下載 main 正式分支原始碼
         uses: actions/checkout@v4
-
+        with:
+          ref: main
+      - name: 設定 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: 設定 Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-
-      - name: 建置靜態網站
+      - name: 驗證新聞資料與建置網站
         run: |
           REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
           npm run build
-
+          python3 check_build.py --dist dist --news news.json
       - name: 設定 GitHub Pages
         uses: actions/configure-pages@v5
-
       - name: 上傳 Pages 建置成果
         uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
 
   deploy:
+    if: needs.build.result == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
