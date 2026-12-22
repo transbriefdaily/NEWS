@@ -6,56 +6,282 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-22T07:12:22+08:00",
+  "updatedAt": "2026-12-22T12:12:01+08:00",
   "date": "2026-12-22",
-  "hook": "本版重點：美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐；美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本；經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊。",
+  "hook": "本版重點：聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長；台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價；冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論。",
   "newsList": [
     {
       "id": "2026-12-22-1",
-      "sourceIndex": 10,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-      "publishedAt": "2026-12-22T01:52:46+08:00",
+      "sourceIndex": 12,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "publishedAt": "2026-12-21T20:00:00+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐",
-        "en": "US Imposes Visa Restrictions on Hemisphere Partners to Counter CCP Coercion"
+        "zh": "聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長",
+        "en": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General"
       },
       "summary": {
-        "zh": "美國國務卿盧比歐宣布對貝里斯、牙買加、潘拿馬及千里達及托巴哥的相關人士實施簽證限制。",
-        "en": "Secretary of State Marco Rubio announced visa restrictions on nationals of Belize, Jamaica, Panama, and Trinidad and Tobago to combat Beijing's regional coercion."
+        "zh": "聯合國安理會通過決議，建議由凱瑟琳·波拉德接任代理秘書長，填補領導空缺。",
+        "en": "The UN Security Council has adopted a resolution recommending Catherine Pollard as Caretaker Secretary-General during the ongoing leadership transition."
       },
       "content": {
-        "zh": "美國國務院於2026年12月21日宣布，為保護美國在西半球的國家安全利益並對抗中國共產黨的脅迫與貪腐，美國政府正式對貝里斯、牙買加、潘拿馬及千里達及托巴哥等國的相關人員實施額外簽證限制。這項政策由國務卿馬可·盧比歐主導，旨在反制北京在美洲地區擴大經濟與政治影響力的企圖。 此舉凸顯華府持續在拉丁美洲與加勒比海地區鞏固傳統盟友關係，並嚴防具中國官方背景的行動損害區域安全與治理。這項針對性制裁也向長期依賴美國安全與經濟合作的區域夥伴發出明確信號，強調美方將採取具體外交與法律手段，遏止北京在該半球的滲透行為。",
-        "en": "The United States Department of State announced additional visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio stated that these actions affect nationals of Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's ongoing efforts to coerce and corrupt regional partners. Washington emphasized its commitment to protecting regional stability and reinforcing alliances against external malign influence, ensuring that partner nations resist pressure from foreign actors attempting to expand their geopolitical footprint in the region."
+        "zh": "聯合國安理會近日正式通過了一項重要決議，建議大會任命凱瑟琳·波拉德(Catherine Pollard)出任聯合國代理秘書長。這項人事安排是在現任秘書長古特雷斯卸任交接期間所進行的過渡措施，旨在確保全球最高國際組織的行政運作與決策機制不會陷入癱瘓。 此項人事建議對於維持全球多邊外交與國際事務的穩定具有關鍵意義。隨著地緣政治衝突不斷升溫與各項全球危機的疊加，聯合國能否維持高效的協調與斡旋功能，直接牽動著國際社會對集體安全機制的信任。波拉德的上任將有助於在領導層過渡期內維持組織運作的連續性。",
+        "en": "The United Nations Security Council recently adopted a resolution recommending Catherine Pollard to serve as the Caretaker Secretary-General. This appointment acts as a crucial transitional measure during the leadership succession period following the tenure of António Guterres. Ensuring a seamless administrative handover is vital for maintaining global multilateral diplomacy and addressing overlapping international crises. As geopolitical tensions rise worldwide, the continuous and stable operation of the United Nations remains essential for upholding international collective security, mediating conflicts, and preserving the global community's trust in multilateral institutions during times of leadership transition."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "publishedAt": "2026-12-22T01:52:46+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-22-2",
+      "sourceIndex": 26,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價",
+        "en": "CPC Taiwan keeps fuel prices unchanged with ongoing subsidies to stabilize domestic costs"
+      },
+      "summary": {
+        "zh": "台灣中油宣佈汽柴油價格維持不變，透過大量吸收價差持續執行油價凍漲政策。",
+        "en": "CPC Taiwan announced that retail fuel prices will remain unchanged, absorbing significant costs to maintain domestic price stability."
+      },
+      "content": {
+        "zh": "面對國際油價持續震盪與中東海域供應隱憂，台灣中油公司宣佈汽柴油價格維持不調整,92無鉛汽油維持每公升31.2元、95無鉛汽油32.7元。為照顧國內民生與平穩物價，政府持續透過貨物稅減徵與中油專案加碼吸收，累計汽柴油共吸收數十億元價差，創下多次凍漲紀錄。 此項油價平穩措施直接減輕了國內運輸、物流及一般家庭的燃油支出負擔。在全球能源市場高度不確定、通膨壓力仍存的環境下，國內油價凍漲有助於緩解輸入型通膨的衝擊，維持國內物價的穩定，對保護基層民生經濟發揮了關鍵的調節作用。",
+        "en": "Facing ongoing volatility in international oil markets and supply uncertainties in the Middle East, CPC Taiwan announced that domestic retail fuel prices will remain unchanged. To protect public livelihood and stabilize domestic living costs, the government and CPC have continued to absorb significant price differences through lowered commodity taxes and special stabilization funds, maintaining a freeze on retail prices. This timely intervention directly alleviates financial burdens on local transportation, logistics, and households. Amid persistent global inflation and energy market unpredictability, keeping domestic fuel prices stable plays a critical role in curbing imported inflation and shielding the domestic economy from external cost shocks."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-22-3",
+      "sourceIndex": 20,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "IS",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:58:37+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論",
+        "en": "Two polar bears killed in Iceland after rare sighting in country"
+      },
+      "summary": {
+        "zh": "冰島罕見出現北極熊蹤跡，因被當地警方認定具高度威脅而將母子兩隻北極熊擊斃。",
+        "en": "Two polar bears, believed to be a mother and cub, were shot and killed in Iceland after being categorized as unpredictable predators."
+      },
+      "content": {
+        "zh": "北歐國家冰島近期發生了極為罕見的野生動物事件，一對被認為是母子檔的北極熊在當地海岸被發現。由於冰島並非北極熊的自然棲息地，牠們的出現引發了當地居民的高度關注與安全憂慮。在評估現場狀況後，當地警方與相關單位以「難以預測的危險掠食者」為由，最終將這兩隻北極熊開槍擊斃。 這起事件不僅在當地社會引發關於野生動物保育與人類安全的辯論，也反映出氣候變遷導致北極冰層融化，正迫使北極熊等極地動物游向更遠的非傳統棲息地尋找食物。極端環境變遷帶來的生態危機，正逐漸對人類居住區構成直接的物理挑戰。",
+        "en": "Iceland experienced a rare wildlife incident recently as a mother polar bear and her cub were spotted onshore. Because Iceland is not a natural habitat for polar bears, their appearance sparked significant local safety concerns. After assessing the situation, local police and authorities categorized the animals as unpredictable predators and shot them dead. This event has ignited debates over wildlife conservation and human safety, while also reflecting how climate change and melting Arctic ice force polar wildlife far from their traditional habitats in search of food. Such ecological disruptions driven by environmental shifts are increasingly posing direct physical challenges to human settlements."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T02:58:37+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-22-6",
+      "sourceIndex": 10,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "USA",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "publishedAt": "2026-12-22T05:27:20+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "NASA於奧蘭多機場舉辦Artemis II登月攝影展",
+        "en": "NASA Launches 'Moon Joy' Artemis II Photography Exhibit at Orlando Airport"
+      },
+      "summary": {
+        "zh": "NASA在奧蘭多國際機場推出「Moon Joy」攝影展，展示Artemis II任務太空人的登月視角與個人感言。",
+        "en": "NASA has unveiled a new photography exhibit at Orlando International Airport featuring images and reflections from the Artemis II crew."
+      },
+      "content": {
+        "zh": "NASA近日在佛羅里達州奧蘭多國際機場推出名為「Moon Joy」的攝影展，透過Artemis II任務太空人的視角，向大眾展示月球的壯麗景象。展覽內容包含太空人親自挑選的攝影作品，並搭配他們對深空探索的個人感言，旨在激發公眾對太空科技與未來登月任務的興趣。 此展覽不僅是科普教育的推廣，更象徵著美國在重返月球計畫上的進展。透過與大眾頻繁的互動,NASA希望提升Artemis計畫的能見度，並為未來的商業航太合作與深空探索技術的普及化鋪路，展現科技在連結人類夢想與科學探索上的重要價值。",
+        "en": "NASA has unveiled 'Moon Joy,' a new photography exhibit at Orlando International Airport, offering travelers a unique glimpse into the Artemis II mission. The display features a curated collection of lunar images selected by the crew, accompanied by their personal reflections on deep space exploration. This initiative serves as both a public outreach effort and a celebration of the ongoing Artemis program. By bringing the wonders of space closer to the public, NASA aims to foster excitement for future lunar missions and highlight the role of advanced aerospace technology in bridging the gap between human ambition and scientific discovery."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "publishedAt": "2026-12-22T05:27:20+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-22-fallback-5-bbc_africa",
+      "sourceIndex": 13,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "SO",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+        "en": "US says thousands of Somali refugees could be deported"
+      },
+      "summary": {
+        "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+        "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+      },
+      "content": {
+        "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+        "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+    },
+    {
+      "id": "2026-12-22-fallback-6-rnz_oceania",
+      "sourceIndex": 4,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+      "publishedAt": "2026-12-21T12:11:15+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭南島暴雨重創多條知名步道，護林員全力搶修迎客",
+        "en": "Storm-damaged Great Walks reopen ahead of summer rush"
+      },
+      "summary": {
+        "zh": "南島先前遭強風暴雨侵襲,Kepler、Routeburn等知名步道受損，經護林員搶修已陸續重新開放。",
+        "en": "Storm-damaged Great Walks in New Zealand's South Island have reopened ahead of the summer rush thanks to intensive ranger efforts."
+      },
+      "content": {
+        "zh": "紐西蘭南島先前遭受強烈暴雨與強風侵襲，導致多條指標性的登山步道，包括Kepler、Routeburn及Milford等「Great Walks」大受損害。為了迎接即將到來的夏季旅遊旺季，來自全國各地的護林員與工程團隊全力投入修復作業，清淤、修繕橋樑及清除倒樹，確保步道安全性達到開放標準。 此次風災與隨後的修復行動，凸顯了極端天氣事件對戶外旅遊基建的直接衝擊。隨著步道在夏季旅遊高峰前夕順利重開，不僅恢復了當地生態旅遊的運作動能，也再次提醒外界氣候變遷對自然保育區與觀光經濟帶來的維護挑戰，相關單位正持續檢視基礎設施的抗災韌性。",
+        "en": "Following intense rain and severe gales that lashed New Zealand's South Island, several iconic Great Walks—including the Kepler, Routeburn, and Milford tracks—suffered significant damage. Rangers and maintenance crews from across the country mobilized swiftly to clear debris, repair washed-out sections, and restore safety to these vital tourism routes just in time for the summer rush. This rapid recovery effort highlights both the vulnerability of natural infrastructure to extreme weather events and the critical importance of timely maintenance. Reopening these tracks safeguards the local eco-tourism economy while emphasizing the ongoing need to build climate resilience into national park management."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "publishedAt": "2026-12-21T12:11:15+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+    },
+    {
+      "id": "2026-12-22-fallback-7-dol",
       "sourceIndex": 12,
       "sourceId": "dol",
       "region": "US",
@@ -94,281 +320,287 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-3",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
-      "publishedAt": "2026-12-21T17:39:00+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊",
-        "en": "MOEA Reports Implementation Progress of NT$46B Support Measures to Counter US Tariffs"
-      },
-      "summary": {
-        "zh": "經濟部公布四大支應措施辦理進度，涵蓋外銷貸款優惠保證、中小微企業專案貸款與研發轉型補助。",
-        "en": "Taiwan's Ministry of Economic Affairs reported on the disbursement of NT$46 billion in special funds to help domestic industries offset U.S. tariff impacts."
-      },
-      "content": {
-        "zh": "為即時協助國內產業與國人因應美國關稅所帶來的衝擊，經濟部編列約460億元相關特別預算推動四大支持措施，並於2026年12月17日統計最新辦理情形。相關政策包含外銷貸款優惠保證加碼、中小微企業多元發展專案貸款加碼，以及提供受影響業者的研發轉型補助，全方位協助企業解決資金周轉困境並強化海外市場布局。 在各項具體執行數據方面，外銷貸款已承保264件且金額達15.98億元，以金屬製品與機械設備業居多；中小微企業專案貸款則已核准2,463件、金額高達229.5億元。經濟部透過資金挹注與技術升級補助，期盼降低短期國際貿易政策變動對台灣製造業及出口供應鏈造成的實質衝擊。",
-        "en": "Taiwan's Ministry of Economic Affairs reported progress on its NT$46 billion special budget initiatives designed to help local industries navigate the impacts of U.S. tariffs. As of December 17, 2026, the four major support measures—including subsidized export loan guarantees, preferential loans for micro and small enterprises, and R&D transformation grants—have actively assisted businesses facing liquidity pressures. Key sectors such as metal products and machinery manufacturing have heavily utilized these funds to upgrade technologies and restructure overseas supply chains, mitigating short-term shocks from shifting global trade policies."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
-        "publishedAt": "2026-12-21T17:39:00+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-4",
-      "sourceIndex": 13,
-      "sourceId": "nasa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "publishedAt": "2026-12-22T06:06:50+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "美國航太總署(NASA)批出合約，擴大推動月球基地基礎設施建設",
-        "en": "NASA Awards $160 Million Contract to Expand Lunar South Pole Base Development"
-      },
-      "summary": {
-        "zh": "NASA與企業簽署總值約1.6億美元合約，將月球基礎設施示範酬載運送至月球南極地區。",
-        "en": "NASA awarded a contract to deliver the LID-1 lunar infrastructure payload to the South Pole region, advancing moon base development."
-      },
-      "content": {
-        "zh": "美國國家航空暨太空總署(NASA)於2026年12月22日宣布，已正式將一項總值約1.6億美元的合約授予相關航太企業，用以執行月球基礎設施示範第一階段任務。此項計畫主要包含將由諾斯洛普·格魯門公司開發的LID-1酬載系統進行整合、測試，並最終運送至月球南極地區。 該合約的簽署標誌著美國重返月球並建立長期基地計畫的重要里程碑。隨著阿提米絲計畫持續推進，月球南部極區的地形探勘與基礎設施建置成為國際太空科技競爭的焦點，此次酬載運輸任務將為未來人類在月球表面進行可持續性駐留奠定關鍵技術基礎。",
-        "en": "NASA has awarded a contract valued at approximately $160 million to expand lunar base development at the Moon's South Pole. The agreement involves delivering the Lunar Infrastructure Demonstration-1 payload, developed by Northrop Grumman, for integration and testing before its deployment to the lunar surface. This mission marks a vital step in NASA's long-term strategy to establish a permanent human presence on the Moon, driving advancements in space exploration technologies and international lunar infrastructure partnerships."
-      },
-      "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-        "publishedAt": "2026-12-22T06:06:50+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-5",
-      "sourceIndex": 11,
-      "sourceId": "noaa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
-      "publishedAt": "2026-12-22T02:36:45+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "美國氣象局推出實驗性高潮水淹水預報系統，可提前半年預測海水倒灌",
-        "en": "NOAA Unveils Experimental High-Tide Flooding Outlook Predicting Up to Six Months Ahead"
-      },
-      "summary": {
-        "zh": "NOAA發表全新實驗性質的高潮水淹水展望系統，協助沿海地區提前因應極端潮汐與海平面上升。",
-        "en": "NOAA introduced an experimental high-tide flooding forecast tool to help coastal communities prepare for extreme sea level events months in advance."
-      },
-      "content": {
-        "zh": "美國國家海洋暨大氣總署(NOAA)於2026年12月21日發表一項全新的實驗性高潮水淹水展望系統，能夠為沿海城市與居民提供最長達6個月的提前預報。這項工具旨在應對因氣候變遷與海平面上升日益頻繁的高潮淹水現象，讓當地基礎設施管理者與商業設施能及早做好防災準備。 隨著聖地牙哥等美洲沿海地區頻繁遭受強浪與高潮侵襲，傳統短期氣象預警已難以滿足長期調適需求。NOAA透過這項長期預報模型的推出，期望能顯著提升沿海社群對極端海洋氣候的韌性，減少因突發性海水倒灌對交通、經濟與居民安全造成的損害。",
-        "en": "The National Oceanic and Atmospheric Administration has introduced an experimental high-tide flooding outlook capable of predicting coastal inundation up to six months in advance. Designed to address the growing risks of rising sea levels and extreme tides, the tool provides coastal communities and infrastructure managers with extended lead times for emergency preparedness. By offering a clearer window into future tidal anomalies, the experimental outlook aims to protect vulnerable coastal economies and bolster resilience against climate-driven marine hazards."
-      },
-      "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
-        "publishedAt": "2026-12-22T02:36:45+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-6",
-      "sourceIndex": 0,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "CN",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T11:56:01+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
-        "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
-      },
-      "summary": {
-        "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
-        "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
-      },
-      "content": {
-        "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
-        "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
-      },
-      "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T11:56:01+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-fallback-7-bbc_europe",
-      "sourceIndex": 11,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "IT",
-      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T13:57:02+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "二戰最後一位女性間諜分享傳奇經歷",
-        "en": "Last Surviving Female WWII Spy Recounts Her Story"
-      },
-      "summary": {
-        "zh": "103歲的二戰間諜Paola Del Din分享當年走私情報的驚險故事。",
-        "en": "103-year-old Paola Del Din shares her experiences of smuggling secrets past the Nazis during WWII."
-      },
-      "content": {
-        "zh": "現年103歲的Paola Del Din,是邱吉爾時期最後一位在世的女性間諜。她近日接受BBC專訪，回憶二戰期間如何冒險將關鍵情報走私過納粹防線，為盟軍的勝利做出貢獻。 Del Din女士表達了對現代社會逐漸遺忘二戰歷史教訓的擔憂。透過她的親身經歷，不僅讓世人重溫那段艱困的歷史，也提醒現代人和平的得來不易。她的故事不僅是個人的傳奇，更是人類歷史中關於勇氣與犧牲的重要見證，對於維護歷史記憶具有深遠意義。",
-        "en": "Paola Del Din, 103, the last surviving female spy from the Churchill era, recently shared her harrowing experiences with the BBC. During World War II, she risked her life smuggling vital intelligence past Nazi lines, playing a crucial role in the Allied victory. Del Din expressed deep concern that the lessons of the war are being forgotten by modern society. Her firsthand account serves as a poignant reminder of the sacrifices made for peace. Her story is not only a personal legend but also a significant testament to courage and resilience, emphasizing the importance of preserving historical memory for future generations."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T13:57:02+08:00",
-        "accessedAt": "2026-12-21T18:35:25+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackFromEditionDate": "2026-12-22",
       "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     }
   ],
   "stories": [
     {
       "id": "2026-12-22-1",
-      "sourceIndex": 10,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-      "publishedAt": "2026-12-22T01:52:46+08:00",
+      "sourceIndex": 12,
+      "sourceId": "un_news",
+      "region": "UN",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "publishedAt": "2026-12-21T20:00:00+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐",
-        "en": "US Imposes Visa Restrictions on Hemisphere Partners to Counter CCP Coercion"
+        "zh": "聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長",
+        "en": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General"
       },
       "summary": {
-        "zh": "美國國務卿盧比歐宣布對貝里斯、牙買加、潘拿馬及千里達及托巴哥的相關人士實施簽證限制。",
-        "en": "Secretary of State Marco Rubio announced visa restrictions on nationals of Belize, Jamaica, Panama, and Trinidad and Tobago to combat Beijing's regional coercion."
+        "zh": "聯合國安理會通過決議，建議由凱瑟琳·波拉德接任代理秘書長，填補領導空缺。",
+        "en": "The UN Security Council has adopted a resolution recommending Catherine Pollard as Caretaker Secretary-General during the ongoing leadership transition."
       },
       "content": {
-        "zh": "美國國務院於2026年12月21日宣布，為保護美國在西半球的國家安全利益並對抗中國共產黨的脅迫與貪腐，美國政府正式對貝里斯、牙買加、潘拿馬及千里達及托巴哥等國的相關人員實施額外簽證限制。這項政策由國務卿馬可·盧比歐主導，旨在反制北京在美洲地區擴大經濟與政治影響力的企圖。 此舉凸顯華府持續在拉丁美洲與加勒比海地區鞏固傳統盟友關係，並嚴防具中國官方背景的行動損害區域安全與治理。這項針對性制裁也向長期依賴美國安全與經濟合作的區域夥伴發出明確信號，強調美方將採取具體外交與法律手段，遏止北京在該半球的滲透行為。",
-        "en": "The United States Department of State announced additional visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio stated that these actions affect nationals of Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's ongoing efforts to coerce and corrupt regional partners. Washington emphasized its commitment to protecting regional stability and reinforcing alliances against external malign influence, ensuring that partner nations resist pressure from foreign actors attempting to expand their geopolitical footprint in the region."
+        "zh": "聯合國安理會近日正式通過了一項重要決議，建議大會任命凱瑟琳·波拉德(Catherine Pollard)出任聯合國代理秘書長。這項人事安排是在現任秘書長古特雷斯卸任交接期間所進行的過渡措施，旨在確保全球最高國際組織的行政運作與決策機制不會陷入癱瘓。 此項人事建議對於維持全球多邊外交與國際事務的穩定具有關鍵意義。隨著地緣政治衝突不斷升溫與各項全球危機的疊加，聯合國能否維持高效的協調與斡旋功能，直接牽動著國際社會對集體安全機制的信任。波拉德的上任將有助於在領導層過渡期內維持組織運作的連續性。",
+        "en": "The United Nations Security Council recently adopted a resolution recommending Catherine Pollard to serve as the Caretaker Secretary-General. This appointment acts as a crucial transitional measure during the leadership succession period following the tenure of António Guterres. Ensuring a seamless administrative handover is vital for maintaining global multilateral diplomacy and addressing overlapping international crises. As geopolitical tensions rise worldwide, the continuous and stable operation of the United Nations remains essential for upholding international collective security, mediating conflicts, and preserving the global community's trust in multilateral institutions during times of leadership transition."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "publishedAt": "2026-12-22T01:52:46+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
+        "id": "un_news",
+        "name": "UN News",
+        "zh": "UN News",
+        "en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+        "attribution": "UN News；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-22-2",
+      "sourceIndex": 26,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "TW",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價",
+        "en": "CPC Taiwan keeps fuel prices unchanged with ongoing subsidies to stabilize domestic costs"
+      },
+      "summary": {
+        "zh": "台灣中油宣佈汽柴油價格維持不變，透過大量吸收價差持續執行油價凍漲政策。",
+        "en": "CPC Taiwan announced that retail fuel prices will remain unchanged, absorbing significant costs to maintain domestic price stability."
+      },
+      "content": {
+        "zh": "面對國際油價持續震盪與中東海域供應隱憂，台灣中油公司宣佈汽柴油價格維持不調整,92無鉛汽油維持每公升31.2元、95無鉛汽油32.7元。為照顧國內民生與平穩物價，政府持續透過貨物稅減徵與中油專案加碼吸收，累計汽柴油共吸收數十億元價差，創下多次凍漲紀錄。 此項油價平穩措施直接減輕了國內運輸、物流及一般家庭的燃油支出負擔。在全球能源市場高度不確定、通膨壓力仍存的環境下，國內油價凍漲有助於緩解輸入型通膨的衝擊，維持國內物價的穩定，對保護基層民生經濟發揮了關鍵的調節作用。",
+        "en": "Facing ongoing volatility in international oil markets and supply uncertainties in the Middle East, CPC Taiwan announced that domestic retail fuel prices will remain unchanged. To protect public livelihood and stabilize domestic living costs, the government and CPC have continued to absorb significant price differences through lowered commodity taxes and special stabilization funds, maintaining a freeze on retail prices. This timely intervention directly alleviates financial burdens on local transportation, logistics, and households. Amid persistent global inflation and energy market unpredictability, keeping domestic fuel prices stable plays a critical role in curbing imported inflation and shielding the domestic economy from external cost shocks."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
+        "status": "verified",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "attribution": "經濟部；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-22-3",
+      "sourceIndex": 20,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "IS",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:58:37+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論",
+        "en": "Two polar bears killed in Iceland after rare sighting in country"
+      },
+      "summary": {
+        "zh": "冰島罕見出現北極熊蹤跡，因被當地警方認定具高度威脅而將母子兩隻北極熊擊斃。",
+        "en": "Two polar bears, believed to be a mother and cub, were shot and killed in Iceland after being categorized as unpredictable predators."
+      },
+      "content": {
+        "zh": "北歐國家冰島近期發生了極為罕見的野生動物事件，一對被認為是母子檔的北極熊在當地海岸被發現。由於冰島並非北極熊的自然棲息地，牠們的出現引發了當地居民的高度關注與安全憂慮。在評估現場狀況後，當地警方與相關單位以「難以預測的危險掠食者」為由，最終將這兩隻北極熊開槍擊斃。 這起事件不僅在當地社會引發關於野生動物保育與人類安全的辯論，也反映出氣候變遷導致北極冰層融化，正迫使北極熊等極地動物游向更遠的非傳統棲息地尋找食物。極端環境變遷帶來的生態危機，正逐漸對人類居住區構成直接的物理挑戰。",
+        "en": "Iceland experienced a rare wildlife incident recently as a mother polar bear and her cub were spotted onshore. Because Iceland is not a natural habitat for polar bears, their appearance sparked significant local safety concerns. After assessing the situation, local police and authorities categorized the animals as unpredictable predators and shot them dead. This event has ignited debates over wildlife conservation and human safety, while also reflecting how climate change and melting Arctic ice force polar wildlife far from their traditional habitats in search of food. Such ecological disruptions driven by environmental shifts are increasingly posing direct physical challenges to human settlements."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T02:58:37+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-22-6",
+      "sourceIndex": 10,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "USA",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "publishedAt": "2026-12-22T05:27:20+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "NASA於奧蘭多機場舉辦Artemis II登月攝影展",
+        "en": "NASA Launches 'Moon Joy' Artemis II Photography Exhibit at Orlando Airport"
+      },
+      "summary": {
+        "zh": "NASA在奧蘭多國際機場推出「Moon Joy」攝影展，展示Artemis II任務太空人的登月視角與個人感言。",
+        "en": "NASA has unveiled a new photography exhibit at Orlando International Airport featuring images and reflections from the Artemis II crew."
+      },
+      "content": {
+        "zh": "NASA近日在佛羅里達州奧蘭多國際機場推出名為「Moon Joy」的攝影展，透過Artemis II任務太空人的視角，向大眾展示月球的壯麗景象。展覽內容包含太空人親自挑選的攝影作品，並搭配他們對深空探索的個人感言，旨在激發公眾對太空科技與未來登月任務的興趣。 此展覽不僅是科普教育的推廣，更象徵著美國在重返月球計畫上的進展。透過與大眾頻繁的互動,NASA希望提升Artemis計畫的能見度，並為未來的商業航太合作與深空探索技術的普及化鋪路，展現科技在連結人類夢想與科學探索上的重要價值。",
+        "en": "NASA has unveiled 'Moon Joy,' a new photography exhibit at Orlando International Airport, offering travelers a unique glimpse into the Artemis II mission. The display features a curated collection of lunar images selected by the crew, accompanied by their personal reflections on deep space exploration. This initiative serves as both a public outreach effort and a celebration of the ongoing Artemis program. By bringing the wonders of space closer to the public, NASA aims to foster excitement for future lunar missions and highlight the role of advanced aerospace technology in bridging the gap between human ambition and scientific discovery."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "publishedAt": "2026-12-22T05:27:20+08:00",
+        "accessedAt": "2026-12-22T12:12:01+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-22-fallback-5-bbc_africa",
+      "sourceIndex": 13,
+      "sourceId": "bbc_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "SO",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:27:23+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+        "en": "US says thousands of Somali refugees could be deported"
+      },
+      "summary": {
+        "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+        "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+      },
+      "content": {
+        "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+        "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+      },
+      "source": {
+        "id": "bbc_africa",
+        "name": "BBC News Africa",
+        "zh": "BBC News Africa",
+        "en": "BBC News Africa",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+    },
+    {
+      "id": "2026-12-22-fallback-6-rnz_oceania",
+      "sourceIndex": 4,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+      "publishedAt": "2026-12-21T12:11:15+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "紐西蘭南島暴雨重創多條知名步道，護林員全力搶修迎客",
+        "en": "Storm-damaged Great Walks reopen ahead of summer rush"
+      },
+      "summary": {
+        "zh": "南島先前遭強風暴雨侵襲,Kepler、Routeburn等知名步道受損，經護林員搶修已陸續重新開放。",
+        "en": "Storm-damaged Great Walks in New Zealand's South Island have reopened ahead of the summer rush thanks to intensive ranger efforts."
+      },
+      "content": {
+        "zh": "紐西蘭南島先前遭受強烈暴雨與強風侵襲，導致多條指標性的登山步道，包括Kepler、Routeburn及Milford等「Great Walks」大受損害。為了迎接即將到來的夏季旅遊旺季，來自全國各地的護林員與工程團隊全力投入修復作業，清淤、修繕橋樑及清除倒樹，確保步道安全性達到開放標準。 此次風災與隨後的修復行動，凸顯了極端天氣事件對戶外旅遊基建的直接衝擊。隨著步道在夏季旅遊高峰前夕順利重開，不僅恢復了當地生態旅遊的運作動能，也再次提醒外界氣候變遷對自然保育區與觀光經濟帶來的維護挑戰，相關單位正持續檢視基礎設施的抗災韌性。",
+        "en": "Following intense rain and severe gales that lashed New Zealand's South Island, several iconic Great Walks—including the Kepler, Routeburn, and Milford tracks—suffered significant damage. Rangers and maintenance crews from across the country mobilized swiftly to clear debris, repair washed-out sections, and restore safety to these vital tourism routes just in time for the summer rush. This rapid recovery effort highlights both the vulnerability of natural infrastructure to extreme weather events and the critical importance of timely maintenance. Reopening these tracks safeguards the local eco-tourism economy while emphasizing the ongoing need to build climate resilience into national park management."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "publishedAt": "2026-12-21T12:11:15+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+    },
+    {
+      "id": "2026-12-22-fallback-7-dol",
       "sourceIndex": 12,
       "sourceId": "dol",
       "region": "US",
@@ -407,249 +639,29 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-3",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "TW",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
-      "publishedAt": "2026-12-21T17:39:00+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊",
-        "en": "MOEA Reports Implementation Progress of NT$46B Support Measures to Counter US Tariffs"
-      },
-      "summary": {
-        "zh": "經濟部公布四大支應措施辦理進度，涵蓋外銷貸款優惠保證、中小微企業專案貸款與研發轉型補助。",
-        "en": "Taiwan's Ministry of Economic Affairs reported on the disbursement of NT$46 billion in special funds to help domestic industries offset U.S. tariff impacts."
-      },
-      "content": {
-        "zh": "為即時協助國內產業與國人因應美國關稅所帶來的衝擊，經濟部編列約460億元相關特別預算推動四大支持措施，並於2026年12月17日統計最新辦理情形。相關政策包含外銷貸款優惠保證加碼、中小微企業多元發展專案貸款加碼，以及提供受影響業者的研發轉型補助，全方位協助企業解決資金周轉困境並強化海外市場布局。 在各項具體執行數據方面，外銷貸款已承保264件且金額達15.98億元，以金屬製品與機械設備業居多；中小微企業專案貸款則已核准2,463件、金額高達229.5億元。經濟部透過資金挹注與技術升級補助，期盼降低短期國際貿易政策變動對台灣製造業及出口供應鏈造成的實質衝擊。",
-        "en": "Taiwan's Ministry of Economic Affairs reported progress on its NT$46 billion special budget initiatives designed to help local industries navigate the impacts of U.S. tariffs. As of December 17, 2026, the four major support measures—including subsidized export loan guarantees, preferential loans for micro and small enterprises, and R&D transformation grants—have actively assisted businesses facing liquidity pressures. Key sectors such as metal products and machinery manufacturing have heavily utilized these funds to upgrade technologies and restructure overseas supply chains, mitigating short-term shocks from shifting global trade policies."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
-        "publishedAt": "2026-12-21T17:39:00+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124908",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-4",
-      "sourceIndex": 13,
-      "sourceId": "nasa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "publishedAt": "2026-12-22T06:06:50+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "美國航太總署(NASA)批出合約，擴大推動月球基地基礎設施建設",
-        "en": "NASA Awards $160 Million Contract to Expand Lunar South Pole Base Development"
-      },
-      "summary": {
-        "zh": "NASA與企業簽署總值約1.6億美元合約，將月球基礎設施示範酬載運送至月球南極地區。",
-        "en": "NASA awarded a contract to deliver the LID-1 lunar infrastructure payload to the South Pole region, advancing moon base development."
-      },
-      "content": {
-        "zh": "美國國家航空暨太空總署(NASA)於2026年12月22日宣布，已正式將一項總值約1.6億美元的合約授予相關航太企業，用以執行月球基礎設施示範第一階段任務。此項計畫主要包含將由諾斯洛普·格魯門公司開發的LID-1酬載系統進行整合、測試，並最終運送至月球南極地區。 該合約的簽署標誌著美國重返月球並建立長期基地計畫的重要里程碑。隨著阿提米絲計畫持續推進，月球南部極區的地形探勘與基礎設施建置成為國際太空科技競爭的焦點，此次酬載運輸任務將為未來人類在月球表面進行可持續性駐留奠定關鍵技術基礎。",
-        "en": "NASA has awarded a contract valued at approximately $160 million to expand lunar base development at the Moon's South Pole. The agreement involves delivering the Lunar Infrastructure Demonstration-1 payload, developed by Northrop Grumman, for integration and testing before its deployment to the lunar surface. This mission marks a vital step in NASA's long-term strategy to establish a permanent human presence on the Moon, driving advancements in space exploration technologies and international lunar infrastructure partnerships."
-      },
-      "source": {
-        "id": "nasa",
-        "name": "NASA",
-        "zh": "NASA",
-        "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-        "publishedAt": "2026-12-22T06:06:50+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-5",
-      "sourceIndex": 11,
-      "sourceId": "noaa",
-      "region": "US",
-      "continent": "North America",
-      "country": "US",
-      "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
-      "publishedAt": "2026-12-22T02:36:45+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "美國氣象局推出實驗性高潮水淹水預報系統，可提前半年預測海水倒灌",
-        "en": "NOAA Unveils Experimental High-Tide Flooding Outlook Predicting Up to Six Months Ahead"
-      },
-      "summary": {
-        "zh": "NOAA發表全新實驗性質的高潮水淹水展望系統，協助沿海地區提前因應極端潮汐與海平面上升。",
-        "en": "NOAA introduced an experimental high-tide flooding forecast tool to help coastal communities prepare for extreme sea level events months in advance."
-      },
-      "content": {
-        "zh": "美國國家海洋暨大氣總署(NOAA)於2026年12月21日發表一項全新的實驗性高潮水淹水展望系統，能夠為沿海城市與居民提供最長達6個月的提前預報。這項工具旨在應對因氣候變遷與海平面上升日益頻繁的高潮淹水現象，讓當地基礎設施管理者與商業設施能及早做好防災準備。 隨著聖地牙哥等美洲沿海地區頻繁遭受強浪與高潮侵襲，傳統短期氣象預警已難以滿足長期調適需求。NOAA透過這項長期預報模型的推出，期望能顯著提升沿海社群對極端海洋氣候的韌性，減少因突發性海水倒灌對交通、經濟與居民安全造成的損害。",
-        "en": "The National Oceanic and Atmospheric Administration has introduced an experimental high-tide flooding outlook capable of predicting coastal inundation up to six months in advance. Designed to address the growing risks of rising sea levels and extreme tides, the tool provides coastal communities and infrastructure managers with extended lead times for emergency preparedness. By offering a clearer window into future tidal anomalies, the experimental outlook aims to protect vulnerable coastal economies and bolster resilience against climate-driven marine hazards."
-      },
-      "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
-        "publishedAt": "2026-12-22T02:36:45+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-6",
-      "sourceIndex": 0,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "CN",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T11:56:01+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
-        "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
-      },
-      "summary": {
-        "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
-        "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
-      },
-      "content": {
-        "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
-        "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
-      },
-      "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T11:56:01+08:00",
-        "accessedAt": "2026-12-22T07:12:22+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-fallback-7-bbc_europe",
-      "sourceIndex": 11,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "IT",
-      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T13:57:02+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "二戰最後一位女性間諜分享傳奇經歷",
-        "en": "Last Surviving Female WWII Spy Recounts Her Story"
-      },
-      "summary": {
-        "zh": "103歲的二戰間諜Paola Del Din分享當年走私情報的驚險故事。",
-        "en": "103-year-old Paola Del Din shares her experiences of smuggling secrets past the Nazis during WWII."
-      },
-      "content": {
-        "zh": "現年103歲的Paola Del Din,是邱吉爾時期最後一位在世的女性間諜。她近日接受BBC專訪，回憶二戰期間如何冒險將關鍵情報走私過納粹防線，為盟軍的勝利做出貢獻。 Del Din女士表達了對現代社會逐漸遺忘二戰歷史教訓的擔憂。透過她的親身經歷，不僅讓世人重溫那段艱困的歷史，也提醒現代人和平的得來不易。她的故事不僅是個人的傳奇，更是人類歷史中關於勇氣與犧牲的重要見證，對於維護歷史記憶具有深遠意義。",
-        "en": "Paola Del Din, 103, the last surviving female spy from the Churchill era, recently shared her harrowing experiences with the BBC. During World War II, she risked her life smuggling vital intelligence past Nazi lines, playing a crucial role in the Allied victory. Del Din expressed deep concern that the lessons of the war are being forgotten by modern society. Her firsthand account serves as a poignant reminder of the sacrifices made for peace. Her story is not only a personal legend but also a significant testament to courage and resilience, emphasizing the importance of preserving historical memory for future generations."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T13:57:02+08:00",
-        "accessedAt": "2026-12-21T18:35:25+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
         "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
         "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackFromEditionDate": "2026-12-22",
       "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐」影響區域安全與供應鏈風險，（美國國務卿盧比歐宣布對貝里斯、牙買加、潘拿馬及千里達及托巴哥的相關人士實施簽證限制。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
-    "finance": "【間接影響】「經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊」涉及貿易與市場動向，（經濟部公布四大支應措施辦理進度，涵蓋外銷貸款優惠保證、中小微企業專案貸款與研發轉型補助。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】「美國航太總署(NASA)批出合約，擴大推動月球基地基礎設施建設」關係到科技與供應鏈布局，（NASA與企業簽署總值約1.6億美元合約，將月球基礎設施示範酬載運送至月球南極地區。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【間接影響】「聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長」影響區域安全與供應鏈風險，（聯合國安理會通過決議，建議由凱瑟琳·波拉德接任代理秘書長，填補領導空缺。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價」與能源供應和物價有關，（台灣中油宣佈汽柴油價格維持不變，透過大量吸收價差持續執行油價凍漲政策。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【無直接關聯】本版沒有金融與貿易主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+    "tech": "【間接影響】「NASA於奧蘭多機場舉辦Artemis II登月攝影展」關係到科技與供應鏈布局，（NASA在奧蘭多國際機場推出「Moon Joy」攝影展，展示Artemis II任務太空人的登月視角與個人感言。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"US Imposes Visa Restrictions on Hemisphere Partners to Counter CCP Coercion\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
-    "finance": "[Indirect impact] This edition's story \"MOEA Reports Implementation Progress of NT$46B Support Measures to Counter US Tariffs\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] This edition's story \"NASA Awards $160 Million Contract to Expand Lunar South Pole Base Development\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[Indirect impact] This edition's story \"Security Council recommends Catherine Pollard as Caretaker UN Secretary-General\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"CPC Taiwan keeps fuel prices unchanged with ongoing subsidies to stabilize domestic costs\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+    "tech": "[Indirect impact] This edition's story \"NASA Launches 'Moon Joy' Artemis II Photography Exhibit at Orlando Airport\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 1,
+  "fallbackCount": 3,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }

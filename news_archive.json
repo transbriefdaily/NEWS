@@ -7,6 +7,673 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-22T12:12:01+08:00",
+    "date": "2026-12-22",
+    "hook": "本版重點：聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長；台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價；冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論。",
+    "newsList": [
+      {
+        "id": "2026-12-22-1",
+        "sourceIndex": 12,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "Global",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長",
+          "en": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General"
+        },
+        "summary": {
+          "zh": "聯合國安理會通過決議，建議由凱瑟琳·波拉德接任代理秘書長，填補領導空缺。",
+          "en": "The UN Security Council has adopted a resolution recommending Catherine Pollard as Caretaker Secretary-General during the ongoing leadership transition."
+        },
+        "content": {
+          "zh": "聯合國安理會近日正式通過了一項重要決議，建議大會任命凱瑟琳·波拉德(Catherine Pollard)出任聯合國代理秘書長。這項人事安排是在現任秘書長古特雷斯卸任交接期間所進行的過渡措施，旨在確保全球最高國際組織的行政運作與決策機制不會陷入癱瘓。 此項人事建議對於維持全球多邊外交與國際事務的穩定具有關鍵意義。隨著地緣政治衝突不斷升溫與各項全球危機的疊加，聯合國能否維持高效的協調與斡旋功能，直接牽動著國際社會對集體安全機制的信任。波拉德的上任將有助於在領導層過渡期內維持組織運作的連續性。",
+          "en": "The United Nations Security Council recently adopted a resolution recommending Catherine Pollard to serve as the Caretaker Secretary-General. This appointment acts as a crucial transitional measure during the leadership succession period following the tenure of António Guterres. Ensuring a seamless administrative handover is vital for maintaining global multilateral diplomacy and addressing overlapping international crises. As geopolitical tensions rise worldwide, the continuous and stable operation of the United Nations remains essential for upholding international collective security, mediating conflicts, and preserving the global community's trust in multilateral institutions during times of leadership transition."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-2",
+        "sourceIndex": 26,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價",
+          "en": "CPC Taiwan keeps fuel prices unchanged with ongoing subsidies to stabilize domestic costs"
+        },
+        "summary": {
+          "zh": "台灣中油宣佈汽柴油價格維持不變，透過大量吸收價差持續執行油價凍漲政策。",
+          "en": "CPC Taiwan announced that retail fuel prices will remain unchanged, absorbing significant costs to maintain domestic price stability."
+        },
+        "content": {
+          "zh": "面對國際油價持續震盪與中東海域供應隱憂，台灣中油公司宣佈汽柴油價格維持不調整,92無鉛汽油維持每公升31.2元、95無鉛汽油32.7元。為照顧國內民生與平穩物價，政府持續透過貨物稅減徵與中油專案加碼吸收，累計汽柴油共吸收數十億元價差，創下多次凍漲紀錄。 此項油價平穩措施直接減輕了國內運輸、物流及一般家庭的燃油支出負擔。在全球能源市場高度不確定、通膨壓力仍存的環境下，國內油價凍漲有助於緩解輸入型通膨的衝擊，維持國內物價的穩定，對保護基層民生經濟發揮了關鍵的調節作用。",
+          "en": "Facing ongoing volatility in international oil markets and supply uncertainties in the Middle East, CPC Taiwan announced that domestic retail fuel prices will remain unchanged. To protect public livelihood and stabilize domestic living costs, the government and CPC have continued to absorb significant price differences through lowered commodity taxes and special stabilization funds, maintaining a freeze on retail prices. This timely intervention directly alleviates financial burdens on local transportation, logistics, and households. Amid persistent global inflation and energy market unpredictability, keeping domestic fuel prices stable plays a critical role in curbing imported inflation and shielding the domestic economy from external cost shocks."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-3",
+        "sourceIndex": 20,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "IS",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T02:58:37+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論",
+          "en": "Two polar bears killed in Iceland after rare sighting in country"
+        },
+        "summary": {
+          "zh": "冰島罕見出現北極熊蹤跡，因被當地警方認定具高度威脅而將母子兩隻北極熊擊斃。",
+          "en": "Two polar bears, believed to be a mother and cub, were shot and killed in Iceland after being categorized as unpredictable predators."
+        },
+        "content": {
+          "zh": "北歐國家冰島近期發生了極為罕見的野生動物事件，一對被認為是母子檔的北極熊在當地海岸被發現。由於冰島並非北極熊的自然棲息地，牠們的出現引發了當地居民的高度關注與安全憂慮。在評估現場狀況後，當地警方與相關單位以「難以預測的危險掠食者」為由，最終將這兩隻北極熊開槍擊斃。 這起事件不僅在當地社會引發關於野生動物保育與人類安全的辯論，也反映出氣候變遷導致北極冰層融化，正迫使北極熊等極地動物游向更遠的非傳統棲息地尋找食物。極端環境變遷帶來的生態危機，正逐漸對人類居住區構成直接的物理挑戰。",
+          "en": "Iceland experienced a rare wildlife incident recently as a mother polar bear and her cub were spotted onshore. Because Iceland is not a natural habitat for polar bears, their appearance sparked significant local safety concerns. After assessing the situation, local police and authorities categorized the animals as unpredictable predators and shot them dead. This event has ignited debates over wildlife conservation and human safety, while also reflecting how climate change and melting Arctic ice force polar wildlife far from their traditional habitats in search of food. Such ecological disruptions driven by environmental shifts are increasingly posing direct physical challenges to human settlements."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T02:58:37+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-6",
+        "sourceIndex": 10,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "USA",
+        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "publishedAt": "2026-12-22T05:27:20+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA於奧蘭多機場舉辦Artemis II登月攝影展",
+          "en": "NASA Launches 'Moon Joy' Artemis II Photography Exhibit at Orlando Airport"
+        },
+        "summary": {
+          "zh": "NASA在奧蘭多國際機場推出「Moon Joy」攝影展，展示Artemis II任務太空人的登月視角與個人感言。",
+          "en": "NASA has unveiled a new photography exhibit at Orlando International Airport featuring images and reflections from the Artemis II crew."
+        },
+        "content": {
+          "zh": "NASA近日在佛羅里達州奧蘭多國際機場推出名為「Moon Joy」的攝影展，透過Artemis II任務太空人的視角，向大眾展示月球的壯麗景象。展覽內容包含太空人親自挑選的攝影作品，並搭配他們對深空探索的個人感言，旨在激發公眾對太空科技與未來登月任務的興趣。 此展覽不僅是科普教育的推廣，更象徵著美國在重返月球計畫上的進展。透過與大眾頻繁的互動,NASA希望提升Artemis計畫的能見度，並為未來的商業航太合作與深空探索技術的普及化鋪路，展現科技在連結人類夢想與科學探索上的重要價值。",
+          "en": "NASA has unveiled 'Moon Joy,' a new photography exhibit at Orlando International Airport, offering travelers a unique glimpse into the Artemis II mission. The display features a curated collection of lunar images selected by the crew, accompanied by their personal reflections on deep space exploration. This initiative serves as both a public outreach effort and a celebration of the ongoing Artemis program. By bringing the wonders of space closer to the public, NASA aims to foster excitement for future lunar missions and highlight the role of advanced aerospace technology in bridging the gap between human ambition and scientific discovery."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "publishedAt": "2026-12-22T05:27:20+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-fallback-5-bbc_africa",
+        "sourceIndex": 13,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+          "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+          "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-22-fallback-6-rnz_oceania",
+        "sourceIndex": 4,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "publishedAt": "2026-12-21T12:11:15+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭南島暴雨重創多條知名步道，護林員全力搶修迎客",
+          "en": "Storm-damaged Great Walks reopen ahead of summer rush"
+        },
+        "summary": {
+          "zh": "南島先前遭強風暴雨侵襲,Kepler、Routeburn等知名步道受損，經護林員搶修已陸續重新開放。",
+          "en": "Storm-damaged Great Walks in New Zealand's South Island have reopened ahead of the summer rush thanks to intensive ranger efforts."
+        },
+        "content": {
+          "zh": "紐西蘭南島先前遭受強烈暴雨與強風侵襲，導致多條指標性的登山步道，包括Kepler、Routeburn及Milford等「Great Walks」大受損害。為了迎接即將到來的夏季旅遊旺季，來自全國各地的護林員與工程團隊全力投入修復作業，清淤、修繕橋樑及清除倒樹，確保步道安全性達到開放標準。 此次風災與隨後的修復行動，凸顯了極端天氣事件對戶外旅遊基建的直接衝擊。隨著步道在夏季旅遊高峰前夕順利重開，不僅恢復了當地生態旅遊的運作動能，也再次提醒外界氣候變遷對自然保育區與觀光經濟帶來的維護挑戰，相關單位正持續檢視基礎設施的抗災韌性。",
+          "en": "Following intense rain and severe gales that lashed New Zealand's South Island, several iconic Great Walks—including the Kepler, Routeburn, and Milford tracks—suffered significant damage. Rangers and maintenance crews from across the country mobilized swiftly to clear debris, repair washed-out sections, and restore safety to these vital tourism routes just in time for the summer rush. This rapid recovery effort highlights both the vulnerability of natural infrastructure to extreme weather events and the critical importance of timely maintenance. Reopening these tracks safeguards the local eco-tourism economy while emphasizing the ongoing need to build climate resilience into national park management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "publishedAt": "2026-12-21T12:11:15+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-22-fallback-7-dol",
+        "sourceIndex": 12,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本",
+          "en": "US Department of Labor Proposes Association Health Plans to Lower Small Business Healthcare Costs"
+        },
+        "summary": {
+          "zh": "美國勞動部透過員工福利安全管理局提案，協助小型企業與自營商取得經濟實惠的健康保障。",
+          "en": "The U.S. DOL proposed a rule to allow small businesses and self-employed individuals to join association health plans for better purchasing power."
+        },
+        "content": {
+          "zh": "美國勞動部於2026年12月21日發布一項擬議規則，旨在透過協會健康計畫(Association Health Plans),使小型企業及自營工作者能夠更容易聯合起來提供負擔得起的健康保險。該提案由勞動部屬下的員工福利安全管理局負責推動，期盼藉此擴大中小企業的採購優勢與行政效率。 長期以來，大型企業享有更具彈性的團體健康保險方案，而小企業與個體戶則常面臨高昂保費負擔。新規若順利落實，將賦予小型雇主類同大企業的議價能力與方案設計彈性，有助於減輕美國基層企業的營運成本壓力，並提升勞工的醫療保障覆蓋率。",
+          "en": "The U.S. Department of Labor announced a proposed rule to help small businesses and self-employed individuals secure affordable health coverage through association health plans. Issued by the Employee Benefits Security Administration, the proposal grants smaller employers the purchasing power and administrative efficiencies typically reserved for larger corporations. By allowing small businesses to pool resources, the initiative aims to lower healthcare costs and provide greater plan-design flexibility, easing financial burdens for self-employed workers and small business owners across the nation."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/rss/releases.xml",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+          "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-22",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-22-1",
+        "sourceIndex": 12,
+        "sourceId": "un_news",
+        "region": "UN",
+        "continent": "Asia",
+        "country": "Global",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長",
+          "en": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General"
+        },
+        "summary": {
+          "zh": "聯合國安理會通過決議，建議由凱瑟琳·波拉德接任代理秘書長，填補領導空缺。",
+          "en": "The UN Security Council has adopted a resolution recommending Catherine Pollard as Caretaker Secretary-General during the ongoing leadership transition."
+        },
+        "content": {
+          "zh": "聯合國安理會近日正式通過了一項重要決議，建議大會任命凱瑟琳·波拉德(Catherine Pollard)出任聯合國代理秘書長。這項人事安排是在現任秘書長古特雷斯卸任交接期間所進行的過渡措施，旨在確保全球最高國際組織的行政運作與決策機制不會陷入癱瘓。 此項人事建議對於維持全球多邊外交與國際事務的穩定具有關鍵意義。隨著地緣政治衝突不斷升溫與各項全球危機的疊加，聯合國能否維持高效的協調與斡旋功能，直接牽動著國際社會對集體安全機制的信任。波拉德的上任將有助於在領導層過渡期內維持組織運作的連續性。",
+          "en": "The United Nations Security Council recently adopted a resolution recommending Catherine Pollard to serve as the Caretaker Secretary-General. This appointment acts as a crucial transitional measure during the leadership succession period following the tenure of António Guterres. Ensuring a seamless administrative handover is vital for maintaining global multilateral diplomacy and addressing overlapping international crises. As geopolitical tensions rise worldwide, the continuous and stable operation of the United Nations remains essential for upholding international collective security, mediating conflicts, and preserving the global community's trust in multilateral institutions during times of leadership transition."
+        },
+        "source": {
+          "id": "un_news",
+          "name": "UN News",
+          "zh": "UN News",
+          "en": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "attribution": "UN News；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-2",
+        "sourceIndex": 26,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "TW",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+        "publishedAt": "2026-12-19T17:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價",
+          "en": "CPC Taiwan keeps fuel prices unchanged with ongoing subsidies to stabilize domestic costs"
+        },
+        "summary": {
+          "zh": "台灣中油宣佈汽柴油價格維持不變，透過大量吸收價差持續執行油價凍漲政策。",
+          "en": "CPC Taiwan announced that retail fuel prices will remain unchanged, absorbing significant costs to maintain domestic price stability."
+        },
+        "content": {
+          "zh": "面對國際油價持續震盪與中東海域供應隱憂，台灣中油公司宣佈汽柴油價格維持不調整,92無鉛汽油維持每公升31.2元、95無鉛汽油32.7元。為照顧國內民生與平穩物價，政府持續透過貨物稅減徵與中油專案加碼吸收，累計汽柴油共吸收數十億元價差，創下多次凍漲紀錄。 此項油價平穩措施直接減輕了國內運輸、物流及一般家庭的燃油支出負擔。在全球能源市場高度不確定、通膨壓力仍存的環境下，國內油價凍漲有助於緩解輸入型通膨的衝擊，維持國內物價的穩定，對保護基層民生經濟發揮了關鍵的調節作用。",
+          "en": "Facing ongoing volatility in international oil markets and supply uncertainties in the Middle East, CPC Taiwan announced that domestic retail fuel prices will remain unchanged. To protect public livelihood and stabilize domestic living costs, the government and CPC have continued to absorb significant price differences through lowered commodity taxes and special stabilization funds, maintaining a freeze on retail prices. This timely intervention directly alleviates financial burdens on local transportation, logistics, and households. Amid persistent global inflation and energy market unpredictability, keeping domestic fuel prices stable plays a critical role in curbing imported inflation and shielding the domestic economy from external cost shocks."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "publishedAt": "2026-12-19T17:00:00+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-3",
+        "sourceIndex": 20,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "IS",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T02:58:37+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "冰島發生罕見北極熊目擊事件並遭格殺，引發生態與安全辯論",
+          "en": "Two polar bears killed in Iceland after rare sighting in country"
+        },
+        "summary": {
+          "zh": "冰島罕見出現北極熊蹤跡，因被當地警方認定具高度威脅而將母子兩隻北極熊擊斃。",
+          "en": "Two polar bears, believed to be a mother and cub, were shot and killed in Iceland after being categorized as unpredictable predators."
+        },
+        "content": {
+          "zh": "北歐國家冰島近期發生了極為罕見的野生動物事件，一對被認為是母子檔的北極熊在當地海岸被發現。由於冰島並非北極熊的自然棲息地，牠們的出現引發了當地居民的高度關注與安全憂慮。在評估現場狀況後，當地警方與相關單位以「難以預測的危險掠食者」為由，最終將這兩隻北極熊開槍擊斃。 這起事件不僅在當地社會引發關於野生動物保育與人類安全的辯論，也反映出氣候變遷導致北極冰層融化，正迫使北極熊等極地動物游向更遠的非傳統棲息地尋找食物。極端環境變遷帶來的生態危機，正逐漸對人類居住區構成直接的物理挑戰。",
+          "en": "Iceland experienced a rare wildlife incident recently as a mother polar bear and her cub were spotted onshore. Because Iceland is not a natural habitat for polar bears, their appearance sparked significant local safety concerns. After assessing the situation, local police and authorities categorized the animals as unpredictable predators and shot them dead. This event has ignited debates over wildlife conservation and human safety, while also reflecting how climate change and melting Arctic ice force polar wildlife far from their traditional habitats in search of food. Such ecological disruptions driven by environmental shifts are increasingly posing direct physical challenges to human settlements."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T02:58:37+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-6",
+        "sourceIndex": 10,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "USA",
+        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "publishedAt": "2026-12-22T05:27:20+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "NASA於奧蘭多機場舉辦Artemis II登月攝影展",
+          "en": "NASA Launches 'Moon Joy' Artemis II Photography Exhibit at Orlando Airport"
+        },
+        "summary": {
+          "zh": "NASA在奧蘭多國際機場推出「Moon Joy」攝影展，展示Artemis II任務太空人的登月視角與個人感言。",
+          "en": "NASA has unveiled a new photography exhibit at Orlando International Airport featuring images and reflections from the Artemis II crew."
+        },
+        "content": {
+          "zh": "NASA近日在佛羅里達州奧蘭多國際機場推出名為「Moon Joy」的攝影展，透過Artemis II任務太空人的視角，向大眾展示月球的壯麗景象。展覽內容包含太空人親自挑選的攝影作品，並搭配他們對深空探索的個人感言，旨在激發公眾對太空科技與未來登月任務的興趣。 此展覽不僅是科普教育的推廣，更象徵著美國在重返月球計畫上的進展。透過與大眾頻繁的互動,NASA希望提升Artemis計畫的能見度，並為未來的商業航太合作與深空探索技術的普及化鋪路，展現科技在連結人類夢想與科學探索上的重要價值。",
+          "en": "NASA has unveiled 'Moon Joy,' a new photography exhibit at Orlando International Airport, offering travelers a unique glimpse into the Artemis II mission. The display features a curated collection of lunar images selected by the crew, accompanied by their personal reflections on deep space exploration. This initiative serves as both a public outreach effort and a celebration of the ongoing Artemis program. By bringing the wonders of space closer to the public, NASA aims to foster excitement for future lunar missions and highlight the role of advanced aerospace technology in bridging the gap between human ambition and scientific discovery."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "publishedAt": "2026-12-22T05:27:20+08:00",
+          "accessedAt": "2026-12-22T12:12:01+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-22-fallback-5-bbc_africa",
+        "sourceIndex": 13,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "SO",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T15:27:23+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
+          "en": "US says thousands of Somali refugees could be deported"
+        },
+        "summary": {
+          "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
+          "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
+        },
+        "content": {
+          "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
+          "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:27:23+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-22-fallback-6-rnz_oceania",
+        "sourceIndex": 4,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "NZ",
+        "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+        "publishedAt": "2026-12-21T12:11:15+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "紐西蘭南島暴雨重創多條知名步道，護林員全力搶修迎客",
+          "en": "Storm-damaged Great Walks reopen ahead of summer rush"
+        },
+        "summary": {
+          "zh": "南島先前遭強風暴雨侵襲,Kepler、Routeburn等知名步道受損，經護林員搶修已陸續重新開放。",
+          "en": "Storm-damaged Great Walks in New Zealand's South Island have reopened ahead of the summer rush thanks to intensive ranger efforts."
+        },
+        "content": {
+          "zh": "紐西蘭南島先前遭受強烈暴雨與強風侵襲，導致多條指標性的登山步道，包括Kepler、Routeburn及Milford等「Great Walks」大受損害。為了迎接即將到來的夏季旅遊旺季，來自全國各地的護林員與工程團隊全力投入修復作業，清淤、修繕橋樑及清除倒樹，確保步道安全性達到開放標準。 此次風災與隨後的修復行動，凸顯了極端天氣事件對戶外旅遊基建的直接衝擊。隨著步道在夏季旅遊高峰前夕順利重開，不僅恢復了當地生態旅遊的運作動能，也再次提醒外界氣候變遷對自然保育區與觀光經濟帶來的維護挑戰，相關單位正持續檢視基礎設施的抗災韌性。",
+          "en": "Following intense rain and severe gales that lashed New Zealand's South Island, several iconic Great Walks—including the Kepler, Routeburn, and Milford tracks—suffered significant damage. Rangers and maintenance crews from across the country mobilized swiftly to clear debris, repair washed-out sections, and restore safety to these vital tourism routes just in time for the summer rush. This rapid recovery effort highlights both the vulnerability of natural infrastructure to extreme weather events and the critical importance of timely maintenance. Reopening these tracks safeguards the local eco-tourism economy while emphasizing the ongoing need to build climate resilience into national park management."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "publishedAt": "2026-12-21T12:11:15+08:00",
+          "accessedAt": "2026-12-21T12:54:18+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-21",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      },
+      {
+        "id": "2026-12-22-fallback-7-dol",
+        "sourceIndex": 12,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "US",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-21T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本",
+          "en": "US Department of Labor Proposes Association Health Plans to Lower Small Business Healthcare Costs"
+        },
+        "summary": {
+          "zh": "美國勞動部透過員工福利安全管理局提案，協助小型企業與自營商取得經濟實惠的健康保障。",
+          "en": "The U.S. DOL proposed a rule to allow small businesses and self-employed individuals to join association health plans for better purchasing power."
+        },
+        "content": {
+          "zh": "美國勞動部於2026年12月21日發布一項擬議規則，旨在透過協會健康計畫(Association Health Plans),使小型企業及自營工作者能夠更容易聯合起來提供負擔得起的健康保險。該提案由勞動部屬下的員工福利安全管理局負責推動，期盼藉此擴大中小企業的採購優勢與行政效率。 長期以來，大型企業享有更具彈性的團體健康保險方案，而小企業與個體戶則常面臨高昂保費負擔。新規若順利落實，將賦予小型雇主類同大企業的議價能力與方案設計彈性，有助於減輕美國基層企業的營運成本壓力，並提升勞工的醫療保障覆蓋率。",
+          "en": "The U.S. Department of Labor announced a proposed rule to help small businesses and self-employed individuals secure affordable health coverage through association health plans. Issued by the Employee Benefits Security Administration, the proposal grants smaller employers the purchasing power and administrative efficiencies typically reserved for larger corporations. By allowing small businesses to pool resources, the initiative aims to lower healthcare costs and provide greater plan-design flexibility, easing financial burdens for self-employed workers and small business owners across the nation."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/rss/releases.xml",
+          "publishedAt": "2026-12-21T20:00:00+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+          "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-22",
+        "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「聯合國安理會建議凱瑟琳·波拉德擔任代理秘書長」影響區域安全與供應鏈風險，（聯合國安理會通過決議，建議由凱瑟琳·波拉德接任代理秘書長，填補領導空缺。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】「台灣中油維持汽柴油價格不調整，連續凍漲助平穩國內物價」與能源供應和物價有關，（台灣中油宣佈汽柴油價格維持不變，透過大量吸收價差持續執行油價凍漲政策。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【無直接關聯】本版沒有金融與貿易主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "tech": "【間接影響】「NASA於奧蘭多機場舉辦Artemis II登月攝影展」關係到科技與供應鏈布局，（NASA在奧蘭多國際機場推出「Moon Joy」攝影展，展示Artemis II任務太空人的登月視角與個人感言。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"Security Council recommends Catherine Pollard as Caretaker UN Secretary-General\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"CPC Taiwan keeps fuel prices unchanged with ongoing subsidies to stabilize domestic costs\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "tech": "[Indirect impact] This edition's story \"NASA Launches 'Moon Joy' Artemis II Photography Exhibit at Orlando Airport\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 3,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-22",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-22T07:12:22+08:00",
     "date": "2026-12-22",
     "hook": "本版重點：美方針對中美洲及加勒比海國家祭出簽證限制，防範中共擴大施壓與貪腐；美國勞動部推動新法規，放寬小型企業合組健保計畫以降低醫療成本；經濟部推動460億元特別預算，協助台灣產業因應美國關稅衝擊。",
