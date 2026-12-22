@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
-"""Post-build checks for TransBrief (standard library only).
+"""Post-build checks for TransBrief (standard library only)."""
 
-Runs after `npm run build`, before commit/deploy.  Errors exit 1 so the
-previous edition stays live; missing audio only warns (narration must
-not block publishing).
-"""
 from __future__ import annotations
 
 import argparse
@@ -14,6 +10,7 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 REQUIRED_FILES = [
     "index.html", "impact.html", "support.html", "yesterday.html",
@@ -21,14 +18,18 @@ REQUIRED_FILES = [
     "app.js", "styles.css",
 ] + [f"news-{i}.html" for i in range(1, 8)]
 
-SOCIAL_MARKERS = ("youtube.com/@TransBriefDaily", "facebook.com/profile.php?id=61597968384284",
-                  "instagram.com/transbrief")
-
+SOCIAL_MARKERS = (
+    "youtube.com/@TransBriefDaily",
+    "facebook.com/profile.php?id=61597968384284",
+    "instagram.com/transbrief",
+)
 
 EXPECTED_AUDIO = (
     [f"news-{i}-{lang}.mp3" for i in range(1, 8) for lang in ("zh", "en")]
     + ["impact-zh.mp3", "impact-en.mp3"]
 )
+
+BASE_PATH = "/NEWS"
 
 
 def _parse_time(value: str) -> datetime | None:
@@ -38,112 +39,240 @@ def _parse_time(value: str) -> datetime | None:
         return None
     return parsed if parsed.tzinfo is not None else None
 
+def _resolve_local_ref(ref: str, dist: Path) -> Path | None:
+    """Resolve a local HTML reference safely inside the dist directory."""
+    parsed = urlsplit(ref)
 
-def check(dist: Path, news_path: Path, now: datetime | None = None,
-          max_age_minutes: float | None = None) -> tuple[list[str], list[str]]:
+    if parsed.scheme or parsed.netloc:
+        return None
+
+    path = unquote(parsed.path)
+
+    if not path:
+        return None
+
+    if path.startswith("/"):
+        if path == BASE_PATH or path == BASE_PATH + "/":
+            relative = ""
+        elif path.startswith(BASE_PATH + "/"):
+            relative = path[len(BASE_PATH) + 1:]
+        else:
+            return dist / "__invalid_external_root_path__"
+    else:
+        relative = path
+
+    root = dist.resolve()
+    target = (root / relative).resolve()
+
+    try:
+        target.relative_to(root)
+    except ValueError:
+        return dist / "__invalid_path__"
+
+    if path.endswith("/") or not relative:
+        target = target / "index.html"
+
+    return target
+
+
+def check(
+    dist: Path,
+    news_path: Path,
+    now: datetime | None = None,
+    max_age_minutes: float | None = None,
+) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
+
     for name in REQUIRED_FILES:
         target = dist / name
         if not target.is_file() or target.stat().st_size == 0:
             errors.append(f"dist 缺少或空白：{name}")
+
     try:
         data = json.loads(news_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         return errors + [f"news.json 無法讀取：{exc}"], warnings
+
     stories = data.get("newsList") or data.get("stories") or []
+
     if len(stories) != 7:
         errors.append(f"news.json 必須 7 則，目前 {len(stories)} 則")
-    fallback_actual = sum(1 for s in stories if isinstance(s, dict) and s.get("isFallback"))
+
+    fallback_actual = sum(
+        1 for story in stories
+        if isinstance(story, dict) and story.get("isFallback")
+    )
+
     if int(data.get("fallbackCount") or 0) != fallback_actual:
-        errors.append(f"fallbackCount={data.get('fallbackCount')} 與實際補位 {fallback_actual} 不一致")
+        errors.append(
+            f"fallbackCount={data.get('fallbackCount')} "
+            f"與實際補位 {fallback_actual} 不一致"
+        )
+
     if fallback_actual > 3:
         errors.append(f"補位 {fallback_actual} 則超過上限 3 則")
+
     updated_raw = str(data.get("updatedAt") or "").strip()
+
     if not updated_raw:
         errors.append("news.json 缺少 updatedAt")
     else:
         updated_at = _parse_time(updated_raw)
+
         if updated_at is None:
-            errors.append(f"news.json updatedAt 格式錯誤或缺少時區：{updated_raw}")
+            errors.append(
+                f"news.json updatedAt 格式錯誤或缺少時區：{updated_raw}"
+            )
         else:
             current = now or datetime.now(timezone.utc)
             age = current - updated_at
+
             if age < timedelta(minutes=-10):
                 errors.append(f"news.json updatedAt 是未來時間：{updated_raw}")
-            elif max_age_minutes is not None and age > timedelta(minutes=max_age_minutes):
+            elif (
+                max_age_minutes is not None
+                and age > timedelta(minutes=max_age_minutes)
+            ):
                 errors.append(
                     f"news.json updatedAt 不是本次更新（{updated_raw}，"
-                    f"距今 {age.total_seconds() / 60:.0f} 分鐘，上限 {max_age_minutes:.0f} 分鐘）")
+                    f"距今 {age.total_seconds() / 60:.0f} 分鐘，"
+                    f"上限 {max_age_minutes:.0f} 分鐘）"
+                )
             elif age > timedelta(hours=24):
-                warnings.append(f"news.json updatedAt 距今超過 24 小時：{updated_raw}")
+                warnings.append(
+                    f"news.json updatedAt 距今超過 24 小時：{updated_raw}"
+                )
+
     for story in stories:
         if not isinstance(story, dict):
             errors.append("news.json 有非物件的新聞項目")
             continue
-        for field in ("title", "summary", "content", "category", "source", "url"):
+
+        for field in (
+            "title", "summary", "content",
+            "category", "source", "url",
+        ):
             if not story.get(field):
-                errors.append(f"新聞 {story.get('id', '?')} 缺少欄位 {field}")
+                errors.append(
+                    f"新聞 {story.get('id', '?')} 缺少欄位 {field}"
+                )
+
     ga_id = os.environ.get("GA_MEASUREMENT_ID", "").strip()
+
     for html_file in sorted(dist.glob("*.html")):
-        text = html_file.read_text(encoding="utf-8", errors="replace")
-        if "<title>" not in text:
+        html_text = html_file.read_text(
+            encoding="utf-8",
+            errors="replace",
+        )
+
+        if "<title>" not in html_text:
             errors.append(f"{html_file.name} 缺少 <title>")
-        if "\ufffd" in text:
+
+        if "\ufffd" in html_text:
             errors.append(f"{html_file.name} 含亂碼替代字元")
-        for ref in re.findall(r'(?:href|src)="([^"#]+)"', text):
-            if ref.startswith(("http://", "https://", "mailto:", "data:", "//")):
+
+        for ref in re.findall(
+            r'(?:href|src)="([^"]+)"',
+            html_text,
+        ):
+            if ref.startswith((
+                "http://", "https://", "mailto:",
+                "data:", "//", "javascript:",
+            )):
                 continue
-            local = ref.split("?")[0].split("#")[0]
-            if local and not (dist / local).exists():
-                errors.append(f"{html_file.name} 連結指向不存在檔案：{ref}")
-        if ga_id and "googletagmanager.com/gtag" not in text:
+
+            target = _resolve_local_ref(ref, dist)
+
+            if target is not None and not target.exists():
+                errors.append(
+                    f"{html_file.name} 連結指向不存在檔案：{ref}"
+                )
+
+        if ga_id and "googletagmanager.com/gtag" not in html_text:
             errors.append(f"{html_file.name} 缺少 GA 代碼")
+
     index = dist / "index.html"
+
     if index.is_file():
-        text = index.read_text(encoding="utf-8", errors="replace")
-        if "watermark" not in text:
+        html_text = index.read_text(
+            encoding="utf-8",
+            errors="replace",
+        )
+
+        if "watermark" not in html_text:
             errors.append("index.html 缺少浮水印")
+
         for marker in SOCIAL_MARKERS:
-            if marker not in text:
+            if marker not in html_text:
                 errors.append(f"index.html 缺少社群連結 {marker}")
+
     audio_dir = dist / "assets" / "audio"
+
     missing_audio = [
         name for name in EXPECTED_AUDIO
-        if not (audio_dir / name).is_file() or (audio_dir / name).stat().st_size == 0
+        if not (audio_dir / name).is_file()
+        or (audio_dir / name).stat().st_size == 0
     ]
+
     if missing_audio:
         warnings.append(
-            f"音檔警告：應有 {len(EXPECTED_AUDIO)} 個（7 則中英文＋台灣影響中英文），"
-            f"缺少或空白 {len(missing_audio)} 個：{', '.join(missing_audio)}（不擋發布）")
+            f"音檔警告：應有 {len(EXPECTED_AUDIO)} 個"
+            f"（7 則中英文＋台灣影響中英文），"
+            f"缺少或空白 {len(missing_audio)} 個："
+            f"{', '.join(missing_audio)}（不擋發布）"
+        )
+
     return errors, warnings
 
 
 def main() -> int:
     parser = argparse.ArgumentParser()
+
     parser.add_argument("--dist", default="dist")
     parser.add_argument("--news", default="news.json")
-    parser.add_argument("--max-age-minutes", type=float, default=None,
-                        help="新聞更新流程使用：updatedAt 超過此分鐘數視為非本次更新")
+    parser.add_argument(
+        "--max-age-minutes",
+        type=float,
+        default=None,
+        help="新聞更新流程使用：updatedAt 超過此分鐘數視為非本次更新",
+    )
+
     args = parser.parse_args()
-    errors, warnings = check(Path(args.dist), Path(args.news),
-                             max_age_minutes=args.max_age_minutes)
+
+    errors, warnings = check(
+        Path(args.dist),
+        Path(args.news),
+        max_age_minutes=args.max_age_minutes,
+    )
+
     for warning in warnings:
         print(f"WARN: {warning}")
+
     summary = os.environ.get("GITHUB_STEP_SUMMARY", "").strip()
+
     if summary:
         try:
             with open(summary, "a", encoding="utf-8") as fh:
-                fh.write(f"- check_build：錯誤 {len(errors)}、警告 {len(warnings)}\n")
+                fh.write(
+                    f"- check_build：錯誤 {len(errors)}、"
+                    f"警告 {len(warnings)}\n"
+                )
                 for item in warnings:
                     fh.write(f"  - {item}\n")
         except OSError:
             pass
+
     if errors:
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
-        print(f"FAIL: check_build 發現 {len(errors)} 個錯誤，保留上一版", file=sys.stderr)
+
+        print(
+            f"FAIL: check_build 發現 {len(errors)} 個錯誤，保留上一版",
+            file=sys.stderr,
+        )
         return 1
+
     print("PASS: check_build 全部通過")
     return 0
 
