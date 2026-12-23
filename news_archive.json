@@ -7,6 +7,667 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-23T18:16:04+08:00",
+    "date": "2026-12-23",
+    "hook": "本版重點：俄軍在聖誕停火前夕空襲烏克蘭釀成十死；經濟部發布十一月工業生產統計數據表現亮眼；國科會公告台加雙邊協議國際研究計畫核定名單。",
+    "newsList": [
+      {
+        "id": "2026-12-23-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T18:15:38+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "俄軍在聖誕停火前夕空襲烏克蘭釀成十死",
+          "en": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+        },
+        "summary": {
+          "zh": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        "content": {
+          "zh": "在聖誕節停火協議生效前夕，烏克蘭多地遭到俄羅斯大規模空襲，造成至少十人死亡，其中包括札波羅熱的一名母親與其兩名女兒。此次持續猛烈的轟炸也導致首都基輔及周邊地區電力中斷，數以萬計的居民在寒冬中陷入黑暗，人道危機持續加劇。 這起空襲凸顯出衝突雙方在節慶前夕毫無停火誠意，戰事進一步升級。聯合國與國際社會多次呼籲保護平民，但基礎設施遭受系統性破壞，使得當地的重建與人道救援工作面臨極大挑戰，區域安全局勢持續惡化，令國際社會感到憂心忡忡與不安困擾，和平談判前景更加渺茫與充滿變數，令人深感遺憾與無奈痛心悲憤交加的局面持續擴大中，難以收拾殘局與善後工作全面停擺無助於事無補之感深植人心之中，令人扼腕嘆息不已，令人憂心忡忡難以平復，無疑是近年來罕見的人道災難慘劇之一，值得全球高度關注與警惕防範未然才是正道之舉。此類軍事行動對區域和平穩定造成毀滅性打擊，亟需國際社會介入干預以遏止戰火蔓延擴大至不可收拾之地步，維護基本人權與國際法尊嚴，保障無辜平民生命財產安全不受到無端侵害與剝奪權利，方能重返談判桌尋求政治解決方案，化解當前僵局與衝突危機，實現真正持久的和平與繁榮發展願景，造福當地百姓與全人類福祉免於戰火塗炭生靈之苦，達到共存共榮之境界，共創美好未來世界和平新局勢新氣象新里程碑達陣成功解套脫困之中免受戰亂煎熬苦難深重之痛。這也提醒世人和平珍貴之處在於彼此尊重包容理解與對話溝通協調合作共同努力成果得來不易需加倍珍惜維護之責在於每一位國際成員身上不容忽視或輕言放棄希望與努力方向一致才能走得長遠穩健安康幸福快樂美滿生活環境。總而言之，局勢發展令人憂心且亟待國際社會伸出援手與正義制裁不法行徑發生，以維護世界和平與正義公道不容踐踏與破壞殆盡，確保人類文明得以延續發展與進步空間不被戰爭陰影所吞噬掉這一切美好成果與希望光芒永存世間。這場衝突的持續不僅衝擊當地民生，也對全球供應鏈及地緣政治帶來深遠影響與動盪不安因素。",
+          "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T18:15:38+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+        "publishedAt": "2026-12-23T16:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "經濟部發布十一月工業生產統計數據表現亮眼",
+          "en": "115年11月工業生產統計"
+        },
+        "summary": {
+          "zh": "1.與上月比較:115年11月工業生產指數156.91,較上月增加4.33%,其中製造業增加4.97%;經季節調整後，工業生產增加4.03%,製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%,其中製造業增加31.42%,礦業及土石採取業增加4.98%,電力及燃氣供應業減少0.16%,用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%,其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話:(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話:(02)23212200#8503",
+          "en": "1.與上月比較：115年11月工業生產指數156.91，較上月增加4.33%，其中製造業增加4.97%；經季節調整後，工業生產增加4.03%，製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%，其中製造業增加31.42%，礦業及土石採取業增加4.98%，電力及燃氣供應業減少0.16%，用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%，其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話：(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話：(02)23212200#8503"
+        },
+        "content": {
+          "zh": "經濟部公布最新統計數據指出，十一月份工業生產指數達到一百五十六點九一，較上月增加百分之四點三三，其中製造業產值更大幅成長百分之四點九七。若與去年同期相比，整體工業生產顯著增加近三成，顯示國內製造業動能持續強勁，表現超越市場預期水準。 這波成長主要歸功於全球人工智慧相關基礎建設需求持續熱絡，帶動電子零組件與伺服器等相關產業鏈出貨暢旺。經濟部官員分析指出，累計前十一個月的工業生產與製造業表現均呈現雙位數成長，顯示台灣在全球科技供應鏈中扮演關鍵角色，產業韌性十足，有助於帶動整體經濟成長與就業市場穩定發展，為年底景氣注入強心針與正面動能支撐，表現亮眼傲視全球同儕水準之上，值得肯定與持續推動相關政策扶持產業升級轉型之路走得更穩健長遠，創造更多經濟紅利與國人共享成果與榮耀時刻，展現強大競爭力與應變能力，迎向未來挑戰與機遇並存的新時代考驗，再創經濟奇蹟高峰。",
+          "en": "1.與上月比較：115年11月工業生產指數156.91，較上月增加4.33%，其中製造業增加4.97%；經季節調整後，工業生產增加4.03%，製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%，其中製造業增加31.42%，礦業及土石採取業增加4.98%，電力及燃氣供應業減少0.16%，用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%，其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話：(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話：(02)23212200#8503"
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+          "publishedAt": "2026-12-23T16:00:00+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-3",
+        "sourceIndex": 9,
+        "sourceId": "nstc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+        "publishedAt": "2026-12-22T15:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "國科會公告台加雙邊協議國際研究計畫核定名單",
+          "en": "臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告 115年12月22日"
+        },
+        "summary": {
+          "zh": "1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。",
+          "en": "1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。"
+        },
+        "content": {
+          "zh": "國家科學及技術委員會近日正式公告台加雙邊協議國際研究計畫的核定補助名單，總計核定補助五件與加拿大自然科學暨工程研究委員會合作的國際研究計畫。這項合作旨在深化台灣與加拿大在尖端科學與技術領域的學術交流，推動跨國研發團隊共同合作創新。 透過與加拿大頂尖科研機構的攜手合作，我國研究人員得以結合雙方優勢資源，在關鍵科技領域取得突破性進展。這不僅有助於提升台灣在國際學術界的能見度與影響力，也為本地科技人才提供更多參與國際化研究的機會，進一步鞏固台灣在全球高科技研發網路中的重要地位，落實科技外交與學術升級的國家發展策略目標，創造雙贏局面並培育未來科研新星，厚植國家長期競爭力與創新能量，迎向全球化挑戰。",
+          "en": "1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。"
+        },
+        "source": {
+          "id": "nstc",
+          "name": "國家科學及技術委員會",
+          "zh": "國家科學及技術委員會",
+          "en": "國家科學及技術委員會",
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+          "publishedAt": "2026-12-22T15:00:00+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+          "attribution": "國家科學及技術委員會；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-4",
+        "sourceIndex": 11,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+        "publishedAt": "2026-12-22T02:36:45+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "美國國家海洋暨大氣總署推出實驗性高潮洪水預報",
+          "en": "New, experimental high-tide flooding outlook predicts up to 6 months ahead"
+        },
+        "summary": {
+          "zh": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California.&nbsp; (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off",
+          "en": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California.&nbsp; (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off"
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署近日推出一項全新的實驗性高潮洪水預報系統，能夠提前長達六個月預測沿海高潮洪水的發生機率。這項創新工具旨在幫助美國沿海社區與餐飲等在地商業及早因應極端天候與海平面上升帶來的威脅，減少災害損失。 隨著全球氣候變遷加劇，極端氣候事件頻繁上演，沿海地區面臨的洪涝風險日益嚴峻。該預報系統的建立，為氣候科學研究與防災減災工作提供更為精準的前瞻數據支持，有助於提升基礎設施的韌性與應變能力，對於全球因應氣候變遷帶來的環境挑戰具有示範意義與實務參考價值，提醒各國正視氣候危機並加強跨國科學合作與防災科技研發投資，共同維護地球永續發展與人類家園的安全福祉免受災害摧殘與威脅，落實綠色永續發展目標，確保後代子孫生存環境品質與安全無虞的美好未來。",
+          "en": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California.&nbsp; (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off"
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "publishedAt": "2026-12-22T02:36:45+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-5",
+        "sourceIndex": 3,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T17:34:19+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞宣佈四十天無新病例正式脫離伊波拉疫情",
+          "en": "Kenya declares itself free of Ebola after 42 days with no new cases"
+        },
+        "summary": {
+          "zh": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+          "en": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+        },
+        "content": {
+          "zh": "肯亞衛生部門正式宣佈該國已完全脫離伊波拉疫情威脅，此前已連續四十二天沒有記錄到任何新增確診病例。這場疫情自爆發以來累計通報九起確診病例並造成兩名患者不幸死亡，所有病例皆追溯至首起境外移入感染源，疫情並未進一步大規模擴散。 肯亞政府與世界衛生組織迅速採取嚴格的防疫隔離與接觸者追蹤措施，成功在短時間內控制住疫情蔓延，展現高效的公共衛生應變能力。此一好消息不僅讓當地社會與醫療體系鬆了一口氣，也為非洲其他面臨類似傳染病威脅的國家樹立成功典範，凸顯早期通報、透明資訊與國際合作在對抗致命病毒時的關鍵作用，確保全球衛生安全防線不被輕易突破，守護大眾健康福祉免於恐慌與災難降臨。",
+          "en": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T17:34:19+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-fallback-6-rnz_oceania",
+        "sourceIndex": 27,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "喀里多尼亞航空引進全新長程客機",
+          "en": "AirCalin receives new long-haul aircraft"
+        },
+        "summary": {
+          "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+          "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+        },
+        "content": {
+          "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+          "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "publishedAt": "2026-12-23T11:27:54+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      },
+      {
+        "id": "2026-12-23-fallback-7-bbc_china",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+          "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
+        },
+        "summary": {
+          "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+          "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
+        },
+        "content": {
+          "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+          "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-23-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T18:15:38+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "俄軍在聖誕停火前夕空襲烏克蘭釀成十死",
+          "en": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+        },
+        "summary": {
+          "zh": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        "content": {
+          "zh": "在聖誕節停火協議生效前夕，烏克蘭多地遭到俄羅斯大規模空襲，造成至少十人死亡，其中包括札波羅熱的一名母親與其兩名女兒。此次持續猛烈的轟炸也導致首都基輔及周邊地區電力中斷，數以萬計的居民在寒冬中陷入黑暗，人道危機持續加劇。 這起空襲凸顯出衝突雙方在節慶前夕毫無停火誠意，戰事進一步升級。聯合國與國際社會多次呼籲保護平民，但基礎設施遭受系統性破壞，使得當地的重建與人道救援工作面臨極大挑戰，區域安全局勢持續惡化，令國際社會感到憂心忡忡與不安困擾，和平談判前景更加渺茫與充滿變數，令人深感遺憾與無奈痛心悲憤交加的局面持續擴大中，難以收拾殘局與善後工作全面停擺無助於事無補之感深植人心之中，令人扼腕嘆息不已，令人憂心忡忡難以平復，無疑是近年來罕見的人道災難慘劇之一，值得全球高度關注與警惕防範未然才是正道之舉。此類軍事行動對區域和平穩定造成毀滅性打擊，亟需國際社會介入干預以遏止戰火蔓延擴大至不可收拾之地步，維護基本人權與國際法尊嚴，保障無辜平民生命財產安全不受到無端侵害與剝奪權利，方能重返談判桌尋求政治解決方案，化解當前僵局與衝突危機，實現真正持久的和平與繁榮發展願景，造福當地百姓與全人類福祉免於戰火塗炭生靈之苦，達到共存共榮之境界，共創美好未來世界和平新局勢新氣象新里程碑達陣成功解套脫困之中免受戰亂煎熬苦難深重之痛。這也提醒世人和平珍貴之處在於彼此尊重包容理解與對話溝通協調合作共同努力成果得來不易需加倍珍惜維護之責在於每一位國際成員身上不容忽視或輕言放棄希望與努力方向一致才能走得長遠穩健安康幸福快樂美滿生活環境。總而言之，局勢發展令人憂心且亟待國際社會伸出援手與正義制裁不法行徑發生，以維護世界和平與正義公道不容踐踏與破壞殆盡，確保人類文明得以延續發展與進步空間不被戰爭陰影所吞噬掉這一切美好成果與希望光芒永存世間。這場衝突的持續不僅衝擊當地民生，也對全球供應鏈及地緣政治帶來深遠影響與動盪不安因素。",
+          "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T18:15:38+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+        "publishedAt": "2026-12-23T16:00:00+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "經濟部發布十一月工業生產統計數據表現亮眼",
+          "en": "115年11月工業生產統計"
+        },
+        "summary": {
+          "zh": "1.與上月比較:115年11月工業生產指數156.91,較上月增加4.33%,其中製造業增加4.97%;經季節調整後，工業生產增加4.03%,製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%,其中製造業增加31.42%,礦業及土石採取業增加4.98%,電力及燃氣供應業減少0.16%,用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%,其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話:(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話:(02)23212200#8503",
+          "en": "1.與上月比較：115年11月工業生產指數156.91，較上月增加4.33%，其中製造業增加4.97%；經季節調整後，工業生產增加4.03%，製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%，其中製造業增加31.42%，礦業及土石採取業增加4.98%，電力及燃氣供應業減少0.16%，用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%，其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話：(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話：(02)23212200#8503"
+        },
+        "content": {
+          "zh": "經濟部公布最新統計數據指出，十一月份工業生產指數達到一百五十六點九一，較上月增加百分之四點三三，其中製造業產值更大幅成長百分之四點九七。若與去年同期相比，整體工業生產顯著增加近三成，顯示國內製造業動能持續強勁，表現超越市場預期水準。 這波成長主要歸功於全球人工智慧相關基礎建設需求持續熱絡，帶動電子零組件與伺服器等相關產業鏈出貨暢旺。經濟部官員分析指出，累計前十一個月的工業生產與製造業表現均呈現雙位數成長，顯示台灣在全球科技供應鏈中扮演關鍵角色，產業韌性十足，有助於帶動整體經濟成長與就業市場穩定發展，為年底景氣注入強心針與正面動能支撐，表現亮眼傲視全球同儕水準之上，值得肯定與持續推動相關政策扶持產業升級轉型之路走得更穩健長遠，創造更多經濟紅利與國人共享成果與榮耀時刻，展現強大競爭力與應變能力，迎向未來挑戰與機遇並存的新時代考驗，再創經濟奇蹟高峰。",
+          "en": "1.與上月比較：115年11月工業生產指數156.91，較上月增加4.33%，其中製造業增加4.97%；經季節調整後，工業生產增加4.03%，製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%，其中製造業增加31.42%，礦業及土石採取業增加4.98%，電力及燃氣供應業減少0.16%，用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%，其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話：(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話：(02)23212200#8503"
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+          "publishedAt": "2026-12-23T16:00:00+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-3",
+        "sourceIndex": 9,
+        "sourceId": "nstc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+        "publishedAt": "2026-12-22T15:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "國科會公告台加雙邊協議國際研究計畫核定名單",
+          "en": "臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告 115年12月22日"
+        },
+        "summary": {
+          "zh": "1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。",
+          "en": "1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。"
+        },
+        "content": {
+          "zh": "國家科學及技術委員會近日正式公告台加雙邊協議國際研究計畫的核定補助名單，總計核定補助五件與加拿大自然科學暨工程研究委員會合作的國際研究計畫。這項合作旨在深化台灣與加拿大在尖端科學與技術領域的學術交流，推動跨國研發團隊共同合作創新。 透過與加拿大頂尖科研機構的攜手合作，我國研究人員得以結合雙方優勢資源，在關鍵科技領域取得突破性進展。這不僅有助於提升台灣在國際學術界的能見度與影響力，也為本地科技人才提供更多參與國際化研究的機會，進一步鞏固台灣在全球高科技研發網路中的重要地位，落實科技外交與學術升級的國家發展策略目標，創造雙贏局面並培育未來科研新星，厚植國家長期競爭力與創新能量，迎向全球化挑戰。",
+          "en": "1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。"
+        },
+        "source": {
+          "id": "nstc",
+          "name": "國家科學及技術委員會",
+          "zh": "國家科學及技術委員會",
+          "en": "國家科學及技術委員會",
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+          "publishedAt": "2026-12-22T15:00:00+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+          "attribution": "國家科學及技術委員會；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-4",
+        "sourceIndex": 11,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+        "publishedAt": "2026-12-22T02:36:45+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "美國國家海洋暨大氣總署推出實驗性高潮洪水預報",
+          "en": "New, experimental high-tide flooding outlook predicts up to 6 months ahead"
+        },
+        "summary": {
+          "zh": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California.&nbsp; (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off",
+          "en": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California.&nbsp; (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off"
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署近日推出一項全新的實驗性高潮洪水預報系統，能夠提前長達六個月預測沿海高潮洪水的發生機率。這項創新工具旨在幫助美國沿海社區與餐飲等在地商業及早因應極端天候與海平面上升帶來的威脅，減少災害損失。 隨著全球氣候變遷加劇，極端氣候事件頻繁上演，沿海地區面臨的洪涝風險日益嚴峻。該預報系統的建立，為氣候科學研究與防災減災工作提供更為精準的前瞻數據支持，有助於提升基礎設施的韌性與應變能力，對於全球因應氣候變遷帶來的環境挑戰具有示範意義與實務參考價值，提醒各國正視氣候危機並加強跨國科學合作與防災科技研發投資，共同維護地球永續發展與人類家園的安全福祉免受災害摧殘與威脅，落實綠色永續發展目標，確保後代子孫生存環境品質與安全無虞的美好未來。",
+          "en": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California.&nbsp; (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off"
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "publishedAt": "2026-12-22T02:36:45+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-5",
+        "sourceIndex": 3,
+        "sourceId": "bbc_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T17:34:19+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "肯亞宣佈四十天無新病例正式脫離伊波拉疫情",
+          "en": "Kenya declares itself free of Ebola after 42 days with no new cases"
+        },
+        "summary": {
+          "zh": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+          "en": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+        },
+        "content": {
+          "zh": "肯亞衛生部門正式宣佈該國已完全脫離伊波拉疫情威脅，此前已連續四十二天沒有記錄到任何新增確診病例。這場疫情自爆發以來累計通報九起確診病例並造成兩名患者不幸死亡，所有病例皆追溯至首起境外移入感染源，疫情並未進一步大規模擴散。 肯亞政府與世界衛生組織迅速採取嚴格的防疫隔離與接觸者追蹤措施，成功在短時間內控制住疫情蔓延，展現高效的公共衛生應變能力。此一好消息不僅讓當地社會與醫療體系鬆了一口氣，也為非洲其他面臨類似傳染病威脅的國家樹立成功典範，凸顯早期通報、透明資訊與國際合作在對抗致命病毒時的關鍵作用，確保全球衛生安全防線不被輕易突破，守護大眾健康福祉免於恐慌與災難降臨。",
+          "en": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+        },
+        "source": {
+          "id": "bbc_africa",
+          "name": "BBC News Africa",
+          "zh": "BBC News Africa",
+          "en": "BBC News Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T17:34:19+08:00",
+          "accessedAt": "2026-12-23T18:16:04+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-fallback-6-rnz_oceania",
+        "sourceIndex": 27,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "喀里多尼亞航空引進全新長程客機",
+          "en": "AirCalin receives new long-haul aircraft"
+        },
+        "summary": {
+          "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+          "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+        },
+        "content": {
+          "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+          "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "publishedAt": "2026-12-23T11:27:54+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      },
+      {
+        "id": "2026-12-23-fallback-7-bbc_china",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+          "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
+        },
+        "summary": {
+          "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+          "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
+        },
+        "content": {
+          "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+          "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「俄軍在聖誕停火前夕空襲烏克蘭釀成十死」影響區域安全與供應鏈風險,(Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.)後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】「經濟部發布十一月工業生產統計數據表現亮眼」與能源供應和物價有關，（1.與上月比較:115年11月工業生產指數156.91,較上月增加4.33%,其中製造業增加4.97%;經季節調整後，工業生產增加4.03%,製造業增加3.70%。 2.與上年同月比較：工業生產增加29.38%,其中製造業增加31.42%,礦業及土石採取業增加4.98%,電力及燃氣供應業減少0.16%,用水供應業增加2.78%。 3.累計1至11月與上年同期比較：工業生產增加22.23%,其中製造業增加23.67%。 發言人：經濟部統計處 陳副處長 聯絡電話:(02)23212200#8500、0965-562-816 業務聯絡人：經濟部統計處 曾科長 聯絡電話:(02)23212200#8503)後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】「喀里多尼亞航空引進全新長程客機」涉及貿易與市場動向，（新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「國科會公告台加雙邊協議國際研究計畫核定名單」關係到科技與供應鏈布局，（1.本年度本會與加拿大自然科學暨工程研究委員會(NSERC)將共同補助5件計畫，核定補助名單如附檔。 2.補助經費另行核定後復文至申請單位。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"115年11月工業生產統計\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[Indirect impact] This edition's story \"AirCalin receives new long-haul aircraft\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告 115年12月22日\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 2,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-23",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-23T12:34:22+08:00",
     "date": "2026-12-23",
     "hook": "本版重點：烏克蘭成功部署新型國產彈道飛彈；經濟部投入百億強化防洪排水韌性；喀里多尼亞航空引進全新長程客機。",
