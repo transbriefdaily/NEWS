@@ -195,6 +195,32 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     return errors
 
 
+def title_abbreviation_warnings(data: object) -> list[str]:
+    """Warn (never block) when a Chinese title still contains an English
+    abbreviation such as NOAA/NASA/MERS. The user rule (2026-12-23) is
+    titles in Chinese as much as possible; a slip must not stop an
+    edition from publishing, so this only surfaces a warning."""
+    warnings: list[str] = []
+    if not isinstance(data, dict):
+        return warnings
+    news_list = data.get("newsList")
+    if not isinstance(news_list, list):
+        return warnings
+    for index, item in enumerate(news_list, 1):
+        if not isinstance(item, dict):
+            continue
+        title = item.get("title")
+        zh = title.get("zh") if isinstance(title, dict) else None
+        if isinstance(zh, str):
+            found = re.findall(r"[A-Z]{2,}", zh)
+            if found:
+                warnings.append(
+                    f"newsList[{index}].title.zh 含英文縮寫 {'、'.join(found)}，"
+                    "應展開為中文名稱（如 NOAA→美國國家海洋暨大氣總署）"
+                )
+    return warnings
+
+
 def main() -> int:
     path = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else "news.json")
     allow = "--allow-unverified" in sys.argv[1:]
@@ -210,6 +236,8 @@ def main() -> int:
         print(f"FAIL: 無法讀取 {path}：{exc}")
         return 1
 
+    for warning in title_abbreviation_warnings(data):
+        print(f"WARNING: {warning}")
     errors = validate(data, allow_unverified=allow)
     if errors:
         print("FAIL: news.json 未通過驗證")
