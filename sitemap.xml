@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://transbriefdaily.github.io/NEWS/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://transbriefdaily.github.io/NEWS/today.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://transbriefdaily.github.io/NEWS/news-1.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://transbriefdaily.github.io/NEWS/news-2.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://transbriefdaily.github.io/NEWS/news-3.html</loc><lastmod>2026-12-23</lastmod></url>
@@ -10,4 +11,5 @@
   <url><loc>https://transbriefdaily.github.io/NEWS/news-7.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://transbriefdaily.github.io/NEWS/impact.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://transbriefdaily.github.io/NEWS/support.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://transbriefdaily.github.io/NEWS/yesterday.html</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>

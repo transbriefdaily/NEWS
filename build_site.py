@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import base64
 import json
 import os
 import re
@@ -110,7 +111,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("impact", "impact.html", "台灣影響"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
+    items = [("home", "index.html", "首頁"), ("today", "today.html", "今日重點"), ("impact", "impact.html", "台灣影響"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""
@@ -162,7 +163,7 @@ def player_html() -> str:
 
 def page_shell(title: str, description: str, body: str, active: str, path: str, edition_date: str, extra_structured_data: str = "") -> str:
     public_url = PUBLIC_ORIGIN if path == "/" else f"{PUBLIC_ORIGIN}{path.lstrip('/')}"
-    public_image_url = f"{PUBLIC_ORIGIN}assets/images/icon-256.webp"
+    public_image_url = f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"
     og_type = "website" if active in {"home", "support"} else "article"
     organization_json = json.dumps(
         {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/"]},
@@ -172,13 +173,13 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 <html lang="zh-Hant"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071120"><meta name="color-scheme" content="dark light">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="keywords" content="{SEO_KEYWORDS}"><link rel="canonical" href="{public_url}">
-<link rel="icon" href="assets/images/icon-128.webp" type="image/webp"><meta property="og:type" content="{og_type}"><meta property="og:url" content="{public_url}"><meta property="og:site_name" content="譯界簡報 TransBrief"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{public_image_url}"><meta property="og:image:alt" content="譯界簡報 TransBrief 標誌">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{public_image_url}">
+<link rel="icon" href="assets/images/icon-128.webp" type="image/webp"><meta property="og:type" content="{og_type}"><meta property="og:url" content="{public_url}"><meta property="og:site_name" content="譯界簡報 TransBrief"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{public_image_url}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="譯界簡報 TransBrief">
+<meta name="robots" content="max-image-preview:large"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{public_image_url}">
 <link rel="stylesheet" href="styles.min.css"><link rel="alternate" type="application/rss+xml" title="譯界簡報 TransBrief" href="feed.xml"><script type="application/ld+json">{organization_json}</script>{extra_structured_data}{analytics_tag()}
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}</div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="#" method="post"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def render_home(data: dict) -> str:
@@ -265,6 +266,15 @@ def render_impact(data: dict) -> str:
     return page_shell("譯界簡報｜台灣視角與在地影響", "整理今日國際新聞對台灣安全、能源、金融與科技供應鏈的觀察。", body, "impact", "/impact.html", data["editionDate"])
 
 
+def render_today(data: dict) -> str:
+    cards = "".join(
+        f'<article class="impact-card"><span>{esc(category_label(item))}</span><h2><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h2><p>{esc(item["summary"]["zh"])}</p></article>'
+        for idx, item in enumerate(data["newsList"], 1)
+    )
+    body = f"""<section class="story-page"><p class="eyebrow">TODAY · 今日重點</p><h1>今日重點</h1><p>{esc(data.get("hook") or "")}</p><div class="impact-grid">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a href="index.html">首頁</a>，台灣影響看<a href="impact.html">台灣影響</a>。</p></section>"""
+    return page_shell("譯界簡報｜今日重點", "今日重點：七則國際與台灣新聞一頁看懂，附台灣影響。", body, "today", "/today.html", data["editionDate"])
+
+
 def render_yesterday(data: dict) -> str:
     body = """<section class="story-page"><p class="eyebrow">YESTERDAY SHORT · 昨日重點短片</p><h1>昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a></div><p>今日最新新聞請看<a href="index.html">首頁</a>。</p></section>"""
     return page_shell("譯界簡報｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
@@ -298,7 +308,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html"] + [f"news-{idx}.html" for idx in range(1, 8)] + ["impact.html", "support.html"]
+    paths = ["index.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, 8)] + ["impact.html", "support.html", "yesterday.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
@@ -334,15 +344,19 @@ def main() -> int:
         if errors:
             raise RuntimeError("資料未通過驗證：\n" + "\n".join(f"- {error}" for error in errors))
         set_playlist(data)
+        _share_b64 = ROOT / "assets" / "images" / "share-1200x630.jpg.b64"
+        if _share_b64.exists():
+            (ROOT / "assets" / "images" / "share-1200x630.jpg").write_bytes(base64.b64decode(_share_b64.read_text()))
         write_atomically(ROOT / "index.html", render_home(data))
         for idx, item in enumerate(data["newsList"], 1):
             write_atomically(ROOT / f"news-{idx}.html", render_story(data, idx, item))
         write_atomically(ROOT / "impact.html", render_impact(data))
         write_atomically(ROOT / "support.html", render_support(data))
         write_atomically(ROOT / "yesterday.html", render_yesterday(data))
+        write_atomically(ROOT / "today.html", render_today(data))
         write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         write_atomically(ROOT / "feed.xml", render_feed(data))
-        routes = {"routes": [{"path": "/", "title": "譯界簡報首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報"}]}
+        routes = {"routes": [{"path": "/", "title": "譯界簡報首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/today.html", "title": "今日重點"}, {"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")
         write_atomically(ROOT / "public" / "manus-routes.json", route_json + "\n")

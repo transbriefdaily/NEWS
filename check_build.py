@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 REQUIRED_FILES = [
-    "index.html", "impact.html", "support.html", "yesterday.html",
+    "index.html", "impact.html", "support.html", "yesterday.html", "today.html",
     "404.html", "feed.xml", "sitemap.xml", "robots.txt", "news.json",
     "app.js", "styles.css",
 ] + [f"news-{i}.html" for i in range(1, 8)]
