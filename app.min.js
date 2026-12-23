@@ -163,6 +163,46 @@
     else if (visibleSince !== null) { visibleMs += performance.now() - visibleSince; visibleSince = null; clearTimeout(timer); }
   });
   schedule();
+
+  // --- GA4: scroll depth, once per page per event ---
+  const scrollSent = { scroll_50: false, scroll_bottom: false };
+  const checkScroll = () => {
+    if (scrollSent.scroll_50 && scrollSent.scroll_bottom) return;
+    if (typeof window.gtag !== 'function') return;
+    const doc = document.documentElement;
+    const total = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+    if (!total) return;
+    const pct = ((window.scrollY + window.innerHeight) / total) * 100;
+    if (!scrollSent.scroll_50 && pct >= 50) {
+      window.gtag('event', 'scroll_50', { page_path: location.pathname, page_title: document.title });
+      scrollSent.scroll_50 = true;
+    }
+    if (!scrollSent.scroll_bottom && pct >= 90) {
+      window.gtag('event', 'scroll_bottom', { page_path: location.pathname, page_title: document.title });
+      scrollSent.scroll_bottom = true;
+    }
+    if (scrollSent.scroll_50 && scrollSent.scroll_bottom) {
+      window.removeEventListener('scroll', checkScroll);
+    }
+  };
+  window.addEventListener('scroll', checkScroll, { passive: true });
+  checkScroll();
+
+  // --- GA4: story open / audio play / social click ---
+  const gaEvent = (name, params) => { if (typeof window.gtag === 'function') window.gtag('event', name, params); };
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href]');
+    if (link) {
+      const href = link.getAttribute('href') || '';
+      const story = href.match(/^news-(\d+)\.html/);
+      if (story) gaEvent('story_open', { story_index: Number(story[1]), story_title: (link.textContent || '').trim().slice(0, 100), page_path: location.pathname });
+      const platform = href.includes('youtube.com') ? 'youtube' : href.includes('facebook.com') ? 'facebook' : href.includes('instagram.com') ? 'instagram' : null;
+      if (platform) gaEvent('social_click', { platform, page_path: location.pathname });
+    }
+    const playBtn = e.target.closest('[data-play-all],[data-play-track],#player-toggle');
+    if (playBtn) gaEvent('audio_play', { page_path: location.pathname, page_title: document.title });
+  });
+
 })();
 
 (() => {
