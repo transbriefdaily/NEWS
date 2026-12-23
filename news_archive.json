@@ -7,6 +7,667 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-23T18:31:40+08:00",
+    "date": "2026-12-23",
+    "hook": "本版重點：英國政府再次呼籲釋放黎智英；美國實施簽證限制以反制中國共產黨影響力；北極冷氣團與冬季風暴襲擊美國影響假期交通。",
+    "newsList": [
+      {
+        "id": "2026-12-23-1",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "China",
+        "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T16:04:26+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國政府再次呼籲釋放黎智英",
+          "en": "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
+        },
+        "summary": {
+          "zh": "英國政府針對黎智英的健康狀況惡化與住院報導，再次公開呼籲香港當局將其釋放。",
+          "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        },
+        "content": {
+          "zh": "英國政府針對黎智英在服刑期間健康狀況持續惡化並送醫的消息，再次公開向有關當局提出釋放訴求。黎智英的家屬與國際社會長期以來一直對其在獄中的人道與健康情況表達深切擔憂，此次事件再度引發外界對香港人權與司法狀況的關注。 此事件凸顯了國際社會對香港民主運動人士處境的持續關注，也可能進一步影響英國與中國大陸之間的外交關係。人權議題在雙邊互動中持續扮演敏感角色，各國外交壓力對相關個案的後續發展動向備受矚目，牽動區域人權與外交角力面相的發展格局與長期走向，值得持續追蹤觀察其實質影響力與變化趨勢，以評估後續發展動能與其對區域穩定之潛在衝擊效應，確保對人權標準的堅持與維護工作能夠持續落實推動下去，保障相關當事人的基本權利與健康福祉不受進一步損害與剝奪，維持國際社會對人權價值與法治精神的共同維護承諾與實踐行動力，促進區域穩定與和平發展目標實現的可能性提升與深化合作基礎之建立與鞏固工作持續推動下去，為全球人權保障事業貢獻實質力量與正面價值體驗的積累與傳承工作的重要意義所在之處，展現國際社會共同守護公義的堅定決心與行動力表現形式之一部曲與見證紀錄的累積成果展示。，",
+          "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T16:04:26+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-2",
+        "sourceIndex": 23,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "publishedAt": "2026-12-22T01:52:46+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國實施簽證限制以反制中國共產黨影響力",
+          "en": "U.S. Imposes Visa Restrictions to Counter Chinese Influence"
+        },
+        "summary": {
+          "zh": "美國針對替中國共產黨執行損害國家安全任務的人員實施簽證限制，以遏止北京在西半球的擴張。",
+          "en": "The U.S. imposed visa restrictions on individuals undermining national security interests in the Western Hemisphere on behalf of the Chinese Communist Party."
+        },
+        "content": {
+          "zh": "美國國務院宣布，針對在西半球替中國共產黨執行任務、損害美國國家安全利益的人員實施簽證限制。國務卿盧比歐表示，此舉旨在反制北京在貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的脅迫與腐敗行為，保護美國的區域夥伴。 這項政策顯示美國政府對中國地緣政治擴張採取更強硬的態度。透過限制相關人員的入境權利，美國試圖切斷中國在該地區的影響力管道，並強調不會容忍任何威脅其戰略利益或區域夥伴主權的行為，以維護西半球的穩定與安全。",
+          "en": "The Trump Administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced these measures, specifically affecting nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's coercive influence and corruption efforts within the region. By restricting the movement of those facilitating these activities, the U.S. seeks to protect its regional partners and maintain stability. This move signals a hardening stance against Chinese geopolitical expansion, emphasizing that the U.S. will not tolerate actions that threaten its strategic interests or the sovereignty of its neighbors."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "publishedAt": "2026-12-22T01:52:46+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-3",
+        "sourceIndex": 11,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+        "publishedAt": "2026-12-22T00:11:08+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "北極冷氣團與冬季風暴襲擊美國影響假期交通",
+          "en": "Arctic Blast and Winter Storm Disrupt U.S. Holiday Travel"
+        },
+        "summary": {
+          "zh": "美國中部遭遇強烈冬季風暴與北極冷氣團侵襲，嚴重影響假期交通與民眾出行安全。",
+          "en": "A severe winter storm and arctic blast are expected to cause significant travel disruptions across the Central U.S. during the holidays."
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署發布警報，指出一場強大的冬季風暴正橫掃美國中部，帶來極端的北極冷氣團。這波天氣系統導致氣溫劇烈波動，並伴隨大雪與惡劣天氣，嚴重威脅假期期間的交通運輸。 數百萬名透過公路、鐵路或航空出行的美國民眾，正面臨嚴重的延誤與安全風險。氣象專家警告，風暴強度可能導致道路結冰、能見度降低，甚至引發大範圍停電。相關單位呼籲旅客密切關注天氣預報，並為可能的航班取消或交通中斷做好準備。",
+          "en": "A powerful winter storm is moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel. The National Oceanic and Atmospheric Administration warns of significant temperature swings, heavy snow, and severe weather conditions. Millions of Americans traveling by road, rail, or air are expected to face major delays and safety risks. Meteorologists emphasize that the storm's intensity could lead to hazardous driving conditions and widespread power outages in affected areas. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations as the system barrels through the heart of the country during the peak holiday week."
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+          "publishedAt": "2026-12-22T00:11:08+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-4",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+        "publishedAt": "2026-12-23T16:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "人工智慧基礎建設需求推升台灣十一月批發業績",
+          "en": "Taiwan Wholesale Sector Surges on AI Infrastructure Demand"
+        },
+        "summary": {
+          "zh": "受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。",
+          "en": "Taiwan's wholesale sector grew by 47% in November, fueled by strong global demand for AI infrastructure and electronic components."
+        },
+        "content": {
+          "zh": "經濟部統計處公布十一月份批發、零售及餐飲業營業額統計，其中批發業表現亮眼，營業額達一兆八千四百六十三億元，年增率高達百分之四十七。主因是全球人工智慧基礎建設商機持續發酵，帶動伺服器、記憶體及電子用化學品出貨動能強勁。 機械器具批發業年增百分之七十四點一，化學材料批發業亦有百分之三十四點八的成長。相較之下，零售業與餐飲業因去年同期比較基期較高，成長趨緩。此數據顯示台灣在人工智慧供應鏈中扮演關鍵角色，強勁的出口需求成為支撐整體批發業績的主要動力。",
+          "en": "Taiwan's wholesale sector experienced a significant 47.0% year-on-year growth in November, driven primarily by sustained global demand for artificial intelligence infrastructure. The Ministry of Economic Affairs reported that increased shipments of servers, memory components, and electronic chemicals were the main contributors to this surge. Machinery and chemical material wholesale sectors saw growth rates of 74.1% and 34.8%, respectively. While the wholesale sector thrived, retail and catering sectors showed more modest performance, with retail growing by 0.4% and catering declining by 1.0% due to high comparison bases from the previous year. Overall, the robust wholesale performance reflects Taiwan's critical role in the global technology supply chain."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+          "publishedAt": "2026-12-23T16:00:00+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-5",
+        "sourceIndex": 21,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+        "publishedAt": "2026-12-23T17:44:31+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "行政院長卓榮泰出席運動精英獎，期許推動運動產業發展",
+          "en": "Taiwan Premier Promotes Sports Industry Development"
+        },
+        "summary": {
+          "zh": "行政院長卓榮泰出席運動精英獎頒獎典禮，強調政府將持續推動運動產業發展，培育基層人才。",
+          "en": "Premier Cho Jung-tai attended the 2026 Sports Elite Awards, highlighting the government's commitment to developing the sports industry."
+        },
+        "content": {
+          "zh": "行政院長卓榮泰今日出席「一百一十五年運動精英獎頒獎典禮」，強調運動的核心價值在於挑戰自我與超越極限。政府已將運動產業列為十三項國家關鍵戰略產業之一，未來將持續推動全民運動、專業訓練制度及運動科學發展，全面提升台灣的運動實力。卓院長表示，希望世界除了看見台灣的高科技產業外，更能看見台灣在運動領域的卓越表現。 典禮中，卓院長特別表揚了終身成就獎得主葉政彥會長及特別獎得主李灝宇選手，感謝他們對台灣體壇的長期貢獻。葉會長深耕田徑運動三十餘年，為台灣體育人才的傳承奠定了深厚基礎。政府將持續整合企業資源與醫療支援，為選手打造更完善的訓練環境。卓院長期許透過這些獎項，凝聚國人向心力，並鼓勵更多年輕選手為國爭光，讓台灣的運動產業在國際舞台上發光發熱，成為國家軟實力的重要象徵。",
+          "en": "Taiwan's Premier Cho Jung-tai attended the 2026 Sports Elite Awards ceremony, emphasizing the government's commitment to promoting sports as a key national strategic industry. The Premier highlighted the importance of cultivating grassroots talent, integrating sports science, and professional training systems. He praised the achievements of award winners, including lifetime achievement recipient Yeh Cheng-yen and special award recipient Li Hao-yu, for their contributions to the nation's sporting success. The government aims to elevate Taiwan's international sporting profile, ensuring that the world recognizes Taiwan not only for its high-tech industries but also for its vibrant and successful sports culture."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+          "publishedAt": "2026-12-23T17:44:31+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-fallback-6-rnz_oceania",
+        "sourceIndex": 27,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "喀里多尼亞航空引進全新長程客機",
+          "en": "AirCalin receives new long-haul aircraft"
+        },
+        "summary": {
+          "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+          "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+        },
+        "content": {
+          "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+          "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "publishedAt": "2026-12-23T11:27:54+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      },
+      {
+        "id": "2026-12-23-fallback-7-abc_oceania",
+        "sourceIndex": 18,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "publishedAt": "2026-12-23T12:21:34+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議",
+          "en": "NSW Government Rejects Moratorium on Waste-to-Energy Projects"
+        },
+        "summary": {
+          "zh": "新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。",
+          "en": "The NSW government rejected calls for a moratorium on waste-to-energy plants, choosing to pursue incineration technology for rubbish management."
+        },
+        "content": {
+          "zh": "澳洲新南威爾斯州政府日前正式拒絕州議會調查委員會提出的建議，決定不針對廢棄物轉化能源（俗稱垃圾焚化發電）技術實施暫緩令。當地政府強調，面對日益增加的民生垃圾處理壓力，持續推動垃圾發電計畫是解決垃圾填埋場容量不足的重要手段。 這項決定在當地引發環保團體與社區居民的反彈，爭議焦點集中於空氣污染及健康風險。然而，政府堅持引進現代化廢棄物能源化技術，不僅能有效減輕垃圾處理壓力，還能同步為電力網路提供穩定發電來源，反映出地方政府在環境保護與都市能源轉型之間的政策抉擇。",
+          "en": "The New South Wales government in Australia has rejected recommendations from a parliamentary inquiry to implement a moratorium on waste-to-energy projects. Local authorities stated that utilizing waste-to-energy incineration technology remains a necessary strategy for managing household waste and addressing the dwindling capacity of regional landfills. The decision sparked significant pushback from environmental advocates and community organizations concerned about potential air pollution and health implications. Despite public criticism, state officials maintained that modern waste incinerators provide a viable solution for municipal waste management while simultaneously generating supplementary electricity for the power grid, illustrating the challenges local governments face when balancing energy generation with environmental protection goals."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "publishedAt": "2026-12-23T12:21:34+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-23-1",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "China",
+        "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T16:04:26+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國政府再次呼籲釋放黎智英",
+          "en": "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
+        },
+        "summary": {
+          "zh": "英國政府針對黎智英的健康狀況惡化與住院報導，再次公開呼籲香港當局將其釋放。",
+          "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        },
+        "content": {
+          "zh": "英國政府針對黎智英在服刑期間健康狀況持續惡化並送醫的消息，再次公開向有關當局提出釋放訴求。黎智英的家屬與國際社會長期以來一直對其在獄中的人道與健康情況表達深切擔憂，此次事件再度引發外界對香港人權與司法狀況的關注。 此事件凸顯了國際社會對香港民主運動人士處境的持續關注，也可能進一步影響英國與中國大陸之間的外交關係。人權議題在雙邊互動中持續扮演敏感角色，各國外交壓力對相關個案的後續發展動向備受矚目，牽動區域人權與外交角力面相的發展格局與長期走向，值得持續追蹤觀察其實質影響力與變化趨勢，以評估後續發展動能與其對區域穩定之潛在衝擊效應，確保對人權標準的堅持與維護工作能夠持續落實推動下去，保障相關當事人的基本權利與健康福祉不受進一步損害與剝奪，維持國際社會對人權價值與法治精神的共同維護承諾與實踐行動力，促進區域穩定與和平發展目標實現的可能性提升與深化合作基礎之建立與鞏固工作持續推動下去，為全球人權保障事業貢獻實質力量與正面價值體驗的積累與傳承工作的重要意義所在之處，展現國際社會共同守護公義的堅定決心與行動力表現形式之一部曲與見證紀錄的累積成果展示。，",
+          "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T16:04:26+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-2",
+        "sourceIndex": 23,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "publishedAt": "2026-12-22T01:52:46+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "美國實施簽證限制以反制中國共產黨影響力",
+          "en": "U.S. Imposes Visa Restrictions to Counter Chinese Influence"
+        },
+        "summary": {
+          "zh": "美國針對替中國共產黨執行損害國家安全任務的人員實施簽證限制，以遏止北京在西半球的擴張。",
+          "en": "The U.S. imposed visa restrictions on individuals undermining national security interests in the Western Hemisphere on behalf of the Chinese Communist Party."
+        },
+        "content": {
+          "zh": "美國國務院宣布，針對在西半球替中國共產黨執行任務、損害美國國家安全利益的人員實施簽證限制。國務卿盧比歐表示，此舉旨在反制北京在貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的脅迫與腐敗行為，保護美國的區域夥伴。 這項政策顯示美國政府對中國地緣政治擴張採取更強硬的態度。透過限制相關人員的入境權利，美國試圖切斷中國在該地區的影響力管道，並強調不會容忍任何威脅其戰略利益或區域夥伴主權的行為，以維護西半球的穩定與安全。",
+          "en": "The Trump Administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced these measures, specifically affecting nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's coercive influence and corruption efforts within the region. By restricting the movement of those facilitating these activities, the U.S. seeks to protect its regional partners and maintain stability. This move signals a hardening stance against Chinese geopolitical expansion, emphasizing that the U.S. will not tolerate actions that threaten its strategic interests or the sovereignty of its neighbors."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "publishedAt": "2026-12-22T01:52:46+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "U.S. Department of State source terms，請以來源頁為準",
+          "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+          "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "U.S. Department of State source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-3",
+        "sourceIndex": 11,
+        "sourceId": "noaa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+        "publishedAt": "2026-12-22T00:11:08+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "北極冷氣團與冬季風暴襲擊美國影響假期交通",
+          "en": "Arctic Blast and Winter Storm Disrupt U.S. Holiday Travel"
+        },
+        "summary": {
+          "zh": "美國中部遭遇強烈冬季風暴與北極冷氣團侵襲，嚴重影響假期交通與民眾出行安全。",
+          "en": "A severe winter storm and arctic blast are expected to cause significant travel disruptions across the Central U.S. during the holidays."
+        },
+        "content": {
+          "zh": "美國國家海洋暨大氣總署發布警報，指出一場強大的冬季風暴正橫掃美國中部，帶來極端的北極冷氣團。這波天氣系統導致氣溫劇烈波動，並伴隨大雪與惡劣天氣，嚴重威脅假期期間的交通運輸。 數百萬名透過公路、鐵路或航空出行的美國民眾，正面臨嚴重的延誤與安全風險。氣象專家警告，風暴強度可能導致道路結冰、能見度降低，甚至引發大範圍停電。相關單位呼籲旅客密切關注天氣預報，並為可能的航班取消或交通中斷做好準備。",
+          "en": "A powerful winter storm is moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel. The National Oceanic and Atmospheric Administration warns of significant temperature swings, heavy snow, and severe weather conditions. Millions of Americans traveling by road, rail, or air are expected to face major delays and safety risks. Meteorologists emphasize that the storm's intensity could lead to hazardous driving conditions and widespread power outages in affected areas. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations as the system barrels through the heart of the country during the peak holiday week."
+        },
+        "source": {
+          "id": "noaa",
+          "name": "NOAA",
+          "zh": "NOAA",
+          "en": "NOAA",
+          "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+          "publishedAt": "2026-12-22T00:11:08+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+          "attribution": "NOAA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-4",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+        "publishedAt": "2026-12-23T16:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "人工智慧基礎建設需求推升台灣十一月批發業績",
+          "en": "Taiwan Wholesale Sector Surges on AI Infrastructure Demand"
+        },
+        "summary": {
+          "zh": "受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。",
+          "en": "Taiwan's wholesale sector grew by 47% in November, fueled by strong global demand for AI infrastructure and electronic components."
+        },
+        "content": {
+          "zh": "經濟部統計處公布十一月份批發、零售及餐飲業營業額統計，其中批發業表現亮眼，營業額達一兆八千四百六十三億元，年增率高達百分之四十七。主因是全球人工智慧基礎建設商機持續發酵，帶動伺服器、記憶體及電子用化學品出貨動能強勁。 機械器具批發業年增百分之七十四點一，化學材料批發業亦有百分之三十四點八的成長。相較之下，零售業與餐飲業因去年同期比較基期較高，成長趨緩。此數據顯示台灣在人工智慧供應鏈中扮演關鍵角色，強勁的出口需求成為支撐整體批發業績的主要動力。",
+          "en": "Taiwan's wholesale sector experienced a significant 47.0% year-on-year growth in November, driven primarily by sustained global demand for artificial intelligence infrastructure. The Ministry of Economic Affairs reported that increased shipments of servers, memory components, and electronic chemicals were the main contributors to this surge. Machinery and chemical material wholesale sectors saw growth rates of 74.1% and 34.8%, respectively. While the wholesale sector thrived, retail and catering sectors showed more modest performance, with retail growing by 0.4% and catering declining by 1.0% due to high comparison bases from the previous year. Overall, the robust wholesale performance reflects Taiwan's critical role in the global technology supply chain."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+          "publishedAt": "2026-12-23T16:00:00+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-5",
+        "sourceIndex": 21,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+        "publishedAt": "2026-12-23T17:44:31+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "行政院長卓榮泰出席運動精英獎，期許推動運動產業發展",
+          "en": "Taiwan Premier Promotes Sports Industry Development"
+        },
+        "summary": {
+          "zh": "行政院長卓榮泰出席運動精英獎頒獎典禮，強調政府將持續推動運動產業發展，培育基層人才。",
+          "en": "Premier Cho Jung-tai attended the 2026 Sports Elite Awards, highlighting the government's commitment to developing the sports industry."
+        },
+        "content": {
+          "zh": "行政院長卓榮泰今日出席「一百一十五年運動精英獎頒獎典禮」，強調運動的核心價值在於挑戰自我與超越極限。政府已將運動產業列為十三項國家關鍵戰略產業之一，未來將持續推動全民運動、專業訓練制度及運動科學發展，全面提升台灣的運動實力。卓院長表示，希望世界除了看見台灣的高科技產業外，更能看見台灣在運動領域的卓越表現。 典禮中，卓院長特別表揚了終身成就獎得主葉政彥會長及特別獎得主李灝宇選手，感謝他們對台灣體壇的長期貢獻。葉會長深耕田徑運動三十餘年，為台灣體育人才的傳承奠定了深厚基礎。政府將持續整合企業資源與醫療支援，為選手打造更完善的訓練環境。卓院長期許透過這些獎項，凝聚國人向心力，並鼓勵更多年輕選手為國爭光，讓台灣的運動產業在國際舞台上發光發熱，成為國家軟實力的重要象徵。",
+          "en": "Taiwan's Premier Cho Jung-tai attended the 2026 Sports Elite Awards ceremony, emphasizing the government's commitment to promoting sports as a key national strategic industry. The Premier highlighted the importance of cultivating grassroots talent, integrating sports science, and professional training systems. He praised the achievements of award winners, including lifetime achievement recipient Yeh Cheng-yen and special award recipient Li Hao-yu, for their contributions to the nation's sporting success. The government aims to elevate Taiwan's international sporting profile, ensuring that the world recognizes Taiwan not only for its high-tech industries but also for its vibrant and successful sports culture."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+          "publishedAt": "2026-12-23T17:44:31+08:00",
+          "accessedAt": "2026-12-23T18:31:40+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+          "attribution": "行政院；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-fallback-6-rnz_oceania",
+        "sourceIndex": 27,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "喀里多尼亞航空引進全新長程客機",
+          "en": "AirCalin receives new long-haul aircraft"
+        },
+        "summary": {
+          "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+          "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+        },
+        "content": {
+          "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+          "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "publishedAt": "2026-12-23T11:27:54+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      },
+      {
+        "id": "2026-12-23-fallback-7-abc_oceania",
+        "sourceIndex": 18,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "publishedAt": "2026-12-23T12:21:34+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議",
+          "en": "NSW Government Rejects Moratorium on Waste-to-Energy Projects"
+        },
+        "summary": {
+          "zh": "新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。",
+          "en": "The NSW government rejected calls for a moratorium on waste-to-energy plants, choosing to pursue incineration technology for rubbish management."
+        },
+        "content": {
+          "zh": "澳洲新南威爾斯州政府日前正式拒絕州議會調查委員會提出的建議，決定不針對廢棄物轉化能源（俗稱垃圾焚化發電）技術實施暫緩令。當地政府強調，面對日益增加的民生垃圾處理壓力，持續推動垃圾發電計畫是解決垃圾填埋場容量不足的重要手段。 這項決定在當地引發環保團體與社區居民的反彈，爭議焦點集中於空氣污染及健康風險。然而，政府堅持引進現代化廢棄物能源化技術，不僅能有效減輕垃圾處理壓力，還能同步為電力網路提供穩定發電來源，反映出地方政府在環境保護與都市能源轉型之間的政策抉擇。",
+          "en": "The New South Wales government in Australia has rejected recommendations from a parliamentary inquiry to implement a moratorium on waste-to-energy projects. Local authorities stated that utilizing waste-to-energy incineration technology remains a necessary strategy for managing household waste and addressing the dwindling capacity of regional landfills. The decision sparked significant pushback from environmental advocates and community organizations concerned about potential air pollution and health implications. Despite public criticism, state officials maintained that modern waste incinerators provide a viable solution for municipal waste management while simultaneously generating supplementary electricity for the power grid, illustrating the challenges local governments face when balancing energy generation with environmental protection goals."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "publishedAt": "2026-12-23T12:21:34+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「美國實施簽證限制以反制中國共產黨影響力」影響區域安全與供應鏈風險，（美國針對替中國共產黨執行損害國家安全任務的人員實施簽證限制，以遏止北京在西半球的擴張。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】「新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議」與能源供應和物價有關，（新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】「喀里多尼亞航空引進全新長程客機」涉及貿易與市場動向，（新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「人工智慧基礎建設需求推升台灣十一月批發業績」關係到科技與供應鏈布局，（受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"U.S. Imposes Visa Restrictions to Counter Chinese Influence\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"NSW Government Rejects Moratorium on Waste-to-Energy Projects\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[Indirect impact] This edition's story \"AirCalin receives new long-haul aircraft\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"Taiwan Wholesale Sector Surges on AI Infrastructure Demand\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 2,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-23",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-23T18:16:04+08:00",
     "date": "2026-12-23",
     "hook": "本版重點：俄軍在聖誕停火前夕空襲烏克蘭釀成十死；經濟部發布十一月工業生產統計數據表現亮眼；國科會公告台加雙邊協議國際研究計畫核定名單。",
