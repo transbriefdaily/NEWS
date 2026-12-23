@@ -6,90 +6,90 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-23T08:29:49+08:00",
+  "updatedAt": "2026-12-23T12:16:26+08:00",
   "date": "2026-12-23",
-  "hook": "本版重點：俄烏戰局升級互轟橋樑；經濟部多元調度，穩定國內沙拉油供應；NOAA發布洪水預測，冬季風暴襲美。",
+  "hook": "本版重點：美國祭出簽證限制以反制中國共產黨影響力；台灣電力公司公告2027年招募584名生力軍；美國勞工部裁罰違規挖掘作業之承包商。",
   "newsList": [
     {
       "id": "2026-12-23-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T05:32:03+08:00",
+      "sourceIndex": 23,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+      "publishedAt": "2026-12-22T01:52:46+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "俄烏戰局升級互轟橋樑",
-        "en": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
+        "zh": "美國祭出簽證限制以反制中國共產黨影響力",
+        "en": "U.S. Imposes Visa Restrictions to Counter CCP Influence"
       },
       "summary": {
-        "zh": "俄烏雙方在耶誕停火前夕加強對橋樑的攻擊，烏克蘭並宣布成功試射國產彈道飛彈。",
-        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+        "zh": "美國針對協助中國共產黨破壞區域安全的個人實施簽證限制，以維護西半球利益。",
+        "en": "The U.S. imposed visa restrictions on individuals undermining national security in the Western Hemisphere on behalf of the Chinese Communist Party."
       },
       "content": {
-        "zh": "俄羅斯與烏克蘭在首次耶誕停火協議生效前夕，雙方持續加碼對關鍵橋樑設施的空襲與打擊。同時，烏克蘭總統澤倫斯基對外宣稱，該國自行研發製造的新型彈道飛彈已成功命中俄方境內目標，顯示區域戰事正朝向更為激烈的技術對抗演變。這場衝突的升級不僅加劇了歐洲地緣政治的緊繃局勢，也對全球能源與供應鏈的穩定投下更多變數，引發國際社會高度關切。 對台灣而言，歐洲地緣政治的動盪雖未直接衝擊國內內需市場，但透過全球原物料價格波動與金融市場反應，仍可能對台灣的進口成本及總體經濟預期產生間接牽動。相關情勢的發展需要持續追蹤，以防範國際安全危機外溢至全球供應鏈與金融體系，影響台灣企業的海外布局與營運規劃安全。此外，區域衝突頻傳亦提醒我國必須在國防自主與關鍵基礎設施防護上保持高度警覺與整備狀態，確保國家安全萬無一失，因應瞬息萬變的國際局勢挑戰與潛在衝擊風險防範措施的落實必要性全面提升中發展狀況令人關注與省思之中永續維持中獲得新啟示與應變能量展現不懈精神與毅力表現出色與穩健前行，讓整體局勢維持相對穩定發展局面不可或缺之關鍵防線體現國家尊嚴與實力展現，為區域和平貢獻實質心力與力量，共同維護全球安全秩序與穩定發展願景目標達成，開創更美好的未來發展格局與空間。",
-        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+        "zh": "美國國務院宣布，針對在西半球代表中國共產黨行事、並試圖破壞美國國家安全利益的個人，實施進一步的簽證限制措施。國務卿盧比歐指出，這些行動主要針對貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的特定人士，旨在反制北京當局對美國區域夥伴的脅迫與腐敗行為。 此舉顯示美國政府正積極防堵外國勢力在鄰近區域的滲透，透過限制相關人員的入境權利，試圖鞏固與周邊國家的外交關係。美國強調不會容忍任何破壞區域穩定與主權的行為，這項政策反映了川普政府在外交與安全領域上，採取更為強硬的對抗策略，以確保美國在西半球的戰略優勢不受侵蝕。",
+        "en": "The Trump administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced that these measures specifically affect nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The U.S. government stated that these actions are designed to counter Beijing's coercive and corruptive influence in the region. By restricting the movement of those facilitating such activities, Washington aims to protect its regional partners and maintain stability, signaling a firm stance against foreign interference in its sphere of influence."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T05:32:03+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "publishedAt": "2026-12-22T01:52:46+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-23-2",
-      "sourceIndex": 21,
+      "sourceIndex": 8,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
-      "publishedAt": "2026-12-22T18:06:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
+      "publishedAt": "2026-12-23T11:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "經濟部多元調度，穩定國內沙拉油供應",
-        "en": "Taiwan Stabilizes Salad Oil Supply Amid Market Fluctuations"
+        "zh": "台灣電力公司公告2027年招募584名生力軍",
+        "en": "Taiwan Power Company Announces 2027 Recruitment for 584 Positions"
       },
       "summary": {
-        "zh": "經濟部透過多元調度與聯合稽查，成功穩定國內沙拉油供應與價格，確保校園團膳無虞。",
-        "en": "Taiwan stabilizes salad oil supply through increased production and market monitoring to ensure food security."
+        "zh": "台灣電力公司公告2027年招募584名僱用人員，以強化電力專業人才並確保穩定供電。",
+        "en": "Taiwan Power Company is recruiting 584 new employees to strengthen the national power grid and ensure stable electricity supply."
       },
       "content": {
-        "zh": "針對先前中聯油脂停工導致國內沙拉油供應吃緊及價格波動，經濟部採取了積極的多元調度措施。政府透過台糖增產、擴大進口以及加強通路鋪貨，成功緩解了市場缺油壓力。此外，經濟部更會同法務部在全台五個縣市進行聯合稽查，確認市場並無囤積或聯合漲價的情事，目前沙拉油價格已趨於平穩。 這項政策對於民生穩定至關重要，特別是針對學校團膳用油，經濟部已建立專案機制，確保寒假開學後的供餐不受影響。透過政府的即時介入與跨部會協調，成功避免了單一廠商停工對整體民生物價造成的連鎖反應。未來政府將持續監控市場動態，並呼籲民眾若發現不合理漲價可進行檢舉，以維護公平的市場交易秩序，保障國人的基本生活需求。",
-        "en": "The Taiwanese government has implemented a multi-faceted strategy to stabilize the domestic supply of salad oil following production disruptions at a major supplier. By coordinating increased production from state-owned enterprises, expanding imports, and conducting joint inspections across five major cities, the Ministry of Economic Affairs has successfully mitigated price volatility. The government confirmed that there is no evidence of hoarding or price gouging, and school lunch programs remain fully supplied. This proactive intervention ensures that essential food commodities remain affordable and accessible for the public, preventing the supply chain issues from impacting the broader consumer market during the upcoming holiday season."
+        "zh": "台灣電力公司於今日正式公告2027年新進僱用人員甄試簡章，預計招募包含配電、輸電、變電及電機機械等共16類、584名生力軍。報名時間自2027年1月5日起至18日止，並將於5月9日舉行初試。台電表示，此舉旨在因應產業與民生用電需求，透過招募電力專業人才，持續推動電源與電網建設，確保國家供電穩定。 錄取人員將接受為期一年的養成班與工作訓練，期間起薪約3.7萬元，具備專業證照或從事現場技術工作者，起薪更可突破4萬元。台電強調，面對日益複雜的電力調度需求，持續投入人力資源以強化電網韌性是當前首要任務，歡迎高中職以上畢業的專業人才加入，共同為穩定供電使命努力。",
+        "en": "Taiwan Power Company has officially announced its 2027 recruitment drive for 584 new employees to bolster its workforce for stable power supply. The recruitment covers 16 technical and administrative categories, including power distribution, transmission, and mechanical maintenance. Applications open on January 5, 2027, with initial tests scheduled for May. The company emphasizes that this initiative is essential to support the growing electricity demand from industrial and residential sectors. Successful candidates will undergo a one-year training program, with starting salaries for technical roles exceeding 40,000 New Taiwan Dollars, reflecting the company's commitment to attracting professional talent to maintain and upgrade the national power grid."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
-        "publishedAt": "2026-12-22T18:06:00+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
+        "publishedAt": "2026-12-23T11:00:00+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -99,86 +99,42 @@
       }
     },
     {
-      "id": "2026-12-23-4",
-      "sourceIndex": 23,
-      "sourceId": "noaa",
+      "id": "2026-12-23-3",
+      "sourceIndex": 12,
+      "sourceId": "dol",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-      "publishedAt": "2026-12-22T00:11:08+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "NOAA發布洪水預測，冬季風暴襲美",
-        "en": "NOAA Releases New Flooding Outlook Amid Winter Storm Warnings"
-      },
-      "summary": {
-        "zh": "NOAA推出六個月前瞻洪水預測，同時警告強烈冬季風暴將影響美國假期交通。",
-        "en": "NOAA launches a six-month high-tide flooding outlook as a major winter storm threatens holiday travel in the U.S."
-      },
-      "content": {
-        "zh": "美國國家海洋暨大氣總署(NOAA)近期推出了一項實驗性的高潮洪水預測系統，能提前六個月預警沿海地區的淹水風險，這對於應對氣候變遷導致的海平面上升具有重要意義。與此同時，美國中部地區正迎來一場強烈的冬季風暴，預計將帶來極端低溫與惡劣天氣，嚴重影響假期期間的公路、鐵路與航空交通。 這場風暴帶來的劇烈溫差與降雪威脅，讓許多計畫在聖誕假期出行的民眾面臨巨大挑戰。氣象專家提醒，隨著風暴系統橫跨美國，各地區應密切關注最新的氣象預報。NOAA的這項新技術與即時天氣預警，不僅能協助地方政府提前部署防災措施，也能幫助民眾在極端氣候頻發的環境下，更有效地規劃行程並保障自身安全。",
-        "en": "NOAA has introduced an experimental high-tide flooding outlook that provides predictions up to six months in advance. This new tool aims to help coastal communities better prepare for the increasing frequency of tidal flooding caused by sea-level rise. Meanwhile, a powerful winter storm is expected to bring an arctic blast and significant travel disruptions across the Central United States during the holiday week. The combination of extreme temperature swings and severe weather conditions poses a major challenge for holiday travelers, with meteorologists urging the public to monitor local forecasts closely as the storm system moves across the country."
-      },
-      "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "publishedAt": "2026-12-22T00:11:08+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-5",
-      "sourceIndex": 0,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "China",
-      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T02:28:47+08:00",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "publishedAt": "2026-12-22T20:00:00+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "中國MERS病毒感染源不明，引發關注",
-        "en": "Unexplained MERS Virus Cases Reported in China"
+        "zh": "美國勞工部裁罰違規挖掘作業之承包商",
+        "en": "U.S. Labor Department Cites Contractor for Trenching Hazards"
       },
       "summary": {
-        "zh": "中國出現MERS病毒病例，但感染源不明，科學家呼籲加強監控與管理以防擴散。",
-        "en": "Chinese health authorities investigate unexplained MERS cases, urging caution as the source remains unidentified."
+        "zh": "美國勞工部針對一家水電承包商重複違反挖掘安全規範、危害員工生命安全進行裁罰。",
+        "en": "The U.S. Department of Labor cited a plumbing contractor for repeatedly exposing workers to dangerous trenching hazards."
       },
       "content": {
-        "zh": "中國近期出現了數起MERS（中東呼吸症候群）病毒感染病例，然而衛生當局目前尚未發現這些患者之間的流行病學關聯。由於感染源頭不明，科學家與公共衛生專家對此表示高度關注，並呼籲必須採取謹慎的管理措施，以防止病毒在社區中進一步擴散。 MERS病毒具有高致死率的特性，此次病例的出現對公共衛生體系構成挑戰。目前相關單位正加強病毒監測與接觸者追蹤，試圖釐清感染途徑。國際衛生組織也密切關注此事件，評估其對區域公共健康的潛在威脅。在疫情尚未明朗前，加強邊境檢疫與醫療機構的防護措施，將是控制疫情擴散的關鍵，這也提醒了全球在面對新興傳染病時，必須保持高度的警覺與協作。",
-        "en": "Health authorities in China are investigating the source of recent MERS virus cases, as no clear link between the infected individuals has been identified. Scientists are urging caution and emphasizing the need for careful management of the outbreak to prevent further spread. The lack of an epidemiological connection between cases complicates containment efforts, prompting calls for enhanced surveillance and public health measures. As the situation remains unexplained, international health organizations are monitoring the developments closely to determine if the virus poses a broader threat to public health in the region."
+        "zh": "美國勞工部近日針對伊利諾州一家水電承包商「沃爾特斯水務公司」開出罰單，原因在於該公司蓄意且多次讓員工暴露於挖掘作業的崩塌風險中。勞工部職業安全與健康管理局於2026年7月展開調查，發現該公司在進行住宅污水管線移除工程時，未提供任何防崩塌保護措施，嚴重違反聯邦安全法規。 此次裁罰行動凸顯了美國政府對於建築業勞工安全的高度重視。挖掘作業若缺乏適當防護，極易導致致命的崩塌事故。勞工部強調，企業必須嚴格遵守安全標準，保障第一線作業人員的生命安全。這類執法行動不僅是對違規企業的懲戒，也對整體建築產業發出警示，要求雇主必須將勞工安全置於工程進度之上。",
+        "en": "The U.S. Department of Labor has cited a Peoria-based plumbing contractor, Walters Waterworks LLC, for willfully and repeatedly exposing workers to severe excavation hazards. An investigation initiated in July 2026 revealed that the employer permitted workers to enter an unprotected trench to remove a sewer line, violating federal safety regulations. This enforcement action highlights the Department of Labor's ongoing efforts to ensure workplace safety in the construction industry. The contractor faces significant penalties for these repeated violations, which underscore the risks associated with trenching and the necessity of strict adherence to safety protocols to prevent cave-ins and protect the lives of employees."
       },
       "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T02:28:47+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-22T20:00:00+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -187,141 +143,179 @@
       }
     },
     {
-      "id": "2026-12-23-fallback-5-abc_oceania",
-      "sourceIndex": 15,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "US",
-      "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-      "publishedAt": "2026-12-21T12:39:40+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
-        "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
-      },
-      "summary": {
-        "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
-        "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
-      },
-      "content": {
-        "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
-        "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "publishedAt": "2026-12-21T12:39:40+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
-    },
-    {
-      "id": "2026-12-23-fallback-6-nasa",
-      "sourceIndex": 10,
+      "id": "2026-12-23-4",
+      "sourceIndex": 13,
       "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-22T07:43:48+08:00",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "publishedAt": "2026-12-23T06:28:49+08:00",
       "category": {
         "zh": "科技與供應鏈",
         "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測",
-        "en": "NASA Curiosity Rover Continues Scientific Observations in Gale Crater"
+        "zh": "美國太空總署準備阿提米絲三號火箭加壓測試",
+        "en": "NASA Prepares Artemis III Rocket for Tanking Test"
       },
       "summary": {
-        "zh": "NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。",
-        "en": "The NASA Curiosity team utilized limited winter power on Mars to image sedimentological features in the Valle Grande region as part of its ongoing exploration."
+        "zh": "美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。",
+        "en": "NASA is preparing the Space Launch System rocket for a critical tanking test at Kennedy Space Center for the Artemis III mission."
       },
       "content": {
-        "zh": "美國太空總署(NASA)的好奇號火星探測車團隊近日持續在火星蓋爾撞擊坑的「瓦爾德格蘭德」特徵進行攀爬與科學探索。由於目前正值火星冬季，任務團隊必須審慎評估並管理每日可用的電力資源，以確保各項探測儀器正常運作。 這項長期的火星地質任務透過對沉積學特徵的精密成像與分析，有助於科學家深入了解火星古環境的演變歷史。相關太空技術與數據分析經驗，也持續推動深空探測科技與工程應用的創新發展。",
-        "en": "The NASA Curiosity rover team continued its climb and scientific exploration of the 'Valle Grande' feature within Gale crater on Mars. As it is currently winter on Mars, the mission team must carefully evaluate and manage available daily power resources to ensure instruments operate properly. This long-term Martian geological mission utilizes precise imaging and analysis of sedimentological features to help scientists better understand the evolutionary history of Mars' ancient environments. Related space technology and data analysis experiences continuously drive innovation in deep space exploration and engineering applications."
+        "zh": "美國太空總署正積極為阿提米絲三號任務做準備，預計於2026年12月28日將太空發射系統火箭移至佛羅里達州甘迺迪太空中心的39B發射台，進行關鍵的加壓測試。此項測試旨在透過填充燃料，驗證火箭系統在發射前的完整性與安全性，為後續的登月任務奠定基礎。 作為重返月球計畫的核心，太空發射系統火箭的技術可靠性至關重要。美國太空總署將全程監控此次移轉與加壓過程，以確保所有硬體設備符合飛行標準。這項測試不僅是阿提米絲計畫的重要里程碑，也展現了美國在深空探測領域的持續投入，透過嚴謹的地面驗證，確保未來載人登月任務的順利執行。",
+        "en": "NASA is preparing for the Artemis III mission by scheduling a tanking test for the Space Launch System rocket at the Kennedy Space Center in Florida. The rocket is set to roll out to Launch Pad 39B on December 28, 2026. This critical test involves fueling the rocket to verify the integrity of its systems before the upcoming lunar mission. As NASA continues its efforts to return humans to the Moon, these ground tests are essential for ensuring the safety and reliability of the launch vehicle. The agency's coverage of the rollout and tanking process will provide insights into the technical readiness of the Artemis program."
       },
       "source": {
         "id": "nasa",
         "name": "NASA",
         "zh": "NASA",
         "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-22T07:43:48+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "publishedAt": "2026-12-23T06:28:49+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "licenseUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
         "attribution": "NASA；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-22",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
     },
     {
-      "id": "2026-12-23-fallback-7-rnz_oceania",
-      "sourceIndex": 14,
+      "id": "2026-12-23-5",
+      "sourceIndex": 5,
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
       "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
-      "publishedAt": "2026-12-21T09:05:29+08:00",
+      "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
+      "publishedAt": "2026-12-23T11:58:18+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物",
-        "en": "New Zealand Border Authorities Intercept Millions in Unapproved Peptides"
+        "zh": "紐西蘭溪流乾涸導致原生動物死亡",
+        "en": "Native Wildlife Dying as Stream Dries Up"
       },
       "summary": {
-        "zh": "紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。",
-        "en": "New Zealand customs seized over 1,400 parcels of unapproved peptides, highlighting challenges in regulating illicit pharmaceutical trade."
+        "zh": "紐西蘭霍克斯灣一條溪流乾涸，導致數百條原生鰻魚死亡，引發對生態環境的擔憂。",
+        "en": "A stream in New Zealand's Hawke's Bay has dried up, causing the death of hundreds of native eels."
       },
       "content": {
-        "zh": "紐西蘭邊境管理部門近期查獲大量未經核准的胜肽(peptides)藥物，總價值高達數百萬美元。據統計，僅在今年9月至11月期間，就有約1443個包裹在邊境被攔截。這些藥物通常透過網路非法銷售，未經嚴格的醫療審核與品質控管，對消費者健康構成潛在威脅，也對紐西蘭的藥品監管體系帶來巨大挑戰。 此類非法貿易活動的猖獗，反映了全球跨境電子商務在藥品監管上的漏洞。胜肽類藥物因其在健身與抗衰老領域的非法用途，需求量持續上升，導致黑市交易頻繁。紐西蘭當局表示，將加強與國際執法機構的合作，並提升邊境檢測技術，以遏止非法藥物流入國內市場。此事件提醒各國政府，在數位化貿易時代，必須建立更完善的跨境物流監控機制，以保障公眾健康與市場秩序。",
-        "en": "New Zealand border authorities have intercepted millions of dollars worth of unapproved peptides between September and November, with approximately 1,443 parcels seized. These substances, often sold illegally online without medical oversight or quality control, pose significant health risks to consumers. The surge in illicit trade highlights the challenges of regulating pharmaceutical products in the era of global e-commerce. New Zealand officials are now strengthening international law enforcement cooperation and upgrading border detection technologies to curb the influx of these illicit substances. This incident serves as a reminder of the urgent need for robust cross-border logistics monitoring to protect public health and maintain market integrity."
+        "zh": "紐西蘭霍克斯灣地區近日發生嚴重的生態事件，一條長達一公里的溪流因不明原因乾涸，導致數百條原生鰻魚死亡。當地居民目睹溪流消失的過程感到震驚，並對當地生態系統的脆弱性表示擔憂。 環境專家目前正在調查此事件，評估其是否為氣候變遷導致的長期乾旱所致，或是與人為的水資源管理不當有關。此事件凸顯了在氣候變遷影響下，淡水生態系統面臨的巨大威脅。相關單位已面臨壓力，需制定更嚴格的水資源保育政策，並加強對區域水文的監測，以確保原生動植物的生存環境不再受到進一步破壞。",
+        "en": "Environmental authorities in New Zealand are investigating a distressing ecological event in Hawke's Bay, where a kilometer-long stream has dried up, leading to the death of hundreds of native eels. Locals have expressed horror as the waterway evaporated, highlighting the severe impact of prolonged dry conditions on local biodiversity. Experts are analyzing whether this is a result of climate-induced drought or human-led water management issues. The incident serves as a stark reminder of the vulnerability of freshwater ecosystems in the face of changing weather patterns, prompting calls for more robust water conservation policies and better monitoring of regional water resources to protect native wildlife."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
-        "publishedAt": "2026-12-21T09:05:29+08:00",
-        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
+        "publishedAt": "2026-12-23T11:58:18+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "licenseUrl": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
         "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-6",
+      "sourceIndex": 6,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+      "publishedAt": "2026-12-23T12:02:08+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "肝臟移植患者與主治醫師重逢",
+        "en": "Liver Transplant Patient Reunites with Surgeon"
+      },
+      "summary": {
+        "zh": "一名三十六年前在澳洲接受肝臟移植手術的男子，近日與當年的主治醫師重逢。",
+        "en": "A man who received a life-saving liver transplant in Australia 36 years ago has reunited with his surgeon."
+      },
+      "content": {
+        "zh": "一名現年三十六歲的男子，近日與當年拯救他生命的澳洲外科醫師重逢。該名男子名為雅尼卡·西蒙，出生於匈牙利，在嬰兒時期因病被緊急送往澳洲接受肝臟移植手術，當時的手術費用全賴社區募款才得以完成。 這次重逢不僅是一段感人的醫病故事，更見證了醫療技術的長足進步與醫病之間深厚的情誼。這項移植手術在當時屬於高難度醫療挑戰，而西蒙的康復證明了國際醫療合作與器官移植對改變患者命運的巨大潛力。此故事為現今許多面臨類似健康挑戰的患者帶來了希望與鼓舞，也彰顯了醫療專業人員在挽救生命過程中的無私奉獻。",
+        "en": "In a heartwarming story of medical success, a man who was flown to Australia as an infant for a life-saving liver transplant 36 years ago has reconnected with his surgeon. Janika Simon, originally from Hungary, underwent the complex procedure during his infancy, a feat made possible by community fundraising. The reunion highlights the long-term impact of medical advancements and the enduring bonds formed between patients and their healthcare providers. This story serves as a testament to the power of international medical cooperation and the life-changing potential of organ transplantation, offering hope and inspiration to many facing similar health challenges today."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+        "publishedAt": "2026-12-23T12:02:08+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-fallback-7-bbc_europe",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "UA",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:19:15+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
+        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+      },
+      "summary": {
+        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
+        "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
+      },
+      "content": {
+        "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
+        "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-21",
@@ -331,84 +325,84 @@
   "stories": [
     {
       "id": "2026-12-23-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T05:32:03+08:00",
+      "sourceIndex": 23,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+      "publishedAt": "2026-12-22T01:52:46+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "俄烏戰局升級互轟橋樑",
-        "en": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
+        "zh": "美國祭出簽證限制以反制中國共產黨影響力",
+        "en": "U.S. Imposes Visa Restrictions to Counter CCP Influence"
       },
       "summary": {
-        "zh": "俄烏雙方在耶誕停火前夕加強對橋樑的攻擊，烏克蘭並宣布成功試射國產彈道飛彈。",
-        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+        "zh": "美國針對協助中國共產黨破壞區域安全的個人實施簽證限制，以維護西半球利益。",
+        "en": "The U.S. imposed visa restrictions on individuals undermining national security in the Western Hemisphere on behalf of the Chinese Communist Party."
       },
       "content": {
-        "zh": "俄羅斯與烏克蘭在首次耶誕停火協議生效前夕，雙方持續加碼對關鍵橋樑設施的空襲與打擊。同時，烏克蘭總統澤倫斯基對外宣稱，該國自行研發製造的新型彈道飛彈已成功命中俄方境內目標，顯示區域戰事正朝向更為激烈的技術對抗演變。這場衝突的升級不僅加劇了歐洲地緣政治的緊繃局勢，也對全球能源與供應鏈的穩定投下更多變數，引發國際社會高度關切。 對台灣而言，歐洲地緣政治的動盪雖未直接衝擊國內內需市場，但透過全球原物料價格波動與金融市場反應，仍可能對台灣的進口成本及總體經濟預期產生間接牽動。相關情勢的發展需要持續追蹤，以防範國際安全危機外溢至全球供應鏈與金融體系，影響台灣企業的海外布局與營運規劃安全。此外，區域衝突頻傳亦提醒我國必須在國防自主與關鍵基礎設施防護上保持高度警覺與整備狀態，確保國家安全萬無一失，因應瞬息萬變的國際局勢挑戰與潛在衝擊風險防範措施的落實必要性全面提升中發展狀況令人關注與省思之中永續維持中獲得新啟示與應變能量展現不懈精神與毅力表現出色與穩健前行，讓整體局勢維持相對穩定發展局面不可或缺之關鍵防線體現國家尊嚴與實力展現，為區域和平貢獻實質心力與力量，共同維護全球安全秩序與穩定發展願景目標達成，開創更美好的未來發展格局與空間。",
-        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+        "zh": "美國國務院宣布，針對在西半球代表中國共產黨行事、並試圖破壞美國國家安全利益的個人，實施進一步的簽證限制措施。國務卿盧比歐指出，這些行動主要針對貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的特定人士，旨在反制北京當局對美國區域夥伴的脅迫與腐敗行為。 此舉顯示美國政府正積極防堵外國勢力在鄰近區域的滲透，透過限制相關人員的入境權利，試圖鞏固與周邊國家的外交關係。美國強調不會容忍任何破壞區域穩定與主權的行為，這項政策反映了川普政府在外交與安全領域上，採取更為強硬的對抗策略，以確保美國在西半球的戰略優勢不受侵蝕。",
+        "en": "The Trump administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced that these measures specifically affect nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The U.S. government stated that these actions are designed to counter Beijing's coercive and corruptive influence in the region. By restricting the movement of those facilitating such activities, Washington aims to protect its regional partners and maintain stability, signaling a firm stance against foreign interference in its sphere of influence."
       },
       "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T05:32:03+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "publishedAt": "2026-12-22T01:52:46+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "license": "U.S. Department of State source terms，請以來源頁為準",
+        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "U.S. Department of State source terms，請以來源頁為準"
       }
     },
     {
       "id": "2026-12-23-2",
-      "sourceIndex": 21,
+      "sourceIndex": 8,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
-      "publishedAt": "2026-12-22T18:06:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
+      "publishedAt": "2026-12-23T11:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "經濟部多元調度，穩定國內沙拉油供應",
-        "en": "Taiwan Stabilizes Salad Oil Supply Amid Market Fluctuations"
+        "zh": "台灣電力公司公告2027年招募584名生力軍",
+        "en": "Taiwan Power Company Announces 2027 Recruitment for 584 Positions"
       },
       "summary": {
-        "zh": "經濟部透過多元調度與聯合稽查，成功穩定國內沙拉油供應與價格，確保校園團膳無虞。",
-        "en": "Taiwan stabilizes salad oil supply through increased production and market monitoring to ensure food security."
+        "zh": "台灣電力公司公告2027年招募584名僱用人員，以強化電力專業人才並確保穩定供電。",
+        "en": "Taiwan Power Company is recruiting 584 new employees to strengthen the national power grid and ensure stable electricity supply."
       },
       "content": {
-        "zh": "針對先前中聯油脂停工導致國內沙拉油供應吃緊及價格波動，經濟部採取了積極的多元調度措施。政府透過台糖增產、擴大進口以及加強通路鋪貨，成功緩解了市場缺油壓力。此外，經濟部更會同法務部在全台五個縣市進行聯合稽查，確認市場並無囤積或聯合漲價的情事，目前沙拉油價格已趨於平穩。 這項政策對於民生穩定至關重要，特別是針對學校團膳用油，經濟部已建立專案機制，確保寒假開學後的供餐不受影響。透過政府的即時介入與跨部會協調，成功避免了單一廠商停工對整體民生物價造成的連鎖反應。未來政府將持續監控市場動態，並呼籲民眾若發現不合理漲價可進行檢舉，以維護公平的市場交易秩序，保障國人的基本生活需求。",
-        "en": "The Taiwanese government has implemented a multi-faceted strategy to stabilize the domestic supply of salad oil following production disruptions at a major supplier. By coordinating increased production from state-owned enterprises, expanding imports, and conducting joint inspections across five major cities, the Ministry of Economic Affairs has successfully mitigated price volatility. The government confirmed that there is no evidence of hoarding or price gouging, and school lunch programs remain fully supplied. This proactive intervention ensures that essential food commodities remain affordable and accessible for the public, preventing the supply chain issues from impacting the broader consumer market during the upcoming holiday season."
+        "zh": "台灣電力公司於今日正式公告2027年新進僱用人員甄試簡章，預計招募包含配電、輸電、變電及電機機械等共16類、584名生力軍。報名時間自2027年1月5日起至18日止，並將於5月9日舉行初試。台電表示，此舉旨在因應產業與民生用電需求，透過招募電力專業人才，持續推動電源與電網建設，確保國家供電穩定。 錄取人員將接受為期一年的養成班與工作訓練，期間起薪約3.7萬元，具備專業證照或從事現場技術工作者，起薪更可突破4萬元。台電強調，面對日益複雜的電力調度需求，持續投入人力資源以強化電網韌性是當前首要任務，歡迎高中職以上畢業的專業人才加入，共同為穩定供電使命努力。",
+        "en": "Taiwan Power Company has officially announced its 2027 recruitment drive for 584 new employees to bolster its workforce for stable power supply. The recruitment covers 16 technical and administrative categories, including power distribution, transmission, and mechanical maintenance. Applications open on January 5, 2027, with initial tests scheduled for May. The company emphasizes that this initiative is essential to support the growing electricity demand from industrial and residential sectors. Successful candidates will undergo a one-year training program, with starting salaries for technical roles exceeding 40,000 New Taiwan Dollars, reflecting the company's commitment to attracting professional talent to maintain and upgrade the national power grid."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
-        "publishedAt": "2026-12-22T18:06:00+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
+        "publishedAt": "2026-12-23T11:00:00+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -418,86 +412,42 @@
       }
     },
     {
-      "id": "2026-12-23-4",
-      "sourceIndex": 23,
-      "sourceId": "noaa",
+      "id": "2026-12-23-3",
+      "sourceIndex": 12,
+      "sourceId": "dol",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-      "publishedAt": "2026-12-22T00:11:08+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "NOAA發布洪水預測，冬季風暴襲美",
-        "en": "NOAA Releases New Flooding Outlook Amid Winter Storm Warnings"
-      },
-      "summary": {
-        "zh": "NOAA推出六個月前瞻洪水預測，同時警告強烈冬季風暴將影響美國假期交通。",
-        "en": "NOAA launches a six-month high-tide flooding outlook as a major winter storm threatens holiday travel in the U.S."
-      },
-      "content": {
-        "zh": "美國國家海洋暨大氣總署(NOAA)近期推出了一項實驗性的高潮洪水預測系統，能提前六個月預警沿海地區的淹水風險，這對於應對氣候變遷導致的海平面上升具有重要意義。與此同時，美國中部地區正迎來一場強烈的冬季風暴，預計將帶來極端低溫與惡劣天氣，嚴重影響假期期間的公路、鐵路與航空交通。 這場風暴帶來的劇烈溫差與降雪威脅，讓許多計畫在聖誕假期出行的民眾面臨巨大挑戰。氣象專家提醒，隨著風暴系統橫跨美國，各地區應密切關注最新的氣象預報。NOAA的這項新技術與即時天氣預警，不僅能協助地方政府提前部署防災措施，也能幫助民眾在極端氣候頻發的環境下，更有效地規劃行程並保障自身安全。",
-        "en": "NOAA has introduced an experimental high-tide flooding outlook that provides predictions up to six months in advance. This new tool aims to help coastal communities better prepare for the increasing frequency of tidal flooding caused by sea-level rise. Meanwhile, a powerful winter storm is expected to bring an arctic blast and significant travel disruptions across the Central United States during the holiday week. The combination of extreme temperature swings and severe weather conditions poses a major challenge for holiday travelers, with meteorologists urging the public to monitor local forecasts closely as the storm system moves across the country."
-      },
-      "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "publishedAt": "2026-12-22T00:11:08+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-5",
-      "sourceIndex": 0,
-      "sourceId": "bbc_china",
-      "region": "CN",
-      "continent": "Asia",
-      "country": "China",
-      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T02:28:47+08:00",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "publishedAt": "2026-12-22T20:00:00+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "中國MERS病毒感染源不明，引發關注",
-        "en": "Unexplained MERS Virus Cases Reported in China"
+        "zh": "美國勞工部裁罰違規挖掘作業之承包商",
+        "en": "U.S. Labor Department Cites Contractor for Trenching Hazards"
       },
       "summary": {
-        "zh": "中國出現MERS病毒病例，但感染源不明，科學家呼籲加強監控與管理以防擴散。",
-        "en": "Chinese health authorities investigate unexplained MERS cases, urging caution as the source remains unidentified."
+        "zh": "美國勞工部針對一家水電承包商重複違反挖掘安全規範、危害員工生命安全進行裁罰。",
+        "en": "The U.S. Department of Labor cited a plumbing contractor for repeatedly exposing workers to dangerous trenching hazards."
       },
       "content": {
-        "zh": "中國近期出現了數起MERS（中東呼吸症候群）病毒感染病例，然而衛生當局目前尚未發現這些患者之間的流行病學關聯。由於感染源頭不明，科學家與公共衛生專家對此表示高度關注，並呼籲必須採取謹慎的管理措施，以防止病毒在社區中進一步擴散。 MERS病毒具有高致死率的特性，此次病例的出現對公共衛生體系構成挑戰。目前相關單位正加強病毒監測與接觸者追蹤，試圖釐清感染途徑。國際衛生組織也密切關注此事件，評估其對區域公共健康的潛在威脅。在疫情尚未明朗前，加強邊境檢疫與醫療機構的防護措施，將是控制疫情擴散的關鍵，這也提醒了全球在面對新興傳染病時，必須保持高度的警覺與協作。",
-        "en": "Health authorities in China are investigating the source of recent MERS virus cases, as no clear link between the infected individuals has been identified. Scientists are urging caution and emphasizing the need for careful management of the outbreak to prevent further spread. The lack of an epidemiological connection between cases complicates containment efforts, prompting calls for enhanced surveillance and public health measures. As the situation remains unexplained, international health organizations are monitoring the developments closely to determine if the virus poses a broader threat to public health in the region."
+        "zh": "美國勞工部近日針對伊利諾州一家水電承包商「沃爾特斯水務公司」開出罰單，原因在於該公司蓄意且多次讓員工暴露於挖掘作業的崩塌風險中。勞工部職業安全與健康管理局於2026年7月展開調查，發現該公司在進行住宅污水管線移除工程時，未提供任何防崩塌保護措施，嚴重違反聯邦安全法規。 此次裁罰行動凸顯了美國政府對於建築業勞工安全的高度重視。挖掘作業若缺乏適當防護，極易導致致命的崩塌事故。勞工部強調，企業必須嚴格遵守安全標準，保障第一線作業人員的生命安全。這類執法行動不僅是對違規企業的懲戒，也對整體建築產業發出警示，要求雇主必須將勞工安全置於工程進度之上。",
+        "en": "The U.S. Department of Labor has cited a Peoria-based plumbing contractor, Walters Waterworks LLC, for willfully and repeatedly exposing workers to severe excavation hazards. An investigation initiated in July 2026 revealed that the employer permitted workers to enter an unprotected trench to remove a sewer line, violating federal safety regulations. This enforcement action highlights the Department of Labor's ongoing efforts to ensure workplace safety in the construction industry. The contractor faces significant penalties for these repeated violations, which underscore the risks associated with trenching and the necessity of strict adherence to safety protocols to prevent cave-ins and protect the lives of employees."
       },
       "source": {
-        "id": "bbc_china",
-        "name": "BBC News China",
-        "zh": "BBC News China",
-        "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T02:28:47+08:00",
-        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-22T20:00:00+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -506,141 +456,179 @@
       }
     },
     {
-      "id": "2026-12-23-fallback-5-abc_oceania",
-      "sourceIndex": 15,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "US",
-      "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-      "publishedAt": "2026-12-21T12:39:40+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
-        "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
-      },
-      "summary": {
-        "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
-        "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
-      },
-      "content": {
-        "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
-        "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
-      },
-      "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "publishedAt": "2026-12-21T12:39:40+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
-    },
-    {
-      "id": "2026-12-23-fallback-6-nasa",
-      "sourceIndex": 10,
+      "id": "2026-12-23-4",
+      "sourceIndex": 13,
       "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "publishedAt": "2026-12-22T07:43:48+08:00",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "publishedAt": "2026-12-23T06:28:49+08:00",
       "category": {
         "zh": "科技與供應鏈",
         "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測",
-        "en": "NASA Curiosity Rover Continues Scientific Observations in Gale Crater"
+        "zh": "美國太空總署準備阿提米絲三號火箭加壓測試",
+        "en": "NASA Prepares Artemis III Rocket for Tanking Test"
       },
       "summary": {
-        "zh": "NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。",
-        "en": "The NASA Curiosity team utilized limited winter power on Mars to image sedimentological features in the Valle Grande region as part of its ongoing exploration."
+        "zh": "美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。",
+        "en": "NASA is preparing the Space Launch System rocket for a critical tanking test at Kennedy Space Center for the Artemis III mission."
       },
       "content": {
-        "zh": "美國太空總署(NASA)的好奇號火星探測車團隊近日持續在火星蓋爾撞擊坑的「瓦爾德格蘭德」特徵進行攀爬與科學探索。由於目前正值火星冬季，任務團隊必須審慎評估並管理每日可用的電力資源，以確保各項探測儀器正常運作。 這項長期的火星地質任務透過對沉積學特徵的精密成像與分析，有助於科學家深入了解火星古環境的演變歷史。相關太空技術與數據分析經驗，也持續推動深空探測科技與工程應用的創新發展。",
-        "en": "The NASA Curiosity rover team continued its climb and scientific exploration of the 'Valle Grande' feature within Gale crater on Mars. As it is currently winter on Mars, the mission team must carefully evaluate and manage available daily power resources to ensure instruments operate properly. This long-term Martian geological mission utilizes precise imaging and analysis of sedimentological features to help scientists better understand the evolutionary history of Mars' ancient environments. Related space technology and data analysis experiences continuously drive innovation in deep space exploration and engineering applications."
+        "zh": "美國太空總署正積極為阿提米絲三號任務做準備，預計於2026年12月28日將太空發射系統火箭移至佛羅里達州甘迺迪太空中心的39B發射台，進行關鍵的加壓測試。此項測試旨在透過填充燃料，驗證火箭系統在發射前的完整性與安全性，為後續的登月任務奠定基礎。 作為重返月球計畫的核心，太空發射系統火箭的技術可靠性至關重要。美國太空總署將全程監控此次移轉與加壓過程，以確保所有硬體設備符合飛行標準。這項測試不僅是阿提米絲計畫的重要里程碑，也展現了美國在深空探測領域的持續投入，透過嚴謹的地面驗證，確保未來載人登月任務的順利執行。",
+        "en": "NASA is preparing for the Artemis III mission by scheduling a tanking test for the Space Launch System rocket at the Kennedy Space Center in Florida. The rocket is set to roll out to Launch Pad 39B on December 28, 2026. This critical test involves fueling the rocket to verify the integrity of its systems before the upcoming lunar mission. As NASA continues its efforts to return humans to the Moon, these ground tests are essential for ensuring the safety and reliability of the launch vehicle. The agency's coverage of the rollout and tanking process will provide insights into the technical readiness of the Artemis program."
       },
       "source": {
         "id": "nasa",
         "name": "NASA",
         "zh": "NASA",
         "en": "NASA",
-        "url": "https://www.nasa.gov/news-release/feed/",
-        "publishedAt": "2026-12-22T07:43:48+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "publishedAt": "2026-12-23T06:28:49+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+        "licenseUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
         "attribution": "NASA；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-22",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
     },
     {
-      "id": "2026-12-23-fallback-7-rnz_oceania",
-      "sourceIndex": 14,
+      "id": "2026-12-23-5",
+      "sourceIndex": 5,
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
       "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
-      "publishedAt": "2026-12-21T09:05:29+08:00",
+      "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
+      "publishedAt": "2026-12-23T11:58:18+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物",
-        "en": "New Zealand Border Authorities Intercept Millions in Unapproved Peptides"
+        "zh": "紐西蘭溪流乾涸導致原生動物死亡",
+        "en": "Native Wildlife Dying as Stream Dries Up"
       },
       "summary": {
-        "zh": "紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。",
-        "en": "New Zealand customs seized over 1,400 parcels of unapproved peptides, highlighting challenges in regulating illicit pharmaceutical trade."
+        "zh": "紐西蘭霍克斯灣一條溪流乾涸，導致數百條原生鰻魚死亡，引發對生態環境的擔憂。",
+        "en": "A stream in New Zealand's Hawke's Bay has dried up, causing the death of hundreds of native eels."
       },
       "content": {
-        "zh": "紐西蘭邊境管理部門近期查獲大量未經核准的胜肽(peptides)藥物，總價值高達數百萬美元。據統計，僅在今年9月至11月期間，就有約1443個包裹在邊境被攔截。這些藥物通常透過網路非法銷售，未經嚴格的醫療審核與品質控管，對消費者健康構成潛在威脅，也對紐西蘭的藥品監管體系帶來巨大挑戰。 此類非法貿易活動的猖獗，反映了全球跨境電子商務在藥品監管上的漏洞。胜肽類藥物因其在健身與抗衰老領域的非法用途，需求量持續上升，導致黑市交易頻繁。紐西蘭當局表示，將加強與國際執法機構的合作，並提升邊境檢測技術，以遏止非法藥物流入國內市場。此事件提醒各國政府，在數位化貿易時代，必須建立更完善的跨境物流監控機制，以保障公眾健康與市場秩序。",
-        "en": "New Zealand border authorities have intercepted millions of dollars worth of unapproved peptides between September and November, with approximately 1,443 parcels seized. These substances, often sold illegally online without medical oversight or quality control, pose significant health risks to consumers. The surge in illicit trade highlights the challenges of regulating pharmaceutical products in the era of global e-commerce. New Zealand officials are now strengthening international law enforcement cooperation and upgrading border detection technologies to curb the influx of these illicit substances. This incident serves as a reminder of the urgent need for robust cross-border logistics monitoring to protect public health and maintain market integrity."
+        "zh": "紐西蘭霍克斯灣地區近日發生嚴重的生態事件，一條長達一公里的溪流因不明原因乾涸，導致數百條原生鰻魚死亡。當地居民目睹溪流消失的過程感到震驚，並對當地生態系統的脆弱性表示擔憂。 環境專家目前正在調查此事件，評估其是否為氣候變遷導致的長期乾旱所致，或是與人為的水資源管理不當有關。此事件凸顯了在氣候變遷影響下，淡水生態系統面臨的巨大威脅。相關單位已面臨壓力，需制定更嚴格的水資源保育政策，並加強對區域水文的監測，以確保原生動植物的生存環境不再受到進一步破壞。",
+        "en": "Environmental authorities in New Zealand are investigating a distressing ecological event in Hawke's Bay, where a kilometer-long stream has dried up, leading to the death of hundreds of native eels. Locals have expressed horror as the waterway evaporated, highlighting the severe impact of prolonged dry conditions on local biodiversity. Experts are analyzing whether this is a result of climate-induced drought or human-led water management issues. The incident serves as a stark reminder of the vulnerability of freshwater ecosystems in the face of changing weather patterns, prompting calls for more robust water conservation policies and better monitoring of regional water resources to protect native wildlife."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
-        "publishedAt": "2026-12-21T09:05:29+08:00",
-        "accessedAt": "2026-12-21T09:49:28+08:00",
+        "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
+        "publishedAt": "2026-12-23T11:58:18+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "licenseUrl": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
         "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-6",
+      "sourceIndex": 6,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+      "publishedAt": "2026-12-23T12:02:08+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "肝臟移植患者與主治醫師重逢",
+        "en": "Liver Transplant Patient Reunites with Surgeon"
+      },
+      "summary": {
+        "zh": "一名三十六年前在澳洲接受肝臟移植手術的男子，近日與當年的主治醫師重逢。",
+        "en": "A man who received a life-saving liver transplant in Australia 36 years ago has reunited with his surgeon."
+      },
+      "content": {
+        "zh": "一名現年三十六歲的男子，近日與當年拯救他生命的澳洲外科醫師重逢。該名男子名為雅尼卡·西蒙，出生於匈牙利，在嬰兒時期因病被緊急送往澳洲接受肝臟移植手術，當時的手術費用全賴社區募款才得以完成。 這次重逢不僅是一段感人的醫病故事，更見證了醫療技術的長足進步與醫病之間深厚的情誼。這項移植手術在當時屬於高難度醫療挑戰，而西蒙的康復證明了國際醫療合作與器官移植對改變患者命運的巨大潛力。此故事為現今許多面臨類似健康挑戰的患者帶來了希望與鼓舞，也彰顯了醫療專業人員在挽救生命過程中的無私奉獻。",
+        "en": "In a heartwarming story of medical success, a man who was flown to Australia as an infant for a life-saving liver transplant 36 years ago has reconnected with his surgeon. Janika Simon, originally from Hungary, underwent the complex procedure during his infancy, a feat made possible by community fundraising. The reunion highlights the long-term impact of medical advancements and the enduring bonds formed between patients and their healthcare providers. This story serves as a testament to the power of international medical cooperation and the life-changing potential of organ transplantation, offering hope and inspiration to many facing similar health challenges today."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+        "publishedAt": "2026-12-23T12:02:08+08:00",
+        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-fallback-7-bbc_europe",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "UA",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:19:15+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
+        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+      },
+      "summary": {
+        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
+        "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
+      },
+      "content": {
+        "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
+        "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:19:15+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
       "fallbackFromEditionDate": "2026-12-21",
@@ -648,20 +636,20 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「俄烏戰局升級互轟橋樑」影響區域安全與供應鏈風險，（俄烏雙方在耶誕停火前夕加強對橋樑的攻擊，烏克蘭並宣布成功試射國產彈道飛彈。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】「經濟部多元調度，穩定國內沙拉油供應」與能源供應和物價有關，（經濟部透過多元調度與聯合稽查，成功穩定國內沙拉油供應與價格，確保校園團膳無虞。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】「紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物」涉及貿易與市場動向，（紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】「NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測」關係到科技與供應鏈布局，（NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【間接影響】「美國祭出簽證限制以反制中國共產黨影響力」影響區域安全與供應鏈風險，（美國針對協助中國共產黨破壞區域安全的個人實施簽證限制，以維護西半球利益。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「台灣電力公司公告2027年招募584名生力軍」與能源供應和物價有關，（台灣電力公司公告2027年招募584名僱用人員，以強化電力專業人才並確保穩定供電。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷」涉及貿易與市場動向，（烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】「美國太空總署準備阿提米絲三號火箭加壓測試」關係到科技與供應鏈布局，（美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"Taiwan Stabilizes Salad Oil Supply Amid Market Fluctuations\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"New Zealand Border Authorities Intercept Millions in Unapproved Peptides\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] This edition's story \"NASA Curiosity Rover Continues Scientific Observations in Gale Crater\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[Indirect impact] This edition's story \"U.S. Imposes Visa Restrictions to Counter CCP Influence\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Taiwan Power Company Announces 2027 Recruitment for 584 Positions\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"NASA Prepares Artemis III Rocket for Tanking Test\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 3,
+  "fallbackCount": 1,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
