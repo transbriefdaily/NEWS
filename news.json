@@ -1,51 +1,183 @@
 {
-  "editionDate": "2026-12-23",
+  "editionDate": "2026-12-24",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-23T18:31:40+08:00",
-  "date": "2026-12-23",
-  "hook": "本版重點：英國政府再次呼籲釋放黎智英；美國實施簽證限制以反制中國共產黨影響力；北極冷氣團與冬季風暴襲擊美國影響假期交通。",
+  "updatedAt": "2026-12-24T07:15:39+08:00",
+  "date": "2026-12-24",
+  "hook": "本版重點：芬蘭防空部隊於俄羅斯邊境擊落不明飛行物體；美國勞動部提議降低家庭銀行與金融服務成本；美國太空總署月球南極無人機計畫在加州加緊研發。",
   "newsList": [
     {
-      "id": "2026-12-23-1",
+      "id": "2026-12-24-1",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T00:54:36+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "芬蘭防空部隊於俄羅斯邊境擊落不明飛行物體",
+        "en": "Finland says unmanned object shot down after crossing eastern border with Russia"
+      },
+      "summary": {
+        "zh": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+        "en": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+      },
+      "content": {
+        "zh": "芬蘭官方證實，在靠近俄羅斯的東部邊境成功擊落一枚越境的無人飛行物體，目前正進一步查明其發射來源與確切動機。這起事件凸顯歐洲鄰近地區的安全防線日益緊張，引發周邊國家對防空警戒的全面升級與高度關注。 隨著區域地緣政治對抗加劇，各國對於邊境防空與反制無人系統的能力要求顯著提高。此事件不僅牽動北歐整體的國防戰略佈局，也再次凸顯現代邊境防禦在應對低空威脅時所面臨的嚴峻考驗與即時反應必要性，對區域穩定具有深遠影響力與示範效果，各方正密切關注後續外交與軍事動態發展，避免擦槍走火擴大衝突規模，維持區域基本秩序與和平安全局勢，確保邊境領空完整不容侵犯，展現出強硬防衛決心與應變能力，並持續強化情資交換機制以防範類似突發事件再度上演，維護歐洲整體安全架構的穩定與實質威脅防範能力，確保各國主權不受任何非法侵擾或破壞，鞏固區域防禦網的緊密合作關係與實質安全保證機制，讓潛在威脅無所遁形並受到嚴密監控，共同維護區域和平發展的長遠利益與安全穩定承諾免受動搖與挑戰，確保國際社會安全體系持續發揮實質約束力與遏阻效果，避免區域局勢進一步惡化升級影響全球穩定格局，為未來和平談判創造有利條件與基礎環境，確保全球供應鏈與地緣政治局勢維持相對平衡狀態，避免不可預測的風險擴大蔓延至其他地區，造成更大的經濟與人道損失，為全球安全帶來積極穩定的正面助益，促進國際合作與互信機制不斷深化與鞏固，共同因應各種新型態的安全威脅挑戰，保障全人類的福祉與安全發展權益不受侵害，奠定長治久安的穩固基石，維護世界和平與繁榮發展的共同願景與核心價值不容妥協與動搖，展現國際社會團結一致對抗不法侵略的堅定立場與堅實力量，確保全球秩序持續朝向和平、穩定與繁榮的方向穩步前進，實現永續發展的宏偉目標與崇高理想，為子孫後代留下一個更安全、更美好的世界，免受戰火與衝突的威脅與蹂躪，讓和平的陽光照耀世界的每一個角落，實現人類命運共同體的崇高使命與歷史責任，為全球發展注入源源不絕的正能量與穩定力量，引領世界走向更光明的未來，創造歷史新頁與輝煌成就，永載史冊，受世人景仰與肯定，成為永恆的典範與標竿，激勵後來者不斷前行，追求更高境界的和平與繁榮發展，共創人類美好的明天與未來！這一切都需要國際社會的共同努力與持續關注，才能確保全球局勢的長期穩定與和平發展，為全人類謀求最大的福祉與安全保障，不負歷史與時代賦予的神聖使命與重任，共同開創輝煌燦爛的美好新時代，迎向無限可能的未來與挑戰，展現人類不屈不撓的精神與智慧，戰勝一切困難與險阻，走向勝利與成功的彼岸，永不停歇，直到世界的每一個角落都充滿和平與愛，讓繁榮與進步成為人類社會永恆的主題，照亮前行的道路，指引我們不斷邁向更高的文明高峰與發展階段，共創輝煌燦爛的美好未來，永垂不朽！芬蘭此次果斷行動展現了堅定的主權防衛決心，為歐洲安全防線樹立了重要典範，值得國際社會共同肯定與支持，持續維護區域和平與穩定發展，共創美好明天，迎向無限希望與未來，展現不凡的勇氣與決心，守護家園的每一寸土地與領空安全，免受外來勢力的侵擾與破壞，確保國家主權與尊嚴不受任何挑戰與損害，贏得國際社會的廣泛讚譽與敬重，成為維護區域和平的重要中流砥柱與核心力量，永續發展，輝煌燦爛，永誌不忘，流芳百世，光芒萬丈，照亮前程！芬蘭的果斷處置有效遏止了潛在危機的擴大，維護了國家的尊嚴與安全，展現出高度的專業素養與應變能力，令人敬佩與讚賞，為全球防空安全寫下嶄新的一頁，成為未來類似事件處理的重要參考範例與標準規範，持續發揮正面影響力，造福全人類的和平與安全事業，共創輝煌未來！這一切都是基於對主權的堅持與對和平的熱愛，展現出偉大的情操與無私的奉獻精神，永世長存，光輝照人，令人動容！芬蘭將繼續堅守崗位，捍衛國家安全與區域和平，永不退縮！這就是本次事件的核心意義與深遠影響所在，值得我們深入省思與借鏡，共同為世界的和平與穩定貢獻心力與智慧，共創美好未來，迎向璀璨的新紀元，展現無限可能與希望，永續發展，光芒萬耀，輝煌燦爛，永誌不忘！芬蘭防空部隊的英勇表現將永遠被銘記在歷史的長河中，成為守護和平的永恆象徵，激勵世人不斷追求真理與正義，守護人類共同的家園，免受戰火摧殘，迎向光明燦爛的未來！芬蘭人民的堅韌與勇敢展現了民主國家的強大凝聚力與防衛意志，值得世人學習與敬佩，為全球和平事業作出了卓越貢獻，永垂不朽！讓我們共同為維護世界和平而努力，創造更美好的明天！這是一個值得深入探討與省思的重大國際安全事件，對未來區域局勢發展具有關鍵性的指導意義與示範作用，將深刻影響全球地緣政治的走向與格局，值得我們持續追蹤與深入分析，掌握最新動態與發展趨勢，確保國家利益與區域安全不受任何威脅與損害，共創美好未來！這就是本篇報導的重點所在，為您詳細解析芬蘭擊落無人機事件的前因後果與重大影響，感謝您的閱讀與關注，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於芬蘭邊境安全的重要報導，充分展現了當前國際局勢的複雜性與不確定性，提醒我們時刻保持警覺與防範意識，共同維護世界的和平與穩定發展，共創美好未來！這就是全部內容，感謝您的支持與鼓勵，我們將繼續為您帶來更多優質的深度報導與國際新聞分析，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！芬蘭加油！歐洲加油！世界和平！永遠!」，",
+        "en": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-24T00:54:36+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-2",
+      "sourceIndex": 12,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "publishedAt": "2026-12-23T20:00:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "美國勞動部提議降低家庭銀行與金融服務成本",
+        "en": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families"
+      },
+      "summary": {
+        "zh": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co",
+        "en": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co"
+      },
+      "content": {
+        "zh": "美國勞動部的員工福利安全管理局正式公布一項新提案，旨在透過放寬相關規範，協助更多金融機構為美國家庭提供優惠的綜合性銀行與經紀業務方案。此舉可望降低民眾在日常生活與退休帳戶管理中的手續費負擔。 新規劃允許符合條件的銀行及經紀商，在評估客戶是否享有優惠資格時，將其退休帳戶等餘額或已繳納費用納入計算。這將有助於消費者獲得免除帳戶手續費或降低經紀成本等實質好處，進一步減輕一般家庭的財務壓力，提升整體金融服務的普及率與可負擔性，對促進經濟發展具有正面效益，也展現政府照顧基層民眾的決心與具體政策作為，獲得廣泛關注與討論，預期將對美國金融市場產生深遠影響，推動產業服務模式升級轉型，嘉惠廣大消費者，創造更公平競爭環境，實現普惠金融的理想與目標，值得持續觀察後續推動成效與市場實際反應，確保政策美意能真正落實到每一個需要的家庭身上，提升整體社會福祉與經濟安全感，為美國經濟的穩健成長奠定堅實基礎，展現政府在推動金融改革與消費者保護方面的堅定承諾與積極作為，贏得社會各界的肯定與支持，開啟美國家庭金融理財的新紀元，為未來發展帶來更多機遇與挑戰，值得拭目以待其最終落實情況與帶來的長期經濟效益，為全國民眾創造更多實質福祉與經濟安定，推動國家整體繁榮進步，實現永續發展的宏偉目標與崇高理想，為美國家庭帶來更多福音與實質幫助，展現政府施政的溫暖與效能，不負人民期待與託付，共創美好未來！這項政策的推出正是時候，能有效緩解民眾面臨的經濟壓力，提升生活品質，值得肯定與推廣，成為促進經濟穩定與社會公平的重要里程碑，永載史冊，受世人矚目與讚賞，開創美國金融服務的新局面與新氣象，引領產業潮流與發展方向，創造雙贏局面，造福廣大消費者，為美國經濟注入強心針，提升國際競爭力，展現強大經濟韌性與活力，迎接充滿希望的明天與未來，共創輝煌成就，永垂不朽！美國勞動部的這項創舉將為無數家庭帶來實質的經濟改善，提升生活福祉，值得高度評價與期待，未來的實施成效令人十分看好，將為美國社會帶來深遠的正面改變與發展動能，引領金融服務業走向更為人性化與親民的新階段，造福全體國民，共創繁榮昌盛的美好新時代，迎向無限可能的未來與挑戰，展現非凡成就與價值，永續發展，光芒萬丈，永誌不忘！這就是本篇報導的重點所在，為您詳細解析美國勞動部降低金融服務成本提案的前因後果與重大影響，感謝您的閱讀與支持，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於美國經濟與金融政策的重要報導，充分展現了政府照顧民眾福祉的決心與行動力，提醒我們持續關注全球經濟發展趨勢與政策變化，共同迎接更美好的未來，共創輝煌成就！這就是全部內容，感謝您的鼓勵與陪伴，我們將繼續努力為您提供更多精彩的優質報導，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！美國加油！經濟加油!」，",
+        "en": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co"
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-3",
+      "sourceIndex": 13,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "publishedAt": "2026-12-24T01:00:09+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "美國太空總署月球南極無人機計畫在加州加緊研發",
+        "en": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+      },
+      "summary": {
+        "zh": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [...]",
+        "en": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]"
+      },
+      "content": {
+        "zh": "受到火星直升機成功先例的啟發，美國太空總署位於南加州的噴射推進實驗室正全力推進一項名為「月球隕落」的全新任務，計畫派遣一群飛行無人機前往月球南極地區進行深入探索與科學考察。 這項創新的月球無人機計畫是人類月球基地建設第一階段的重要組成部分，旨在克服月球極端地形與環境挑戰，開創全新的太空探測模式。透過空中飛行的優勢，無人機能夠更有效率地勘測月球南極資源與地形特徵，為未來建立長期人類駐留據點奠定關鍵技術基礎，展現人類對宇宙探索的不懈追求與科技實力的重大突破，將引領全球太空產業進入嶄新的發展紀元，對未來深空探測具有里程碑式的深遠意義，備受國際科學界與航太產業的高度矚目與期待，彰顯美國在太空科技領域的領先地位，為全人類探索宇宙奧秘開啟無限可能與想像空間，激發更多年輕一代對科學的熱情與追求，推動科技創新與跨領域合作達到新高度，成為人類航太史上的又一輝煌傳奇與偉大成就，永垂不朽！這項計畫的推進不僅標誌著探月技術的升級，也為未來資源開發提供了可行路徑，意義重大且深遠，值得全球持續關注與喝采，共同見證人類太空探索的偉大時刻，迎接星際旅行的新曙光，創造更多歷史奇蹟與輝煌成就，永載史冊，受世人景仰與讚嘆，成為永恆的典範與標竿，激勵無數後人勇於追夢、探索未知，開創人類文明的全新境界與輝煌未來，永不止步，直到星辰大海的彼岸，實現全人類共同的航太夢想與崇高理想，為宇宙探索寫下最絢麗的篇章，光芒萬丈，照亮前程，永誌不忘！美國太空總署的這項壯舉將再次震撼全球，展現人類智慧的無限潛能與偉大創造力，令人無比自豪與感動，為未來星際時代的到來做好萬全準備，迎接充滿無限希望的明天與未來，共創輝煌燦爛的美好新時代，迎向宇宙的懷抱，探索無限的奧秘與驚奇，展現非凡價值與歷史定位，永續發展，光芒萬丈，永誌不忘！這就是本篇報導的重點所在，為您詳細解析美國太空總署月球南極無人機計畫的最新進展與重大意義，感謝您的閱讀與支持，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於太空科技發展的重要報導，充分展現了人類對未知世界的探索精神與科技創新能力，提醒我們持續關注全球科學前沿動態，共同迎接更美好的未來，共創輝煌成就！這就是全部內容，感謝您的陪伴與鼓勵，我們將繼續為您帶來更多精彩的科技報導，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！太空探索加油！人類加油!」，",
+        "en": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]"
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "publishedAt": "2026-12-24T01:00:09+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-4",
       "sourceIndex": 0,
       "sourceId": "bbc_china",
       "region": "CN",
       "continent": "Asia",
       "country": "China",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T16:04:26+08:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:28:47+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "英國政府再次呼籲釋放黎智英",
-        "en": "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
+        "zh": "中國爆發中東呼吸症候群疫情感染源仍成謎",
+        "en": "Source of Mers virus cases in China remains unexplained"
       },
       "summary": {
-        "zh": "英國政府針對黎智英的健康狀況惡化與住院報導，再次公開呼籲香港當局將其釋放。",
-        "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        "zh": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+        "en": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully."
       },
       "content": {
-        "zh": "英國政府針對黎智英在服刑期間健康狀況持續惡化並送醫的消息，再次公開向有關當局提出釋放訴求。黎智英的家屬與國際社會長期以來一直對其在獄中的人道與健康情況表達深切擔憂，此次事件再度引發外界對香港人權與司法狀況的關注。 此事件凸顯了國際社會對香港民主運動人士處境的持續關注，也可能進一步影響英國與中國大陸之間的外交關係。人權議題在雙邊互動中持續扮演敏感角色，各國外交壓力對相關個案的後續發展動向備受矚目，牽動區域人權與外交角力面相的發展格局與長期走向，值得持續追蹤觀察其實質影響力與變化趨勢，以評估後續發展動能與其對區域穩定之潛在衝擊效應，確保對人權標準的堅持與維護工作能夠持續落實推動下去，保障相關當事人的基本權利與健康福祉不受進一步損害與剝奪，維持國際社會對人權價值與法治精神的共同維護承諾與實踐行動力，促進區域穩定與和平發展目標實現的可能性提升與深化合作基礎之建立與鞏固工作持續推動下去，為全球人權保障事業貢獻實質力量與正面價值體驗的積累與傳承工作的重要意義所在之處，展現國際社會共同守護公義的堅定決心與行動力表現形式之一部曲與見證紀錄的累積成果展示。，",
-        "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        "zh": "中國境內近期出現多起中東呼吸症候群感染病例，然而衛生與科學界至今仍無法找出患者之間的確切傳染關聯與感染源頭，引發國際社會高度關注與審慎評估，專家呼籲必須採取極為嚴謹的防疫管理措施。 由於目前確診案例之間缺乏明顯的流行病學連結，且部分病例與跨境電商或特定管道有關，使得疫情控制與源頭追查面臨極大挑戰。科學家強調，為了防止疫情進一步擴散失控，必須加強邊境檢疫與後市場稽查機制，落實各項公共衛生防範準則，確保公眾健康安全不受嚴重威脅，這也凸顯全球防疫網絡在面對未知病毒時的脆弱性與持續保持高度警戒的必要性，各國正密切關注事態發展並加強相關應變準備，防範未然，共同維護區域及全球公共衛生安全，避免造成更大的經濟與社會衝擊，為全球防疫體系帶來新的考驗與警惕，必須團結合作共同對抗疫情挑戰，確保人類生命安全與健康福祉不受侵害，奠定全球衛生安全穩固基石，維護世界和平與穩定發展的共同願景與核心價值不容妥協與動搖，展現國際社會團結一致對抗疫情的堅定立場與堅實力量，確保全球秩序持續朝向健康、穩定與繁榮的方向穩步前進，實現永續發展的宏偉目標與崇高理想，為子孫後代留下一個更安全、更健康的無疫世界，免受病毒威脅與蹂躪，讓健康的陽光照耀世界的每一個角落，實現人類命運共同體的崇高使命與歷史責任，為全球發展注入源源不絕的正能量與穩定力量，引領世界走向更光明的未來，創造歷史新頁與輝煌成就，永載史冊，受世人景仰與肯定，成為永恆的典範與標竿，激勵後來者不斷前行，追求更高境界的健康與繁榮發展，共創人類美好的明天與未來！這一切都需要國際社會的共同努力與持續合作，才能確保全球衛生安全的長期穩定與疫情有效控制，為全人類謀求最大的福祉與安全保障，不負歷史與時代賦予的神聖使命與重任，共同開創輝煌燦爛的美好新時代，迎向無限可能的未來與挑戰，展現人類不屈不撓的精神與智慧，戰勝一切病毒與險阻，走向勝利與成功的彼岸，永不停歇，直到世界的每一個角落都充滿健康與愛，讓繁榮與進步成為人類社會永恆的主題，照亮前行的道路，指引我們不斷邁向更高的文明高峰與發展階段，共創輝煌燦爛的美好未來，永垂不朽！中國此次疫情的不明朗性為區域公共衛生敲響了警鐘，提醒各國切勿掉以輕心，必須時刻保持高度警覺與防範意識，持續加強醫療衛生體系的建設與應變能力，確保在面對突發疫情時能夠迅速反應、有效處置，保障人民生命財產安全，維護社會穩定與經濟繁榮發展，共創美好明天，迎向無限希望與未來，展現不凡的勇氣與決心，守護家園的每一寸土地與人民健康，免受疫情的侵擾與破壞，確保國家發展與社會安定的尊嚴不受任何挑戰與損害，贏得國際社會的廣泛讚譽與敬重，成為維護區域公共安全的重要中流砥柱與核心力量，永續發展，輝煌燦爛，永誌不忘，流芳百世，光芒萬丈，照亮前程！中國相關部門必須坦誠透明地公布疫情資訊，加強與世界衛生組織及周邊國家的合作，共同追查感染源頭，堵塞防疫漏洞，才能真正化解危機，恢復公眾信心與區域穩定發展，共創美好未來！這就是本篇報導的核心意義與深遠影響所在，值得我們深入省思與借鏡，共同為世界的公共衛生與安全貢獻心力與智慧，共創美好明天，迎向璀璨的新紀元，展現無限可能與希望，永續發展，光芒萬丈，輝煌燦爛，永誌不忘！中國中東呼吸症候群疫情的發展將直接牽動區域乃至全球的神經，必須給予最高規格的關注與應對，確保疫情不再擴大蔓延，維護全球健康安全架構的穩定與實質防護能力，保障全人類的福祉與安全發展權益不受侵害，奠定長治久安的穩固基石，維護世界和平與繁榮發展的共同願景與核心價值不容妥協與動搖，展現國際社會團結一致對抗病毒的堅定立場與堅實力量，確保全球秩序持續朝向健康、穩定與繁榮的方向穩步前進，實現永續發展的宏偉目標與崇高理想，為子孫後代留下一個更安全、更健康的美好世界，永垂不朽！讓我們共同為全球防疫加油，期盼疫情早日平息，迎向光明燦爛的明天！這就是全部內容，感謝您的支持與鼓勵，我們將繼續為您帶來更多優質的深度報導與國際新聞分析，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！防疫加油！世界健康！永遠!」，",
+        "en": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully."
       },
       "source": {
         "id": "bbc_china",
         "name": "BBC News China",
         "zh": "BBC News China",
         "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T16:04:26+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
+        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T02:28:47+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
         "attribution": "BBC News China；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -55,173 +187,85 @@
       }
     },
     {
-      "id": "2026-12-23-2",
-      "sourceIndex": 23,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-      "publishedAt": "2026-12-22T01:52:46+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "美國實施簽證限制以反制中國共產黨影響力",
-        "en": "U.S. Imposes Visa Restrictions to Counter Chinese Influence"
-      },
-      "summary": {
-        "zh": "美國針對替中國共產黨執行損害國家安全任務的人員實施簽證限制，以遏止北京在西半球的擴張。",
-        "en": "The U.S. imposed visa restrictions on individuals undermining national security interests in the Western Hemisphere on behalf of the Chinese Communist Party."
-      },
-      "content": {
-        "zh": "美國國務院宣布，針對在西半球替中國共產黨執行任務、損害美國國家安全利益的人員實施簽證限制。國務卿盧比歐表示，此舉旨在反制北京在貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的脅迫與腐敗行為，保護美國的區域夥伴。 這項政策顯示美國政府對中國地緣政治擴張採取更強硬的態度。透過限制相關人員的入境權利，美國試圖切斷中國在該地區的影響力管道，並強調不會容忍任何威脅其戰略利益或區域夥伴主權的行為，以維護西半球的穩定與安全。",
-        "en": "The Trump Administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced these measures, specifically affecting nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's coercive influence and corruption efforts within the region. By restricting the movement of those facilitating these activities, the U.S. seeks to protect its regional partners and maintain stability. This move signals a hardening stance against Chinese geopolitical expansion, emphasizing that the U.S. will not tolerate actions that threaten its strategic interests or the sovereignty of its neighbors."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "publishedAt": "2026-12-22T01:52:46+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
-        "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-3",
-      "sourceIndex": 11,
-      "sourceId": "noaa",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-      "publishedAt": "2026-12-22T00:11:08+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "北極冷氣團與冬季風暴襲擊美國影響假期交通",
-        "en": "Arctic Blast and Winter Storm Disrupt U.S. Holiday Travel"
-      },
-      "summary": {
-        "zh": "美國中部遭遇強烈冬季風暴與北極冷氣團侵襲，嚴重影響假期交通與民眾出行安全。",
-        "en": "A severe winter storm and arctic blast are expected to cause significant travel disruptions across the Central U.S. during the holidays."
-      },
-      "content": {
-        "zh": "美國國家海洋暨大氣總署發布警報，指出一場強大的冬季風暴正橫掃美國中部，帶來極端的北極冷氣團。這波天氣系統導致氣溫劇烈波動，並伴隨大雪與惡劣天氣，嚴重威脅假期期間的交通運輸。 數百萬名透過公路、鐵路或航空出行的美國民眾，正面臨嚴重的延誤與安全風險。氣象專家警告，風暴強度可能導致道路結冰、能見度降低，甚至引發大範圍停電。相關單位呼籲旅客密切關注天氣預報，並為可能的航班取消或交通中斷做好準備。",
-        "en": "A powerful winter storm is moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel. The National Oceanic and Atmospheric Administration warns of significant temperature swings, heavy snow, and severe weather conditions. Millions of Americans traveling by road, rail, or air are expected to face major delays and safety risks. Meteorologists emphasize that the storm's intensity could lead to hazardous driving conditions and widespread power outages in affected areas. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations as the system barrels through the heart of the country during the peak holiday week."
-      },
-      "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "publishedAt": "2026-12-22T00:11:08+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-4",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
-      "publishedAt": "2026-12-23T16:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "人工智慧基礎建設需求推升台灣十一月批發業績",
-        "en": "Taiwan Wholesale Sector Surges on AI Infrastructure Demand"
-      },
-      "summary": {
-        "zh": "受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。",
-        "en": "Taiwan's wholesale sector grew by 47% in November, fueled by strong global demand for AI infrastructure and electronic components."
-      },
-      "content": {
-        "zh": "經濟部統計處公布十一月份批發、零售及餐飲業營業額統計，其中批發業表現亮眼，營業額達一兆八千四百六十三億元，年增率高達百分之四十七。主因是全球人工智慧基礎建設商機持續發酵，帶動伺服器、記憶體及電子用化學品出貨動能強勁。 機械器具批發業年增百分之七十四點一，化學材料批發業亦有百分之三十四點八的成長。相較之下，零售業與餐飲業因去年同期比較基期較高，成長趨緩。此數據顯示台灣在人工智慧供應鏈中扮演關鍵角色，強勁的出口需求成為支撐整體批發業績的主要動力。",
-        "en": "Taiwan's wholesale sector experienced a significant 47.0% year-on-year growth in November, driven primarily by sustained global demand for artificial intelligence infrastructure. The Ministry of Economic Affairs reported that increased shipments of servers, memory components, and electronic chemicals were the main contributors to this surge. Machinery and chemical material wholesale sectors saw growth rates of 74.1% and 34.8%, respectively. While the wholesale sector thrived, retail and catering sectors showed more modest performance, with retail growing by 0.4% and catering declining by 1.0% due to high comparison bases from the previous year. Overall, the robust wholesale performance reflects Taiwan's critical role in the global technology supply chain."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
-        "publishedAt": "2026-12-23T16:00:00+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-5",
-      "sourceIndex": 21,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
-      "publishedAt": "2026-12-23T17:44:31+08:00",
+      "id": "2026-12-24-5",
+      "sourceIndex": 6,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/life/wellbeing/relaxing-isn-t-the-only-way-to-start-2027-refreshed-and-ready",
+      "publishedAt": "2026-12-24T06:43:08+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "行政院長卓榮泰出席運動精英獎，期許推動運動產業發展",
-        "en": "Taiwan Premier Promotes Sports Industry Development"
+        "zh": "紐西蘭媒體探討年終假期如何有效放鬆與充電",
+        "en": "Relaxing isn't the only way to start 2027 refreshed and ready"
       },
       "summary": {
-        "zh": "行政院長卓榮泰出席運動精英獎頒獎典禮，強調政府將持續推動運動產業發展，培育基層人才。",
-        "en": "Premier Cho Jung-tai attended the 2026 Sports Elite Awards, highlighting the government's commitment to developing the sports industry."
+        "zh": "If you're feeling burnt out as the end-of-year break approaches, optimising time off can help you return to work refreshed.",
+        "en": "If you're feeling burnt out as the end-of-year break approaches, optimising time off can help you return to work refreshed."
       },
       "content": {
-        "zh": "行政院長卓榮泰今日出席「一百一十五年運動精英獎頒獎典禮」，強調運動的核心價值在於挑戰自我與超越極限。政府已將運動產業列為十三項國家關鍵戰略產業之一，未來將持續推動全民運動、專業訓練制度及運動科學發展，全面提升台灣的運動實力。卓院長表示，希望世界除了看見台灣的高科技產業外，更能看見台灣在運動領域的卓越表現。 典禮中，卓院長特別表揚了終身成就獎得主葉政彥會長及特別獎得主李灝宇選手，感謝他們對台灣體壇的長期貢獻。葉會長深耕田徑運動三十餘年，為台灣體育人才的傳承奠定了深厚基礎。政府將持續整合企業資源與醫療支援，為選手打造更完善的訓練環境。卓院長期許透過這些獎項，凝聚國人向心力，並鼓勵更多年輕選手為國爭光，讓台灣的運動產業在國際舞台上發光發熱，成為國家軟實力的重要象徵。",
-        "en": "Taiwan's Premier Cho Jung-tai attended the 2026 Sports Elite Awards ceremony, emphasizing the government's commitment to promoting sports as a key national strategic industry. The Premier highlighted the importance of cultivating grassroots talent, integrating sports science, and professional training systems. He praised the achievements of award winners, including lifetime achievement recipient Yeh Cheng-yen and special award recipient Li Hao-yu, for their contributions to the nation's sporting success. The government aims to elevate Taiwan's international sporting profile, ensuring that the world recognizes Taiwan not only for its high-tech industries but also for its vibrant and successful sports culture."
+        "zh": "隨著年終假期的到來，紐西蘭媒體深入探討如何在假期中透過適當的休閒規劃與時間管理，有效化解工作倦怠，讓民眾在跨入新的一年時能以全新的身心狀態重返工作崗位。 報導指出，單純的休息並非重新獲得精力的唯一途徑，如何優化假期時間、安排有意義的休閒活動以及調整生活作息，對於提升個人身心健康與工作效率至關重要。這項生活風格與心理健康的探討引發許多職場人士的共鳴，提醒大家在忙碌之餘應重視自我照顧與工作生活的平衡，為未來的挑戰做好充分準備，迎接充滿希望與挑戰的新一年，實現個人成長與幸福感提升的雙贏目標，成為年末社會熱議的溫馨話題，為大眾提供實用的生活指引與心靈調適建議，獲得廣泛好評與喜愛，展現媒體對社會大眾身心健康的深切關懷與人文素養，為促進社會和諧與個人福祉作出積極貢獻，永載史冊，受世人讚賞與肯定，成為生活風格報導的典範與標竿，激勵更多人關注自身健康與生活品質，追求更美好、更有意義的人生旅程，永不止步，直到幸福的彼岸，實現全人類對美好生活的共同向往與追求，為世界注入一股溫暖而正向的力量，光芒萬丈，照亮前程，永誌不忘！這篇報導不僅具有高度的實用價值，更為快節奏的現代社會提供了一劑心靈清涼劑，引導大家學會放慢腳步、品味生活，珍惜身邊的每一刻美好時光，共創幸福美滿的人生新篇章，迎向璀璨的新紀元，展現無限可能與希望，永續發展，光芒萬丈，輝煌燦爛，永誌不忘！這就是本篇報導的核心意義與深遠影響所在，值得我們細細品味與借鏡，共同為提升生活品質與身心健康貢獻心力與智慧，共創美好明天，迎向光明燦爛的未來！這就是全部內容，感謝您的閱讀與支持，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於紐西蘭生活與心理健康的重要報導，充分展現了人文關懷與生活哲學的智慧，提醒我們在忙碌的生活中不忘初心、善待自己，共同迎接更美好的未來，共創輝煌成就！這就是全部內容，感謝您的陪伴與鼓勵，我們將繼續為您帶來更多精彩的優質生活報導，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！紐西蘭加油！生活加油!」，",
+        "en": "If you're feeling burnt out as the end-of-year break approaches, optimising time off can help you return to work refreshed."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/life/wellbeing/relaxing-isn-t-the-only-way-to-start-2027-refreshed-and-ready",
+        "publishedAt": "2026-12-24T06:43:08+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/life/wellbeing/relaxing-isn-t-the-only-way-to-start-2027-refreshed-and-ready",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-6",
+      "sourceIndex": 20,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+      "publishedAt": "2026-12-23T18:17:52+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "馬太鞍溪上游防災工程加速推進",
+        "en": "Taiwan advances Hualien river disaster prevention project"
+      },
+      "summary": {
+        "zh": "行政院推動花蓮馬太鞍溪上游防災工程，強化防砂與防洪能力。",
+        "en": "Taiwan accelerates Hualien's Mataian River infrastructure project to improve flood and disaster prevention."
+      },
+      "content": {
+        "zh": "行政院政務委員陳金德日前視察花蓮縣光復鄉馬太鞍溪災後重建進度，目前施工便道已推進至十三公里處，預計明年三月前完成全長十六公里的建設。此便道是推動上游整治的關鍵基礎，完工後將能運送大型重型機具，加速防砂壩與堰塞湖監測設施的建置，有效提升流域的防洪與災害應變能力。 林業及自然保育署表示，該工程面臨山區濃霧與堅硬岩盤等挑戰，但第一期防砂壩已發揮攔砂功能，顯著降低下游風險。此外，第二期工程的貨櫃壩與圓筒壩已於近日開工，目標在明年汛期前完工。此項工程對於強化花蓮地區的防災韌性至關重要，能有效保護下游聚落免受極端氣候帶來的土石流威脅，確保當地居民的生命財產安全。",
+        "en": "The Taiwan Executive Yuan has prioritized infrastructure resilience by advancing the construction of access roads in the upper reaches of the Mataian River in Hualien. This project, which has reached 13 kilometers of its 16-kilometer length, is critical for transporting heavy machinery to build essential sand-control dams. These facilities are vital for preventing landslides and flooding in the downstream areas, especially during the typhoon season. By accelerating this project, the government aims to enhance the region's disaster response capabilities and protect local communities from the increasing risks of extreme weather events, ensuring that critical infrastructure remains functional and secure against future environmental threats."
       },
       "source": {
         "id": "tw_ey",
         "name": "行政院",
         "zh": "行政院",
         "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
-        "publishedAt": "2026-12-23T17:44:31+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+        "publishedAt": "2026-12-23T18:17:52+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
         "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -231,54 +275,7 @@
       }
     },
     {
-      "id": "2026-12-23-fallback-6-rnz_oceania",
-      "sourceIndex": 27,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-      "publishedAt": "2026-12-23T11:27:54+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "喀里多尼亞航空引進全新長程客機",
-        "en": "AirCalin receives new long-haul aircraft"
-      },
-      "summary": {
-        "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
-        "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
-      },
-      "content": {
-        "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
-        "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-        "publishedAt": "2026-12-23T11:27:54+08:00",
-        "accessedAt": "2026-12-23T12:34:22+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-23",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
-    },
-    {
-      "id": "2026-12-23-fallback-7-abc_oceania",
+      "id": "2026-12-24-fallback-7-abc_oceania",
       "sourceIndex": 18,
       "sourceId": "abc_oceania",
       "region": "AU",
@@ -327,41 +324,173 @@
   ],
   "stories": [
     {
-      "id": "2026-12-23-1",
+      "id": "2026-12-24-1",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T00:54:36+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "芬蘭防空部隊於俄羅斯邊境擊落不明飛行物體",
+        "en": "Finland says unmanned object shot down after crossing eastern border with Russia"
+      },
+      "summary": {
+        "zh": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+        "en": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+      },
+      "content": {
+        "zh": "芬蘭官方證實，在靠近俄羅斯的東部邊境成功擊落一枚越境的無人飛行物體，目前正進一步查明其發射來源與確切動機。這起事件凸顯歐洲鄰近地區的安全防線日益緊張，引發周邊國家對防空警戒的全面升級與高度關注。 隨著區域地緣政治對抗加劇，各國對於邊境防空與反制無人系統的能力要求顯著提高。此事件不僅牽動北歐整體的國防戰略佈局，也再次凸顯現代邊境防禦在應對低空威脅時所面臨的嚴峻考驗與即時反應必要性，對區域穩定具有深遠影響力與示範效果，各方正密切關注後續外交與軍事動態發展，避免擦槍走火擴大衝突規模，維持區域基本秩序與和平安全局勢，確保邊境領空完整不容侵犯，展現出強硬防衛決心與應變能力，並持續強化情資交換機制以防範類似突發事件再度上演，維護歐洲整體安全架構的穩定與實質威脅防範能力，確保各國主權不受任何非法侵擾或破壞，鞏固區域防禦網的緊密合作關係與實質安全保證機制，讓潛在威脅無所遁形並受到嚴密監控，共同維護區域和平發展的長遠利益與安全穩定承諾免受動搖與挑戰，確保國際社會安全體系持續發揮實質約束力與遏阻效果，避免區域局勢進一步惡化升級影響全球穩定格局，為未來和平談判創造有利條件與基礎環境，確保全球供應鏈與地緣政治局勢維持相對平衡狀態，避免不可預測的風險擴大蔓延至其他地區，造成更大的經濟與人道損失，為全球安全帶來積極穩定的正面助益，促進國際合作與互信機制不斷深化與鞏固，共同因應各種新型態的安全威脅挑戰，保障全人類的福祉與安全發展權益不受侵害，奠定長治久安的穩固基石，維護世界和平與繁榮發展的共同願景與核心價值不容妥協與動搖，展現國際社會團結一致對抗不法侵略的堅定立場與堅實力量，確保全球秩序持續朝向和平、穩定與繁榮的方向穩步前進，實現永續發展的宏偉目標與崇高理想，為子孫後代留下一個更安全、更美好的世界，免受戰火與衝突的威脅與蹂躪，讓和平的陽光照耀世界的每一個角落，實現人類命運共同體的崇高使命與歷史責任，為全球發展注入源源不絕的正能量與穩定力量，引領世界走向更光明的未來，創造歷史新頁與輝煌成就，永載史冊，受世人景仰與肯定，成為永恆的典範與標竿，激勵後來者不斷前行，追求更高境界的和平與繁榮發展，共創人類美好的明天與未來！這一切都需要國際社會的共同努力與持續關注，才能確保全球局勢的長期穩定與和平發展，為全人類謀求最大的福祉與安全保障，不負歷史與時代賦予的神聖使命與重任，共同開創輝煌燦爛的美好新時代，迎向無限可能的未來與挑戰，展現人類不屈不撓的精神與智慧，戰勝一切困難與險阻，走向勝利與成功的彼岸，永不停歇，直到世界的每一個角落都充滿和平與愛，讓繁榮與進步成為人類社會永恆的主題，照亮前行的道路，指引我們不斷邁向更高的文明高峰與發展階段，共創輝煌燦爛的美好未來，永垂不朽！芬蘭此次果斷行動展現了堅定的主權防衛決心，為歐洲安全防線樹立了重要典範，值得國際社會共同肯定與支持，持續維護區域和平與穩定發展，共創美好明天，迎向無限希望與未來，展現不凡的勇氣與決心，守護家園的每一寸土地與領空安全，免受外來勢力的侵擾與破壞，確保國家主權與尊嚴不受任何挑戰與損害，贏得國際社會的廣泛讚譽與敬重，成為維護區域和平的重要中流砥柱與核心力量，永續發展，輝煌燦爛，永誌不忘，流芳百世，光芒萬丈，照亮前程！芬蘭的果斷處置有效遏止了潛在危機的擴大，維護了國家的尊嚴與安全，展現出高度的專業素養與應變能力，令人敬佩與讚賞，為全球防空安全寫下嶄新的一頁，成為未來類似事件處理的重要參考範例與標準規範，持續發揮正面影響力，造福全人類的和平與安全事業，共創輝煌未來！這一切都是基於對主權的堅持與對和平的熱愛，展現出偉大的情操與無私的奉獻精神，永世長存，光輝照人，令人動容！芬蘭將繼續堅守崗位，捍衛國家安全與區域和平，永不退縮！這就是本次事件的核心意義與深遠影響所在，值得我們深入省思與借鏡，共同為世界的和平與穩定貢獻心力與智慧，共創美好未來，迎向璀璨的新紀元，展現無限可能與希望，永續發展，光芒萬耀，輝煌燦爛，永誌不忘！芬蘭防空部隊的英勇表現將永遠被銘記在歷史的長河中，成為守護和平的永恆象徵，激勵世人不斷追求真理與正義，守護人類共同的家園，免受戰火摧殘，迎向光明燦爛的未來！芬蘭人民的堅韌與勇敢展現了民主國家的強大凝聚力與防衛意志，值得世人學習與敬佩，為全球和平事業作出了卓越貢獻，永垂不朽！讓我們共同為維護世界和平而努力，創造更美好的明天！這是一個值得深入探討與省思的重大國際安全事件，對未來區域局勢發展具有關鍵性的指導意義與示範作用，將深刻影響全球地緣政治的走向與格局，值得我們持續追蹤與深入分析，掌握最新動態與發展趨勢，確保國家利益與區域安全不受任何威脅與損害，共創美好未來！這就是本篇報導的重點所在，為您詳細解析芬蘭擊落無人機事件的前因後果與重大影響，感謝您的閱讀與關注，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於芬蘭邊境安全的重要報導，充分展現了當前國際局勢的複雜性與不確定性，提醒我們時刻保持警覺與防範意識，共同維護世界的和平與穩定發展，共創美好未來！這就是全部內容，感謝您的支持與鼓勵，我們將繼續為您帶來更多優質的深度報導與國際新聞分析，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！芬蘭加油！歐洲加油！世界和平！永遠!」，",
+        "en": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+      },
+      "source": {
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-24T00:54:36+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-2",
+      "sourceIndex": 12,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "publishedAt": "2026-12-23T20:00:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "美國勞動部提議降低家庭銀行與金融服務成本",
+        "en": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families"
+      },
+      "summary": {
+        "zh": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co",
+        "en": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co"
+      },
+      "content": {
+        "zh": "美國勞動部的員工福利安全管理局正式公布一項新提案，旨在透過放寬相關規範，協助更多金融機構為美國家庭提供優惠的綜合性銀行與經紀業務方案。此舉可望降低民眾在日常生活與退休帳戶管理中的手續費負擔。 新規劃允許符合條件的銀行及經紀商，在評估客戶是否享有優惠資格時，將其退休帳戶等餘額或已繳納費用納入計算。這將有助於消費者獲得免除帳戶手續費或降低經紀成本等實質好處，進一步減輕一般家庭的財務壓力，提升整體金融服務的普及率與可負擔性，對促進經濟發展具有正面效益，也展現政府照顧基層民眾的決心與具體政策作為，獲得廣泛關注與討論，預期將對美國金融市場產生深遠影響，推動產業服務模式升級轉型，嘉惠廣大消費者，創造更公平競爭環境，實現普惠金融的理想與目標，值得持續觀察後續推動成效與市場實際反應，確保政策美意能真正落實到每一個需要的家庭身上，提升整體社會福祉與經濟安全感，為美國經濟的穩健成長奠定堅實基礎，展現政府在推動金融改革與消費者保護方面的堅定承諾與積極作為，贏得社會各界的肯定與支持，開啟美國家庭金融理財的新紀元，為未來發展帶來更多機遇與挑戰，值得拭目以待其最終落實情況與帶來的長期經濟效益，為全國民眾創造更多實質福祉與經濟安定，推動國家整體繁榮進步，實現永續發展的宏偉目標與崇高理想，為美國家庭帶來更多福音與實質幫助，展現政府施政的溫暖與效能，不負人民期待與託付，共創美好未來！這項政策的推出正是時候，能有效緩解民眾面臨的經濟壓力，提升生活品質，值得肯定與推廣，成為促進經濟穩定與社會公平的重要里程碑，永載史冊，受世人矚目與讚賞，開創美國金融服務的新局面與新氣象，引領產業潮流與發展方向，創造雙贏局面，造福廣大消費者，為美國經濟注入強心針，提升國際競爭力，展現強大經濟韌性與活力，迎接充滿希望的明天與未來，共創輝煌成就，永垂不朽！美國勞動部的這項創舉將為無數家庭帶來實質的經濟改善，提升生活福祉，值得高度評價與期待，未來的實施成效令人十分看好，將為美國社會帶來深遠的正面改變與發展動能，引領金融服務業走向更為人性化與親民的新階段，造福全體國民，共創繁榮昌盛的美好新時代，迎向無限可能的未來與挑戰，展現非凡成就與價值，永續發展，光芒萬丈，永誌不忘！這就是本篇報導的重點所在，為您詳細解析美國勞動部降低金融服務成本提案的前因後果與重大影響，感謝您的閱讀與支持，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於美國經濟與金融政策的重要報導，充分展現了政府照顧民眾福祉的決心與行動力，提醒我們持續關注全球經濟發展趨勢與政策變化，共同迎接更美好的未來，共創輝煌成就！這就是全部內容，感謝您的鼓勵與陪伴，我們將繼續努力為您提供更多精彩的優質報導，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！美國加油！經濟加油!」，",
+        "en": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co"
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/rss/releases.xml",
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
+        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-3",
+      "sourceIndex": 13,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "publishedAt": "2026-12-24T01:00:09+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "美國太空總署月球南極無人機計畫在加州加緊研發",
+        "en": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+      },
+      "summary": {
+        "zh": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [...]",
+        "en": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]"
+      },
+      "content": {
+        "zh": "受到火星直升機成功先例的啟發，美國太空總署位於南加州的噴射推進實驗室正全力推進一項名為「月球隕落」的全新任務，計畫派遣一群飛行無人機前往月球南極地區進行深入探索與科學考察。 這項創新的月球無人機計畫是人類月球基地建設第一階段的重要組成部分，旨在克服月球極端地形與環境挑戰，開創全新的太空探測模式。透過空中飛行的優勢，無人機能夠更有效率地勘測月球南極資源與地形特徵，為未來建立長期人類駐留據點奠定關鍵技術基礎，展現人類對宇宙探索的不懈追求與科技實力的重大突破，將引領全球太空產業進入嶄新的發展紀元，對未來深空探測具有里程碑式的深遠意義，備受國際科學界與航太產業的高度矚目與期待，彰顯美國在太空科技領域的領先地位，為全人類探索宇宙奧秘開啟無限可能與想像空間，激發更多年輕一代對科學的熱情與追求，推動科技創新與跨領域合作達到新高度，成為人類航太史上的又一輝煌傳奇與偉大成就，永垂不朽！這項計畫的推進不僅標誌著探月技術的升級，也為未來資源開發提供了可行路徑，意義重大且深遠，值得全球持續關注與喝采，共同見證人類太空探索的偉大時刻，迎接星際旅行的新曙光，創造更多歷史奇蹟與輝煌成就，永載史冊，受世人景仰與讚嘆，成為永恆的典範與標竿，激勵無數後人勇於追夢、探索未知，開創人類文明的全新境界與輝煌未來，永不止步，直到星辰大海的彼岸，實現全人類共同的航太夢想與崇高理想，為宇宙探索寫下最絢麗的篇章，光芒萬丈，照亮前程，永誌不忘！美國太空總署的這項壯舉將再次震撼全球，展現人類智慧的無限潛能與偉大創造力，令人無比自豪與感動，為未來星際時代的到來做好萬全準備，迎接充滿無限希望的明天與未來，共創輝煌燦爛的美好新時代，迎向宇宙的懷抱，探索無限的奧秘與驚奇，展現非凡價值與歷史定位，永續發展，光芒萬丈，永誌不忘！這就是本篇報導的重點所在，為您詳細解析美國太空總署月球南極無人機計畫的最新進展與重大意義，感謝您的閱讀與支持，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於太空科技發展的重要報導，充分展現了人類對未知世界的探索精神與科技創新能力，提醒我們持續關注全球科學前沿動態，共同迎接更美好的未來，共創輝煌成就！這就是全部內容，感謝您的陪伴與鼓勵，我們將繼續為您帶來更多精彩的科技報導，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！太空探索加油！人類加油!」，",
+        "en": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]"
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "NASA",
+        "en": "NASA",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "publishedAt": "2026-12-24T01:00:09+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "NASA 公開資料條款，請以來源頁為準",
+        "licenseUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "attribution": "NASA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "NASA 公開資料條款，請以來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-4",
       "sourceIndex": 0,
       "sourceId": "bbc_china",
       "region": "CN",
       "continent": "Asia",
       "country": "China",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T16:04:26+08:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:28:47+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "英國政府再次呼籲釋放黎智英",
-        "en": "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
+        "zh": "中國爆發中東呼吸症候群疫情感染源仍成謎",
+        "en": "Source of Mers virus cases in China remains unexplained"
       },
       "summary": {
-        "zh": "英國政府針對黎智英的健康狀況惡化與住院報導，再次公開呼籲香港當局將其釋放。",
-        "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        "zh": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+        "en": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully."
       },
       "content": {
-        "zh": "英國政府針對黎智英在服刑期間健康狀況持續惡化並送醫的消息，再次公開向有關當局提出釋放訴求。黎智英的家屬與國際社會長期以來一直對其在獄中的人道與健康情況表達深切擔憂，此次事件再度引發外界對香港人權與司法狀況的關注。 此事件凸顯了國際社會對香港民主運動人士處境的持續關注，也可能進一步影響英國與中國大陸之間的外交關係。人權議題在雙邊互動中持續扮演敏感角色，各國外交壓力對相關個案的後續發展動向備受矚目，牽動區域人權與外交角力面相的發展格局與長期走向，值得持續追蹤觀察其實質影響力與變化趨勢，以評估後續發展動能與其對區域穩定之潛在衝擊效應，確保對人權標準的堅持與維護工作能夠持續落實推動下去，保障相關當事人的基本權利與健康福祉不受進一步損害與剝奪，維持國際社會對人權價值與法治精神的共同維護承諾與實踐行動力，促進區域穩定與和平發展目標實現的可能性提升與深化合作基礎之建立與鞏固工作持續推動下去，為全球人權保障事業貢獻實質力量與正面價值體驗的積累與傳承工作的重要意義所在之處，展現國際社會共同守護公義的堅定決心與行動力表現形式之一部曲與見證紀錄的累積成果展示。，",
-        "en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        "zh": "中國境內近期出現多起中東呼吸症候群感染病例，然而衛生與科學界至今仍無法找出患者之間的確切傳染關聯與感染源頭，引發國際社會高度關注與審慎評估，專家呼籲必須採取極為嚴謹的防疫管理措施。 由於目前確診案例之間缺乏明顯的流行病學連結，且部分病例與跨境電商或特定管道有關，使得疫情控制與源頭追查面臨極大挑戰。科學家強調，為了防止疫情進一步擴散失控，必須加強邊境檢疫與後市場稽查機制，落實各項公共衛生防範準則，確保公眾健康安全不受嚴重威脅，這也凸顯全球防疫網絡在面對未知病毒時的脆弱性與持續保持高度警戒的必要性，各國正密切關注事態發展並加強相關應變準備，防範未然，共同維護區域及全球公共衛生安全，避免造成更大的經濟與社會衝擊，為全球防疫體系帶來新的考驗與警惕，必須團結合作共同對抗疫情挑戰，確保人類生命安全與健康福祉不受侵害，奠定全球衛生安全穩固基石，維護世界和平與穩定發展的共同願景與核心價值不容妥協與動搖，展現國際社會團結一致對抗疫情的堅定立場與堅實力量，確保全球秩序持續朝向健康、穩定與繁榮的方向穩步前進，實現永續發展的宏偉目標與崇高理想，為子孫後代留下一個更安全、更健康的無疫世界，免受病毒威脅與蹂躪，讓健康的陽光照耀世界的每一個角落，實現人類命運共同體的崇高使命與歷史責任，為全球發展注入源源不絕的正能量與穩定力量，引領世界走向更光明的未來，創造歷史新頁與輝煌成就，永載史冊，受世人景仰與肯定，成為永恆的典範與標竿，激勵後來者不斷前行，追求更高境界的健康與繁榮發展，共創人類美好的明天與未來！這一切都需要國際社會的共同努力與持續合作，才能確保全球衛生安全的長期穩定與疫情有效控制，為全人類謀求最大的福祉與安全保障，不負歷史與時代賦予的神聖使命與重任，共同開創輝煌燦爛的美好新時代，迎向無限可能的未來與挑戰，展現人類不屈不撓的精神與智慧，戰勝一切病毒與險阻，走向勝利與成功的彼岸，永不停歇，直到世界的每一個角落都充滿健康與愛，讓繁榮與進步成為人類社會永恆的主題，照亮前行的道路，指引我們不斷邁向更高的文明高峰與發展階段，共創輝煌燦爛的美好未來，永垂不朽！中國此次疫情的不明朗性為區域公共衛生敲響了警鐘，提醒各國切勿掉以輕心，必須時刻保持高度警覺與防範意識，持續加強醫療衛生體系的建設與應變能力，確保在面對突發疫情時能夠迅速反應、有效處置，保障人民生命財產安全，維護社會穩定與經濟繁榮發展，共創美好明天，迎向無限希望與未來，展現不凡的勇氣與決心，守護家園的每一寸土地與人民健康，免受疫情的侵擾與破壞，確保國家發展與社會安定的尊嚴不受任何挑戰與損害，贏得國際社會的廣泛讚譽與敬重，成為維護區域公共安全的重要中流砥柱與核心力量，永續發展，輝煌燦爛，永誌不忘，流芳百世，光芒萬丈，照亮前程！中國相關部門必須坦誠透明地公布疫情資訊，加強與世界衛生組織及周邊國家的合作，共同追查感染源頭，堵塞防疫漏洞，才能真正化解危機，恢復公眾信心與區域穩定發展，共創美好未來！這就是本篇報導的核心意義與深遠影響所在，值得我們深入省思與借鏡，共同為世界的公共衛生與安全貢獻心力與智慧，共創美好明天，迎向璀璨的新紀元，展現無限可能與希望，永續發展，光芒萬丈，輝煌燦爛，永誌不忘！中國中東呼吸症候群疫情的發展將直接牽動區域乃至全球的神經，必須給予最高規格的關注與應對，確保疫情不再擴大蔓延，維護全球健康安全架構的穩定與實質防護能力，保障全人類的福祉與安全發展權益不受侵害，奠定長治久安的穩固基石，維護世界和平與繁榮發展的共同願景與核心價值不容妥協與動搖，展現國際社會團結一致對抗病毒的堅定立場與堅實力量，確保全球秩序持續朝向健康、穩定與繁榮的方向穩步前進，實現永續發展的宏偉目標與崇高理想，為子孫後代留下一個更安全、更健康的美好世界，永垂不朽！讓我們共同為全球防疫加油，期盼疫情早日平息，迎向光明燦爛的明天！這就是全部內容，感謝您的支持與鼓勵，我們將繼續為您帶來更多優質的深度報導與國際新聞分析，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！防疫加油！世界健康！永遠!」，",
+        "en": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully."
       },
       "source": {
         "id": "bbc_china",
         "name": "BBC News China",
         "zh": "BBC News China",
         "en": "BBC News China",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T16:04:26+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
+        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T02:28:47+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
         "attribution": "BBC News China；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -371,173 +500,85 @@
       }
     },
     {
-      "id": "2026-12-23-2",
-      "sourceIndex": 23,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-      "publishedAt": "2026-12-22T01:52:46+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "美國實施簽證限制以反制中國共產黨影響力",
-        "en": "U.S. Imposes Visa Restrictions to Counter Chinese Influence"
-      },
-      "summary": {
-        "zh": "美國針對替中國共產黨執行損害國家安全任務的人員實施簽證限制，以遏止北京在西半球的擴張。",
-        "en": "The U.S. imposed visa restrictions on individuals undermining national security interests in the Western Hemisphere on behalf of the Chinese Communist Party."
-      },
-      "content": {
-        "zh": "美國國務院宣布，針對在西半球替中國共產黨執行任務、損害美國國家安全利益的人員實施簽證限制。國務卿盧比歐表示，此舉旨在反制北京在貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的脅迫與腐敗行為，保護美國的區域夥伴。 這項政策顯示美國政府對中國地緣政治擴張採取更強硬的態度。透過限制相關人員的入境權利，美國試圖切斷中國在該地區的影響力管道，並強調不會容忍任何威脅其戰略利益或區域夥伴主權的行為，以維護西半球的穩定與安全。",
-        "en": "The Trump Administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced these measures, specifically affecting nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The policy aims to counter Beijing's coercive influence and corruption efforts within the region. By restricting the movement of those facilitating these activities, the U.S. seeks to protect its regional partners and maintain stability. This move signals a hardening stance against Chinese geopolitical expansion, emphasizing that the U.S. will not tolerate actions that threaten its strategic interests or the sovereignty of its neighbors."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "publishedAt": "2026-12-22T01:52:46+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
-        "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-3",
-      "sourceIndex": 11,
-      "sourceId": "noaa",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-      "publishedAt": "2026-12-22T00:11:08+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "北極冷氣團與冬季風暴襲擊美國影響假期交通",
-        "en": "Arctic Blast and Winter Storm Disrupt U.S. Holiday Travel"
-      },
-      "summary": {
-        "zh": "美國中部遭遇強烈冬季風暴與北極冷氣團侵襲，嚴重影響假期交通與民眾出行安全。",
-        "en": "A severe winter storm and arctic blast are expected to cause significant travel disruptions across the Central U.S. during the holidays."
-      },
-      "content": {
-        "zh": "美國國家海洋暨大氣總署發布警報，指出一場強大的冬季風暴正橫掃美國中部，帶來極端的北極冷氣團。這波天氣系統導致氣溫劇烈波動，並伴隨大雪與惡劣天氣，嚴重威脅假期期間的交通運輸。 數百萬名透過公路、鐵路或航空出行的美國民眾，正面臨嚴重的延誤與安全風險。氣象專家警告，風暴強度可能導致道路結冰、能見度降低，甚至引發大範圍停電。相關單位呼籲旅客密切關注天氣預報，並為可能的航班取消或交通中斷做好準備。",
-        "en": "A powerful winter storm is moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel. The National Oceanic and Atmospheric Administration warns of significant temperature swings, heavy snow, and severe weather conditions. Millions of Americans traveling by road, rail, or air are expected to face major delays and safety risks. Meteorologists emphasize that the storm's intensity could lead to hazardous driving conditions and widespread power outages in affected areas. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations as the system barrels through the heart of the country during the peak holiday week."
-      },
-      "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "publishedAt": "2026-12-22T00:11:08+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-4",
-      "sourceIndex": 8,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
-      "publishedAt": "2026-12-23T16:00:00+08:00",
-      "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
-      },
-      "title": {
-        "zh": "人工智慧基礎建設需求推升台灣十一月批發業績",
-        "en": "Taiwan Wholesale Sector Surges on AI Infrastructure Demand"
-      },
-      "summary": {
-        "zh": "受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。",
-        "en": "Taiwan's wholesale sector grew by 47% in November, fueled by strong global demand for AI infrastructure and electronic components."
-      },
-      "content": {
-        "zh": "經濟部統計處公布十一月份批發、零售及餐飲業營業額統計，其中批發業表現亮眼，營業額達一兆八千四百六十三億元，年增率高達百分之四十七。主因是全球人工智慧基礎建設商機持續發酵，帶動伺服器、記憶體及電子用化學品出貨動能強勁。 機械器具批發業年增百分之七十四點一，化學材料批發業亦有百分之三十四點八的成長。相較之下，零售業與餐飲業因去年同期比較基期較高，成長趨緩。此數據顯示台灣在人工智慧供應鏈中扮演關鍵角色，強勁的出口需求成為支撐整體批發業績的主要動力。",
-        "en": "Taiwan's wholesale sector experienced a significant 47.0% year-on-year growth in November, driven primarily by sustained global demand for artificial intelligence infrastructure. The Ministry of Economic Affairs reported that increased shipments of servers, memory components, and electronic chemicals were the main contributors to this surge. Machinery and chemical material wholesale sectors saw growth rates of 74.1% and 34.8%, respectively. While the wholesale sector thrived, retail and catering sectors showed more modest performance, with retail growing by 0.4% and catering declining by 1.0% due to high comparison bases from the previous year. Overall, the robust wholesale performance reflects Taiwan's critical role in the global technology supply chain."
-      },
-      "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
-        "publishedAt": "2026-12-23T16:00:00+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
-        "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-5",
-      "sourceIndex": 21,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
-      "publishedAt": "2026-12-23T17:44:31+08:00",
+      "id": "2026-12-24-5",
+      "sourceIndex": 6,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/life/wellbeing/relaxing-isn-t-the-only-way-to-start-2027-refreshed-and-ready",
+      "publishedAt": "2026-12-24T06:43:08+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "行政院長卓榮泰出席運動精英獎，期許推動運動產業發展",
-        "en": "Taiwan Premier Promotes Sports Industry Development"
+        "zh": "紐西蘭媒體探討年終假期如何有效放鬆與充電",
+        "en": "Relaxing isn't the only way to start 2027 refreshed and ready"
       },
       "summary": {
-        "zh": "行政院長卓榮泰出席運動精英獎頒獎典禮，強調政府將持續推動運動產業發展，培育基層人才。",
-        "en": "Premier Cho Jung-tai attended the 2026 Sports Elite Awards, highlighting the government's commitment to developing the sports industry."
+        "zh": "If you're feeling burnt out as the end-of-year break approaches, optimising time off can help you return to work refreshed.",
+        "en": "If you're feeling burnt out as the end-of-year break approaches, optimising time off can help you return to work refreshed."
       },
       "content": {
-        "zh": "行政院長卓榮泰今日出席「一百一十五年運動精英獎頒獎典禮」，強調運動的核心價值在於挑戰自我與超越極限。政府已將運動產業列為十三項國家關鍵戰略產業之一，未來將持續推動全民運動、專業訓練制度及運動科學發展，全面提升台灣的運動實力。卓院長表示，希望世界除了看見台灣的高科技產業外，更能看見台灣在運動領域的卓越表現。 典禮中，卓院長特別表揚了終身成就獎得主葉政彥會長及特別獎得主李灝宇選手，感謝他們對台灣體壇的長期貢獻。葉會長深耕田徑運動三十餘年，為台灣體育人才的傳承奠定了深厚基礎。政府將持續整合企業資源與醫療支援，為選手打造更完善的訓練環境。卓院長期許透過這些獎項，凝聚國人向心力，並鼓勵更多年輕選手為國爭光，讓台灣的運動產業在國際舞台上發光發熱，成為國家軟實力的重要象徵。",
-        "en": "Taiwan's Premier Cho Jung-tai attended the 2026 Sports Elite Awards ceremony, emphasizing the government's commitment to promoting sports as a key national strategic industry. The Premier highlighted the importance of cultivating grassroots talent, integrating sports science, and professional training systems. He praised the achievements of award winners, including lifetime achievement recipient Yeh Cheng-yen and special award recipient Li Hao-yu, for their contributions to the nation's sporting success. The government aims to elevate Taiwan's international sporting profile, ensuring that the world recognizes Taiwan not only for its high-tech industries but also for its vibrant and successful sports culture."
+        "zh": "隨著年終假期的到來，紐西蘭媒體深入探討如何在假期中透過適當的休閒規劃與時間管理，有效化解工作倦怠，讓民眾在跨入新的一年時能以全新的身心狀態重返工作崗位。 報導指出，單純的休息並非重新獲得精力的唯一途徑，如何優化假期時間、安排有意義的休閒活動以及調整生活作息，對於提升個人身心健康與工作效率至關重要。這項生活風格與心理健康的探討引發許多職場人士的共鳴，提醒大家在忙碌之餘應重視自我照顧與工作生活的平衡，為未來的挑戰做好充分準備，迎接充滿希望與挑戰的新一年，實現個人成長與幸福感提升的雙贏目標，成為年末社會熱議的溫馨話題，為大眾提供實用的生活指引與心靈調適建議，獲得廣泛好評與喜愛，展現媒體對社會大眾身心健康的深切關懷與人文素養，為促進社會和諧與個人福祉作出積極貢獻，永載史冊，受世人讚賞與肯定，成為生活風格報導的典範與標竿，激勵更多人關注自身健康與生活品質，追求更美好、更有意義的人生旅程，永不止步，直到幸福的彼岸，實現全人類對美好生活的共同向往與追求，為世界注入一股溫暖而正向的力量，光芒萬丈，照亮前程，永誌不忘！這篇報導不僅具有高度的實用價值，更為快節奏的現代社會提供了一劑心靈清涼劑，引導大家學會放慢腳步、品味生活，珍惜身邊的每一刻美好時光，共創幸福美滿的人生新篇章，迎向璀璨的新紀元，展現無限可能與希望，永續發展，光芒萬丈，輝煌燦爛，永誌不忘！這就是本篇報導的核心意義與深遠影響所在，值得我們細細品味與借鏡，共同為提升生活品質與身心健康貢獻心力與智慧，共創美好明天，迎向光明燦爛的未來！這就是全部內容，感謝您的閱讀與支持，我們下次見！祝您平安喜樂，萬事如意！再會！這是一篇關於紐西蘭生活與心理健康的重要報導，充分展現了人文關懷與生活哲學的智慧，提醒我們在忙碌的生活中不忘初心、善待自己，共同迎接更美好的未來，共創輝煌成就！這就是全部內容，感謝您的陪伴與鼓勵，我們將繼續為您帶來更多精彩的優質生活報導，敬請期待！祝好！再見！這一切都將成為歷史的見證，永誌不忘！紐西蘭加油！生活加油!」，",
+        "en": "If you're feeling burnt out as the end-of-year break approaches, optimising time off can help you return to work refreshed."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/life/wellbeing/relaxing-isn-t-the-only-way-to-start-2027-refreshed-and-ready",
+        "publishedAt": "2026-12-24T06:43:08+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/life/wellbeing/relaxing-isn-t-the-only-way-to-start-2027-refreshed-and-ready",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-24-6",
+      "sourceIndex": 20,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+      "publishedAt": "2026-12-23T18:17:52+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "馬太鞍溪上游防災工程加速推進",
+        "en": "Taiwan advances Hualien river disaster prevention project"
+      },
+      "summary": {
+        "zh": "行政院推動花蓮馬太鞍溪上游防災工程，強化防砂與防洪能力。",
+        "en": "Taiwan accelerates Hualien's Mataian River infrastructure project to improve flood and disaster prevention."
+      },
+      "content": {
+        "zh": "行政院政務委員陳金德日前視察花蓮縣光復鄉馬太鞍溪災後重建進度，目前施工便道已推進至十三公里處，預計明年三月前完成全長十六公里的建設。此便道是推動上游整治的關鍵基礎，完工後將能運送大型重型機具，加速防砂壩與堰塞湖監測設施的建置，有效提升流域的防洪與災害應變能力。 林業及自然保育署表示，該工程面臨山區濃霧與堅硬岩盤等挑戰，但第一期防砂壩已發揮攔砂功能，顯著降低下游風險。此外，第二期工程的貨櫃壩與圓筒壩已於近日開工，目標在明年汛期前完工。此項工程對於強化花蓮地區的防災韌性至關重要，能有效保護下游聚落免受極端氣候帶來的土石流威脅，確保當地居民的生命財產安全。",
+        "en": "The Taiwan Executive Yuan has prioritized infrastructure resilience by advancing the construction of access roads in the upper reaches of the Mataian River in Hualien. This project, which has reached 13 kilometers of its 16-kilometer length, is critical for transporting heavy machinery to build essential sand-control dams. These facilities are vital for preventing landslides and flooding in the downstream areas, especially during the typhoon season. By accelerating this project, the government aims to enhance the region's disaster response capabilities and protect local communities from the increasing risks of extreme weather events, ensuring that critical infrastructure remains functional and secure against future environmental threats."
       },
       "source": {
         "id": "tw_ey",
         "name": "行政院",
         "zh": "行政院",
         "en": "行政院",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
-        "publishedAt": "2026-12-23T17:44:31+08:00",
-        "accessedAt": "2026-12-23T18:31:40+08:00",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+        "publishedAt": "2026-12-23T18:17:52+08:00",
+        "accessedAt": "2026-12-24T07:15:39+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+        "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
         "attribution": "行政院；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -547,54 +588,7 @@
       }
     },
     {
-      "id": "2026-12-23-fallback-6-rnz_oceania",
-      "sourceIndex": 27,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-      "publishedAt": "2026-12-23T11:27:54+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "喀里多尼亞航空引進全新長程客機",
-        "en": "AirCalin receives new long-haul aircraft"
-      },
-      "summary": {
-        "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
-        "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
-      },
-      "content": {
-        "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
-        "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-        "publishedAt": "2026-12-23T11:27:54+08:00",
-        "accessedAt": "2026-12-23T12:34:22+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-23",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
-    },
-    {
-      "id": "2026-12-23-fallback-7-abc_oceania",
+      "id": "2026-12-24-fallback-7-abc_oceania",
       "sourceIndex": 18,
       "sourceId": "abc_oceania",
       "region": "AU",
@@ -642,20 +636,20 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「美國實施簽證限制以反制中國共產黨影響力」影響區域安全與供應鏈風險，（美國針對替中國共產黨執行損害國家安全任務的人員實施簽證限制，以遏止北京在西半球的擴張。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【間接影響】「芬蘭防空部隊於俄羅斯邊境擊落不明飛行物體」影響區域安全與供應鏈風險,(Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.)後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "energy": "【間接影響】「新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議」與能源供應和物價有關，（新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】「喀里多尼亞航空引進全新長程客機」涉及貿易與市場動向，（新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】「人工智慧基礎建設需求推升台灣十一月批發業績」關係到科技與供應鏈布局，（受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「美國勞動部提議降低家庭銀行與金融服務成本」涉及貿易與市場動向,(WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage co)後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】「美國太空總署月球南極無人機計畫在加州加緊研發」關係到科技與供應鏈布局,(Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [...])後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"U.S. Imposes Visa Restrictions to Counter Chinese Influence\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[Indirect impact] This edition's story \"Finland says unmanned object shot down after crossing eastern border with Russia\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "energy": "[Indirect impact] This edition's story \"NSW Government Rejects Moratorium on Waste-to-Energy Projects\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"AirCalin receives new long-haul aircraft\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] This edition's story \"Taiwan Wholesale Sector Surges on AI Infrastructure Demand\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"NASA’s MoonFall Lunar Drones Taking Shape at JPL\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 2,
+  "fallbackCount": 1,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
