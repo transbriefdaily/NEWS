@@ -119,7 +119,7 @@ def nav(active: str) -> str:
         links.append(f'<a class="nav-link{state}"{current} href="{href}">{label}</a>')
     return "".join(links)
 
-SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤譯界簡報"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>'
+SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤譯界簡報"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://transbriefdaily.substack.com" target="_blank" rel="noopener noreferrer">電子報</a></nav>'
 
 PLAYLIST: list[dict] = []
 
@@ -166,7 +166,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"
     og_type = "website" if active in {"home", "support"} else "article"
     organization_json = json.dumps(
-        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/"]},
+        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/", "https://transbriefdaily.substack.com"]},
         ensure_ascii=False,
     )
     return f'''<!doctype html>
