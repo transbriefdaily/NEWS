@@ -219,6 +219,9 @@ def check(
         if not _has_valid_instagram_link(html_text):
             errors.append("index.html 缺少正確 Instagram 連結 instagram.com/transbrief")
 
+        if "yesterday.html" not in html_text:
+            errors.append("index.html 缺少昨日短片連結 yesterday.html")
+
     audio_dir = dist / "assets" / "audio"
 
     missing_audio = [

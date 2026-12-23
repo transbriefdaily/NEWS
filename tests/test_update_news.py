@@ -101,7 +101,10 @@ class CheckBuildTests(unittest.TestCase):
         for name in check_build.REQUIRED_FILES:
             if name.endswith(".html"):
                 (dist / name).write_text(
-                    "<title>t</title><div class='watermark'></div>"
+                    "<title>t</title>"
+                    "<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-5TQD846Z7R\"></script>"
+                    "<div class='watermark'></div>"
+                    "<a href=\"yesterday.html\">昨日短片</a>"
                     + "".join(f'<a href="https://{m}">x</a>' for m in check_build.SOCIAL_MARKERS),
                     encoding="utf-8")
             elif name != "news.json":
