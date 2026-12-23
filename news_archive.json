@@ -7,6 +7,667 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-23T12:34:22+08:00",
+    "date": "2026-12-23",
+    "hook": "本版重點：烏克蘭成功部署新型國產彈道飛彈；經濟部投入百億強化防洪排水韌性；喀里多尼亞航空引進全新長程客機。",
+    "newsList": [
+      {
+        "id": "2026-12-23-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T04:04:03+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "烏克蘭成功部署新型國產彈道飛彈",
+          "en": "Ukraine deploys new ballistic missile in conflict"
+        },
+        "summary": {
+          "zh": "烏克蘭總統澤倫斯基宣布，該國自主研發的彈道飛彈首次成功擊中俄羅斯目標。",
+          "en": "Ukraine has successfully deployed a new domestically developed ballistic missile against Russian targets."
+        },
+        "content": {
+          "zh": "烏克蘭總統澤倫斯基近日宣布，該國自主研發的新型彈道飛彈已在實戰中成功擊中俄羅斯軍事目標。這是烏克蘭在戰爭進入第五年之際，國防工業取得的重大技術突破，顯示其在面對長期軍事壓力下，仍具備提升精準打擊能力的潛力。 此事件對區域安全局勢具有重要指標意義，顯示烏克蘭正試圖透過提升國產武器比例，減少對外國軍援的依賴。隨著戰事持續擴大，聯合國亦警告，烏克蘭境內兒童被迫長期生活在地下掩體中，戰爭對下一代的心理與生理影響正日益加劇，國際社會對此深感憂慮。",
+          "en": "Ukrainian President Volodymyr Zelensky has announced the successful deployment of a new domestically developed ballistic missile against a Russian military target. This development marks a significant milestone in Ukraine's defense capabilities as the conflict enters its fifth year. Military analysts suggest that the ability to strike deep behind enemy lines with indigenous technology could alter the strategic landscape of the ongoing war. Meanwhile, international observers remain cautious about the potential for escalation, as the conflict continues to cause widespread displacement and humanitarian crises, with children increasingly forced to live and learn in underground shelters to escape relentless aerial attacks."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T04:04:03+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+        "publishedAt": "2026-12-23T10:45:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "經濟部投入百億強化防洪排水韌性",
+          "en": "Taiwan invests in flood control infrastructure"
+        },
+        "summary": {
+          "zh": "經濟部編列一百億元預算，推動縣市管河川與排水治理，以提升防洪韌性。",
+          "en": "Taiwan allocates 10 billion TWD to improve flood control and drainage infrastructure against climate change."
+        },
+        "content": {
+          "zh": "面對氣候變遷帶來的極端降雨挑戰，經濟部水利署宣布於一一五年度編列一百億元預算，持續協助地方政府推動縣市管河川及區域排水整體改善計畫。透過河道拓寬、橋梁改建及滯洪設施建置，政府致力於提升各地的防洪排水能力，以保障國土安全。 此項計畫對於台灣的民生與經濟至關重要，特別是針對易淹水地區的治理，能有效降低豪大雨對工業區及住宅區造成的財產損失。隨著治理率的提升，政府期望透過完善的防洪系統，建構更具韌性的國土環境，以應對未來日益頻繁的極端氣候威脅。",
+          "en": "The Taiwan Ministry of Economic Affairs has announced a significant investment of 10 billion New Taiwan Dollars for the 2026 fiscal year to bolster flood control and drainage infrastructure. This initiative, part of a broader four-year, 100 billion New Taiwan Dollar plan, aims to mitigate the impacts of climate change and extreme rainfall. By upgrading river embankments, expanding pumping stations, and constructing detention basins, the government intends to increase the flood protection standard for vulnerable areas. This effort is crucial for protecting industrial zones and residential areas from the increasing frequency of extreme weather events that threaten local infrastructure and economic stability."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+          "publishedAt": "2026-12-23T10:45:00+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-4",
+        "sourceIndex": 27,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "喀里多尼亞航空引進全新長程客機",
+          "en": "AirCalin receives new long-haul aircraft"
+        },
+        "summary": {
+          "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+          "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+        },
+        "content": {
+          "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+          "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "publishedAt": "2026-12-23T11:27:54+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-5",
+        "sourceIndex": 26,
+        "sourceId": "un_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "Democratic Republic of the Congo",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+        "publishedAt": "2026-12-20T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "剛果暴力衝突阻礙防疫工作",
+          "en": "Violence disrupts Ebola response in DR Congo"
+        },
+        "summary": {
+          "zh": "剛果民主共和國東部的暴力衝突，嚴重阻礙了世界衛生組織對伊波拉病毒疫情的控制工作。",
+          "en": "Violence in the DR Congo is hindering WHO efforts to contain the Ebola outbreak."
+        },
+        "content": {
+          "zh": "世界衛生組織警告，剛果民主共和國東部的武裝衝突正嚴重干擾伊波拉病毒的防疫工作。由於安全局勢動盪，醫療人員難以進入受影響社區，導致疫苗接種與病患追蹤等關鍵防疫措施被迫中斷。 世界衛生組織秘書長呼籲衝突各方立即停火，以確保醫療團隊能安全抵達受災地區。目前的局勢不僅威脅當地民眾的生命安全，更可能導致疫情進一步擴散。在衝突與疾病的雙重夾擊下，國際社會對該地區的人道救援行動正面臨極大挑戰。",
+          "en": "The World Health Organization has warned that ongoing violence in the eastern Democratic Republic of the Congo is severely disrupting efforts to contain an Ebola outbreak. Health workers are facing significant challenges in accessing affected communities due to the volatile security situation. The WHO chief has called for an urgent cessation of hostilities to allow medical teams to reach those in need and prevent the further spread of the virus. The instability is undermining humanitarian operations, putting countless lives at risk as the region struggles with both conflict and disease."
+        },
+        "source": {
+          "id": "un_africa",
+          "name": "UN News Africa",
+          "zh": "UN News Africa",
+          "en": "UN News Africa",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "publishedAt": "2026-12-20T20:00:00+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "attribution": "UN News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-7",
+        "sourceIndex": 18,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "publishedAt": "2026-12-23T12:21:34+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議",
+          "en": "NSW Government Rejects Moratorium on Waste-to-Energy Projects"
+        },
+        "summary": {
+          "zh": "新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。",
+          "en": "The NSW government rejected calls for a moratorium on waste-to-energy plants, choosing to pursue incineration technology for rubbish management."
+        },
+        "content": {
+          "zh": "澳洲新南威爾斯州政府日前正式拒絕州議會調查委員會提出的建議，決定不針對廢棄物轉化能源（俗稱垃圾焚化發電）技術實施暫緩令。當地政府強調，面對日益增加的民生垃圾處理壓力，持續推動垃圾發電計畫是解決垃圾填埋場容量不足的重要手段。 這項決定在當地引發環保團體與社區居民的反彈，爭議焦點集中於空氣污染及健康風險。然而，政府堅持引進現代化廢棄物能源化技術，不僅能有效減輕垃圾處理壓力，還能同步為電力網路提供穩定發電來源，反映出地方政府在環境保護與都市能源轉型之間的政策抉擇。",
+          "en": "The New South Wales government in Australia has rejected recommendations from a parliamentary inquiry to implement a moratorium on waste-to-energy projects. Local authorities stated that utilizing waste-to-energy incineration technology remains a necessary strategy for managing household waste and addressing the dwindling capacity of regional landfills. The decision sparked significant pushback from environmental advocates and community organizations concerned about potential air pollution and health implications. Despite public criticism, state officials maintained that modern waste incinerators provide a viable solution for municipal waste management while simultaneously generating supplementary electricity for the power grid, illustrating the challenges local governments face when balancing energy generation with environmental protection goals."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "publishedAt": "2026-12-23T12:21:34+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-fallback-6-nasa",
+        "sourceIndex": 13,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "publishedAt": "2026-12-23T06:28:49+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國太空總署準備阿提米絲三號火箭加壓測試",
+          "en": "NASA Prepares Artemis III Rocket for Tanking Test"
+        },
+        "summary": {
+          "zh": "美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。",
+          "en": "NASA is preparing the Space Launch System rocket for a critical tanking test at Kennedy Space Center for the Artemis III mission."
+        },
+        "content": {
+          "zh": "美國太空總署正積極為阿提米絲三號任務做準備，預計於2026年12月28日將太空發射系統火箭移至佛羅里達州甘迺迪太空中心的39B發射台，進行關鍵的加壓測試。此項測試旨在透過填充燃料，驗證火箭系統在發射前的完整性與安全性，為後續的登月任務奠定基礎。 作為重返月球計畫的核心，太空發射系統火箭的技術可靠性至關重要。美國太空總署將全程監控此次移轉與加壓過程，以確保所有硬體設備符合飛行標準。這項測試不僅是阿提米絲計畫的重要里程碑，也展現了美國在深空探測領域的持續投入，透過嚴謹的地面驗證，確保未來載人登月任務的順利執行。",
+          "en": "NASA is preparing for the Artemis III mission by scheduling a tanking test for the Space Launch System rocket at the Kennedy Space Center in Florida. The rocket is set to roll out to Launch Pad 39B on December 28, 2026. This critical test involves fueling the rocket to verify the integrity of its systems before the upcoming lunar mission. As NASA continues its efforts to return humans to the Moon, these ground tests are essential for ensuring the safety and reliability of the launch vehicle. The agency's coverage of the rollout and tanking process will provide insights into the technical readiness of the Artemis program."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "publishedAt": "2026-12-23T06:28:49+08:00",
+          "accessedAt": "2026-12-23T12:16:26+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      },
+      {
+        "id": "2026-12-23-fallback-7-bbc_china",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+          "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
+        },
+        "summary": {
+          "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+          "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
+        },
+        "content": {
+          "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+          "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-22",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-23-1",
+        "sourceIndex": 1,
+        "sourceId": "bbc_europe",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T04:04:03+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "烏克蘭成功部署新型國產彈道飛彈",
+          "en": "Ukraine deploys new ballistic missile in conflict"
+        },
+        "summary": {
+          "zh": "烏克蘭總統澤倫斯基宣布，該國自主研發的彈道飛彈首次成功擊中俄羅斯目標。",
+          "en": "Ukraine has successfully deployed a new domestically developed ballistic missile against Russian targets."
+        },
+        "content": {
+          "zh": "烏克蘭總統澤倫斯基近日宣布，該國自主研發的新型彈道飛彈已在實戰中成功擊中俄羅斯軍事目標。這是烏克蘭在戰爭進入第五年之際，國防工業取得的重大技術突破，顯示其在面對長期軍事壓力下，仍具備提升精準打擊能力的潛力。 此事件對區域安全局勢具有重要指標意義，顯示烏克蘭正試圖透過提升國產武器比例，減少對外國軍援的依賴。隨著戰事持續擴大，聯合國亦警告，烏克蘭境內兒童被迫長期生活在地下掩體中，戰爭對下一代的心理與生理影響正日益加劇，國際社會對此深感憂慮。",
+          "en": "Ukrainian President Volodymyr Zelensky has announced the successful deployment of a new domestically developed ballistic missile against a Russian military target. This development marks a significant milestone in Ukraine's defense capabilities as the conflict enters its fifth year. Military analysts suggest that the ability to strike deep behind enemy lines with indigenous technology could alter the strategic landscape of the ongoing war. Meanwhile, international observers remain cautious about the potential for escalation, as the conflict continues to cause widespread displacement and humanitarian crises, with children increasingly forced to live and learn in underground shelters to escape relentless aerial attacks."
+        },
+        "source": {
+          "id": "bbc_europe",
+          "name": "BBC News Europe",
+          "zh": "BBC News Europe",
+          "en": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T04:04:03+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-2",
+        "sourceIndex": 8,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+        "publishedAt": "2026-12-23T10:45:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "經濟部投入百億強化防洪排水韌性",
+          "en": "Taiwan invests in flood control infrastructure"
+        },
+        "summary": {
+          "zh": "經濟部編列一百億元預算，推動縣市管河川與排水治理，以提升防洪韌性。",
+          "en": "Taiwan allocates 10 billion TWD to improve flood control and drainage infrastructure against climate change."
+        },
+        "content": {
+          "zh": "面對氣候變遷帶來的極端降雨挑戰，經濟部水利署宣布於一一五年度編列一百億元預算，持續協助地方政府推動縣市管河川及區域排水整體改善計畫。透過河道拓寬、橋梁改建及滯洪設施建置，政府致力於提升各地的防洪排水能力，以保障國土安全。 此項計畫對於台灣的民生與經濟至關重要，特別是針對易淹水地區的治理，能有效降低豪大雨對工業區及住宅區造成的財產損失。隨著治理率的提升，政府期望透過完善的防洪系統，建構更具韌性的國土環境，以應對未來日益頻繁的極端氣候威脅。",
+          "en": "The Taiwan Ministry of Economic Affairs has announced a significant investment of 10 billion New Taiwan Dollars for the 2026 fiscal year to bolster flood control and drainage infrastructure. This initiative, part of a broader four-year, 100 billion New Taiwan Dollar plan, aims to mitigate the impacts of climate change and extreme rainfall. By upgrading river embankments, expanding pumping stations, and constructing detention basins, the government intends to increase the flood protection standard for vulnerable areas. This effort is crucial for protecting industrial zones and residential areas from the increasing frequency of extreme weather events that threaten local infrastructure and economic stability."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+          "publishedAt": "2026-12-23T10:45:00+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+          "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+          "attribution": "經濟部；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-4",
+        "sourceIndex": 27,
+        "sourceId": "rnz_oceania",
+        "region": "NZ",
+        "continent": "Oceania",
+        "country": "New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "喀里多尼亞航空引進全新長程客機",
+          "en": "AirCalin receives new long-haul aircraft"
+        },
+        "summary": {
+          "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+          "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+        },
+        "content": {
+          "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+          "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+        },
+        "source": {
+          "id": "rnz_oceania",
+          "name": "RNZ New Zealand",
+          "zh": "RNZ New Zealand",
+          "en": "RNZ New Zealand",
+          "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "publishedAt": "2026-12-23T11:27:54+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "RNZ 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+          "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "RNZ 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-5",
+        "sourceIndex": 26,
+        "sourceId": "un_africa",
+        "region": "AF",
+        "continent": "Africa",
+        "country": "Democratic Republic of the Congo",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+        "publishedAt": "2026-12-20T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "剛果暴力衝突阻礙防疫工作",
+          "en": "Violence disrupts Ebola response in DR Congo"
+        },
+        "summary": {
+          "zh": "剛果民主共和國東部的暴力衝突，嚴重阻礙了世界衛生組織對伊波拉病毒疫情的控制工作。",
+          "en": "Violence in the DR Congo is hindering WHO efforts to contain the Ebola outbreak."
+        },
+        "content": {
+          "zh": "世界衛生組織警告，剛果民主共和國東部的武裝衝突正嚴重干擾伊波拉病毒的防疫工作。由於安全局勢動盪，醫療人員難以進入受影響社區，導致疫苗接種與病患追蹤等關鍵防疫措施被迫中斷。 世界衛生組織秘書長呼籲衝突各方立即停火，以確保醫療團隊能安全抵達受災地區。目前的局勢不僅威脅當地民眾的生命安全，更可能導致疫情進一步擴散。在衝突與疾病的雙重夾擊下，國際社會對該地區的人道救援行動正面臨極大挑戰。",
+          "en": "The World Health Organization has warned that ongoing violence in the eastern Democratic Republic of the Congo is severely disrupting efforts to contain an Ebola outbreak. Health workers are facing significant challenges in accessing affected communities due to the volatile security situation. The WHO chief has called for an urgent cessation of hostilities to allow medical teams to reach those in need and prevent the further spread of the virus. The instability is undermining humanitarian operations, putting countless lives at risk as the region struggles with both conflict and disease."
+        },
+        "source": {
+          "id": "un_africa",
+          "name": "UN News Africa",
+          "zh": "UN News Africa",
+          "en": "UN News Africa",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "publishedAt": "2026-12-20T20:00:00+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "UN News source terms，請以來源頁為準",
+          "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "attribution": "UN News Africa；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "UN News source terms，請以來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-7",
+        "sourceIndex": 18,
+        "sourceId": "abc_oceania",
+        "region": "AU",
+        "continent": "Oceania",
+        "country": "Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "publishedAt": "2026-12-23T12:21:34+08:00",
+        "category": {
+          "zh": "能源與物價",
+          "en": "Energy & prices"
+        },
+        "title": {
+          "zh": "新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議",
+          "en": "NSW Government Rejects Moratorium on Waste-to-Energy Projects"
+        },
+        "summary": {
+          "zh": "新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。",
+          "en": "The NSW government rejected calls for a moratorium on waste-to-energy plants, choosing to pursue incineration technology for rubbish management."
+        },
+        "content": {
+          "zh": "澳洲新南威爾斯州政府日前正式拒絕州議會調查委員會提出的建議，決定不針對廢棄物轉化能源（俗稱垃圾焚化發電）技術實施暫緩令。當地政府強調，面對日益增加的民生垃圾處理壓力，持續推動垃圾發電計畫是解決垃圾填埋場容量不足的重要手段。 這項決定在當地引發環保團體與社區居民的反彈，爭議焦點集中於空氣污染及健康風險。然而，政府堅持引進現代化廢棄物能源化技術，不僅能有效減輕垃圾處理壓力，還能同步為電力網路提供穩定發電來源，反映出地方政府在環境保護與都市能源轉型之間的政策抉擇。",
+          "en": "The New South Wales government in Australia has rejected recommendations from a parliamentary inquiry to implement a moratorium on waste-to-energy projects. Local authorities stated that utilizing waste-to-energy incineration technology remains a necessary strategy for managing household waste and addressing the dwindling capacity of regional landfills. The decision sparked significant pushback from environmental advocates and community organizations concerned about potential air pollution and health implications. Despite public criticism, state officials maintained that modern waste incinerators provide a viable solution for municipal waste management while simultaneously generating supplementary electricity for the power grid, illustrating the challenges local governments face when balancing energy generation with environmental protection goals."
+        },
+        "source": {
+          "id": "abc_oceania",
+          "name": "ABC Australia",
+          "zh": "ABC Australia",
+          "en": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "publishedAt": "2026-12-23T12:21:34+08:00",
+          "accessedAt": "2026-12-23T12:34:22+08:00",
+          "status": "verified",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+          "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "ABC Australia 來源條款，請以原始來源頁為準"
+        }
+      },
+      {
+        "id": "2026-12-23-fallback-6-nasa",
+        "sourceIndex": 13,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "publishedAt": "2026-12-23T06:28:49+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國太空總署準備阿提米絲三號火箭加壓測試",
+          "en": "NASA Prepares Artemis III Rocket for Tanking Test"
+        },
+        "summary": {
+          "zh": "美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。",
+          "en": "NASA is preparing the Space Launch System rocket for a critical tanking test at Kennedy Space Center for the Artemis III mission."
+        },
+        "content": {
+          "zh": "美國太空總署正積極為阿提米絲三號任務做準備，預計於2026年12月28日將太空發射系統火箭移至佛羅里達州甘迺迪太空中心的39B發射台，進行關鍵的加壓測試。此項測試旨在透過填充燃料，驗證火箭系統在發射前的完整性與安全性，為後續的登月任務奠定基礎。 作為重返月球計畫的核心，太空發射系統火箭的技術可靠性至關重要。美國太空總署將全程監控此次移轉與加壓過程，以確保所有硬體設備符合飛行標準。這項測試不僅是阿提米絲計畫的重要里程碑，也展現了美國在深空探測領域的持續投入，透過嚴謹的地面驗證，確保未來載人登月任務的順利執行。",
+          "en": "NASA is preparing for the Artemis III mission by scheduling a tanking test for the Space Launch System rocket at the Kennedy Space Center in Florida. The rocket is set to roll out to Launch Pad 39B on December 28, 2026. This critical test involves fueling the rocket to verify the integrity of its systems before the upcoming lunar mission. As NASA continues its efforts to return humans to the Moon, these ground tests are essential for ensuring the safety and reliability of the launch vehicle. The agency's coverage of the rollout and tanking process will provide insights into the technical readiness of the Artemis program."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "publishedAt": "2026-12-23T06:28:49+08:00",
+          "accessedAt": "2026-12-23T12:16:26+08:00",
+          "status": "verified",
+          "license": "NASA 公開資料條款，請以來源頁為準",
+          "licenseUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "attribution": "NASA；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "NASA 公開資料條款，請以來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-23",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      },
+      {
+        "id": "2026-12-23-fallback-7-bbc_china",
+        "sourceIndex": 0,
+        "sourceId": "bbc_china",
+        "region": "CN",
+        "continent": "Asia",
+        "country": "CN",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+          "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
+        },
+        "summary": {
+          "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+          "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
+        },
+        "content": {
+          "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+          "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
+        },
+        "source": {
+          "id": "bbc_china",
+          "name": "BBC News China",
+          "zh": "BBC News China",
+          "en": "BBC News China",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:56:01+08:00",
+          "accessedAt": "2026-12-22T07:12:22+08:00",
+          "status": "verified",
+          "license": "來源網站條款，請以原始來源頁為準",
+          "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "attribution": "BBC News China；本頁為自行整理摘要與分析"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+          "license": "來源網站條款，請以原始來源頁為準"
+        },
+        "isFallback": true,
+        "fallbackFromEditionDate": "2026-12-22",
+        "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「烏克蘭成功部署新型國產彈道飛彈」影響區域安全與供應鏈風險，（烏克蘭總統澤倫斯基宣布，該國自主研發的彈道飛彈首次成功擊中俄羅斯目標。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【間接影響】「新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議」與能源供應和物價有關，（新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "finance": "【間接影響】「喀里多尼亞航空引進全新長程客機」涉及貿易與市場動向，（新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「美國太空總署準備阿提米絲三號火箭加壓測試」關係到科技與供應鏈布局，（美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"Ukraine deploys new ballistic missile in conflict\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[Indirect impact] This edition's story \"NSW Government Rejects Moratorium on Waste-to-Energy Projects\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "finance": "[Indirect impact] This edition's story \"AirCalin receives new long-haul aircraft\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"NASA Prepares Artemis III Rocket for Tanking Test\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    },
+    "fallbackUsed": true,
+    "fallbackCount": 2,
+    "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  },
+  {
+    "editionDate": "2026-12-23",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-23T12:16:26+08:00",
     "date": "2026-12-23",
     "hook": "本版重點：美國祭出簽證限制以反制中國共產黨影響力；台灣電力公司公告2027年招募584名生力軍；美國勞工部裁罰違規挖掘作業之承包商。",

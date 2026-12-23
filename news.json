@@ -6,52 +6,52 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-23T12:16:26+08:00",
+  "updatedAt": "2026-12-23T12:34:22+08:00",
   "date": "2026-12-23",
-  "hook": "本版重點：美國祭出簽證限制以反制中國共產黨影響力；台灣電力公司公告2027年招募584名生力軍；美國勞工部裁罰違規挖掘作業之承包商。",
+  "hook": "本版重點：烏克蘭成功部署新型國產彈道飛彈；經濟部投入百億強化防洪排水韌性；喀里多尼亞航空引進全新長程客機。",
   "newsList": [
     {
       "id": "2026-12-23-1",
-      "sourceIndex": 23,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-      "publishedAt": "2026-12-22T01:52:46+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T04:04:03+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國祭出簽證限制以反制中國共產黨影響力",
-        "en": "U.S. Imposes Visa Restrictions to Counter CCP Influence"
+        "zh": "烏克蘭成功部署新型國產彈道飛彈",
+        "en": "Ukraine deploys new ballistic missile in conflict"
       },
       "summary": {
-        "zh": "美國針對協助中國共產黨破壞區域安全的個人實施簽證限制，以維護西半球利益。",
-        "en": "The U.S. imposed visa restrictions on individuals undermining national security in the Western Hemisphere on behalf of the Chinese Communist Party."
+        "zh": "烏克蘭總統澤倫斯基宣布，該國自主研發的彈道飛彈首次成功擊中俄羅斯目標。",
+        "en": "Ukraine has successfully deployed a new domestically developed ballistic missile against Russian targets."
       },
       "content": {
-        "zh": "美國國務院宣布，針對在西半球代表中國共產黨行事、並試圖破壞美國國家安全利益的個人，實施進一步的簽證限制措施。國務卿盧比歐指出，這些行動主要針對貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的特定人士，旨在反制北京當局對美國區域夥伴的脅迫與腐敗行為。 此舉顯示美國政府正積極防堵外國勢力在鄰近區域的滲透，透過限制相關人員的入境權利，試圖鞏固與周邊國家的外交關係。美國強調不會容忍任何破壞區域穩定與主權的行為，這項政策反映了川普政府在外交與安全領域上，採取更為強硬的對抗策略，以確保美國在西半球的戰略優勢不受侵蝕。",
-        "en": "The Trump administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced that these measures specifically affect nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The U.S. government stated that these actions are designed to counter Beijing's coercive and corruptive influence in the region. By restricting the movement of those facilitating such activities, Washington aims to protect its regional partners and maintain stability, signaling a firm stance against foreign interference in its sphere of influence."
+        "zh": "烏克蘭總統澤倫斯基近日宣布，該國自主研發的新型彈道飛彈已在實戰中成功擊中俄羅斯軍事目標。這是烏克蘭在戰爭進入第五年之際，國防工業取得的重大技術突破，顯示其在面對長期軍事壓力下，仍具備提升精準打擊能力的潛力。 此事件對區域安全局勢具有重要指標意義，顯示烏克蘭正試圖透過提升國產武器比例，減少對外國軍援的依賴。隨著戰事持續擴大，聯合國亦警告，烏克蘭境內兒童被迫長期生活在地下掩體中，戰爭對下一代的心理與生理影響正日益加劇，國際社會對此深感憂慮。",
+        "en": "Ukrainian President Volodymyr Zelensky has announced the successful deployment of a new domestically developed ballistic missile against a Russian military target. This development marks a significant milestone in Ukraine's defense capabilities as the conflict enters its fifth year. Military analysts suggest that the ability to strike deep behind enemy lines with indigenous technology could alter the strategic landscape of the ongoing war. Meanwhile, international observers remain cautious about the potential for escalation, as the conflict continues to cause widespread displacement and humanitarian crises, with children increasingly forced to live and learn in underground shelters to escape relentless aerial attacks."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "publishedAt": "2026-12-22T01:52:46+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T04:04:03+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
@@ -61,35 +61,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
-      "publishedAt": "2026-12-23T11:00:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+      "publishedAt": "2026-12-23T10:45:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "台灣電力公司公告2027年招募584名生力軍",
-        "en": "Taiwan Power Company Announces 2027 Recruitment for 584 Positions"
+        "zh": "經濟部投入百億強化防洪排水韌性",
+        "en": "Taiwan invests in flood control infrastructure"
       },
       "summary": {
-        "zh": "台灣電力公司公告2027年招募584名僱用人員，以強化電力專業人才並確保穩定供電。",
-        "en": "Taiwan Power Company is recruiting 584 new employees to strengthen the national power grid and ensure stable electricity supply."
+        "zh": "經濟部編列一百億元預算，推動縣市管河川與排水治理，以提升防洪韌性。",
+        "en": "Taiwan allocates 10 billion TWD to improve flood control and drainage infrastructure against climate change."
       },
       "content": {
-        "zh": "台灣電力公司於今日正式公告2027年新進僱用人員甄試簡章，預計招募包含配電、輸電、變電及電機機械等共16類、584名生力軍。報名時間自2027年1月5日起至18日止，並將於5月9日舉行初試。台電表示，此舉旨在因應產業與民生用電需求，透過招募電力專業人才，持續推動電源與電網建設，確保國家供電穩定。 錄取人員將接受為期一年的養成班與工作訓練，期間起薪約3.7萬元，具備專業證照或從事現場技術工作者，起薪更可突破4萬元。台電強調，面對日益複雜的電力調度需求，持續投入人力資源以強化電網韌性是當前首要任務，歡迎高中職以上畢業的專業人才加入，共同為穩定供電使命努力。",
-        "en": "Taiwan Power Company has officially announced its 2027 recruitment drive for 584 new employees to bolster its workforce for stable power supply. The recruitment covers 16 technical and administrative categories, including power distribution, transmission, and mechanical maintenance. Applications open on January 5, 2027, with initial tests scheduled for May. The company emphasizes that this initiative is essential to support the growing electricity demand from industrial and residential sectors. Successful candidates will undergo a one-year training program, with starting salaries for technical roles exceeding 40,000 New Taiwan Dollars, reflecting the company's commitment to attracting professional talent to maintain and upgrade the national power grid."
+        "zh": "面對氣候變遷帶來的極端降雨挑戰，經濟部水利署宣布於一一五年度編列一百億元預算，持續協助地方政府推動縣市管河川及區域排水整體改善計畫。透過河道拓寬、橋梁改建及滯洪設施建置，政府致力於提升各地的防洪排水能力，以保障國土安全。 此項計畫對於台灣的民生與經濟至關重要，特別是針對易淹水地區的治理，能有效降低豪大雨對工業區及住宅區造成的財產損失。隨著治理率的提升，政府期望透過完善的防洪系統，建構更具韌性的國土環境，以應對未來日益頻繁的極端氣候威脅。",
+        "en": "The Taiwan Ministry of Economic Affairs has announced a significant investment of 10 billion New Taiwan Dollars for the 2026 fiscal year to bolster flood control and drainage infrastructure. This initiative, part of a broader four-year, 100 billion New Taiwan Dollar plan, aims to mitigate the impacts of climate change and extreme rainfall. By upgrading river embankments, expanding pumping stations, and constructing detention basins, the government intends to increase the flood protection standard for vulnerable areas. This effort is crucial for protecting industrial zones and residential areas from the increasing frequency of extreme weather events that threaten local infrastructure and economic stability."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
-        "publishedAt": "2026-12-23T11:00:00+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+        "publishedAt": "2026-12-23T10:45:00+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -99,51 +99,139 @@
       }
     },
     {
-      "id": "2026-12-23-3",
-      "sourceIndex": 12,
-      "sourceId": "dol",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.dol.gov/rss/releases.xml",
-      "publishedAt": "2026-12-22T20:00:00+08:00",
+      "id": "2026-12-23-4",
+      "sourceIndex": 27,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+      "publishedAt": "2026-12-23T11:27:54+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "喀里多尼亞航空引進全新長程客機",
+        "en": "AirCalin receives new long-haul aircraft"
+      },
+      "summary": {
+        "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+        "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+      },
+      "content": {
+        "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+        "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-5",
+      "sourceIndex": 26,
+      "sourceId": "un_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "Democratic Republic of the Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "publishedAt": "2026-12-20T20:00:00+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "美國勞工部裁罰違規挖掘作業之承包商",
-        "en": "U.S. Labor Department Cites Contractor for Trenching Hazards"
+        "zh": "剛果暴力衝突阻礙防疫工作",
+        "en": "Violence disrupts Ebola response in DR Congo"
       },
       "summary": {
-        "zh": "美國勞工部針對一家水電承包商重複違反挖掘安全規範、危害員工生命安全進行裁罰。",
-        "en": "The U.S. Department of Labor cited a plumbing contractor for repeatedly exposing workers to dangerous trenching hazards."
+        "zh": "剛果民主共和國東部的暴力衝突，嚴重阻礙了世界衛生組織對伊波拉病毒疫情的控制工作。",
+        "en": "Violence in the DR Congo is hindering WHO efforts to contain the Ebola outbreak."
       },
       "content": {
-        "zh": "美國勞工部近日針對伊利諾州一家水電承包商「沃爾特斯水務公司」開出罰單，原因在於該公司蓄意且多次讓員工暴露於挖掘作業的崩塌風險中。勞工部職業安全與健康管理局於2026年7月展開調查，發現該公司在進行住宅污水管線移除工程時，未提供任何防崩塌保護措施，嚴重違反聯邦安全法規。 此次裁罰行動凸顯了美國政府對於建築業勞工安全的高度重視。挖掘作業若缺乏適當防護，極易導致致命的崩塌事故。勞工部強調，企業必須嚴格遵守安全標準，保障第一線作業人員的生命安全。這類執法行動不僅是對違規企業的懲戒，也對整體建築產業發出警示，要求雇主必須將勞工安全置於工程進度之上。",
-        "en": "The U.S. Department of Labor has cited a Peoria-based plumbing contractor, Walters Waterworks LLC, for willfully and repeatedly exposing workers to severe excavation hazards. An investigation initiated in July 2026 revealed that the employer permitted workers to enter an unprotected trench to remove a sewer line, violating federal safety regulations. This enforcement action highlights the Department of Labor's ongoing efforts to ensure workplace safety in the construction industry. The contractor faces significant penalties for these repeated violations, which underscore the risks associated with trenching and the necessity of strict adherence to safety protocols to prevent cave-ins and protect the lives of employees."
+        "zh": "世界衛生組織警告，剛果民主共和國東部的武裝衝突正嚴重干擾伊波拉病毒的防疫工作。由於安全局勢動盪，醫療人員難以進入受影響社區，導致疫苗接種與病患追蹤等關鍵防疫措施被迫中斷。 世界衛生組織秘書長呼籲衝突各方立即停火，以確保醫療團隊能安全抵達受災地區。目前的局勢不僅威脅當地民眾的生命安全，更可能導致疫情進一步擴散。在衝突與疾病的雙重夾擊下，國際社會對該地區的人道救援行動正面臨極大挑戰。",
+        "en": "The World Health Organization has warned that ongoing violence in the eastern Democratic Republic of the Congo is severely disrupting efforts to contain an Ebola outbreak. Health workers are facing significant challenges in accessing affected communities due to the volatile security situation. The WHO chief has called for an urgent cessation of hostilities to allow medical teams to reach those in need and prevent the further spread of the virus. The instability is undermining humanitarian operations, putting countless lives at risk as the region struggles with both conflict and disease."
       },
       "source": {
-        "id": "dol",
-        "name": "U.S. Department of Labor",
-        "zh": "U.S. Department of Labor",
-        "en": "U.S. Department of Labor",
-        "url": "https://www.dol.gov/rss/releases.xml",
-        "publishedAt": "2026-12-22T20:00:00+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "id": "un_africa",
+        "name": "UN News Africa",
+        "zh": "UN News Africa",
+        "en": "UN News Africa",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+        "publishedAt": "2026-12-20T20:00:00+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
-        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     },
     {
-      "id": "2026-12-23-4",
+      "id": "2026-12-23-7",
+      "sourceIndex": 18,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+      "publishedAt": "2026-12-23T12:21:34+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議",
+        "en": "NSW Government Rejects Moratorium on Waste-to-Energy Projects"
+      },
+      "summary": {
+        "zh": "新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。",
+        "en": "The NSW government rejected calls for a moratorium on waste-to-energy plants, choosing to pursue incineration technology for rubbish management."
+      },
+      "content": {
+        "zh": "澳洲新南威爾斯州政府日前正式拒絕州議會調查委員會提出的建議，決定不針對廢棄物轉化能源（俗稱垃圾焚化發電）技術實施暫緩令。當地政府強調，面對日益增加的民生垃圾處理壓力，持續推動垃圾發電計畫是解決垃圾填埋場容量不足的重要手段。 這項決定在當地引發環保團體與社區居民的反彈，爭議焦點集中於空氣污染及健康風險。然而，政府堅持引進現代化廢棄物能源化技術，不僅能有效減輕垃圾處理壓力，還能同步為電力網路提供穩定發電來源，反映出地方政府在環境保護與都市能源轉型之間的政策抉擇。",
+        "en": "The New South Wales government in Australia has rejected recommendations from a parliamentary inquiry to implement a moratorium on waste-to-energy projects. Local authorities stated that utilizing waste-to-energy incineration technology remains a necessary strategy for managing household waste and addressing the dwindling capacity of regional landfills. The decision sparked significant pushback from environmental advocates and community organizations concerned about potential air pollution and health implications. Despite public criticism, state officials maintained that modern waste incinerators provide a viable solution for municipal waste management while simultaneously generating supplementary electricity for the power grid, illustrating the challenges local governments face when balancing energy generation with environmental protection goals."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "publishedAt": "2026-12-23T12:21:34+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-fallback-6-nasa",
       "sourceIndex": 13,
       "sourceId": "nasa",
       "region": "US",
@@ -182,135 +270,50 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-23",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     },
     {
-      "id": "2026-12-23-5",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
-      "publishedAt": "2026-12-23T11:58:18+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭溪流乾涸導致原生動物死亡",
-        "en": "Native Wildlife Dying as Stream Dries Up"
-      },
-      "summary": {
-        "zh": "紐西蘭霍克斯灣一條溪流乾涸，導致數百條原生鰻魚死亡，引發對生態環境的擔憂。",
-        "en": "A stream in New Zealand's Hawke's Bay has dried up, causing the death of hundreds of native eels."
-      },
-      "content": {
-        "zh": "紐西蘭霍克斯灣地區近日發生嚴重的生態事件，一條長達一公里的溪流因不明原因乾涸，導致數百條原生鰻魚死亡。當地居民目睹溪流消失的過程感到震驚，並對當地生態系統的脆弱性表示擔憂。 環境專家目前正在調查此事件，評估其是否為氣候變遷導致的長期乾旱所致，或是與人為的水資源管理不當有關。此事件凸顯了在氣候變遷影響下，淡水生態系統面臨的巨大威脅。相關單位已面臨壓力，需制定更嚴格的水資源保育政策，並加強對區域水文的監測，以確保原生動植物的生存環境不再受到進一步破壞。",
-        "en": "Environmental authorities in New Zealand are investigating a distressing ecological event in Hawke's Bay, where a kilometer-long stream has dried up, leading to the death of hundreds of native eels. Locals have expressed horror as the waterway evaporated, highlighting the severe impact of prolonged dry conditions on local biodiversity. Experts are analyzing whether this is a result of climate-induced drought or human-led water management issues. The incident serves as a stark reminder of the vulnerability of freshwater ecosystems in the face of changing weather patterns, prompting calls for more robust water conservation policies and better monitoring of regional water resources to protect native wildlife."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
-        "publishedAt": "2026-12-23T11:58:18+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-6",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "Australia",
-      "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-      "publishedAt": "2026-12-23T12:02:08+08:00",
+      "id": "2026-12-23-fallback-7-bbc_china",
+      "sourceIndex": 0,
+      "sourceId": "bbc_china",
+      "region": "CN",
+      "continent": "Asia",
+      "country": "CN",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T11:56:01+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "肝臟移植患者與主治醫師重逢",
-        "en": "Liver Transplant Patient Reunites with Surgeon"
+        "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+        "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
       },
       "summary": {
-        "zh": "一名三十六年前在澳洲接受肝臟移植手術的男子，近日與當年的主治醫師重逢。",
-        "en": "A man who received a life-saving liver transplant in Australia 36 years ago has reunited with his surgeon."
+        "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+        "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
       },
       "content": {
-        "zh": "一名現年三十六歲的男子，近日與當年拯救他生命的澳洲外科醫師重逢。該名男子名為雅尼卡·西蒙，出生於匈牙利，在嬰兒時期因病被緊急送往澳洲接受肝臟移植手術，當時的手術費用全賴社區募款才得以完成。 這次重逢不僅是一段感人的醫病故事，更見證了醫療技術的長足進步與醫病之間深厚的情誼。這項移植手術在當時屬於高難度醫療挑戰，而西蒙的康復證明了國際醫療合作與器官移植對改變患者命運的巨大潛力。此故事為現今許多面臨類似健康挑戰的患者帶來了希望與鼓舞，也彰顯了醫療專業人員在挽救生命過程中的無私奉獻。",
-        "en": "In a heartwarming story of medical success, a man who was flown to Australia as an infant for a life-saving liver transplant 36 years ago has reconnected with his surgeon. Janika Simon, originally from Hungary, underwent the complex procedure during his infancy, a feat made possible by community fundraising. The reunion highlights the long-term impact of medical advancements and the enduring bonds formed between patients and their healthcare providers. This story serves as a testament to the power of international medical cooperation and the life-changing potential of organ transplantation, offering hope and inspiration to many facing similar health challenges today."
+        "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+        "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
       },
       "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-        "publishedAt": "2026-12-23T12:02:08+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-fallback-7-bbc_europe",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:19:15+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
-        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
-      },
-      "summary": {
-        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
-        "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
-      },
-      "content": {
-        "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
-        "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T06:19:15+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "accessedAt": "2026-12-22T07:12:22+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -318,53 +321,53 @@
         "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackFromEditionDate": "2026-12-22",
       "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     }
   ],
   "stories": [
     {
       "id": "2026-12-23-1",
-      "sourceIndex": 23,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-      "publishedAt": "2026-12-22T01:52:46+08:00",
+      "sourceIndex": 1,
+      "sourceId": "bbc_europe",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T04:04:03+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國祭出簽證限制以反制中國共產黨影響力",
-        "en": "U.S. Imposes Visa Restrictions to Counter CCP Influence"
+        "zh": "烏克蘭成功部署新型國產彈道飛彈",
+        "en": "Ukraine deploys new ballistic missile in conflict"
       },
       "summary": {
-        "zh": "美國針對協助中國共產黨破壞區域安全的個人實施簽證限制，以維護西半球利益。",
-        "en": "The U.S. imposed visa restrictions on individuals undermining national security in the Western Hemisphere on behalf of the Chinese Communist Party."
+        "zh": "烏克蘭總統澤倫斯基宣布，該國自主研發的彈道飛彈首次成功擊中俄羅斯目標。",
+        "en": "Ukraine has successfully deployed a new domestically developed ballistic missile against Russian targets."
       },
       "content": {
-        "zh": "美國國務院宣布，針對在西半球代表中國共產黨行事、並試圖破壞美國國家安全利益的個人，實施進一步的簽證限制措施。國務卿盧比歐指出，這些行動主要針對貝里斯、牙買加、巴拿馬及千里達及托巴哥等國的特定人士，旨在反制北京當局對美國區域夥伴的脅迫與腐敗行為。 此舉顯示美國政府正積極防堵外國勢力在鄰近區域的滲透，透過限制相關人員的入境權利，試圖鞏固與周邊國家的外交關係。美國強調不會容忍任何破壞區域穩定與主權的行為，這項政策反映了川普政府在外交與安全領域上，採取更為強硬的對抗策略，以確保美國在西半球的戰略優勢不受侵蝕。",
-        "en": "The Trump administration has implemented new visa restrictions targeting individuals acting on behalf of the Chinese Communist Party to undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced that these measures specifically affect nationals from Belize, Jamaica, Panama, and Trinidad and Tobago. The U.S. government stated that these actions are designed to counter Beijing's coercive and corruptive influence in the region. By restricting the movement of those facilitating such activities, Washington aims to protect its regional partners and maintain stability, signaling a firm stance against foreign interference in its sphere of influence."
+        "zh": "烏克蘭總統澤倫斯基近日宣布，該國自主研發的新型彈道飛彈已在實戰中成功擊中俄羅斯軍事目標。這是烏克蘭在戰爭進入第五年之際，國防工業取得的重大技術突破，顯示其在面對長期軍事壓力下，仍具備提升精準打擊能力的潛力。 此事件對區域安全局勢具有重要指標意義，顯示烏克蘭正試圖透過提升國產武器比例，減少對外國軍援的依賴。隨著戰事持續擴大，聯合國亦警告，烏克蘭境內兒童被迫長期生活在地下掩體中，戰爭對下一代的心理與生理影響正日益加劇，國際社會對此深感憂慮。",
+        "en": "Ukrainian President Volodymyr Zelensky has announced the successful deployment of a new domestically developed ballistic missile against a Russian military target. This development marks a significant milestone in Ukraine's defense capabilities as the conflict enters its fifth year. Military analysts suggest that the ability to strike deep behind enemy lines with indigenous technology could alter the strategic landscape of the ongoing war. Meanwhile, international observers remain cautious about the potential for escalation, as the conflict continues to cause widespread displacement and humanitarian crises, with children increasingly forced to live and learn in underground shelters to escape relentless aerial attacks."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "publishedAt": "2026-12-22T01:52:46+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T04:04:03+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
         "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
@@ -374,35 +377,35 @@
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
-      "publishedAt": "2026-12-23T11:00:00+08:00",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+      "publishedAt": "2026-12-23T10:45:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "台灣電力公司公告2027年招募584名生力軍",
-        "en": "Taiwan Power Company Announces 2027 Recruitment for 584 Positions"
+        "zh": "經濟部投入百億強化防洪排水韌性",
+        "en": "Taiwan invests in flood control infrastructure"
       },
       "summary": {
-        "zh": "台灣電力公司公告2027年招募584名僱用人員，以強化電力專業人才並確保穩定供電。",
-        "en": "Taiwan Power Company is recruiting 584 new employees to strengthen the national power grid and ensure stable electricity supply."
+        "zh": "經濟部編列一百億元預算，推動縣市管河川與排水治理，以提升防洪韌性。",
+        "en": "Taiwan allocates 10 billion TWD to improve flood control and drainage infrastructure against climate change."
       },
       "content": {
-        "zh": "台灣電力公司於今日正式公告2027年新進僱用人員甄試簡章，預計招募包含配電、輸電、變電及電機機械等共16類、584名生力軍。報名時間自2027年1月5日起至18日止，並將於5月9日舉行初試。台電表示，此舉旨在因應產業與民生用電需求，透過招募電力專業人才，持續推動電源與電網建設，確保國家供電穩定。 錄取人員將接受為期一年的養成班與工作訓練，期間起薪約3.7萬元，具備專業證照或從事現場技術工作者，起薪更可突破4萬元。台電強調，面對日益複雜的電力調度需求，持續投入人力資源以強化電網韌性是當前首要任務，歡迎高中職以上畢業的專業人才加入，共同為穩定供電使命努力。",
-        "en": "Taiwan Power Company has officially announced its 2027 recruitment drive for 584 new employees to bolster its workforce for stable power supply. The recruitment covers 16 technical and administrative categories, including power distribution, transmission, and mechanical maintenance. Applications open on January 5, 2027, with initial tests scheduled for May. The company emphasizes that this initiative is essential to support the growing electricity demand from industrial and residential sectors. Successful candidates will undergo a one-year training program, with starting salaries for technical roles exceeding 40,000 New Taiwan Dollars, reflecting the company's commitment to attracting professional talent to maintain and upgrade the national power grid."
+        "zh": "面對氣候變遷帶來的極端降雨挑戰，經濟部水利署宣布於一一五年度編列一百億元預算，持續協助地方政府推動縣市管河川及區域排水整體改善計畫。透過河道拓寬、橋梁改建及滯洪設施建置，政府致力於提升各地的防洪排水能力，以保障國土安全。 此項計畫對於台灣的民生與經濟至關重要，特別是針對易淹水地區的治理，能有效降低豪大雨對工業區及住宅區造成的財產損失。隨著治理率的提升，政府期望透過完善的防洪系統，建構更具韌性的國土環境，以應對未來日益頻繁的極端氣候威脅。",
+        "en": "The Taiwan Ministry of Economic Affairs has announced a significant investment of 10 billion New Taiwan Dollars for the 2026 fiscal year to bolster flood control and drainage infrastructure. This initiative, part of a broader four-year, 100 billion New Taiwan Dollar plan, aims to mitigate the impacts of climate change and extreme rainfall. By upgrading river embankments, expanding pumping stations, and constructing detention basins, the government intends to increase the flood protection standard for vulnerable areas. This effort is crucial for protecting industrial zones and residential areas from the increasing frequency of extreme weather events that threaten local infrastructure and economic stability."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
-        "publishedAt": "2026-12-23T11:00:00+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
+        "publishedAt": "2026-12-23T10:45:00+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124924",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124925",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -412,51 +415,139 @@
       }
     },
     {
-      "id": "2026-12-23-3",
-      "sourceIndex": 12,
-      "sourceId": "dol",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.dol.gov/rss/releases.xml",
-      "publishedAt": "2026-12-22T20:00:00+08:00",
+      "id": "2026-12-23-4",
+      "sourceIndex": 27,
+      "sourceId": "rnz_oceania",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+      "publishedAt": "2026-12-23T11:27:54+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "喀里多尼亞航空引進全新長程客機",
+        "en": "AirCalin receives new long-haul aircraft"
+      },
+      "summary": {
+        "zh": "新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。",
+        "en": "New Caledonia's national carrier AirCalin has added a new long-haul aircraft to its fleet."
+      },
+      "content": {
+        "zh": "新喀里多尼亞的國家航空公司「喀里多尼亞航空」近日引進了一架全新的長程客機，正式加入其機隊營運。這項投資不僅擴充了航空公司的運能，也將顯著提升該地區與國際航點的連結能力，對於促進當地的觀光產業與經濟發展具有正面效益。 隨著全球航空旅遊市場的復甦，這架新客機的投入使用，展現了航空公司提升服務品質的決心，並有助於強化新喀里多尼亞與全球各地的交通網絡。此舉對於依賴航空運輸的島嶼經濟體而言，是提升國際競爭力與連結性的重要里程碑。",
+        "en": "AirCalin, the national carrier of New Caledonia, has officially received its new long-haul aircraft, marking a significant expansion of its fleet. This addition is expected to enhance the airline's capacity to connect the territory with international destinations, supporting tourism and economic growth. The arrival of the aircraft represents a major investment in the region's aviation infrastructure and reflects the airline's commitment to improving service quality for passengers. As the travel industry continues to recover, this new asset will play a crucial role in strengthening New Caledonia's connectivity with the rest of the world."
+      },
+      "source": {
+        "id": "rnz_oceania",
+        "name": "RNZ New Zealand",
+        "zh": "RNZ New Zealand",
+        "en": "RNZ New Zealand",
+        "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "publishedAt": "2026-12-23T11:27:54+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
+        "status": "verified",
+        "license": "RNZ 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "RNZ 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-5",
+      "sourceIndex": 26,
+      "sourceId": "un_africa",
+      "region": "AF",
+      "continent": "Africa",
+      "country": "Democratic Republic of the Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "publishedAt": "2026-12-20T20:00:00+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "美國勞工部裁罰違規挖掘作業之承包商",
-        "en": "U.S. Labor Department Cites Contractor for Trenching Hazards"
+        "zh": "剛果暴力衝突阻礙防疫工作",
+        "en": "Violence disrupts Ebola response in DR Congo"
       },
       "summary": {
-        "zh": "美國勞工部針對一家水電承包商重複違反挖掘安全規範、危害員工生命安全進行裁罰。",
-        "en": "The U.S. Department of Labor cited a plumbing contractor for repeatedly exposing workers to dangerous trenching hazards."
+        "zh": "剛果民主共和國東部的暴力衝突，嚴重阻礙了世界衛生組織對伊波拉病毒疫情的控制工作。",
+        "en": "Violence in the DR Congo is hindering WHO efforts to contain the Ebola outbreak."
       },
       "content": {
-        "zh": "美國勞工部近日針對伊利諾州一家水電承包商「沃爾特斯水務公司」開出罰單，原因在於該公司蓄意且多次讓員工暴露於挖掘作業的崩塌風險中。勞工部職業安全與健康管理局於2026年7月展開調查，發現該公司在進行住宅污水管線移除工程時，未提供任何防崩塌保護措施，嚴重違反聯邦安全法規。 此次裁罰行動凸顯了美國政府對於建築業勞工安全的高度重視。挖掘作業若缺乏適當防護，極易導致致命的崩塌事故。勞工部強調，企業必須嚴格遵守安全標準，保障第一線作業人員的生命安全。這類執法行動不僅是對違規企業的懲戒，也對整體建築產業發出警示，要求雇主必須將勞工安全置於工程進度之上。",
-        "en": "The U.S. Department of Labor has cited a Peoria-based plumbing contractor, Walters Waterworks LLC, for willfully and repeatedly exposing workers to severe excavation hazards. An investigation initiated in July 2026 revealed that the employer permitted workers to enter an unprotected trench to remove a sewer line, violating federal safety regulations. This enforcement action highlights the Department of Labor's ongoing efforts to ensure workplace safety in the construction industry. The contractor faces significant penalties for these repeated violations, which underscore the risks associated with trenching and the necessity of strict adherence to safety protocols to prevent cave-ins and protect the lives of employees."
+        "zh": "世界衛生組織警告，剛果民主共和國東部的武裝衝突正嚴重干擾伊波拉病毒的防疫工作。由於安全局勢動盪，醫療人員難以進入受影響社區，導致疫苗接種與病患追蹤等關鍵防疫措施被迫中斷。 世界衛生組織秘書長呼籲衝突各方立即停火，以確保醫療團隊能安全抵達受災地區。目前的局勢不僅威脅當地民眾的生命安全，更可能導致疫情進一步擴散。在衝突與疾病的雙重夾擊下，國際社會對該地區的人道救援行動正面臨極大挑戰。",
+        "en": "The World Health Organization has warned that ongoing violence in the eastern Democratic Republic of the Congo is severely disrupting efforts to contain an Ebola outbreak. Health workers are facing significant challenges in accessing affected communities due to the volatile security situation. The WHO chief has called for an urgent cessation of hostilities to allow medical teams to reach those in need and prevent the further spread of the virus. The instability is undermining humanitarian operations, putting countless lives at risk as the region struggles with both conflict and disease."
       },
       "source": {
-        "id": "dol",
-        "name": "U.S. Department of Labor",
-        "zh": "U.S. Department of Labor",
-        "en": "U.S. Department of Labor",
-        "url": "https://www.dol.gov/rss/releases.xml",
-        "publishedAt": "2026-12-22T20:00:00+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
+        "id": "un_africa",
+        "name": "UN News Africa",
+        "zh": "UN News Africa",
+        "en": "UN News Africa",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+        "publishedAt": "2026-12-20T20:00:00+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.dol.gov/rss/releases.xml",
-        "attribution": "U.S. Department of Labor；本頁為自行整理摘要與分析"
+        "license": "UN News source terms，請以來源頁為準",
+        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "UN News source terms，請以來源頁為準"
       }
     },
     {
-      "id": "2026-12-23-4",
+      "id": "2026-12-23-7",
+      "sourceIndex": 18,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+      "publishedAt": "2026-12-23T12:21:34+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議",
+        "en": "NSW Government Rejects Moratorium on Waste-to-Energy Projects"
+      },
+      "summary": {
+        "zh": "新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。",
+        "en": "The NSW government rejected calls for a moratorium on waste-to-energy plants, choosing to pursue incineration technology for rubbish management."
+      },
+      "content": {
+        "zh": "澳洲新南威爾斯州政府日前正式拒絕州議會調查委員會提出的建議，決定不針對廢棄物轉化能源（俗稱垃圾焚化發電）技術實施暫緩令。當地政府強調，面對日益增加的民生垃圾處理壓力，持續推動垃圾發電計畫是解決垃圾填埋場容量不足的重要手段。 這項決定在當地引發環保團體與社區居民的反彈，爭議焦點集中於空氣污染及健康風險。然而，政府堅持引進現代化廢棄物能源化技術，不僅能有效減輕垃圾處理壓力，還能同步為電力網路提供穩定發電來源，反映出地方政府在環境保護與都市能源轉型之間的政策抉擇。",
+        "en": "The New South Wales government in Australia has rejected recommendations from a parliamentary inquiry to implement a moratorium on waste-to-energy projects. Local authorities stated that utilizing waste-to-energy incineration technology remains a necessary strategy for managing household waste and addressing the dwindling capacity of regional landfills. The decision sparked significant pushback from environmental advocates and community organizations concerned about potential air pollution and health implications. Despite public criticism, state officials maintained that modern waste incinerators provide a viable solution for municipal waste management while simultaneously generating supplementary electricity for the power grid, illustrating the challenges local governments face when balancing energy generation with environmental protection goals."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "publishedAt": "2026-12-23T12:21:34+08:00",
+        "accessedAt": "2026-12-23T12:34:22+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-fallback-6-nasa",
       "sourceIndex": 13,
       "sourceId": "nasa",
       "region": "US",
@@ -495,135 +586,50 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-23",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     },
     {
-      "id": "2026-12-23-5",
-      "sourceIndex": 5,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
-      "publishedAt": "2026-12-23T11:58:18+08:00",
-      "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
-      },
-      "title": {
-        "zh": "紐西蘭溪流乾涸導致原生動物死亡",
-        "en": "Native Wildlife Dying as Stream Dries Up"
-      },
-      "summary": {
-        "zh": "紐西蘭霍克斯灣一條溪流乾涸，導致數百條原生鰻魚死亡，引發對生態環境的擔憂。",
-        "en": "A stream in New Zealand's Hawke's Bay has dried up, causing the death of hundreds of native eels."
-      },
-      "content": {
-        "zh": "紐西蘭霍克斯灣地區近日發生嚴重的生態事件，一條長達一公里的溪流因不明原因乾涸，導致數百條原生鰻魚死亡。當地居民目睹溪流消失的過程感到震驚，並對當地生態系統的脆弱性表示擔憂。 環境專家目前正在調查此事件，評估其是否為氣候變遷導致的長期乾旱所致，或是與人為的水資源管理不當有關。此事件凸顯了在氣候變遷影響下，淡水生態系統面臨的巨大威脅。相關單位已面臨壓力，需制定更嚴格的水資源保育政策，並加強對區域水文的監測，以確保原生動植物的生存環境不再受到進一步破壞。",
-        "en": "Environmental authorities in New Zealand are investigating a distressing ecological event in Hawke's Bay, where a kilometer-long stream has dried up, leading to the death of hundreds of native eels. Locals have expressed horror as the waterway evaporated, highlighting the severe impact of prolonged dry conditions on local biodiversity. Experts are analyzing whether this is a result of climate-induced drought or human-led water management issues. The incident serves as a stark reminder of the vulnerability of freshwater ecosystems in the face of changing weather patterns, prompting calls for more robust water conservation policies and better monitoring of regional water resources to protect native wildlife."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
-        "publishedAt": "2026-12-23T11:58:18+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-6",
-      "sourceIndex": 6,
-      "sourceId": "abc_oceania",
-      "region": "AU",
-      "continent": "Oceania",
-      "country": "Australia",
-      "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-      "publishedAt": "2026-12-23T12:02:08+08:00",
+      "id": "2026-12-23-fallback-7-bbc_china",
+      "sourceIndex": 0,
+      "sourceId": "bbc_china",
+      "region": "CN",
+      "continent": "Asia",
+      "country": "CN",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T11:56:01+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "肝臟移植患者與主治醫師重逢",
-        "en": "Liver Transplant Patient Reunites with Surgeon"
+        "zh": "電影《沙丘：第三部》中國大陸首映臨時取消，部分城市進場放映遭撤檔",
+        "en": "Chinese Premiere and Advance Screenings of Dune: Part Three Cancelled Across Cities"
       },
       "summary": {
-        "zh": "一名三十六年前在澳洲接受肝臟移植手術的男子，近日與當年的主治醫師重逢。",
-        "en": "A man who received a life-saving liver transplant in Australia 36 years ago has reunited with his surgeon."
+        "zh": "《沙丘：第三部》在中國大陸地區的官方首映活動遭到取消，多座城市的影院也緊急撤除預售 screenings。",
+        "en": "Cinemas in several Chinese cities pulled advance screenings and cancelled the local premiere of Dune: Part Three."
       },
       "content": {
-        "zh": "一名現年三十六歲的男子，近日與當年拯救他生命的澳洲外科醫師重逢。該名男子名為雅尼卡·西蒙，出生於匈牙利，在嬰兒時期因病被緊急送往澳洲接受肝臟移植手術，當時的手術費用全賴社區募款才得以完成。 這次重逢不僅是一段感人的醫病故事，更見證了醫療技術的長足進步與醫病之間深厚的情誼。這項移植手術在當時屬於高難度醫療挑戰，而西蒙的康復證明了國際醫療合作與器官移植對改變患者命運的巨大潛力。此故事為現今許多面臨類似健康挑戰的患者帶來了希望與鼓舞，也彰顯了醫療專業人員在挽救生命過程中的無私奉獻。",
-        "en": "In a heartwarming story of medical success, a man who was flown to Australia as an infant for a life-saving liver transplant 36 years ago has reconnected with his surgeon. Janika Simon, originally from Hungary, underwent the complex procedure during his infancy, a feat made possible by community fundraising. The reunion highlights the long-term impact of medical advancements and the enduring bonds formed between patients and their healthcare providers. This story serves as a testament to the power of international medical cooperation and the life-changing potential of organ transplantation, offering hope and inspiration to many facing similar health challenges today."
+        "zh": "好萊塢科幻鉅作《沙丘：第三部》原定在中國大陸舉行的官方首映活動於2026年12月20日傳出臨時取消的消息。多個主要城市的電影院已陸續撤下該片的預售場次與宣傳活動，引發廣大影迷與電影市場的關注與揣測。 作為備受矚目的跨國商業大片，此次臨時撤檔反映出進口大片在中國市場排片時常面臨的政策與審查變數。儘管官方未立即公布詳細取消原因，但相關變動已直接影響該片在亞洲重要票倉的上映檔期，並牽動跨國影視娛樂產業在當地的宣傳布局。",
+        "en": "The Chinese premiere of 'Dune: Part Three' was cancelled unexpectedly, with cinemas in multiple cities pulling advance screenings of the sci-fi epic. The abrupt removal of pre-sale screenings highlights the ongoing uncertainties and regulatory fluctuations facing major Hollywood blockbuster releases in the Chinese market. Although specific reasons for the cancellation remain undisclosed, the decision disrupts promotional campaigns and theatrical schedules for international film distributors relying on the vital Asian box office."
       },
       "source": {
-        "id": "abc_oceania",
-        "name": "ABC Australia",
-        "zh": "ABC Australia",
-        "en": "ABC Australia",
-        "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-        "publishedAt": "2026-12-23T12:02:08+08:00",
-        "accessedAt": "2026-12-23T12:16:26+08:00",
-        "status": "verified",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "ABC Australia 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-23-fallback-7-bbc_europe",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "UA",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:19:15+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷",
-        "en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
-      },
-      "summary": {
-        "zh": "烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。",
-        "en": "Ukrainian strikes have halted rail traffic across Putin's Crimean Bridge, prompting officials to inspect the structure for potential damage."
-      },
-      "content": {
-        "zh": "烏克蘭近期對連接俄羅斯本土與克里米亞半島的戰略要道克里米亞大橋發動了新一波打擊，導致橫跨該橋的鐵路運輸被迫全面中斷。相關工程與安全官員已緊急介入，正對橋樑結構進行詳細的安全評估與損害檢查。這座橋樑不僅是俄軍重要的後勤補給線，也是莫斯科當局在實質控制區的核心交通動脈，此次攻擊再度凸顯戰事對關鍵基礎設施的嚴重破壞。 此事件反映出衝突雙方持續鎖定對方的核心戰略節點進行消耗戰。隨著鐵路運輸受阻，俄軍在南部戰線的物資運補與兵力調度勢必面臨額外瓶頸。國際社會正密切關注該基礎設施受損後續，是否會進一步引發區域局勢升溫，以及對整體戰局走向產生的深遠影響。",
-        "en": "Ukrainian forces have launched a fresh wave of attacks targeting the strategic Crimean Bridge, resulting in the immediate suspension of all rail services across the structure. Local officials and structural engineers have been deployed to assess the extent of the damage and ensure the safety of the remaining infrastructure. The bridge serves as a vital logistics and supply route for Russian military operations in the region, making it a high-value target in the ongoing conflict. This disruption underscores the persistent vulnerability of critical transport corridors in the war zone and highlights the escalating tactical focus on crippling logistical networks to impede troop movements and supply chains."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T06:19:15+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T11:56:01+08:00",
+        "accessedAt": "2026-12-22T07:12:22+08:00",
         "status": "verified",
         "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
@@ -631,25 +637,25 @@
         "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackFromEditionDate": "2026-12-22",
       "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「美國祭出簽證限制以反制中國共產黨影響力」影響區域安全與供應鏈風險，（美國針對協助中國共產黨破壞區域安全的個人實施簽證限制，以維護西半球利益。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】「台灣電力公司公告2027年招募584名生力軍」與能源供應和物價有關，（台灣電力公司公告2027年招募584名僱用人員，以強化電力專業人才並確保穩定供電。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】「克里米亞大橋再遭攻擊，烏克蘭稱鐵路交通全面中斷」涉及貿易與市場動向，（烏克蘭對俄羅斯控制的克里米亞大橋發動新一波攻擊，導致鐵路交通停擺，官員正展開結構安全檢查。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【間接影響】「烏克蘭成功部署新型國產彈道飛彈」影響區域安全與供應鏈風險，（烏克蘭總統澤倫斯基宣布，該國自主研發的彈道飛彈首次成功擊中俄羅斯目標。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「新南威爾斯州政府拒絕暫緩垃圾焚化發電計畫引發爭議」與能源供應和物價有關，（新南威爾斯州政府駁回議會暫緩垃圾發電設施的建議，堅持以此處理一般垃圾並促進能源轉型。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「喀里多尼亞航空引進全新長程客機」涉及貿易與市場動向，（新喀里多尼亞國家航空公司「喀里多尼亞航空」引進全新長程客機，擴充機隊規模。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "tech": "【間接影響】「美國太空總署準備阿提米絲三號火箭加壓測試」關係到科技與供應鏈布局，（美國太空總署正為阿提米絲三號任務進行太空發射系統火箭的加壓測試，以確保登月任務安全。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"U.S. Imposes Visa Restrictions to Counter CCP Influence\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"Taiwan Power Company Announces 2027 Recruitment for 584 Positions\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[Indirect impact] This edition's story \"Ukraine deploys new ballistic missile in conflict\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"NSW Government Rejects Moratorium on Waste-to-Energy Projects\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"AirCalin receives new long-haul aircraft\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "tech": "[Indirect impact] This edition's story \"NASA Prepares Artemis III Rocket for Tanking Test\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 1,
+  "fallbackCount": 2,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
