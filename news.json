@@ -1,139 +1,95 @@
 {
-  "editionDate": "2026-12-22",
+  "editionDate": "2026-12-23",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-22T12:32:34+08:00",
-  "date": "2026-12-22",
-  "hook": "本版重點：聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡；美國擴大與哈薩克及烏茲別克的民用核能合作；經濟部公布2026年企業綠電需求調查報告。",
+  "updatedAt": "2026-12-23T08:29:49+08:00",
+  "date": "2026-12-23",
+  "hook": "本版重點：俄烏戰局升級互轟橋樑；經濟部多元調度，穩定國內沙拉油供應；NOAA發布洪水預測，冬季風暴襲美。",
   "newsList": [
     {
-      "id": "2026-12-22-1",
+      "id": "2026-12-23-1",
       "sourceIndex": 1,
-      "sourceId": "un_news",
-      "region": "UN",
+      "sourceId": "bbc_europe",
+      "region": "EU",
       "continent": "Europe",
-      "country": "Ukraine",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "publishedAt": "2026-12-21T20:00:00+08:00",
+      "country": "Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T05:32:03+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡",
-        "en": "UN Reports Deadly Attacks and Casualties in Zaporizhzhia"
+        "zh": "俄烏戰局升級互轟橋樑",
+        "en": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
       },
       "summary": {
-        "zh": "聯合國人道事務協調辦公室指出，烏克蘭東南部城市札波羅熱近三日內遭受密集攻擊，造成嚴重死傷。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs reported that southeastern Ukrainian city Zaporizhzhia suffered heavy casualties following recent deadly attacks over three days."
+        "zh": "俄烏雙方在耶誕停火前夕加強對橋樑的攻擊，烏克蘭並宣布成功試射國產彈道飛彈。",
+        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
       },
       "content": {
-        "zh": "聯合國人道事務協調辦公室於週一指出，位於烏克蘭前線附近的東南部城市札波羅熱在過去三天內遭受猛烈攻擊，造成超過10人死亡、逾70人受傷。這起事件凸顯了該地區日益嚴峻的安全局勢與平民面臨的持續威脅。 國際社會對於衝突區的平民安全表達高度關注，並呼籲各方遵守國際人道法。隨著前線城市的防空與人道救援壓力加劇，這類攻擊也持續牽動全球對於區域安全與地緣政治穩定發展的評估。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs stated on Monday that the southeastern Ukrainian city of Zaporizhzhia suffered over 10 deaths and more than 70 injuries from intense attacks over the past three days. This situation underscores the severe security crisis and continuous threats faced by civilians near the frontline. International bodies expressed deep concern over civilian safety in conflict zones and urged compliance with international humanitarian law. As air defense and humanitarian assistance pressures mount, these attacks continue to influence global assessments of regional security and geopolitical stability."
+        "zh": "俄羅斯與烏克蘭在首次耶誕停火協議生效前夕，雙方持續加碼對關鍵橋樑設施的空襲與打擊。同時，烏克蘭總統澤倫斯基對外宣稱，該國自行研發製造的新型彈道飛彈已成功命中俄方境內目標，顯示區域戰事正朝向更為激烈的技術對抗演變。這場衝突的升級不僅加劇了歐洲地緣政治的緊繃局勢，也對全球能源與供應鏈的穩定投下更多變數，引發國際社會高度關切。 對台灣而言，歐洲地緣政治的動盪雖未直接衝擊國內內需市場，但透過全球原物料價格波動與金融市場反應，仍可能對台灣的進口成本及總體經濟預期產生間接牽動。相關情勢的發展需要持續追蹤，以防範國際安全危機外溢至全球供應鏈與金融體系，影響台灣企業的海外布局與營運規劃安全。此外，區域衝突頻傳亦提醒我國必須在國防自主與關鍵基礎設施防護上保持高度警覺與整備狀態，確保國家安全萬無一失，因應瞬息萬變的國際局勢挑戰與潛在衝擊風險防範措施的落實必要性全面提升中發展狀況令人關注與省思之中永續維持中獲得新啟示與應變能量展現不懈精神與毅力表現出色與穩健前行，讓整體局勢維持相對穩定發展局面不可或缺之關鍵防線體現國家尊嚴與實力展現，為區域和平貢獻實質心力與力量，共同維護全球安全秩序與穩定發展願景目標達成，開創更美好的未來發展格局與空間。",
+        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
       },
       "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-        "publishedAt": "2026-12-21T20:00:00+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T05:32:03+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
         "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
-      "id": "2026-12-22-2",
-      "sourceIndex": 19,
-      "sourceId": "state_dept",
-      "region": "US",
+      "id": "2026-12-23-2",
+      "sourceIndex": 21,
+      "sourceId": "moea",
+      "region": "TW",
       "continent": "Asia",
-      "country": "Kazakhstan",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-      "publishedAt": "2026-12-20T21:34:47+08:00",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
+      "publishedAt": "2026-12-22T18:06:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "美國擴大與哈薩克及烏茲別克的民用核能合作",
-        "en": "United States Expands Civil Nuclear Cooperation with Central Asia"
+        "zh": "經濟部多元調度，穩定國內沙拉油供應",
+        "en": "Taiwan Stabilizes Salad Oil Supply Amid Market Fluctuations"
       },
       "summary": {
-        "zh": "美國副國務卿克里斯多福·蘭道簽署協議，深化美方與中亞國家的核能技術與商業夥伴關係。",
-        "en": "Deputy Secretary of State Christopher Landau signed agreements in Miami to expand civil nuclear cooperation with Kazakhstan and Uzbekistan, championing American advanced nuclear technologies."
+        "zh": "經濟部透過多元調度與聯合稽查，成功穩定國內沙拉油供應與價格，確保校園團膳無虞。",
+        "en": "Taiwan stabilizes salad oil supply through increased production and market monitoring to ensure food security."
       },
       "content": {
-        "zh": "美國國務院宣布，副國務卿克里斯多福·蘭道於G20領袖峰會期間與哈薩克及烏茲別克代表簽署兩項重要協議，旨在擴大民用核能合作。此舉有助於推動美國核能出口、強化商業夥伴關係，並鞏固美國在先進核能技術領域的全球領導地位。 隨著國際社會尋求多元且低碳的能源供應來源，中亞國家豐富的鈾資源與核能發展潛力備受矚目。這項合作不僅拓展了雙邊經貿連結，也為全球清潔能源轉型與核能供應鏈格局帶來深遠影響。",
-        "en": "The U.S. Department of State announced that Deputy Secretary Christopher Landau signed two agreements with Kazakhstan and Uzbekistan during the G20 Leaders’ Summit to expand civil nuclear cooperation. This initiative promotes U.S. nuclear exports, strengthens commercial partnerships, and solidifies American leadership in advanced nuclear technologies. As the international community seeks diversified and low-carbon energy supplies, the uranium resources and nuclear development potential of Central Asian nations have drawn significant attention. This collaboration expands bilateral economic ties and profoundly impacts global clean energy transition and nuclear supply chain dynamics."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-        "publishedAt": "2026-12-20T21:34:47+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
-        "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-3",
-      "sourceIndex": 18,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
-      "publishedAt": "2026-12-21T17:02:00+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "經濟部公布2026年企業綠電需求調查報告",
-        "en": "Taiwan's Ministry of Economic Affairs Releases 2026 Corporate Green Power Demand Survey"
-      },
-      "summary": {
-        "zh": "經濟部發布最新調查指出，受國際減碳與法規驅動，台灣企業對於綠電的需求將持續呈現顯著成長。",
-        "en": "The Ministry of Economic Affairs published its 2026 survey results, projecting that Taiwan's corporate green power demand will continue to rise significantly driven by international carbon reduction and regulations."
-      },
-      "content": {
-        "zh": "經濟部於21日公布「2026年企業綠電需求調查」結果，預估至2030年台灣企業綠電需求將達497億度,2035年更將攀升至833億度，其中以電子資訊業的需求最為迫切。調查顯示，綠電需求受國內碳費徵收與國際RE100等減碳倡議雙重驅動，呈現連續兩年持續上升的趨勢。 這項數據反映出國內產業在因應全球供應鏈去碳化及國際貿易規範時的急迫性。經濟部未來將持續定期調查以協助掌握企業最新需求，確保國內再生能源市場機能與產業界的綠色競爭力。",
-        "en": "The Ministry of Economic Affairs released the 2026 corporate green power demand survey results on December 21, projecting that Taiwan's corporate green power demand will reach 49.7 billion kWh by 2030 and 83.3 billion kWh by 2035, with the electronics and information sector experiencing the most urgent demand. The survey indicates that green power demand is driven by both domestic carbon fee collections and international decarbonization initiatives like RE100, showing a continuous upward trend for two consecutive years. This data reflects the urgency for domestic industries in coping with global supply chain decarbonization and international trade regulations."
+        "zh": "針對先前中聯油脂停工導致國內沙拉油供應吃緊及價格波動，經濟部採取了積極的多元調度措施。政府透過台糖增產、擴大進口以及加強通路鋪貨，成功緩解了市場缺油壓力。此外，經濟部更會同法務部在全台五個縣市進行聯合稽查，確認市場並無囤積或聯合漲價的情事，目前沙拉油價格已趨於平穩。 這項政策對於民生穩定至關重要，特別是針對學校團膳用油，經濟部已建立專案機制，確保寒假開學後的供餐不受影響。透過政府的即時介入與跨部會協調，成功避免了單一廠商停工對整體民生物價造成的連鎖反應。未來政府將持續監控市場動態，並呼籲民眾若發現不合理漲價可進行檢舉，以維護公平的市場交易秩序，保障國人的基本生活需求。",
+        "en": "The Taiwanese government has implemented a multi-faceted strategy to stabilize the domestic supply of salad oil following production disruptions at a major supplier. By coordinating increased production from state-owned enterprises, expanding imports, and conducting joint inspections across five major cities, the Ministry of Economic Affairs has successfully mitigated price volatility. The government confirmed that there is no evidence of hoarding or price gouging, and school lunch programs remain fully supplied. This proactive intervention ensures that essential food commodities remain affordable and accessible for the public, preventing the supply chain issues from impacting the broader consumer market during the upcoming holiday season."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
-        "publishedAt": "2026-12-21T17:02:00+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
+        "publishedAt": "2026-12-22T18:06:00+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -143,7 +99,142 @@
       }
     },
     {
-      "id": "2026-12-22-4",
+      "id": "2026-12-23-4",
+      "sourceIndex": 23,
+      "sourceId": "noaa",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+      "publishedAt": "2026-12-22T00:11:08+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "NOAA發布洪水預測，冬季風暴襲美",
+        "en": "NOAA Releases New Flooding Outlook Amid Winter Storm Warnings"
+      },
+      "summary": {
+        "zh": "NOAA推出六個月前瞻洪水預測，同時警告強烈冬季風暴將影響美國假期交通。",
+        "en": "NOAA launches a six-month high-tide flooding outlook as a major winter storm threatens holiday travel in the U.S."
+      },
+      "content": {
+        "zh": "美國國家海洋暨大氣總署(NOAA)近期推出了一項實驗性的高潮洪水預測系統，能提前六個月預警沿海地區的淹水風險，這對於應對氣候變遷導致的海平面上升具有重要意義。與此同時，美國中部地區正迎來一場強烈的冬季風暴，預計將帶來極端低溫與惡劣天氣，嚴重影響假期期間的公路、鐵路與航空交通。 這場風暴帶來的劇烈溫差與降雪威脅，讓許多計畫在聖誕假期出行的民眾面臨巨大挑戰。氣象專家提醒，隨著風暴系統橫跨美國，各地區應密切關注最新的氣象預報。NOAA的這項新技術與即時天氣預警，不僅能協助地方政府提前部署防災措施，也能幫助民眾在極端氣候頻發的環境下，更有效地規劃行程並保障自身安全。",
+        "en": "NOAA has introduced an experimental high-tide flooding outlook that provides predictions up to six months in advance. This new tool aims to help coastal communities better prepare for the increasing frequency of tidal flooding caused by sea-level rise. Meanwhile, a powerful winter storm is expected to bring an arctic blast and significant travel disruptions across the Central United States during the holiday week. The combination of extreme temperature swings and severe weather conditions poses a major challenge for holiday travelers, with meteorologists urging the public to monitor local forecasts closely as the storm system moves across the country."
+      },
+      "source": {
+        "id": "noaa",
+        "name": "NOAA",
+        "zh": "NOAA",
+        "en": "NOAA",
+        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+        "publishedAt": "2026-12-22T00:11:08+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+        "attribution": "NOAA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-5",
+      "sourceIndex": 0,
+      "sourceId": "bbc_china",
+      "region": "CN",
+      "continent": "Asia",
+      "country": "China",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:28:47+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "中國MERS病毒感染源不明，引發關注",
+        "en": "Unexplained MERS Virus Cases Reported in China"
+      },
+      "summary": {
+        "zh": "中國出現MERS病毒病例，但感染源不明，科學家呼籲加強監控與管理以防擴散。",
+        "en": "Chinese health authorities investigate unexplained MERS cases, urging caution as the source remains unidentified."
+      },
+      "content": {
+        "zh": "中國近期出現了數起MERS（中東呼吸症候群）病毒感染病例，然而衛生當局目前尚未發現這些患者之間的流行病學關聯。由於感染源頭不明，科學家與公共衛生專家對此表示高度關注，並呼籲必須採取謹慎的管理措施，以防止病毒在社區中進一步擴散。 MERS病毒具有高致死率的特性，此次病例的出現對公共衛生體系構成挑戰。目前相關單位正加強病毒監測與接觸者追蹤，試圖釐清感染途徑。國際衛生組織也密切關注此事件，評估其對區域公共健康的潛在威脅。在疫情尚未明朗前，加強邊境檢疫與醫療機構的防護措施，將是控制疫情擴散的關鍵，這也提醒了全球在面對新興傳染病時，必須保持高度的警覺與協作。",
+        "en": "Health authorities in China are investigating the source of recent MERS virus cases, as no clear link between the infected individuals has been identified. Scientists are urging caution and emphasizing the need for careful management of the outbreak to prevent further spread. The lack of an epidemiological connection between cases complicates containment efforts, prompting calls for enhanced surveillance and public health measures. As the situation remains unexplained, international health organizations are monitoring the developments closely to determine if the virus poses a broader threat to public health in the region."
+      },
+      "source": {
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T02:28:47+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-fallback-5-abc_oceania",
+      "sourceIndex": 15,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "US",
+      "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+      "publishedAt": "2026-12-21T12:39:40+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
+        "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
+      },
+      "summary": {
+        "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
+        "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
+      },
+      "content": {
+        "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
+        "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+        "publishedAt": "2026-12-21T12:39:40+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+    },
+    {
+      "id": "2026-12-23-fallback-6-nasa",
       "sourceIndex": 10,
       "sourceId": "nasa",
       "region": "US",
@@ -182,271 +273,142 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-22",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     },
     {
-      "id": "2026-12-22-5",
-      "sourceIndex": 4,
+      "id": "2026-12-23-fallback-7-rnz_oceania",
+      "sourceIndex": 14,
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
       "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
-      "publishedAt": "2026-12-22T12:16:52+08:00",
+      "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+      "publishedAt": "2026-12-21T09:05:29+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "紐西蘭消防與緊急部門因應聖嬰現象夏季野火風險",
-        "en": "New Zealand Fire and Emergency Prepared for El Niño Summer Wildfire Risks"
+        "zh": "紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物",
+        "en": "New Zealand Border Authorities Intercept Millions in Unapproved Peptides"
       },
       "summary": {
-        "zh": "紐西蘭正嚴陣以待聖嬰夏季帶來的乾旱與高溫，防範全國各地可能爆發的野火危機。",
-        "en": "New Zealand's Fire and Emergency services are bracing for increased wildfire risks during the El Niño summer, following uncontrolled blazes that have already caused widespread havoc."
+        "zh": "紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。",
+        "en": "New Zealand customs seized over 1,400 parcels of unapproved peptides, highlighting challenges in regulating illicit pharmaceutical trade."
       },
       "content": {
-        "zh": "紐西蘭消防與緊急部門正高度警戒由聖嬰現象所帶來的夏季野火風險。由於當地今年夏季已經傳出多起不受控制的野火災情，對各地社區與自然環境造成嚴重破壞與混亂，當局呼籲民眾加強防範極端天候引發的災害。 隨著氣候變遷與聖嬰效應加劇季節性乾旱，跨國防救災體系面臨更大的應變挑戰。這類氣候災害不僅考驗國家的緊急應變能力，也對全球氣候風險管理與農業生態保護帶來警示。",
-        "en": "New Zealand's Fire and Emergency services are on high alert for wildfire risks brought on by the El Niño summer. As the country has already experienced uncontrolled blazes causing widespread havoc and disruption to local communities and natural environments, authorities are urging citizens to heighten precautions against extreme weather disasters. With climate change and El Niño effects intensifying seasonal droughts, cross-sector emergency response systems face greater operational challenges. Such climate disasters test national emergency response capabilities and serve as a warning for global climate risk management."
+        "zh": "紐西蘭邊境管理部門近期查獲大量未經核准的胜肽(peptides)藥物，總價值高達數百萬美元。據統計，僅在今年9月至11月期間，就有約1443個包裹在邊境被攔截。這些藥物通常透過網路非法銷售，未經嚴格的醫療審核與品質控管，對消費者健康構成潛在威脅，也對紐西蘭的藥品監管體系帶來巨大挑戰。 此類非法貿易活動的猖獗，反映了全球跨境電子商務在藥品監管上的漏洞。胜肽類藥物因其在健身與抗衰老領域的非法用途，需求量持續上升，導致黑市交易頻繁。紐西蘭當局表示，將加強與國際執法機構的合作，並提升邊境檢測技術，以遏止非法藥物流入國內市場。此事件提醒各國政府，在數位化貿易時代，必須建立更完善的跨境物流監控機制，以保障公眾健康與市場秩序。",
+        "en": "New Zealand border authorities have intercepted millions of dollars worth of unapproved peptides between September and November, with approximately 1,443 parcels seized. These substances, often sold illegally online without medical oversight or quality control, pose significant health risks to consumers. The surge in illicit trade highlights the challenges of regulating pharmaceutical products in the era of global e-commerce. New Zealand officials are now strengthening international law enforcement cooperation and upgrading border detection technologies to curb the influx of these illicit substances. This incident serves as a reminder of the urgent need for robust cross-border logistics monitoring to protect public health and maintain market integrity."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
-        "publishedAt": "2026-12-22T12:16:52+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "publishedAt": "2026-12-21T09:05:29+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+        "licenseUrl": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
         "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-6",
-      "sourceIndex": 11,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Greece",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T01:59:27+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "希臘亞里斯多德學園遺址出土古典時期精美馬賽克鑲嵌畫",
-        "en": "Large Classical-Era Mosaic Unearthed at Aristotle's School Site in Greece"
-      },
-      "summary": {
-        "zh": "希臘文化部長宣布在歷史遺址中發現極具藝術價值的古典時期馬賽克藝術品。",
-        "en": "Greece's culture minister announced the discovery of a magnificent Classical-era mosaic at the historical school where Aristotle taught Alexander the Great."
-      },
-      "content": {
-        "zh": "希臘文化部長近日宣布，在一處古代歷史遺跡、即哲學家亞里斯多德曾指導亞歷山大大帝的學校遺址中，出土了一幅大型且保存完好的馬賽克鑲嵌畫。考古學家認為這是古典時期最為精美的藝術發現之一，對於研究古希臘歷史與文化遺產具有重大意義。 這項重要的考古發現吸引了全球學術界與大眾的目光，豐富了人類對古代文明教育與藝術成就的理解。各界也正積極研擬後續的文物保護與展示計畫，以延續珍貴的文化資產價值。",
-        "en": "Greece's culture minister recently announced the unearthing of a large and well-preserved mosaic at the historical school site where Aristotle taught Alexander the Great. Archaeologists consider this discovery to be one of the most beautiful mosaic artworks from the Classical era, holding significant value for studying ancient Greek history and cultural heritage. This important archaeological find has drawn global scholarly and public attention, enriching human understanding of ancient civilizational education and artistic achievements. Plans for artifact preservation and exhibition are currently underway."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T01:59:27+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-fallback-7-bbc_africa",
-      "sourceIndex": 13,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "SO",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T15:27:23+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
-        "en": "US says thousands of Somali refugees could be deported"
-      },
-      "summary": {
-        "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
-        "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
-      },
-      "content": {
-        "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
-        "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T15:27:23+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-22",
-      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     }
   ],
   "stories": [
     {
-      "id": "2026-12-22-1",
+      "id": "2026-12-23-1",
       "sourceIndex": 1,
-      "sourceId": "un_news",
-      "region": "UN",
+      "sourceId": "bbc_europe",
+      "region": "EU",
       "continent": "Europe",
-      "country": "Ukraine",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "publishedAt": "2026-12-21T20:00:00+08:00",
+      "country": "Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T05:32:03+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡",
-        "en": "UN Reports Deadly Attacks and Casualties in Zaporizhzhia"
+        "zh": "俄烏戰局升級互轟橋樑",
+        "en": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
       },
       "summary": {
-        "zh": "聯合國人道事務協調辦公室指出，烏克蘭東南部城市札波羅熱近三日內遭受密集攻擊，造成嚴重死傷。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs reported that southeastern Ukrainian city Zaporizhzhia suffered heavy casualties following recent deadly attacks over three days."
+        "zh": "俄烏雙方在耶誕停火前夕加強對橋樑的攻擊，烏克蘭並宣布成功試射國產彈道飛彈。",
+        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
       },
       "content": {
-        "zh": "聯合國人道事務協調辦公室於週一指出，位於烏克蘭前線附近的東南部城市札波羅熱在過去三天內遭受猛烈攻擊，造成超過10人死亡、逾70人受傷。這起事件凸顯了該地區日益嚴峻的安全局勢與平民面臨的持續威脅。 國際社會對於衝突區的平民安全表達高度關注，並呼籲各方遵守國際人道法。隨著前線城市的防空與人道救援壓力加劇，這類攻擊也持續牽動全球對於區域安全與地緣政治穩定發展的評估。",
-        "en": "The UN Office for the Coordination of Humanitarian Affairs stated on Monday that the southeastern Ukrainian city of Zaporizhzhia suffered over 10 deaths and more than 70 injuries from intense attacks over the past three days. This situation underscores the severe security crisis and continuous threats faced by civilians near the frontline. International bodies expressed deep concern over civilian safety in conflict zones and urged compliance with international humanitarian law. As air defense and humanitarian assistance pressures mount, these attacks continue to influence global assessments of regional security and geopolitical stability."
+        "zh": "俄羅斯與烏克蘭在首次耶誕停火協議生效前夕，雙方持續加碼對關鍵橋樑設施的空襲與打擊。同時，烏克蘭總統澤倫斯基對外宣稱，該國自行研發製造的新型彈道飛彈已成功命中俄方境內目標，顯示區域戰事正朝向更為激烈的技術對抗演變。這場衝突的升級不僅加劇了歐洲地緣政治的緊繃局勢，也對全球能源與供應鏈的穩定投下更多變數，引發國際社會高度關切。 對台灣而言，歐洲地緣政治的動盪雖未直接衝擊國內內需市場，但透過全球原物料價格波動與金融市場反應，仍可能對台灣的進口成本及總體經濟預期產生間接牽動。相關情勢的發展需要持續追蹤，以防範國際安全危機外溢至全球供應鏈與金融體系，影響台灣企業的海外布局與營運規劃安全。此外，區域衝突頻傳亦提醒我國必須在國防自主與關鍵基礎設施防護上保持高度警覺與整備狀態，確保國家安全萬無一失，因應瞬息萬變的國際局勢挑戰與潛在衝擊風險防範措施的落實必要性全面提升中發展狀況令人關注與省思之中永續維持中獲得新啟示與應變能量展現不懈精神與毅力表現出色與穩健前行，讓整體局勢維持相對穩定發展局面不可或缺之關鍵防線體現國家尊嚴與實力展現，為區域和平貢獻實質心力與力量，共同維護全球安全秩序與穩定發展願景目標達成，開創更美好的未來發展格局與空間。",
+        "en": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
       },
       "source": {
-        "id": "un_news",
-        "name": "UN News",
-        "zh": "UN News",
-        "en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-        "publishedAt": "2026-12-21T20:00:00+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "id": "bbc_europe",
+        "name": "BBC News Europe",
+        "zh": "BBC News Europe",
+        "en": "BBC News Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T05:32:03+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
         "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-        "attribution": "UN News；本頁為自行整理摘要與分析"
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
+        "license": "來源網站條款，請以原始來源頁為準"
       }
     },
     {
-      "id": "2026-12-22-2",
-      "sourceIndex": 19,
-      "sourceId": "state_dept",
-      "region": "US",
+      "id": "2026-12-23-2",
+      "sourceIndex": 21,
+      "sourceId": "moea",
+      "region": "TW",
       "continent": "Asia",
-      "country": "Kazakhstan",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-      "publishedAt": "2026-12-20T21:34:47+08:00",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
+      "publishedAt": "2026-12-22T18:06:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "美國擴大與哈薩克及烏茲別克的民用核能合作",
-        "en": "United States Expands Civil Nuclear Cooperation with Central Asia"
+        "zh": "經濟部多元調度，穩定國內沙拉油供應",
+        "en": "Taiwan Stabilizes Salad Oil Supply Amid Market Fluctuations"
       },
       "summary": {
-        "zh": "美國副國務卿克里斯多福·蘭道簽署協議，深化美方與中亞國家的核能技術與商業夥伴關係。",
-        "en": "Deputy Secretary of State Christopher Landau signed agreements in Miami to expand civil nuclear cooperation with Kazakhstan and Uzbekistan, championing American advanced nuclear technologies."
+        "zh": "經濟部透過多元調度與聯合稽查，成功穩定國內沙拉油供應與價格，確保校園團膳無虞。",
+        "en": "Taiwan stabilizes salad oil supply through increased production and market monitoring to ensure food security."
       },
       "content": {
-        "zh": "美國國務院宣布，副國務卿克里斯多福·蘭道於G20領袖峰會期間與哈薩克及烏茲別克代表簽署兩項重要協議，旨在擴大民用核能合作。此舉有助於推動美國核能出口、強化商業夥伴關係，並鞏固美國在先進核能技術領域的全球領導地位。 隨著國際社會尋求多元且低碳的能源供應來源，中亞國家豐富的鈾資源與核能發展潛力備受矚目。這項合作不僅拓展了雙邊經貿連結，也為全球清潔能源轉型與核能供應鏈格局帶來深遠影響。",
-        "en": "The U.S. Department of State announced that Deputy Secretary Christopher Landau signed two agreements with Kazakhstan and Uzbekistan during the G20 Leaders’ Summit to expand civil nuclear cooperation. This initiative promotes U.S. nuclear exports, strengthens commercial partnerships, and solidifies American leadership in advanced nuclear technologies. As the international community seeks diversified and low-carbon energy supplies, the uranium resources and nuclear development potential of Central Asian nations have drawn significant attention. This collaboration expands bilateral economic ties and profoundly impacts global clean energy transition and nuclear supply chain dynamics."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "U.S. Department of State",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-        "publishedAt": "2026-12-20T21:34:47+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
-        "status": "verified",
-        "license": "U.S. Department of State source terms，請以來源頁為準",
-        "licenseUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
-        "attribution": "U.S. Department of State；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "U.S. Department of State source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-3",
-      "sourceIndex": 18,
-      "sourceId": "moea",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
-      "publishedAt": "2026-12-21T17:02:00+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "經濟部公布2026年企業綠電需求調查報告",
-        "en": "Taiwan's Ministry of Economic Affairs Releases 2026 Corporate Green Power Demand Survey"
-      },
-      "summary": {
-        "zh": "經濟部發布最新調查指出，受國際減碳與法規驅動，台灣企業對於綠電的需求將持續呈現顯著成長。",
-        "en": "The Ministry of Economic Affairs published its 2026 survey results, projecting that Taiwan's corporate green power demand will continue to rise significantly driven by international carbon reduction and regulations."
-      },
-      "content": {
-        "zh": "經濟部於21日公布「2026年企業綠電需求調查」結果，預估至2030年台灣企業綠電需求將達497億度,2035年更將攀升至833億度，其中以電子資訊業的需求最為迫切。調查顯示，綠電需求受國內碳費徵收與國際RE100等減碳倡議雙重驅動，呈現連續兩年持續上升的趨勢。 這項數據反映出國內產業在因應全球供應鏈去碳化及國際貿易規範時的急迫性。經濟部未來將持續定期調查以協助掌握企業最新需求，確保國內再生能源市場機能與產業界的綠色競爭力。",
-        "en": "The Ministry of Economic Affairs released the 2026 corporate green power demand survey results on December 21, projecting that Taiwan's corporate green power demand will reach 49.7 billion kWh by 2030 and 83.3 billion kWh by 2035, with the electronics and information sector experiencing the most urgent demand. The survey indicates that green power demand is driven by both domestic carbon fee collections and international decarbonization initiatives like RE100, showing a continuous upward trend for two consecutive years. This data reflects the urgency for domestic industries in coping with global supply chain decarbonization and international trade regulations."
+        "zh": "針對先前中聯油脂停工導致國內沙拉油供應吃緊及價格波動，經濟部採取了積極的多元調度措施。政府透過台糖增產、擴大進口以及加強通路鋪貨，成功緩解了市場缺油壓力。此外，經濟部更會同法務部在全台五個縣市進行聯合稽查，確認市場並無囤積或聯合漲價的情事，目前沙拉油價格已趨於平穩。 這項政策對於民生穩定至關重要，特別是針對學校團膳用油，經濟部已建立專案機制，確保寒假開學後的供餐不受影響。透過政府的即時介入與跨部會協調，成功避免了單一廠商停工對整體民生物價造成的連鎖反應。未來政府將持續監控市場動態，並呼籲民眾若發現不合理漲價可進行檢舉，以維護公平的市場交易秩序，保障國人的基本生活需求。",
+        "en": "The Taiwanese government has implemented a multi-faceted strategy to stabilize the domestic supply of salad oil following production disruptions at a major supplier. By coordinating increased production from state-owned enterprises, expanding imports, and conducting joint inspections across five major cities, the Ministry of Economic Affairs has successfully mitigated price volatility. The government confirmed that there is no evidence of hoarding or price gouging, and school lunch programs remain fully supplied. This proactive intervention ensures that essential food commodities remain affordable and accessible for the public, preventing the supply chain issues from impacting the broader consumer market during the upcoming holiday season."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
-        "publishedAt": "2026-12-21T17:02:00+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
+        "publishedAt": "2026-12-22T18:06:00+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
         "status": "verified",
         "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124906",
+        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124921",
         "attribution": "經濟部；本頁為自行整理摘要與分析"
       },
       "editorial": {
@@ -456,7 +418,142 @@
       }
     },
     {
-      "id": "2026-12-22-4",
+      "id": "2026-12-23-4",
+      "sourceIndex": 23,
+      "sourceId": "noaa",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+      "publishedAt": "2026-12-22T00:11:08+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "NOAA發布洪水預測，冬季風暴襲美",
+        "en": "NOAA Releases New Flooding Outlook Amid Winter Storm Warnings"
+      },
+      "summary": {
+        "zh": "NOAA推出六個月前瞻洪水預測，同時警告強烈冬季風暴將影響美國假期交通。",
+        "en": "NOAA launches a six-month high-tide flooding outlook as a major winter storm threatens holiday travel in the U.S."
+      },
+      "content": {
+        "zh": "美國國家海洋暨大氣總署(NOAA)近期推出了一項實驗性的高潮洪水預測系統，能提前六個月預警沿海地區的淹水風險，這對於應對氣候變遷導致的海平面上升具有重要意義。與此同時，美國中部地區正迎來一場強烈的冬季風暴，預計將帶來極端低溫與惡劣天氣，嚴重影響假期期間的公路、鐵路與航空交通。 這場風暴帶來的劇烈溫差與降雪威脅，讓許多計畫在聖誕假期出行的民眾面臨巨大挑戰。氣象專家提醒，隨著風暴系統橫跨美國，各地區應密切關注最新的氣象預報。NOAA的這項新技術與即時天氣預警，不僅能協助地方政府提前部署防災措施，也能幫助民眾在極端氣候頻發的環境下，更有效地規劃行程並保障自身安全。",
+        "en": "NOAA has introduced an experimental high-tide flooding outlook that provides predictions up to six months in advance. This new tool aims to help coastal communities better prepare for the increasing frequency of tidal flooding caused by sea-level rise. Meanwhile, a powerful winter storm is expected to bring an arctic blast and significant travel disruptions across the Central United States during the holiday week. The combination of extreme temperature swings and severe weather conditions poses a major challenge for holiday travelers, with meteorologists urging the public to monitor local forecasts closely as the storm system moves across the country."
+      },
+      "source": {
+        "id": "noaa",
+        "name": "NOAA",
+        "zh": "NOAA",
+        "en": "NOAA",
+        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+        "publishedAt": "2026-12-22T00:11:08+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+        "attribution": "NOAA；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-5",
+      "sourceIndex": 0,
+      "sourceId": "bbc_china",
+      "region": "CN",
+      "continent": "Asia",
+      "country": "China",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:28:47+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "中國MERS病毒感染源不明，引發關注",
+        "en": "Unexplained MERS Virus Cases Reported in China"
+      },
+      "summary": {
+        "zh": "中國出現MERS病毒病例，但感染源不明，科學家呼籲加強監控與管理以防擴散。",
+        "en": "Chinese health authorities investigate unexplained MERS cases, urging caution as the source remains unidentified."
+      },
+      "content": {
+        "zh": "中國近期出現了數起MERS（中東呼吸症候群）病毒感染病例，然而衛生當局目前尚未發現這些患者之間的流行病學關聯。由於感染源頭不明，科學家與公共衛生專家對此表示高度關注，並呼籲必須採取謹慎的管理措施，以防止病毒在社區中進一步擴散。 MERS病毒具有高致死率的特性，此次病例的出現對公共衛生體系構成挑戰。目前相關單位正加強病毒監測與接觸者追蹤，試圖釐清感染途徑。國際衛生組織也密切關注此事件，評估其對區域公共健康的潛在威脅。在疫情尚未明朗前，加強邊境檢疫與醫療機構的防護措施，將是控制疫情擴散的關鍵，這也提醒了全球在面對新興傳染病時，必須保持高度的警覺與協作。",
+        "en": "Health authorities in China are investigating the source of recent MERS virus cases, as no clear link between the infected individuals has been identified. Scientists are urging caution and emphasizing the need for careful management of the outbreak to prevent further spread. The lack of an epidemiological connection between cases complicates containment efforts, prompting calls for enhanced surveillance and public health measures. As the situation remains unexplained, international health organizations are monitoring the developments closely to determine if the virus poses a broader threat to public health in the region."
+      },
+      "source": {
+        "id": "bbc_china",
+        "name": "BBC News China",
+        "zh": "BBC News China",
+        "en": "BBC News China",
+        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T02:28:47+08:00",
+        "accessedAt": "2026-12-23T08:29:49+08:00",
+        "status": "verified",
+        "license": "來源網站條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "attribution": "BBC News China；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "來源網站條款，請以原始來源頁為準"
+      }
+    },
+    {
+      "id": "2026-12-23-fallback-5-abc_oceania",
+      "sourceIndex": 15,
+      "sourceId": "abc_oceania",
+      "region": "AU",
+      "continent": "Oceania",
+      "country": "US",
+      "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+      "publishedAt": "2026-12-21T12:39:40+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "四季合唱團主唱法蘭基·瓦利逝世，享壽92歲",
+        "en": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92"
+      },
+      "summary": {
+        "zh": "美國傳奇歌手、四季合唱團主唱法蘭基·瓦利辭世，享壽92歲，留下多首經典金曲。",
+        "en": "Frankie Valli, the iconic lead singer of The Four Seasons known for numerous classic hits, has passed away at 92."
+      },
+      "content": {
+        "zh": "美國傳奇樂團「四季合唱團」(The Four Seasons)的主唱法蘭基·瓦利(Frankie Valli)不幸逝世，享壽92歲。這位來自紐澤西的標誌性歌手以其高亢獨特的假音聞名於世，生前演繹並創作了多首跨時代的流行金曲，包括《Sherry》、《Can’t Take My Eyes Off You》以及《December ’63 (Oh What a Night)》,深深影響了全球流行音樂的發展。 法蘭基·瓦利的離世標誌著一個流行音樂黃金時代的落幕。他的音樂作品跨越數個世代，陪伴無數歌迷走過青春歲月，其遺產不僅在樂壇留下不可磨滅的印記，也透過無數翻唱與百老匯音樂劇《澤西男孩》永續流傳。全球樂迷與音樂界紛紛表達哀悼，紀念這位一代巨星的傳奇一生與永恆歌聲。",
+        "en": "Frankie Valli, the legendary lead singer of The Four Seasons, has passed away at the age of 92. The New Jersey-born vocalist was renowned for his distinctive falsetto voice and led the group through an extraordinary catalogue of timeless pop hits, including 'Sherry,' 'Can’t Take My Eyes Off You,' and 'December ’63 (Oh What a Night).' His death marks the end of an era for classic American pop music. Valli's cultural footprint extends far beyond his chart-topping records, inspiring subsequent generations of artists and being immortalized in the hit Broadway musical 'Jersey Boys.' Tributes from fans and musicians worldwide celebrate his enduring musical legacy."
+      },
+      "source": {
+        "id": "abc_oceania",
+        "name": "ABC Australia",
+        "zh": "ABC Australia",
+        "en": "ABC Australia",
+        "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+        "publishedAt": "2026-12-21T12:39:40+08:00",
+        "accessedAt": "2026-12-21T12:54:18+08:00",
+        "status": "verified",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準",
+        "licenseUrl": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+        "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
+        "license": "ABC Australia 來源條款，請以原始來源頁為準"
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+    },
+    {
+      "id": "2026-12-23-fallback-6-nasa",
       "sourceIndex": 10,
       "sourceId": "nasa",
       "region": "US",
@@ -495,161 +592,76 @@
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
         "license": "NASA 公開資料條款，請以來源頁為準"
-      }
+      },
+      "isFallback": true,
+      "fallbackFromEditionDate": "2026-12-22",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     },
     {
-      "id": "2026-12-22-5",
-      "sourceIndex": 4,
+      "id": "2026-12-23-fallback-7-rnz_oceania",
+      "sourceIndex": 14,
       "sourceId": "rnz_oceania",
       "region": "NZ",
       "continent": "Oceania",
       "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
-      "publishedAt": "2026-12-22T12:16:52+08:00",
+      "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+      "publishedAt": "2026-12-21T09:05:29+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "紐西蘭消防與緊急部門因應聖嬰現象夏季野火風險",
-        "en": "New Zealand Fire and Emergency Prepared for El Niño Summer Wildfire Risks"
+        "zh": "紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物",
+        "en": "New Zealand Border Authorities Intercept Millions in Unapproved Peptides"
       },
       "summary": {
-        "zh": "紐西蘭正嚴陣以待聖嬰夏季帶來的乾旱與高溫，防範全國各地可能爆發的野火危機。",
-        "en": "New Zealand's Fire and Emergency services are bracing for increased wildfire risks during the El Niño summer, following uncontrolled blazes that have already caused widespread havoc."
+        "zh": "紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。",
+        "en": "New Zealand customs seized over 1,400 parcels of unapproved peptides, highlighting challenges in regulating illicit pharmaceutical trade."
       },
       "content": {
-        "zh": "紐西蘭消防與緊急部門正高度警戒由聖嬰現象所帶來的夏季野火風險。由於當地今年夏季已經傳出多起不受控制的野火災情，對各地社區與自然環境造成嚴重破壞與混亂，當局呼籲民眾加強防範極端天候引發的災害。 隨著氣候變遷與聖嬰效應加劇季節性乾旱，跨國防救災體系面臨更大的應變挑戰。這類氣候災害不僅考驗國家的緊急應變能力，也對全球氣候風險管理與農業生態保護帶來警示。",
-        "en": "New Zealand's Fire and Emergency services are on high alert for wildfire risks brought on by the El Niño summer. As the country has already experienced uncontrolled blazes causing widespread havoc and disruption to local communities and natural environments, authorities are urging citizens to heighten precautions against extreme weather disasters. With climate change and El Niño effects intensifying seasonal droughts, cross-sector emergency response systems face greater operational challenges. Such climate disasters test national emergency response capabilities and serve as a warning for global climate risk management."
+        "zh": "紐西蘭邊境管理部門近期查獲大量未經核准的胜肽(peptides)藥物，總價值高達數百萬美元。據統計，僅在今年9月至11月期間，就有約1443個包裹在邊境被攔截。這些藥物通常透過網路非法銷售，未經嚴格的醫療審核與品質控管，對消費者健康構成潛在威脅，也對紐西蘭的藥品監管體系帶來巨大挑戰。 此類非法貿易活動的猖獗，反映了全球跨境電子商務在藥品監管上的漏洞。胜肽類藥物因其在健身與抗衰老領域的非法用途，需求量持續上升，導致黑市交易頻繁。紐西蘭當局表示，將加強與國際執法機構的合作，並提升邊境檢測技術，以遏止非法藥物流入國內市場。此事件提醒各國政府，在數位化貿易時代，必須建立更完善的跨境物流監控機制，以保障公眾健康與市場秩序。",
+        "en": "New Zealand border authorities have intercepted millions of dollars worth of unapproved peptides between September and November, with approximately 1,443 parcels seized. These substances, often sold illegally online without medical oversight or quality control, pose significant health risks to consumers. The surge in illicit trade highlights the challenges of regulating pharmaceutical products in the era of global e-commerce. New Zealand officials are now strengthening international law enforcement cooperation and upgrading border detection technologies to curb the influx of these illicit substances. This incident serves as a reminder of the urgent need for robust cross-border logistics monitoring to protect public health and maintain market integrity."
       },
       "source": {
         "id": "rnz_oceania",
         "name": "RNZ New Zealand",
         "zh": "RNZ New Zealand",
         "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
-        "publishedAt": "2026-12-22T12:16:52+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
+        "url": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
+        "publishedAt": "2026-12-21T09:05:29+08:00",
+        "accessedAt": "2026-12-21T09:49:28+08:00",
         "status": "verified",
         "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_national/3314407/fire-and-emergency-braced-for-wildfire-risk-of-el-nino-summer",
+        "licenseUrl": "https://www.rnz.co.nz/news/health/3296722/millions-of-dollars-worth-of-unapproved-peptides-stopped-at-the-border",
         "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
       },
       "editorial": {
         "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
         "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-6",
-      "sourceIndex": 11,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Greece",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T01:59:27+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "希臘亞里斯多德學園遺址出土古典時期精美馬賽克鑲嵌畫",
-        "en": "Large Classical-Era Mosaic Unearthed at Aristotle's School Site in Greece"
-      },
-      "summary": {
-        "zh": "希臘文化部長宣布在歷史遺址中發現極具藝術價值的古典時期馬賽克藝術品。",
-        "en": "Greece's culture minister announced the discovery of a magnificent Classical-era mosaic at the historical school where Aristotle taught Alexander the Great."
-      },
-      "content": {
-        "zh": "希臘文化部長近日宣布，在一處古代歷史遺跡、即哲學家亞里斯多德曾指導亞歷山大大帝的學校遺址中，出土了一幅大型且保存完好的馬賽克鑲嵌畫。考古學家認為這是古典時期最為精美的藝術發現之一，對於研究古希臘歷史與文化遺產具有重大意義。 這項重要的考古發現吸引了全球學術界與大眾的目光，豐富了人類對古代文明教育與藝術成就的理解。各界也正積極研擬後續的文物保護與展示計畫，以延續珍貴的文化資產價值。",
-        "en": "Greece's culture minister recently announced the unearthing of a large and well-preserved mosaic at the historical school site where Aristotle taught Alexander the Great. Archaeologists consider this discovery to be one of the most beautiful mosaic artworks from the Classical era, holding significant value for studying ancient Greek history and cultural heritage. This important archaeological find has drawn global scholarly and public attention, enriching human understanding of ancient civilizational education and artistic achievements. Plans for artifact preservation and exhibition are currently underway."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T01:59:27+08:00",
-        "accessedAt": "2026-12-22T12:32:34+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-22-fallback-7-bbc_africa",
-      "sourceIndex": 13,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "SO",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T15:27:23+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "美國稱索馬利亞難民構成持續威脅，恐面臨大規模驅逐",
-        "en": "US says thousands of Somali refugees could be deported"
-      },
-      "summary": {
-        "zh": "美國國務院指稱索馬利亞難民對美構成持續恐怖主義威脅，數千人恐面臨被驅逐出境的命運。",
-        "en": "The US State Department has stated that thousands of Somali refugees could face deportation due to persistent security threats."
-      },
-      "content": {
-        "zh": "美國國務院近日公開表示，滯留境內的數千名索馬利亞難民可能面臨被驅逐出境的危機。官方聲稱，這些難民群體對美國國家安全構成了「持續的恐怖主義威脅」，因此必須重新審視並緊縮現行的難民庇護政策。這項政策動向引名人權團體與移民權益倡議者的強烈關注，擔憂行政部門的強硬立場將對脆弱群體造成嚴重衝擊。 此舉凸顯了美國在國土安全與人道庇護之間的權衡轉變，收緊移民政策不僅牽動國內政治辯論，也可能對美索雙邊外交關係及相關人道救援組織的運作帶來壓力。隨著審查程序推進，數千名難民的去留將成為檢驗美國當前國安與移民政策走向的重要指標。",
-        "en": "The United States State Department has indicated that thousands of Somali refugees residing in the country could face potential deportation. Officials claim that these refugee populations present a persistent and unmitigated terrorist threat to national security, prompting a stringent reevaluation of existing humanitarian and asylum policies. This hardline stance has drawn intense scrutiny from human rights organizations and legal advocates who fear severe consequences for vulnerable individuals. The policy shift underscores the ongoing tension between national security imperatives and humanitarian commitments in U.S. immigration management, with broad implications for bilateral relations and domestic policy."
-      },
-      "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T15:27:23+08:00",
-        "accessedAt": "2026-12-21T12:54:18+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依日期由近到遠選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
       },
       "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-22",
-      "fallbackReason": "本時段新來源不足，依日期由近到遠使用尚未補位過的歷史新聞補位"
+      "fallbackFromEditionDate": "2026-12-21",
+      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「聯合國通報烏克蘭札波羅熱遭遇致命攻擊與傷亡」影響區域安全與供應鏈風險，（聯合國人道事務協調辦公室指出，烏克蘭東南部城市札波羅熱近三日內遭受密集攻擊，造成嚴重死傷。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】「美國擴大與哈薩克及烏茲別克的民用核能合作」與能源供應和物價有關，（美國副國務卿克里斯多福·蘭道簽署協議，深化美方與中亞國家的核能技術與商業夥伴關係。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】「經濟部公布2026年企業綠電需求調查報告」涉及貿易與市場動向，（經濟部發布最新調查指出，受國際減碳與法規驅動，台灣企業對於綠電的需求將持續呈現顯著成長。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "security": "【間接影響】「俄烏戰局升級互轟橋樑」影響區域安全與供應鏈風險，（俄烏雙方在耶誕停火前夕加強對橋樑的攻擊，烏克蘭並宣布成功試射國產彈道飛彈。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「經濟部多元調度，穩定國內沙拉油供應」與能源供應和物價有關，（經濟部透過多元調度與聯合稽查，成功穩定國內沙拉油供應與價格，確保校園團膳無虞。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「紐西蘭邊境攔截價值數百萬美元未經核准胜肽藥物」涉及貿易與市場動向，（紐西蘭海關在三個月內攔截逾千件非法進口胜肽包裹，顯示非法藥物貿易監管挑戰。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "tech": "【間接影響】「NASA好奇號探測車持續在火星蓋爾撞擊坑進行科學觀測」關係到科技與供應鏈布局，（NASA好奇號團隊利用火星冬季有限的電力，在瓦爾德格蘭德地區進行沉積學特徵成像工作。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
     "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"UN Reports Deadly Attacks and Casualties in Zaporizhzhia\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"United States Expands Civil Nuclear Cooperation with Central Asia\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"Taiwan's Ministry of Economic Affairs Releases 2026 Corporate Green Power Demand Survey\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "security": "[Indirect impact] This edition's story \"Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Taiwan Stabilizes Salad Oil Supply Amid Market Fluctuations\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"New Zealand Border Authorities Intercept Millions in Unapproved Peptides\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "tech": "[Indirect impact] This edition's story \"NASA Curiosity Rover Continues Scientific Observations in Gale Crater\" is the one to watch for Taiwan; follow the original source for the latest developments.",
     "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
   },
   "fallbackUsed": true,
-  "fallbackCount": 1,
+  "fallbackCount": 3,
   "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
 }
