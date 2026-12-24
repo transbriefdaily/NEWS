@@ -44,6 +44,18 @@
     if (!tracks.length) return;
     lang = language || lang;
     current = Math.max(0, Math.min(index, tracks.length - 1));
+    if (tracks[current].zhText && 'speechSynthesis' in window) {
+      window.speechSynthesis.cancel(); audio.pause();
+      const utter=new SpeechSynthesisUtterance(lang==='zh'?tracks[current].zhText:tracks[current].enText);
+      utter.lang=lang==='zh'?'zh-TW':'en-US'; utter.rate=speeds[speedIndex];
+      const voice=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang));
+      if(voice) utter.voice=voice;
+      utter.onend=()=>{ if(current<tracks.length-1) playTrack(current+1,lang); else {toggleBtn.textContent='▶'; metaEl.textContent='本版播放完成';} };
+      player.hidden=false; document.body.classList.add('has-player'); toggleBtn.textContent='⏸';
+      langBtn.textContent=lang==='zh'?'EN':'中文'; localStorage.setItem('tb-lang',lang);
+      const jump=document.getElementById('player-jump'); if(jump) jump.value=String(current);
+      window.speechSynthesis.speak(utter); updateMeta(); return;
+    }
     audio.src = tracks[current][lang];
     audio.playbackRate = speeds[speedIndex];
     player.hidden = false;
@@ -73,8 +85,15 @@
 
   toggleBtn?.addEventListener('click', () => {
     if (current < 0) { playTrack(0, lang); return; }
+    if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.paused)) {
+      if (window.speechSynthesis.paused) { window.speechSynthesis.resume(); toggleBtn.textContent='⏸'; }
+      else { window.speechSynthesis.pause(); toggleBtn.textContent='▶'; } return;
+    }
     if (audio.paused) audio.play().catch(() => {}); else audio.pause();
   });
+  const jumpSel=document.getElementById('player-jump');
+  if(jumpSel){ tracks.forEach((t,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=`跳到第${i+1}則`;jumpSel.appendChild(o);});
+    jumpSel.addEventListener('change',()=>playTrack(Number(jumpSel.value),lang)); }
   document.getElementById('player-prev')?.addEventListener('click', () => playTrack(current - 1, lang));
   document.getElementById('player-next')?.addEventListener('click', () => playTrack(current + 1, lang));
   speedBtn?.addEventListener('click', () => {
@@ -255,6 +274,13 @@
 })();
 
 (() => {
+  document.querySelectorAll('[data-expand-more]').forEach((btn)=>{
+    btn.addEventListener('click',()=>{
+      const box=document.getElementById(btn.dataset.expandMore); if(!box) return;
+      const open=box.hidden; box.hidden=!open; btn.setAttribute('aria-expanded',String(open));
+      btn.textContent=btn.textContent.replace(open?'展開':'收起',open?'收起':'展開').replace(open?'▾':'▴',open?'▴':'▾');
+    });
+  });
   const sizes = ['', 'large', 'xlarge'];
   const labels = { '': '字體', large: '字體 大', xlarge: '字體 特大' };
   const btn = document.getElementById('font-toggle');

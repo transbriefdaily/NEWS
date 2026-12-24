@@ -117,8 +117,8 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     if not isinstance(news_list, list):
         errors.append("newsList 必須是 JSON array")
         news_list = []
-    elif len(news_list) != 7:
-        errors.append("newsList 必須剛好包含 7 則新聞")
+    elif len(news_list) != 14:
+        errors.append("newsList 必須剛好包含 14 則新聞（台灣7+國際7）")
 
     hosts = allowed_source_hosts()
     require_open_license = os.environ.get("REQUIRE_OPEN_LICENSE") == "1"
@@ -185,6 +185,12 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
         elif editorial.get("verified") is not True and not allow_unverified:
             errors.append(f"{prefix} editorial.verified 必須為 true")
 
+    # redesign-v2 發布門檻
+    try:
+        from redesign_rules import publish_gate
+        errors.extend(publish_gate(news_list))
+    except Exception as exc:
+        errors.append(f"發布門檻檢查失敗：{exc}")
     impact = data["taiwanImpact"]
     if not isinstance(impact, dict):
         errors.append("taiwanImpact 必須是 JSON object")
@@ -193,32 +199,6 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
             if not is_non_empty_string(impact.get(key)):
                 errors.append(f"taiwanImpact.{key} 必須是非空字串")
     return errors
-
-
-def title_abbreviation_warnings(data: object) -> list[str]:
-    """Warn (never block) when a Chinese title still contains an English
-    abbreviation such as NOAA/NASA/MERS. The user rule (2026-12-23) is
-    titles in Chinese as much as possible; a slip must not stop an
-    edition from publishing, so this only surfaces a warning."""
-    warnings: list[str] = []
-    if not isinstance(data, dict):
-        return warnings
-    news_list = data.get("newsList")
-    if not isinstance(news_list, list):
-        return warnings
-    for index, item in enumerate(news_list, 1):
-        if not isinstance(item, dict):
-            continue
-        title = item.get("title")
-        zh = title.get("zh") if isinstance(title, dict) else None
-        if isinstance(zh, str):
-            found = re.findall(r"[A-Z]{2,}", zh)
-            if found:
-                warnings.append(
-                    f"newsList[{index}].title.zh 含英文縮寫 {'、'.join(found)}，"
-                    "應展開為中文名稱（如 NOAA→美國國家海洋暨大氣總署）"
-                )
-    return warnings
 
 
 def main() -> int:
@@ -236,8 +216,6 @@ def main() -> int:
         print(f"FAIL: 無法讀取 {path}：{exc}")
         return 1
 
-    for warning in title_abbreviation_warnings(data):
-        print(f"WARNING: {warning}")
     errors = validate(data, allow_unverified=allow)
     if errors:
         print("FAIL: news.json 未通過驗證")
