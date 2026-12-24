@@ -197,7 +197,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報 TransBrief</strong><small>譯界簡報 TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<p><button type="button" class="share-button" data-share-title="譯界簡報 TransBrief">分享這一頁</button></p><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def render_home(data: dict) -> str:
@@ -220,7 +220,7 @@ def render_home(data: dict) -> str:
   <div class="play-all">
     <button type="button" class="play-all-button" data-play-all="zh">▶ 播放本版中文</button>
     <button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>
-    <a class="impact-link" href="impact.html">台灣影響 →</a><a class="impact-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 昨日重點短片</a>
+    <button type="button" class="share-button" data-share-title="譯界簡報 TransBrief">分享這一頁</button><a class="impact-link" href="impact.html">台灣影響 →</a><a class="impact-link" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 昨日重點短片</a>
   </div>
 </section>
 {SOCIAL_LINKS}<section class="story-list" aria-label="本版七則新聞">{"".join(rows)}</section>'''
@@ -269,11 +269,11 @@ def render_impact(data: dict) -> str:
     if not cards:
         cards = '<article class="impact-card"><p>本版新聞對台灣無直接影響。</p></article>' 
     body = f'''<section class="story-page">
-  <p class="eyebrow">TAIWAN LENS · 在地影響</p>
+  <p class="eyebrow">在地影響 · TAIWAN LENS</p>
   <h1>今天的國際變化，如何影響台灣？</h1>
   <div class="play-all">
     <button type="button" class="play-all-button" data-play-track="7" data-play-lang="zh">▶ 中文旁白</button>
-    <button type="button" class="play-all-button play-all-en" data-play-track="7" data-play-lang="en">▶ English</button>
+    <button type="button" class="play-all-button play-all-en" data-play-track="7" data-play-lang="en">▶ English</button><button type="button" class="share-button" data-share-title="台灣影響 · 譯界簡報 TransBrief">分享這一頁</button>
   </div>
   <div class="impact-grid">{cards}</div><article class="conclusion"><span>昨日重點短片</span><p>每天一分鐘，看懂國際新聞對台灣的影響。</p><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ 到 YouTube 看短片</a></article>
   <article class="conclusion"><span>編輯室結語</span><p>{esc(impact["conclusion"])}</p>
@@ -294,16 +294,16 @@ def render_today(data: dict) -> str:
         f'<button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-lang="en">▶ English</button></div></article>'
         for idx, item in enumerate(data["newsList"], 1)
     )
-    body = f"""<section class="story-page"><p class="eyebrow">TODAY · 今日重點</p><h1>今日重點</h1><p>{esc(data.get("hook") or "")}</p><div class="play-all"><button type="button" class="play-all-button" data-play-all="zh">▶ 播放本版中文</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button></div><div class="impact-grid">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a href="index.html">首頁</a>，台灣影響看<a href="impact.html">台灣影響</a>。</p></section>"""
+    body = f"""<section class="story-page"><p class="eyebrow">今日重點 · TODAY</p><h1>今日重點</h1><p>{esc(data.get("hook") or "")}</p><div class="play-all"><button type="button" class="play-all-button" data-play-all="zh">▶ 播放本版中文</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button><button type="button" class="share-button" data-share-title="今日重點 · 譯界簡報 TransBrief">分享這一頁</button></div><div class="impact-grid">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a href="index.html">首頁</a>，台灣影響看<a href="impact.html">台灣影響</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜今日重點", "今日重點：七則國際與台灣新聞一頁看懂，附台灣影響。", body, "today", "/today.html", data["editionDate"])
 
 
 def render_yesterday(data: dict) -> str:
-    body = """<section class="story-page"><p class="eyebrow">YESTERDAY SHORT · 昨日重點短片</p><h1>昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a></div><p>今日最新新聞請看<a href="index.html">首頁</a>。</p></section>"""
+    body = """<section class="story-page"><p class="eyebrow">昨日重點短片 · YESTERDAY SHORT</p><h1>昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a><button type="button" class="share-button" data-share-title="昨日重點短片 · 譯界簡報 TransBrief">分享這一頁</button></div><p>今日最新新聞請看<a href="index.html">首頁</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
-    body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報 TransBrief</span></section><section class="story-page-head support-head"><p class="eyebrow">SUPPORT 譯界簡報 TRANSBRIEF</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報 TransBrief以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">A SMALL WAY TO HELP · 一點支持</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報 TransBrief的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 TransBrief ↗</a></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
+    body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報 TransBrief</span></section><section class="story-page-head support-head"><p class="eyebrow">支持 · SUPPORT</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報 TransBrief以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">一點支持 · A SMALL WAY TO HELP</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報 TransBrief的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 TransBrief ↗</a> <button type="button" class="share-button" data-share-title="支持譯界簡報 TransBrief">分享這一頁</button></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
     return page_shell("支持譯界簡報 TransBrief｜譯界簡報 TransBrief", "支持譯界簡報 TransBrief持續整理有來源依據的全球新聞，提供繁體中文、英文對照與台灣影響分析。", body, "support", "/support.html", data["editionDate"])
 
 

@@ -74,4 +74,14 @@ body{padding-bottom:110px}
 html[data-font="large"] body{font-size:18px}
 html[data-font="xlarge"] body{font-size:20px}
 .share-button{padding:6px 14px;border:1px solid var(--gold);border-radius:999px;background:none;color:var(--gold);cursor:pointer;font:inherit;font-size:.8rem}
-.social-links{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.social-links a{font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:inherit}
+.social-links{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.social-links a{font-size:13px;padding:5px 12px;border:1px solid var(--border,#334);border-radius:999px;text-decoration:none;color:inherit}
+
+/* 2026-12-24 修復：頁首不透字、播放鈕不擠壓 */
+.site-header{background:#050f1d;backdrop-filter:none;-webkit-backdrop-filter:none}
+.player{background:#071120}
+.play-all-button{white-space:nowrap;flex:0 1 auto}
+.impact-link{white-space:nowrap}
+.share-button{white-space:nowrap;min-height:36px}
+.font-toggle{white-space:nowrap}
+@media(max-width:520px){.play-all-button{flex:1 1 42%;padding:10px 8px}.play-all{gap:8px}.brand small{letter-spacing:.08em}}

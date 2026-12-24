@@ -223,12 +223,14 @@
   document.querySelectorAll('.share-button').forEach((el) => {
     el.addEventListener('click', async () => {
       const payload = { title: el.dataset.shareTitle || document.title, url: location.href };
-      if (navigator.share) { try { await navigator.share(payload); } catch {} return; }
+      const original = el.textContent;
+      if (navigator.share) { try { await navigator.share(payload); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
       try {
-        await navigator.clipboard.writeText(payload.url);
+        if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(payload.url);
+        else { const ta=document.createElement('textarea'); ta.value=payload.url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
         el.textContent = '連結已複製';
-        setTimeout(() => { el.textContent = '分享這則'; }, 2000);
-      } catch {}
+      } catch { el.textContent = '複製失敗，請複製網址'; }
+      setTimeout(() => { el.textContent = original; }, 2000);
     });
   });
 })();
