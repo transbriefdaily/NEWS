@@ -307,7 +307,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     req = urllib.request.Request(
         source["url"],
         headers={
-            "User-Agent": "Mozilla/5.0 (compatible; TransBriefBot/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
             "Accept": "application/rss+xml, application/xml, text/xml, */*",
         },
     )
