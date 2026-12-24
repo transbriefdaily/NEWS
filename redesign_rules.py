@@ -84,7 +84,13 @@ def publish_gate(stories):
     if len(intl)!=7: errors.append(f"國際區必須7則，目前{len(intl)}")
     urls=[str(s.get("url") or (s.get("source") or {}).get("url") or "") for s in stories]
     if len(set(urls))!=len(urls): errors.append("原文網址重複")
+    _red_ids={"bbc_china","bbc_europe","bbc_africa","rnz_oceania","abc_oceania","au_health_oceania","br_planalto","br_mdic"}
+    _red_hosts=("bbc.com","bbc.co.uk","bbci.co.uk","rnz.co.nz","abc.net.au","health.gov.au","gov.br")
     for i,s in enumerate(stories,1):
+        _sid=str(s.get("sourceId") or (s.get("source") or {}).get("id") or "")
+        _host=re.sub(r"^https?://","",urls[i-1]).split("/")[0].lower()
+        if _sid in _red_ids or any(_host==h or _host.endswith("."+h) for h in _red_hosts):
+            errors.append(f"第{i}則為紅燈授權來源，不得發布：{_sid or _host}")
         cat=str((s.get("category") or {}).get("zh") or "")
         if cat not in CATEGORIES: errors.append(f"第{i}則分類不在七類：{cat}")
         en=str((s.get("content") or {}).get("en") or "")

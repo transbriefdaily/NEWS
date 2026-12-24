@@ -52,7 +52,10 @@ ARCHIVE_JSON_PATH = (
     (PUBLIC_DIR / "news_archive.json") if (PUBLIC_DIR / "news_archive.json").exists() else (ROOT_DIR / "news_archive.json")
 )
 
-OPEN_LICENSE_HOSTS: set[str] = {
+# 連結網域白名單：只控制原文連結可指向哪些網域，不代表授權狀態。
+# 授權分級見 SOURCE_LICENSE_METADATA；紅燈來源已於 2026-12-24 移除
+# （RNZ、BBC、ABC Australia、澳洲衛生部、巴西 gov.br）。
+ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.nasa.gov", "nasa.gov",
     "news.un.org",
     "www.state.gov", "state.gov",
@@ -62,34 +65,33 @@ OPEN_LICENSE_HOSTS: set[str] = {
     "www.nstc.gov.tw", "nstc.gov.tw",
     "www.noaa.gov", "noaa.gov",
     "www.beehive.govt.nz", "beehive.govt.nz",
-    "www.rnz.co.nz", "rnz.co.nz",
-    "www.abc.net.au", "abc.net.au",
-    "health.gov.au", "www.health.gov.au",
-    "www.gov.br", "gov.br",
     "www.moa.gov.tw", "moa.gov.tw",
     "www.mol.gov.tw", "mol.gov.tw",
     "www.mohw.gov.tw", "mohw.gov.tw",
     "www.moe.gov.tw", "moe.gov.tw", "www.edu.tw", "edu.tw",
     "www.dol.gov", "dol.gov",
-    "feeds.bbci.co.uk", "bbci.co.uk", "www.bbc.com", "bbc.com",
-    "www.bbc.co.uk", "bbc.co.uk",
+    "www.gov.uk", "gov.uk",
+    "www.voanews.com", "voanews.com",
+    "globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org",
+}
+
+# 紅燈（禁止公開聚合）來源：發布門檻硬擋，補位也不得再用。
+RED_LICENSE_SOURCE_IDS = {
+    "bbc_china", "bbc_europe", "bbc_africa", "rnz_oceania",
+    "abc_oceania", "au_health_oceania", "br_planalto", "br_mdic",
+}
+RED_LICENSE_HOSTS = {
+    "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
+    "rnz.co.nz", "abc.net.au", "health.gov.au", "gov.br",
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
     {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/api.php?action=feedrecentchanges&feedformat=atom&namespace=0&limit=20"},
-    {"id": "bbc_china", "name": "BBC News China", "category": "china", "region": "CN", "continent": "Asia", "url": "https://feeds.bbci.co.uk/news/world/asia/china/rss.xml"},
-    {"id": "bbc_europe", "name": "BBC News Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"},
-    {"id": "bbc_africa", "name": "BBC News Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"},
     {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
-    {"id": "rnz_oceania", "name": "RNZ New Zealand", "category": "oceania", "region": "NZ", "continent": "Oceania", "url": "https://www.rnz.co.nz/rss/national.xml"},
-    {"id": "abc_oceania", "name": "ABC Australia", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://www.abc.net.au/news/feed/51120/rss.xml"},
-    {"id": "au_health_oceania", "name": "Australian Government Health", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://health.gov.au/news/rss.xml"},
     {"id": "wikinews_europe", "name": "English Wikinews Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_africa", "name": "English Wikinews Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0"},
     {"id": "wikinews_south_america", "name": "English Wikinews South America", "category": "south_america", "region": "SA", "continent": "South America", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0"},
-    {"id": "br_planalto", "name": "Brazil Planalto", "category": "south_america", "region": "BR", "continent": "South America", "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS"},
-    {"id": "br_mdic", "name": "Brazil MDIC", "category": "south_america", "region": "BR", "continent": "South America", "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/rss.xml"},
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "continent": "North America", "url": "https://www.nasa.gov/news-release/feed/"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
     {"id": "noaa", "name": "NOAA", "category": "science", "region": "US", "continent": "North America", "url": "https://www.noaa.gov/rss.xml"},
@@ -98,6 +100,10 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "un_europe", "name": "UN News Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml"},
     {"id": "un_africa", "name": "UN News Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"},
     {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
+    {"id": "govuk", "name": "GOV.UK", "category": "europe", "region": "GB", "continent": "Europe", "url": "https://www.gov.uk/search/news-and-communications.atom"},
+    {"id": "voa", "name": "Voice of America", "category": "world", "region": "US", "continent": "North America", "url": "https://www.voanews.com/api/"},
+    {"id": "global_voices", "name": "Global Voices", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://globalvoices.org/feed/"},
+    {"id": "beehive", "name": "Beehive (New Zealand Government)", "category": "oceania", "region": "NZ", "continent": "Oceania", "url": "https://www.beehive.govt.nz/rss.xml"},
     {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
     {"id": "moa", "name": "農業部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri"},
     {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "continent": "Asia", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
@@ -113,13 +119,71 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa"],
-    "china": ["bbc_china", "wikinews_zh"],
-    "europe": ["bbc_europe", "un_europe", "wikinews_europe", "wikinews_en", "un_news"],
-    "africa": ["bbc_africa", "un_africa", "wikinews_africa", "un_news", "wikinews_en"],
-    "north_america": ["state_dept", "noaa", "dol", "nasa"],
-    "south_america": ["wikinews_south_america", "br_planalto", "br_mdic", "un_news", "wikinews_en"],
-    "oceania": ["rnz_oceania", "abc_oceania", "au_health_oceania", "wikinews_oceania"],
+    "china": ["wikinews_zh", "voa", "global_voices"],
+    "europe": ["govuk", "un_europe", "wikinews_europe", "wikinews_en", "un_news", "global_voices"],
+    "africa": ["un_africa", "wikinews_africa", "un_news", "wikinews_en", "global_voices", "voa"],
+    "north_america": ["voa", "state_dept", "noaa", "dol", "nasa"],
+    "south_america": ["wikinews_south_america", "global_voices", "un_news", "wikinews_en"],
+    "oceania": ["beehive", "wikinews_oceania", "global_voices", "un_news"],
 }
+
+# 每來源授權 metadata（2026-12-24 官方條款查證）。
+# tier: green=可商用附標示；yellow=有限制（強制自撰摘要、不保留來源摘要原文）；
+# red=禁止公開聚合（已移除，發布門檻硬擋）。
+_TW_LICENSE = {
+    "tier": "green", "license_name": "政府資料開放授權條款－第1版",
+    "license_url": "https://data.gov.tw/license", "action": "publish",
+}
+SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
+    "tw_ey": dict(_TW_LICENSE), "moea": dict(_TW_LICENSE),
+    "moa": dict(_TW_LICENSE), "nstc": dict(_TW_LICENSE),
+    "mohw": dict(_TW_LICENSE), "moe": dict(_TW_LICENSE),
+    "mol": {**_TW_LICENSE, "tier": "yellow", "action": "facts_only",
+            "note": "RSS 專頁「僅供閱讀」與開放宣告矛盾，只用改寫版"},
+    "wikinews_zh": {"tier": "green", "license_name": "CC BY 4.0（2025-01-30 前內容為 CC BY 2.5）",
+                    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hant", "action": "publish"},
+    "wikinews_en": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
+                    "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
+    "wikinews_oceania": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
+                         "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
+    "wikinews_europe": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
+                        "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
+    "wikinews_africa": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
+                        "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
+    "wikinews_south_america": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
+                               "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
+    "nasa": {"tier": "green", "license_name": "NASA 公開資料（原則上無著作權，第三方素材除外）",
+             "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/", "action": "publish"},
+    "noaa": {"tier": "green", "license_name": "NOAA 公有領域（第三方素材除外）",
+             "license_url": "https://www.noaa.gov/noaa-collections/photo-library", "action": "publish"},
+    "state_dept": {"tier": "green", "license_name": "美國國務院公有領域（未標示著作權者；第三方照片除外）",
+                   "license_url": "https://www.state.gov/copyright-information", "action": "publish"},
+    "dol": {"tier": "green", "license_name": "美國勞工部公有領域（第三方內容除外）",
+            "license_url": "https://www.dol.gov/general/aboutdol/copyright", "action": "publish"},
+    "un_news": {"tier": "yellow", "license_name": "UN News 新聞素材（適當標示＋通知聯合國）",
+                "license_url": "https://media.un.org/en/copyright_use", "action": "facts_only"},
+    "un_europe": {"tier": "yellow", "license_name": "UN News 新聞素材（適當標示＋通知聯合國）",
+                  "license_url": "https://media.un.org/en/copyright_use", "action": "facts_only"},
+    "un_africa": {"tier": "yellow", "license_name": "UN News 新聞素材（適當標示＋通知聯合國）",
+                  "license_url": "https://media.un.org/en/copyright_use", "action": "facts_only"},
+    "govuk": {"tier": "green", "license_name": "Open Government Licence v3.0",
+              "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "action": "publish"},
+    "voa": {"tier": "green", "license_name": "VOA 自製內容公有領域（AP 等第三方內容除外，逐篇排除）",
+            "license_url": "https://www.insidevoa.com/a/1686739.html", "action": "publish"},
+    "global_voices": {"tier": "green", "license_name": "CC BY（Global Voices）",
+                      "license_url": "https://globalvoices.org/about/global-voices-attribution-policy/", "action": "publish"},
+    "beehive": {"tier": "green", "license_name": "Beehive Crown copyright（免費重製含翻譯，準確＋註明來源）",
+                "license_url": "https://www.beehive.govt.nz/copyright", "action": "publish"},
+}
+
+def license_metadata(source_id: str) -> dict[str, str]:
+    return SOURCE_LICENSE_METADATA.get(str(source_id or ""), {
+        "tier": "red", "license_name": "未查證授權", "license_url": "", "action": "disabled",
+    })
+
+def license_tier(source_id: str) -> str:
+    return license_metadata(source_id)["tier"]
+
 
 def ordered_source_catalog() -> list[dict[str, str]]:
     by_id = {source["id"]: source for source in SOURCE_CATALOG}
@@ -144,7 +208,7 @@ def _is_allowed_https_url(url: str) -> bool:
         return False
     parsed = urllib.parse.urlparse(raw)
     host = (parsed.hostname or "").lower()
-    return host in OPEN_LICENSE_HOSTS
+    return host in ALLOWED_SOURCE_HOSTS
 
 
 _FEED_PATH_RE = re.compile(r"(?:\.xml$|/feed/?$|/rss(?:/|$)|rss\.xml$|feedformat=|format=rss)", re.I)
@@ -328,6 +392,17 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         )
         if not title:
             continue
+        author = _strip_html(
+            entry.findtext("{http://purl.org/dc/elements/1.1/}creator")
+            or entry.findtext("author")
+            or entry.findtext("{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name")
+            or ""
+        )
+        # VOA 自製內容才是公有領域；AP/Reuters 等第三方稿逐篇排除。
+        if source["id"] == "voa" and re.search(
+            r"associated press|\bAP\b|reuters|afp", f"{author} {desc}", re.I
+        ):
+            continue
         items.append(
             {
                 "sourceId": source["id"],
@@ -338,6 +413,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
                 "title": title,
                 "url": safe_url,
                 "description": desc[:600],
+                "author": author,
                 "publishedAt": _parse_date(pub).isoformat(),
             }
         )
@@ -543,27 +619,47 @@ def _zh_summary_from(body: str, title: str) -> str:
     return (title + "。") if _is_zh_text(title) else "本則新聞重點請看內文。"
 
 
-def source_license(source: dict[str, str]) -> tuple[str, str]:
-    host = (urllib.parse.urlparse(source.get("url", "")).hostname or "").lower()
-    if host.endswith("wikinews.org"):
-        return "Wikinews 授權條款，請以來源頁為準", source["url"]
-    if host.endswith("nasa.gov"):
-        return "NASA 公開資料條款，請以來源頁為準", source["url"]
-    if host.endswith(".gov.tw"):
-        return "臺灣政府網站資料使用條款，請以來源頁為準", source["url"]
-    if host.endswith("state.gov"):
-        return "U.S. Department of State source terms，請以來源頁為準", source["url"]
-    if host.endswith("un.org"):
-        return "UN News source terms，請以來源頁為準", source["url"]
-    if host.endswith("rnz.co.nz"):
-        return "RNZ 來源條款，請以原始來源頁為準", source["url"]
-    if host.endswith("abc.net.au"):
-        return "ABC Australia 來源條款，請以原始來源頁為準", source["url"]
-    if host.endswith("health.gov.au"):
-        return "Australian Government source terms，請以原始來源頁為準", source["url"]
-    if host.endswith("gov.br"):
-        return "Brazil Government source terms，請以原始來源頁為準", source["url"]
-    return "來源網站條款，請以原始來源頁為準", source["url"]
+def source_license(source: dict[str, Any]) -> tuple[str, str]:
+    """具標示效力的授權文字＋授權條款連結（不是原文連結）。
+
+    source 是候選 dict（sourceId/sourceName/title/publishedAt/author）
+    或 catalog dict（id/name）。台灣來源顯名＋第1版聲明；維基新聞
+    CC BY 三要素（標示＋授權連結＋標明改寫）；美國來源事實標示。
+    """
+    sid = str(source.get("sourceId") or source.get("id") or "")
+    meta = license_metadata(sid)
+    name = str(source.get("sourceName") or source.get("name") or sid).strip()
+    title = str(source.get("title") or "").strip()
+    author = str(source.get("author") or "").strip()
+    year = str(source.get("publishedAt") or "")[:4]
+    title_part = f"〈{title}〉" if title else ""
+    if sid in TAIWAN_SOURCE_IDS:
+        text = (f"資料來源：{name}" + (f"（{year}）" if year.isdigit() else "")
+                + f"{title_part}，依政府資料開放授權條款－第1版利用；"
+                  "本頁為 TransBrief 摘要改寫")
+        return text, meta["license_url"]
+    if sid.startswith("wikinews"):
+        return (f"來源：{name}{title_part}，{meta['license_name']}，經摘要改寫",
+                meta["license_url"])
+    if sid == "global_voices":
+        who = f"{author}／" if author else ""
+        return (f"來源：{who}Global Voices{title_part}，CC BY，經摘要改寫",
+                meta["license_url"])
+    if sid.startswith("un_"):
+        return (f"來源：UN News{title_part}；本頁為 TransBrief 自撰摘要，"
+                "原文見連結", meta["license_url"])
+    if sid == "govuk":
+        return (f"Source: GOV.UK{title_part}, Open Government Licence v3.0; "
+                "summarised by TransBrief", meta["license_url"])
+    if sid == "beehive":
+        return (f"Source: Beehive, New Zealand Government{title_part}; "
+                "summarised by TransBrief", meta["license_url"])
+    if sid == "voa":
+        return (f"Source: Voice of America{title_part} (VOA-produced material, "
+                "public domain); summarised by TransBrief", meta["license_url"])
+    # 美國聯邦來源：事實性標示，不暗示背書。
+    return (f"Source: {name}{title_part}; summarised by TransBrief, "
+            f"not endorsed by {name}", meta["license_url"])
 
 BUILTIN_GEMINI_MODELS = (
     "gemini-3.5-flash-lite",
@@ -1043,6 +1139,13 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     tw_n = sum(1 for s in stories if zone_of_story(s) == "taiwan")
     if tw_n != 7:
         raise RuntimeError(f"分區必須台灣7+國際7，目前台灣 {tw_n} 則、國際 {14 - tw_n} 則")
+    for item in stories:
+        sid0 = str(item.get("sourceId", "")).strip()
+        host0 = (urllib.parse.urlparse(str(item.get("url") or "")).hostname or "").lower()
+        if sid0 in RED_LICENSE_SOURCE_IDS or any(
+            host0 == h or host0.endswith("." + h) for h in RED_LICENSE_HOSTS
+        ):
+            raise RuntimeError(f"授權門檻：紅燈來源不得發布（{sid0 or host0}）")
     source_counts: dict[str, int] = {}
     category_counts: dict[str, int] = {}
     continents: set[str] = set()
@@ -1200,8 +1303,8 @@ def load_recent_fallback_stories(
         "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "mol.gov.tw",
         "mohw.gov.tw", "moe.gov.tw", "edu.tw", "nasa.gov", "noaa.gov",
-        "state.gov", "dol.gov", "rnz.co.nz", "abc.net.au", "health.gov.au",
-        "gov.br", "beehive.govt.nz", "bbc.com", "bbc.co.uk", "bbci.co.uk",
+        "state.gov", "dol.gov", "beehive.govt.nz", "gov.uk",
+        "voanews.com", "globalvoices.org",
     }
     used_keys = {
         (str(item.get("sourceId", "")), str(item.get("url", "")))
@@ -1413,7 +1516,16 @@ def main() -> int:
             if not _is_zh_text(zh_body):
                 zh_body = zh_summary
             en_summary = str(item.get("enSummary") or "").strip()
-            if not en_summary or _is_zh_text(en_summary):
+            # 黃燈來源強制自撰摘要：不得保留來源摘要原文，
+            # 模型沒給或照抄 description 時只用英文標題組句。
+            _desc_norm = re.sub(r"\s+", " ", str(src.get("description") or "")).strip().lower()
+            _sum_norm = re.sub(r"\s+", " ", en_summary).strip().lower()
+            if license_tier(sid) == "yellow" and (
+                not en_summary or _is_zh_text(en_summary)
+                or (_desc_norm and _sum_norm and (_sum_norm in _desc_norm or _desc_norm in _sum_norm))
+            ):
+                en_summary = en_title.rstrip(".") + "."
+            elif not en_summary or _is_zh_text(en_summary):
                 en_summary = str(src["description"] or en_title).strip()
             en_body = str(item.get("enContent") or "").strip()
             if not en_body or _is_zh_text(en_body):
@@ -1463,7 +1575,7 @@ def main() -> int:
                         "status": "verified",
                         "license": license_text,
                         "licenseUrl": license_url,
-                        "attribution": f"{source_name}；本頁為自行整理摘要與分析",
+                        "attribution": license_text,
                     },
                     "editorial": {
                         "verified": True,

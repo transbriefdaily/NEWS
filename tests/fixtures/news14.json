@@ -429,11 +429,11 @@
   {
    "id": "fixture-9",
    "sourceIndex": 3,
-   "sourceId": "bbc_africa",
+   "sourceId": "un_africa",
    "region": "AF",
    "continent": "Africa",
    "country": "Kenya",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
    "publishedAt": "2026-12-23T19:09:01+08:00",
    "category": {
     "zh": "健康與社會",
@@ -452,16 +452,16 @@
     "en": "Kenya has officially declared itself free of Ebola after completing 42 days without recording any new cases. The World Health Organization has commended the country for its effective response, which involved managing nine cases and two deaths linked to the initial infection. Despite this success, health officials emphasize the need for continued vigilance and surveillance in the region to prevent future outbreaks. The containment of the virus is a significant public health achievement, reflecting the importance of rapid detection and robust healthcare infrastructure in managing infectious diseases. Kenya's experience serves as a model for other nations in the region to strengthen their epidemic preparedness and response capabilities."
    },
    "source": {
-    "id": "bbc_africa",
-    "name": "BBC News Africa",
-    "zh": "BBC News Africa",
-    "en": "BBC News Africa",
-    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "id": "un_africa",
+    "name": "UN News Africa",
+    "zh": "UN News Africa",
+    "en": "UN News Africa",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
     "publishedAt": "2026-12-23T19:09:01+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "來源網站條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -481,11 +481,11 @@
   {
    "id": "fixture-10",
    "sourceIndex": 7,
-   "sourceId": "abc_oceania",
+   "sourceId": "beehive",
    "region": "AU",
    "continent": "Oceania",
    "country": "Australia",
-   "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+   "url": "https://www.beehive.govt.nz/release/example-release",
    "publishedAt": "2026-12-24T12:24:05+08:00",
    "category": {
     "zh": "金融與貿易",
@@ -504,16 +504,16 @@
     "en": "The arrival of the Michelin Guide in South Australia has triggered a significant spike in restaurant bookings and created numerous job opportunities in the hospitality sector. Local restaurateurs report that the prestigious recognition has transformed their businesses, attracting both domestic and international visitors eager to experience the region's culinary offerings. This development is expected to boost the local tourism economy, as the state positions itself as a premier destination for food enthusiasts. The influx of visitors is not only supporting existing businesses but also encouraging new investments in the culinary industry, further enhancing the region's reputation on the global gastronomic map."
    },
    "source": {
-    "id": "abc_oceania",
-    "name": "ABC Australia",
-    "zh": "ABC Australia",
-    "en": "ABC Australia",
-    "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "Beehive (New Zealand Government)",
+    "en": "Beehive (New Zealand Government)",
+    "url": "https://www.beehive.govt.nz/release/example-release",
     "publishedAt": "2026-12-24T12:24:05+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "ABC Australia 來源條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "ABC Australia；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -585,11 +585,11 @@
   {
    "id": "fixture-12",
    "sourceIndex": 14,
-   "sourceId": "bbc_europe",
+   "sourceId": "govuk",
    "region": "EU",
    "continent": "Europe",
    "country": "Serbia",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.gov.uk/government/news/example-announcement",
    "publishedAt": "2026-12-23T16:03:46+08:00",
    "category": {
     "zh": "文化與生活",
@@ -608,16 +608,16 @@
     "en": "Serbia's student movement has finally reached a consensus on a candidate for Prime Minister, two months after the ousting of former leader Aleksandar Vučić. The movement has selected Dejan Šoškić, the former governor of the National Bank of Serbia, as their choice. Šoškić is one of the few figures within the student-led coalition with significant experience in managing major state institutions. This decision marks a pivotal moment in the country's political transition, as the movement seeks to stabilize the government and implement reforms. The appointment is expected to be a critical step in restoring public trust and addressing the economic and social challenges facing the nation."
    },
    "source": {
-    "id": "bbc_europe",
-    "name": "BBC News Europe",
-    "zh": "BBC News Europe",
-    "en": "BBC News Europe",
-    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "GOV.UK",
+    "en": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/example-announcement",
     "publishedAt": "2026-12-23T16:03:46+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "來源網站條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -637,11 +637,11 @@
   {
    "id": "fixture-13",
    "sourceIndex": 0,
-   "sourceId": "bbc_europe",
+   "sourceId": "govuk",
    "region": "EU",
    "continent": "Europe",
    "country": "Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.gov.uk/government/news/example-announcement-2",
    "publishedAt": "2026-12-24T02:43:15+08:00",
    "category": {
     "zh": "安全與外交",
@@ -660,16 +660,16 @@
     "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
    },
    "source": {
-    "id": "bbc_europe",
-    "name": "BBC News Europe",
-    "zh": "BBC News Europe",
-    "en": "BBC News Europe",
-    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "GOV.UK",
+    "en": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/example-announcement-2",
     "publishedAt": "2026-12-24T02:43:15+08:00",
     "accessedAt": "2026-12-24T12:17:08+08:00",
     "status": "verified",
     "license": "來源網站條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -1159,11 +1159,11 @@
   {
    "id": "fixture-9",
    "sourceIndex": 3,
-   "sourceId": "bbc_africa",
+   "sourceId": "un_africa",
    "region": "AF",
    "continent": "Africa",
    "country": "Kenya",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
    "publishedAt": "2026-12-23T19:09:01+08:00",
    "category": {
     "zh": "健康與社會",
@@ -1182,16 +1182,16 @@
     "en": "Kenya has officially declared itself free of Ebola after completing 42 days without recording any new cases. The World Health Organization has commended the country for its effective response, which involved managing nine cases and two deaths linked to the initial infection. Despite this success, health officials emphasize the need for continued vigilance and surveillance in the region to prevent future outbreaks. The containment of the virus is a significant public health achievement, reflecting the importance of rapid detection and robust healthcare infrastructure in managing infectious diseases. Kenya's experience serves as a model for other nations in the region to strengthen their epidemic preparedness and response capabilities."
    },
    "source": {
-    "id": "bbc_africa",
-    "name": "BBC News Africa",
-    "zh": "BBC News Africa",
-    "en": "BBC News Africa",
-    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "id": "un_africa",
+    "name": "UN News Africa",
+    "zh": "UN News Africa",
+    "en": "UN News Africa",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
     "publishedAt": "2026-12-23T19:09:01+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "來源網站條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -1211,11 +1211,11 @@
   {
    "id": "fixture-10",
    "sourceIndex": 7,
-   "sourceId": "abc_oceania",
+   "sourceId": "beehive",
    "region": "AU",
    "continent": "Oceania",
    "country": "Australia",
-   "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+   "url": "https://www.beehive.govt.nz/release/example-release",
    "publishedAt": "2026-12-24T12:24:05+08:00",
    "category": {
     "zh": "金融與貿易",
@@ -1234,16 +1234,16 @@
     "en": "The arrival of the Michelin Guide in South Australia has triggered a significant spike in restaurant bookings and created numerous job opportunities in the hospitality sector. Local restaurateurs report that the prestigious recognition has transformed their businesses, attracting both domestic and international visitors eager to experience the region's culinary offerings. This development is expected to boost the local tourism economy, as the state positions itself as a premier destination for food enthusiasts. The influx of visitors is not only supporting existing businesses but also encouraging new investments in the culinary industry, further enhancing the region's reputation on the global gastronomic map."
    },
    "source": {
-    "id": "abc_oceania",
-    "name": "ABC Australia",
-    "zh": "ABC Australia",
-    "en": "ABC Australia",
-    "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "Beehive (New Zealand Government)",
+    "en": "Beehive (New Zealand Government)",
+    "url": "https://www.beehive.govt.nz/release/example-release",
     "publishedAt": "2026-12-24T12:24:05+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "ABC Australia 來源條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "ABC Australia；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -1315,11 +1315,11 @@
   {
    "id": "fixture-12",
    "sourceIndex": 14,
-   "sourceId": "bbc_europe",
+   "sourceId": "govuk",
    "region": "EU",
    "continent": "Europe",
    "country": "Serbia",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.gov.uk/government/news/example-announcement",
    "publishedAt": "2026-12-23T16:03:46+08:00",
    "category": {
     "zh": "文化與生活",
@@ -1338,16 +1338,16 @@
     "en": "Serbia's student movement has finally reached a consensus on a candidate for Prime Minister, two months after the ousting of former leader Aleksandar Vučić. The movement has selected Dejan Šoškić, the former governor of the National Bank of Serbia, as their choice. Šoškić is one of the few figures within the student-led coalition with significant experience in managing major state institutions. This decision marks a pivotal moment in the country's political transition, as the movement seeks to stabilize the government and implement reforms. The appointment is expected to be a critical step in restoring public trust and addressing the economic and social challenges facing the nation."
    },
    "source": {
-    "id": "bbc_europe",
-    "name": "BBC News Europe",
-    "zh": "BBC News Europe",
-    "en": "BBC News Europe",
-    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "GOV.UK",
+    "en": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/example-announcement",
     "publishedAt": "2026-12-23T16:03:46+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "來源網站條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
    },
    "editorial": {
@@ -1367,11 +1367,11 @@
   {
    "id": "fixture-13",
    "sourceIndex": 0,
-   "sourceId": "bbc_europe",
+   "sourceId": "govuk",
    "region": "EU",
    "continent": "Europe",
    "country": "Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.gov.uk/government/news/example-announcement",
    "publishedAt": "2026-12-24T02:43:15+08:00",
    "category": {
     "zh": "安全與外交",
@@ -1390,16 +1390,16 @@
     "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
    },
    "source": {
-    "id": "bbc_europe",
-    "name": "BBC News Europe",
-    "zh": "BBC News Europe",
-    "en": "BBC News Europe",
-    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "GOV.UK",
+    "en": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/example-announcement",
     "publishedAt": "2026-12-24T02:43:15+08:00",
     "accessedAt": "2026-12-24T12:17:08+08:00",
     "status": "verified",
     "license": "來源網站條款，請以原始來源頁為準",
-    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
    },
    "editorial": {
