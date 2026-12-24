@@ -37,12 +37,32 @@ class LicenseCleanupTest(unittest.TestCase):
             self.assertTrue(set(group).isdisjoint(
                 {"un_news", "un_europe", "un_africa"}))
 
+    def test_voa_removed(self):
+        ids = {s["id"] for s in un.SOURCE_CATALOG}
+        self.assertNotIn("voa", ids)
+        self.assertNotIn("voanews.com", un.ALLOWED_SOURCE_HOSTS)
+        self.assertIn("voa", un.RED_LICENSE_SOURCE_IDS)
+        self.assertIn("voanews.com", un.RED_LICENSE_HOSTS)
+        self.assertEqual(un.license_tier("voa"), "red")
+        self.assertEqual(un.license_metadata("voa")["action"], "disabled")
+        for group in un.SOURCE_FALLBACK_GROUPS.values():
+            self.assertNotIn("voa", group)
+
+    def test_moa_attribution_not_ogdl(self):
+        text, url = un.source_license({
+            "sourceId": "moa", "sourceName": "農業部",
+            "title": "測試", "publishedAt": "2026-12-25T00:00:00+08:00",
+        })
+        self.assertIn("農業部網站資料開放宣告", text)
+        self.assertNotIn("第1版", text)
+        self.assertIn("moa.gov.tw", url)
+
     def test_new_sources_present(self):
         ids = {s["id"] for s in un.SOURCE_CATALOG}
-        self.assertTrue({"govuk", "voa", "global_voices", "beehive"} <= ids)
+        self.assertTrue({"govuk", "global_voices", "beehive"} <= ids)
 
     def test_yellow_sources_are_facts_only(self):
-        for sid in ("mol",):
+        for sid in ("mol", "moa", "nstc"):
             self.assertEqual(un.license_tier(sid), "yellow")
             self.assertEqual(un.license_metadata(sid)["action"], "facts_only")
 
@@ -70,6 +90,10 @@ class LicenseCleanupTest(unittest.TestCase):
         data = json.loads((ROOT / "tests/fixtures/news14.json").read_text(encoding="utf-8"))
         stories = copy.deepcopy(data["newsList"])
         self.assertEqual(publish_gate(stories), [])
+        voa_stories = copy.deepcopy(data["newsList"])
+        voa_stories[7]["sourceId"] = "voa"
+        voa_stories[7]["url"] = "https://www.voanews.com/a/example"
+        self.assertTrue(any("紅燈" in e for e in publish_gate(voa_stories)))
         stories[7]["sourceId"] = "rnz_oceania"
         stories[7]["url"] = "https://www.rnz.co.nz/news/example"
         errors = publish_gate(stories)

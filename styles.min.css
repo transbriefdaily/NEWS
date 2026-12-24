@@ -206,3 +206,6 @@ body.has-player{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 .player button{flex-basis:40px;width:40px;min-width:40px;height:40px}
 body.has-player{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 }
+.license-note .license-link{color:inherit;text-decoration:underline}
+.gv-attribution{color:var(--muted);font-size:.85em;margin:4px 0}
+.gv-attribution a{color:inherit;text-decoration:underline}

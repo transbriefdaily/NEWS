@@ -241,11 +241,46 @@ def impact_html(item):
     en=f'<p lang="en">{esc(imp.get("en"))}</p>' if imp.get("en") else ""
     return f'<div class="impact-block"><strong>{label}</strong><p>{esc(imp.get("zh"))}</p>{en}</div>'
 
+def license_note_html(source: dict) -> str:
+    """右下授權標示：純文字風格，授權條款連結可點（非捷徑按鈕）。
+
+    CC BY / OGL / 政府資料開放授權顯名聲明都要求授權連結，
+    licenseUrl 必須顯示成連結才算標示完整。
+    """
+    lic = esc(source.get("license") or "依原始來源條款")
+    attr = esc(source.get("attribution") or source.get("name") or "")
+    url = str(source.get("licenseUrl") or "").strip()
+    link = ""
+    # 舊版資料 licenseUrl 可能等於原文網址，不得誤標為授權條款。
+    if url.startswith("https://") and url != str(source.get("url") or "").strip():
+        link = (f' · <a class="license-link" href="{esc(url)}" '
+                f'target="_blank" rel="noopener noreferrer">授權條款</a>')
+    return f'<small class="license-note">授權：{lic} · 署名：{attr}{link}</small>'
+
+
+def gv_top_attribution_html(item: dict) -> str:
+    """Global Voices 要求作者姓名＋原文連結在文章頂部（CC BY 3.0）。"""
+    source = item.get("source") or {}
+    if str(item.get("sourceId") or source.get("id") or "") != "global_voices":
+        return ""
+    author = str(source.get("author") or "").strip()
+    who = f"{esc(author)}／" if author else ""
+    url = str(source.get("url") or "").strip()
+    orig = (f' · <a href="{esc(url)}" target="_blank" '
+            f'rel="noopener noreferrer">原文</a>') if url.startswith("https://") else ""
+    lic_url = str(source.get("licenseUrl") or "").strip()
+    lic = (f' · <a href="{esc(lic_url)}" target="_blank" '
+           f'rel="noopener noreferrer">CC BY 3.0</a>') if lic_url.startswith("https://") else " · CC BY 3.0"
+    return (f'<p class="gv-attribution">來源：{who}Global Voices'
+            f'{orig}{lic}，經摘要改寫</p>')
+
+
 def card_html(data,item,big=True):
     idx=story_index(data,item); source=item["source"]
-    lic=f'<small class="license-note">授權：{esc(source.get("license") or "依原始來源條款")} · 署名：{esc(source.get("attribution") or source["name"])}</small>'
+    lic=license_note_html(source)
     return f"""<article class="story-row {"story-row--big" if big else "story-row--small"}"><div class="row-main">
 <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{"台灣區" if zone_of(item)=="taiwan" else "國際區"}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
+{gv_top_attribution_html(item)}
 <h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>
 <p class="row-summary">{esc(zh_summary(item))}</p>
 <details class="english-fold" lang="en"><summary>{esc(item["title"]["en"])}</summary><p>{esc(item["content"]["en"])}</p></details>
@@ -298,6 +333,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     next_label = "今日新聞" if idx == total else f"第{idx+1}則"
     body = f'''<article class="story-page">{brand_block()}
   <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
+  {gv_top_attribution_html(item)}
   <h1>{esc(item["title"]["zh"])}</h1>
   {fallback_note}
   <div class="play-all">
@@ -312,7 +348,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
   <footer class="story-source">
     <div class="story-source-row"><button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
     <a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank"><span class="source-name">{esc(source["name"])}</span> · 閱讀原文 ↗</a></div>
-    {f'<small class="license-note">授權：{esc(source["license"])} · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}
+    {license_note_html(source) if source.get("license") else ''}
   </footer>
 </article>
 <nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／{total}</span><a href="{next_href}">{next_label} →</a></nav>'''

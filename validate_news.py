@@ -21,7 +21,7 @@ REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 
 # Approved source hosts for NEW 14-story editions (2026-12-24 license
 # cleanup): red sources (BBC, RNZ, ABC Australia, Australian Health,
-# Brazil gov.br, UN News) are removed and must never publish again.
+# Brazil gov.br, UN News, VOA) are removed and must never publish again.
 # Keep in sync
 # with ALLOWED_SOURCE_HOSTS / SOURCE_LICENSE_METADATA in update_news.py.
 APPROVED_SOURCE_HOSTS = {
@@ -29,7 +29,7 @@ APPROVED_SOURCE_HOSTS = {
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
     "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
-    "beehive.govt.nz", "gov.uk", "voanews.com", "globalvoices.org",
+    "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }
 # Legacy 7-story transition edition already published before the cleanup
 # may still display (so tonight's deploy does not freeze the site);
@@ -42,7 +42,7 @@ LEGACY_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS | {
 DEFAULT_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS
 OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS
 RED_LICENSE_HOSTS = {
-    "news.un.org", "un.org",
+    "news.un.org", "un.org", "voanews.com",
     "rnz.co.nz", "abc.net.au", "health.gov.au", "gov.br",
     "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
 }
