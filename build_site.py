@@ -250,9 +250,27 @@ def license_note_html(source: dict) -> str:
     lic = esc(source.get("license") or "依原始來源條款")
     attr = esc(source.get("attribution") or source.get("name") or "")
     url = str(source.get("licenseUrl") or "").strip()
+    # 舊版資料 licenseUrl 可能等於原文網址，不得誤標為授權條款；
+    # 已知來源改用官方條款頁，未知來源不顯示連結。
+    if not url.startswith("https://") or url == str(source.get("url") or "").strip():
+        url = {
+            "tw_ey": "https://data.gov.tw/license",
+            "moea": "https://data.gov.tw/license",
+            "mohw": "https://data.gov.tw/license",
+            "moe": "https://data.gov.tw/license",
+            "mol": "https://data.gov.tw/license",
+            "nstc": "https://data.gov.tw/license",
+            "moa": "https://www.moa.gov.tw/ws.php?id=2446827",
+            "nasa": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "noaa": "https://www.noaa.gov/noaa-collections/photo-library",
+            "state_dept": "https://www.state.gov/copyright-information",
+            "dol": "https://www.dol.gov/general/aboutdol/copyright",
+            "govuk": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+            "global_voices": "https://globalvoices.org/about/global-voices-attribution-policy/",
+            "beehive": "https://www.beehive.govt.nz/copyright",
+        }.get(str(source.get("id") or ""), "")
     link = ""
-    # 舊版資料 licenseUrl 可能等於原文網址，不得誤標為授權條款。
-    if url.startswith("https://") and url != str(source.get("url") or "").strip():
+    if url.startswith("https://"):
         link = (f' · <a class="license-link" href="{esc(url)}" '
                 f'target="_blank" rel="noopener noreferrer">授權條款</a>')
     return f'<small class="license-note">授權：{lic} · 署名：{attr}{link}</small>'
