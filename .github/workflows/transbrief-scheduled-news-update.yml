@@ -2,9 +2,9 @@ name: TransBrief scheduled news update
 
 on:
   schedule:
-    - cron: "45 22 * * *"
-    - cron: "45 3 * * *"
-    - cron: "45 9 * * *"
+    - cron: "15 22 * * *"
+    - cron: "15 3 * * *"
+    - cron: "15 9 * * *"
   workflow_dispatch:
 
 permissions:
