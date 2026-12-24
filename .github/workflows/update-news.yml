@@ -68,6 +68,9 @@ jobs:
           fi
           git add "${news_pages[@]}"
           [ -e yesterday.html ] && git add yesterday.html
+          [ -e taiwan.html ] && git add taiwan.html
+          [ -e international.html ] && git add international.html
+          [ -e today.html ] && git add today.html
           if git diff --cached --quiet; then
             echo "本次沒有新的可提交內容，不建立空提交。"
             exit 0
