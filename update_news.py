@@ -464,6 +464,22 @@ def clean_zh_text(value: object) -> str:
     return text
 
 
+def _is_zh_text(value: object) -> bool:
+    """True when text is predominantly Chinese (not English original)."""
+    text = str(value or "")
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", text))
+    latin = len(re.findall(r"[A-Za-z]", text))
+    return cjk >= 4 and cjk >= latin
+
+
+def _zh_summary_from(body: str, title: str) -> str:
+    """Derive a Chinese summary from Chinese body text."""
+    first = re.split(r"。", str(body or ""))[0].strip()
+    if _is_zh_text(first):
+        return first + "。" if len(first) <= 110 else first[:110].rstrip("，、；：") + "。"
+    return (title + "。") if _is_zh_text(title) else "本則新聞重點請看內文。"
+
+
 def source_license(source: dict[str, str]) -> tuple[str, str]:
     host = (urllib.parse.urlparse(source.get("url", "")).hostname or "").lower()
     if host.endswith("wikinews.org"):
@@ -1281,10 +1297,22 @@ def main() -> int:
                 continue
             used_titles.add(dedupe_key)
 
-            zh_summary = clean_zh_text(item.get("summary") or src["description"])
-            en_summary = str(item.get("enSummary") or src["description"]).strip()
-            zh_body = clean_zh_text(item.get("zhContent") or zh_summary)
-            en_body = str(item.get("enContent") or en_summary).strip()
+            # Never let the English source description fill a zh field:
+            # the model sometimes returns summary in English (or omits
+            # it), which previously published English text as the
+            # Chinese summary on the home/today/impact pages.
+            zh_body = clean_zh_text(item.get("zhContent") or "")
+            zh_summary = clean_zh_text(item.get("summary") or "")
+            if not _is_zh_text(zh_summary):
+                zh_summary = _zh_summary_from(zh_body, zh_title)
+            if not _is_zh_text(zh_body):
+                zh_body = zh_summary
+            en_summary = str(item.get("enSummary") or "").strip()
+            if not en_summary or _is_zh_text(en_summary):
+                en_summary = str(src["description"] or en_title).strip()
+            en_body = str(item.get("enContent") or "").strip()
+            if not en_body or _is_zh_text(en_body):
+                en_body = en_summary
             source_name = str(src["sourceName"]).strip()
             raw_url = str(src.get("url") or "").strip()
             source_url = raw_url if _is_allowed_https_url(raw_url) else "https://www.nasa.gov/news-release/feed/"
@@ -1415,9 +1443,11 @@ def main() -> int:
         story = by_topic.get(label)
         section = str(impact.get(key) or "")
         causal = any(w in section for w in ("因為", "透過", "導致", "影響", "傳導", "無直接"))
-        if not (_references(section, story) and causal and len(section) >= 30):
+        if not (_references(section, story) and causal and len(section) >= 30 and _is_zh_text(section)):
             if story:
                 summary = str(story.get("summary", {}).get("zh", "")).strip()
+                if not _is_zh_text(summary):
+                    summary = ""
                 openings = {
                     "security": "【間接影響】「{title}」影響區域安全與供應鏈風險，",
                     "energy": "【間接影響】「{title}」與能源供應和物價有關，",

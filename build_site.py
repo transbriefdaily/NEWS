@@ -66,6 +66,24 @@ def esc(value: object) -> str:
     return html.escape("" if value is None else str(value), quote=True)
 
 
+def zh_summary(item: dict) -> str:
+    """Chinese summary, deriving from Chinese body if data is English.
+
+    Guards against editions/fallback stories whose summary.zh was
+    filled with the English source description.
+    """
+    summary = str(item.get("summary", {}).get("zh", "")).strip()
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", summary))
+    latin = len(re.findall(r"[A-Za-z]", summary))
+    if cjk >= 4 and cjk >= latin:
+        return summary
+    body = str(item.get("content", {}).get("zh", ""))
+    first = re.split(r"。", body)[0].strip()
+    if len(re.findall(r"[\u4e00-\u9fff]", first)) >= 4:
+        return first + "。" if len(first) <= 110 else first[:110].rstrip("，、；：") + "。"
+    return str(item.get("title", {}).get("zh", "")).strip()
+
+
 def speech_paragraphs(value: str) -> str:
     normalized = str(value).replace("\r\n", "\n").replace("\r", "\n")
     blocks = re.split(r"\n\s*\n", normalized)
@@ -191,7 +209,7 @@ def render_home(data: dict) -> str:
   <div class="row-main">
     <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(source["name"])}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
     <h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>
-    <p class="row-summary">{esc(item["summary"]["zh"])}</p>
+    <p class="row-summary">{esc(zh_summary(item))}</p>
   </div>
 </article>''')
     fallback_note = "" if not data.get("fallbackUsed") else f'<span class="fallback-badge">本版有 {int(data.get("fallbackCount") or 0)} 則為最近成功版本補位</span>'
@@ -211,7 +229,7 @@ def render_home(data: dict) -> str:
 def render_story(data: dict, idx: int, item: dict) -> str:
     source = item["source"]
     fallback_note = '<p class="fallback-notice" role="status">本則為最近成功版本補位新聞，並非本時段新抓取內容。</p>' if item.get("isFallback") else ""
-    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": item["summary"]["zh"], "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
+    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": zh_summary(item), "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
     prev_href = "index.html" if idx == 1 else f"news-{idx - 1}.html"
     prev_label = "首頁" if idx == 1 else ORDINALS[idx - 2]
     next_href = "impact.html" if idx == 7 else f"news-{idx + 1}.html"
@@ -235,7 +253,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
   </footer>
 </article>
 <nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／7</span><a href="{next_href}">{next_label} →</a></nav>'''
-    return page_shell(f"譯界簡報 TransBrief｜{item['title']['zh']}", item["summary"]["zh"], body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
+    return page_shell(f"譯界簡報 TransBrief｜{item['title']['zh']}", zh_summary(item), body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
 
 def render_impact(data: dict) -> str:
     impact = data["taiwanImpact"]
@@ -268,10 +286,15 @@ def render_impact(data: dict) -> str:
 
 def render_today(data: dict) -> str:
     cards = "".join(
-        f'<article class="impact-card"><span>{esc(category_label(item))}</span><h2><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h2><p>{esc(item["summary"]["zh"])}</p></article>'
+        f'<article class="impact-card"><span>{esc(category_label(item))}</span>'
+        f'<h2><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h2>'
+        f'<p>{esc(zh_summary(item))}</p>'
+        f'<details class="english-fold" lang="en"><summary>{esc(item["title"]["en"])}</summary><p>{esc(item["summary"]["en"])}</p></details>'
+        f'<div class="play-all"><button type="button" class="play-all-button" data-play-track="{idx - 1}" data-play-lang="zh">▶ 中文旁白</button>'
+        f'<button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-lang="en">▶ English</button></div></article>'
         for idx, item in enumerate(data["newsList"], 1)
     )
-    body = f"""<section class="story-page"><p class="eyebrow">TODAY · 今日重點</p><h1>今日重點</h1><p>{esc(data.get("hook") or "")}</p><div class="impact-grid">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a href="index.html">首頁</a>，台灣影響看<a href="impact.html">台灣影響</a>。</p></section>"""
+    body = f"""<section class="story-page"><p class="eyebrow">TODAY · 今日重點</p><h1>今日重點</h1><p>{esc(data.get("hook") or "")}</p><div class="play-all"><button type="button" class="play-all-button" data-play-all="zh">▶ 播放本版中文</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button></div><div class="impact-grid">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a href="index.html">首頁</a>，台灣影響看<a href="impact.html">台灣影響</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜今日重點", "今日重點：七則國際與台灣新聞一頁看懂，附台灣影響。", body, "today", "/today.html", data["editionDate"])
 
 
@@ -324,7 +347,7 @@ def render_feed(data: dict) -> str:
             f"  <item><title>{esc(item['title']['zh'])}</title>"
             f"<link>{PUBLIC_ORIGIN}news-{idx}.html</link>"
             f"<guid>{PUBLIC_ORIGIN}news-{idx}.html#{esc(data['editionDate'])}</guid>"
-            f"<description>{esc(item['summary']['zh'])}</description>"
+            f"<description>{esc(zh_summary(item))}</description>"
             f"<category>{esc(category_label(item))}</category></item>"
         )
     return (
