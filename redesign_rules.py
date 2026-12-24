@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""redesign-v2 純邏輯：分區、排序、鉤子、2+1、影響隱藏、發布門檻。"""
+from __future__ import annotations
+import re
+from datetime import datetime, timezone, timedelta
+
+CATEGORIES = ["安全與外交","能源與物價","金融與貿易","科技與供應鏈","氣候與災害","健康與社會","文化與生活"]
+TAIWAN_SOURCE_IDS = {"tw_ey","moea","nstc","moa","mol","mohw","moe"}
+CATEGORY_KEYWORDS = {
+ "安全與外交": r"外交|國防|軍事|戰|安全|聯合國|使館|台海|飛彈|演習|summit|diplomat|military|security|war",
+ "能源與物價": r"油價|電價|能源|物價|通膨|汽油|天然氣|oil|energy|price|inflation|gas",
+ "金融與貿易": r"股|匯率|關稅|貿易|金融|銀行|貸款|出口|進口|tariff|trade|bank|stock|market",
+ "科技與供應鏈": r"晶片|半導體|科技|人工智慧|供應鏈|台積電|chip|semiconductor|technology|supply",
+ "氣候與災害": r"颱風|地震|洪水|氣候|災害|豪雨|寒流|storm|flood|climate|earthquake|weather",
+ "健康與社會": r"健康|醫療|疾病|疫情|社會|教育|勞工|health|disease|hospital|social",
+ "文化與生活": r"文化|影展|生活|旅遊|節慶|運動|culture|film|travel|festival|sport",
+}
+def zone_of(story):
+    if story.get("zone") in ("taiwan","international"): return story["zone"]
+    if str(story.get("sourceId") or "") in TAIWAN_SOURCE_IDS: return "taiwan"
+    if str(story.get("region") or "").upper()=="TW": return "taiwan"
+    return "international"
+def importance(story):
+    try: return max(1,min(5,int(story.get("importance") or 3)))
+    except Exception: return 3
+def impact_score(story):
+    imp=story.get("impact") or {}
+    kind=str(imp.get("kind") or "")
+    base={"direct":3,"indirect":2,"local":3,"none":0}.get(kind,1)
+    return base*10+importance(story)
+def category_fit(story):
+    cat=str((story.get("category") or {}).get("zh") or "")
+    title=str((story.get("title") or {}).get("zh") or "")+" "+str((story.get("title") or {}).get("en") or "")
+    pat=CATEGORY_KEYWORDS.get(cat)
+    return bool(pat and re.search(pat,title,re.I))
+def sort_zone(stories, zone):
+    items=[s for s in stories if zone_of(s)==zone]
+    if zone=="taiwan":
+        return sorted(items,key=lambda s:(-importance(s),-int(category_fit(s))))
+    return sorted(items,key=lambda s:(-impact_score(s),-int(category_fit(s)),-importance(s)))
+def split_zones(stories):
+    return sort_zone(stories,"taiwan"), sort_zone(stories,"international")
+def pick_hook(stories):
+    tw,intl=split_zones(stories)
+    lead=(tw or intl or [None])[0]
+    if not lead: return "",""
+    zh=str(lead["title"]["zh"]).rstrip("。")
+    en=str(lead["title"]["en"]).rstrip(".")
+    return f"{zh}，「這對台灣有什麼影響？」", f"{en}, \u201cWhat does it mean for Taiwan?\u201d"
+def pick_home_big(stories):
+    """台灣2+國際1；第二則台灣重要度<3 改台灣1+國際2。"""
+    tw,intl=split_zones(stories)
+    if len(tw)>=2 and importance(tw[1])>=3:
+        return tw[:2]+intl[:1]
+    return tw[:1]+intl[:2]
+def impact_visible(story):
+    imp=story.get("impact") or {}
+    if imp.get("relevant") is False: return False
+    if str(imp.get("kind") or "")=="none": return False
+    zh=str(imp.get("zh") or "").strip()
+    return bool(zh) and not zh.startswith("【無直接關聯】")
+def is_fresh(published_iso, now=None, hours=48):
+    try:
+        p=datetime.fromisoformat(str(published_iso).replace("Z","+00:00"))
+        if p.tzinfo is None: p=p.replace(tzinfo=timezone(timedelta(hours=8)))
+    except Exception: return False
+    now=now or datetime.now(timezone(timedelta(hours=8)))
+    return timedelta(0) <= (now-p) <= timedelta(hours=hours) or (now-p) < timedelta(0)
+def dedupe(candidates, previous_urls=()):
+    seen={str(u).strip().lower() for u in previous_urls}
+    out=[]
+    for c in candidates:
+        url=str(c.get("url") or (c.get("source") or {}).get("url") or "").strip().lower()
+        title=str(c.get("title") if isinstance(c.get("title"),str) else (c.get("title") or {}).get("zh") or "").strip().lower()
+        if not url or url in seen or (title and title in seen): continue
+        seen.add(url); 
+        if title: seen.add(title)
+        out.append(c)
+    return out
+def publish_gate(stories):
+    errors=[]
+    tw,intl=split_zones(stories)
+    if len(tw)!=7: errors.append(f"台灣區必須7則，目前{len(tw)}")
+    if len(intl)!=7: errors.append(f"國際區必須7則，目前{len(intl)}")
+    urls=[str(s.get("url") or (s.get("source") or {}).get("url") or "") for s in stories]
+    if len(set(urls))!=len(urls): errors.append("原文網址重複")
+    for i,s in enumerate(stories,1):
+        cat=str((s.get("category") or {}).get("zh") or "")
+        if cat not in CATEGORIES: errors.append(f"第{i}則分類不在七類：{cat}")
+        en=str((s.get("content") or {}).get("en") or "")
+        if re.search(r"[\u4e00-\u9fff]",en): errors.append(f"第{i}則英文混中文")
+        if "\ufffd" in str(s): errors.append(f"第{i}則亂碼")
+        if not urls[i-1].startswith("https://"): errors.append(f"第{i}則原文網址無效")
+    return errors

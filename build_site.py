@@ -13,6 +13,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from validate_news import validate
+from redesign_rules import split_zones, pick_hook, pick_home_big, impact_visible, zone_of
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "news.json"
@@ -33,6 +34,7 @@ ORDINALS = (
 TOTAL_PAGES = 9
 REGION_LABELS = {
     "tw_ey": "台灣", "moea": "台灣", "nstc": "台灣", "moa": "台灣",
+    "mol": "台灣", "mohw": "台灣", "moe": "台灣",
     "bbc_china": "中國", "wikinews_zh": "中國",
 }
 CONTINENT_LABELS = {
@@ -129,7 +131,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("today", "today.html", "今日重點"), ("impact", "impact.html", "台灣影響"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
+    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""
@@ -144,25 +146,13 @@ PLAYLIST: list[dict] = []
 
 def set_playlist(data: dict) -> None:
     global PLAYLIST
-    tracks = []
-    for idx, item in enumerate(data["newsList"], 1):
-        tracks.append({
-            "title": item["title"]["zh"],
-            "titleEn": item["title"]["en"],
-            "region": region_label(item),
-            "zh": f"assets/audio/news-{idx}-zh.mp3",
-            "en": f"assets/audio/news-{idx}-en.mp3",
-            "href": f"news-{idx}.html",
-        })
-    tracks.append({
-        "title": "台灣視角與在地影響",
-        "titleEn": "Taiwan lens and local impact",
-        "region": "台灣影響",
-        "zh": "assets/audio/impact-zh.mp3",
-        "en": "assets/audio/impact-en.mp3",
-        "href": "impact.html",
-    })
-    PLAYLIST = tracks
+    PLAYLIST = [{
+        "title": item["title"]["zh"], "titleEn": item["title"]["en"],
+        "region": "台灣區" if zone_of(item)=="taiwan" else "國際區",
+        "zhText": f"{item['title']['zh']}。{item['content']['zh']}",
+        "enText": f"{item['title']['en']}. {item['content']['en']}",
+        "href": f"news-{idx}.html",
+    } for idx, item in enumerate(data["newsList"], 1)]
 
 
 def player_html() -> str:
@@ -171,7 +161,7 @@ def player_html() -> str:
   <button type="button" class="player-main" id="player-toggle" aria-label="播放或暫停">▶</button>
   <div class="player-info"><strong id="player-title">本版新聞</strong><span id="player-meta"></span>
   <input type="range" id="player-progress" min="0" max="100" value="0" aria-label="播放進度"></div>
-  <button type="button" id="player-prev" aria-label="上一則">⏮</button>
+  <select id="player-jump" aria-label="跳到第幾則"></select><button type="button" id="player-prev" aria-label="上一則">⏮</button>
   <button type="button" id="player-next" aria-label="下一則">⏭</button>
   <button type="button" id="player-speed" aria-label="播放速度">1×</button>
   <button type="button" id="player-lang" aria-label="切換語言">EN</button>
@@ -240,48 +230,73 @@ def clean_impact(text: str) -> str:
         t += "。"
     return t
 
+def story_index(data,item):
+    return data["newsList"].index(item)+1
+
+def impact_html(item):
+    if not impact_visible(item): return ""
+    imp=item.get("impact") or {}; zone=zone_of(item)
+    if zone=="taiwan": label="在地影響 · Local impact"
+    else: label="台灣影響（直接） · Taiwan impact (direct)" if imp.get("kind")=="direct" else "台灣影響（間接） · Taiwan impact (indirect)"
+    en=f'<p lang="en">{esc(imp.get("en"))}</p>' if imp.get("en") else ""
+    return f'<div class="impact-block"><strong>{label}</strong><p>{esc(imp.get("zh"))}</p>{en}</div>'
+
+def card_html(data,item,big=True):
+    idx=story_index(data,item); source=item["source"]
+    lic=f'<small class="license-note">授權：{esc(source.get("license") or "依原始來源條款")} · 署名：{esc(source.get("attribution") or source["name"])}</small>'
+    return f"""<article class="story-row {"story-row--big" if big else "story-row--small"}"><div class="row-main">
+<p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{"台灣區" if zone_of(item)=="taiwan" else "國際區"}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
+<h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>
+<p class="row-summary">{esc(zh_summary(item))}</p>
+<details class="english-fold" lang="en"><summary>{esc(item["title"]["en"])}</summary><p>{esc(item["content"]["en"])}</p></details>
+{impact_html(item)}
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-lang="zh">▶ 中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-lang="en">▶ English</button></div>
+<p class="row-actions"><span class="source-name">{esc(source["name"])}</span>{source_button(item)}</p>{lic}</div></article>"""
+
+def folded_section(data,items,label,uid):
+    first="".join(card_html(data,x,True) for x in items[:3])
+    rest="".join(card_html(data,x,False) for x in items[3:])
+    if not rest: return f'<div class="story-list">{first}</div>'
+    return f"""<div class="story-list">{first}<div id="{uid}" hidden>{rest}</div>
+<button type="button" class="expand-more" data-expand-more="{uid}" aria-expanded="false">展開{label}其餘 {len(items[3:])} 則 ▾</button></div>"""
+
+def brand_block():
+    return '<p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p>'
+
 def render_home(data: dict) -> str:
-    rows = []
-    big_count = max(1, min(len(hook_items(data)) or 3, len(data["newsList"])))
-    for idx, item in enumerate(data["newsList"][:big_count], 1):
-        source = item["source"]
-        size_class = "story-row--big"
-        rows.append(f'''<article class="story-row {size_class}">
-  <button type="button" class="row-play" data-play-brief-track="{idx - 1}" aria-label="播放第{idx}則標題與摘要">▶</button>
-  <div class="row-main">
-    <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
-    <h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>
-    <p class="row-summary">{esc(zh_summary(item))}</p>
-    <p class="row-actions"><span class="source-name">{esc(source["name"])}</span>{source_button(item)}</p>
-  </div>
-</article>''')
-    brief = [{"zh": f"{item['title']['zh']}。{zh_summary(item)}", "en": f"{item['title']['en']}. {str(item.get('summary', {}).get('en', '')).strip()}"} for item in data["newsList"][:big_count]]
-    brief_json = json.dumps(brief, ensure_ascii=False).replace("</", "<\\/")
-    fallback_note = "" if not data.get("fallbackUsed") else f'<span class="fallback-badge">本版有 {int(data.get("fallbackCount") or 0)} 則為最近成功版本補位</span>'
-    body = f'''<section class="hero hero-compact">
-  <p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p>
-  <h1 class="visually-hidden">{esc(data["newsList"][0]["title"]["zh"])}</h1>{home_hook_html(data)}
-  <div class="meta"><span>最後更新：{esc(format_taipei_time(data["updatedAt"]))}</span>{fallback_note}</div>
-  <div class="play-all">
-    <button type="button" class="play-all-button play-all-en" data-play-brief="zh">▶ 播放中文</button>
-    <button type="button" class="play-all-button play-all-en" data-play-brief="en">▶ Play in English</button>
-    <a class="hl-link" href="impact.html">台灣影響 →</a>{YESTERDAY_LINK}
-  </div>
-</section>
-<section class="story-list" aria-label="本版重要新聞">{"".join(rows)}</section>
-<nav class="home-entries" aria-label="更多內容"><a class="hl-link" href="today.html">今日重點：全部七則詳細 →</a><a class="hl-link" href="impact.html">台灣影響 →</a></nav>
-<script type="application/json" id="brief-data">{brief_json}</script>'''
-    return page_shell("譯界簡報 TransBrief｜全球新聞與台灣影響速覽｜每日更新", "譯界簡報 TransBrief以繁體中文整理全球焦點新聞，提供中英文摘要、完整新聞內容、語音朗讀與台灣影響分析。", body, "home", "/", data["editionDate"])
+    big=pick_home_big(data["newsList"]); hook_zh,hook_en=pick_hook(data["newsList"])
+    lead_idx=story_index(data,big[0]) if big else 1
+    rows="".join(card_html(data,x,True) for x in big)
+    brief=[{"zh":f"{x['title']['zh']}。{zh_summary(x)}","en":f"{x['title']['en']}. {x.get('summary',{}).get('en','')}"} for x in big]
+    brief_json=json.dumps(brief,ensure_ascii=False).replace("</","<\/")
+    body=f"""<section class="hero hero-compact">{brand_block()}
+<a class="home-hook" href="news-{lead_idx}.html"><span class="home-hook-zh">{esc(hook_zh)}</span><span class="home-hook-en" lang="en">{esc(hook_en)}</span></a>
+<div class="meta"><span>最後更新：{esc(format_taipei_time(data["updatedAt"]))}</span></div>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-brief="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-brief="en">▶ Play in English</button>{YESTERDAY_LINK}</div></section>
+<section class="story-list" aria-label="本版重要新聞">{rows}</section>
+<nav class="home-entries"><a class="hl-link" href="taiwan.html">台灣區：{len(split_zones(data["newsList"])[0])}則詳細 →</a><a class="hl-link" href="international.html">國際區：{len(split_zones(data["newsList"])[1])}則詳細 →</a><a class="hl-link" href="today.html">今日新聞 · TODAY：全部{len(data["newsList"])}則詳細，看這裡 →</a></nav>
+<script type="application/json" id="brief-data">{brief_json}</script>"""
+    return page_shell("譯界簡報 TransBrief｜台灣區與國際區新聞｜每日更新","台灣區與國際區十四則中英文新聞，附在地與台灣影響。",body,"home","/",data["editionDate"])
+
+def render_zone(data: dict, zone: str) -> str:
+    tw,intl=split_zones(data["newsList"]); items=tw if zone=="taiwan" else intl
+    label="台灣區" if zone=="taiwan" else "國際區"; en="TAIWAN" if zone=="taiwan" else "INTERNATIONAL"
+    start=story_index(data,items[0])-1 if items else 0
+    body=f"""<section class="story-page story-page--wide">{brand_block()}<p class="eyebrow page-title-eyebrow">{label} · {en}</p>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-lang="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-lang="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
+{folded_section(data,items,label,zone+"-more")}</section>"""
+    return page_shell(f"譯界簡報 TransBrief｜{label}",f"{label}七則詳細新聞。",body,zone,f"/{zone}.html",data["editionDate"])
 
 def render_story(data: dict, idx: int, item: dict) -> str:
     source = item["source"]
     fallback_note = '<p class="fallback-notice" role="status">本則為最近成功版本補位新聞，並非本時段新抓取內容。</p>' if item.get("isFallback") else ""
     article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": zh_summary(item), "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
     prev_href = "index.html" if idx == 1 else f"news-{idx - 1}.html"
-    prev_label = "首頁" if idx == 1 else ORDINALS[idx - 2]
-    next_href = "impact.html" if idx == 7 else f"news-{idx + 1}.html"
-    next_label = "台灣影響" if idx == 7 else ORDINALS[idx]
-    body = f'''<article class="story-page">
+    prev_label = "首頁" if idx == 1 else f"第{idx-1}則"
+    total = len(data["newsList"])
+    next_href = "today.html" if idx == total else f"news-{idx + 1}.html"
+    next_label = "今日新聞" if idx == total else f"第{idx+1}則"
+    body = f'''<article class="story-page">{brand_block()}
   <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
   <h1>{esc(item["title"]["zh"])}</h1>
   {fallback_note}
@@ -293,64 +308,33 @@ def render_story(data: dict, idx: int, item: dict) -> str:
   <details class="english-fold" lang="en" open><summary>英文原文（本站取得內容）：{esc(item["title"]["en"])}</summary>
     <div class="article-block">{speech_paragraphs(item["content"]["en"])}</div>
     <p class="en-note">本站取得之英文內容如上；部分來源僅提供摘要或節錄，全文請點下方「閱讀原文」至原始來源閱讀。</p>
-  </details>
+  </details>{impact_html(item)}
   <footer class="story-source">
     <div class="story-source-row"><button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
     <a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank"><span class="source-name">{esc(source["name"])}</span> · 閱讀原文 ↗</a></div>
     {f'<small class="license-note">授權：{esc(source["license"])} · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}
   </footer>
 </article>
-<nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／7</span><a href="{next_href}">{next_label} →</a></nav>'''
+<nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／{total}</span><a href="{next_href}">{next_label} →</a></nav>'''
     return page_shell(f"譯界簡報 TransBrief｜{item['title']['zh']}", zh_summary(item), body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
 
 def render_impact(data: dict) -> str:
-    impact = data["taiwanImpact"]
-    english = data.get("taiwanImpactEn") or {}
-    cards = "".join(
-        f'''<article class="impact-card impact-card--wide"><span>{label}</span><p>{esc(clean_impact(impact[key]))}</p>
-        {f'<details class="english-fold" lang="en"><summary>English</summary><p>{esc(english[key])}</p></details>' if english.get(key) else ''}
-        </article>'''
-        for key, label in (("security", "安全與外交"), ("energy", "能源與物價"), ("finance", "金融市場"), ("tech", "科技與供應鏈"))
-        # Hide topics with no Taiwan link instead of showing filler.
-        if not str(impact.get(key) or "").startswith("【無直接關聯】")
-    )
-    if not cards:
-        cards = '<article class="impact-card"><p>本版新聞對台灣無直接影響。</p></article>' 
-    body = f'''<section class="story-page">
-  <p class="eyebrow impact-eyebrow">在地影響 · TAIWAN LENS</p>
-  <h1>今天的國際變化，如何影響台灣？</h1>
-  <div class="play-all">
-    <button type="button" class="play-all-button play-all-en" data-play-track="7" data-play-lang="zh">▶ 中文</button>
-    <button type="button" class="play-all-button play-all-en" data-play-track="7" data-play-lang="en">▶ English</button>{YESTERDAY_LINK}
-  </div>
-  <div class="impact-grid">{cards}</div><article class="conclusion"><span>昨日重點短片</span><p>每天一分鐘，看懂國際新聞對台灣的影響。</p><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ 到 YouTube 看短片</a></article>
-  <article class="conclusion conclusion--plain"><span>編輯室結語</span><p>{esc(impact["conclusion"])}</p>
-  {f'<p class="conclusion-en" lang="en">{esc(english["conclusion"])}</p>' if english.get("conclusion") else ''}
-  </article>
-</section>
-<nav class="page-pagination" aria-label="台灣影響導覽"><a href="news-7.html">← 第七則</a><a href="index.html">回到首頁</a></nav>'''
-    return page_shell("譯界簡報 TransBrief｜台灣視角與在地影響", "整理今日國際新聞對台灣安全、能源、金融與科技供應鏈的觀察。", body, "impact", "/impact.html", data["editionDate"])
+    body='<section class="story-page">'+brand_block()+'<p>台灣影響已併入國際區每則新聞。</p><p><a class="hl-link" href="international.html">前往國際區 →</a></p></section><meta http-equiv="refresh" content="0; url=international.html">'
+    return page_shell("譯界簡報 TransBrief｜國際區","台灣影響已併入國際區。",body,"international","/impact.html",data["editionDate"])
 
 
 def render_today(data: dict) -> str:
-    big_count = max(1, min(len(hook_items(data)) or 3, len(data["newsList"])))
-    cards = "".join(
-        f'<article class="story-row {"story-row--big" if idx <= big_count else "story-row--small"}"><div class="row-main">'
-        f'<p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span></p>'
-        f'<h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>'
-        f'<p class="row-summary">{esc(zh_summary(item))}</p>'
-        f'<details class="english-fold" lang="en"><summary>{esc(item["title"]["en"])}</summary><p>{esc(item["content"]["en"])}</p><p class="en-note">本站取得之英文內容如上；部分來源僅提供摘要或節錄，全文請點「閱讀原文」。</p></details>'
-        f'<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-lang="zh">▶ 中文</button>'
-        f'<button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-lang="en">▶ English</button></div>'
-        f'<p class="row-actions"><span class="source-name">{esc(item["source"]["name"])}</span>{source_button(item)}</p></div></article>'
-        for idx, item in enumerate(data["newsList"], 1)
-    )
-    body = f"""<section class="story-page story-page--wide"><p class="eyebrow page-title-eyebrow">今日重點 · TODAY</p><h1 class="visually-hidden">今日重點</h1>{hook_html(data)}<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-all="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>{YESTERDAY_LINK}</div><div class="story-list">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a class="hl-link" href="index.html">首頁</a>，台灣影響看<a class="hl-link" href="impact.html">台灣影響</a>。</p></section>"""
-    return page_shell("譯界簡報 TransBrief｜今日重點", "今日重點：七則國際與台灣新聞一頁看懂，附台灣影響。", body, "today", "/today.html", data["editionDate"])
+    tw,intl=split_zones(data["newsList"])
+    body=f"""<section class="story-page story-page--wide">{brand_block()}<p class="eyebrow page-title-eyebrow">今日新聞 · TODAY</p>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-all="zh">▶ 播放中文（十四則）</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
+<h2>台灣區 · TAIWAN</h2>{folded_section(data,tw,"台灣區","today-taiwan-more")}
+<h2>國際區 · INTERNATIONAL</h2>{folded_section(data,intl,"國際區","today-international-more")}
+<p>也可以分開看<a class="hl-link" href="taiwan.html">台灣區</a>與<a class="hl-link" href="international.html">國際區</a>。</p></section>"""
+    return page_shell("譯界簡報 TransBrief｜今日新聞","今日新聞十四則：台灣區7則與國際區7則。",body,"today","/today.html",data["editionDate"])
 
 
 def render_yesterday(data: dict) -> str:
-    body = """<section class="story-page"><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORT</p><h1 class="visually-hidden">昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button yt-button-big" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button social-button-small" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button social-button-small" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a></div><p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
+    body = """<section class="story-page"><p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORT</p><h1 class="visually-hidden">昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button yt-button-big" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button social-button-small" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button social-button-small" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a></div><p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
@@ -382,7 +366,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, 8)] + ["impact.html", "support.html", "yesterday.html"]
+    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
@@ -428,16 +412,18 @@ def main() -> int:
         write_atomically(ROOT / "support.html", render_support(data))
         write_atomically(ROOT / "yesterday.html", render_yesterday(data))
         write_atomically(ROOT / "today.html", render_today(data))
+        write_atomically(ROOT / "taiwan.html", render_zone(data, "taiwan"))
+        write_atomically(ROOT / "international.html", render_zone(data, "international"))
         write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         write_atomically(ROOT / "feed.xml", render_feed(data))
-        routes = {"routes": [{"path": "/", "title": "譯界簡報 TransBrief首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/today.html", "title": "今日重點"}, {"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報 TransBrief"}]}
+        routes = {"routes": [{"path": "/", "title": "首頁"}, {"path": "/taiwan.html", "title": "台灣區"}, {"path": "/international.html", "title": "國際區"}, {"path": "/today.html", "title": "今日新聞"}, {"path": "/yesterday.html", "title": "昨日短片"}, {"path": "/support.html", "title": "支持"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")
         write_atomically(ROOT / "public" / "manus-routes.json", route_json + "\n")
     except (RuntimeError, OSError) as exc:
         print(f"FAIL: 無法產生網站：{exc}")
         return 1
-    print("PASS: generated index.html, news-1.html..news-7.html, impact.html, support.html")
+    print(f"PASS: generated 6 pages + news-1..{len(data['newsList'])}")
     return 0
 
 

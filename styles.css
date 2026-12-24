@@ -176,3 +176,10 @@ html[data-font="large"] body,html[data-font="xlarge"] body{font-size:1rem}
 @media(max-width:520px){.brand-eyebrow{font-size:1.7rem}}
 
 .home-entries{display:flex;flex-wrap:wrap;gap:18px;margin:6px 0 44px}
+.expand-more{display:block;width:100%;padding:14px;margin:8px 0 18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,189,46,.12);color:#ffbd2e;font-size:1rem;font-weight:800;cursor:pointer}
+.impact-block{margin:12px 0;padding:12px 14px;border-left:4px solid #ffbd2e;background:rgba(255,189,46,.08);border-radius:10px}
+.impact-block strong{color:#ffbd2e}.row-actions{display:flex;justify-content:flex-end;gap:10px;align-items:center;text-align:right}
+.license-note{display:block;text-align:right;color:var(--muted);margin-top:6px}
+#player-jump{max-width:110px}
+
+@media(max-width:520px){.site-nav{gap:2px;overflow-x:visible}.nav-link{padding:6px 5px;font-size:.68rem}}
