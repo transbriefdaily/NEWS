@@ -14,9 +14,10 @@ TOPICS = [label[0] for label in un.TOPIC_LABELS.values()]
 CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania", "Asia"]
 
 
-def story(i, topic=None, continent=None, source=None):
+def story(i, topic=None, continent=None, source=None, zone=None):
     return {
         "id": f"s{i}", "sourceId": source or f"src{i}",
+        "zone": zone or ("taiwan" if i < 7 else "international"),
         "url": f"https://www.nasa.gov/news/{i}",
         "category": {"zh": topic or TOPICS[i % 7], "en": "x"},
         "continent": continent or CONTINENTS[i % 7],
@@ -53,29 +54,46 @@ class BackoffTests(unittest.TestCase):
 
 class FallbackTests(unittest.TestCase):
     def test_topic_first_beats_continent(self):
-        # Existing 4 stories cover 4 topics / 3 continents; the 12-21
-        # failure filled continents and ended with only 4 topics.
-        existing = [story(i, TOPICS[i], CONTINENTS[i]) for i in range(4)]
+        # 14-story set: existing 11 (台灣5+國際6), need 台灣2+國際1.
+        existing = [story(i, TOPICS[i % 7], CONTINENTS[i % 7],
+                          zone="taiwan" if i < 5 else "international")
+                    for i in range(11)]
         candidates = [
-            candidate(10, TOPICS[0], "Oceania"),       # new continent, old topic
-            candidate(11, TOPICS[4], "Asia"),
-            candidate(12, TOPICS[5], "Europe"),
-            candidate(13, TOPICS[6], "Africa"),
+            candidate(20, TOPICS[0], "Oceania"),       # new continent, old topic
+            candidate(21, TOPICS[4], "Asia"),
+            candidate(22, TOPICS[5], "Europe"),
+            candidate(23, TOPICS[6], "Africa"),
         ]
+        # candidate() defaults zone by index>=7 -> international; make
+        # two of them Taiwan-zone fillers.
+        candidates[1]["_filler"]["zone"] = "taiwan"
+        candidates[2]["_filler"]["zone"] = "taiwan"
         fillers = un.select_fallback_candidates(existing, candidates, 3)
         self.assertEqual(len(fillers), 3)
+        zones = [un.zone_of_story(s) for s in existing + fillers]
+        self.assertEqual((zones.count("taiwan"), zones.count("international")), (7, 7))
         topics = {un._category_zh(s) for s in existing + fillers}
         self.assertGreaterEqual(len(topics), 5)
         un.validate_editorial_set(existing + fillers)
 
+    def test_fallback_wrong_zone_returns_empty(self):
+        # 台灣缺 2 則但候選全是國際區 -> 不可跨區補位。
+        existing = [story(i, zone="taiwan" if i < 5 else "international")
+                    for i in range(12)]
+        candidates = [candidate(30 + i, TOPICS[i], CONTINENTS[i]) for i in range(3)]
+        self.assertEqual(un.select_fallback_candidates(existing, candidates, 2), [])
+
     def test_over_cap_returns_empty(self):
         existing = [story(i) for i in range(3)]
-        candidates = [candidate(10 + i, TOPICS[i], CONTINENTS[i]) for i in range(4)]
-        self.assertEqual(un.select_fallback_candidates(existing, candidates, 4), [])
+        candidates = [candidate(10 + i, TOPICS[i % 7], CONTINENTS[i % 7]) for i in range(8)]
+        self.assertEqual(un.select_fallback_candidates(existing, candidates, 7), [])
 
     def test_impossible_set_returns_empty(self):
-        existing = [story(i, TOPICS[0], "Asia") for i in range(4)]
+        existing = [story(i, TOPICS[0], "Asia",
+                          zone="taiwan" if i < 6 else "international")
+                    for i in range(11)]
         candidates = [candidate(10 + i, TOPICS[0], "Asia") for i in range(3)]
+        candidates[0]["_filler"]["zone"] = "taiwan"
         self.assertEqual(un.select_fallback_candidates(existing, candidates, 3), [])
 
 
@@ -118,7 +136,7 @@ class CheckBuildTests(unittest.TestCase):
     def test_good_build_passes(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            dist = self._make_dist(root, [story(i) for i in range(7)])
+            dist = self._make_dist(root, [story(i) for i in range(14)])
             errors, _ = check_build.check(dist, root / "news.json")
             self.assertEqual(errors, [])
 
@@ -126,7 +144,7 @@ class CheckBuildTests(unittest.TestCase):
         from datetime import datetime, timezone
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            dist = self._make_dist(root, [story(i) for i in range(7)])
+            dist = self._make_dist(root, [story(i) for i in range(14)])
             now = datetime(2026, 12, 22, 12, 0, tzinfo=timezone.utc)  # 20:00 Taipei
             errors, _ = check_build.check(dist, root / "news.json", now=now,
                                           max_age_minutes=180)
@@ -141,7 +159,7 @@ class CheckBuildTests(unittest.TestCase):
     def test_per_story_audio_warnings_name_missing_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            dist = self._make_dist(root, [story(i) for i in range(7)])
+            dist = self._make_dist(root, [story(i) for i in range(14)])
             audio = dist / "assets" / "audio"
             audio.mkdir(parents=True)
             for name in check_build.EXPECTED_AUDIO:
@@ -158,8 +176,8 @@ class CheckBuildTests(unittest.TestCase):
     def test_missing_file_and_fallback_cap_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            stories = [story(i) for i in range(7)]
-            for s in stories[:4]:
+            stories = [story(i) for i in range(14)]
+            for s in stories[:7]:
                 s["isFallback"] = True
             dist = self._make_dist(root, stories)
             (dist / "impact.html").unlink()

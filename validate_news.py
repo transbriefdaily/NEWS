@@ -28,6 +28,7 @@ REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 APPROVED_SOURCE_HOSTS = {
     "en.wikinews.org", "zh.wikinews.org", "news.un.org",
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
+    "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "rnz.co.nz", "abc.net.au", "health.gov.au",
     "gov.br", "beehive.govt.nz",
@@ -117,8 +118,12 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     if not isinstance(news_list, list):
         errors.append("newsList 必須是 JSON array")
         news_list = []
-    elif len(news_list) != 14:
-        errors.append("newsList 必須剛好包含 14 則新聞（台灣7+國際7）")
+    elif len(news_list) not in (7, 14):
+        # 7 = pre-redesign legacy edition (transition only, so merging
+        # redesign-v2 does not freeze the live site before the first
+        # 14-story edition). update_news.py never writes 7 any more;
+        # new editions must pass the 14-story publish gate below.
+        errors.append("newsList 必須是 14 則（台灣7+國際7），或過渡期舊版 7 則")
 
     hosts = allowed_source_hosts()
     require_open_license = os.environ.get("REQUIRE_OPEN_LICENSE") == "1"
@@ -185,12 +190,13 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
         elif editorial.get("verified") is not True and not allow_unverified:
             errors.append(f"{prefix} editorial.verified 必須為 true")
 
-    # redesign-v2 發布門檻
-    try:
-        from redesign_rules import publish_gate
-        errors.extend(publish_gate(news_list))
-    except Exception as exc:
-        errors.append(f"發布門檻檢查失敗：{exc}")
+    # redesign-v2 發布門檻（14 則新版才套用；舊版 7 則過渡顯示）
+    if len(news_list) == 14:
+        try:
+            from redesign_rules import publish_gate
+            errors.extend(publish_gate(news_list))
+        except Exception as exc:
+            errors.append(f"發布門檻檢查失敗：{exc}")
     impact = data["taiwanImpact"]
     if not isinstance(impact, dict):
         errors.append("taiwanImpact 必須是 JSON object")

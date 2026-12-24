@@ -13,10 +13,11 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 REQUIRED_FILES = [
-    "index.html", "impact.html", "support.html", "yesterday.html", "today.html",
+    "index.html", "taiwan.html", "international.html", "impact.html",
+    "support.html", "yesterday.html", "today.html",
     "404.html", "feed.xml", "sitemap.xml", "robots.txt", "news.json",
     "app.js", "styles.css",
-] + [f"news-{i}.html" for i in range(1, 8)]
+] + [f"news-{i}.html" for i in range(1, 15)]
 
 SOCIAL_MARKERS = (
     "youtube.com/@TransBriefDaily",
@@ -25,7 +26,7 @@ SOCIAL_MARKERS = (
 )
 
 EXPECTED_AUDIO = (
-    [f"news-{i}-{lang}.mp3" for i in range(1, 8) for lang in ("zh", "en")]
+    [f"news-{i}-{lang}.mp3" for i in range(1, 15) for lang in ("zh", "en")]
     + ["impact-zh.mp3", "impact-en.mp3"]
 )
 
@@ -93,11 +94,6 @@ def check(
     errors: list[str] = []
     warnings: list[str] = []
 
-    for name in REQUIRED_FILES:
-        target = dist / name
-        if not target.is_file() or target.stat().st_size == 0:
-            errors.append(f"dist 缺少或空白：{name}")
-
     try:
         data = json.loads(news_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
@@ -105,8 +101,18 @@ def check(
 
     stories = data.get("newsList") or data.get("stories") or []
 
-    if len(stories) != 7:
-        errors.append(f"news.json 必須 7 則，目前 {len(stories)} 則")
+    if len(stories) not in (7, 14):
+        errors.append(f"news.json 必須 14 則（或過渡期舊版 7 則），目前 {len(stories)} 則")
+
+    # Legacy 7-story editions only generate news-1..7; new editions
+    # must ship all six pages plus news-1..14.
+    required = [n for n in REQUIRED_FILES
+                if not (n.startswith("news-") and n.endswith(".html"))]
+    required += [f"news-{i}.html" for i in range(1, len(stories) + 1)]
+    for name in required:
+        target = dist / name
+        if not target.is_file() or target.stat().st_size == 0:
+            errors.append(f"dist 缺少或空白：{name}")
 
     fallback_actual = sum(
         1 for story in stories
@@ -119,8 +125,8 @@ def check(
             f"與實際補位 {fallback_actual} 不一致"
         )
 
-    if fallback_actual > 3:
-        errors.append(f"補位 {fallback_actual} 則超過上限 3 則")
+    if fallback_actual > 6:
+        errors.append(f"補位 {fallback_actual} 則超過上限 6 則")
 
     updated_raw = str(data.get("updatedAt") or "").strip()
 
@@ -160,12 +166,14 @@ def check(
 
         for field in (
             "title", "summary", "content",
-            "category", "source", "url",
+            "category", "source",
         ):
             if not story.get(field):
                 errors.append(
                     f"新聞 {story.get('id', '?')} 缺少欄位 {field}"
                 )
+        if not (story.get("url") or (story.get("source") or {}).get("url")):
+            errors.append(f"新聞 {story.get('id', '?')} 缺少欄位 url")
 
     _ga_raw = os.environ.get("GA_MEASUREMENT_ID", "").strip()
     ga_id = "" if "GA_MEASUREMENT_ID" not in os.environ else (_ga_raw if re.fullmatch(r"G-[A-Z0-9]+", _ga_raw) and _ga_raw != "G-XXXXXXXXXX" else "G-5TQD846Z7R")
@@ -224,16 +232,21 @@ def check(
 
     audio_dir = dist / "assets" / "audio"
 
+    expected_audio = (
+        [f"news-{i}-{lang}.mp3" for i in range(1, len(stories) + 1)
+         for lang in ("zh", "en")]
+        + ["impact-zh.mp3", "impact-en.mp3"]
+    )
     missing_audio = [
-        name for name in EXPECTED_AUDIO
+        name for name in expected_audio
         if not (audio_dir / name).is_file()
         or (audio_dir / name).stat().st_size == 0
     ]
 
     if missing_audio:
         warnings.append(
-            f"音檔警告：應有 {len(EXPECTED_AUDIO)} 個"
-            f"（7 則中英文＋台灣影響中英文），"
+            f"音檔警告：應有 {len(expected_audio)} 個"
+            f"（{len(stories)} 則中英文＋台灣影響中英文），"
             f"缺少或空白 {len(missing_audio)} 個："
             f"{', '.join(missing_audio)}（不擋發布）"
         )

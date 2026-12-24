@@ -34,6 +34,7 @@ ORDINALS = (
 TOTAL_PAGES = 9
 REGION_LABELS = {
     "tw_ey": "台灣", "moea": "台灣", "nstc": "台灣", "moa": "台灣",
+    "mol": "台灣", "mohw": "台灣", "moe": "台灣",
     "bbc_china": "中國", "wikinews_zh": "中國",
 }
 CONTINENT_LABELS = {
@@ -273,7 +274,7 @@ def render_home(data: dict) -> str:
 <div class="meta"><span>最後更新：{esc(format_taipei_time(data["updatedAt"]))}</span></div>
 <div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-brief="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-brief="en">▶ Play in English</button>{YESTERDAY_LINK}</div></section>
 <section class="story-list" aria-label="本版重要新聞">{rows}</section>
-<nav class="home-entries"><a class="hl-link" href="taiwan.html">台灣區：7則詳細 →</a><a class="hl-link" href="international.html">國際區：7則詳細 →</a><a class="hl-link" href="today.html">今日新聞 · TODAY：全部十四則詳細，看這裡 →</a></nav>
+<nav class="home-entries"><a class="hl-link" href="taiwan.html">台灣區：{len(split_zones(data["newsList"])[0])}則詳細 →</a><a class="hl-link" href="international.html">國際區：{len(split_zones(data["newsList"])[1])}則詳細 →</a><a class="hl-link" href="today.html">今日新聞 · TODAY：全部{len(data["newsList"])}則詳細，看這裡 →</a></nav>
 <script type="application/json" id="brief-data">{brief_json}</script>"""
     return page_shell("譯界簡報 TransBrief｜台灣區與國際區新聞｜每日更新","台灣區與國際區十四則中英文新聞，附在地與台灣影響。",body,"home","/",data["editionDate"])
 
@@ -292,8 +293,9 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": zh_summary(item), "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
     prev_href = "index.html" if idx == 1 else f"news-{idx - 1}.html"
     prev_label = "首頁" if idx == 1 else f"第{idx-1}則"
-    next_href = "today.html" if idx == 14 else f"news-{idx + 1}.html"
-    next_label = "今日新聞" if idx == 14 else f"第{idx+1}則"
+    total = len(data["newsList"])
+    next_href = "today.html" if idx == total else f"news-{idx + 1}.html"
+    next_label = "今日新聞" if idx == total else f"第{idx+1}則"
     body = f'''<article class="story-page">{brand_block()}
   <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
   <h1>{esc(item["title"]["zh"])}</h1>
@@ -313,7 +315,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     {f'<small class="license-note">授權：{esc(source["license"])} · 署名：{esc(source["attribution"])}</small>' if source.get("license") else ''}
   </footer>
 </article>
-<nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／14</span><a href="{next_href}">{next_label} →</a></nav>'''
+<nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／{total}</span><a href="{next_href}">{next_label} →</a></nav>'''
     return page_shell(f"譯界簡報 TransBrief｜{item['title']['zh']}", zh_summary(item), body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
 
 def render_impact(data: dict) -> str:
@@ -327,7 +329,7 @@ def render_today(data: dict) -> str:
 <div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-all="zh">▶ 播放中文（十四則）</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
 <h2>台灣區 · TAIWAN</h2>{folded_section(data,tw,"台灣區","today-taiwan-more")}
 <h2>國際區 · INTERNATIONAL</h2>{folded_section(data,intl,"國際區","today-international-more")}
-<p>分享這一頁，讓朋友一分鐘看懂今日新聞。也可以分開看<a class="hl-link" href="taiwan.html">台灣區</a>與<a class="hl-link" href="international.html">國際區</a>。</p></section>"""
+<p>也可以分開看<a class="hl-link" href="taiwan.html">台灣區</a>與<a class="hl-link" href="international.html">國際區</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜今日新聞","今日新聞十四則：台灣區7則與國際區7則。",body,"today","/today.html",data["editionDate"])
 
 
@@ -364,7 +366,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, 15)] + ["support.html", "yesterday.html"]
+    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
@@ -421,7 +423,7 @@ def main() -> int:
     except (RuntimeError, OSError) as exc:
         print(f"FAIL: 無法產生網站：{exc}")
         return 1
-    print("PASS: generated 6 pages + news-1..14")
+    print(f"PASS: generated 6 pages + news-1..{len(data['newsList'])}")
     return 0
 
 

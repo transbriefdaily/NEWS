@@ -28,7 +28,19 @@ MAX_RETRIES = 2
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
-MAX_FALLBACK_STORIES = 6  # 補位超過 3 則就保留上一版，不降低品質門檻
+MAX_FALLBACK_STORIES = 6  # 補位超過 6 則就保留上一版，不降低品質門檻
+TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe"}
+TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
+
+def zone_of_story(story: dict) -> str:
+    """Zone from explicit field, else Taiwan source id / TW region."""
+    if story.get("zone") in ("taiwan", "international"):
+        return story["zone"]
+    if str(story.get("sourceId") or "") in TAIWAN_SOURCE_IDS:
+        return "taiwan"
+    if str(story.get("region") or "").upper() == "TW":
+        return "taiwan"
+    return "international"
 GEMINI_TIME_BUDGET_SECONDS = 12 * 60
 SOURCE_FETCH_BUDGET_SECONDS = 3 * 60
 SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
@@ -55,6 +67,9 @@ OPEN_LICENSE_HOSTS: set[str] = {
     "health.gov.au", "www.health.gov.au",
     "www.gov.br", "gov.br",
     "www.moa.gov.tw", "moa.gov.tw",
+    "www.mol.gov.tw", "mol.gov.tw",
+    "www.mohw.gov.tw", "mohw.gov.tw",
+    "www.moe.gov.tw", "moe.gov.tw", "www.edu.tw", "edu.tw",
     "www.dol.gov", "dol.gov",
     "feeds.bbci.co.uk", "bbci.co.uk", "www.bbc.com", "bbc.com",
     "www.bbc.co.uk", "bbc.co.uk",
@@ -86,12 +101,18 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
     {"id": "moa", "name": "農業部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri"},
     {"id": "nstc", "name": "國家科學及技術委員會", "category": "science", "region": "TW", "continent": "Asia", "url": "https://www.nstc.gov.tw/nstc/rss/news"},
+    # Added 2026-12-24: four Taiwan sources could not fill 台灣7 when
+    # 經濟部 403s and 國科會 is stale; these three ministry feeds were
+    # verified live with fresh (<48h) items the same evening.
+    {"id": "mol", "name": "勞動部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.mol.gov.tw/1607/1632/1633/RssList"},
+    {"id": "mohw", "name": "衛生福利部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.mohw.gov.tw/rss-16-1.html"},
+    {"id": "moe", "name": "教育部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moe.gov.tw/Rss_News.aspx?n=9E7AC85F1954DDA8"},
 ]
 
 
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
-    "taiwan": ["tw_ey", "moea", "nstc", "moa"],
+    "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa"],
     "china": ["bbc_china", "wikinews_zh"],
     "europe": ["bbc_europe", "un_europe", "wikinews_europe", "wikinews_en", "un_news"],
     "africa": ["bbc_africa", "un_africa", "wikinews_africa", "un_news", "wikinews_en"],
@@ -371,6 +392,10 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
 
     def finish() -> list[dict[str, Any]]:
         _log_candidate_pool(collected)
+        tw_n = sum(1 for e in collected if zone_of_story(e) == "taiwan")
+        print(f"INFO: 候選池分區 台灣 {tw_n} 則、國際 {len(collected) - tw_n} 則", flush=True)
+        if tw_n < 7:
+            print(f"WARN: 台灣候選只有 {tw_n} 則（<7），本版可能需要台灣存檔補位或保留上一版", flush=True)
         print(f"INFO: {source_health_summary(SOURCE_HEALTH)}", flush=True)
         if len(collected) < 14:
             print(f"WARN: 候選池只有 {len(collected)} 則（低於 14），本版可能需要補位或保留上一版", flush=True)
@@ -383,11 +408,12 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                 pass
         return collected
 
-    # Scarce regions first: Taiwan and North America have many fresh
-    # items, China/Europe/Africa/South America/Oceania are the bottleneck.
+    # Taiwan first with a reserved quota: the old order put Taiwan sixth
+    # and the 42-item cap filled up before Taiwan sources were visited,
+    # capping Taiwan candidates at 4 and making 台灣7 impossible.
     group_order = [
         "china", "europe", "africa", "south_america",
-        "oceania", "taiwan", "north_america",
+        "oceania", "north_america",
     ]
     target_candidates = 42
     collected: list[dict[str, Any]] = []
@@ -431,8 +457,21 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
         per_source[source_id] = per_source.get(source_id, 0) + 1
         return True
 
-    # Round-robin: in each round take at most one new item per source,
-    # visiting every editorial group before starting the next round.
+    # Phase 1: reserve Taiwan candidates (round-robin over the four
+    # Taiwan sources, per-source cap 4) up to TAIWAN_CANDIDATE_RESERVE.
+    for round_index in range(4):
+        for source_id in SOURCE_FALLBACK_GROUPS["taiwan"]:
+            entries = entries_for(source_id)
+            ordered = entries[round_index:] + entries[:round_index]
+            for entry in ordered:
+                if try_add(entry):
+                    break
+            if sum(1 for e in collected if zone_of_story(e) == "taiwan") >= TAIWAN_CANDIDATE_RESERVE:
+                break
+        if sum(1 for e in collected if zone_of_story(e) == "taiwan") >= TAIWAN_CANDIDATE_RESERVE:
+            break
+    # Phase 2: round-robin the international groups into the rest of
+    # the 42-item pool (at least 30 slots remain for international).
     for round_index in range(4):
         added_this_round: set[str] = set()
         for group in group_order:
@@ -1001,6 +1040,9 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     """
     if len(stories) != 14:
         raise RuntimeError(f"本版必須是 14 則新聞（台灣7+國際7），目前 {len(stories)} 則")
+    tw_n = sum(1 for s in stories if zone_of_story(s) == "taiwan")
+    if tw_n != 7:
+        raise RuntimeError(f"分區必須台灣7+國際7，目前台灣 {tw_n} 則、國際 {14 - tw_n} 則")
     source_counts: dict[str, int] = {}
     category_counts: dict[str, int] = {}
     continents: set[str] = set()
@@ -1054,6 +1096,14 @@ def select_fallback_candidates(
     """
     if needed <= 0 or needed > MAX_FALLBACK_STORIES:
         return []
+    # Zone quotas: fillers may only fill their own zone's shortfall
+    # (台灣缺補台灣、國際缺補國際). An imbalanced full set cannot be fixed.
+    zone_needed = {
+        zone: max(0, 7 - sum(1 for s in existing_stories if zone_of_story(s) == zone))
+        for zone in ("taiwan", "international")
+    }
+    if sum(zone_needed.values()) != needed:
+        return []
     all_topics = {label[0] for label in TOPIC_LABELS.values()}
 
     def greedy(topic_weight: int, continent_weight: int) -> list[dict[str, Any]]:
@@ -1085,15 +1135,21 @@ def select_fallback_candidates(
                     -int(c.get("_order", 0)),
                 )
 
+            picked_zone_counts = {
+                zone: sum(1 for p in picked if zone_of_story(p["_filler"]) == zone)
+                for zone in ("taiwan", "international")
+            }
             best = None
             for c in pool:
                 filler = c["_filler"]
+                if picked_zone_counts[zone_of_story(filler)] >= zone_needed[zone_of_story(filler)]:
+                    continue
                 key = (str(filler.get("sourceId", "")), str(filler.get("url", "")))
                 if key in used_keys:
                     continue
-                if source_counts.get(key[0], 0) >= 1:
+                if source_counts.get(key[0], 0) >= 3:
                     continue
-                if category_counts.get(_category_zh(filler), 0) >= 2:
+                if category_counts.get(_category_zh(filler), 0) >= 4:
                     continue
                 if best is None or score(c) > score(best):
                     best = c
@@ -1142,7 +1198,8 @@ def load_recent_fallback_stories(
         return []
     fallback_hosts = {
         "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
-        "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "nasa.gov", "noaa.gov",
+        "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "mol.gov.tw",
+        "mohw.gov.tw", "moe.gov.tw", "edu.tw", "nasa.gov", "noaa.gov",
         "state.gov", "dol.gov", "rnz.co.nz", "abc.net.au", "health.gov.au",
         "gov.br", "beehive.govt.nz", "bbc.com", "bbc.co.uk", "bbci.co.uk",
     }
@@ -1220,6 +1277,24 @@ def load_recent_fallback_stories(
                 filler["continent"] = "North America"
             elif str(filler.get("continent") or "") not in _VALID_CONTINENTS:
                 continue
+            # 48-hour rule on the story's own publish time, not just
+            # the archive edition date.
+            published_raw = str(archived.get("publishedAt") or source.get("publishedAt") or "").strip()
+            try:
+                published_at = dt.datetime.fromisoformat(published_raw.replace("Z", "+00:00"))
+                if published_at.tzinfo is None:
+                    published_at = published_at.replace(tzinfo=TZ_TPE)
+                if (dt.datetime.now(TZ_TPE) - published_at).total_seconds() > 48 * 3600:
+                    continue
+            except ValueError:
+                pass
+            filler["zone"] = zone_of_story({**archived, "sourceId": source_id})
+            filler.setdefault("importance", 3)
+            if not isinstance(filler.get("impact"), dict):
+                filler["impact"] = {
+                    "kind": "local" if filler["zone"] == "taiwan" else "none",
+                    "zh": "", "en": "", "relevant": filler["zone"] == "taiwan",
+                }
             filler["isFallback"] = True
             filler["fallbackFromEditionDate"] = allowed_date
             filler["fallbackReason"] = "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
@@ -1298,6 +1373,7 @@ def main() -> int:
     used_titles: set[str] = set()
     source_use_counts: dict[str, int] = {}
     category_use_counts: dict[str, int] = {}
+    zone_use_counts: dict[str, int] = {"taiwan": 0, "international": 0}
 
     for pass_mode in ("strict", "relax_category", "allow_same_source"):
         for item in stories:
@@ -1313,6 +1389,9 @@ def main() -> int:
             if source_use_counts.get(sid, 0) >= 3:
                 continue
             if category_use_counts.get(cat, 0) >= 4:
+                continue
+            story_zone = "taiwan" if src.get("region") == "TW" else "international"
+            if zone_use_counts[story_zone] >= 7:
                 continue
 
             story_id = f"{today_str}-{len(enriched_stories) + 1}"
@@ -1350,6 +1429,7 @@ def main() -> int:
             used_categories.add(cat)
             source_use_counts[sid] = source_use_counts.get(sid, 0) + 1
             category_use_counts[cat] = category_use_counts.get(cat, 0) + 1
+            zone_use_counts[story_zone] += 1
 
             license_text, license_url = source_license(src)
             enriched_stories.append(
@@ -1437,6 +1517,16 @@ def main() -> int:
         validate_editorial_set(enriched_stories)
     except RuntimeError as exc:
         print(f"WARN: 14 則新抓取新聞未通過完整編輯驗證：{exc}")
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        return 1
+
+    try:
+        from redesign_rules import publish_gate
+        gate_errors = publish_gate(enriched_stories)
+    except Exception as exc:  # pragma: no cover
+        gate_errors = [f"發布門檻檢查失敗：{exc}"]
+    if gate_errors:
+        print(f"WARN: 未通過發布門檻：{gate_errors}")
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
         return 1
 

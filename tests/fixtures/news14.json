@@ -1,0 +1,1489 @@
+{
+ "editionDate": "2026-12-24",
+ "timezone": "Asia/Taipei",
+ "updateSchedule": [
+  "07:00",
+  "12:00",
+  "18:00"
+ ],
+ "updatedAt": "2026-12-24T12:36:01+08:00",
+ "date": "2026-12-24",
+ "hook": "本版重點：聯合國大會任命凱瑟琳·波拉德為代理秘書長；行政院加強行動電源品質檢測與標示查核；台灣十一月工業生產統計報告。",
+ "newsList": [
+  {
+   "id": "fixture-1",
+   "sourceIndex": 8,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//34dba5b9-1490-4761-9b5b-30c41144122a",
+   "publishedAt": "2026-12-23T21:50:33+08:00",
+   "category": {
+    "zh": "能源與物價",
+    "en": "Energy & prices"
+   },
+   "title": {
+    "zh": "行政院加強行動電源品質檢測與標示查核",
+    "en": "Taiwan government strengthens power bank safety inspections"
+   },
+   "summary": {
+    "zh": "行政院針對市售行動電源自燃頻傳，責成主管機關加強查核與邊境管理，以保障消費者權益。",
+    "en": "Taiwan's government is tightening inspections on power banks after safety concerns and frequent combustion reports."
+   },
+   "content": {
+    "zh": "行政院副院長鄭麗君主持消費者保護會議，針對近期市售行動電源自燃案件頻傳，責成經濟部標準檢驗局加強品質檢測與標示查核。消保處抽樣調查發現，多數不合格產品源自中國並透過電商平台販售，這不僅威脅民眾使用安全，也凸顯了跨境電商監管的漏洞。政府已要求業者限期改善，並將強化邊境檢驗措施與後市場稽查。 此舉對於提升國內消費環境安全至關重要。透過從源頭端預防及把關，政府旨在確保市售電子產品符合商品檢驗法規。此外，行政院也同步推動百貨公司美食街的公共安全管理，期望透過嚴格的法規宣導與執法，降低消費場所的潛在風險，讓民眾能買得安心、用得放心，落實對消費者權益的全面保障。",
+    "en": "The Taiwan Executive Yuan has convened a consumer protection meeting to address safety concerns regarding power banks, following reports of frequent spontaneous combustion incidents. Deputy Premier Cheng Li-chun has directed relevant authorities to strengthen inspections on product quality and labeling, particularly for items sold through e-commerce platforms. Investigations revealed that a significant portion of non-compliant power banks originated from China. The government is now implementing stricter border inspections and post-market surveillance to ensure consumer safety. This initiative is part of a broader effort to regulate consumer goods and enhance public safety in commercial spaces, ensuring that imported electronics meet national safety standards before reaching the hands of the public."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//34dba5b9-1490-4761-9b5b-30c41144122a",
+    "publishedAt": "2026-12-23T21:50:33+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//34dba5b9-1490-4761-9b5b-30c41144122a",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 5,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-2",
+   "sourceIndex": 9,
+   "sourceId": "moea",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+   "publishedAt": "2026-12-23T16:00:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "台灣十一月工業生產統計報告",
+    "en": "Taiwan's industrial production sees strong growth in November"
+   },
+   "summary": {
+    "zh": "台灣十一月工業生產指數年增近三成，製造業受人工智慧基礎建設需求帶動，表現強勁。",
+    "en": "Taiwan's industrial production grew by 29.38% in November 2026, driven by strong demand for AI infrastructure."
+   },
+   "content": {
+    "zh": "經濟部統計處公布十一月份工業生產統計，工業生產指數年增百分之二十九點三八，其中製造業成長幅度高達百分之三十一點四二。累計今年前十一個月，工業生產整體成長百分之二十二點二三，顯示台灣產業動能強勁。此波成長主要受惠於全球人工智慧基礎建設需求持續擴張，帶動伺服器、記憶體及電子化學品等關鍵零組件出貨動能。 在批發業方面，十一月營業額年增百分之四十七，表現亮眼，主要受惠於下游產業備貨需求提升。然而，零售與餐飲業則因去年同期政府普發現金帶動的高基期效應，成長趨於平緩。整體而言，台灣製造業在半導體與人工智慧供應鏈中仍佔據核心地位，儘管消費端表現受基期影響，但工業生產的強勁數據顯示台灣在全球科技供應鏈中的競爭力依然穩固。",
+    "en": "Taiwan's Ministry of Economic Affairs reported a significant surge in industrial production for November 2026, with a 29.38% increase compared to the same month last year. The manufacturing sector, a key driver of the economy, saw a robust growth of 31.42%. Cumulative data from January to November shows a 22.23% rise in industrial production. This growth is largely attributed to the sustained demand for artificial intelligence infrastructure, which has boosted shipments of servers, memory components, and electronic chemicals. While wholesale trade experienced a substantial 47% annual growth, retail and catering sectors saw more moderate performance due to high comparison bases from the previous year's government cash distribution programs."
+   },
+   "source": {
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "經濟部",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+    "publishedAt": "2026-12-23T16:00:00+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+    "attribution": "經濟部；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-3",
+   "sourceIndex": 7,
+   "sourceId": "moea",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124923",
+   "publishedAt": "2026-12-23T21:51:00+08:00",
+   "category": {
+    "zh": "能源與物價",
+    "en": "Energy & prices"
+   },
+   "title": {
+    "zh": "經濟部與行政院消保處公布市售行動電源檢測結果，要求不合格商品下架",
+    "en": "Taiwan authorities release safety inspection results for portable power banks"
+   },
+   "summary": {
+    "zh": "經濟部與消保處抽查市售行動電源，發現12件不合格，已要求下架並限期改善。",
+    "en": "Taiwanese authorities found 12 out of 20 power banks failed safety and labeling inspections, leading to product recalls."
+   },
+   "content": {
+    "zh": "經濟部標準檢驗局與行政院消費者保護處合作，針對市售行動電源進行品質與標示抽查。在隨機購樣的20件商品中，共有12件不符合規定，主要問題集中在額定電容量標示不實、重要零組件與登錄資料不符，以及商品標示缺失。標準檢驗局已要求業者限期回收或改正，並廢止部分商品的驗證登錄，以確保民眾使用安全。 此次查核行動反映出政府對於消費性電子產品源頭管理的重視。由於許多不合格產品透過電商平台銷售，且多數產自中國，政府強調將強化邊境檢驗與後市場稽查，防止劣質產品流入市場。此舉不僅是為了維護消費者權益，更是為了降低行動電源因品質不佳引發自燃等公共安全風險，落實商品檢驗法與商品標示法的規範，保障民眾的消費安全。",
+    "en": "The Ministry of Economic Affairs and the Executive Yuan's Consumer Protection Committee have released the results of a safety inspection on portable power banks sold in Taiwan. Out of 20 samples tested, 12 failed to meet regulatory standards, including issues with rated capacity and component compliance. While all safety items passed, the government has ordered the removal of non-compliant products from shelves to protect consumers. This initiative is part of a broader effort to strengthen source management and border inspections, particularly for products imported from China, ensuring that consumer electronics meet national safety and labeling requirements to prevent fire hazards and protect public interests."
+   },
+   "source": {
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "經濟部",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124923",
+    "publishedAt": "2026-12-23T21:51:00+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124923",
+    "attribution": "經濟部；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-4",
+   "sourceIndex": 18,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//be2563d1-8ba2-4ab0-b7e9-cb537c8f310d",
+   "publishedAt": "2026-12-23T17:44:25+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "行政院長卓榮泰主持中央癌症防治會報，落實健康台灣願景",
+    "en": "Premier Cho Jung-tai chairs Central Cancer Prevention and Control Council meeting"
+   },
+   "summary": {
+    "zh": "行政院長卓榮泰主持癌症防治會報，強調跨部會合作推動健康台灣願景，並推動檳榔廢園轉作。",
+    "en": "Taiwan's Premier Cho Jung-tai emphasized cross-ministerial efforts to improve cancer prevention and care under the 'Healthy Taiwan' vision."
+   },
+   "content": {
+    "zh": "行政院長卓榮泰於23日主持「中央癌症防治會報第22次會議」，強調政府將全力推動癌症防治工作，目標是降低癌症發生率與死亡率，並實現「健康台灣」的治國願景。卓院長指出，癌症防治需要從源頭預防、早期發現到精準治療進行跨部會整合，並呼籲醫療單位與民間共同參與，將健康融入各項政策中，以減輕癌症對國人與家庭的衝擊。 會中特別討論了農業部提出的「推動檳榔廢園及轉作管理方案」。為降低檳榔對國人健康的風險，政府將自116年起常態性推動檳榔廢園與轉作工作，並提供造林獎勵與技術輔導，兼顧農民生計與土地永續利用。此舉顯示政府在癌症防治上，不僅著重於醫療端，更積極從源頭環境與生活習慣著手，透過中央與地方的協力，打造更具韌性的健康社會，確保每位國人都能享有高品質的醫療照護與健康生活。",
+    "en": "Taiwan's Premier Cho Jung-tai chaired the 22nd meeting of the Central Cancer Prevention and Control Council, emphasizing the government's commitment to the 'Healthy Taiwan' vision. The meeting focused on integrating cross-ministerial efforts to improve cancer prevention, early detection, and holistic care. Key initiatives include the Ministry of Agriculture's plan to manage betel nut plantations by promoting crop conversion and reforestation to reduce health risks. The government aims to lower cancer incidence and mortality rates while providing better support for patients and their families, ensuring that health policies are effectively implemented across all levels of society."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//be2563d1-8ba2-4ab0-b7e9-cb537c8f310d",
+    "publishedAt": "2026-12-23T17:44:25+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//be2563d1-8ba2-4ab0-b7e9-cb537c8f310d",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-5",
+   "sourceIndex": 20,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+   "publishedAt": "2026-12-23T18:17:52+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "馬太鞍溪上游防災工程加速推進",
+    "en": "Taiwan advances Hualien river disaster prevention project"
+   },
+   "summary": {
+    "zh": "行政院推動花蓮馬太鞍溪上游防災工程，強化防砂與防洪能力。",
+    "en": "Taiwan accelerates Hualien's Mataian River infrastructure project to improve flood and disaster prevention."
+   },
+   "content": {
+    "zh": "行政院政務委員陳金德日前視察花蓮縣光復鄉馬太鞍溪災後重建進度，目前施工便道已推進至十三公里處，預計明年三月前完成全長十六公里的建設。此便道是推動上游整治的關鍵基礎，完工後將能運送大型重型機具，加速防砂壩與堰塞湖監測設施的建置，有效提升流域的防洪與災害應變能力。 林業及自然保育署表示，該工程面臨山區濃霧與堅硬岩盤等挑戰，但第一期防砂壩已發揮攔砂功能，顯著降低下游風險。此外，第二期工程的貨櫃壩與圓筒壩已於近日開工，目標在明年汛期前完工。此項工程對於強化花蓮地區的防災韌性至關重要，能有效保護下游聚落免受極端氣候帶來的土石流威脅，確保當地居民的生命財產安全。",
+    "en": "The Taiwan Executive Yuan has prioritized infrastructure resilience by advancing the construction of access roads in the upper reaches of the Mataian River in Hualien. This project, which has reached 13 kilometers of its 16-kilometer length, is critical for transporting heavy machinery to build essential sand-control dams. These facilities are vital for preventing landslides and flooding in the downstream areas, especially during the typhoon season. By accelerating this project, the government aims to enhance the region's disaster response capabilities and protect local communities from the increasing risks of extreme weather events, ensuring that critical infrastructure remains functional and secure against future environmental threats."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+    "publishedAt": "2026-12-23T18:17:52+08:00",
+    "accessedAt": "2026-12-24T07:15:39+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-6",
+   "sourceIndex": 8,
+   "sourceId": "moea",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+   "publishedAt": "2026-12-23T16:00:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "人工智慧基礎建設需求推升台灣十一月批發業績",
+    "en": "Taiwan Wholesale Sector Surges on AI Infrastructure Demand"
+   },
+   "summary": {
+    "zh": "受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。",
+    "en": "Taiwan's wholesale sector grew by 47% in November, fueled by strong global demand for AI infrastructure and electronic components."
+   },
+   "content": {
+    "zh": "經濟部統計處公布十一月份批發、零售及餐飲業營業額統計，其中批發業表現亮眼，營業額達一兆八千四百六十三億元，年增率高達百分之四十七。主因是全球人工智慧基礎建設商機持續發酵，帶動伺服器、記憶體及電子用化學品出貨動能強勁。 機械器具批發業年增百分之七十四點一，化學材料批發業亦有百分之三十四點八的成長。相較之下，零售業與餐飲業因去年同期比較基期較高，成長趨緩。此數據顯示台灣在人工智慧供應鏈中扮演關鍵角色，強勁的出口需求成為支撐整體批發業績的主要動力。",
+    "en": "Taiwan's wholesale sector experienced a significant 47.0% year-on-year growth in November, driven primarily by sustained global demand for artificial intelligence infrastructure. The Ministry of Economic Affairs reported that increased shipments of servers, memory components, and electronic chemicals were the main contributors to this surge. Machinery and chemical material wholesale sectors saw growth rates of 74.1% and 34.8%, respectively. While the wholesale sector thrived, retail and catering sectors showed more modest performance, with retail growing by 0.4% and catering declining by 1.0% due to high comparison bases from the previous year. Overall, the robust wholesale performance reflects Taiwan's critical role in the global technology supply chain."
+   },
+   "source": {
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "經濟部",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+    "publishedAt": "2026-12-23T16:00:00+08:00",
+    "accessedAt": "2026-12-23T18:31:40+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+    "attribution": "經濟部；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-7",
+   "sourceIndex": 21,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+   "publishedAt": "2026-12-23T17:44:31+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "行政院長卓榮泰出席運動精英獎，期許推動運動產業發展",
+    "en": "Taiwan Premier Promotes Sports Industry Development"
+   },
+   "summary": {
+    "zh": "行政院長卓榮泰出席運動精英獎頒獎典禮，強調政府將持續推動運動產業發展，培育基層人才。",
+    "en": "Premier Cho Jung-tai attended the 2026 Sports Elite Awards, highlighting the government's commitment to developing the sports industry."
+   },
+   "content": {
+    "zh": "行政院長卓榮泰今日出席「一百一十五年運動精英獎頒獎典禮」，強調運動的核心價值在於挑戰自我與超越極限。政府已將運動產業列為十三項國家關鍵戰略產業之一，未來將持續推動全民運動、專業訓練制度及運動科學發展，全面提升台灣的運動實力。卓院長表示，希望世界除了看見台灣的高科技產業外，更能看見台灣在運動領域的卓越表現。 典禮中，卓院長特別表揚了終身成就獎得主葉政彥會長及特別獎得主李灝宇選手，感謝他們對台灣體壇的長期貢獻。葉會長深耕田徑運動三十餘年，為台灣體育人才的傳承奠定了深厚基礎。政府將持續整合企業資源與醫療支援，為選手打造更完善的訓練環境。卓院長期許透過這些獎項，凝聚國人向心力，並鼓勵更多年輕選手為國爭光，讓台灣的運動產業在國際舞台上發光發熱，成為國家軟實力的重要象徵。",
+    "en": "Taiwan's Premier Cho Jung-tai attended the 2026 Sports Elite Awards ceremony, emphasizing the government's commitment to promoting sports as a key national strategic industry. The Premier highlighted the importance of cultivating grassroots talent, integrating sports science, and professional training systems. He praised the achievements of award winners, including lifetime achievement recipient Yeh Cheng-yen and special award recipient Li Hao-yu, for their contributions to the nation's sporting success. The government aims to elevate Taiwan's international sporting profile, ensuring that the world recognizes Taiwan not only for its high-tech industries but also for its vibrant and successful sports culture."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+    "publishedAt": "2026-12-23T17:44:31+08:00",
+    "accessedAt": "2026-12-23T18:31:40+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-8",
+   "sourceIndex": 15,
+   "sourceId": "un_news",
+   "region": "UN",
+   "continent": "Asia",
+   "country": "Global",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+   "publishedAt": "2026-12-23T20:00:00+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "聯合國大會任命凱瑟琳·波拉德為代理秘書長",
+    "en": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+   },
+   "summary": {
+    "zh": "聯合國大會任命凱瑟琳·波拉德為代理秘書長，成為該組織首位女性領導人，任期自二零二七年一月起。",
+    "en": "Catherine Pollard is appointed as the first female Caretaker Secretary-General of the United Nations, starting January 2027."
+   },
+   "content": {
+    "zh": "聯合國大會正式任命凱瑟琳·波拉德擔任代理秘書長，這標誌著聯合國歷史上首次由女性領導該國際組織。波拉德的任期定於二零二七年一月一日開始，為期兩個月。此次任命正值全球地緣政治動盪之際，聯合國秘書長古特雷斯近期多次呼籲各方在節日期間停止衝突，以緩解數百萬平民在戰火中的苦難。 此項人事變動對於維持聯合國在動盪時期的運作穩定至關重要。目前全球多地衝突加劇，包括蘇丹與烏克蘭的人道危機持續惡化，造成大量平民傷亡與流離失所。波拉德的接任將在過渡期內肩負起協調國際援助與推動和平談判的重任，外界高度關注她將如何應對當前複雜的國際安全挑戰，並在資源有限的情況下提升聯合國的人道救援效率。",
+    "en": "The United Nations General Assembly has officially appointed Catherine Pollard as the Caretaker Secretary-General, marking a historic milestone as the first woman to lead the international body. Her two-month term is scheduled to commence on January 1, 2027. This appointment comes at a critical juncture as the UN Secretary-General António Guterres has issued urgent appeals for global peace, highlighting the plight of millions living through active conflict zones during the holiday season. The transition aims to maintain institutional stability while addressing the escalating humanitarian crises in regions like Sudan and Ukraine, where civilian casualties and displacement continue to mount, challenging the organization's capacity to deliver aid effectively."
+   },
+   "source": {
+    "id": "un_news",
+    "name": "UN News",
+    "zh": "UN News",
+    "en": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "publishedAt": "2026-12-23T20:00:00+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "UN News source terms，請以來源頁為準",
+    "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "attribution": "UN News；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "UN News source terms，請以來源頁為準"
+   },
+   "zone": "international",
+   "importance": 5,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-9",
+   "sourceIndex": 3,
+   "sourceId": "bbc_africa",
+   "region": "AF",
+   "continent": "Africa",
+   "country": "Kenya",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-23T19:09:01+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "肯亞宣布結束伊波拉疫情",
+    "en": "Kenya declares itself free of Ebola after 42 days with no new cases"
+   },
+   "summary": {
+    "zh": "肯亞在連續四十二天無新增伊波拉病例後，正式宣布疫情結束，世界衛生組織呼籲持續保持警惕。",
+    "en": "Kenya is declared Ebola-free after 42 days without new cases, with the WHO urging continued vigilance."
+   },
+   "content": {
+    "zh": "肯亞政府正式宣布該國已脫離伊波拉病毒威脅，在連續四十二天未出現新增確診病例後，疫情宣告結束。此次疫情共累計九例確診與兩例死亡，皆與首例感染者有關。世界衛生組織對肯亞的防疫表現給予高度肯定，認為其迅速的反應機制有效遏止了病毒的進一步擴散。 儘管疫情已獲控制，公共衛生專家仍強調，區域內的監測工作不能鬆懈。伊波拉病毒在非洲部分地區仍具傳播風險，肯亞的成功經驗顯示，強健的醫療基礎設施與即時的疫情通報系統是防疫成功的關鍵。未來肯亞將持續加強邊境檢疫與醫療人員培訓，以應對潛在的傳染病威脅，確保公共衛生安全，並為區域內的防疫合作提供寶貴的參考範例。",
+    "en": "Kenya has officially declared itself free of Ebola after completing 42 days without recording any new cases. The World Health Organization has commended the country for its effective response, which involved managing nine cases and two deaths linked to the initial infection. Despite this success, health officials emphasize the need for continued vigilance and surveillance in the region to prevent future outbreaks. The containment of the virus is a significant public health achievement, reflecting the importance of rapid detection and robust healthcare infrastructure in managing infectious diseases. Kenya's experience serves as a model for other nations in the region to strengthen their epidemic preparedness and response capabilities."
+   },
+   "source": {
+    "id": "bbc_africa",
+    "name": "BBC News Africa",
+    "zh": "BBC News Africa",
+    "en": "BBC News Africa",
+    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-23T19:09:01+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-10",
+   "sourceIndex": 7,
+   "sourceId": "abc_oceania",
+   "region": "AU",
+   "continent": "Oceania",
+   "country": "Australia",
+   "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+   "publishedAt": "2026-12-24T12:24:05+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "米其林指南進駐南澳洲帶動餐飲與觀光發展",
+    "en": "Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA"
+   },
+   "summary": {
+    "zh": "米其林指南進駐南澳洲，帶動當地餐飲業訂位激增與就業機會，提升觀光吸引力。",
+    "en": "Michelin Guide recognition in South Australia has led to increased bookings, job growth, and tourism interest."
+   },
+   "content": {
+    "zh": "米其林指南正式進駐南澳洲，為當地餐飲業帶來顯著的經濟效益。自消息公布以來，餐廳訂位數激增，並創造了大量餐飲服務業的就業機會。當地業者表示，獲得米其林認可不僅提升了餐廳的知名度，更吸引了大量國內外遊客專程前來體驗南澳洲的精緻美食。 此項發展對於南澳洲的觀光產業具有深遠影響。隨著該地區在全球美食地圖上的地位提升，預計將帶動更多相關產業的投資，包括精品旅遊與在地食材供應鏈。南澳洲政府正積極利用此契機，將當地打造為國際美食愛好者的首選目的地。這不僅有助於活絡地方經濟，也展現了南澳洲在文化與生活品質上的獨特魅力，為當地餐飲產業注入了強勁的成長動能。",
+    "en": "The arrival of the Michelin Guide in South Australia has triggered a significant spike in restaurant bookings and created numerous job opportunities in the hospitality sector. Local restaurateurs report that the prestigious recognition has transformed their businesses, attracting both domestic and international visitors eager to experience the region's culinary offerings. This development is expected to boost the local tourism economy, as the state positions itself as a premier destination for food enthusiasts. The influx of visitors is not only supporting existing businesses but also encouraging new investments in the culinary industry, further enhancing the region's reputation on the global gastronomic map."
+   },
+   "source": {
+    "id": "abc_oceania",
+    "name": "ABC Australia",
+    "zh": "ABC Australia",
+    "en": "ABC Australia",
+    "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "publishedAt": "2026-12-24T12:24:05+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "ABC Australia 來源條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "ABC Australia 來源條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-11",
+   "sourceIndex": 12,
+   "sourceId": "noaa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+   "publishedAt": "2026-12-22T00:11:08+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "美國冬季風暴帶來極地寒流與交通混亂",
+    "en": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles"
+   },
+   "summary": {
+    "zh": "美國中部遭遇強烈冬季風暴，帶來極地寒流並嚴重影響假期交通。",
+    "en": "A strong winter storm in the US is causing travel disruptions and arctic temperatures."
+   },
+   "content": {
+    "zh": "美國中部地區近日遭遇強烈冬季風暴襲擊，帶來極地寒流與劇烈的氣溫變化，嚴重影響了假期期間的交通運輸。美國國家海洋暨大氣總署已發布預警，指出大雪與惡劣天氣將導致公路、鐵路與航空運輸面臨重大延誤與安全風險。數百萬名計畫在假期出行的民眾受到影響，相關單位呼籲旅客密切關注天氣預報，並做好行程調整的準備。 這場風暴凸顯了極端氣候事件對於現代社會運作的衝擊，特別是在交通高峰期，氣候變遷導致的天氣不穩定性已成為不可忽視的風險。政府與交通部門正全力應對，以降低災害帶來的經濟損失與人員安全威脅。此次事件也提醒各界，在面對日益頻繁的極端天氣時，提升基礎設施的抗災能力與建立完善的預警系統，是保障社會運作與民眾安全的重要課題。",
+    "en": "A powerful winter storm is currently moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel for millions. The National Oceanic and Atmospheric Administration has issued warnings regarding severe temperature swings, heavy snow, and hazardous conditions on roads, rails, and air routes. This weather event is expected to cause significant delays and safety concerns during the peak holiday week. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations. The storm highlights the increasing volatility of weather patterns and the importance of robust infrastructure to withstand extreme climate events during critical travel periods."
+   },
+   "source": {
+    "id": "noaa",
+    "name": "NOAA",
+    "zh": "NOAA",
+    "en": "NOAA",
+    "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+    "publishedAt": "2026-12-22T00:11:08+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+    "attribution": "NOAA；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-12",
+   "sourceIndex": 14,
+   "sourceId": "bbc_europe",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "Serbia",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-23T16:03:46+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "塞爾維亞學生運動選定新總理人選",
+    "en": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
+   },
+   "summary": {
+    "zh": "塞爾維亞學生運動在推翻前領導人兩個月後，選定前央行總裁擔任總理。",
+    "en": "Serbia's student movement has chosen former central bank governor Dejan Šoškić as their new Prime Minister."
+   },
+   "content": {
+    "zh": "塞爾維亞的學生運動在經歷兩個月的政治動盪後，終於達成共識，推舉前塞爾維亞國家銀行總裁德揚·索斯基奇擔任總理。索斯基奇是該學生聯盟中少數具備管理大型國家機構經驗的人選，此舉被視為該國政治轉型的重要里程碑。學生運動希望透過此任命，穩定政府運作並推動必要的改革，以回應民眾對於國家未來發展的期待。 這項政治任命對於塞爾維亞的社會穩定與經濟復甦至關重要，因為該國正處於後威權時代的關鍵調整期。索斯基奇的專業背景有助於重建公眾對政府的信任，並處理國內面臨的經濟與社會挑戰。隨著新總理人選的確定，塞爾維亞的政治局勢有望趨於平穩，這不僅影響該國的內部治理，也將牽動其與歐洲鄰國的關係，對於區域內的民主發展具有指標性意義。",
+    "en": "Serbia's student movement has finally reached a consensus on a candidate for Prime Minister, two months after the ousting of former leader Aleksandar Vučić. The movement has selected Dejan Šoškić, the former governor of the National Bank of Serbia, as their choice. Šoškić is one of the few figures within the student-led coalition with significant experience in managing major state institutions. This decision marks a pivotal moment in the country's political transition, as the movement seeks to stabilize the government and implement reforms. The appointment is expected to be a critical step in restoring public trust and addressing the economic and social challenges facing the nation."
+   },
+   "source": {
+    "id": "bbc_europe",
+    "name": "BBC News Europe",
+    "zh": "BBC News Europe",
+    "en": "BBC News Europe",
+    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-23T16:03:46+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-13",
+   "sourceIndex": 0,
+   "sourceId": "bbc_europe",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-24T02:43:15+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "烏克蘭耶誕前夕遭俄軍空襲死傷慘重",
+    "en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
+   },
+   "summary": {
+    "zh": "烏克蘭在耶誕節前夕遭到俄羅斯大規模空襲，造成首都基輔、札波羅熱等地至少十四人死亡、數十人受傷，基礎設施嚴重受損並引發大規模停電。",
+    "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+   },
+   "content": {
+    "zh": "烏克蘭在耶誕節前夕遭到俄羅斯大規模空襲，造成首都基輔、札波羅熱等地至少十四人死亡、數十人受傷，基礎設施嚴重受損並引發大規模停電。",
+    "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+   },
+   "source": {
+    "id": "bbc_europe",
+    "name": "BBC News Europe",
+    "zh": "BBC News Europe",
+    "en": "BBC News Europe",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T02:43:15+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-14",
+   "sourceIndex": 11,
+   "sourceId": "nasa",
+   "region": "US",
+   "continent": "North America",
+   "country": "USA",
+   "url": "https://www.nasa.gov/news-release/feed/",
+   "publishedAt": "2026-12-24T06:42:08+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "美國太空總署好奇號火星探測車順利完成2026年任務",
+    "en": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
+   },
+   "summary": {
+    "zh": "美國太空總署的好奇號火星探測車順利完成2026年任務，並規劃節慶期間的科學活動。",
+    "en": "NASA's Curiosity rover is wrapping up a successful 2026 on Mars, planning holiday activities for its science team."
+   },
+   "content": {
+    "zh": "美國太空總署的好奇號火星探測車，近日順利完成2026年的各項科學任務，並進入節慶期間的活動規劃階段。這一年對於好奇號的科學與工程團隊而言成果豐碩，透過持續的探測，團隊獲得了大量關於火星地質與氣候的寶貴數據。來自加拿大新布藍茲維大學的資深研究科學家露西·湯普森表示，這項任務不僅展現了人類在深空探測上的技術突破，更體現了跨國學術合作的重要性。 好奇號在火星上的長期運作，為人類揭開火星演化史提供了關鍵線索。隨著任務進入第5111至5124個火星日，團隊正積極規劃未來的探測路徑，以期在明年取得更多科學突破。這項任務的成功，不僅是科技領域的重大成就，也激勵了全球對於太空探索的熱情，證明了在極端環境下進行長期科學研究的可行性，為未來的載人火星任務奠定了堅實的基礎。",
+    "en": "NASA's Curiosity rover has concluded its 2026 activities on Mars, marking a productive year for the science and engineering teams. The rover is currently planning for 14 sols of holiday activities as it continues its mission to explore the Martian surface. This milestone highlights the ongoing success of international collaboration in space exploration, with researchers from various institutions, including the University of New Brunswick, contributing to the mission's success. The rover's continued operation provides invaluable data on Martian geology and climate, furthering humanity's understanding of the Red Planet as the team looks forward to future discoveries in the coming year."
+   },
+   "source": {
+    "id": "nasa",
+    "name": "NASA",
+    "zh": "NASA",
+    "en": "NASA",
+    "url": "https://www.nasa.gov/news-release/feed/",
+    "publishedAt": "2026-12-24T06:42:08+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "NASA 公開資料條款，請以來源頁為準",
+    "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+    "attribution": "NASA；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "NASA 公開資料條款，請以來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  }
+ ],
+ "stories": [
+  {
+   "id": "fixture-1",
+   "sourceIndex": 8,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//34dba5b9-1490-4761-9b5b-30c41144122a",
+   "publishedAt": "2026-12-23T21:50:33+08:00",
+   "category": {
+    "zh": "能源與物價",
+    "en": "Energy & prices"
+   },
+   "title": {
+    "zh": "行政院加強行動電源品質檢測與標示查核",
+    "en": "Taiwan government strengthens power bank safety inspections"
+   },
+   "summary": {
+    "zh": "行政院針對市售行動電源自燃頻傳，責成主管機關加強查核與邊境管理，以保障消費者權益。",
+    "en": "Taiwan's government is tightening inspections on power banks after safety concerns and frequent combustion reports."
+   },
+   "content": {
+    "zh": "行政院副院長鄭麗君主持消費者保護會議，針對近期市售行動電源自燃案件頻傳，責成經濟部標準檢驗局加強品質檢測與標示查核。消保處抽樣調查發現，多數不合格產品源自中國並透過電商平台販售，這不僅威脅民眾使用安全，也凸顯了跨境電商監管的漏洞。政府已要求業者限期改善，並將強化邊境檢驗措施與後市場稽查。 此舉對於提升國內消費環境安全至關重要。透過從源頭端預防及把關，政府旨在確保市售電子產品符合商品檢驗法規。此外，行政院也同步推動百貨公司美食街的公共安全管理，期望透過嚴格的法規宣導與執法，降低消費場所的潛在風險，讓民眾能買得安心、用得放心，落實對消費者權益的全面保障。",
+    "en": "The Taiwan Executive Yuan has convened a consumer protection meeting to address safety concerns regarding power banks, following reports of frequent spontaneous combustion incidents. Deputy Premier Cheng Li-chun has directed relevant authorities to strengthen inspections on product quality and labeling, particularly for items sold through e-commerce platforms. Investigations revealed that a significant portion of non-compliant power banks originated from China. The government is now implementing stricter border inspections and post-market surveillance to ensure consumer safety. This initiative is part of a broader effort to regulate consumer goods and enhance public safety in commercial spaces, ensuring that imported electronics meet national safety standards before reaching the hands of the public."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//34dba5b9-1490-4761-9b5b-30c41144122a",
+    "publishedAt": "2026-12-23T21:50:33+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//34dba5b9-1490-4761-9b5b-30c41144122a",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 5,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-2",
+   "sourceIndex": 9,
+   "sourceId": "moea",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+   "publishedAt": "2026-12-23T16:00:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "台灣十一月工業生產統計報告",
+    "en": "Taiwan's industrial production sees strong growth in November"
+   },
+   "summary": {
+    "zh": "台灣十一月工業生產指數年增近三成，製造業受人工智慧基礎建設需求帶動，表現強勁。",
+    "en": "Taiwan's industrial production grew by 29.38% in November 2026, driven by strong demand for AI infrastructure."
+   },
+   "content": {
+    "zh": "經濟部統計處公布十一月份工業生產統計，工業生產指數年增百分之二十九點三八，其中製造業成長幅度高達百分之三十一點四二。累計今年前十一個月，工業生產整體成長百分之二十二點二三，顯示台灣產業動能強勁。此波成長主要受惠於全球人工智慧基礎建設需求持續擴張，帶動伺服器、記憶體及電子化學品等關鍵零組件出貨動能。 在批發業方面，十一月營業額年增百分之四十七，表現亮眼，主要受惠於下游產業備貨需求提升。然而，零售與餐飲業則因去年同期政府普發現金帶動的高基期效應，成長趨於平緩。整體而言，台灣製造業在半導體與人工智慧供應鏈中仍佔據核心地位，儘管消費端表現受基期影響，但工業生產的強勁數據顯示台灣在全球科技供應鏈中的競爭力依然穩固。",
+    "en": "Taiwan's Ministry of Economic Affairs reported a significant surge in industrial production for November 2026, with a 29.38% increase compared to the same month last year. The manufacturing sector, a key driver of the economy, saw a robust growth of 31.42%. Cumulative data from January to November shows a 22.23% rise in industrial production. This growth is largely attributed to the sustained demand for artificial intelligence infrastructure, which has boosted shipments of servers, memory components, and electronic chemicals. While wholesale trade experienced a substantial 47% annual growth, retail and catering sectors saw more moderate performance due to high comparison bases from the previous year's government cash distribution programs."
+   },
+   "source": {
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "經濟部",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+    "publishedAt": "2026-12-23T16:00:00+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
+    "attribution": "經濟部；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-3",
+   "sourceIndex": 7,
+   "sourceId": "moea",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124923",
+   "publishedAt": "2026-12-23T21:51:00+08:00",
+   "category": {
+    "zh": "能源與物價",
+    "en": "Energy & prices"
+   },
+   "title": {
+    "zh": "經濟部與行政院消保處公布市售行動電源檢測結果，要求不合格商品下架",
+    "en": "Taiwan authorities release safety inspection results for portable power banks"
+   },
+   "summary": {
+    "zh": "經濟部與消保處抽查市售行動電源，發現12件不合格，已要求下架並限期改善。",
+    "en": "Taiwanese authorities found 12 out of 20 power banks failed safety and labeling inspections, leading to product recalls."
+   },
+   "content": {
+    "zh": "經濟部標準檢驗局與行政院消費者保護處合作，針對市售行動電源進行品質與標示抽查。在隨機購樣的20件商品中，共有12件不符合規定，主要問題集中在額定電容量標示不實、重要零組件與登錄資料不符，以及商品標示缺失。標準檢驗局已要求業者限期回收或改正，並廢止部分商品的驗證登錄，以確保民眾使用安全。 此次查核行動反映出政府對於消費性電子產品源頭管理的重視。由於許多不合格產品透過電商平台銷售，且多數產自中國，政府強調將強化邊境檢驗與後市場稽查，防止劣質產品流入市場。此舉不僅是為了維護消費者權益，更是為了降低行動電源因品質不佳引發自燃等公共安全風險，落實商品檢驗法與商品標示法的規範，保障民眾的消費安全。",
+    "en": "The Ministry of Economic Affairs and the Executive Yuan's Consumer Protection Committee have released the results of a safety inspection on portable power banks sold in Taiwan. Out of 20 samples tested, 12 failed to meet regulatory standards, including issues with rated capacity and component compliance. While all safety items passed, the government has ordered the removal of non-compliant products from shelves to protect consumers. This initiative is part of a broader effort to strengthen source management and border inspections, particularly for products imported from China, ensuring that consumer electronics meet national safety and labeling requirements to prevent fire hazards and protect public interests."
+   },
+   "source": {
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "經濟部",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124923",
+    "publishedAt": "2026-12-23T21:51:00+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124923",
+    "attribution": "經濟部；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-4",
+   "sourceIndex": 18,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//be2563d1-8ba2-4ab0-b7e9-cb537c8f310d",
+   "publishedAt": "2026-12-23T17:44:25+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "行政院長卓榮泰主持中央癌症防治會報，落實健康台灣願景",
+    "en": "Premier Cho Jung-tai chairs Central Cancer Prevention and Control Council meeting"
+   },
+   "summary": {
+    "zh": "行政院長卓榮泰主持癌症防治會報，強調跨部會合作推動健康台灣願景，並推動檳榔廢園轉作。",
+    "en": "Taiwan's Premier Cho Jung-tai emphasized cross-ministerial efforts to improve cancer prevention and care under the 'Healthy Taiwan' vision."
+   },
+   "content": {
+    "zh": "行政院長卓榮泰於23日主持「中央癌症防治會報第22次會議」，強調政府將全力推動癌症防治工作，目標是降低癌症發生率與死亡率，並實現「健康台灣」的治國願景。卓院長指出，癌症防治需要從源頭預防、早期發現到精準治療進行跨部會整合，並呼籲醫療單位與民間共同參與，將健康融入各項政策中，以減輕癌症對國人與家庭的衝擊。 會中特別討論了農業部提出的「推動檳榔廢園及轉作管理方案」。為降低檳榔對國人健康的風險，政府將自116年起常態性推動檳榔廢園與轉作工作，並提供造林獎勵與技術輔導，兼顧農民生計與土地永續利用。此舉顯示政府在癌症防治上，不僅著重於醫療端，更積極從源頭環境與生活習慣著手，透過中央與地方的協力，打造更具韌性的健康社會，確保每位國人都能享有高品質的醫療照護與健康生活。",
+    "en": "Taiwan's Premier Cho Jung-tai chaired the 22nd meeting of the Central Cancer Prevention and Control Council, emphasizing the government's commitment to the 'Healthy Taiwan' vision. The meeting focused on integrating cross-ministerial efforts to improve cancer prevention, early detection, and holistic care. Key initiatives include the Ministry of Agriculture's plan to manage betel nut plantations by promoting crop conversion and reforestation to reduce health risks. The government aims to lower cancer incidence and mortality rates while providing better support for patients and their families, ensuring that health policies are effectively implemented across all levels of society."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//be2563d1-8ba2-4ab0-b7e9-cb537c8f310d",
+    "publishedAt": "2026-12-23T17:44:25+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//be2563d1-8ba2-4ab0-b7e9-cb537c8f310d",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-5",
+   "sourceIndex": 20,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+   "publishedAt": "2026-12-23T18:17:52+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "馬太鞍溪上游防災工程加速推進",
+    "en": "Taiwan advances Hualien river disaster prevention project"
+   },
+   "summary": {
+    "zh": "行政院推動花蓮馬太鞍溪上游防災工程，強化防砂與防洪能力。",
+    "en": "Taiwan accelerates Hualien's Mataian River infrastructure project to improve flood and disaster prevention."
+   },
+   "content": {
+    "zh": "行政院政務委員陳金德日前視察花蓮縣光復鄉馬太鞍溪災後重建進度，目前施工便道已推進至十三公里處，預計明年三月前完成全長十六公里的建設。此便道是推動上游整治的關鍵基礎，完工後將能運送大型重型機具，加速防砂壩與堰塞湖監測設施的建置，有效提升流域的防洪與災害應變能力。 林業及自然保育署表示，該工程面臨山區濃霧與堅硬岩盤等挑戰，但第一期防砂壩已發揮攔砂功能，顯著降低下游風險。此外，第二期工程的貨櫃壩與圓筒壩已於近日開工，目標在明年汛期前完工。此項工程對於強化花蓮地區的防災韌性至關重要，能有效保護下游聚落免受極端氣候帶來的土石流威脅，確保當地居民的生命財產安全。",
+    "en": "The Taiwan Executive Yuan has prioritized infrastructure resilience by advancing the construction of access roads in the upper reaches of the Mataian River in Hualien. This project, which has reached 13 kilometers of its 16-kilometer length, is critical for transporting heavy machinery to build essential sand-control dams. These facilities are vital for preventing landslides and flooding in the downstream areas, especially during the typhoon season. By accelerating this project, the government aims to enhance the region's disaster response capabilities and protect local communities from the increasing risks of extreme weather events, ensuring that critical infrastructure remains functional and secure against future environmental threats."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+    "publishedAt": "2026-12-23T18:17:52+08:00",
+    "accessedAt": "2026-12-24T07:15:39+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//d78fcd87-fcac-4314-b717-677afd6057b6",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-6",
+   "sourceIndex": 8,
+   "sourceId": "moea",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+   "publishedAt": "2026-12-23T16:00:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "人工智慧基礎建設需求推升台灣十一月批發業績",
+    "en": "Taiwan Wholesale Sector Surges on AI Infrastructure Demand"
+   },
+   "summary": {
+    "zh": "受惠於全球人工智慧基礎建設需求，台灣十一月批發業營業額年增四十七個百分點。",
+    "en": "Taiwan's wholesale sector grew by 47% in November, fueled by strong global demand for AI infrastructure and electronic components."
+   },
+   "content": {
+    "zh": "經濟部統計處公布十一月份批發、零售及餐飲業營業額統計，其中批發業表現亮眼，營業額達一兆八千四百六十三億元，年增率高達百分之四十七。主因是全球人工智慧基礎建設商機持續發酵，帶動伺服器、記憶體及電子用化學品出貨動能強勁。 機械器具批發業年增百分之七十四點一，化學材料批發業亦有百分之三十四點八的成長。相較之下，零售業與餐飲業因去年同期比較基期較高，成長趨緩。此數據顯示台灣在人工智慧供應鏈中扮演關鍵角色，強勁的出口需求成為支撐整體批發業績的主要動力。",
+    "en": "Taiwan's wholesale sector experienced a significant 47.0% year-on-year growth in November, driven primarily by sustained global demand for artificial intelligence infrastructure. The Ministry of Economic Affairs reported that increased shipments of servers, memory components, and electronic chemicals were the main contributors to this surge. Machinery and chemical material wholesale sectors saw growth rates of 74.1% and 34.8%, respectively. While the wholesale sector thrived, retail and catering sectors showed more modest performance, with retail growing by 0.4% and catering declining by 1.0% due to high comparison bases from the previous year. Overall, the robust wholesale performance reflects Taiwan's critical role in the global technology supply chain."
+   },
+   "source": {
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "經濟部",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+    "publishedAt": "2026-12-23T16:00:00+08:00",
+    "accessedAt": "2026-12-23T18:31:40+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124926",
+    "attribution": "經濟部；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-7",
+   "sourceIndex": 21,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "Taiwan",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+   "publishedAt": "2026-12-23T17:44:31+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "行政院長卓榮泰出席運動精英獎，期許推動運動產業發展",
+    "en": "Taiwan Premier Promotes Sports Industry Development"
+   },
+   "summary": {
+    "zh": "行政院長卓榮泰出席運動精英獎頒獎典禮，強調政府將持續推動運動產業發展，培育基層人才。",
+    "en": "Premier Cho Jung-tai attended the 2026 Sports Elite Awards, highlighting the government's commitment to developing the sports industry."
+   },
+   "content": {
+    "zh": "行政院長卓榮泰今日出席「一百一十五年運動精英獎頒獎典禮」，強調運動的核心價值在於挑戰自我與超越極限。政府已將運動產業列為十三項國家關鍵戰略產業之一，未來將持續推動全民運動、專業訓練制度及運動科學發展，全面提升台灣的運動實力。卓院長表示，希望世界除了看見台灣的高科技產業外，更能看見台灣在運動領域的卓越表現。 典禮中，卓院長特別表揚了終身成就獎得主葉政彥會長及特別獎得主李灝宇選手，感謝他們對台灣體壇的長期貢獻。葉會長深耕田徑運動三十餘年，為台灣體育人才的傳承奠定了深厚基礎。政府將持續整合企業資源與醫療支援，為選手打造更完善的訓練環境。卓院長期許透過這些獎項，凝聚國人向心力，並鼓勵更多年輕選手為國爭光，讓台灣的運動產業在國際舞台上發光發熱，成為國家軟實力的重要象徵。",
+    "en": "Taiwan's Premier Cho Jung-tai attended the 2026 Sports Elite Awards ceremony, emphasizing the government's commitment to promoting sports as a key national strategic industry. The Premier highlighted the importance of cultivating grassroots talent, integrating sports science, and professional training systems. He praised the achievements of award winners, including lifetime achievement recipient Yeh Cheng-yen and special award recipient Li Hao-yu, for their contributions to the nation's sporting success. The government aims to elevate Taiwan's international sporting profile, ensuring that the world recognizes Taiwan not only for its high-tech industries but also for its vibrant and successful sports culture."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "行政院",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+    "publishedAt": "2026-12-23T17:44:31+08:00",
+    "accessedAt": "2026-12-23T18:31:40+08:00",
+    "status": "verified",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準",
+    "licenseUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//054cc44d-4570-4a16-855b-c9366e276586",
+    "attribution": "行政院；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+   },
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "zh": "在地影響測試：影響台灣民眾與產業，請留意後續公告。",
+    "en": "Local impact test for Taiwan.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-8",
+   "sourceIndex": 15,
+   "sourceId": "un_news",
+   "region": "UN",
+   "continent": "Asia",
+   "country": "Global",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+   "publishedAt": "2026-12-23T20:00:00+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "聯合國大會任命凱瑟琳·波拉德為代理秘書長",
+    "en": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+   },
+   "summary": {
+    "zh": "聯合國大會任命凱瑟琳·波拉德為代理秘書長，成為該組織首位女性領導人，任期自二零二七年一月起。",
+    "en": "Catherine Pollard is appointed as the first female Caretaker Secretary-General of the United Nations, starting January 2027."
+   },
+   "content": {
+    "zh": "聯合國大會正式任命凱瑟琳·波拉德擔任代理秘書長，這標誌著聯合國歷史上首次由女性領導該國際組織。波拉德的任期定於二零二七年一月一日開始，為期兩個月。此次任命正值全球地緣政治動盪之際，聯合國秘書長古特雷斯近期多次呼籲各方在節日期間停止衝突，以緩解數百萬平民在戰火中的苦難。 此項人事變動對於維持聯合國在動盪時期的運作穩定至關重要。目前全球多地衝突加劇，包括蘇丹與烏克蘭的人道危機持續惡化，造成大量平民傷亡與流離失所。波拉德的接任將在過渡期內肩負起協調國際援助與推動和平談判的重任，外界高度關注她將如何應對當前複雜的國際安全挑戰，並在資源有限的情況下提升聯合國的人道救援效率。",
+    "en": "The United Nations General Assembly has officially appointed Catherine Pollard as the Caretaker Secretary-General, marking a historic milestone as the first woman to lead the international body. Her two-month term is scheduled to commence on January 1, 2027. This appointment comes at a critical juncture as the UN Secretary-General António Guterres has issued urgent appeals for global peace, highlighting the plight of millions living through active conflict zones during the holiday season. The transition aims to maintain institutional stability while addressing the escalating humanitarian crises in regions like Sudan and Ukraine, where civilian casualties and displacement continue to mount, challenging the organization's capacity to deliver aid effectively."
+   },
+   "source": {
+    "id": "un_news",
+    "name": "UN News",
+    "zh": "UN News",
+    "en": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "publishedAt": "2026-12-23T20:00:00+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "UN News source terms，請以來源頁為準",
+    "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "attribution": "UN News；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "UN News source terms，請以來源頁為準"
+   },
+   "zone": "international",
+   "importance": 5,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-9",
+   "sourceIndex": 3,
+   "sourceId": "bbc_africa",
+   "region": "AF",
+   "continent": "Africa",
+   "country": "Kenya",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-23T19:09:01+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "肯亞宣布結束伊波拉疫情",
+    "en": "Kenya declares itself free of Ebola after 42 days with no new cases"
+   },
+   "summary": {
+    "zh": "肯亞在連續四十二天無新增伊波拉病例後，正式宣布疫情結束，世界衛生組織呼籲持續保持警惕。",
+    "en": "Kenya is declared Ebola-free after 42 days without new cases, with the WHO urging continued vigilance."
+   },
+   "content": {
+    "zh": "肯亞政府正式宣布該國已脫離伊波拉病毒威脅，在連續四十二天未出現新增確診病例後，疫情宣告結束。此次疫情共累計九例確診與兩例死亡，皆與首例感染者有關。世界衛生組織對肯亞的防疫表現給予高度肯定，認為其迅速的反應機制有效遏止了病毒的進一步擴散。 儘管疫情已獲控制，公共衛生專家仍強調，區域內的監測工作不能鬆懈。伊波拉病毒在非洲部分地區仍具傳播風險，肯亞的成功經驗顯示，強健的醫療基礎設施與即時的疫情通報系統是防疫成功的關鍵。未來肯亞將持續加強邊境檢疫與醫療人員培訓，以應對潛在的傳染病威脅，確保公共衛生安全，並為區域內的防疫合作提供寶貴的參考範例。",
+    "en": "Kenya has officially declared itself free of Ebola after completing 42 days without recording any new cases. The World Health Organization has commended the country for its effective response, which involved managing nine cases and two deaths linked to the initial infection. Despite this success, health officials emphasize the need for continued vigilance and surveillance in the region to prevent future outbreaks. The containment of the virus is a significant public health achievement, reflecting the importance of rapid detection and robust healthcare infrastructure in managing infectious diseases. Kenya's experience serves as a model for other nations in the region to strengthen their epidemic preparedness and response capabilities."
+   },
+   "source": {
+    "id": "bbc_africa",
+    "name": "BBC News Africa",
+    "zh": "BBC News Africa",
+    "en": "BBC News Africa",
+    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-23T19:09:01+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-10",
+   "sourceIndex": 7,
+   "sourceId": "abc_oceania",
+   "region": "AU",
+   "continent": "Oceania",
+   "country": "Australia",
+   "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+   "publishedAt": "2026-12-24T12:24:05+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "米其林指南進駐南澳洲帶動餐飲與觀光發展",
+    "en": "Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA"
+   },
+   "summary": {
+    "zh": "米其林指南進駐南澳洲，帶動當地餐飲業訂位激增與就業機會，提升觀光吸引力。",
+    "en": "Michelin Guide recognition in South Australia has led to increased bookings, job growth, and tourism interest."
+   },
+   "content": {
+    "zh": "米其林指南正式進駐南澳洲，為當地餐飲業帶來顯著的經濟效益。自消息公布以來，餐廳訂位數激增，並創造了大量餐飲服務業的就業機會。當地業者表示，獲得米其林認可不僅提升了餐廳的知名度，更吸引了大量國內外遊客專程前來體驗南澳洲的精緻美食。 此項發展對於南澳洲的觀光產業具有深遠影響。隨著該地區在全球美食地圖上的地位提升，預計將帶動更多相關產業的投資，包括精品旅遊與在地食材供應鏈。南澳洲政府正積極利用此契機，將當地打造為國際美食愛好者的首選目的地。這不僅有助於活絡地方經濟，也展現了南澳洲在文化與生活品質上的獨特魅力，為當地餐飲產業注入了強勁的成長動能。",
+    "en": "The arrival of the Michelin Guide in South Australia has triggered a significant spike in restaurant bookings and created numerous job opportunities in the hospitality sector. Local restaurateurs report that the prestigious recognition has transformed their businesses, attracting both domestic and international visitors eager to experience the region's culinary offerings. This development is expected to boost the local tourism economy, as the state positions itself as a premier destination for food enthusiasts. The influx of visitors is not only supporting existing businesses but also encouraging new investments in the culinary industry, further enhancing the region's reputation on the global gastronomic map."
+   },
+   "source": {
+    "id": "abc_oceania",
+    "name": "ABC Australia",
+    "zh": "ABC Australia",
+    "en": "ABC Australia",
+    "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "publishedAt": "2026-12-24T12:24:05+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "ABC Australia 來源條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+    "attribution": "ABC Australia；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "ABC Australia 來源條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-11",
+   "sourceIndex": 12,
+   "sourceId": "noaa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+   "publishedAt": "2026-12-22T00:11:08+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "美國冬季風暴帶來極地寒流與交通混亂",
+    "en": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles"
+   },
+   "summary": {
+    "zh": "美國中部遭遇強烈冬季風暴，帶來極地寒流並嚴重影響假期交通。",
+    "en": "A strong winter storm in the US is causing travel disruptions and arctic temperatures."
+   },
+   "content": {
+    "zh": "美國中部地區近日遭遇強烈冬季風暴襲擊，帶來極地寒流與劇烈的氣溫變化，嚴重影響了假期期間的交通運輸。美國國家海洋暨大氣總署已發布預警，指出大雪與惡劣天氣將導致公路、鐵路與航空運輸面臨重大延誤與安全風險。數百萬名計畫在假期出行的民眾受到影響，相關單位呼籲旅客密切關注天氣預報，並做好行程調整的準備。 這場風暴凸顯了極端氣候事件對於現代社會運作的衝擊，特別是在交通高峰期，氣候變遷導致的天氣不穩定性已成為不可忽視的風險。政府與交通部門正全力應對，以降低災害帶來的經濟損失與人員安全威脅。此次事件也提醒各界，在面對日益頻繁的極端天氣時，提升基礎設施的抗災能力與建立完善的預警系統，是保障社會運作與民眾安全的重要課題。",
+    "en": "A powerful winter storm is currently moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel for millions. The National Oceanic and Atmospheric Administration has issued warnings regarding severe temperature swings, heavy snow, and hazardous conditions on roads, rails, and air routes. This weather event is expected to cause significant delays and safety concerns during the peak holiday week. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations. The storm highlights the increasing volatility of weather patterns and the importance of robust infrastructure to withstand extreme climate events during critical travel periods."
+   },
+   "source": {
+    "id": "noaa",
+    "name": "NOAA",
+    "zh": "NOAA",
+    "en": "NOAA",
+    "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+    "publishedAt": "2026-12-22T00:11:08+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+    "attribution": "NOAA；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-12",
+   "sourceIndex": 14,
+   "sourceId": "bbc_europe",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "Serbia",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-23T16:03:46+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "塞爾維亞學生運動選定新總理人選",
+    "en": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
+   },
+   "summary": {
+    "zh": "塞爾維亞學生運動在推翻前領導人兩個月後，選定前央行總裁擔任總理。",
+    "en": "Serbia's student movement has chosen former central bank governor Dejan Šoškić as their new Prime Minister."
+   },
+   "content": {
+    "zh": "塞爾維亞的學生運動在經歷兩個月的政治動盪後，終於達成共識，推舉前塞爾維亞國家銀行總裁德揚·索斯基奇擔任總理。索斯基奇是該學生聯盟中少數具備管理大型國家機構經驗的人選，此舉被視為該國政治轉型的重要里程碑。學生運動希望透過此任命，穩定政府運作並推動必要的改革，以回應民眾對於國家未來發展的期待。 這項政治任命對於塞爾維亞的社會穩定與經濟復甦至關重要，因為該國正處於後威權時代的關鍵調整期。索斯基奇的專業背景有助於重建公眾對政府的信任，並處理國內面臨的經濟與社會挑戰。隨著新總理人選的確定，塞爾維亞的政治局勢有望趨於平穩，這不僅影響該國的內部治理，也將牽動其與歐洲鄰國的關係，對於區域內的民主發展具有指標性意義。",
+    "en": "Serbia's student movement has finally reached a consensus on a candidate for Prime Minister, two months after the ousting of former leader Aleksandar Vučić. The movement has selected Dejan Šoškić, the former governor of the National Bank of Serbia, as their choice. Šoškić is one of the few figures within the student-led coalition with significant experience in managing major state institutions. This decision marks a pivotal moment in the country's political transition, as the movement seeks to stabilize the government and implement reforms. The appointment is expected to be a critical step in restoring public trust and addressing the economic and social challenges facing the nation."
+   },
+   "source": {
+    "id": "bbc_europe",
+    "name": "BBC News Europe",
+    "zh": "BBC News Europe",
+    "en": "BBC News Europe",
+    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-23T16:03:46+08:00",
+    "accessedAt": "2026-12-24T12:36:01+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-13",
+   "sourceIndex": 0,
+   "sourceId": "bbc_europe",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-24T02:43:15+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "烏克蘭耶誕前夕遭俄軍空襲死傷慘重",
+    "en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
+   },
+   "summary": {
+    "zh": "烏克蘭在耶誕節前夕遭到俄羅斯大規模空襲，造成首都基輔、札波羅熱等地至少十四人死亡、數十人受傷，基礎設施嚴重受損並引發大規模停電。",
+    "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+   },
+   "content": {
+    "zh": "烏克蘭在耶誕節前夕遭到俄羅斯大規模空襲，造成首都基輔、札波羅熱等地至少十四人死亡、數十人受傷，基礎設施嚴重受損並引發大規模停電。",
+    "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+   },
+   "source": {
+    "id": "bbc_europe",
+    "name": "BBC News Europe",
+    "zh": "BBC News Europe",
+    "en": "BBC News Europe",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T02:43:15+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "來源網站條款，請以原始來源頁為準",
+    "licenseUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "來源網站條款，請以原始來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  },
+  {
+   "id": "fixture-14",
+   "sourceIndex": 11,
+   "sourceId": "nasa",
+   "region": "US",
+   "continent": "North America",
+   "country": "USA",
+   "url": "https://www.nasa.gov/news-release/feed/",
+   "publishedAt": "2026-12-24T06:42:08+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "美國太空總署好奇號火星探測車順利完成2026年任務",
+    "en": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
+   },
+   "summary": {
+    "zh": "美國太空總署的好奇號火星探測車順利完成2026年任務，並規劃節慶期間的科學活動。",
+    "en": "NASA's Curiosity rover is wrapping up a successful 2026 on Mars, planning holiday activities for its science team."
+   },
+   "content": {
+    "zh": "美國太空總署的好奇號火星探測車，近日順利完成2026年的各項科學任務，並進入節慶期間的活動規劃階段。這一年對於好奇號的科學與工程團隊而言成果豐碩，透過持續的探測，團隊獲得了大量關於火星地質與氣候的寶貴數據。來自加拿大新布藍茲維大學的資深研究科學家露西·湯普森表示，這項任務不僅展現了人類在深空探測上的技術突破，更體現了跨國學術合作的重要性。 好奇號在火星上的長期運作，為人類揭開火星演化史提供了關鍵線索。隨著任務進入第5111至5124個火星日，團隊正積極規劃未來的探測路徑，以期在明年取得更多科學突破。這項任務的成功，不僅是科技領域的重大成就，也激勵了全球對於太空探索的熱情，證明了在極端環境下進行長期科學研究的可行性，為未來的載人火星任務奠定了堅實的基礎。",
+    "en": "NASA's Curiosity rover has concluded its 2026 activities on Mars, marking a productive year for the science and engineering teams. The rover is currently planning for 14 sols of holiday activities as it continues its mission to explore the Martian surface. This milestone highlights the ongoing success of international collaboration in space exploration, with researchers from various institutions, including the University of New Brunswick, contributing to the mission's success. The rover's continued operation provides invaluable data on Martian geology and climate, furthering humanity's understanding of the Red Planet as the team looks forward to future discoveries in the coming year."
+   },
+   "source": {
+    "id": "nasa",
+    "name": "NASA",
+    "zh": "NASA",
+    "en": "NASA",
+    "url": "https://www.nasa.gov/news-release/feed/",
+    "publishedAt": "2026-12-24T06:42:08+08:00",
+    "accessedAt": "2026-12-24T12:17:08+08:00",
+    "status": "verified",
+    "license": "NASA 公開資料條款，請以來源頁為準",
+    "licenseUrl": "https://www.nasa.gov/news-release/feed/",
+    "attribution": "NASA；本頁為自行整理摘要與分析"
+   },
+   "editorial": {
+    "verified": true,
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "license": "NASA 公開資料條款，請以來源頁為準"
+   },
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "zh": "台灣影響測試：透過貿易與供應鏈間接影響台灣。",
+    "en": "Indirect impact on Taiwan via trade and supply chains.",
+    "relevant": true
+   }
+  }
+ ],
+ "taiwanImpact": {
+  "security": "【間接影響】「聯合國大會任命凱瑟琳·波拉德為代理秘書長」影響區域安全與供應鏈風險，（聯合國大會任命凱瑟琳·波拉德為代理秘書長，成為該組織首位女性領導人，任期自二零二七年一月起。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+  "energy": "【間接影響】「行政院加強行動電源品質檢測與標示查核」與能源供應和物價有關，（行政院針對市售行動電源自燃頻傳，責成主管機關加強查核與邊境管理，以保障消費者權益。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+  "finance": "【間接影響】「米其林指南進駐南澳洲帶動餐飲與觀光發展」涉及貿易與市場動向，（米其林指南進駐南澳洲，帶動當地餐飲業訂位激增與就業機會，提升觀光吸引力。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+  "tech": "【間接影響】「台灣十一月工業生產統計報告」關係到科技與供應鏈布局，（台灣十一月工業生產指數年增近三成，製造業受人工智慧基礎建設需求帶動，表現強勁。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+  "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+ },
+ "taiwanImpactEn": {
+  "security": "[Indirect impact] This edition's story \"UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+  "energy": "[Indirect impact] This edition's story \"Taiwan government strengthens power bank safety inspections\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+  "finance": "[Indirect impact] This edition's story \"Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+  "tech": "[Indirect impact] This edition's story \"Taiwan's industrial production sees strong growth in November\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+  "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+ },
+ "fallbackUsed": false,
+ "fallbackCount": 0,
+ "fallbackNote": "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+}

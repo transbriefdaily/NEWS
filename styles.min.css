@@ -181,3 +181,5 @@ html[data-font="large"] body,html[data-font="xlarge"] body{font-size:1rem}
 .impact-block strong{color:#ffbd2e}.row-actions{display:flex;justify-content:flex-end;gap:10px;align-items:center;text-align:right}
 .license-note{display:block;text-align:right;color:var(--muted);margin-top:6px}
 #player-jump{max-width:110px}
+
+@media(max-width:520px){.site-nav{gap:2px;overflow-x:visible}.nav-link{padding:6px 5px;font-size:.68rem}}
