@@ -243,11 +243,11 @@ def clean_impact(text: str) -> str:
 def render_home(data: dict) -> str:
     rows = []
     big_count = max(1, min(len(hook_items(data)) or 3, len(data["newsList"])))
-    for idx, item in enumerate(data["newsList"], 1):
+    for idx, item in enumerate(data["newsList"][:big_count], 1):
         source = item["source"]
-        size_class = "story-row--big" if idx <= big_count else "story-row--small"
+        size_class = "story-row--big"
         rows.append(f'''<article class="story-row {size_class}">
-  <button type="button" class="row-play" data-play-track="{idx - 1}" aria-label="播放第{idx}則">▶</button>
+  <button type="button" class="row-play" data-play-brief-track="{idx - 1}" aria-label="播放第{idx}則標題與摘要">▶</button>
   <div class="row-main">
     <p class="row-meta"><span class="region-tag">{esc(category_label(item))}</span><span>{esc(region_label(item))}</span><span>{esc(format_taipei_time(source["publishedAt"]))}</span></p>
     <h3><a href="news-{idx}.html">{esc(item["title"]["zh"])}</a></h3>
@@ -255,18 +255,22 @@ def render_home(data: dict) -> str:
     <p class="row-actions"><span class="source-name">{esc(source["name"])}</span>{source_button(item)}</p>
   </div>
 </article>''')
+    brief = [{"zh": f"{item['title']['zh']}。{zh_summary(item)}", "en": f"{item['title']['en']}. {str(item.get('summary', {}).get('en', '')).strip()}"} for item in data["newsList"][:big_count]]
+    brief_json = json.dumps(brief, ensure_ascii=False).replace("</", "<\\/")
     fallback_note = "" if not data.get("fallbackUsed") else f'<span class="fallback-badge">本版有 {int(data.get("fallbackCount") or 0)} 則為最近成功版本補位</span>'
     body = f'''<section class="hero hero-compact">
   <p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p>
   <h1 class="visually-hidden">{esc(data["newsList"][0]["title"]["zh"])}</h1>{home_hook_html(data)}
   <div class="meta"><span>最後更新：{esc(format_taipei_time(data["updatedAt"]))}</span>{fallback_note}</div>
   <div class="play-all">
-    <button type="button" class="play-all-button play-all-en" data-play-all="zh">▶ 播放中文</button>
-    <button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>
+    <button type="button" class="play-all-button play-all-en" data-play-brief="zh">▶ 播放中文</button>
+    <button type="button" class="play-all-button play-all-en" data-play-brief="en">▶ Play in English</button>
     <a class="hl-link" href="impact.html">台灣影響 →</a>{YESTERDAY_LINK}
   </div>
 </section>
-<section class="story-list" aria-label="本版七則新聞">{"".join(rows)}</section>'''
+<section class="story-list" aria-label="本版重要新聞">{"".join(rows)}</section>
+<nav class="home-entries" aria-label="更多內容"><a class="hl-link" href="today.html">今日重點：全部七則詳細 →</a><a class="hl-link" href="impact.html">台灣影響 →</a></nav>
+<script type="application/json" id="brief-data">{brief_json}</script>'''
     return page_shell("譯界簡報 TransBrief｜全球新聞與台灣影響速覽｜每日更新", "譯界簡報 TransBrief以繁體中文整理全球焦點新聞，提供中英文摘要、完整新聞內容、語音朗讀與台灣影響分析。", body, "home", "/", data["editionDate"])
 
 def render_story(data: dict, idx: int, item: dict) -> str:

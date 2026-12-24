@@ -130,6 +130,55 @@
     if (current < tracks.length - 1) setTimeout(() => playTrack(current + 1, lang), 600);
   });
 
+  // --- Homepage brief: speak only title + summary of lead stories ---
+  const briefEl = document.getElementById('brief-data');
+  let briefTracks = [];
+  try { briefTracks = JSON.parse(briefEl?.textContent || '[]'); } catch (_) { briefTracks = []; }
+  let briefSpeaking = false;
+  const speakBrief = (start, language) => {
+    if (!briefTracks.length || !('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    audio.pause();
+    briefSpeaking = true;
+    player.hidden = false;
+    document.body.classList.add('has-player');
+    let i = start;
+    const next = () => {
+      if (!briefSpeaking) return;
+      if (i >= briefTracks.length) {
+        briefSpeaking = false;
+        toggleBtn.textContent = '▶';
+        metaEl.textContent = '本版播放完成';
+        return;
+      }
+      const track = tracks[i];
+      titleEl.textContent = track ? (language === 'zh' ? track.title : track.titleEn) : '';
+      metaEl.textContent = `${i + 1}/${briefTracks.length}`;
+      toggleBtn.textContent = '⏸';
+      const utter = new SpeechSynthesisUtterance(briefTracks[i][language]);
+      utter.lang = language === 'zh' ? 'zh-TW' : 'en-US';
+      utter.rate = speeds[speedIndex];
+      const voice = window.speechSynthesis.getVoices().find((v) => v.lang && v.lang.toLowerCase().startsWith(language === 'zh' ? 'zh' : 'en'));
+      if (voice) utter.voice = voice;
+      utter.onend = () => { i += 1; next(); };
+      utter.onerror = () => { i += 1; next(); };
+      window.speechSynthesis.speak(utter);
+    };
+    next();
+  };
+  document.querySelectorAll('[data-play-brief]').forEach((btn) => {
+    btn.addEventListener('click', () => speakBrief(0, btn.dataset.playBrief));
+  });
+  document.querySelectorAll('[data-play-brief-track]').forEach((btn) => {
+    btn.addEventListener('click', () => speakBrief(Number(btn.dataset.playBriefTrack), 'zh'));
+  });
+  toggleBtn?.addEventListener('click', () => {
+    if (briefSpeaking) {
+      if (window.speechSynthesis.paused) { window.speechSynthesis.resume(); toggleBtn.textContent = '⏸'; }
+      else { window.speechSynthesis.pause(); toggleBtn.textContent = '▶'; }
+    }
+  });
+
   document.querySelectorAll('[data-play-all]').forEach((btn) => {
     btn.addEventListener('click', () => playTrack(0, btn.dataset.playAll));
   });
@@ -199,7 +248,7 @@
       const platform = href.includes('youtube.com') ? 'youtube' : href.includes('facebook.com') ? 'facebook' : href.includes('instagram.com') ? 'instagram' : null;
       if (platform) gaEvent('social_click', { platform, page_path: location.pathname });
     }
-    const playBtn = e.target.closest('[data-play-all],[data-play-track],#player-toggle');
+    const playBtn = e.target.closest('[data-play-all],[data-play-track],[data-play-brief],[data-play-brief-track],#player-toggle');
     if (playBtn) gaEvent('audio_play', { page_path: location.pathname, page_title: document.title });
   });
 

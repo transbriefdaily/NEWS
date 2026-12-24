@@ -174,3 +174,5 @@ html[data-font="large"] body,html[data-font="xlarge"] body{font-size:1rem}
 }
 
 @media(max-width:520px){.brand-eyebrow{font-size:1.7rem}}
+
+.home-entries{display:flex;flex-wrap:wrap;gap:18px;margin:6px 0 44px}
