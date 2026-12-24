@@ -146,7 +146,7 @@ html[data-font="xlarge"] body{font-size:20px}
 @media(max-width:520px){.brand-eyebrow{font-size:1.55rem}.page-title-eyebrow{font-size:1.7rem}.yt-button-big{padding:14px 20px;font-size:1.08rem}}
 
 /* 2026-12-24 final template (approved test site) */
-.brand-eyebrow{color:#fff}
+.brand-eyebrow{color:#7dd3fc;font-size:clamp(2.3rem,4.5vw,3.2rem)}
 .hook-label{font-size:1.45rem;font-weight:900;letter-spacing:.06em}
 .home-hook{display:block;margin:14px 0 6px;text-decoration:none}
 .home-hook-zh{display:block;font:900 clamp(1.9rem,4.6vw,3.4rem)/1.3 Georgia,"Noto Serif TC",serif}
@@ -172,3 +172,5 @@ html[data-font="large"] body,html[data-font="xlarge"] body{font-size:1rem}
 .page-title-eyebrow{font-size:1.95rem}
 .impact-eyebrow{font-size:1.08rem}
 }
+
+@media(max-width:520px){.brand-eyebrow{font-size:1.7rem}}
