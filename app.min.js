@@ -12,6 +12,7 @@
   let current = -1;
   let lang = localStorage.getItem('tb-lang') || 'zh';
   const speeds = [1, 1.15, 1.3, 0.9];
+  const EN_RATE_FACTOR = 0.85; // 英文語音預設慢一點（使用者 2026-12-25 要求），速度切換仍可用
   let speedIndex = Math.max(0, speeds.indexOf(Number(localStorage.getItem('tb-speed')) || 1));
 
   const toggleBtn = document.getElementById('player-toggle');
@@ -47,7 +48,7 @@
     if (tracks[current].zhText && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel(); audio.pause();
       const utter=new SpeechSynthesisUtterance(lang==='zh'?tracks[current].zhText:tracks[current].enText);
-      utter.lang=lang==='zh'?'zh-TW':'en-US'; utter.rate=speeds[speedIndex];
+      utter.lang=lang==='zh'?'zh-TW':'en-US'; utter.rate=speeds[speedIndex]*(lang==='en'?EN_RATE_FACTOR:1);
       const voice=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang));
       if(voice) utter.voice=voice;
       utter.onend=()=>{ if(current<tracks.length-1) playTrack(current+1,lang); else {toggleBtn.textContent='▶'; metaEl.textContent='本版播放完成';} };
@@ -176,7 +177,7 @@
       toggleBtn.textContent = '⏸';
       const utter = new SpeechSynthesisUtterance(briefTracks[i][language]);
       utter.lang = language === 'zh' ? 'zh-TW' : 'en-US';
-      utter.rate = speeds[speedIndex];
+      utter.rate = speeds[speedIndex] * (language === 'en' ? EN_RATE_FACTOR : 1);
       const voice = window.speechSynthesis.getVoices().find((v) => v.lang && v.lang.toLowerCase().startsWith(language === 'zh' ? 'zh' : 'en'));
       if (voice) utter.voice = voice;
       utter.onend = () => { i += 1; next(); };
