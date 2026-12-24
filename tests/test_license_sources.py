@@ -26,12 +26,23 @@ class LicenseCleanupTest(unittest.TestCase):
             self.assertIn(meta["tier"], ("green", "yellow"), source["id"])
             self.assertTrue(meta["license_url"].startswith("https://"), source["id"])
 
+    def test_un_news_removed(self):
+        ids = {s["id"] for s in un.SOURCE_CATALOG}
+        self.assertTrue(ids.isdisjoint({"un_news", "un_europe", "un_africa"}))
+        self.assertNotIn("news.un.org", un.ALLOWED_SOURCE_HOSTS)
+        for sid in ("un_news", "un_europe", "un_africa"):
+            self.assertEqual(un.license_tier(sid), "red")
+            self.assertEqual(un.license_metadata(sid)["action"], "disabled")
+        for group in un.SOURCE_FALLBACK_GROUPS.values():
+            self.assertTrue(set(group).isdisjoint(
+                {"un_news", "un_europe", "un_africa"}))
+
     def test_new_sources_present(self):
         ids = {s["id"] for s in un.SOURCE_CATALOG}
         self.assertTrue({"govuk", "voa", "global_voices", "beehive"} <= ids)
 
     def test_yellow_sources_are_facts_only(self):
-        for sid in ("mol", "un_news", "un_europe", "un_africa"):
+        for sid in ("mol",):
             self.assertEqual(un.license_tier(sid), "yellow")
             self.assertEqual(un.license_metadata(sid)["action"], "facts_only")
 

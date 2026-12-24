@@ -54,10 +54,10 @@ ARCHIVE_JSON_PATH = (
 
 # 連結網域白名單：只控制原文連結可指向哪些網域，不代表授權狀態。
 # 授權分級見 SOURCE_LICENSE_METADATA；紅燈來源已於 2026-12-24 移除
-# （RNZ、BBC、ABC Australia、澳洲衛生部、巴西 gov.br）。
+# （RNZ、BBC、ABC Australia、澳洲衛生部、巴西 gov.br）；
+# UN News 於 2026-12-24 移除（站主決定不寄通知聯合國）。
 ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.nasa.gov", "nasa.gov",
-    "news.un.org",
     "www.state.gov", "state.gov",
     "en.wikinews.org", "zh.wikinews.org",
     "www.ey.gov.tw", "ey.gov.tw",
@@ -79,10 +79,12 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
 RED_LICENSE_SOURCE_IDS = {
     "bbc_china", "bbc_europe", "bbc_africa", "rnz_oceania",
     "abc_oceania", "au_health_oceania", "br_planalto", "br_mdic",
+    "un_news", "un_europe", "un_africa",
 }
 RED_LICENSE_HOSTS = {
     "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
     "rnz.co.nz", "abc.net.au", "health.gov.au", "gov.br",
+    "news.un.org", "un.org",
 }
 
 SOURCE_CATALOG: list[dict[str, str]] = [
@@ -96,9 +98,6 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
     {"id": "noaa", "name": "NOAA", "category": "science", "region": "US", "continent": "North America", "url": "https://www.noaa.gov/rss.xml"},
     {"id": "dol", "name": "U.S. Department of Labor", "category": "economy", "region": "US", "continent": "North America", "url": "https://www.dol.gov/rss/releases.xml"},
-    {"id": "un_news", "name": "UN News", "category": "global", "region": "UN", "continent": "Global", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
-    {"id": "un_europe", "name": "UN News Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml"},
-    {"id": "un_africa", "name": "UN News Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"},
     {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "govuk", "name": "GOV.UK", "category": "europe", "region": "GB", "continent": "Europe", "url": "https://www.gov.uk/search/news-and-communications.atom"},
     {"id": "voa", "name": "Voice of America", "category": "world", "region": "US", "continent": "North America", "url": "https://www.voanews.com/api/"},
@@ -120,11 +119,11 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa"],
     "china": ["wikinews_zh", "voa", "global_voices"],
-    "europe": ["govuk", "un_europe", "wikinews_europe", "wikinews_en", "un_news", "global_voices"],
-    "africa": ["un_africa", "wikinews_africa", "un_news", "wikinews_en", "global_voices", "voa"],
+    "europe": ["govuk", "wikinews_europe", "wikinews_en", "global_voices", "voa"],
+    "africa": ["wikinews_africa", "wikinews_en", "global_voices", "voa"],
     "north_america": ["voa", "state_dept", "noaa", "dol", "nasa"],
-    "south_america": ["wikinews_south_america", "global_voices", "un_news", "wikinews_en"],
-    "oceania": ["beehive", "wikinews_oceania", "global_voices", "un_news"],
+    "south_america": ["wikinews_south_america", "global_voices", "wikinews_en"],
+    "oceania": ["beehive", "wikinews_oceania", "global_voices"],
 }
 
 # 每來源授權 metadata（2026-12-24 官方條款查證）。
@@ -160,12 +159,13 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
                    "license_url": "https://www.state.gov/copyright-information", "action": "publish"},
     "dol": {"tier": "green", "license_name": "美國勞工部公有領域（第三方內容除外）",
             "license_url": "https://www.dol.gov/general/aboutdol/copyright", "action": "publish"},
-    "un_news": {"tier": "yellow", "license_name": "UN News 新聞素材（適當標示＋通知聯合國）",
-                "license_url": "https://media.un.org/en/copyright_use", "action": "facts_only"},
-    "un_europe": {"tier": "yellow", "license_name": "UN News 新聞素材（適當標示＋通知聯合國）",
-                  "license_url": "https://media.un.org/en/copyright_use", "action": "facts_only"},
-    "un_africa": {"tier": "yellow", "license_name": "UN News 新聞素材（適當標示＋通知聯合國）",
-                  "license_url": "https://media.un.org/en/copyright_use", "action": "facts_only"},
+    # UN News 已移除：授權需通知聯合國，站主決定不寄通知，故停用。
+    "un_news": {"tier": "red", "license_name": "UN News（已停用：需通知聯合國）",
+                "license_url": "https://media.un.org/en/copyright_use", "action": "disabled"},
+    "un_europe": {"tier": "red", "license_name": "UN News（已停用：需通知聯合國）",
+                  "license_url": "https://media.un.org/en/copyright_use", "action": "disabled"},
+    "un_africa": {"tier": "red", "license_name": "UN News（已停用：需通知聯合國）",
+                  "license_url": "https://media.un.org/en/copyright_use", "action": "disabled"},
     "govuk": {"tier": "green", "license_name": "Open Government Licence v3.0",
               "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "action": "publish"},
     "voa": {"tier": "green", "license_name": "VOA 自製內容公有領域（AP 等第三方內容除外，逐篇排除）",
@@ -1300,7 +1300,7 @@ def load_recent_fallback_stories(
     if not isinstance(archive, list):
         return []
     fallback_hosts = {
-        "en.wikinews.org", "zh.wikinews.org", "news.un.org", "nstc.gov.tw",
+        "en.wikinews.org", "zh.wikinews.org", "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "mol.gov.tw",
         "mohw.gov.tw", "moe.gov.tw", "edu.tw", "nasa.gov", "noaa.gov",
         "state.gov", "dol.gov", "beehive.govt.nz", "gov.uk",
