@@ -53,7 +53,7 @@
     if ('mediaSession' in navigator) {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: lang === 'zh' ? tracks[current].title : tracks[current].titleEn,
-        artist: 'TransBrief',
+        artist: '譯界簡報 TransBrief',
         album: tracks[current].region,
       });
       navigator.mediaSession.setActionHandler('play', () => audio.play());

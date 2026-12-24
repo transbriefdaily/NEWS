@@ -119,7 +119,7 @@ def nav(active: str) -> str:
         links.append(f'<a class="nav-link{state}"{current} href="{href}">{label}</a>')
     return "".join(links)
 
-SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤 TransBrief"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://transbriefdaily.substack.com" target="_blank" rel="noopener noreferrer">電子報</a></nav>'
+SOCIAL_LINKS = '<nav class="social-links" aria-label="追蹤 譯界簡報 TransBrief"><a href="https://www.youtube.com/@TransBriefDaily" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://transbriefdaily.substack.com" target="_blank" rel="noopener noreferrer">電子報</a></nav>'
 
 PLAYLIST: list[dict] = []
 
@@ -166,20 +166,20 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"
     og_type = "website" if active in {"home", "support"} else "article"
     organization_json = json.dumps(
-        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/", "https://transbriefdaily.substack.com"]},
+        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/", "https://transbriefdaily.substack.com"]},
         ensure_ascii=False,
     )
     return f'''<!doctype html>
 <html lang="zh-Hant"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071120"><meta name="color-scheme" content="dark light">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="keywords" content="{SEO_KEYWORDS}"><link rel="canonical" href="{public_url}">
-<link rel="icon" href="assets/images/icon-128.webp" type="image/webp"><meta property="og:type" content="{og_type}"><meta property="og:url" content="{public_url}"><meta property="og:site_name" content="TransBrief"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{public_image_url}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="TransBrief">
+<link rel="icon" href="assets/images/icon-128.webp" type="image/webp"><meta property="og:type" content="{og_type}"><meta property="og:url" content="{public_url}"><meta property="og:site_name" content="譯界簡報 TransBrief"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{public_image_url}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="譯界簡報 TransBrief">
 <meta name="robots" content="max-image-preview:large"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{public_image_url}">
-<link rel="stylesheet" href="styles.min.css"><link rel="alternate" type="application/rss+xml" title="TransBrief" href="feed.xml"><script type="application/ld+json">{organization_json}</script>{extra_structured_data}{analytics_tag()}
+<link rel="stylesheet" href="styles.min.css"><link rel="alternate" type="application/rss+xml" title="譯界簡報 TransBrief" href="feed.xml"><script type="application/ld+json">{organization_json}</script>{extra_structured_data}{analytics_tag()}
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>TransBrief</strong><small>TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報 TransBrief</strong><small>譯界簡報 TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap"><strong>TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def render_home(data: dict) -> str:
@@ -196,7 +196,7 @@ def render_home(data: dict) -> str:
 </article>''')
     fallback_note = "" if not data.get("fallbackUsed") else f'<span class="fallback-badge">本版有 {int(data.get("fallbackCount") or 0)} 則為最近成功版本補位</span>'
     body = f'''<section class="hero hero-compact">
-  <p class="eyebrow">TRANSBRIEF</p>
+  <p class="eyebrow">譯界簡報 TRANSBRIEF</p>
   <h1>{esc(data["hook"])}</h1>
   <div class="meta"><span>最後更新：{esc(format_taipei_time(data["updatedAt"]))}</span>{fallback_note}</div>
   <div class="play-all">
@@ -206,12 +206,12 @@ def render_home(data: dict) -> str:
   </div>
 </section>
 {SOCIAL_LINKS}<section class="story-list" aria-label="本版七則新聞">{"".join(rows)}</section>'''
-    return page_shell("TransBrief｜全球新聞與台灣影響速覽｜每日更新", "TransBrief以繁體中文整理全球焦點新聞，提供中英文摘要、完整新聞內容、語音朗讀與台灣影響分析。", body, "home", "/", data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜全球新聞與台灣影響速覽｜每日更新", "譯界簡報 TransBrief以繁體中文整理全球焦點新聞，提供中英文摘要、完整新聞內容、語音朗讀與台灣影響分析。", body, "home", "/", data["editionDate"])
 
 def render_story(data: dict, idx: int, item: dict) -> str:
     source = item["source"]
     fallback_note = '<p class="fallback-notice" role="status">本則為最近成功版本補位新聞，並非本時段新抓取內容。</p>' if item.get("isFallback") else ""
-    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": item["summary"]["zh"], "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "TransBrief"}}, ensure_ascii=False)
+    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": item["summary"]["zh"], "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
     prev_href = "index.html" if idx == 1 else f"news-{idx - 1}.html"
     prev_label = "首頁" if idx == 1 else ORDINALS[idx - 2]
     next_href = "impact.html" if idx == 7 else f"news-{idx + 1}.html"
@@ -235,7 +235,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
   </footer>
 </article>
 <nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／7</span><a href="{next_href}">{next_label} →</a></nav>'''
-    return page_shell(f"TransBrief｜{item['title']['zh']}", item["summary"]["zh"], body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
+    return page_shell(f"譯界簡報 TransBrief｜{item['title']['zh']}", item["summary"]["zh"], body, f"news-{idx}", f"/news-{idx}.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
 
 def render_impact(data: dict) -> str:
     impact = data["taiwanImpact"]
@@ -263,7 +263,7 @@ def render_impact(data: dict) -> str:
   </article>
 </section>
 <nav class="page-pagination" aria-label="台灣影響導覽"><a href="news-7.html">← 第七則</a><a href="index.html">回到首頁</a></nav>'''
-    return page_shell("TransBrief｜台灣視角與在地影響", "整理今日國際新聞對台灣安全、能源、金融與科技供應鏈的觀察。", body, "impact", "/impact.html", data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜台灣視角與在地影響", "整理今日國際新聞對台灣安全、能源、金融與科技供應鏈的觀察。", body, "impact", "/impact.html", data["editionDate"])
 
 
 def render_today(data: dict) -> str:
@@ -272,16 +272,16 @@ def render_today(data: dict) -> str:
         for idx, item in enumerate(data["newsList"], 1)
     )
     body = f"""<section class="story-page"><p class="eyebrow">TODAY · 今日重點</p><h1>今日重點</h1><p>{esc(data.get("hook") or "")}</p><div class="impact-grid">{cards}</div><p>分享這一頁，讓朋友一分鐘看懂今日重點。完整內容看<a href="index.html">首頁</a>，台灣影響看<a href="impact.html">台灣影響</a>。</p></section>"""
-    return page_shell("TransBrief｜今日重點", "今日重點：七則國際與台灣新聞一頁看懂，附台灣影響。", body, "today", "/today.html", data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜今日重點", "今日重點：七則國際與台灣新聞一頁看懂，附台灣影響。", body, "today", "/today.html", data["editionDate"])
 
 
 def render_yesterday(data: dict) -> str:
     body = """<section class="story-page"><p class="eyebrow">YESTERDAY SHORT · 昨日重點短片</p><h1>昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="support-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">▶ YouTube 看短片</a><a class="support-button" href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer">IG 看短片</a><a class="support-button" href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer">Facebook 看短片</a></div><p>今日最新新聞請看<a href="index.html">首頁</a>。</p></section>"""
-    return page_shell("TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
-    body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持TransBrief</span></section><section class="story-page-head support-head"><p class="eyebrow">SUPPORT TRANSBRIEF</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">TransBrief以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">A SMALL WAY TO HELP · 一點支持</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持TransBrief的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持TransBrief ↗</a></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
-    return page_shell("支持TransBrief｜TransBrief", "支持TransBrief持續整理有來源依據的全球新聞，提供繁體中文、英文對照與台灣影響分析。", body, "support", "/support.html", data["editionDate"])
+    body = '''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報 TransBrief</span></section><section class="story-page-head support-head"><p class="eyebrow">SUPPORT 譯界簡報 TRANSBRIEF</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報 TransBrief以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">A SMALL WAY TO HELP · 一點支持</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報 TransBrief的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 TransBrief ↗</a></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
+    return page_shell("支持譯界簡報 TransBrief｜譯界簡報 TransBrief", "支持譯界簡報 TransBrief持續整理有來源依據的全球新聞，提供繁體中文、英文對照與台灣影響分析。", body, "support", "/support.html", data["editionDate"])
 
 
 def write_atomically(path: Path, content: str) -> None:
@@ -330,7 +330,7 @@ def render_feed(data: dict) -> str:
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0"><channel>'
-        "<title>TransBrief</title>"
+        "<title>譯界簡報 TransBrief</title>"
         f"<link>{PUBLIC_ORIGIN}</link>"
         f"<description>{esc(data['hook'])}</description>"
         "<language>zh-Hant</language>\n" + "\n".join(items) + "\n</channel></rss>\n"
@@ -356,7 +356,7 @@ def main() -> int:
         write_atomically(ROOT / "today.html", render_today(data))
         write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         write_atomically(ROOT / "feed.xml", render_feed(data))
-        routes = {"routes": [{"path": "/", "title": "TransBrief首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/today.html", "title": "今日重點"}, {"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持TransBrief"}]}
+        routes = {"routes": [{"path": "/", "title": "譯界簡報 TransBrief首頁"}] + [{"path": f"/news-{idx}.html", "title": ORDINALS[idx - 1]} for idx in range(1, 8)] + [{"path": "/today.html", "title": "今日重點"}, {"path": "/impact.html", "title": "台灣影響"}, {"path": "/support.html", "title": "支持譯界簡報 TransBrief"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")
         write_atomically(ROOT / "public" / "manus-routes.json", route_json + "\n")
