@@ -377,11 +377,11 @@
   {
    "id": "fixture-8",
    "sourceIndex": 15,
-   "sourceId": "voa",
+   "sourceId": "state_dept",
    "region": "US",
    "continent": "Asia",
    "country": "Global",
-   "url": "https://www.voanews.com/a/example-story-1",
+   "url": "https://www.state.gov/example-statement/",
    "publishedAt": "2026-12-23T20:00:00+08:00",
    "category": {
     "zh": "安全與外交",
@@ -400,22 +400,23 @@
     "en": "The United Nations General Assembly has officially appointed Catherine Pollard as the Caretaker Secretary-General, marking a historic milestone as the first woman to lead the international body. Her two-month term is scheduled to commence on January 1, 2027. This appointment comes at a critical juncture as the UN Secretary-General António Guterres has issued urgent appeals for global peace, highlighting the plight of millions living through active conflict zones during the holiday season. The transition aims to maintain institutional stability while addressing the escalating humanitarian crises in regions like Sudan and Ukraine, where civilian casualties and displacement continue to mount, challenging the organization's capacity to deliver aid effectively."
    },
    "source": {
-    "id": "voa",
-    "name": "Voice of America",
-    "zh": "Voice of America",
-    "en": "Voice of America",
-    "url": "https://www.voanews.com/a/example-story-1",
+    "id": "state_dept",
+    "name": "U.S. Department of State",
+    "zh": "U.S. Department of State",
+    "en": "U.S. Department of State",
+    "url": "https://www.state.gov/example-statement/",
     "publishedAt": "2026-12-23T20:00:00+08:00",
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
-    "license": "Voice of America source terms，請以來源頁為準",
-    "licenseUrl": "https://www.voanews.com/a/example-story-1",
-    "attribution": "Voice of America；本頁為自行整理摘要與分析"
+    "license": "Source: U.S. Department of State; summarised by TransBrief, not endorsed by U.S. Department of State",
+    "licenseUrl": "https://www.state.gov/copyright-information",
+    "attribution": "Source: U.S. Department of State; summarised by TransBrief, not endorsed by U.S. Department of State",
+    "author": ""
    },
    "editorial": {
     "verified": true,
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "license": "Voice of America source terms，請以來源頁為準"
+    "license": "Source: U.S. Department of State; summarised by TransBrief, not endorsed by U.S. Department of State"
    },
    "zone": "international",
    "importance": 5,
@@ -461,8 +462,9 @@
     "accessedAt": "2026-12-24T12:36:01+08:00",
     "status": "verified",
     "license": "Global Voices source terms，請以來源頁為準",
-    "licenseUrl": "https://globalvoices.org/2026/12/24/example-story/",
-    "attribution": "Global Voices；本頁為自行整理摘要與分析"
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+    "attribution": "Global Voices；本頁為自行整理摘要與分析",
+    "author": "Test Author"
    },
    "editorial": {
     "verified": true,

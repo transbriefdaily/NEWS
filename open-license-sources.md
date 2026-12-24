@@ -64,3 +64,11 @@
 - UN News（主 feed／Europe／Africa）：授權需適當標示＋通知聯合國，站主 2026-12-24 決定不寄通知，故移除來源、發布門檻硬擋 news.un.org；舊版 7 則過渡顯示除外。dry run 拿掉後國際候選 17 則（原 23），仍遠超 7。
 - 標示：台灣來源顯名＋政府資料開放授權條款－第1版聲明；維基新聞 CC BY 三要素；美國來源事實標示不暗示背書。
 - 程式：`OPEN_LICENSE_HOSTS` 改名 `ALLOWED_SOURCE_HOSTS`（僅連結網域白名單），每來源授權分級見 `SOURCE_LICENSE_METADATA`。
+
+## 2026-12-25 授權商用複查後修正（站主批准全部照建議修）
+
+- VOA 移除：官方條款（https://www.insidevoa.com/a/1686739.html）明文限個人、非商業使用，先前「自製內容公有領域」判斷錯誤並更正。來源、替補群組、白名單全移除，發布門檻與補位硬擋 voanews.com。
+- 國科會、農業部由綠降黃 facts_only（網站開放宣告與 RSS 專頁非商業條款矛盾，強制自撰英文摘要，同勞動部機制）；農業部宣告未明文採政府資料開放授權，標示改「農業部網站資料開放宣告」，不再標示第1版。
+- 網站標示補齊授權連結：build 顯示 licenseUrl 為可點「授權條款」連結（右下純文字風格），滿足 CC BY／OGL／政府資料開放授權顯名聲明的授權連結要件。
+- Global Voices 作者署名移至卡片與文章頁頂部（作者＋原文連結＋CC BY 3.0 授權連結，經摘要改寫），符合其 attribution policy。
+- 複查分級：綠＝行政院、經濟部、衛福部、教育部、English Wikinews、NOAA、美國國務院、美國勞工部、GOV.UK、Global Voices；黃＝農業部、國科會、勞動部、中文維基新聞、NASA、Beehive；紅＝VOA（已移除）。
