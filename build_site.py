@@ -35,7 +35,7 @@ TOTAL_PAGES = 9
 REGION_LABELS = {
     "tw_ey": "台灣", "moea": "台灣", "nstc": "台灣", "moa": "台灣",
     "mol": "台灣", "mohw": "台灣", "moe": "台灣",
-    "bbc_china": "中國", "wikinews_zh": "中國",
+    "wikinews_zh": "中國", "govuk": "歐洲", "beehive": "大洋洲",
 }
 CONTINENT_LABELS = {
     "Asia": "亞洲", "Europe": "歐洲", "Africa": "非洲",

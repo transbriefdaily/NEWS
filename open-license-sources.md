@@ -54,3 +54,12 @@
 
 - Mongabay 目前使用 CC BY-ND 4.0；禁止衍生改作，因此不納入需要重寫、翻譯或摘要改編的自動流程。
 - BBC、Reuters 等一般版權來源不在開放授權抓取白名單內。
+
+## 2026-12-24 授權清理（官方條款逐一查證後）
+
+- 停用紅燈來源：RNZ、BBC、ABC Australia、澳洲政府衛生部；巴西 gov.br 因 CC BY-ND 禁止翻譯改寫一併停用。發布門檻與補位均硬擋紅燈，舊版 7 則過渡顯示除外。
+- 新增替代來源：GOV.UK（Open Government Licence v3.0）、Voice of America（自製內容公有領域，AP/Reuters/AFP 第三方稿逐篇排除）、Global Voices（CC BY，標作者）、Beehive 紐西蘭政府（Crown copyright，免費重製含翻譯、註明來源；feed 為 https://www.beehive.govt.nz/rss.xml，本機抓取被 Incapsula 擋，列替補來源）。
+- 澳洲統計局 ABS 無現行 RSS（僅 email 通知），未加入。
+- 黃燈：勞動部（只用改寫版）、UN News（標示＋通知聯合國，通知待站主決定）；程式強制自撰摘要、不保留來源摘要原文。
+- 標示：台灣來源顯名＋政府資料開放授權條款－第1版聲明；維基新聞 CC BY 三要素；美國來源事實標示不暗示背書。
+- 程式：`OPEN_LICENSE_HOSTS` 改名 `ALLOWED_SOURCE_HOSTS`（僅連結網域白名單），每來源授權分級見 `SOURCE_LICENSE_METADATA`。

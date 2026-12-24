@@ -19,26 +19,30 @@ REQUIRED_SOURCE = ("name", "url", "publishedAt", "accessedAt", "status")
 REQUIRED_IMPACT = ("security", "energy", "finance", "tech", "conclusion")
 REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 
-# Approved source hosts. This list MUST stay in sync with
-# OPEN_LICENSE_HOSTS / SOURCE_CATALOG in update_news.py: when RNZ, ABC,
-# Australian Health and Brazil gov.br were fetchable but missing here,
-# every edition containing an Oceania story failed validation and could
-# never be committed or deployed. Stories are summarised in our own words
-# with attribution and a link back; see each source's own terms.
+# Approved source hosts for NEW 14-story editions (2026-12-24 license
+# cleanup): red sources (BBC, RNZ, ABC Australia, Australian Health,
+# Brazil gov.br) are removed and must never publish again. Keep in sync
+# with ALLOWED_SOURCE_HOSTS / SOURCE_LICENSE_METADATA in update_news.py.
 APPROVED_SOURCE_HOSTS = {
     "en.wikinews.org", "zh.wikinews.org", "news.un.org",
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
     "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
-    "rnz.co.nz", "abc.net.au", "health.gov.au",
-    "gov.br", "beehive.govt.nz",
+    "beehive.govt.nz", "gov.uk", "voanews.com", "globalvoices.org",
+}
+# Legacy 7-story transition edition already published before the cleanup
+# may still display (so tonight's deploy does not freeze the site);
+# it can never be written again and fallback may not reuse red stories.
+LEGACY_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS | {
+    "rnz.co.nz", "abc.net.au", "health.gov.au", "gov.br",
     "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
 }
-DEFAULT_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS | {
-    "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
-    "reuters.com",
-}
+DEFAULT_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS
 OPEN_LICENSE_ALLOWED_SOURCE_HOSTS = APPROVED_SOURCE_HOSTS
+RED_LICENSE_HOSTS = {
+    "rnz.co.nz", "abc.net.au", "health.gov.au", "gov.br",
+    "bbc.com", "bbc.co.uk", "bbci.co.uk", "feeds.bbci.co.uk",
+}
 
 
 def is_non_empty_string(value: object) -> bool:
@@ -126,6 +130,8 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
         errors.append("newsList 必須是 14 則（台灣7+國際7），或過渡期舊版 7 則")
 
     hosts = allowed_source_hosts()
+    if len(news_list) == 7:
+        hosts = hosts | LEGACY_SOURCE_HOSTS
     require_open_license = os.environ.get("REQUIRE_OPEN_LICENSE") == "1"
     seen_ids: set[str] = set()
     for index, item in enumerate(news_list, 1):
@@ -172,7 +178,7 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
                 errors.append(f"{prefix}.source.status 必須是非空字串")
             elif source["status"] != "verified" and not allow_unverified:
                 errors.append(f"{prefix} 來源尚未核對：status={source['status']!r}")
-            if require_open_license:
+            if require_open_license and len(news_list) == 14:
                 source_host = (urlparse(source.get("url", "")).hostname or "").lower().rstrip(".")
                 if not any(source_host == host or source_host.endswith("." + host) for host in OPEN_LICENSE_ALLOWED_SOURCE_HOSTS):
                     errors.append(f"{prefix}.source.url 不是開放授權白名單來源")
