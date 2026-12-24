@@ -276,7 +276,7 @@ def render_home(data: dict) -> str:
 <section class="story-list" aria-label="本版重要新聞">{rows}</section>
 <nav class="home-entries"><a class="hl-link" href="taiwan.html">台灣區：{len(split_zones(data["newsList"])[0])}則詳細 →</a><a class="hl-link" href="international.html">國際區：{len(split_zones(data["newsList"])[1])}則詳細 →</a><a class="hl-link" href="today.html">今日新聞 · TODAY：全部{len(data["newsList"])}則詳細，看這裡 →</a></nav>
 <script type="application/json" id="brief-data">{brief_json}</script>"""
-    return page_shell("譯界簡報 TransBrief｜台灣區與國際區新聞｜每日更新","台灣區與國際區十四則中英文新聞，附在地與台灣影響。",body,"home","/",data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜台灣區與國際區新聞｜每日更新",f"台灣區與國際區{len(data['newsList'])}則中英文新聞，附在地與台灣影響。",body,"home","/",data["editionDate"])
 
 def render_zone(data: dict, zone: str) -> str:
     tw,intl=split_zones(data["newsList"]); items=tw if zone=="taiwan" else intl
@@ -285,7 +285,7 @@ def render_zone(data: dict, zone: str) -> str:
     body=f"""<section class="story-page story-page--wide">{brand_block()}<p class="eyebrow page-title-eyebrow">{label} · {en}</p>
 <div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-lang="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-lang="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
 {folded_section(data,items,label,zone+"-more")}</section>"""
-    return page_shell(f"譯界簡報 TransBrief｜{label}",f"{label}七則詳細新聞。",body,zone,f"/{zone}.html",data["editionDate"])
+    return page_shell(f"譯界簡報 TransBrief｜{label}",f"{label}{len(items)}則詳細新聞。",body,zone,f"/{zone}.html",data["editionDate"])
 
 def render_story(data: dict, idx: int, item: dict) -> str:
     source = item["source"]
@@ -324,13 +324,13 @@ def render_impact(data: dict) -> str:
 
 
 def render_today(data: dict) -> str:
-    tw,intl=split_zones(data["newsList"])
+    tw,intl=split_zones(data["newsList"]); total=len(data["newsList"])
     body=f"""<section class="story-page story-page--wide">{brand_block()}<p class="eyebrow page-title-eyebrow">今日新聞 · TODAY</p>
-<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-all="zh">▶ 播放中文（十四則）</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-all="zh">▶ 播放全部 {total} 則（中文）</button><button type="button" class="play-all-button play-all-en" data-play-all="en">▶ Play all {total} in English</button>{YESTERDAY_LINK}</div>
 <h2>台灣區 · TAIWAN</h2>{folded_section(data,tw,"台灣區","today-taiwan-more")}
 <h2>國際區 · INTERNATIONAL</h2>{folded_section(data,intl,"國際區","today-international-more")}
 <p>也可以分開看<a class="hl-link" href="taiwan.html">台灣區</a>與<a class="hl-link" href="international.html">國際區</a>。</p></section>"""
-    return page_shell("譯界簡報 TransBrief｜今日新聞","今日新聞十四則：台灣區7則與國際區7則。",body,"today","/today.html",data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜今日新聞",f"今日新聞{total}則：台灣區{len(tw)}則與國際區{len(intl)}則。",body,"today","/today.html",data["editionDate"])
 
 
 def render_yesterday(data: dict) -> str:
