@@ -64,7 +64,7 @@ jobs:
           MODE: ${{ inputs.mode }}
         run: |
           mkdir -p trial-output
-          PYTHONPATH=v2 python3 -m transbrief_v2.trial_output --edition-id "$EDITION_ID" --mode "$MODE" --output trial-output
+          PYTHONPATH=v2 python3 -m transbrief_v2.trial_output --edition-id "$EDITION_ID" --mode "$MODE" --out trial-output
       - name: Upload trial record and drafts
         if: always()
         uses: actions/upload-artifact@v4
