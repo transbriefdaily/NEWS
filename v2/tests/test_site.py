@@ -178,3 +178,15 @@ class Features20261225Tests(unittest.TestCase):
             self.assertNotIn('分享這一頁',html,f.name)
         self.assertIn('▶ 中文七則</button>',self.page('taiwan.html'))
         self.assertIn('▶ English (7)</button>',self.page('taiwan.html'))
+
+class MobileEntries20261225Tests(unittest.TestCase):
+    def test_entries_three_in_row_mobile(self):
+        bundle=json.loads((ROOT/'examples/preview-bundle.json').read_text())
+        config={'siteUrl':'https://transbriefdaily.github.io/NEWS/','ga4MeasurementId':'G-ABC1234567'}
+        with tempfile.TemporaryDirectory() as td:
+            build_site(bundle,config,td);home=(Path(td)/'index.html').read_text()
+        self.assertIn('.entries{display:grid;grid-template-columns:repeat(4,1fr)',home)
+        self.assertIn('.entries{grid-template-columns:repeat(3,1fr);gap:7px}',home)
+        self.assertIn('.entries a{font-size:13px;padding:8px 2px',home)
+        for t in ['台灣區 · 7則','國際區 · 7則','今日新聞 · 14則','昨日短片']:
+            self.assertIn(t,home)
