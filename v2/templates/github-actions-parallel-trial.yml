@@ -51,6 +51,8 @@ jobs:
           ref: feature/rebuild-v2-data-core-20261225
       - name: Offline contract tests
         run: python3 -m unittest discover -s v2/tests -t v2
+      - name: Write trial record output
+        run: PYTHONPATH=v2 python3 -m transbrief_v2.trial_output --edition-id "${{ inputs.edition_id }}" --mode "${{ inputs.mode }}" --out trial-output
       # 之後依序（接線後啟用，全部只寫 runner 暫存目錄）：
       # 1. 候選池抓取（真實來源驗證）-> trial-output/candidates.json
       # 2. AI 產生台灣7+國際7 -> trial-output/edition.json
@@ -64,5 +66,5 @@ jobs:
         with:
           name: trial-${{ inputs.edition_id }}-${{ inputs.mode }}
           path: trial-output/
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
