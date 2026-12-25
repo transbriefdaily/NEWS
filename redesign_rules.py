@@ -33,7 +33,9 @@ def impact_is_valid(story):
     if not isinstance(relevant,bool): return False
     if zone=="taiwan": return kind=="local" and relevant is True
     if kind in ("direct","indirect"): return relevant is True
-    if kind=="none": return relevant is False
+    if kind=="none":
+        # Explicitly hidden is allowed only with a stated no-path reason.
+        return relevant is False and bool(re.search(r"無|沒有|不涉及|no direct|no .*path|not affect", f"{imp.get('zh','')} {imp.get('en','')}", re.I))
     return False
 def importance(story):
     try: return max(1,min(5,int(story.get("importance") or 3)))
@@ -127,8 +129,14 @@ def publish_gate(stories, strict_impact_path=True):
             errors.append(f"第{i}則為紅燈授權來源，不得發布：{_sid or _host}")
         cat=str((s.get("category") or {}).get("zh") or "")
         if cat not in CATEGORIES: errors.append(f"第{i}則分類不在七類：{cat}")
+        if strict_impact_path and re.search(r"[A-Za-z]{2,}", str((s.get("title") or {}).get("zh") or "")):
+            errors.append(f"第{i}則中文標題混英文未翻譯/縮寫未展開")
         en=str((s.get("content") or {}).get("en") or "")
         if re.search(r"[\u4e00-\u9fff]",en): errors.append(f"第{i}則英文混中文")
         if "\ufffd" in str(s): errors.append(f"第{i}則亂碼")
         if not urls[i-1].startswith("https://"): errors.append(f"第{i}則原文網址無效")
+    if strict_impact_path:
+        none_count=sum(1 for s in intl if str((s.get("impact") or {}).get("kind") or "")=="none")
+        if none_count>2:
+            errors.append(f"國際區無台灣影響 {none_count} 則超過上限2則，應改選與台灣有關新聞")
     return errors

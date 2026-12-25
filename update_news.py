@@ -1045,7 +1045,7 @@ def _impact_is_valid(impact: object, zone: str) -> bool:
     if kind in ("direct", "indirect"):
         return relevant is True and impact_has_concrete_path(zh, en)
     if kind == "none":
-        return relevant is False
+        return relevant is False and bool(re.search(r"無|沒有|不涉及|no direct|no .*path|not affect", f"{zh} {en}", re.I))
     return False
 
 
@@ -1072,6 +1072,8 @@ def _normalized_model_story(
     for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
         if not str(item.get(field) or "").strip():
             return None
+    if re.search(r"[A-Za-z]{2,}", str(item.get("title") or "")):
+        return None  # 中文標題不得混英文專名/縮寫，須音譯或展開
     importance = item.get("importance")
     if isinstance(importance, bool) or not isinstance(importance, int):
         return None
@@ -1199,7 +1201,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         impact_rule = (
             "每則 impact 必須是 kind=local、relevant=true，zh 寫在地影響（影響誰、何時、讀者要做什麼），en 寫完整英文在地影響。"
             if zone == "taiwan"
-            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；寫不出具體路徑就用 kind=none、relevant=false，zh/en 說明為何沒有具體傳導路徑，寧可隱藏不硬湊。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
+            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；國際選稿優先選能寫出台灣影響者，kind=none最多2則；寫不出具體路徑就用 kind=none、relevant=false，zh/en 說明為何沒有具體傳導路徑，寧可隱藏不硬湊。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
         )
         prompt = {
             "date": today,
@@ -1215,7 +1217,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 "分類只能七類，不硬湊每類一則，分類必須符合標題：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。同一來源本區最多2則，同一分類本區最多3則；NASA最多一則並歸入tech。"
                 "選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。含近期熱門關鍵字者可優先，但不得犧牲重要性與事實正確性。"
                 "continent依新聞實際發生地正確標示，優先遵循 continentHint；只能使用Asia、Europe、Africa、North America、South America、Oceania。"
-                "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook盡量全中文，英文縮寫展開為中文名稱。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
+                "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook必須全中文，不得出現英文字母：英文縮寫展開為中文名稱，外國專名音譯為中文（例如樂器名、人名、地名）。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
                 + impact_rule
                 + "hook要具體點出本區最重要的兩三件事。taiwanImpact與taiwanImpactEn仍須提供五個欄位，只能根據本次回傳新聞推論；security/energy/finance/tech每段開頭標【直接影響】、【間接影響】或【無直接關聯】，英文對應[Direct impact]/[Indirect impact]/[No direct link]，並寫明原因與傳導路徑，無具體影響就標無直接關聯，不要寫套話。"
                 "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,zone,importance,impact{kind,zh,en,relevant},continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], taiwanImpact{security,energy,finance,tech,conclusion}, taiwanImpactEn{security,energy,finance,tech,conclusion}。不足7則也要回傳已找到的，不要捏造。"

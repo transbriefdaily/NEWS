@@ -200,7 +200,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報 TransBrief</strong><small>GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav><button type="button" class="share-button header-share" data-share-title="譯界簡報 TransBrief">分享這一頁</button></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap footer-grid"><div class="footer-left"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}</div><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form><p class="newsletter-privacy">訂閱由 Substack 處理，信箱只用於寄送電子報；每封信末都有退訂連結，可隨時取消。送出後請到信箱點確認信完成訂閱。</p></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap footer-grid"><div class="footer-left"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<p><a href="privacy.html">隱私政策 Privacy Policy</a></p></div><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form><p class="newsletter-privacy">訂閱由 Substack 處理，信箱只用於寄送電子報；每封信末都有退訂連結，可隨時取消。送出後請到信箱點確認信完成訂閱。</p></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def source_button(item: dict) -> str:
@@ -443,6 +443,20 @@ def render_support(data: dict) -> str:
     return page_shell("支持譯界簡報 TransBrief｜譯界簡報 TransBrief", "支持譯界簡報 TransBrief持續整理有來源依據的全球新聞，提供繁體中文、英文對照與台灣影響分析。", body, "support", "/support.html", data["editionDate"])
 
 
+def render_privacy(data: dict) -> str:
+    body = """<section class="story-page"><p class="eyebrow">隱私政策 · PRIVACY POLICY</p>
+<h1>隱私政策 Privacy Policy</h1>
+<p>譯界簡報 TransBrief 是免費新聞整理網站，不要求註冊帳號，也不販售個人資料。</p>
+<h2>我們收集什麼</h2><p>網站使用 Google Analytics 4（GA4）統計瀏覽量、熱門頁面與停留時間。GA4 可能使用 cookie 與裝置/瀏覽器資訊，資料以彙總方式分析，不用來識別你的身分。你可在瀏覽器設定封鎖或刪除 cookie，封鎖後仍可正常閱讀。</p>
+<h2>電子報</h2><p>訂閱電子報時，信箱由 Substack 處理，只用於寄送電子報；每封信末都有退訂連結，可隨時取消。</p>
+<h2>外部連結</h2><p>本站連結 YouTube、Facebook、Instagram、Substack 與新聞原文網站；點開後適用各該網站的隱私政策。</p>
+<h2>聯絡我們</h2><p>隱私相關問題請寄 <a href="mailto:transbriefdaily@gmail.com">transbriefdaily@gmail.com</a>。</p>
+<hr><h2>Privacy Policy (English)</h2>
+<p>TransBrief is a free news digest website. No account is required and we do not sell personal data. We use Google Analytics 4 (GA4), which may use cookies and device/browser information to measure aggregate traffic; you may block or delete cookies in your browser and still read the site. Newsletter email addresses are processed by Substack only for sending the newsletter, with an unsubscribe link in every email. External links (YouTube, Facebook, Instagram, Substack, and original news sources) are governed by those sites' own privacy policies. Contact: <a href="mailto:transbriefdaily@gmail.com">transbriefdaily@gmail.com</a>.</p>
+<p>最後更新 Last updated: 2026-12-25</p></section>"""
+    return page_shell("隱私政策 Privacy Policy｜譯界簡報 TransBrief", "譯界簡報 TransBrief 隱私政策：GA4、cookie、電子報與聯絡方式。", body, "privacy", "/privacy.html", data["editionDate"])
+
+
 def write_atomically(path: Path, content: str) -> None:
     temporary_path: str | None = None
     try:
@@ -467,7 +481,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html"]
+    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
@@ -515,6 +529,7 @@ def main() -> int:
             write_atomically(ROOT / f"news-{idx}.html", render_story(data, idx, item))
         write_atomically(ROOT / "impact.html", render_impact(data))
         write_atomically(ROOT / "support.html", render_support(data))
+        write_atomically(ROOT / "privacy.html", render_privacy(data))
         write_atomically(ROOT / "yesterday.html", render_yesterday(data))
         write_atomically(ROOT / "today.html", render_today(data))
         write_atomically(ROOT / "taiwan.html", render_zone(data, "taiwan"))
