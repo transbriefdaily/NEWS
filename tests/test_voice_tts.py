@@ -21,6 +21,20 @@ class VoiceTtsTest(unittest.TestCase):
         self.assertIn("width:100%;max-width:100%",css);self.assertIn("overflow-wrap:anywhere",css)
         self.assertNotIn("position:absolute;right:0;bottom:calc(100%",css)
         self.assertLess(s.index("{lic}<p"),s.index('class="row-actions"'))
+    def test_license_toggle_close(self):
+        js=(ROOT/"app.js").read_text();css=(ROOT/"styles.css").read_text();cssmin=(ROOT/"styles.min.css").read_text()
+        # 手機再點授權收起：toggle 依 is-open 判斷，不靠 focus
+        self.assertIn("const willOpen=!el.classList.contains('is-open')",js)
+        self.assertIn("licenseWraps.forEach(closeLicense)",js)
+        # 點別的地方收起
+        self.assertIn("document.addEventListener('click'",js)
+        self.assertIn("if(!e.target.closest('.license-wrap')) licenseWraps.forEach(closeLicense)",js)
+        # 根因：focus-within 會讓點按後永遠展開，必須移除
+        self.assertNotIn("focus-within",css);self.assertNotIn("focus-within",cssmin)
+        # 網頁 hover 顯示移開隱藏不變
+        self.assertIn("@media(hover:hover) and (pointer:fine){.license-wrap:hover .license-note{display:block}}",css)
+        # app.min 同步
+        self.assertEqual(js,(ROOT/"app.min.js").read_text())
     def test_play_ranges_and_brief_titles(self):
         s=(ROOT/"build_site.py").read_text()
         self.assertIn("data-play-end",s);self.assertIn('"zhText":f"{x',s)
