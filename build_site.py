@@ -273,7 +273,9 @@ def license_note_html(source: dict) -> str:
     if url.startswith("https://"):
         link = (f' · <a class="license-link" href="{esc(url)}" '
                 f'target="_blank" rel="noopener noreferrer">授權條款</a>')
-    return f'<small class="license-note">授權：{lic} · 署名：{attr}{link}</small>'
+    return (f'<span class="license-wrap" tabindex="0" role="button" aria-label="授權資訊">'
+            f'<span class="license-label">授權</span>'
+            f'<small class="license-note">授權：{lic} · 署名：{attr}{link}</small></span>')
 
 
 def gv_top_attribution_html(item: dict) -> str:
