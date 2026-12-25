@@ -199,7 +199,9 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
         elif editorial.get("verified") is not True and not allow_unverified:
             errors.append(f"{prefix} editorial.verified 必須為 true")
 
-    # redesign-v2 發布門檻（14 則新版才套用；舊版 7 則過渡顯示）
+    # redesign-v2 發布門檻（14 則新版才套用；舊版 7 則過渡顯示）。
+    # publish_gate derives zone from source provenance and requires
+    # Taiwan 7 + international 7 plus complete, zone-consistent impact.
     if len(news_list) == 14:
         try:
             from redesign_rules import publish_gate

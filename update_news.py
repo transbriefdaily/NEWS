@@ -33,13 +33,25 @@ TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 
 def zone_of_story(story: dict) -> str:
-    """Zone from explicit field, else Taiwan source id / TW region."""
+    """Derive zone from trusted source fields before any stored zone.
+
+    Candidate/archive records carry sourceId and region from the source
+    catalogue.  Those fields outrank a model- or archive-supplied zone so a
+    forged zone cannot manufacture a 7+7 edition.  The stored zone is only
+    a fallback for synthetic/legacy records without source provenance.
+    """
+    source_id = str(
+        story.get("sourceId")
+        or (story.get("source") or {}).get("id")
+        or ""
+    ).strip()
+    region = str(story.get("region") or "").strip().upper()
+    if source_id in TAIWAN_SOURCE_IDS or region == "TW":
+        return "taiwan"
+    if region:
+        return "international"
     if story.get("zone") in ("taiwan", "international"):
         return story["zone"]
-    if str(story.get("sourceId") or "") in TAIWAN_SOURCE_IDS:
-        return "taiwan"
-    if str(story.get("region") or "").upper() == "TW":
-        return "taiwan"
     return "international"
 GEMINI_TIME_BUDGET_SECONDS = 12 * 60
 SOURCE_FETCH_BUDGET_SECONDS = 3 * 60
@@ -786,7 +798,6 @@ TOPIC_LABELS = {
     "health": ("健康與社會", "Health & society"),
     "culture": ("文化與生活", "Culture & life"),
 }
-_REQUIRED_SLOTS = tuple(TOPIC_LABELS)
 _TOPIC_ALIASES = {
     "diplomacy": "security", "defense": "security", "defence": "security",
     "military": "security", "politics": "security", "world": "security",
@@ -831,252 +842,466 @@ def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
         return cat
     return _TOPIC_ALIASES.get(cat, "culture")
 
+ZONE_STORY_TARGET = 7
+MAX_SOURCE_PER_ZONE = 2
+MAX_SOURCE_PER_EDITION = 3
+MAX_CATEGORY_PER_ZONE = 3
+MAX_CATEGORY_PER_EDITION = 4
+GEMINI_ATTEMPTS_PER_ZONE = 8
+
+
+def _derived_zone(source: dict[str, Any]) -> str:
+    """Derive a story zone from trusted candidate/archive source fields.
+
+    The model's own ``zone`` value is never authoritative.  Taiwan ministry
+    source IDs and an explicit TW region are Taiwan-zone; every other
+    catalogued candidate is international-zone.
+    """
+    source_id = str(source.get("sourceId") or source.get("id") or "").strip()
+    if source_id in TAIWAN_SOURCE_IDS:
+        return "taiwan"
+    if str(source.get("region") or "").strip().upper() == "TW":
+        return "taiwan"
+    return "international"
+
+
+def _impact_is_valid(impact: object, zone: str) -> bool:
+    """Return whether an impact object is complete and zone-consistent."""
+    if not isinstance(impact, dict):
+        return False
+    kind = str(impact.get("kind") or "").strip()
+    relevant = impact.get("relevant")
+    zh = str(impact.get("zh") or "").strip()
+    en = str(impact.get("en") or "").strip()
+    if not zh or not en or not isinstance(relevant, bool):
+        return False
+    if zone == "taiwan":
+        return kind == "local" and relevant is True
+    if kind in ("direct", "indirect"):
+        return relevant is True
+    if kind == "none":
+        return relevant is False
+    return False
+
+
+def _normalized_model_story(
+    item: dict[str, Any], src: dict[str, Any], zone: str
+) -> dict[str, Any] | None:
+    """Validate one model story against its trusted candidate source.
+
+    ``sourceId``, ``zone`` and therefore licence treatment are derived from
+    ``sourceIndex``.  A model-supplied value that disagrees rejects the
+    story instead of being silently trusted or repaired.
+    """
+    derived_source_id = str(src.get("sourceId") or src.get("id") or "").strip()
+    if not derived_source_id or _derived_zone(src) != zone:
+        return None
+    supplied_source_id = str(item.get("sourceId") or "").strip()
+    if supplied_source_id and supplied_source_id != derived_source_id:
+        return None
+    supplied_zone = str(item.get("zone") or "").strip()
+    if supplied_zone and supplied_zone != zone:
+        return None
+    if not _impact_is_valid(item.get("impact"), zone):
+        return None
+    for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
+        if not str(item.get(field) or "").strip():
+            return None
+    importance = item.get("importance")
+    if isinstance(importance, bool) or not isinstance(importance, int):
+        return None
+    if not 1 <= importance <= 5:
+        return None
+
+    normalized = dict(item)
+    normalized["sourceId"] = derived_source_id
+    normalized["zone"] = zone
+    normalized["category"] = _story_slot(src, item)
+    normalized["impact"] = {
+        "kind": str(item["impact"]["kind"]).strip(),
+        "zh": str(item["impact"]["zh"]).strip(),
+        "en": str(item["impact"]["en"]).strip(),
+        "relevant": item["impact"]["relevant"],
+    }
+    return normalized
+
+
 def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
+    """Collect Taiwan 7 + international 7 in two independent zone passes.
+
+    Each pass only receives candidates from its own zone.  A 503, timeout,
+    malformed JSON response or unusable story in one zone retries only that
+    zone; stories already collected for the other zone are preserved.
+    Partial results are returned for the caller's transparent fallback
+    decision rather than being discarded.
+    """
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("未設定 GEMINI_API_KEY；金鑰只能放在 GitHub Secrets，本次更新停止")
 
     api_version = "v1beta"
     model = discover_model_v1beta(api_key)
-    endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{model}:generateContent"
-    print(f"INFO: 呼叫 Gemini API -> {endpoint}")
+    candidates = list(dict.fromkeys([model] + DISCOVERED_MODELS))
+    if not candidates:
+        raise RuntimeError("沒有可供 generateContent 使用的已驗證模型")
+    print(f"INFO: Gemini 分區呼叫，模型順序 {candidates}")
 
-    prompt = {
-        "date": today,
-        "articles": articles[:42],
-        "instructions": (
-            "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
-            "選出十四則不同的新聞：台灣區7則（台灣來源）＋國際區7則（其他來源）。分類只能七類，不硬湊每類一則，分類必須符合標題：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。"
-            "NASA最多一則，歸入tech主題。"
-            "每個sourceIndex只能使用一次。熱門關鍵字優先（2026-12-25 08:00更新）：川普簽署晶片管制、晶片出口管制、稀土反制、台指期夜盤、費城半導體、台積電、輝達、半導體、寒流、低溫特報、強風特報、縣市長就職、議長選舉、連假交通、國道壅塞、普發一萬、普發加碼、防詐、元旦新制、最低工資、軍公教加薪、成長津貼、產假、警車闖紅燈、交通安全、俄烏停火、油價下跌、強迫勞動清單、移工、工安、全社會防衛韌性、無償配給、減稅、台海、電價、關稅、匯率、桃園機場、火警。含熱門關鍵字者優先選。選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。同主題候選重要性接近時，再優先選與台灣有關聯者（貿易、半導體與供應鏈、區域安全、能源進口、航運與旅遊）；台灣政府來源不自動加分，內容重要才選。地區只是新聞來源地，盡量讓來源地分散，但不要為了湊地區而選無關新聞。同一來源一版最多一則。"
-            "continent依新聞實際發生地正確標示即可，沒有配額；不要把沒有明確地理關聯的新聞硬標成某一洲，優先遵循每篇文章提供的 continentHint。"
-            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook盡量全中文，不得出現英文縮寫：機構、疾病、技術等縮寫一律展開為中文名稱，例如NOAA寫美國國家海洋暨大氣總署、NASA寫美國太空總署、MERS寫中東呼吸症候群、AI在自然時寫人工智慧；英文標題enTitle不受此限。摘要一句話不超過60字；zhContent寫兩段共180到300字（發生什麼事、為什麼重要）；enContent寫90到140個英文單字。hook要具體點出本版最重要的兩三件事，不要寫空泛口號。"
-            "保留sourceIndex與sourceId；每則給importance重要度1到5、zone(taiwan/international)、impact{kind,zh,en,relevant}：台灣區kind=local寫在地影響（影響誰、何時、做什麼）；國際區kind=direct/indirect寫台灣影響與傳導路徑，無關kind=none、relevant=false。台灣區依台灣相關與重要排序，國際區依分類切合與台灣影響大小排序。舊版taiwanImpact仍須提供且只能根據本版十四則推論：security/energy/finance/tech四段分別對應同主題新聞。每段開頭必須標關聯強度，三選一：【直接影響】（事件直接作用於台灣，如台灣政策、物價、產業）、【間接影響】（透過進口成本、供應鏈、航運、匯率等路徑傳導，必須寫明傳導路徑）、【無直接關聯】（與台灣無具體傳導路徑時就這樣標，一句話說明即可，不要硬湊分析、不要寫空泛套話）。taiwanImpactEn同樣以[Direct impact]/[Indirect impact]/[No direct link]開頭。每段開頭寫法要自然多變，不要每段都用「因為本版」開頭；必須先引用該主題新聞的標題關鍵詞（讓讀者知道在分析哪一則），再寫出關聯原因，用一句話講清楚因果：因為發生了什麼，透過什麼路徑，所以對台灣的什麼（物價、產業、供應鏈、安全、匯率、旅遊）造成什麼影響；標【無直接關聯】時也要寫原因，說明為什麼沒有傳導路徑。只寫結論不寫原因不合格。必須寫具體數字、價格、產業或路徑，禁止空話如牽動局勢、有關動向；無具體影響就標無直接關聯。"
-            "回傳純JSON（不要加說明文字）：盡量回傳 14 個 stories（台灣7+國際7）；不足也要回傳已找到的，不要捏造，不要捏造資料。不可重複 sourceIndex：hook, stories[{sourceIndex,sourceId,zone,importance,impact,continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], "
-            "taiwanImpact{security,energy,finance,tech,conclusion}，taiwanImpactEn{security,energy,finance,tech,conclusion}。"
-            "continent只能使用Asia、Europe、Africa、North America、South America、Oceania。"
-        )
+    articles_by_zone: dict[str, list[dict[str, Any]]] = {
+        "taiwan": [],
+        "international": [],
     }
-    def build_body(missing_slots: list[str], used_indices: set[int]) -> bytes:
-        dynamic = dict(prompt)
-        dynamic["instructions"] = (
-            prompt["instructions"]
-            + f" 本次尚缺的位置：{', '.join(missing_slots) if missing_slots else '無'}。"
-            + "請優先只回傳能補上尚缺位置的新聞；"
-            + f"不可使用已選用的 sourceIndex：{sorted(used_indices)}。"
+    for article in articles:
+        if "sourceIndex" in article:
+            articles_by_zone[_derived_zone(article)].append(article)
+
+    started = time.monotonic()
+    overall_deadline = started + GEMINI_TIME_BUDGET_SECONDS
+    state: dict[str, Any] = {
+        "exhausted_models": set(),
+        "dead_models": set(),
+        "model_pointer": 0,
+        "schema_enabled": True,
+        "backoff_step": 0,
+        "attempt_log": [],
+        "global_source_counts": {},
+        "global_category_counts": {},
+    }
+
+    def response_schema() -> dict[str, Any]:
+        impact_schema = {
+            "type": "OBJECT",
+            "properties": {
+                "kind": {"type": "STRING"},
+                "zh": {"type": "STRING"},
+                "en": {"type": "STRING"},
+                "relevant": {"type": "BOOLEAN"},
+            },
+            "required": ["kind", "zh", "en", "relevant"],
+        }
+        story_properties = {
+            "sourceIndex": {"type": "INTEGER"},
+            "sourceId": {"type": "STRING"},
+            "zone": {"type": "STRING"},
+            "importance": {"type": "INTEGER"},
+            "impact": impact_schema,
+            "continent": {"type": "STRING"},
+            "country": {"type": "STRING"},
+            "category": {"type": "STRING"},
+            "title": {"type": "STRING"},
+            "summary": {"type": "STRING"},
+            "enTitle": {"type": "STRING"},
+            "enSummary": {"type": "STRING"},
+            "zhContent": {"type": "STRING"},
+            "enContent": {"type": "STRING"},
+        }
+        analysis_properties = {
+            key: {"type": "STRING"}
+            for key in ("security", "energy", "finance", "tech", "conclusion")
+        }
+        return {
+            "type": "OBJECT",
+            "properties": {
+                "hook": {"type": "STRING"},
+                "stories": {
+                    "type": "ARRAY",
+                    "items": {
+                        "type": "OBJECT",
+                        "properties": story_properties,
+                        "required": list(story_properties),
+                    },
+                },
+                "taiwanImpact": {
+                    "type": "OBJECT",
+                    "properties": analysis_properties,
+                    "required": list(analysis_properties),
+                },
+                "taiwanImpactEn": {
+                    "type": "OBJECT",
+                    "properties": analysis_properties,
+                    "required": list(analysis_properties),
+                },
+            },
+            "required": ["hook", "stories", "taiwanImpact", "taiwanImpactEn"],
+        }
+
+    def build_body(
+        zone: str,
+        zone_articles: list[dict[str, Any]],
+        used_indices: set[int],
+        collected_count: int,
+    ) -> bytes:
+        zone_label = "台灣區" if zone == "taiwan" else "國際區"
+        impact_rule = (
+            "每則 impact 必須是 kind=local、relevant=true，zh 寫在地影響（影響誰、何時、讀者要做什麼），en 寫完整英文在地影響。"
+            if zone == "taiwan"
+            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑；kind=none 時 relevant=false，zh/en 都要說明為何沒有具體傳導路徑。不得省略 impact。"
         )
+        prompt = {
+            "date": today,
+            "zone": zone,
+            "articles": [
+                {**article, "derivedZone": zone}
+                for article in zone_articles
+            ],
+            "instructions": (
+                f"只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。本次只處理{zone_label}，目標選出 {ZONE_STORY_TARGET} 則不同新聞；目前已累積 {collected_count} 則，只回傳尚未選用且能補足的新聞。"
+                f"不可使用已選用的 sourceIndex：{sorted(used_indices)}。每個 sourceIndex 只能使用一次。"
+                "sourceId 與 zone 必須原樣複製候選資料的 sourceId 與 derivedZone，不可自行更改。"
+                "分類只能七類，不硬湊每類一則，分類必須符合標題：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。同一來源本區最多2則，同一分類本區最多3則；NASA最多一則並歸入tech。"
+                "選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。含近期熱門關鍵字者可優先，但不得犧牲重要性與事實正確性。"
+                "continent依新聞實際發生地正確標示，優先遵循 continentHint；只能使用Asia、Europe、Africa、North America、South America、Oceania。"
+                "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook盡量全中文，英文縮寫展開為中文名稱。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
+                + impact_rule
+                + "hook要具體點出本區最重要的兩三件事。taiwanImpact與taiwanImpactEn仍須提供五個欄位，只能根據本次回傳新聞推論；security/energy/finance/tech每段開頭標【直接影響】、【間接影響】或【無直接關聯】，英文對應[Direct impact]/[Indirect impact]/[No direct link]，並寫明原因與傳導路徑，無具體影響就標無直接關聯，不要寫套話。"
+                "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,zone,importance,impact{kind,zh,en,relevant},continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], taiwanImpact{security,energy,finance,tech,conclusion}, taiwanImpactEn{security,energy,finance,tech,conclusion}。不足7則也要回傳已找到的，不要捏造。"
+            ),
+        }
         generation_config: dict[str, Any] = {
             "responseMimeType": "application/json",
             "maxOutputTokens": 8192,
             "temperature": 0.2,
         }
-        if schema_enabled:
-            # Structured output lowers malformed-JSON failures; a model
-            # that rejects the schema (HTTP 400) turns this off below.
-            generation_config["responseSchema"] = {
-                "type": "OBJECT",
-                "properties": {
-                    "hook": {"type": "STRING"},
-                    "stories": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
-                        "sourceIndex": {"type": "INTEGER"},
-                        "sourceId": {"type": "STRING"},
-                        "continent": {"type": "STRING"},
-                        "country": {"type": "STRING"},
-                        "category": {"type": "STRING"},
-                        "title": {"type": "STRING"},
-                        "summary": {"type": "STRING"},
-                        "enTitle": {"type": "STRING"},
-                        "enSummary": {"type": "STRING"},
-                        "zhContent": {"type": "STRING"},
-                        "enContent": {"type": "STRING"}, "zone": {"type": "STRING"}, "importance": {"type": "INTEGER"},
-                    }}},
-                    "taiwanImpact": {"type": "OBJECT"},
-                    "taiwanImpactEn": {"type": "OBJECT"},
-                },
-            }
+        if state["schema_enabled"]:
+            generation_config["responseSchema"] = response_schema()
         return json.dumps(
             {
-                "contents": [{"parts": [{"text": json.dumps(dynamic, ensure_ascii=False)}]}],
+                "contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}],
                 "generationConfig": generation_config,
             },
             ensure_ascii=False,
         ).encode("utf-8")
 
-    # 只在本次 ListModels 實際回傳的文字模型中輪替；每個時段最多嘗試 25 次。
-    candidates = list(dict.fromkeys([model] + DISCOVERED_MODELS))
-    if not candidates:
-        raise RuntimeError("沒有可供 generateContent 使用的已驗證模型")
+    def collect_zone(zone: str, zone_deadline: float) -> dict[str, Any]:
+        zone_label = "台灣區" if zone == "taiwan" else "國際區"
+        zone_articles = articles_by_zone[zone]
+        source_map = {
+            int(article["sourceIndex"]): article
+            for article in zone_articles
+            if isinstance(article.get("sourceIndex"), int)
+        }
+        collected: list[dict[str, Any]] = []
+        collected_indices: set[int] = set()
+        zone_source_counts: dict[str, int] = {}
+        zone_category_counts: dict[str, int] = {}
+        metadata: dict[str, Any] = {}
+        last_detail = ""
+        overload_retried: set[str] = set()
 
-    last_detail = ""
-    source_map_for_model = {int(a["sourceIndex"]): a for a in articles if "sourceIndex" in a}
-    collected_stories: list[dict[str, Any]] = []
-    collected_indices: set[int] = set()
-    collected_sources: dict[str, int] = {}
-    collected_categories: dict[str, int] = {}
-    filled_slots: set[str] = set()
-    payload: dict[str, Any] = {}
-    # 每個時段最多嘗試 12 次；每次的有效部分都保留，直到累積滿 7 則。
-    max_attempts = 12
-    exhausted_models: set[str] = set()
-    dead_models: set[str] = set()
-    overload_retried: set[str] = set()
-    schema_enabled = True
-    backoff_step = 0
-    attempt_log: list[str] = []
-    deadline = time.monotonic() + GEMINI_TIME_BUDGET_SECONDS
-    model_pointer = 0
-    for attempt in range(max_attempts):
-        available = [name for name in candidates if name not in exhausted_models and name not in dead_models]
-        if not available:
-            print("WARN: 所有 Gemini 模型額度皆已耗盡或不存在，本時段改用歷史補位", flush=True)
-            break
-        if time.monotonic() > deadline:
-            print(f"WARN: Gemini 階段超過總預算 {GEMINI_TIME_BUDGET_SECONDS} 秒，停止重試，改用補位/保留上一版", flush=True)
-            break
-        current_model = available[model_pointer % len(available)]
-        model_pointer += 1
-        current_endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
-        missing_slots = [slot for slot in _REQUIRED_SLOTS if slot not in filled_slots]
-        current_request = urllib.request.Request(
-            current_endpoint,
-            data=build_body(missing_slots, collected_indices),
-            headers={
-                "Content-Type": "application/json; charset=utf-8",
-                "x-goog-api-key": api_key,
-            },
-        )
-        print(f"INFO: Gemini 第 {attempt + 1}/{max_attempts} 次，嘗試模型 {current_model}")
-        try:
-            with urllib.request.urlopen(current_request, timeout=45) as response:
-                payload = json.loads(response.read().decode("utf-8"))
+        if not zone_articles:
+            print(f"WARN: {zone_label}沒有候選新聞，保留另一區成果並交由補位判斷", flush=True)
+            return {"stories": [], "hook": "", "taiwanImpact": {}, "taiwanImpactEn": {}}
+
+        for attempt in range(GEMINI_ATTEMPTS_PER_ZONE):
+            if len(collected) >= ZONE_STORY_TARGET:
+                break
+            available = [
+                name for name in candidates
+                if name not in state["exhausted_models"]
+                and name not in state["dead_models"]
+            ]
+            if not available:
+                print(f"WARN: {zone_label}所有 Gemini 模型額度皆已耗盡或不存在，保留已累積 {len(collected)}/7", flush=True)
+                break
+            if time.monotonic() > zone_deadline:
+                print(f"WARN: {zone_label} Gemini 階段超過本區時間預算，保留已累積 {len(collected)}/7", flush=True)
+                break
+
+            current_model = available[state["model_pointer"] % len(available)]
+            state["model_pointer"] += 1
+            endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
+            request = urllib.request.Request(
+                endpoint,
+                data=build_body(zone, zone_articles, collected_indices, len(collected)),
+                headers={
+                    "Content-Type": "application/json; charset=utf-8",
+                    "x-goog-api-key": api_key,
+                },
+            )
+            print(
+                f"INFO: Gemini {zone_label}第 {attempt + 1}/{GEMINI_ATTEMPTS_PER_ZONE} 次，"
+                f"嘗試模型 {current_model}，已累積 {len(collected)}/7",
+                flush=True,
+            )
             try:
+                with urllib.request.urlopen(request, timeout=45) as response:
+                    payload = json.loads(response.read().decode("utf-8"))
                 response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = extract_json_object(response_text)
                 returned_stories = parsed.get("stories")
                 if not isinstance(returned_stories, list):
                     raise ValueError("stories 不是清單")
+                if isinstance(parsed.get("hook"), str) and parsed["hook"].strip():
+                    metadata["hook"] = parsed["hook"]
+                for key in ("taiwanImpact", "taiwanImpactEn"):
+                    if isinstance(parsed.get(key), dict) and parsed[key]:
+                        metadata[key] = parsed[key]
+
                 added_this_round = 0
                 for item in returned_stories:
+                    if len(collected) >= ZONE_STORY_TARGET:
+                        break
                     if not isinstance(item, dict):
                         continue
-                    try:
-                        source_index = int(item.get("sourceIndex"))
-                    except (TypeError, ValueError):
+                    source_index = item.get("sourceIndex")
+                    if isinstance(source_index, bool) or not isinstance(source_index, int):
                         continue
-                    src = source_map_for_model.get(source_index)
+                    src = source_map.get(source_index)
                     if not src or source_index in collected_indices:
                         continue
-                    sid = str(item.get("sourceId") or src.get("sourceId") or "").strip()
-                    cat = str(item.get("category") or src.get("category") or "").strip().lower()
-                    if not sid or collected_sources.get(sid, 0) >= 2 or collected_categories.get(cat, 0) >= 2:
+                    normalized = _normalized_model_story(item, src, zone)
+                    if normalized is None:
                         continue
-                    if sid == "nasa" and collected_sources.get("nasa", 0) >= 1:
+                    sid = normalized["sourceId"]
+                    category = normalized["category"]
+                    if zone_source_counts.get(sid, 0) >= MAX_SOURCE_PER_ZONE:
                         continue
-                    slot = _story_slot(src, item)
-                    if not slot or slot in filled_slots:
+                    if state["global_source_counts"].get(sid, 0) >= MAX_SOURCE_PER_EDITION:
                         continue
-                    filled_slots.add(slot)
-                    collected_stories.append(item)
+                    if sid == "nasa" and state["global_source_counts"].get(sid, 0) >= 1:
+                        continue
+                    if zone_category_counts.get(category, 0) >= MAX_CATEGORY_PER_ZONE:
+                        continue
+                    if state["global_category_counts"].get(category, 0) >= MAX_CATEGORY_PER_EDITION:
+                        continue
+
+                    collected.append(normalized)
                     collected_indices.add(source_index)
-                    collected_sources[sid] = collected_sources.get(sid, 0) + 1
-                    collected_categories[cat] = collected_categories.get(cat, 0) + 1
+                    zone_source_counts[sid] = zone_source_counts.get(sid, 0) + 1
+                    zone_category_counts[category] = zone_category_counts.get(category, 0) + 1
+                    state["global_source_counts"][sid] = (
+                        state["global_source_counts"].get(sid, 0) + 1
+                    )
+                    state["global_category_counts"][category] = (
+                        state["global_category_counts"].get(category, 0) + 1
+                    )
                     added_this_round += 1
-                    if len(collected_stories) >= 7:
-                        parsed["stories"] = collected_stories[:7]
-                        return parsed
-                if added_this_round:
-                    still_missing = [slot for slot in _REQUIRED_SLOTS if slot not in filled_slots]
-                    last_detail = f"本次新增 {added_this_round} 則，累積 {len(collected_stories)}/7，尚缺 {still_missing}"
-                    print(f"INFO: 模型 {current_model} 有效新聞累積 {len(collected_stories)}/7，尚缺位置 {still_missing}，繼續補抓", flush=True)
-                else:
-                    last_detail = f"本次沒有新增有效新聞，累積 {len(collected_stories)}/7"
-                    print(f"WARN: 模型 {current_model} 本次沒有新增有效新聞，繼續下一次")
+
+                last_detail = (
+                    f"本次新增 {added_this_round} 則，{zone_label}累積 "
+                    f"{len(collected)}/{ZONE_STORY_TARGET}"
+                )
+                print(f"INFO: 模型 {current_model} {last_detail}", flush=True)
                 continue
-            except Exception as exc:
-                last_detail = repr(exc)
-                print(f"WARN: 模型 {current_model} 回應無法使用（第 {attempt + 1}/{max_attempts} 次）：{exc}，保留其他有效結果並換下一個模型")
-                continue
-        except urllib.error.HTTPError as exc:
-            try:
-                detail = _read_http_error_detail(exc)
-            except Exception:
-                detail = repr(exc)
-            last_detail = detail
-            kind = classify_http_error(exc.code)
-            attempt_log.append(f"{current_model}:HTTP{exc.code}/{kind}")
-            if exc.code == 400 and schema_enabled:
-                schema_enabled = False
-                model_pointer -= 1
-                print(f"WARN: 模型 {current_model} 不支援結構化輸出（HTTP 400），關閉 responseSchema 重試", flush=True)
-                continue
-            if kind == "quota":
-                # Quota is per model; one exhausted model must not
-                # abandon the edition while others may still work.
-                exhausted_models.add(current_model)
+            except urllib.error.HTTPError as exc:
+                try:
+                    detail = _read_http_error_detail(exc)
+                except Exception:
+                    detail = repr(exc)
+                last_detail = detail
+                kind = classify_http_error(exc.code)
+                state["attempt_log"].append(f"{zone}:{current_model}:HTTP{exc.code}/{kind}")
+                if exc.code == 400 and state["schema_enabled"]:
+                    state["schema_enabled"] = False
+                    state["model_pointer"] -= 1
+                    print(
+                        f"WARN: 模型 {current_model} 不支援結構化輸出（HTTP 400），"
+                        f"關閉 responseSchema 後只重試{zone_label}",
+                        flush=True,
+                    )
+                    continue
+                if kind == "quota":
+                    state["exhausted_models"].add(current_model)
+                    print(
+                        f"WARN: 模型 {current_model} 額度耗盡（HTTP 429），"
+                        f"換模型繼續{zone_label}；已耗盡 {sorted(state['exhausted_models'])}",
+                        flush=True,
+                    )
+                    continue
+                if kind == "dead":
+                    state["dead_models"].add(current_model)
+                    print(f"WARN: 模型 {current_model} 不存在（HTTP 404），本時段永久排除", flush=True)
+                    continue
+                if kind == "overload":
+                    wait = backoff_seconds(state["backoff_step"], parse_retry_after(detail))
+                    state["backoff_step"] += 1
+                    retry_same = current_model not in overload_retried
+                    if retry_same:
+                        overload_retried.add(current_model)
+                        state["model_pointer"] -= 1
+                    print(
+                        f"WARN: 模型 {current_model} 塞車（HTTP {exc.code}），退避 {wait:.0f} 秒後"
+                        f"{'重試同模型' if retry_same else '換模型'}，只重試{zone_label}",
+                        flush=True,
+                    )
+                    time.sleep(min(wait, max(0.0, zone_deadline - time.monotonic())))
+                    continue
                 print(
-                    f"WARN: 模型 {current_model} 額度耗盡（HTTP 429），"
-                    f"改用其他模型繼續補抓尚缺位置；已耗盡 {sorted(exhausted_models)}",
+                    f"WARN: 模型 {current_model} {zone_label}失敗"
+                    f"（第 {attempt + 1}/{GEMINI_ATTEMPTS_PER_ZONE} 次）：HTTP {exc.code}，換下一個模型",
                     flush=True,
                 )
                 continue
-            if kind == "dead":
-                dead_models.add(current_model)
-                print(f"WARN: 模型 {current_model} 不存在（HTTP 404），本時段永久排除", flush=True)
+            except (urllib.error.URLError, TimeoutError) as exc:
+                last_detail = str(exc)
+                state["attempt_log"].append(f"{zone}:{current_model}:network")
+                print(
+                    f"WARN: 模型 {current_model} {zone_label}網路錯誤"
+                    f"（第 {attempt + 1}/{GEMINI_ATTEMPTS_PER_ZONE} 次），退避後換模型：{exc}",
+                    flush=True,
+                )
+                time.sleep(
+                    min(
+                        backoff_seconds(state["backoff_step"]),
+                        max(0.0, zone_deadline - time.monotonic()),
+                    )
+                )
+                state["backoff_step"] += 1
                 continue
-            if kind == "overload":
-                wait = backoff_seconds(backoff_step, parse_retry_after(detail))
-                backoff_step += 1
-                retry_same = current_model not in overload_retried
-                if retry_same:
-                    overload_retried.add(current_model)
-                    model_pointer -= 1
-                print(f"WARN: 模型 {current_model} 塞車（HTTP {exc.code}），退避 {wait:.0f} 秒後{'重試同模型' if retry_same else '換模型'}", flush=True)
-                time.sleep(min(wait, max(0.0, deadline - time.monotonic())))
+            except Exception as exc:
+                if isinstance(exc, (KeyboardInterrupt, SystemExit)):
+                    raise
+                last_detail = repr(exc)
+                state["attempt_log"].append(f"{zone}:{current_model}:unusable")
+                print(
+                    f"WARN: 模型 {current_model} {zone_label}回應無法使用"
+                    f"（第 {attempt + 1}/{GEMINI_ATTEMPTS_PER_ZONE} 次）：{exc}，"
+                    "保留本區已累積與另一區成果，換模型重試本區",
+                    flush=True,
+                )
                 continue
-            print(f"WARN: 模型 {current_model} 失敗（第 {attempt + 1}/{max_attempts} 次）：HTTP {exc.code}，換下一個模型")
-            continue
-        except (urllib.error.URLError, TimeoutError) as exc:
-            last_detail = str(exc)
-            print(f"WARN: 模型 {current_model} 網路錯誤（第 {attempt + 1}/{max_attempts} 次），退避後換下一個模型：{exc}")
-            attempt_log.append(f"{current_model}:network")
-            time.sleep(min(backoff_seconds(backoff_step), max(0.0, deadline - time.monotonic())))
-            backoff_step += 1
-            continue
-        except json.JSONDecodeError as exc:
-            last_detail = str(exc)
-            print(f"WARN: 模型 {current_model} 回傳 JSON 錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型")
-            continue
-        except BaseException as exc:
-            if isinstance(exc, (KeyboardInterrupt, SystemExit)):
-                raise
-            last_detail = repr(exc)
-            print(f"WARN: 模型 {current_model} 發生未預期錯誤（第 {attempt + 1}/{max_attempts} 次），換下一個模型：{exc}")
-            try:
-                time.sleep(min(backoff_seconds(backoff_step), max(0.0, deadline - time.monotonic())))
-                backoff_step += 1
-            except Exception:
-                pass
-            continue
-    if len(collected_stories) < 7:
-        # 嘗試次數用完或額度耗盡仍不足 7 則時，不要寫入不完整版本。
-        # 將已累積結果交回 main()；main() 會保留上一版，等待下一時段重試。
-        print(f"INFO: Gemini 嘗試摘要：{' '.join(attempt_log) or '無失敗紀錄'}；耗盡={sorted(exhausted_models)} 不存在={sorted(dead_models)}", flush=True)
-        print(
-            f"WARN: Gemini 已嘗試 {max_attempts} 次，仍只累積 "
-            f"{len(collected_stories)}/7 則；本時段不發布，保留上一版。最後狀態：{last_detail}"
-        )
+
+        if len(collected) < ZONE_STORY_TARGET:
+            print(
+                f"WARN: {zone_label} Gemini 只累積 {len(collected)}/{ZONE_STORY_TARGET} 則，"
+                f"保留 partial 供補位判斷。最後狀態：{last_detail}",
+                flush=True,
+            )
         return {
-            "stories": collected_stories,
-            "hook": "",
-            "taiwanImpact": {},
-            "taiwanImpactEn": {},
+            "stories": collected,
+            "hook": metadata.get("hook", ""),
+            "taiwanImpact": metadata.get("taiwanImpact", {}),
+            "taiwanImpactEn": metadata.get("taiwanImpactEn", {}),
         }
 
-    try:
-        text = payload["candidates"][0]["content"]["parts"][0]["text"]
-        return extract_json_object(text)
-    except (KeyError, IndexError, TypeError, json.JSONDecodeError) as exc:
-        raise RuntimeError(f"AI 解析輸出失敗：{exc} | raw={str(payload)[:1200]}") from exc
+    taiwan_deadline = min(
+        overall_deadline,
+        started + GEMINI_TIME_BUDGET_SECONDS / 2,
+    )
+    taiwan_result = collect_zone("taiwan", taiwan_deadline)
+    international_result = collect_zone("international", overall_deadline)
+
+    stories = taiwan_result["stories"] + international_result["stories"]
+    print(
+        "INFO: Gemini 分區累積完成："
+        f"台灣 {len(taiwan_result['stories'])}/7、"
+        f"國際 {len(international_result['stories'])}/7；"
+        f"嘗試摘要 {' '.join(state['attempt_log']) or '無失敗紀錄'}；"
+        f"耗盡={sorted(state['exhausted_models'])} "
+        f"不存在={sorted(state['dead_models'])}",
+        flush=True,
+    )
+    return {
+        "stories": stories,
+        "hook": taiwan_result.get("hook") or international_result.get("hook") or "",
+        "taiwanImpact": {
+            **(taiwan_result.get("taiwanImpact") or {}),
+            **(international_result.get("taiwanImpact") or {}),
+        },
+        "taiwanImpactEn": {
+            **(taiwan_result.get("taiwanImpactEn") or {}),
+            **(international_result.get("taiwanImpactEn") or {}),
+        },
+    }
 
 
 def atomic_write_json(path: Path, data: Any) -> None:
@@ -1139,8 +1364,17 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     if len(stories) != 14:
         raise RuntimeError(f"本版必須是 14 則新聞（台灣7+國際7），目前 {len(stories)} 則")
     tw_n = sum(1 for s in stories if zone_of_story(s) == "taiwan")
-    if tw_n != 7:
-        raise RuntimeError(f"分區必須台灣7+國際7，目前台灣 {tw_n} 則、國際 {14 - tw_n} 則")
+    intl_n = sum(1 for s in stories if zone_of_story(s) == "international")
+    if tw_n != 7 or intl_n != 7:
+        raise RuntimeError(f"分區必須台灣7+國際7，目前台灣 {tw_n} 則、國際 {intl_n} 則")
+    for index, story in enumerate(stories, 1):
+        zone = zone_of_story(story)
+        if story.get("zone") in ("taiwan", "international") and story["zone"] != zone:
+            raise RuntimeError(
+                f"第{index}則 zone 與來源推導不一致：{story['zone']} != {zone}"
+            )
+        if not _impact_is_valid(story.get("impact"), zone):
+            raise RuntimeError(f"第{index}則 impact 缺失或與{zone}區不一致")
     for item in stories:
         sid0 = str(item.get("sourceId", "")).strip()
         host0 = (urllib.parse.urlparse(str(item.get("url") or "")).hostname or "").lower()
@@ -1395,11 +1629,8 @@ def load_recent_fallback_stories(
                 pass
             filler["zone"] = zone_of_story({**archived, "sourceId": source_id})
             filler.setdefault("importance", 3)
-            if not isinstance(filler.get("impact"), dict):
-                filler["impact"] = {
-                    "kind": "local" if filler["zone"] == "taiwan" else "none",
-                    "zh": "", "en": "", "relevant": filler["zone"] == "taiwan",
-                }
+            if not _impact_is_valid(filler.get("impact"), filler["zone"]):
+                continue
             filler["isFallback"] = True
             filler["fallbackFromEditionDate"] = allowed_date
             filler["fallbackReason"] = "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
@@ -1467,7 +1698,7 @@ def main() -> int:
     if len(stories) < 14:
         print(
             f"INFO: AI 本次回傳／累積 {len(stories)}/14 則，"
-            "不足 7 則，由昨天開始依日期往更早且尚未補位過的歷史新聞補位。"
+            "不足 14 則，由昨天開始依日期往更早且尚未補位過的歷史新聞補位。"
         )
 
     source_map = {a["sourceIndex"]: a for a in articles}
@@ -1488,15 +1719,28 @@ def main() -> int:
             src = source_map.get(idx)
             if not src or not isinstance(idx, int) or idx in used_indices:
                 continue
-            sid = str(item.get("sourceId") or src["sourceId"]).strip()
-            cat = _story_slot(src, item)
-            # 選稿階段就硬性限制：單一來源最多 2 則、單一類別最多 2 則。
-            if source_use_counts.get(sid, 0) >= 3:
+            # sourceId/zone/licence are derived from the trusted candidate;
+            # a model-supplied mismatch rejects the story.
+            sid = str(src.get("sourceId") or src.get("id") or "").strip()
+            supplied_sid = str(item.get("sourceId") or "").strip()
+            story_zone = _derived_zone(src)
+            supplied_zone = str(item.get("zone") or "").strip()
+            if not sid or (supplied_sid and supplied_sid != sid):
                 continue
-            if category_use_counts.get(cat, 0) >= 4:
+            if supplied_zone and supplied_zone != story_zone:
                 continue
-            story_zone = "taiwan" if src.get("region") == "TW" else "international"
-            if zone_use_counts[story_zone] >= 7:
+            if not _impact_is_valid(item.get("impact"), story_zone):
+                continue
+            supplied_category = str(item.get("category") or "").strip().lower()
+            cat = supplied_category if supplied_category in TOPIC_LABELS else _story_slot(src, item)
+            # 與分區累積一致：全版單一來源最多3則、單一類別最多4則。
+            if source_use_counts.get(sid, 0) >= MAX_SOURCE_PER_EDITION:
+                continue
+            if sid == "nasa" and source_use_counts.get(sid, 0) >= 1:
+                continue
+            if category_use_counts.get(cat, 0) >= MAX_CATEGORY_PER_EDITION:
+                continue
+            if zone_use_counts[story_zone] >= ZONE_STORY_TARGET:
                 continue
 
             story_id = f"{today_str}-{len(enriched_stories) + 1}"
@@ -1558,9 +1802,14 @@ def main() -> int:
                         or {"TW": "Taiwan", "CN": "China", "AU": "Australia", "NZ": "New Zealand", "EU": "Europe", "BR": "Brazil", "AF": "Africa", "SA": "South America", "US": "United States"}.get(src.get("region", ""), "")
                     ),
                     "url": source_url,
-                    "zone": "taiwan" if src.get("region") == "TW" else "international",
+                    "zone": story_zone,
                     "importance": max(1, min(5, int(item.get("importance") or 3))) if str(item.get("importance") or "").isdigit() else 3,
-                    "impact": item.get("impact") if isinstance(item.get("impact"), dict) else {"kind": "local" if src.get("region") == "TW" else "none", "zh": "", "en": "", "relevant": src.get("region") == "TW"},
+                    "impact": {
+                        "kind": str(item["impact"]["kind"]).strip(),
+                        "zh": str(item["impact"]["zh"]).strip(),
+                        "en": str(item["impact"]["en"]).strip(),
+                        "relevant": item["impact"]["relevant"],
+                    },
                     "publishedAt": published_at,
                     "category": {"zh": TOPIC_LABELS[cat][0], "en": TOPIC_LABELS[cat][1]},
                     "title": {"zh": zh_title, "en": en_title},
@@ -1776,7 +2025,7 @@ def main() -> int:
         "fallbackCount": len(fallback_stories),
         "fallbackNote": (
             "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
-            if fallback_stories else "本版 7 則新聞均為本次時段新抓取並通過完整驗證。"
+            if fallback_stories else "本版 14 則新聞均為本次時段新抓取並通過完整驗證。"
         ),
     }
     atomic_write_json(NEWS_JSON_PATH, news_payload)

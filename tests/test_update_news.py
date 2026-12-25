@@ -15,13 +15,21 @@ CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oce
 
 
 def story(i, topic=None, continent=None, source=None, zone=None):
+    resolved_zone = zone or ("taiwan" if i < 7 else "international")
     return {
         "id": f"s{i}", "sourceId": source or f"src{i}",
-        "zone": zone or ("taiwan" if i < 7 else "international"),
+        "zone": resolved_zone,
+        "region": "TW" if resolved_zone == "taiwan" else "US",
         "url": f"https://www.nasa.gov/news/{i}",
         "category": {"zh": topic or TOPICS[i % 7], "en": "x"},
         "continent": continent or CONTINENTS[i % 7],
         "country": "Taiwan",
+        "impact": {
+            "kind": "local" if resolved_zone == "taiwan" else "indirect",
+            "zh": "在地影響完整說明" if resolved_zone == "taiwan" else "透過供應鏈傳導到台灣",
+            "en": "Complete local impact" if resolved_zone == "taiwan" else "Transmitted to Taiwan through supply chains",
+            "relevant": True,
+        },
         "title": {"zh": f"標題{i}", "en": f"Title {i}"},
         "summary": {"zh": "摘要", "en": "Summary"},
         "content": {"zh": "內容", "en": "Body"},
@@ -29,8 +37,8 @@ def story(i, topic=None, continent=None, source=None, zone=None):
     }
 
 
-def candidate(i, topic, continent, date_rank=0):
-    return {"_filler": story(i, topic, continent), "_date_rank": date_rank, "_order": i}
+def candidate(i, topic, continent, date_rank=0, zone=None):
+    return {"_filler": story(i, topic, continent, zone=zone), "_date_rank": date_rank, "_order": i}
 
 
 class BackoffTests(unittest.TestCase):
@@ -60,14 +68,10 @@ class FallbackTests(unittest.TestCase):
                     for i in range(11)]
         candidates = [
             candidate(20, TOPICS[0], "Oceania"),       # new continent, old topic
-            candidate(21, TOPICS[4], "Asia"),
-            candidate(22, TOPICS[5], "Europe"),
+            candidate(21, TOPICS[4], "Asia", zone="taiwan"),
+            candidate(22, TOPICS[5], "Europe", zone="taiwan"),
             candidate(23, TOPICS[6], "Africa"),
         ]
-        # candidate() defaults zone by index>=7 -> international; make
-        # two of them Taiwan-zone fillers.
-        candidates[1]["_filler"]["zone"] = "taiwan"
-        candidates[2]["_filler"]["zone"] = "taiwan"
         fillers = un.select_fallback_candidates(existing, candidates, 3)
         self.assertEqual(len(fillers), 3)
         zones = [un.zone_of_story(s) for s in existing + fillers]
@@ -92,8 +96,7 @@ class FallbackTests(unittest.TestCase):
         existing = [story(i, TOPICS[0], "Asia",
                           zone="taiwan" if i < 6 else "international")
                     for i in range(11)]
-        candidates = [candidate(10 + i, TOPICS[0], "Asia") for i in range(3)]
-        candidates[0]["_filler"]["zone"] = "taiwan"
+        candidates = [candidate(10 + i, TOPICS[0], "Asia", zone="taiwan" if i == 0 else None) for i in range(3)]
         self.assertEqual(un.select_fallback_candidates(existing, candidates, 3), [])
 
 
