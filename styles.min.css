@@ -216,7 +216,7 @@ body.has-player{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .license-wrap{display:block;box-sizing:border-box;max-width:100%;text-align:right;margin:6px 0 2px;cursor:pointer}
 .license-label{display:inline-block;color:var(--muted);font-size:.8rem;text-decoration:underline;text-underline-offset:3px}
 .license-wrap .license-note{display:none;box-sizing:border-box;width:100%;max-width:100%;margin:6px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#0b1d33;color:#dbeafe;text-align:left;line-height:1.6;overflow-wrap:anywhere;word-break:break-word}
-.license-wrap.is-open .license-note,.license-wrap:focus-within .license-note{display:block}
+.license-wrap.is-open .license-note{display:block}
 @media(hover:hover) and (pointer:fine){.license-wrap:hover .license-note{display:block}}
 
 /* 2026-12-25 昨日短片頁：YouTube 直式短片嵌入 */

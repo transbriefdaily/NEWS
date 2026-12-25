@@ -149,15 +149,24 @@
     localStorage.setItem('transbrief-font', next);
     apply(next);
   });
-  document.querySelectorAll('.license-wrap').forEach((el)=>{
+  const licenseWraps=[...document.querySelectorAll('.license-wrap')];
+  const closeLicense=(el)=>{el.classList.remove('is-open');el.setAttribute('aria-expanded','false');};
+  licenseWraps.forEach((el)=>{
     el.addEventListener('click',(e)=>{
       if(e.target.closest('a')) return;
-      const open=el.classList.toggle('is-open');
-      el.setAttribute('aria-expanded',String(open));
+      if(e.target.closest('.license-note')) return;
+      const willOpen=!el.classList.contains('is-open');
+      licenseWraps.forEach(closeLicense);
+      if(willOpen){el.classList.add('is-open');el.setAttribute('aria-expanded','true');}
+      else el.blur();
     });
     el.addEventListener('keydown',(e)=>{
-      if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();el.querySelector('.license-label')?.click();}
+      if(e.key==='Escape'){closeLicense(el);el.blur();}
     });
+  });
+  document.addEventListener('click',(e)=>{
+    if(!e.target.closest('.license-wrap')) licenseWraps.forEach(closeLicense);
   });
   document.querySelectorAll('.share-button').forEach((el) => {
     el.addEventListener('click', async () => {
