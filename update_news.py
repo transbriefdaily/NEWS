@@ -238,6 +238,50 @@ def _is_allowed_https_url(url: str) -> bool:
 
 
 _FEED_PATH_RE = re.compile(r"(?:\.xml$|/feed/?$|/rss(?:/|$)|rss\.xml$|feedformat=|format=rss)", re.I)
+# Placeholder / fabricated article ids seen live 2026-12-25
+# (news_id=123456, 98765, s=1234567, ABC123DEF4567890): never publish.
+_PLACEHOLDER_URL_RE = re.compile(
+    r"(?:123456|98765|abcdef|abc123|placeholder|example\.com|xxxx|000000|111111|999999)",
+    re.I,
+)
+# Source id -> hosts its article links may use.  A card naming one
+# agency while linking to another (行政院 card -> 農業部 link) is a
+# provenance error and must be dropped, not published.
+SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
+    "tw_ey": {"www.ey.gov.tw", "ey.gov.tw"},
+    "moea": {"www.moea.gov.tw", "moea.gov.tw"},
+    "moa": {"www.moa.gov.tw", "moa.gov.tw"},
+    "nstc": {"www.nstc.gov.tw", "nstc.gov.tw"},
+    "mol": {"www.mol.gov.tw", "mol.gov.tw"},
+    "mohw": {"www.mohw.gov.tw", "mohw.gov.tw"},
+    "moe": {"www.moe.gov.tw", "moe.gov.tw", "www.edu.tw", "edu.tw"},
+    "nasa": {"www.nasa.gov", "nasa.gov"},
+    "state_dept": {"www.state.gov", "state.gov"},
+    "noaa": {"www.noaa.gov", "noaa.gov"},
+    "dol": {"www.dol.gov", "dol.gov"},
+    "govuk": {"www.gov.uk", "gov.uk"},
+    "global_voices": {"globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org"},
+    "beehive": {"www.beehive.govt.nz", "beehive.govt.nz"},
+}
+# Feed dc:creator sometimes names the translator, not the author.
+AUTHOR_CORRECTIONS = {
+    "brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world":
+        "Ana Magalhães",
+}
+
+def source_host_matches(source_id: str, url: str) -> bool:
+    hosts = SOURCE_ARTICLE_HOSTS.get(str(source_id or ""))
+    if not hosts:
+        return True
+    host = (urllib.parse.urlparse(url or "").hostname or "").lower()
+    return host in hosts
+
+def corrected_author(url: str, author: str) -> str:
+    for slug, name in AUTHOR_CORRECTIONS.items():
+        if slug in (url or ""):
+            return name
+    return author
+
 
 def _normalize_article_url(url: str) -> str:
     """Return a single-article https URL, or '' for feed/invalid URLs.
@@ -253,6 +297,8 @@ def _normalize_article_url(url: str) -> str:
     parsed = urllib.parse.urlparse(raw)
     if _FEED_PATH_RE.search(parsed.path or "") or _FEED_PATH_RE.search(parsed.query or ""):
         return ""
+    if _PLACEHOLDER_URL_RE.search(parsed.path or "") or _PLACEHOLDER_URL_RE.search(parsed.query or ""):
+        return ""
     # Feed links sometimes contain a doubled slash (ey.gov.tw/Page/...//id);
     # collapse it so the published original link is the canonical article URL.
     clean_path = re.sub(r"/{2,}", "/", parsed.path or "")
@@ -262,11 +308,20 @@ def _normalize_article_url(url: str) -> str:
 _DEAD_PAGE_MARKERS = (
     "page not found", "no news releases found", "404 not found",
     "the page you requested could not be found",
+    "網址並不存在", "查無此頁", "查無資料", "找不到您要", "頁面不存在",
+    "您所輸入的網址", "內部伺服器錯誤", "internal server error",
 )
 _LINK_LIVE_CACHE: dict[str, bool] = {}
 
 
-def article_url_is_live(url: str, timeout: int = 6) -> bool:
+def _title_tokens(text: str) -> set[str]:
+    text = html.unescape(text or "").lower()
+    tokens = set(re.findall(r"[a-z0-9]{3,}", text))
+    zh = re.findall(r"[\u4e00-\u9fff]", text)
+    tokens |= {"".join(zh[i:i+2]) for i in range(len(zh) - 1)}
+    return tokens
+
+def article_url_is_live(url: str, timeout: int = 6, expected_title: str = "") -> bool:
     """Return False only for a definitively dead original-article link.
 
     The URL always comes from the source feed (the model never supplies
@@ -278,14 +333,15 @@ def article_url_is_live(url: str, timeout: int = 6) -> bool:
     """
     if os.environ.get("TRANSBRIEF_SKIP_LINK_CHECK") == "1":
         return True
-    if url in _LINK_LIVE_CACHE:
-        return _LINK_LIVE_CACHE[url]
+    cache_key = url + "|" + expected_title
+    if cache_key in _LINK_LIVE_CACHE:
+        return _LINK_LIVE_CACHE[cache_key]
     live = True
     request = urllib.request.Request(
         url,
         headers={
             "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
-            "Range": "bytes=0-8191",
+            "Range": "bytes=0-32767",
         },
     )
     try:
@@ -294,15 +350,24 @@ def article_url_is_live(url: str, timeout: int = 6) -> bool:
             if not _is_allowed_https_url(final_url):
                 live = False
             else:
-                body = response.read(8192).decode("utf-8", errors="replace").lower()
+                body = response.read(32768).decode("utf-8", errors="replace").lower()
                 if any(marker in body for marker in _DEAD_PAGE_MARKERS):
                     live = False
+                elif expected_title:
+                    # 對篇檢查: page <title> must share tokens with the
+                    # feed title; a live but unrelated article is dead
+                    # for our purposes (廚餘 card -> 颱風救助舊文).
+                    m = re.search(r"<title[^>]*>(.*?)</title>", body, re.S)
+                    page_title = _strip_html(m.group(1)) if m else ""
+                    want, got = _title_tokens(expected_title), _title_tokens(page_title)
+                    if want and got and not (want & got):
+                        live = False
     except urllib.error.HTTPError as exc:
-        if exc.code in (404, 410):
+        if exc.code in (404, 410, 500):
             live = False
     except Exception:
         live = True  # inconclusive: keep, do not kill the edition
-    _LINK_LIVE_CACHE[url] = live
+    _LINK_LIVE_CACHE[cache_key] = live
     return live
 
 
@@ -452,7 +517,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         # Never substitute the RSS feed URL for a missing article link:
         # 閱讀原文 must open the single article.
         safe_url = _normalize_article_url(link)
-        if not safe_url:
+        if not safe_url or not source_host_matches(source["id"], safe_url):
             continue
         desc = _strip_html(
             entry.findtext("description")
@@ -484,7 +549,7 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
                 "title": title,
                 "url": safe_url,
                 "description": desc[:600],
-                "author": author,
+                "author": corrected_author(safe_url, author),
                 "publishedAt": _parse_date(pub).isoformat(),
             }
         )
@@ -590,7 +655,10 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                 return False
         except ValueError:
             pass
-        if not article_url_is_live(str(entry.get("url") or "")):
+        if not source_host_matches(str(entry.get("sourceId") or ""), str(entry.get("url") or "")):
+            print(f"SKIP: 來源機關與連結網域不一致，淘汰候選 {entry.get('title')}（{entry.get('url')}）", flush=True)
+            return False
+        if not article_url_is_live(str(entry.get("url") or ""), expected_title=str(entry.get("title") or "")):
             print(f"SKIP: 原文連結已失效，淘汰候選 {entry.get('title')}（{entry.get('url')}）", flush=True)
             return False
         source_id = str(entry.get("sourceId") or "")
@@ -1475,6 +1543,8 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
     for item in stories:
         sid0 = str(item.get("sourceId", "")).strip()
         host0 = (urllib.parse.urlparse(str(item.get("url") or "")).hostname or "").lower()
+        if not _normalize_article_url(str(item.get("url") or "")) or not source_host_matches(sid0, str(item.get("url") or "")):
+            raise RuntimeError(f"原文連結門檻：假編號或機關不一致不得發布（{sid0} {item.get('url')}）")
         if sid0 in RED_LICENSE_SOURCE_IDS or any(
             host0 == h or host0.endswith("." + h) for h in RED_LICENSE_HOSTS
         ):
@@ -1501,6 +1571,10 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
             raise RuntimeError("地理驗證失敗：伊朗新聞必須歸入 Asia，不可標成 Europe")
         if re.search(r"古巴|cuba", text) and continent != "North America":
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
+    none_n = sum(1 for s in stories if zone_of_story(s) == "international"
+                 and str((s.get("impact") or {}).get("kind") or "") == "none")
+    if none_n > 3:
+        raise RuntimeError(f"國際區無台灣影響欄位 {none_n} 則過多（上限3），換選有傳導路徑的新聞，不硬湊模板")
     if len(category_counts) < 5:
         raise RuntimeError(f"主題太集中：14 則至少要涵蓋 5 個主題（{category_counts}）")
     if any(count > 3 for count in source_counts.values()):
@@ -1705,7 +1779,9 @@ def load_recent_fallback_stories(
                 continue
             if fallback_use_counts.get(key, 0) >= 3:
                 continue
-            if not article_url_is_live(source_url):
+            if not source_host_matches(source_id, source_url):
+                continue
+            if not article_url_is_live(source_url, expected_title=str(archived.get("originalTitle") or "")):
                 continue
             filler = copy.deepcopy(archived)
             filler_text = json.dumps(filler, ensure_ascii=False).lower()
@@ -1879,7 +1955,9 @@ def main() -> int:
                 en_body = en_summary
             source_name = str(src["sourceName"]).strip()
             raw_url = str(src.get("url") or "").strip()
-            source_url = _normalize_article_url(raw_url) or raw_url
+            source_url = _normalize_article_url(raw_url)
+            if not source_url or not source_host_matches(sid, source_url):
+                continue
             accessed_at = now.isoformat(timespec="seconds")
             published_at = str(src.get("publishedAt") or accessed_at).strip()
 
@@ -1932,7 +2010,7 @@ def main() -> int:
                         "license": license_text,
                         "licenseUrl": license_url,
                         "attribution": license_text,
-                        "author": str(src.get("author") or "").strip(),
+                        "author": corrected_author(source_url, str(src.get("author") or "").strip()),
                     },
                     "editorial": {
                         "verified": True,
