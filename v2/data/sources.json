@@ -166,28 +166,6 @@
     },
     {
       "schemaVersion": "2.0",
-      "sourceId": "wikinews_zh",
-      "name": {
-        "zh": "中文維基新聞",
-        "en": "Chinese Wikinews"
-      },
-      "zone": "international",
-      "feedUrl": "https://zh.wikinews.org/w/api.php?action=feedrecentchanges&feedformat=atom&namespace=0&limit=20",
-      "allowedHosts": [
-        "zh.wikinews.org"
-      ],
-      "license": {
-        "level": "yellow",
-        "usage": "facts_only",
-        "url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hant",
-        "attribution": "只用事實並自撰摘要，CC BY 署名",
-        "verifiedAt": "2026-12-25T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
       "sourceId": "nasa",
       "name": {
         "zh": "美國國家航空暨太空總署",
@@ -227,116 +205,6 @@
         "usage": "facts_only",
         "url": "https://www.beehive.govt.nz/copyright",
         "attribution": "只用事實並自撰摘要，準確並註明 Beehive 來源",
-        "verifiedAt": "2026-12-25T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "wikinews_en",
-      "name": {
-        "zh": "英文維基新聞",
-        "en": "English Wikinews"
-      },
-      "zone": "international",
-      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0",
-      "allowedHosts": [
-        "en.wikinews.org"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "CC BY 署名",
-        "verifiedAt": "2026-12-25T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "wikinews_oceania",
-      "name": {
-        "zh": "英文維基新聞大洋洲",
-        "en": "English Wikinews Oceania"
-      },
-      "zone": "international",
-      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0",
-      "allowedHosts": [
-        "en.wikinews.org"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "CC BY 署名",
-        "verifiedAt": "2026-12-25T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "wikinews_europe",
-      "name": {
-        "zh": "英文維基新聞歐洲",
-        "en": "English Wikinews Europe"
-      },
-      "zone": "international",
-      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0",
-      "allowedHosts": [
-        "en.wikinews.org"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "CC BY 署名",
-        "verifiedAt": "2026-12-25T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "wikinews_africa",
-      "name": {
-        "zh": "英文維基新聞非洲",
-        "en": "English Wikinews Africa"
-      },
-      "zone": "international",
-      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0",
-      "allowedHosts": [
-        "en.wikinews.org"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "CC BY 署名",
-        "verifiedAt": "2026-12-25T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "wikinews_south_america",
-      "name": {
-        "zh": "英文維基新聞南美洲",
-        "en": "English Wikinews South America"
-      },
-      "zone": "international",
-      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0",
-      "allowedHosts": [
-        "en.wikinews.org"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "attribution": "CC BY 署名",
         "verifiedAt": "2026-12-25T00:00:00+08:00",
         "expiresAt": null
       },
@@ -454,6 +322,29 @@
         "url": "https://globalvoices.org/about/global-voices-attribution-policy/",
         "attribution": "CC BY，作者署名置於文首",
         "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "eu_commission",
+      "name": {
+        "zh": "歐盟執委會",
+        "en": "European Commission"
+      },
+      "zone": "international",
+      "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+      "allowedHosts": [
+        "ec.europa.eu",
+        "commission.europa.eu"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+        "attribution": "European Commission，CC BY 4.0 署名，第三方素材除外",
+        "verifiedAt": "2026-12-25T11:43:00+08:00",
         "expiresAt": null
       },
       "enabled": true

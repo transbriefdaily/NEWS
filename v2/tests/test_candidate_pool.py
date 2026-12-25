@@ -21,11 +21,18 @@ def feed(items):
 
 class CandidatePoolTests(unittest.TestCase):
     def test_registry_counts_and_tiers(self):
-        self.assertEqual(len(SOURCES), 20)
+        self.assertEqual(len(SOURCES), 15)
         self.assertEqual(sum(s["zone"] == "taiwan" for s in SOURCES.values()), 7)
-        self.assertEqual(sum(s["zone"] == "international" for s in SOURCES.values()), 13)
-        self.assertEqual(sum(s["license"]["level"] == "green" for s in SOURCES.values()), 14)
-        self.assertEqual(sum(s["license"]["level"] == "yellow" for s in SOURCES.values()), 6)
+        self.assertEqual(sum(s["zone"] == "international" for s in SOURCES.values()), 8)
+        self.assertEqual(sum(s["license"]["level"] == "green" for s in SOURCES.values()), 10)
+        self.assertEqual(sum(s["license"]["level"] == "yellow" for s in SOURCES.values()), 5)
+
+    def test_wikinews_removed_eu_commission_added(self):
+        self.assertFalse(any(k.startswith("wikinews") for k in SOURCES))
+        eu = SOURCES["eu_commission"]
+        self.assertEqual(eu["zone"], "international")
+        self.assertEqual(eu["license"]["level"], "green")
+        self.assertIn("ec.europa.eu", eu["allowedHosts"])
 
     def test_fake_feed_pool_dedupe_and_untrusted(self):
         subset = {k: SOURCES[k] for k in ("tw_ey", "govuk")}
