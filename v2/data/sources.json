@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "2.0",
+  "sources": [
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw_ey",
+      "name": {
+        "zh": "行政院",
+        "en": "Executive Yuan"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3",
+      "allowedHosts": [
+        "www.ey.gov.tw",
+        "ey.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moea",
+      "name": {
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
+      "allowedHosts": [
+        "www.moea.gov.tw",
+        "moea.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mohw",
+      "name": {
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mohw.gov.tw/rss-16-1.html",
+      "allowedHosts": [
+        "www.mohw.gov.tw",
+        "mohw.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moe",
+      "name": {
+        "zh": "教育部",
+        "en": "Ministry of Education"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moe.gov.tw/Rss_News.aspx?n=9E7AC85F1954DDA8",
+      "allowedHosts": [
+        "www.moe.gov.tw",
+        "moe.gov.tw",
+        "www.edu.tw",
+        "edu.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moa",
+      "name": {
+        "zh": "農業部",
+        "en": "Ministry of Agriculture"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri",
+      "allowedHosts": [
+        "www.moa.gov.tw",
+        "moa.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "只用事實並自撰摘要，註明農業部來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "nstc",
+      "name": {
+        "zh": "國家科學及技術委員會",
+        "en": "National Science and Technology Council"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.nstc.gov.tw/nstc/rss/news",
+      "allowedHosts": [
+        "www.nstc.gov.tw",
+        "nstc.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://data.gov.tw/license",
+        "attribution": "只用事實並自撰摘要，註明國科會來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mol",
+      "name": {
+        "zh": "勞動部",
+        "en": "Ministry of Labor"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mol.gov.tw/1607/1632/1633/RssList",
+      "allowedHosts": [
+        "www.mol.gov.tw",
+        "mol.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://data.gov.tw/license",
+        "attribution": "只用事實並自撰摘要，註明勞動部來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "wikinews_zh",
+      "name": {
+        "zh": "中文維基新聞",
+        "en": "Chinese Wikinews"
+      },
+      "zone": "international",
+      "feedUrl": "https://zh.wikinews.org/w/api.php?action=feedrecentchanges&feedformat=atom&namespace=0&limit=20",
+      "allowedHosts": [
+        "zh.wikinews.org"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hant",
+        "attribution": "只用事實並自撰摘要，CC BY 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "nasa",
+      "name": {
+        "zh": "美國國家航空暨太空總署",
+        "en": "NASA"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.nasa.gov/news-release/feed/",
+      "allowedHosts": [
+        "www.nasa.gov",
+        "nasa.gov"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "只用事實並自撰摘要，註明 NASA，第三方素材除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "beehive",
+      "name": {
+        "zh": "紐西蘭政府 Beehive",
+        "en": "Beehive (New Zealand Government)"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.beehive.govt.nz/rss.xml",
+      "allowedHosts": [
+        "www.beehive.govt.nz",
+        "beehive.govt.nz"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.beehive.govt.nz/copyright",
+        "attribution": "只用事實並自撰摘要，準確並註明 Beehive 來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "wikinews_en",
+      "name": {
+        "zh": "英文維基新聞",
+        "en": "English Wikinews"
+      },
+      "zone": "international",
+      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0",
+      "allowedHosts": [
+        "en.wikinews.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "CC BY 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "wikinews_oceania",
+      "name": {
+        "zh": "英文維基新聞大洋洲",
+        "en": "English Wikinews Oceania"
+      },
+      "zone": "international",
+      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0",
+      "allowedHosts": [
+        "en.wikinews.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "CC BY 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "wikinews_europe",
+      "name": {
+        "zh": "英文維基新聞歐洲",
+        "en": "English Wikinews Europe"
+      },
+      "zone": "international",
+      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0",
+      "allowedHosts": [
+        "en.wikinews.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "CC BY 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "wikinews_africa",
+      "name": {
+        "zh": "英文維基新聞非洲",
+        "en": "English Wikinews Africa"
+      },
+      "zone": "international",
+      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0",
+      "allowedHosts": [
+        "en.wikinews.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "CC BY 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "wikinews_south_america",
+      "name": {
+        "zh": "英文維基新聞南美洲",
+        "en": "English Wikinews South America"
+      },
+      "zone": "international",
+      "feedUrl": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0",
+      "allowedHosts": [
+        "en.wikinews.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "CC BY 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "noaa",
+      "name": {
+        "zh": "美國國家海洋暨大氣總署",
+        "en": "NOAA"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.noaa.gov/rss.xml",
+      "allowedHosts": [
+        "www.noaa.gov",
+        "noaa.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.noaa.gov/noaa-collections/photo-library",
+        "attribution": "註明 NOAA，第三方素材除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "state_dept",
+      "name": {
+        "zh": "美國國務院",
+        "en": "U.S. Department of State"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "allowedHosts": [
+        "www.state.gov",
+        "state.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.state.gov/copyright-information",
+        "attribution": "註明美國國務院，第三方照片除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "dol",
+      "name": {
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.dol.gov/rss/releases.xml",
+      "allowedHosts": [
+        "www.dol.gov",
+        "dol.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "註明美國勞工部，第三方內容除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "govuk",
+      "name": {
+        "zh": "英國政府",
+        "en": "GOV.UK"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.gov.uk/search/news-and-communications.atom",
+      "allowedHosts": [
+        "www.gov.uk",
+        "gov.uk"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Open Government Licence v3.0 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "global_voices",
+      "name": {
+        "zh": "全球之聲",
+        "en": "Global Voices"
+      },
+      "zone": "international",
+      "feedUrl": "https://globalvoices.org/feed/",
+      "allowedHosts": [
+        "globalvoices.org",
+        "www.globalvoices.org",
+        "zht.globalvoices.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "CC BY，作者署名置於文首",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    }
+  ]
+}
