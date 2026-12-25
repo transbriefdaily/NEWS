@@ -6,11 +6,18 @@
     titleEl=document.getElementById('player-title'),metaEl=document.getElementById('player-meta'),
     progressEl=document.getElementById('player-progress'),speedBtn=document.getElementById('player-speed'),
     langBtn=document.getElementById('player-lang'),jumpSel=document.getElementById('player-jump');
-  const speeds=[1,1.15,1.3,0.9],EN_RATE_FACTOR=0.85;
+  const speeds=[1,1.15,1.3,0.9],EN_RATE_FACTOR=0.75;
   let speedIndex=Math.max(0,speeds.indexOf(Number(localStorage.getItem('tb-speed'))||1));
   let lang=localStorage.getItem('tb-lang')||'zh',queue=[],pos=-1,playing=false,paused=false,generation=0;
   if(speedBtn)speedBtn.textContent=`${speeds[speedIndex]}×`;
-  const voiceFor=(l)=>window.speechSynthesis?.getVoices().find(v=>v.lang?.toLowerCase().startsWith(l==='zh'?'zh':'en'));
+  const voiceScore=(v,l)=>{const lang=(v.lang||'').toLowerCase().replace('_','-'),name=(v.name||'').toLowerCase();let s=0;
+    if(l==='zh'){if(lang==='zh-tw')s+=100;else if(lang.startsWith('zh-tw'))s+=90;else if(lang==='zh-hant'||lang.startsWith('zh-hant'))s+=60;else if(lang.startsWith('zh'))s+=10;else return -1;
+      if(/taiwan|臺灣|台灣|mei-jia|meijia|美佳|yating|雅婷|hanhan|涵涵|zhiwei|志偉/.test(name))s+=50;
+      if(/zh-cn|china|mainland|中國大陸|普通话|tingting|婷婷|xiaoxiao|晓晓|yunyang|云扬/.test(lang+' '+name))s-=80;}
+    else{if(lang==='en-us')s+=100;else if(lang.startsWith('en'))s+=50;else return -1;}
+    if(v.localService)s+=20;if(v.default)s+=5;return s;};
+  const voiceFor=(l)=>{const vs=window.speechSynthesis?.getVoices()||[];return vs.map(v=>[voiceScore(v,l),v]).filter(x=>x[0]>=0).sort((a,b)=>b[0]-a[0])[0]?.[1];};
+  if('speechSynthesis' in window)window.speechSynthesis.onvoiceschanged=()=>{};
   function show(item){
     if(!player)return;player.hidden=false;document.body.classList.add('has-player');
     titleEl.textContent=lang==='zh'?item.title:item.titleEn;
@@ -141,6 +148,16 @@
     const next = sizes[(sizes.indexOf(document.documentElement.dataset.font || '') + 1) % sizes.length];
     localStorage.setItem('transbrief-font', next);
     apply(next);
+  });
+  document.querySelectorAll('.license-wrap').forEach((el)=>{
+    el.addEventListener('click',(e)=>{
+      if(e.target.closest('a')) return;
+      const open=el.classList.toggle('is-open');
+      el.setAttribute('aria-expanded',String(open));
+    });
+    el.addEventListener('keydown',(e)=>{
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}
+    });
   });
   document.querySelectorAll('.share-button').forEach((el) => {
     el.addEventListener('click', async () => {

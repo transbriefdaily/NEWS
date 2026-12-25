@@ -209,4 +209,12 @@ body.has-player{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .license-note .license-link{color:inherit;text-decoration:underline}
 .gv-attribution{color:var(--muted);font-size:.85em;margin:4px 0}
 .gv-attribution a{color:inherit;text-decoration:underline}
-.yt-subscribe-big{display:inline-block;padding:16px 30px;border-radius:12px;background:#e62117;color:#fff;font-size:1.25rem;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(230,33,23,.35)}.yt-subscribe-big:hover{filter:brightness(1.1)}.footer-yt{margin:16px 0 6px}.social-links-small{gap:6px;margin:8px 0}.social-links-small a{font-size:12px;padding:2px 8px;opacity:.75;border-color:rgba(255,255,255,.18)}@media(max-width:520px){.yt-subscribe-big{padding:14px 22px;font-size:1.1rem}}
+.yt-subscribe-big{display:inline-block;padding:16px 30px;border-radius:12px;background:#e62117;color:#fff;font-size:1.25rem;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(230,33,23,.35)}.yt-subscribe-big:hover{filter:brightness(1.1)}.footer-yt{margin:16px 0 6px}.social-links-small{gap:6px;margin:8px 0}.social-links-small a{font-size:12px;padding:2px 8px;opacity:.75;border-color:rgba(255,255,255,.18)}@media(max-width:520px){.yt-subscribe-big{padding:14px 22px;font-size:1.1rem}}.social-links-small a{font-size:12px;padding:2px 8px;opacity:.75;border-color:rgba(255,255,255,.18)}
+@media(max-width:520px){.yt-subscribe-big{padding:14px 22px;font-size:1.1rem}}
+
+/* 2026-12-25 授權收合：短「授權」在來源按鈕上方右側；全文為卡片內條狀（不絕對定位、不溢出、不遮擋） */
+.license-wrap{display:block;box-sizing:border-box;max-width:100%;text-align:right;margin:6px 0 2px;cursor:pointer}
+.license-label{display:inline-block;color:var(--muted);font-size:.8rem;text-decoration:underline;text-underline-offset:3px}
+.license-wrap .license-note{display:none;box-sizing:border-box;width:100%;max-width:100%;margin:6px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#0b1d33;color:#dbeafe;text-align:left;line-height:1.6;overflow-wrap:anywhere;word-break:break-word}
+.license-wrap.is-open .license-note,.license-wrap:focus-within .license-note{display:block}
+@media(hover:hover) and (pointer:fine){.license-wrap:hover .license-note{display:block}}
