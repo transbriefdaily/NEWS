@@ -149,6 +149,16 @@
     localStorage.setItem('transbrief-font', next);
     apply(next);
   });
+  document.querySelectorAll('.license-wrap').forEach((el)=>{
+    el.addEventListener('click',(e)=>{
+      if(e.target.closest('a')) return;
+      const open=el.classList.toggle('is-open');
+      el.setAttribute('aria-expanded',String(open));
+    });
+    el.addEventListener('keydown',(e)=>{
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}
+    });
+  });
   document.querySelectorAll('.share-button').forEach((el) => {
     el.addEventListener('click', async () => {
       const payload = { title: el.dataset.shareTitle || document.title, url: location.href };

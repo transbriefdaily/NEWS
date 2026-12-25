@@ -16,7 +16,11 @@ class VoiceTtsTest(unittest.TestCase):
     def test_license_collapsed(self):
         s=(ROOT/"build_site.py").read_text();css=(ROOT/"styles.css").read_text()
         self.assertIn('class="license-wrap"',s);self.assertIn('class="license-label">授權</span>',s)
-        self.assertIn(".license-wrap:hover .license-note",css);self.assertIn("bottom:calc(100%",css)
+        self.assertIn(".license-wrap:hover .license-note",css)
+        self.assertIn(".license-wrap.is-open .license-note",css)
+        self.assertIn("width:100%;max-width:100%",css);self.assertIn("overflow-wrap:anywhere",css)
+        self.assertNotIn("position:absolute;right:0;bottom:calc(100%",css)
+        self.assertLess(s.index("{lic}<p"),s.index('class="row-actions"'))
     def test_play_ranges_and_brief_titles(self):
         s=(ROOT/"build_site.py").read_text()
         self.assertIn("data-play-end",s);self.assertIn('"zhText":f"{x',s)

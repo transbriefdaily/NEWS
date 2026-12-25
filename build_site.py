@@ -273,7 +273,7 @@ def license_note_html(source: dict) -> str:
     if url.startswith("https://"):
         link = (f' · <a class="license-link" href="{esc(url)}" '
                 f'target="_blank" rel="noopener noreferrer">授權條款</a>')
-    return (f'<span class="license-wrap" tabindex="0" role="button" aria-label="授權資訊">'
+    return (f'<span class="license-wrap" tabindex="0" role="button" aria-label="授權資訊" aria-expanded="false">'
             f'<span class="license-label">授權</span>'
             f'<small class="license-note">授權：{lic} · 署名：{attr}{link}</small></span>')
 
@@ -306,7 +306,7 @@ def card_html(data,item,big=True):
 <details class="english-fold" lang="en"><summary>{esc(item["title"]["en"])}</summary><p>{esc(item["content"]["en"])}</p></details>
 {impact_html(item)}
 <div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-lang="zh">▶ 中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-lang="en">▶ English</button></div>
-<p class="row-actions"><span class="source-name">{esc(source["name"])}</span>{source_button(item)}</p>{lic}</div></article>"""
+{lic}<p class="row-actions"><span class="source-name">{esc(source["name"])}</span>{source_button(item)}</p></div></article>"""
 
 def folded_section(data,items,label,uid):
     first="".join(card_html(data,x,True) for x in items[:3])
@@ -366,9 +366,9 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     <p class="en-note">本站取得之英文內容如上；部分來源僅提供摘要或節錄，全文請點下方「閱讀原文」至原始來源閱讀。</p>
   </details>{impact_html(item)}
   <footer class="story-source">
+    {license_note_html(source) if source.get("license") else ''}
     <div class="story-source-row"><button type="button" class="share-button" data-share-title="{esc(item["title"]["zh"])}">分享這則</button>
     <a class="source-link" href="{esc(source["url"])}" rel="noopener noreferrer" target="_blank"><span class="source-name">{esc(source["name"])}</span> · 閱讀原文 ↗</a></div>
-    {license_note_html(source) if source.get("license") else ''}
   </footer>
 </article>
 <nav class="page-pagination" aria-label="新聞導覽"><a href="{prev_href}">← {prev_label}</a><span>{idx}／{total}</span><a href="{next_href}">{next_label} →</a></nav>'''
