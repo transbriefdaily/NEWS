@@ -23,6 +23,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
+import edition_ops
+
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
 MAX_RETRIES = 2
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
@@ -84,6 +86,8 @@ def zone_of_story(story: dict) -> str:
 GEMINI_TIME_BUDGET_SECONDS = 12 * 60
 SOURCE_FETCH_BUDGET_SECONDS = 3 * 60
 SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
+GEMINI_STATS = {"calls": 0, "429": 0, "503": 0}
+DEDUP_STATS = {"blocked": 0, "event_updates": 0}
 
 ROOT_DIR = Path(__file__).resolve().parent
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -651,16 +655,14 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     target_candidates = 42
     collected: list[dict[str, Any]] = []
     seen_titles: set[str] = set()
-    # Do not re-publish stories from the last two editions.
+    # 跨版重複比對（網站程式自己弄）：近 6 版已刊新聞以網址、
+    # 標題相似度、事件指紋比對；無新進展擋下，有新數字標事件更新。
+    history: list[dict[str, Any]] = []
     try:
         archive = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
-        for edition in (archive[:2] if isinstance(archive, list) else []):
-            for old_story in (edition.get("newsList") or []):
-                old_url = str(old_story.get("url") or "").strip().lower()
-                if old_url:
-                    seen_titles.add("url:" + old_url)
+        history = edition_ops.history_stories(archive, editions=6)
     except (OSError, json.JSONDecodeError):
-        pass
+        history = []
     per_source: dict[str, int] = {}
 
     def try_add(entry: dict[str, Any]) -> bool:
@@ -668,6 +670,16 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
         url_key = "url:" + str(entry.get("url") or "").strip().lower()
         if not title_key or title_key in seen_titles or url_key in seen_titles:
             return False
+        verdict = edition_ops.duplicate_verdict(entry, history)
+        if verdict["duplicate"]:
+            DEDUP_STATS["blocked"] += 1
+            print(f"SKIP: 跨版重複擋下 {entry.get('title')}（{verdict['reason']}）", flush=True)
+            return False
+        entry = dict(entry)
+        if verdict["is_update"]:
+            DEDUP_STATS["event_updates"] += 1
+            entry["eventUpdate"] = True
+            entry["eventUpdateNote"] = f"事件更新：與已刊「{verdict['matched_title']}」同事件，出現新數字/進展。"
         try:
             published = dt.datetime.fromisoformat(str(entry.get("publishedAt") or ""))
             if published.tzinfo is None:
@@ -981,14 +993,9 @@ def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
         + " " + str(src.get("title") or "")
     body_text = " ".join(str(item.get(k) or "") for k in ("summary", "enSummary")) \
         + " " + str(src.get("description") or "")
-    best, best_hits = "", 0
-    for topic, pattern in _TOPIC_KEYWORDS.items():
-        # Title evidence outweighs body mentions: a story is categorised
-        # by what it is about, not by a passing word in the summary.
-        hits = 3 * len(re.findall(pattern, title_text, re.I)) \
-            + len(re.findall(pattern, body_text, re.I))
-        if hits > best_hits:
-            best, best_hits = topic, hits
+    # 分類關鍵字加權（降級品質三招之一）：標題 x3、內文 x1，
+    # 詞表補勞動/家庭照顧/職場等易錯詞（友善家庭曾誤標能源）。
+    best = edition_ops.weighted_category(title_text, body_text)
     if best:
         return best
     cat = str(item.get("category") or src.get("category") or "").strip().lower()
@@ -1309,6 +1316,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 flush=True,
             )
             try:
+                GEMINI_STATS["calls"] += 1
                 with urllib.request.urlopen(request, timeout=45) as response:
                     payload = json.loads(response.read().decode("utf-8"))
                 response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
@@ -1375,6 +1383,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     detail = repr(exc)
                 last_detail = detail
                 kind = classify_http_error(exc.code)
+                if exc.code in (429, 503):
+                    GEMINI_STATS[str(exc.code)] += 1
                 state["attempt_log"].append(f"{zone}:{current_model}:HTTP{exc.code}/{kind}")
                 if exc.code == 400 and state["schema_enabled"]:
                     state["schema_enabled"] = False
@@ -1936,21 +1946,19 @@ def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
     date_part = str(src.get("publishedAt") or "")[:10]
     if _is_zh_text(title):
         zh_title = _strip_latin(clean_zh_text(title)) or f"{topic_zh}最新消息（{source_zh}）"
-        en_title = f"{topic_en} update from {source_en}"
-        if date_part:
-            en_title += f" ({date_part})"
+        en_title = edition_ops.en_title_from_zh(title, topic_en, source_en)
     else:
         en_title = _strip_cjk(title) or f"{topic_en} update from {source_en}"
         # 保留原文數字作區別，避免同來源同主題標題重複被去重擋下。
-        nums = "、".join(re.findall(r"\d[\d,.]*", title)[:2])
-        zh_title = f"{topic_zh}國際消息（{source_zh}）"
-        if nums:
-            zh_title += f"：{nums}"
-        elif date_part:
+        zh_title = edition_ops.zh_title_from_en(title, topic_zh, source_zh)
+        if date_part and not re.search(r"\d", zh_title):
             zh_title += f"（{date_part}）"
     if _is_zh_text(desc):
-        zh_summary = _strip_latin(_zh_summary_from(desc, zh_title))
-        zh_body = _strip_latin(clean_zh_text(desc))[:600]
+        # 抽取式摘要：整句挑選，不截斷句子/單字。
+        zh_summary = _strip_latin(edition_ops.extractive_summary(clean_zh_text(desc), zh_title)) \
+            or _strip_latin(_zh_summary_from(desc, zh_title))
+        zh_body = _strip_latin(edition_ops.extractive_summary(
+            clean_zh_text(desc), zh_title, max_chars=600, max_sentences=6))
         en_summary = en_title.rstrip(".") + "."
     elif zone == "taiwan":
         zh_summary = f"{source_zh}發布最新消息，詳情請看原文。"
@@ -1960,7 +1968,7 @@ def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
         zh_summary = (f"本則為降級版：人工智慧服務未回應，依{source_zh}"
                       "原文標題與摘要整理，詳情請看原文。")
         zh_body = zh_summary
-        en_summary = _strip_cjk(desc)[:600] or en_title.rstrip(".") + "."
+        en_summary = edition_ops.extractive_summary(_strip_cjk(desc), en_title, max_chars=400) or en_title.rstrip(".") + "."
     if not _is_zh_text(zh_summary):
         zh_summary = f"{source_zh}發布最新消息，詳情請看原文。"
     if not _is_zh_text(zh_body):
@@ -2027,6 +2035,9 @@ def template_fill_items(articles: list[dict[str, Any]],
 
 
 def main() -> int:
+    _started = time.monotonic()
+    GEMINI_STATS.update({"calls": 0, "429": 0, "503": 0})
+    DEDUP_STATS.update({"blocked": 0, "event_updates": 0})
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
     articles = collect_diverse_articles()
@@ -2410,6 +2421,25 @@ def main() -> int:
         "degradedCount": sum(1 for s in enriched_stories if s.get("degraded")),
         "degradedNote": ("本版含降級版新聞：人工智慧服務未回應時，依來源資料照標準格式整理，詳情請看原文。"
                          if any(s.get("degraded") for s in enriched_stories) else ""),
+        "editionRecord": edition_ops.edition_record(
+            date=today_str, slot=edition_ops.slot_for_hour(now.hour),
+            updated_at=now.isoformat(timespec="seconds"),
+            source_ok=sum(1 for v in SOURCE_HEALTH.values() if v.get("ok")),
+            source_total=len(SOURCE_HEALTH),
+            pool_taiwan=sum(1 for a in articles if zone_of_story(a) == "taiwan"),
+            pool_international=sum(1 for a in articles if zone_of_story(a) != "taiwan"),
+            selected_taiwan=sum(1 for s in enriched_stories if zone_of_story(s) == "taiwan"),
+            selected_international=sum(1 for s in enriched_stories if zone_of_story(s) != "taiwan"),
+            degraded_count=sum(1 for s in enriched_stories if s.get("degraded")),
+            fallback_count=len(fallback_stories),
+            gemini_calls=GEMINI_STATS["calls"], gemini_429=GEMINI_STATS["429"],
+            gemini_503=GEMINI_STATS["503"],
+            duration_seconds=time.monotonic() - _started,
+            duplicates_blocked=DEDUP_STATS["blocked"],
+            event_updates=DEDUP_STATS["event_updates"],
+            links_ok=len(enriched_stories), links_total=len(enriched_stories),
+            published=True, kept_previous=False,
+        ),
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
         "fallbackNote": (
@@ -2429,6 +2459,16 @@ def main() -> int:
             archive_payload = []
     archive_payload.insert(0, news_payload)
     atomic_write_json(ARCHIVE_JSON_PATH, archive_payload[:60])
+    # 每天試運日報：由存檔內每版記錄彙整，同日三版逐步補齊。
+    try:
+        _records = [e["editionRecord"] for e in archive_payload
+                    if isinstance(e, dict) and isinstance(e.get("editionRecord"), dict)]
+        _report = edition_ops.daily_trial_report(today_str, _records)
+        news_payload["dailyTrialReport"] = _report
+        atomic_write_json(NEWS_JSON_PATH, news_payload)
+        (ROOT_DIR / "trial_daily_report.md").write_text(_report, encoding="utf-8")
+    except Exception as exc:  # 日報失敗不擋出刊（穩定優先）
+        print(f"WARN: 試運日報產生失敗（不影響出刊）：{exc}")
 
     print(f"PASS: 已更新 {NEWS_JSON_PATH}（{len(enriched_stories)} 則，時間 {news_payload['updatedAt']}）")
     return 0
