@@ -84,6 +84,40 @@ def _resolve_local_ref(ref: str, dist: Path) -> Path | None:
 
     return target
 
+_TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe"}
+
+
+def _derived_zone(story: dict) -> str:
+    source_id = str(story.get("sourceId") or (story.get("source") or {}).get("id") or "").strip()
+    region = str(story.get("region") or "").strip().upper()
+    if source_id in _TAIWAN_SOURCE_IDS or region == "TW":
+        return "taiwan"
+    if region:
+        return "international"
+    if story.get("zone") in ("taiwan", "international"):
+        return story["zone"]
+    return "international"
+
+
+def _impact_is_valid(story: dict) -> bool:
+    zone = _derived_zone(story)
+    impact = story.get("impact") or {}
+    if not isinstance(impact, dict):
+        return False
+    kind = str(impact.get("kind") or "").strip()
+    relevant = impact.get("relevant")
+    if not str(impact.get("zh") or "").strip() or not str(impact.get("en") or "").strip():
+        return False
+    if not isinstance(relevant, bool):
+        return False
+    if zone == "taiwan":
+        return kind == "local" and relevant is True
+    if kind in ("direct", "indirect"):
+        return relevant is True
+    if kind == "none":
+        return relevant is False
+    return False
+
 
 def check(
     dist: Path,
@@ -103,6 +137,25 @@ def check(
 
     if len(stories) not in (7, 14):
         errors.append(f"news.json 必須 14 則（或過渡期舊版 7 則），目前 {len(stories)} 則")
+
+    if len(stories) == 14:
+        dict_stories = [story for story in stories if isinstance(story, dict)]
+        taiwan_count = sum(1 for story in dict_stories if _derived_zone(story) == "taiwan")
+        international_count = sum(
+            1 for story in dict_stories if _derived_zone(story) == "international"
+        )
+        if taiwan_count != 7 or international_count != 7:
+            errors.append(
+                f"news.json 必須台灣7+國際7，目前台灣 {taiwan_count} 則、國際 {international_count} 則"
+            )
+        for index, story in enumerate(dict_stories, 1):
+            derived_zone = _derived_zone(story)
+            if story.get("zone") in ("taiwan", "international") and story["zone"] != derived_zone:
+                errors.append(
+                    f"第{index}則 zone 與來源推導不一致：{story['zone']} != {derived_zone}"
+                )
+            if not _impact_is_valid(story):
+                errors.append(f"第{index}則 impact 缺失或與{derived_zone}區不一致")
 
     # Legacy 7-story editions only generate news-1..7; new editions
     # must ship all six pages plus news-1..14.

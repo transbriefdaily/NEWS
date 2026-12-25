@@ -16,10 +16,25 @@ CATEGORY_KEYWORDS = {
  "文化與生活": r"文化|影展|生活|旅遊|節慶|運動|culture|film|travel|festival|sport",
 }
 def zone_of(story):
+    """Derive zone from source provenance before trusting stored zone."""
+    source_id=str(story.get("sourceId") or (story.get("source") or {}).get("id") or "").strip()
+    region=str(story.get("region") or "").strip().upper()
+    if source_id in TAIWAN_SOURCE_IDS or region=="TW": return "taiwan"
+    if region: return "international"
     if story.get("zone") in ("taiwan","international"): return story["zone"]
-    if str(story.get("sourceId") or "") in TAIWAN_SOURCE_IDS: return "taiwan"
-    if str(story.get("region") or "").upper()=="TW": return "taiwan"
     return "international"
+def impact_is_valid(story):
+    zone=zone_of(story)
+    imp=story.get("impact") or {}
+    if not isinstance(imp,dict): return False
+    kind=str(imp.get("kind") or "").strip()
+    relevant=imp.get("relevant")
+    if not str(imp.get("zh") or "").strip() or not str(imp.get("en") or "").strip(): return False
+    if not isinstance(relevant,bool): return False
+    if zone=="taiwan": return kind=="local" and relevant is True
+    if kind in ("direct","indirect"): return relevant is True
+    if kind=="none": return relevant is False
+    return False
 def importance(story):
     try: return max(1,min(5,int(story.get("importance") or 3)))
     except Exception: return 3
@@ -87,6 +102,11 @@ def publish_gate(stories):
     _red_ids={"bbc_china","bbc_europe","bbc_africa","rnz_oceania","abc_oceania","au_health_oceania","br_planalto","br_mdic","un_news","un_europe","un_africa","voa"}
     _red_hosts=("bbc.com","bbc.co.uk","bbci.co.uk","rnz.co.nz","abc.net.au","health.gov.au","gov.br","news.un.org","un.org","voanews.com")
     for i,s in enumerate(stories,1):
+        _zone=zone_of(s)
+        if s.get("zone") in ("taiwan","international") and s["zone"]!=_zone:
+            errors.append(f"第{i}則 zone 與來源推導不一致：{s['zone']} != {_zone}")
+        if not impact_is_valid(s):
+            errors.append(f"第{i}則 impact 缺失或與{_zone}區不一致")
         _sid=str(s.get("sourceId") or (s.get("source") or {}).get("id") or "")
         _host=re.sub(r"^https?://","",urls[i-1]).split("/")[0].lower()
         if _sid in _red_ids or any(_host==h or _host.endswith("."+h) for h in _red_hosts):
