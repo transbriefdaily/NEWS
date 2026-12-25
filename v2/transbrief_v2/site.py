@@ -2,8 +2,11 @@
 
 只用標準函式庫。所有外部文字先跳脫；JSON-LD 另外跳脫 </script>。
 缺原文連結、7+7 不完整、GA4 ID 格式錯誤時直接失敗，不產生半成品。
-版面對齊正式站：YouTube 大訂閱按鈕、FB/IG 頁尾小圖示、Portaly 支持、
-電子報表單、分享、折疊展開、英文折疊、上一頁/下一頁、compact 播放器。
+版面依使用者 2026-12-25 逐頁修正：訂閱 YouTube 每頁只留一個，放在英文播放鍵右手邊
+（昨日短片／支持頁放主要動作區）；頁首無訂閱鈕、無「分享這一頁」；來源名稱直接連原文，
+與縮小的「分享這則」同放該則右下方；授權文靠右；無「新聞頁」按鈕；播放鈕靠左縮小，
+文字「中文／English」，播放全部「中文七則／English (7)」（今日十四則比照）。
+FB/IG 頁尾小圖示、Portaly 支持、電子報表單、折疊展開、英文折疊、compact 播放器。
 """
 from __future__ import annotations
 import html, json, re
@@ -57,9 +60,9 @@ a{color:var(--accent)}header{position:sticky;top:0;background:rgba(7,17,31,.97);
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--accent);font-size:clamp(28px,4.6vw,48px);font-weight:900;line-height:1.1}
 .brand small{display:block;font-size:13px;letter-spacing:.16em;color:var(--muted)}
 .seal{display:grid;place-items:center;width:52px;height:52px;border:2px solid var(--accent);border-radius:14px;font-size:30px;flex:none}
-.yt-big{display:inline-flex;align-items:center;gap:8px;background:#ff0033;color:#fff!important;text-decoration:none;font-weight:900;font-size:20px;padding:12px 22px;border-radius:999px;box-shadow:0 8px 24px rgba(255,0,51,.35)}
+.yt-big{display:inline-flex;align-items:center;gap:6px;background:#ff0033;color:#fff!important;text-decoration:none;font-weight:900;font-size:16px;padding:9px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(255,0,51,.3)}
 .yt-big:hover{filter:brightness(1.12)}
-.share-button{margin-left:auto}
+.share-button{font-size:13px;padding:5px 10px}
 nav{display:flex;gap:8px;overflow:auto;padding:10px 0 14px}nav a,nav button{white-space:nowrap;text-decoration:none;color:var(--text);border:1px solid var(--line);background:transparent;padding:7px 14px;border-radius:999px;font-size:16px;cursor:pointer}
 nav a.active{background:var(--accent);color:#062033;font-weight:800}
 main{padding:24px 0 44px}.hook{font-size:clamp(25px,4vw,42px);line-height:1.35;font-weight:900;margin:10px 0}
@@ -71,12 +74,15 @@ main{padding:24px 0 44px}.hook{font-size:clamp(25px,4vw,42px);line-height:1.35;f
 .card.featured{grid-column:span 2}.meta{color:var(--accent);font-weight:700;font-size:15px}
 .card h2,.card h3{line-height:1.4;margin:8px 0}.card h2 a{color:var(--text);text-decoration:none}
 .en{color:var(--muted)}.impact{border-left:4px solid var(--accent);background:rgba(125,211,252,.08);padding:12px 14px;border-radius:10px;margin:16px 0}
-.source-line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
-.source-name{font-weight:900;color:var(--text);background:rgba(125,211,252,.14);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
-.license{color:var(--muted);font-size:14px}
+.source-line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end;margin-top:14px}
+.source-name{font-weight:700;font-size:13px;color:var(--accent);text-decoration:none;background:rgba(125,211,252,.1);border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+.license{color:var(--muted);font-size:13px;text-align:right;margin:6px 0 0}
 details.english-fold{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
 details.english-fold summary{cursor:pointer;color:var(--muted);font-weight:700}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;justify-content:flex-start}
+.actions .spacer{flex:1 1 auto}
+.hero-actions{align-items:center;justify-content:flex-start}
+.hero-actions button{font-size:15px;padding:8px 14px}
 button,.btn{border:1px solid var(--line);background:#173653;color:var(--text);border-radius:999px;padding:9px 15px;font-size:16px;cursor:pointer;text-decoration:none}
 .big{font-size:21px;font-weight:900;padding:12px 22px}
 .folded[hidden]{display:none}.expand-more{margin:18px 0;font-weight:900}
@@ -100,8 +106,10 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--muted)}
 .watermark{position:fixed;right:14px;bottom:calc(var(--player-h) + 10px);opacity:.14;font-weight:900;color:var(--accent);pointer-events:none;z-index:1;font-size:15px}
 @media(max-width:720px){
  .grid{grid-template-columns:1fr}.card.featured{grid-column:span 1}.wrap{padding:0 14px}
- .brand{font-size:27px}.seal{width:42px;height:42px;font-size:24px}.yt-big{font-size:17px;padding:10px 16px}
- .share-button{margin-left:0}.footer-grid{grid-template-columns:1fr}
+ .brand{font-size:27px}.seal{width:42px;height:42px;font-size:24px}.yt-big{font-size:13px;padding:8px 11px;white-space:nowrap}
+ .footer-grid{grid-template-columns:1fr}
+ .hero-actions{flex-wrap:nowrap;gap:7px}
+ .hero-actions button{font-size:13px;padding:7px 10px;white-space:nowrap}
  .player{justify-content:flex-start;padding:6px 8px;gap:5px}
  .player button,.player select{height:34px;min-height:34px;padding:3px 8px;font-size:12px}
  #player-title{max-width:76px}#player-meta{display:none}#player-progress{display:none}
@@ -198,13 +206,12 @@ def card(s, index=0, featured=False, homepage=False, full=False):
 <details class="english-fold" lang="en"{english_open}><summary>{esc(s['title']['en'])}</summary>
 <p class="en">{esc(s['summary']['en'])}</p><p class="en">{esc(s['content']['en'])}</p></details>
 {impact}{gv_top}
-<div class="source-line"><span class="source-name">來源：{esc(s['source']['name']['zh'])}</span>
-<a class="btn" href="{esc(s['source']['url'])}" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
 <p class="license">授權：{esc(s['source']['attribution'])} · <a href="{esc(s['source']['licenseUrl'])}" target="_blank" rel="noopener noreferrer">授權條款</a></p>
-<div class="actions"><a class="btn" href="news-{esc(s['storyId'])}.html">新聞頁</a>
-<button data-play-index="{index}" data-play-lang="zh">播放中文</button>
-<button data-play-index="{index}" data-play-lang="en">Play in English</button>
-<button class="share-button" data-share-title="{esc(s['title']['zh'])}">分享這則</button></div></article>'''
+<div class="actions"><button data-play-index="{index}" data-play-lang="zh">▶ 中文</button>
+<button data-play-index="{index}" data-play-lang="en">▶ English</button>
+<span class="spacer"></span>
+<button class="share-button" data-share-title="{esc(s['title']['zh'])}">分享這則</button>
+<a class="source-name" href="{esc(s['source']['url'])}" target="_blank" rel="noopener noreferrer" aria-label="來源：{esc(s['source']['name']['zh'])}（閱讀原文）" title="來源：{esc(s['source']['name']['zh'])}（閱讀原文）">{esc(s['source']['name']['zh'])} ↗</a></div></article>'''
 
 def folded_cards(stories, uid, label, start_index=0):
     if len(stories) <= 3:
@@ -219,8 +226,7 @@ def folded_cards(stories, uid, label, start_index=0):
             f'<section class="grid folded" id="{uid}" hidden>{rest}</section>')
 
 def social_footer():
-    return f'''<p><a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 每日短片</a></p>
-<nav class="social-icons" aria-label="追蹤 {BRAND_ZH} {BRAND_EN}">
+    return f'''<nav class="social-icons" aria-label="追蹤 {BRAND_ZH} {BRAND_EN}">
 <a class="icon" data-social="facebook" href="{FACEBOOK_URL}" target="_blank" rel="noopener noreferrer" aria-label="Facebook 粉專" title="Facebook 粉專">f</a>
 <a class="icon" data-social="instagram" href="{INSTAGRAM_URL}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">◎</a>
 <a class="text-link" data-social="substack" href="{SUBSTACK_URL}" target="_blank" rel="noopener noreferrer">電子報</a>
@@ -266,9 +272,7 @@ def layout(title, page, body, config, description="台灣區與國際區新聞�
 <style>{CSS}</style><script type="application/ld+json">{org_ld}</script>{extra_ld}{ga_html}</head>
 <body data-page="{esc(page)}"><a class="skip-link" href="#main">跳至主要內容</a>
 <header><div class="wrap"><div class="brand-row">
-<a class="brand" href="index.html"><span class="seal">譯</span><span>{BRAND_ZH} {BRAND_EN}<small>{BRAND_ZH} {BRAND_EN.upper()} · GLOBAL NEWS IN CHINESE</small></span></a>
-<a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a>
-<button type="button" class="share-button" data-share-title="{BRAND_ZH} {BRAND_EN}">分享這一頁</button></div>
+<a class="brand" href="index.html"><span class="seal">譯</span><span>{BRAND_ZH} {BRAND_EN}<small>{BRAND_ZH} {BRAND_EN.upper()} · GLOBAL NEWS IN CHINESE</small></span></a></div>
 <nav aria-label="主要導覽">{nav}<button type="button" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header>
 <div class="watermark" aria-hidden="true">{BRAND_ZH} {BRAND_EN}</div>
 <main id="main"><div class="wrap">{body}</div></main>
@@ -292,6 +296,17 @@ def layout(title, page, body, config, description="台灣區與國際區新聞�
 <script id="playlist-data" type="application/json">{playlist_json}</script>
 <script>{JS}</script></body></html>'''
 
+def subscribe_button():
+    return (f'<a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" '
+            f'target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a>')
+
+_CN_NUM = {7: "七", 14: "十四"}
+def play_all_actions(count):
+    zh = f"中文{_CN_NUM.get(count, count)}則"
+    return (f'<div class="hero-actions"><button data-play-all="zh">▶ {zh}</button>'
+            f'<button data-play-all="en">▶ English ({count})</button>'
+            f'{subscribe_button()}</div>')
+
 def build_site(bundle, config, outdir):
     errors = validate_site_input(bundle, config)
     if errors: raise ValueError("；".join(errors))
@@ -303,9 +318,9 @@ def build_site(bundle, config, outdir):
     updated = edition["publishedAt"][:16].replace("T", " ")
     home = f'''<p class="updated">最後更新：{esc(updated)}（台灣時間）</p>
 <h1 class="hook">{esc(edition["hook"]["zh"])}</h1><p class="hook-en">{esc(edition["hook"]["en"])}</p>
-<div class="hero-actions"><button class="big" data-play-all="zh">▶ 播放中文</button>
-<button class="big" data-play-all="en">▶ Play in English</button>
-<a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a></div>
+<div class="hero-actions"><button data-play-all="zh">▶ 中文</button>
+<button data-play-all="en">▶ English</button>
+{subscribe_button()}</div>
 <div class="entries"><a href="taiwan.html">台灣區 · 7則</a><a href="international.html">國際區 · 7則</a>
 <a href="today.html">今日新聞 · 14則</a><a href="yesterday.html">🎬 昨日短片</a></div>
 <h2>本版重要新聞</h2><section class="grid">''' + "".join(
@@ -315,13 +330,13 @@ def build_site(bundle, config, outdir):
     def zone_page(title, items, page):
         body = (f'<h1 class="hook">{title}</h1>'
                 f'<p class="updated">最後更新：{esc(updated)}（台灣時間）· 共 {len(items)} 則</p>'
-                f'<div class="hero-actions"><button data-play-all="zh">▶ 播放全部 {len(items)} 則（中文）</button>'
-                f'<button data-play-all="en">▶ Play all {len(items)} in English</button></div>'
+                + play_all_actions(len(items))
                 + folded_cards(items, f"fold-{page}", title))
         return layout(title, page, body, config, tracks=playlist(items))
     pages["taiwan.html"] = zone_page("台灣區", tw, "taiwan.html")
     pages["international.html"] = zone_page("國際區", intl, "international.html")
     today_body = (f'<h1 class="hook">今日新聞</h1><p class="updated">最後更新：{esc(updated)}（台灣時間）</p>'
+                  + play_all_actions(len(tw) + len(intl)) +
                   '<h2>台灣區 · TAIWAN</h2>' + folded_cards(tw, "fold-today-tw", "台灣區", 0) +
                   '<h2>國際區 · INTERNATIONAL</h2>' + folded_cards(intl, "fold-today-intl", "國際區", 7) +
                   '<p>也可以分開看<a href="taiwan.html">台灣區</a>與<a href="international.html">國際區</a>。</p>')

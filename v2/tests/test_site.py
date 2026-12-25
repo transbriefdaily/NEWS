@@ -84,3 +84,48 @@ class FormalParityTests(unittest.TestCase):
         story=sorted(self.out.glob('news-*.html'))[0].read_text()
         self.assertIn('NewsArticle',story);self.assertIn('pagination',story)
         self.assertTrue((self.out/'robots.txt').exists());self.assertTrue((self.out/'icon.svg').exists())
+
+class LayoutFix20261225Tests(unittest.TestCase):
+    """使用者 2026-12-25 逐頁版面修正紀錄的回歸測試。"""
+    def setUp(self):
+        self.bundle=json.loads((ROOT/'examples/preview-bundle.json').read_text())
+        self.config={'siteUrl':'https://transbriefdaily.github.io/NEWS/','ga4MeasurementId':'G-ABC1234567'}
+        td=tempfile.TemporaryDirectory();self.addCleanup(td.cleanup)
+        build_site(self.bundle,self.config,td.name);self.out=Path(td.name)
+    def page(self,name): return (self.out/name).read_text()
+    def test_single_subscribe_right_of_english(self):
+        for name in ['index.html','taiwan.html','international.html','today.html','yesterday.html','support.html']:
+            self.assertEqual(self.page(name).count('sub_confirmation=1'),1,name)
+        for name in ['index.html','taiwan.html','international.html','today.html']:
+            html=self.page(name)
+            self.assertLess(html.index('data-play-all="en"'),html.index('sub_confirmation=1'),name)
+            header=html[html.index('<header>'):html.index('</header>')]
+            self.assertNotIn('訂閱 YouTube',header,name)
+            self.assertNotIn('分享這一頁',html,name)
+    def test_play_labels(self):
+        home=self.page('index.html')
+        self.assertIn('▶ 中文</button>',home);self.assertIn('▶ English</button>',home)
+        for name in ['taiwan.html','international.html']:
+            self.assertIn('▶ 中文七則</button>',self.page(name))
+            self.assertIn('▶ English (7)</button>',self.page(name))
+        today=self.page('today.html')
+        self.assertIn('▶ 中文十四則</button>',today);self.assertIn('▶ English (14)</button>',today)
+        for name in ['index.html','taiwan.html','today.html']:
+            html=self.page(name)
+            self.assertNotIn('播放中文',html);self.assertNotIn('Play in English',html)
+            self.assertNotIn('播放全部',html);self.assertNotIn('英文七則',html)
+    def test_card_footer_source_share_license(self):
+        tw=self.page('taiwan.html')
+        self.assertNotIn('>新聞頁</a>',tw)
+        self.assertIn('class="source-name" href="https://',tw)
+        self.assertIn('農業部 ↗</a>',tw)
+        self.assertIn('text-align:right',tw)  # 授權文靠右
+        self.assertIn('.share-button{font-size:13px',tw)
+        # 卡片動作列：播放靠左在前，分享與來源在右（spacer 之後）
+        card=tw[tw.index('<article'):tw.index('</article>')]
+        self.assertLess(card.index('▶ 中文'),card.index('class="spacer"'))
+        self.assertLess(card.index('class="spacer"'),card.index('分享這則'))
+        self.assertLess(card.index('分享這則'),card.index('source-name'))
+    def test_no_duplicate_subscribe_anywhere(self):
+        for f in self.out.glob('*.html'):
+            self.assertLessEqual(f.read_text().count('sub_confirmation=1'),1,f.name)
