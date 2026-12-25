@@ -58,11 +58,18 @@ jobs:
       # 4. 網站產生到 trial-output/site/（不部署）
       # 5. 社群/電子報/短片草稿 -> trial-output/drafts/
       # 6. 試跑紀錄九項檢查 -> trial-output/trial-record.json
+      - name: Write trial record output
+        env:
+          EDITION_ID: ${{ inputs.edition_id }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          mkdir -p trial-output
+          PYTHONPATH=v2 python3 -m transbrief_v2.trial_output --edition-id "$EDITION_ID" --mode "$MODE" --output trial-output
       - name: Upload trial record and drafts
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: trial-${{ inputs.edition_id }}-${{ inputs.mode }}
           path: trial-output/
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
