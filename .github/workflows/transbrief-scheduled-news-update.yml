@@ -53,17 +53,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 update_news.py
 
-      - name: 產生免費中文與英文旁白
-        continue-on-error: true
-        run: python3 generate_audio.py
-
       - name: 執行離線測試
         run: npm test
 
       - name: 驗證新聞資料與建置網站
         run: |
           REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
-          python3 -m py_compile build_site.py update_news.py validate_news.py generate_audio.py check_build.py
+          python3 -m py_compile build_site.py update_news.py validate_news.py check_build.py
           npm run build
           python3 check_build.py --dist dist --news news.json --max-age-minutes 180
           python3 -m json.tool public/manus-routes.json >/dev/null
@@ -74,8 +70,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add news.json news_archive.json script.txt feed.xml index.html news-*.html yesterday.html impact.html support.html sitemap.xml robots.txt manus-routes.json public/manus-routes.json generate_audio.py app.js app.min.js taiwan.html international.html today.html
-          git add assets/audio 2>/dev/null || true
+          git add news.json news_archive.json script.txt feed.xml index.html news-*.html yesterday.html impact.html support.html sitemap.xml robots.txt manus-routes.json public/manus-routes.json app.js app.min.js taiwan.html international.html today.html
 
           if git diff --cached --quiet; then
             echo "本次沒有新的可提交內容，不建立空提交。"
