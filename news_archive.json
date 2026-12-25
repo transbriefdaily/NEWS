@@ -7,6 +7,1523 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-25T12:03:58+08:00",
+    "date": "2026-12-25",
+    "hook": "行政院展望中央地方合作與元月新制上路，教育部推動校園資訊安全弱點掃描，經濟部公布工業生產統計展現製造業強勁動能。",
+    "newsList": [
+      {
+        "id": "2026-12-25-1",
+        "sourceIndex": 5,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a725de59-773b-4abf-b24e-da7b4c2b573f",
+        "zone": "taiwan",
+        "importance": 5,
+        "impact": {
+          "kind": "local",
+          "zh": "行政院宣佈自明年起全面禁止廚餘養豬，養豬農友與地方政府需配合轉用飼料與加強聯合稽查，確保防疫安全與環境永續。",
+          "en": "The Executive Yuan announced a comprehensive ban on using food waste for pig farming starting next year, requiring farmers and local governments to transition to feed and enhance joint inspections to ensure biosecurity.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T14:32:50+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "行政院落實明年起全面禁止廚餘養豬 強化跨部會區域聯防與資源化利用",
+          "en": "Executive Yuan Implements Total Ban on Food Waste for Pig Farming Starting Next Year"
+        },
+        "summary": {
+          "zh": "行政院長卓榮泰宣示明年元旦起全面禁止廚餘養豬，並推動跨部會聯合稽查與黑豬產業轉型。",
+          "en": "Premier Cho Jung-tai announced the complete ban on feeding food waste to pigs starting January next year, promoting cross-ministerial inspections and industrial transformation."
+        },
+        "content": {
+          "zh": "為防杜高風險疫病並落實防疫成果，行政院長卓榮泰於院會中聽取相關部會報告後，正式宣示自明年一月一日起全面禁止廚餘養豬。政府將透過非洲豬瘟中央災害應變中心平臺，積極輔導養豬場轉用飼料，並提供第二階段轉型補助，協助業者加速完成轉型升級。 此外，針對廚餘去化與後續管理，中央將與地方政府合作啟動檢警環聯合稽查機制，嚴格防杜違規使用廚餘或非法傾倒。同時，環境部也將督導並協助地方進行區域調度聯防，優先運用民間再利用與循環飼料工廠量能，全面加速邁向廚餘全循環資源化利用，確保國內畜牧產業永續發展。",
+          "en": "To prevent high-risk animal diseases and secure disease control outcomes, Premier Cho Jung-tai officially announced the comprehensive ban on feeding food waste to pigs starting January 1 next year. The government will utilize the African Swine Fever Central Disaster Response Center platform to actively guide pig farms in transitioning to feed and provide second-stage transformation subsidies to accelerate the industry upgrade. In addition, regarding food waste disposal and subsequent management, the central government will cooperate with local governments to launch joint inspection mechanisms involving prosecutors, police, and environmental agencies to strictly prevent illegal food waste usage or dumping. Meanwhile, the Ministry of Environment will supervise and assist local governments in regional dispatching and defense, prioritizing private recycling and circular feed plant capacities to comprehensively accelerate food resource recycling and ensure the sustainable development of the domestic livestock industry."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a725de59-773b-4abf-b24e-da7b4c2b573f",
+          "publishedAt": "2026-12-24T14:32:50+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：行政院（2026）〈明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-2",
+        "sourceIndex": 23,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//01737ba8-3033-444a-bd57-9712cdef5e17",
+        "zone": "taiwan",
+        "importance": 5,
+        "impact": {
+          "kind": "local",
+          "zh": "行政院宣佈明年元月多項惠民新制上路，包含最低工資調漲、軍公教調薪及普發現金等，民眾應密切注意相關申請時程。",
+          "en": "The Executive Yuan announced multiple livelihood measures starting next January, including minimum wage hikes, civil servant salary increases, and cash distributions, urging citizens to monitor application schedules.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T12:50:21+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "明年元月多項福國利民新措施上路 共享經濟成長果實",
+          "en": "Multiple Livelihood Measures to Take Effect Next January to Share Economic Growth"
+        },
+        "summary": {
+          "zh": "行政院宣佈明年度將實施最低工資調漲、軍公教調薪及普發現金等重大惠民措施。",
+          "en": "The Executive Yuan announced major public welfare measures for next January, including minimum wage increases, civil servant pay raises, and cash distributions."
+        },
+        "content": {
+          "zh": "受惠於今年亮眼的經濟成長率，行政院長卓榮泰宣佈自明年元旦起陸續推動多項福國利民的新措施。其中包含全民普發現金一萬元的預算已獲立法院支持，財政部將妥善規劃讓民眾在農曆年前順利領取，實質回饋全體國人。 在勞動與福利方面，最低工資將首次突破三萬元，軍公教同仁亦將通案調增待遇四個百分點。政府同時擴大育兒津貼與產假、陪產假天數，並延長育兒留職停薪期間，透過全面性的政策支持，減輕民眾生活負擔，讓全體國民共享經濟成長的果實。",
+          "en": "Benefiting from this year's impressive economic growth rate, Premier Cho Jung-tai announced that multiple new public welfare measures will be implemented starting next New Year's Day. Among them, the budget for distributing ten thousand NT dollars in cash to all citizens has received legislative support, and the Ministry of Finance will properly plan for citizens to receive it before the Lunar New Year. In terms of labor and welfare, the minimum wage will break through thirty thousand NT dollars for the first time, and military personnel, civil servants, and teachers will receive a four percent salary increase. The government is also expanding childcare subsidies, maternity and paternity leave days, and extending childcare leave periods, aiming to reduce the living burden of citizens through comprehensive policy support."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//01737ba8-3033-444a-bd57-9712cdef5e17",
+          "publishedAt": "2026-12-24T12:50:21+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：行政院（2026）〈明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-3",
+        "sourceIndex": 1,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124950",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "經濟部智慧局公告生成式人工智慧著作權指引，業者與使用者應參考相關規範以降低侵權風險。",
+          "en": "The Intellectual Property Office of the Ministry of Economic Affairs announced copyright guidelines for generative AI, urging developers and users to follow standards to reduce infringement risks.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T17:45:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "經濟部智慧局公告「生成式人工智慧著作權指引1.0版」",
+          "en": "IPO Announces Version 1.0 of Generative Artificial Intelligence Copyright Guidelines"
+        },
+        "summary": {
+          "zh": "智慧局正式發布生成式AI著作權指引，針對業者訓練與使用者操作提供實務建議。",
+          "en": "The Intellectual Property Office officially released generative AI copyright guidelines, offering practical advice for provider training and user operations."
+        },
+        "content": {
+          "zh": "為因應人工智慧技術的快速革新並釐清著作權疑義，經濟部智慧財產局正式公告「生成式人工智慧著作權指引1.0版」。該指引針對產業業者與一般使用者，分別提供具參考與引導作用的著作權注意事項與實務建議，協助各界在合規前提下應用新科技。 在業者端，指引建議於訓練階段優先取得授權並提供合法資料來源，生成階段則應採取過濾與條款規範等降低侵權風險措施；在使用者端則提醒注意生成內容保護及保留操作紀錄。此指引雖不具法律拘束力，但能有效引導國內AI產業健全發展。",
+          "en": "To address rapid innovations in artificial intelligence technology and clarify copyright doubts, the Intellectual Property Office of the Ministry of Economic Affairs officially announced Version 1.0 of the Generative Artificial Intelligence Copyright Guidelines. The guidelines provide practical copyright notes and suggestions for both industrial providers and general users, helping all sectors apply new technologies under compliant premises. For providers, the guidelines suggest prioritizing authorized training data and taking filtration measures during generation. For users, reminders are given regarding content protection and activity record retention."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124950",
+          "publishedAt": "2026-12-24T17:45:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20007.20011"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-4",
+        "sourceIndex": 2,
+        "sourceId": "mol",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102820/",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "勞動部推動產業缺工就業獎勵，求職者投入指定缺工職缺並受僱一定期間可申請獎勵補助。",
+          "en": "The Ministry of Labor promotes employment incentives for labor-shortage industries, allowing job seekers to apply for subsidies after being employed in designated positions for a certain period.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T18:58:51+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "勞動部發布產業缺工就業獎勵要點 鼓勵求職者投入缺工產業",
+          "en": "Ministry of Labor Issues Employment Incentive Guidelines to Encourage Job Seekers in Shortage Industries"
+        },
+        "summary": {
+          "zh": "勞動部實施產業缺工就業獎勵要點，透過跨部會專案媒合機制引導勞工投入短缺職缺。",
+          "en": "The Ministry of Labor implemented employment incentive guidelines to guide workers into shortage positions through cross-ministerial matching mechanisms."
+        },
+        "content": {
+          "zh": "面對少子化與人口結構轉變帶來的勞動力短缺挑戰，勞動部積極推動跨部會協作機制。勞動部正式發布「產業缺工就業獎勵實施要點」，透過建立產業缺工專案媒合機制，由中央目的事業主管機關共同認定適用業別與合理薪資標準，全面擴大缺工就業獎勵範圍。 求職者若經公立就業服務機構推介至會商認定的專案缺工職缺，並穩定受僱達一定期間，即可向勞動部申請相對應的就業獎勵。此舉旨在透過勞資雙管齊下，有效紓緩國內各產業面臨的人力短缺困境，提升整體就業市場的運作效率。",
+          "en": "Facing labor shortage challenges brought by declining birth rates and demographic shifts, the Ministry of Labor actively promotes cross-ministerial cooperation mechanisms. The Ministry officially issued implementation guidelines for industry labor shortage employment incentives, expanding the scope of incentives through dedicated matching mechanisms. Job seekers referred by public employment service agencies to designated shortage positions who remain stably employed for a certain period can apply for corresponding employment incentives."
+        },
+        "source": {
+          "id": "mol",
+          "name": "勞動部",
+          "zh": "勞動部",
+          "en": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102820/",
+          "publishedAt": "2026-12-24T18:58:51+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：勞動部（2026）〈勞動部提供就業獎勵 鼓勵求職者投入缺工產業〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：勞動部（2026）〈勞動部提供就業獎勵 鼓勵求職者投入缺工產業〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：勞動部（2026）〈勞動部提供就業獎勵 鼓勵求職者投入缺工產業〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-5",
+        "sourceIndex": 3,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "受冷氣團南下影響氣溫驟降，心血管疾病患者與長者應落實護心四招，注意保暖並避免溫差過大。",
+          "en": "Temperatures drop significantly due to cold air masses, and cardiovascular patients and the elderly should follow four heart-protection steps, keeping warm and avoiding drastic temperature changes.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-25T10:30:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "低溫來襲慎防心血管疾病 國民健康署呼籲謹記護心四招",
+          "en": "Ministry of Health and Welfare Urges Public to Remember Four Heart-Protection Steps Amid Cold Snap"
+        },
+        "summary": {
+          "zh": "氣象署預報連假冷氣團南下，衛福部提醒三高族群與長者落實洋蔥式穿法與保暖措施。",
+          "en": "Weather forecasts indicate cold fronts arriving during holidays, and health authorities remind high-risk groups to practice layered dressing and warmth measures."
+        },
+        "content": {
+          "zh": "受大陸冷氣團南下影響，各地氣溫明顯下滑，部分地區更可能出現低溫。衛生福利部國民健康署特別提醒，三高族群、心血管疾病患者及長輩務必提高警覺，嚴防氣溫驟降引發血管收縮與急性心肌梗塞風險。 國健署呼籲民眾落實抗寒護心四招，包括出遊聚餐採取洋蔥式穿法並避免飲酒暖身、返家後讓身體逐步回暖再洗澡、定期上傳健康存摺追蹤三高數據，以及隨時辨識身體發出的救命警訊。希望民眾在歡度連假同時，也能做好自我健康防護，平安度過寒冬。",
+          "en": "Affected by southward-moving cold air masses, temperatures across various regions have dropped significantly. The Health Promotion Administration of the Ministry of Health and Welfare specifically reminds high-risk groups, cardiovascular patients, and the elderly to remain vigilant against acute risks triggered by sudden temperature drops. The agency calls on the public to implement four anti-cold heart-protection steps, including layered dressing during outings without using alcohol for warmth, gradually warming up before bathing after returning home, regularly tracking health data, and recognizing emergency warning signs."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "衛生福利部",
+          "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+          "publishedAt": "2026-12-25T10:30:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-6",
+        "sourceIndex": 11,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mohw.gov.tw/cp-16-88887-1.html",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "疾管署推出愛滋自我篩檢試劑期間限定買一送一活動，民眾可透過網路訂購超商取貨以維護性健康。",
+          "en": "The Centers for Disease Control launched a limited-time buy-one-get-one-free promotion for HIV self-testing kits, allowing citizens to order online and pick up at convenience stores.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T13:50:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "疾管署推出愛滋自我篩檢期間限定買一送一 歡慶佳節兼顧健康",
+          "en": "CDC Launches Limited-Time Buy-One-Get-One-Free Offer for HIV Self-Testing During Holidays"
+        },
+        "summary": {
+          "zh": "疾病管制署宣佈即日起展開愛滋自我篩檢試劑歲末優惠，鼓勵民眾重視安全性行為與定期篩檢。",
+          "en": "The Centers for Disease Control announced year-end promotions for HIV self-testing kits, encouraging safe behaviors and regular screening."
+        },
+        "content": {
+          "zh": "為提升民眾性健康意識並落實防疫觀念，疾病管制署宣佈自即日起至明年一月五日止，推出愛滋自我篩檢試劑歲末年初期間限定優惠活動。民眾只要在官方網站透過網路訂購並選擇超商取貨，即可享有試劑買一送一的限時優惠，兼顧隱私與便利性。 疾管署指出，國內新增感染者多數仍源於不安全性行為，且部分感染者尚未篩檢或就醫診斷。藉由操作簡單快速的自我篩檢試劑，呼籲民眾在歡度聖誕與跨年佳節時，也不忘關心自己與伴侶的健康，養成定期篩檢的好習慣，用最佳狀態迎接新年。",
+          "en": "To enhance public sexual health awareness and implement epidemic prevention concepts, the Centers for Disease Control announced a limited-time year-end promotional campaign for HIV self-testing kits starting today through January 5 next year. Citizens who order online through the official website and choose convenience store pickup can enjoy a buy-one-get-one-free discount. The CDC pointed out that newly reported infections largely stem from unsafe sexual behaviors, and many infected individuals remain undiagnosed. Through simple self-testing tools, the agency urges the public to care for health while celebrating holidays."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "衛生福利部",
+          "url": "https://www.mohw.gov.tw/cp-16-88887-1.html",
+          "publishedAt": "2026-12-24T13:50:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：衛生福利部（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-7",
+        "sourceIndex": 27,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=F46F920150A57A50",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全國各級學校與教育單位，透過自動弱點掃描服務及資安防護輔導，教育機構應定期檢測並修補網站潛在漏洞，以確保校園資訊安全。",
+          "en": "Affects educational institutions nationwide by providing automated vulnerability scanning services and security guidance to help schools regularly detect and patch network risks.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T09:46:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部持續推動教育網站資安弱點掃描防護服務，協助四千多所學校強化資安",
+          "en": "Ministry of Education Advances Cybersecurity Vulnerability Scanning for Schools"
+        },
+        "summary": {
+          "zh": "教育部與成功大學合作建置自動弱點掃描平臺，提供全國逾四千所教育單位資安檢測與技術支援，有效降低校園網站資安風險。",
+          "en": "The Ministry of Education collaborates with National Cheng Kung University to provide automated vulnerability scanning and technical support for over four thousand educational units."
+        },
+        "content": {
+          "zh": "為全面強化校園資訊安全，教育部持續與國立成功大學推動教育網站資安弱點掃描防護服務計畫，建置自動弱點掃描平臺。該平臺提供全國各級學校弱點檢測與技術支援，涵蓋網站前後端、系統安全設定及內部網路設備檢測，協助學校及早發現並改善潛在風險，有效降低資安威脅。 除了自動化檢測工具外，計畫團隊亦辦理多場資安專業課程與研討會，並提供一對一諮詢輔導，提升第一線學校資安與網站管理人員的應變能力。未來教育部將持續精進平臺功能，結合技術諮詢與教育訓練，協助各級教育單位建構安全穩定的教育資訊環境。",
+          "en": "To comprehensively strengthen campus cybersecurity, the Ministry of Education continues to promote the educational website vulnerability scanning and protection service project in collaboration with National Cheng Kung University. The automated vulnerability scanning platform provides detection services and technical support for schools at all levels, covering front-end and back-end systems, security configurations, and internal network equipment checks. This initiative helps schools identify and remediate potential risks early, effectively mitigating cybersecurity threats. In addition to automated tools, the project team conducts professional training courses, seminars, and personalized consultations to enhance the crisis response capabilities of frontline IT administrators. The Ministry will continue refining platform features to build a secure educational IT environment."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "教育部",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=F46F920150A57A50",
+          "publishedAt": "2026-12-24T09:46:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2026）〈教育部推動「EVS弱掃平臺」助逾4千所教育單位強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2026）〈教育部推動「EVS弱掃平臺」助逾4千所教育單位強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：教育部（2026）〈教育部推動「EVS弱掃平臺」助逾4千所教育單位強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-8",
+        "sourceIndex": 21,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/",
+        "zone": "international",
+        "importance": 5,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國若成功推動人選接掌聯合國糧農組織，將影響全球糧食供應鏈政策與台灣參與國際農業合作的空間。",
+          "en": "The U.S. nomination for the FAO Director-General could influence global food supply chain policies and Taiwan's engagement in international agricultural cooperation.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-23T22:09:24+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "美國提名貝絲·貝奇多爾角逐聯合國糧農組織秘書長",
+          "en": "U.S. Nominates Beth Bechdol for FAO Director-General"
+        },
+        "summary": {
+          "zh": "美國國務院宣布提名貝絲·貝奇多爾競選聯合國糧農組織秘書長，旨在重塑美國在國際農業事務的領導地位。",
+          "en": "The U.S. State Department announced the nomination of Beth Bechdol for FAO Director-General to restore American leadership in global agriculture."
+        },
+        "content": {
+          "zh": "美國國務卿馬可·盧比歐正式宣布，美國政府將提名來自印第安納州的貝絲·貝奇多爾(Beth Bechdol)競選聯合國糧農組織(FAO)秘書長一職。美國政府強調，儘管糧農組織總部早期設於華盛頓，但過去七十年來該組織從未由美國人領導。此次提名被視為川普政府重返國際組織領導層、強化美國在糧食安全與農業政策影響力的重要策略。 此舉反映了美國試圖在關鍵國際機構中爭取更多話語權，以應對全球糧食供應鏈的不穩定性。對於台灣而言，糧農組織的政策走向直接影響國際農業技術交流與糧食貿易規則。若美國成功推動其人選，未來在農業標準制定與國際援助計畫上，台灣可能面臨新的合作契機或政策調整，需密切關注該組織後續的領導層變動及其對全球農業治理的影響。",
+          "en": "U.S. Secretary of State Marco Rubio has announced the nomination of Beth Bechdol for the position of Director-General of the Food and Agriculture Organization (FAO). The Trump Administration aims to restore American leadership within this critical UN agency, which has not been led by an American in seven decades. This move is part of a broader strategy to influence global food security policies and agricultural standards. For Taiwan, the leadership of the FAO is significant as it dictates international agricultural trade rules and technical cooperation frameworks. A change in leadership could alter the landscape of global agricultural governance, potentially impacting Taiwan's participation in international agricultural initiatives and its strategic alignment with global food supply chain policies."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/",
+          "publishedAt": "2026-12-23T22:09:24+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of State〈U.S. Support for Beth Bechdol as the Next FAO Director-General〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "licenseUrl": "https://www.state.gov/copyright-information",
+          "attribution": "Source: U.S. Department of State〈U.S. Support for Beth Bechdol as the Next FAO Director-General〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "author": "Marco Rubio, Secretary of State"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: U.S. Department of State〈U.S. Support for Beth Bechdol as the Next FAO Director-General〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+        }
+      },
+      {
+        "id": "2026-12-25-9",
+        "sourceIndex": 14,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "Guatemala",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala/",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國加強打擊瓜地馬拉毒品與跨國犯罪，有助於維持中南美洲區域穩定，間接影響台灣在該地區的邦交環境。",
+          "en": "U.S. efforts to combat narcoterrorism in Guatemala contribute to regional stability, indirectly affecting Taiwan's diplomatic environment in Central America.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T01:37:08+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國承諾協助瓜地馬拉打擊跨國毒品犯罪",
+          "en": "U.S. Pledges Support to Combat Narcoterrorism in Guatemala"
+        },
+        "summary": {
+          "zh": "美國副國務卿蘭道發表聲明，強調將持續支持瓜地馬拉強化民主制度並打擊毒品恐怖主義與腐敗。",
+          "en": "Deputy Secretary Landau reaffirmed U.S. support for Guatemala in strengthening democratic institutions and fighting transnational drug trafficking."
+        },
+        "content": {
+          "zh": "美國副國務卿蘭道(Landau)近日發表聲明，重申美國對瓜地馬拉政府的支持，特別是在強化民主制度、促進經濟繁榮以及打擊跨國犯罪與毒品恐怖主義方面。美國政府採取「零容忍」政策，針對與毒梟勾結的政治人物及威脅瓜地馬拉主權的外部勢力進行制裁，旨在遏止腐敗並維護該國的民主進程。 瓜地馬拉作為台灣在拉丁美洲的重要邦交國，其國內政局穩定與治安狀況直接關係到雙邊關係的穩固。美國透過外交與執法合作介入，有助於減少該地區受毒品犯罪影響的動盪，進而為台灣在當地的投資與外交活動提供相對穩定的環境。台灣政府需持續觀察美國在該地區的政策走向，以確保外交策略能與區域穩定趨勢保持一致，並防範外部勢力對邦交穩定造成的潛在干擾。",
+          "en": "U.S. Deputy Secretary Landau issued a statement reaffirming support for Guatemala's efforts to strengthen democratic institutions and combat transnational organized crime. The U.S. maintains a zero-tolerance policy toward narco-linked politicians and adversarial actors threatening Guatemala's sovereignty. This commitment is aimed at curbing corruption and ensuring the stability of democratic processes in the country. As Guatemala is a key diplomatic ally of Taiwan in Latin America, its political stability and security are vital to bilateral relations. U.S. intervention to stabilize the region helps mitigate risks associated with drug trafficking and corruption, creating a more secure environment for Taiwan's diplomatic and economic engagement. Taiwan must monitor these developments to maintain its strategic interests in the region."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala/",
+          "publishedAt": "2026-12-24T01:37:08+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of State〈Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "licenseUrl": "https://www.state.gov/copyright-information",
+          "attribution": "Source: U.S. Department of State〈Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "author": "Office of the Spokesman"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: U.S. Department of State〈Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+        }
+      },
+      {
+        "id": "2026-12-25-10",
+        "sourceIndex": 15,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國金融服務改革可能影響全球金融市場規則，台灣金融機構需評估其對國際業務與合規標準的潛在影響。",
+          "en": "U.S. financial service reforms may influence global market rules, requiring Taiwanese financial institutions to assess impacts on international operations and compliance.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國勞工部提案降低家庭金融服務成本",
+          "en": "U.S. Department of Labor Proposes Lowering Financial Service Costs"
+        },
+        "summary": {
+          "zh": "美國勞工部計畫放寬規定，鼓勵金融機構提供更優惠的綜合銀行與經紀服務，以減輕家庭負擔。",
+          "en": "The U.S. Department of Labor proposed a class exemption to encourage financial institutions to offer more affordable banking and brokerage services."
+        },
+        "content": {
+          "zh": "美國勞工部旗下的員工福利安全管理局(EBSA)宣布一項提案，旨在透過豁免條款，鼓勵更多金融機構為美國家庭提供「關係銀行」與經紀服務。該提案允許銀行與經紀商在評估客戶資格時，將其退休帳戶餘額或支付費用納入考量，從而提供帳戶費用減免或更低的經紀成本。此舉旨在透過市場競爭，降低一般家庭在理財與金融服務上的開支。 這項政策變動反映了美國在金融監管上的靈活調整，意在提升金融服務的普及度與便利性。對於台灣而言，雖然此提案主要針對美國國內市場，但美國金融政策的變動往往會引發全球金融市場的連鎖反應。台灣的金融業者與監管機構應關注此類改革對國際金融標準的影響，特別是在數位金融與跨國理財服務的合規性上，評估是否需要調整相關業務模式以應對全球金融環境的變化。",
+          "en": "The U.S. Department of Labor's Employee Benefits Security Administration has announced a proposal to make it easier for financial institutions to offer combined banking and brokerage programs to American families. By allowing institutions to consider account balances and fees from retirement accounts when determining eligibility for benefits, the proposal aims to reduce costs such as account fees and brokerage charges. This initiative is designed to increase the accessibility and affordability of financial services for households. While the proposal is domestic in scope, U.S. financial regulatory shifts often influence global market standards. Taiwanese financial institutions and regulators should monitor these changes to assess potential impacts on international compliance and the competitive landscape of cross-border financial services."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+          "publishedAt": "2026-12-23T20:00:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of Labor〈US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+          "attribution": "Source: U.S. Department of Labor〈US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: U.S. Department of Labor〈US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families〉; summarised by TransBrief, not endorsed by U.S. Department of Labor"
+        }
+      },
+      {
+        "id": "2026-12-25-11",
+        "sourceIndex": 12,
+        "sourceId": "global_voices",
+        "region": "GLOBAL",
+        "continent": "North America",
+        "country": "Dominican Republic",
+        "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "海地與多明尼加的雙邊關係屬於區域性社會文化議題，對台灣無直接影響。",
+          "en": "The bilateral relationship between Haiti and the Dominican Republic is a regional socio-cultural issue with no direct impact on Taiwan.",
+          "relevant": false
+        },
+        "publishedAt": "2026-12-24T08:00:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "海地與多明尼加：共享島嶼的複雜共存史",
+          "en": "Haiti and the Dominican Republic: A Complex History of Coexistence"
+        },
+        "summary": {
+          "zh": "儘管歷史糾葛複雜，海地與多明尼加兩國人民在日常生活中仍展現出包容與共存的韌性。",
+          "en": "Despite a complicated history, the daily lives of people in Haiti and the Dominican Republic demonstrate resilience, tolerance, and coexistence."
+        },
+        "content": {
+          "zh": "海地與多明尼加共同位於伊斯帕尼奧拉島上，兩國之間有著長久且複雜的歷史糾葛。然而，根據報導，儘管國家層面的外交關係時有摩擦，兩國民眾在日常生活中卻展現出驚人的包容力與共存能力。透過貿易、勞動與個人情感連結，普通民眾在邊境地區建立起一種超越政治對立的互動模式，這種基層的連結成為維持區域穩定的重要力量。 這篇報導探討了邊境地區的社會文化動態，強調了民間交流在緩解歷史仇恨中的作用。對於台灣而言，這類區域性的社會文化議題主要反映了特定地理區域的歷史發展與民族互動，與台灣的國家利益或外交政策並無直接關聯。台灣在觀察國際社會時，會關注此類區域穩定議題，但目前並無具體的傳導路徑影響台灣的經濟、安全或科技發展。",
+          "en": "Haiti and the Dominican Republic share the island of Hispaniola and have a long, complex history of conflict and cooperation. Despite political tensions, the daily lives of ordinary citizens in both countries reveal a surprising degree of tolerance and resilience. Through trade, labor, and personal bonds, people living in border regions have established patterns of coexistence that transcend political divisions. This report highlights the importance of grassroots interaction in mitigating historical grievances. For Taiwan, this is a regional socio-cultural issue that does not directly impact its national interests or foreign policy. While Taiwan monitors global regional stability, there is no direct transmission path from this situation to Taiwan's economic, security, or technological sectors."
+        },
+        "source": {
+          "id": "global_voices",
+          "name": "Global Voices",
+          "zh": "Global Voices",
+          "en": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+          "publishedAt": "2026-12-24T08:00:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "來源：Jude Pierre Louis／Global Voices〈Shared island, complex history: How Haiti and the Dominican Republic coexist〉，CC BY 3.0，經摘要改寫",
+          "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "attribution": "來源：Jude Pierre Louis／Global Voices〈Shared island, complex history: How Haiti and the Dominican Republic coexist〉，CC BY 3.0，經摘要改寫",
+          "author": "Jude Pierre Louis"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源：Jude Pierre Louis／Global Voices〈Shared island, complex history: How Haiti and the Dominican Republic coexist〉，CC BY 3.0，經摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-12",
+        "sourceIndex": 17,
+        "sourceId": "global_voices",
+        "region": "GLOBAL",
+        "continent": "Africa",
+        "country": "Nigeria",
+        "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "奈及利亞維基百科志工的在地化內容貢獻，屬於全球數位文化推廣，對台灣無直接影響。",
+          "en": "The efforts of Wikipedia volunteers in Nigeria to localize content are part of global digital cultural promotion, with no direct impact on Taiwan.",
+          "relevant": false
+        },
+        "publishedAt": "2026-12-23T16:06:07+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "奈及利亞維基百科志工提升國家數位能見度",
+          "en": "Wikipedia Volunteers in Nigeria Boost Digital Visibility"
+        },
+        "summary": {
+          "zh": "奈及利亞的維基百科志工積極上傳在地內容，確保奈及利亞的故事能由自己人講述，提升網路能見度。",
+          "en": "Wikipedia volunteers in Nigeria are actively uploading local content to ensure their stories are told by Nigerians, enhancing their online presence."
+        },
+        "content": {
+          "zh": "在奈及利亞，一群維基百科志工正致力於提升該國在網路上的能見度。他們認為，如果奈及利亞人自己不主動上傳圖片與內容，該國的歷史與文化將可能被他人詮釋，甚至被遺忘。透過在拉哥斯與阿布加等地的志工活動，他們積極將在地知識數位化，確保奈及利亞在網際網路的全球敘事中佔有一席之地。 這項倡議反映了全球數位平權與文化保存的趨勢，強調在地聲音在數位時代的重要性。對於台灣而言，這屬於全球數位文化推廣的範疇，雖然台灣同樣重視數位內容的在地化與國際傳播，但奈及利亞的此項活動對台灣的科技發展、經濟或安全並無直接影響。台灣在數位轉型與文化輸出方面有自己的策略，與此類區域性志工活動無直接的政策傳導路徑。",
+          "en": "In Nigeria, a group of Wikipedia volunteers is working to increase the country's digital visibility. They believe that if Nigerians do not document their own history and culture, their stories may be told by others or lost entirely. Through volunteer efforts in cities like Lagos and Abuja, they are digitizing local knowledge to ensure Nigeria has a voice in the global digital narrative. This initiative reflects a broader trend of digital equity and cultural preservation. For Taiwan, while the importance of localizing digital content is recognized, this specific activity in Nigeria does not have a direct impact on Taiwan's technological development, economy, or security. There is no direct transmission path to Taiwan's strategic interests."
+        },
+        "source": {
+          "id": "global_voices",
+          "name": "Global Voices",
+          "zh": "Global Voices",
+          "en": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+          "publishedAt": "2026-12-23T16:06:07+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "來源：Guest Contributor／Global Voices〈From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online〉，CC BY 3.0，經摘要改寫",
+          "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "attribution": "來源：Guest Contributor／Global Voices〈From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online〉，CC BY 3.0，經摘要改寫",
+          "author": "Guest Contributor"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源：Guest Contributor／Global Voices〈From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online〉，CC BY 3.0，經摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-13",
+        "sourceIndex": 16,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "NASA太空站的節慶活動屬於科學與文化交流，對台灣無直接影響。",
+          "en": "NASA's holiday celebrations on the International Space Station are scientific and cultural events with no direct impact on Taiwan.",
+          "relevant": false
+        },
+        "publishedAt": "2026-12-23T23:53:02+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "國際太空站上的聖誕節慶祝活動",
+          "en": "Christmas Celebrations in Low Earth Orbit"
+        },
+        "summary": {
+          "zh": "NASA太空人分享國際太空站上的節慶氛圍，展示太空人如何在繞行地球的同時慶祝各類節日。",
+          "en": "NASA astronauts shared the holiday atmosphere aboard the International Space Station, showcasing how crews celebrate various holidays while orbiting Earth."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署(NASA)太空人安尼爾·梅農(Anil Menon)近日在社群媒體上分享了國際太空站(ISS)上的聖誕節慶祝氛圍。國際太空站的機組人員在繞行地球的過程中，會定期慶祝感恩節、聖誕節、光明節、新年以及各國的國定假日。這些活動不僅是太空人心理調適的一部分，也展現了國際合作在極端環境下的文化融合。 這類活動展示了太空探索中的人性化一面，以及國際太空站作為跨國合作平台的獨特角色。對於台灣而言，雖然台灣在太空科技領域持續發展並與國際接軌，但此類太空站的節慶活動屬於科學與文化交流的範疇，對台灣的科技供應鏈、國家安全或金融市場並無直接影響。台灣在太空領域的參與主要集中在衛星研發與技術合作，與此類太空站的日常節慶活動無直接的政策傳導路徑。",
+          "en": "NASA astronaut Anil Menon recently shared images of the holiday atmosphere aboard the International Space Station (ISS). Crews aboard the ISS regularly mark various holidays, including Thanksgiving, Christmas, Hanukkah, and New Year's, while orbiting the Earth every 90 minutes. These celebrations are an important part of the astronauts' psychological well-being and highlight the cultural integration within international space missions. While these activities showcase the human side of space exploration, they do not have a direct impact on Taiwan's technological supply chain, national security, or financial markets. Taiwan's involvement in space technology focuses on satellite development and technical cooperation, with no direct transmission path from these routine holiday celebrations."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+          "publishedAt": "2026-12-23T23:53:02+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: NASA〈Christmas in Low Earth Orbit〉; summarised by TransBrief, not endorsed by NASA",
+          "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "attribution": "Source: NASA〈Christmas in Low Earth Orbit〉; summarised by TransBrief, not endorsed by NASA",
+          "author": "HQ Web Team"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: NASA〈Christmas in Low Earth Orbit〉; summarised by TransBrief, not endorsed by NASA"
+        }
+      },
+      {
+        "id": "2026-12-25-14",
+        "sourceIndex": 13,
+        "sourceId": "govuk",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "英國的冬季病毒監測數據可作為台灣季節性流感與呼吸道疾病防疫政策的參考指標。",
+          "en": "UK winter virus surveillance data serves as a reference for Taiwan's seasonal influenza and respiratory disease prevention policies.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T22:00:03+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國發布最新冬季呼吸道病毒監測報告",
+          "en": "UK Releases Latest Winter Respiratory Virus Surveillance Data"
+        },
+        "summary": {
+          "zh": "英國衛生安全局公布2026至2027年度冬季呼吸道病毒監測數據，以強化公共衛生預警。",
+          "en": "The UK Health Security Agency has published its surveillance report for the 2026-2027 winter season to strengthen public health warnings."
+        },
+        "content": {
+          "zh": "英國衛生安全局(UKHSA)近日發布了最新的冬季病毒監測數據，針對2026至2027年冬季期間的呼吸道病毒傳播情況進行了詳細分析。該報告旨在監控包括流感、新冠病毒及其他常見呼吸道病原體的流行趨勢，為醫療系統提供預警，並協助制定相應的公共衛生應對措施。 隨著冬季進入高峰期，英國政府強調透過數據監測來調整疫苗接種策略與醫療資源分配的重要性。這份報告不僅涵蓋了病毒的傳播率，還分析了不同年齡層的感染風險，為醫療機構提供科學依據。透過即時的監測系統，英國衛生部門期望能有效降低病毒對高風險族群的衝擊，並維持醫療體系的運作效率，確保公眾在冬季期間的健康安全。",
+          "en": "The UK Health Security Agency (UKHSA) has released its latest surveillance data for the 2026-2027 winter season, providing a detailed analysis of respiratory virus transmission. The report monitors trends in influenza, COVID-19, and other common pathogens to provide early warnings for the healthcare system. As winter peaks, the UK government emphasizes the importance of data-driven strategies for vaccination and resource allocation. By analyzing infection rates across different age groups, the report offers a scientific basis for public health interventions. This real-time monitoring system aims to mitigate the impact of viruses on high-risk populations and ensure the resilience of the healthcare system during the winter months."
+        },
+        "source": {
+          "id": "govuk",
+          "name": "GOV.UK",
+          "zh": "GOV.UK",
+          "en": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+          "publishedAt": "2026-12-24T22:00:03+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-25-1",
+        "sourceIndex": 5,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a725de59-773b-4abf-b24e-da7b4c2b573f",
+        "zone": "taiwan",
+        "importance": 5,
+        "impact": {
+          "kind": "local",
+          "zh": "行政院宣佈自明年起全面禁止廚餘養豬，養豬農友與地方政府需配合轉用飼料與加強聯合稽查，確保防疫安全與環境永續。",
+          "en": "The Executive Yuan announced a comprehensive ban on using food waste for pig farming starting next year, requiring farmers and local governments to transition to feed and enhance joint inspections to ensure biosecurity.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T14:32:50+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "行政院落實明年起全面禁止廚餘養豬 強化跨部會區域聯防與資源化利用",
+          "en": "Executive Yuan Implements Total Ban on Food Waste for Pig Farming Starting Next Year"
+        },
+        "summary": {
+          "zh": "行政院長卓榮泰宣示明年元旦起全面禁止廚餘養豬，並推動跨部會聯合稽查與黑豬產業轉型。",
+          "en": "Premier Cho Jung-tai announced the complete ban on feeding food waste to pigs starting January next year, promoting cross-ministerial inspections and industrial transformation."
+        },
+        "content": {
+          "zh": "為防杜高風險疫病並落實防疫成果，行政院長卓榮泰於院會中聽取相關部會報告後，正式宣示自明年一月一日起全面禁止廚餘養豬。政府將透過非洲豬瘟中央災害應變中心平臺，積極輔導養豬場轉用飼料，並提供第二階段轉型補助，協助業者加速完成轉型升級。 此外，針對廚餘去化與後續管理，中央將與地方政府合作啟動檢警環聯合稽查機制，嚴格防杜違規使用廚餘或非法傾倒。同時，環境部也將督導並協助地方進行區域調度聯防，優先運用民間再利用與循環飼料工廠量能，全面加速邁向廚餘全循環資源化利用，確保國內畜牧產業永續發展。",
+          "en": "To prevent high-risk animal diseases and secure disease control outcomes, Premier Cho Jung-tai officially announced the comprehensive ban on feeding food waste to pigs starting January 1 next year. The government will utilize the African Swine Fever Central Disaster Response Center platform to actively guide pig farms in transitioning to feed and provide second-stage transformation subsidies to accelerate the industry upgrade. In addition, regarding food waste disposal and subsequent management, the central government will cooperate with local governments to launch joint inspection mechanisms involving prosecutors, police, and environmental agencies to strictly prevent illegal food waste usage or dumping. Meanwhile, the Ministry of Environment will supervise and assist local governments in regional dispatching and defense, prioritizing private recycling and circular feed plant capacities to comprehensively accelerate food resource recycling and ensure the sustainable development of the domestic livestock industry."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a725de59-773b-4abf-b24e-da7b4c2b573f",
+          "publishedAt": "2026-12-24T14:32:50+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：行政院（2026）〈明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-2",
+        "sourceIndex": 23,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//01737ba8-3033-444a-bd57-9712cdef5e17",
+        "zone": "taiwan",
+        "importance": 5,
+        "impact": {
+          "kind": "local",
+          "zh": "行政院宣佈明年元月多項惠民新制上路，包含最低工資調漲、軍公教調薪及普發現金等，民眾應密切注意相關申請時程。",
+          "en": "The Executive Yuan announced multiple livelihood measures starting next January, including minimum wage hikes, civil servant salary increases, and cash distributions, urging citizens to monitor application schedules.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T12:50:21+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "明年元月多項福國利民新措施上路 共享經濟成長果實",
+          "en": "Multiple Livelihood Measures to Take Effect Next January to Share Economic Growth"
+        },
+        "summary": {
+          "zh": "行政院宣佈明年度將實施最低工資調漲、軍公教調薪及普發現金等重大惠民措施。",
+          "en": "The Executive Yuan announced major public welfare measures for next January, including minimum wage increases, civil servant pay raises, and cash distributions."
+        },
+        "content": {
+          "zh": "受惠於今年亮眼的經濟成長率，行政院長卓榮泰宣佈自明年元旦起陸續推動多項福國利民的新措施。其中包含全民普發現金一萬元的預算已獲立法院支持，財政部將妥善規劃讓民眾在農曆年前順利領取，實質回饋全體國人。 在勞動與福利方面，最低工資將首次突破三萬元，軍公教同仁亦將通案調增待遇四個百分點。政府同時擴大育兒津貼與產假、陪產假天數，並延長育兒留職停薪期間，透過全面性的政策支持，減輕民眾生活負擔，讓全體國民共享經濟成長的果實。",
+          "en": "Benefiting from this year's impressive economic growth rate, Premier Cho Jung-tai announced that multiple new public welfare measures will be implemented starting next New Year's Day. Among them, the budget for distributing ten thousand NT dollars in cash to all citizens has received legislative support, and the Ministry of Finance will properly plan for citizens to receive it before the Lunar New Year. In terms of labor and welfare, the minimum wage will break through thirty thousand NT dollars for the first time, and military personnel, civil servants, and teachers will receive a four percent salary increase. The government is also expanding childcare subsidies, maternity and paternity leave days, and extending childcare leave periods, aiming to reduce the living burden of citizens through comprehensive policy support."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//01737ba8-3033-444a-bd57-9712cdef5e17",
+          "publishedAt": "2026-12-24T12:50:21+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：行政院（2026）〈明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-3",
+        "sourceIndex": 1,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124950",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "經濟部智慧局公告生成式人工智慧著作權指引，業者與使用者應參考相關規範以降低侵權風險。",
+          "en": "The Intellectual Property Office of the Ministry of Economic Affairs announced copyright guidelines for generative AI, urging developers and users to follow standards to reduce infringement risks.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T17:45:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "經濟部智慧局公告「生成式人工智慧著作權指引1.0版」",
+          "en": "IPO Announces Version 1.0 of Generative Artificial Intelligence Copyright Guidelines"
+        },
+        "summary": {
+          "zh": "智慧局正式發布生成式AI著作權指引，針對業者訓練與使用者操作提供實務建議。",
+          "en": "The Intellectual Property Office officially released generative AI copyright guidelines, offering practical advice for provider training and user operations."
+        },
+        "content": {
+          "zh": "為因應人工智慧技術的快速革新並釐清著作權疑義，經濟部智慧財產局正式公告「生成式人工智慧著作權指引1.0版」。該指引針對產業業者與一般使用者，分別提供具參考與引導作用的著作權注意事項與實務建議，協助各界在合規前提下應用新科技。 在業者端，指引建議於訓練階段優先取得授權並提供合法資料來源，生成階段則應採取過濾與條款規範等降低侵權風險措施；在使用者端則提醒注意生成內容保護及保留操作紀錄。此指引雖不具法律拘束力，但能有效引導國內AI產業健全發展。",
+          "en": "To address rapid innovations in artificial intelligence technology and clarify copyright doubts, the Intellectual Property Office of the Ministry of Economic Affairs officially announced Version 1.0 of the Generative Artificial Intelligence Copyright Guidelines. The guidelines provide practical copyright notes and suggestions for both industrial providers and general users, helping all sectors apply new technologies under compliant premises. For providers, the guidelines suggest prioritizing authorized training data and taking filtration measures during generation. For users, reminders are given regarding content protection and activity record retention."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "經濟部",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124950",
+          "publishedAt": "2026-12-24T17:45:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20007.20011"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-4",
+        "sourceIndex": 2,
+        "sourceId": "mol",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102820/",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "勞動部推動產業缺工就業獎勵，求職者投入指定缺工職缺並受僱一定期間可申請獎勵補助。",
+          "en": "The Ministry of Labor promotes employment incentives for labor-shortage industries, allowing job seekers to apply for subsidies after being employed in designated positions for a certain period.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T18:58:51+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "勞動部發布產業缺工就業獎勵要點 鼓勵求職者投入缺工產業",
+          "en": "Ministry of Labor Issues Employment Incentive Guidelines to Encourage Job Seekers in Shortage Industries"
+        },
+        "summary": {
+          "zh": "勞動部實施產業缺工就業獎勵要點，透過跨部會專案媒合機制引導勞工投入短缺職缺。",
+          "en": "The Ministry of Labor implemented employment incentive guidelines to guide workers into shortage positions through cross-ministerial matching mechanisms."
+        },
+        "content": {
+          "zh": "面對少子化與人口結構轉變帶來的勞動力短缺挑戰，勞動部積極推動跨部會協作機制。勞動部正式發布「產業缺工就業獎勵實施要點」，透過建立產業缺工專案媒合機制，由中央目的事業主管機關共同認定適用業別與合理薪資標準，全面擴大缺工就業獎勵範圍。 求職者若經公立就業服務機構推介至會商認定的專案缺工職缺，並穩定受僱達一定期間，即可向勞動部申請相對應的就業獎勵。此舉旨在透過勞資雙管齊下，有效紓緩國內各產業面臨的人力短缺困境，提升整體就業市場的運作效率。",
+          "en": "Facing labor shortage challenges brought by declining birth rates and demographic shifts, the Ministry of Labor actively promotes cross-ministerial cooperation mechanisms. The Ministry officially issued implementation guidelines for industry labor shortage employment incentives, expanding the scope of incentives through dedicated matching mechanisms. Job seekers referred by public employment service agencies to designated shortage positions who remain stably employed for a certain period can apply for corresponding employment incentives."
+        },
+        "source": {
+          "id": "mol",
+          "name": "勞動部",
+          "zh": "勞動部",
+          "en": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102820/",
+          "publishedAt": "2026-12-24T18:58:51+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：勞動部（2026）〈勞動部提供就業獎勵 鼓勵求職者投入缺工產業〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：勞動部（2026）〈勞動部提供就業獎勵 鼓勵求職者投入缺工產業〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：勞動部（2026）〈勞動部提供就業獎勵 鼓勵求職者投入缺工產業〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-5",
+        "sourceIndex": 3,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "受冷氣團南下影響氣溫驟降，心血管疾病患者與長者應落實護心四招，注意保暖並避免溫差過大。",
+          "en": "Temperatures drop significantly due to cold air masses, and cardiovascular patients and the elderly should follow four heart-protection steps, keeping warm and avoiding drastic temperature changes.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-25T10:30:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "低溫來襲慎防心血管疾病 國民健康署呼籲謹記護心四招",
+          "en": "Ministry of Health and Welfare Urges Public to Remember Four Heart-Protection Steps Amid Cold Snap"
+        },
+        "summary": {
+          "zh": "氣象署預報連假冷氣團南下，衛福部提醒三高族群與長者落實洋蔥式穿法與保暖措施。",
+          "en": "Weather forecasts indicate cold fronts arriving during holidays, and health authorities remind high-risk groups to practice layered dressing and warmth measures."
+        },
+        "content": {
+          "zh": "受大陸冷氣團南下影響，各地氣溫明顯下滑，部分地區更可能出現低溫。衛生福利部國民健康署特別提醒，三高族群、心血管疾病患者及長輩務必提高警覺，嚴防氣溫驟降引發血管收縮與急性心肌梗塞風險。 國健署呼籲民眾落實抗寒護心四招，包括出遊聚餐採取洋蔥式穿法並避免飲酒暖身、返家後讓身體逐步回暖再洗澡、定期上傳健康存摺追蹤三高數據，以及隨時辨識身體發出的救命警訊。希望民眾在歡度連假同時，也能做好自我健康防護，平安度過寒冬。",
+          "en": "Affected by southward-moving cold air masses, temperatures across various regions have dropped significantly. The Health Promotion Administration of the Ministry of Health and Welfare specifically reminds high-risk groups, cardiovascular patients, and the elderly to remain vigilant against acute risks triggered by sudden temperature drops. The agency calls on the public to implement four anti-cold heart-protection steps, including layered dressing during outings without using alcohol for warmth, gradually warming up before bathing after returning home, regularly tracking health data, and recognizing emergency warning signs."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "衛生福利部",
+          "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+          "publishedAt": "2026-12-25T10:30:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-6",
+        "sourceIndex": 11,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mohw.gov.tw/cp-16-88887-1.html",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "疾管署推出愛滋自我篩檢試劑期間限定買一送一活動，民眾可透過網路訂購超商取貨以維護性健康。",
+          "en": "The Centers for Disease Control launched a limited-time buy-one-get-one-free promotion for HIV self-testing kits, allowing citizens to order online and pick up at convenience stores.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T13:50:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "疾管署推出愛滋自我篩檢期間限定買一送一 歡慶佳節兼顧健康",
+          "en": "CDC Launches Limited-Time Buy-One-Get-One-Free Offer for HIV Self-Testing During Holidays"
+        },
+        "summary": {
+          "zh": "疾病管制署宣佈即日起展開愛滋自我篩檢試劑歲末優惠，鼓勵民眾重視安全性行為與定期篩檢。",
+          "en": "The Centers for Disease Control announced year-end promotions for HIV self-testing kits, encouraging safe behaviors and regular screening."
+        },
+        "content": {
+          "zh": "為提升民眾性健康意識並落實防疫觀念，疾病管制署宣佈自即日起至明年一月五日止，推出愛滋自我篩檢試劑歲末年初期間限定優惠活動。民眾只要在官方網站透過網路訂購並選擇超商取貨，即可享有試劑買一送一的限時優惠，兼顧隱私與便利性。 疾管署指出，國內新增感染者多數仍源於不安全性行為，且部分感染者尚未篩檢或就醫診斷。藉由操作簡單快速的自我篩檢試劑，呼籲民眾在歡度聖誕與跨年佳節時，也不忘關心自己與伴侶的健康，養成定期篩檢的好習慣，用最佳狀態迎接新年。",
+          "en": "To enhance public sexual health awareness and implement epidemic prevention concepts, the Centers for Disease Control announced a limited-time year-end promotional campaign for HIV self-testing kits starting today through January 5 next year. Citizens who order online through the official website and choose convenience store pickup can enjoy a buy-one-get-one-free discount. The CDC pointed out that newly reported infections largely stem from unsafe sexual behaviors, and many infected individuals remain undiagnosed. Through simple self-testing tools, the agency urges the public to care for health while celebrating holidays."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "衛生福利部",
+          "url": "https://www.mohw.gov.tw/cp-16-88887-1.html",
+          "publishedAt": "2026-12-24T13:50:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：衛生福利部（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-7",
+        "sourceIndex": 27,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=F46F920150A57A50",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全國各級學校與教育單位，透過自動弱點掃描服務及資安防護輔導，教育機構應定期檢測並修補網站潛在漏洞，以確保校園資訊安全。",
+          "en": "Affects educational institutions nationwide by providing automated vulnerability scanning services and security guidance to help schools regularly detect and patch network risks.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T09:46:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部持續推動教育網站資安弱點掃描防護服務，協助四千多所學校強化資安",
+          "en": "Ministry of Education Advances Cybersecurity Vulnerability Scanning for Schools"
+        },
+        "summary": {
+          "zh": "教育部與成功大學合作建置自動弱點掃描平臺，提供全國逾四千所教育單位資安檢測與技術支援，有效降低校園網站資安風險。",
+          "en": "The Ministry of Education collaborates with National Cheng Kung University to provide automated vulnerability scanning and technical support for over four thousand educational units."
+        },
+        "content": {
+          "zh": "為全面強化校園資訊安全，教育部持續與國立成功大學推動教育網站資安弱點掃描防護服務計畫，建置自動弱點掃描平臺。該平臺提供全國各級學校弱點檢測與技術支援，涵蓋網站前後端、系統安全設定及內部網路設備檢測，協助學校及早發現並改善潛在風險，有效降低資安威脅。 除了自動化檢測工具外，計畫團隊亦辦理多場資安專業課程與研討會，並提供一對一諮詢輔導，提升第一線學校資安與網站管理人員的應變能力。未來教育部將持續精進平臺功能，結合技術諮詢與教育訓練，協助各級教育單位建構安全穩定的教育資訊環境。",
+          "en": "To comprehensively strengthen campus cybersecurity, the Ministry of Education continues to promote the educational website vulnerability scanning and protection service project in collaboration with National Cheng Kung University. The automated vulnerability scanning platform provides detection services and technical support for schools at all levels, covering front-end and back-end systems, security configurations, and internal network equipment checks. This initiative helps schools identify and remediate potential risks early, effectively mitigating cybersecurity threats. In addition to automated tools, the project team conducts professional training courses, seminars, and personalized consultations to enhance the crisis response capabilities of frontline IT administrators. The Ministry will continue refining platform features to build a secure educational IT environment."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "教育部",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=F46F920150A57A50",
+          "publishedAt": "2026-12-24T09:46:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2026）〈教育部推動「EVS弱掃平臺」助逾4千所教育單位強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2026）〈教育部推動「EVS弱掃平臺」助逾4千所教育單位強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "資料來源：教育部（2026）〈教育部推動「EVS弱掃平臺」助逾4千所教育單位強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-8",
+        "sourceIndex": 21,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/",
+        "zone": "international",
+        "importance": 5,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國若成功推動人選接掌聯合國糧農組織，將影響全球糧食供應鏈政策與台灣參與國際農業合作的空間。",
+          "en": "The U.S. nomination for the FAO Director-General could influence global food supply chain policies and Taiwan's engagement in international agricultural cooperation.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-23T22:09:24+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "美國提名貝絲·貝奇多爾角逐聯合國糧農組織秘書長",
+          "en": "U.S. Nominates Beth Bechdol for FAO Director-General"
+        },
+        "summary": {
+          "zh": "美國國務院宣布提名貝絲·貝奇多爾競選聯合國糧農組織秘書長，旨在重塑美國在國際農業事務的領導地位。",
+          "en": "The U.S. State Department announced the nomination of Beth Bechdol for FAO Director-General to restore American leadership in global agriculture."
+        },
+        "content": {
+          "zh": "美國國務卿馬可·盧比歐正式宣布，美國政府將提名來自印第安納州的貝絲·貝奇多爾(Beth Bechdol)競選聯合國糧農組織(FAO)秘書長一職。美國政府強調，儘管糧農組織總部早期設於華盛頓，但過去七十年來該組織從未由美國人領導。此次提名被視為川普政府重返國際組織領導層、強化美國在糧食安全與農業政策影響力的重要策略。 此舉反映了美國試圖在關鍵國際機構中爭取更多話語權，以應對全球糧食供應鏈的不穩定性。對於台灣而言，糧農組織的政策走向直接影響國際農業技術交流與糧食貿易規則。若美國成功推動其人選，未來在農業標準制定與國際援助計畫上，台灣可能面臨新的合作契機或政策調整，需密切關注該組織後續的領導層變動及其對全球農業治理的影響。",
+          "en": "U.S. Secretary of State Marco Rubio has announced the nomination of Beth Bechdol for the position of Director-General of the Food and Agriculture Organization (FAO). The Trump Administration aims to restore American leadership within this critical UN agency, which has not been led by an American in seven decades. This move is part of a broader strategy to influence global food security policies and agricultural standards. For Taiwan, the leadership of the FAO is significant as it dictates international agricultural trade rules and technical cooperation frameworks. A change in leadership could alter the landscape of global agricultural governance, potentially impacting Taiwan's participation in international agricultural initiatives and its strategic alignment with global food supply chain policies."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/",
+          "publishedAt": "2026-12-23T22:09:24+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of State〈U.S. Support for Beth Bechdol as the Next FAO Director-General〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "licenseUrl": "https://www.state.gov/copyright-information",
+          "attribution": "Source: U.S. Department of State〈U.S. Support for Beth Bechdol as the Next FAO Director-General〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "author": "Marco Rubio, Secretary of State"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: U.S. Department of State〈U.S. Support for Beth Bechdol as the Next FAO Director-General〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+        }
+      },
+      {
+        "id": "2026-12-25-9",
+        "sourceIndex": 14,
+        "sourceId": "state_dept",
+        "region": "US",
+        "continent": "North America",
+        "country": "Guatemala",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala/",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國加強打擊瓜地馬拉毒品與跨國犯罪，有助於維持中南美洲區域穩定，間接影響台灣在該地區的邦交環境。",
+          "en": "U.S. efforts to combat narcoterrorism in Guatemala contribute to regional stability, indirectly affecting Taiwan's diplomatic environment in Central America.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T01:37:08+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國承諾協助瓜地馬拉打擊跨國毒品犯罪",
+          "en": "U.S. Pledges Support to Combat Narcoterrorism in Guatemala"
+        },
+        "summary": {
+          "zh": "美國副國務卿蘭道發表聲明，強調將持續支持瓜地馬拉強化民主制度並打擊毒品恐怖主義與腐敗。",
+          "en": "Deputy Secretary Landau reaffirmed U.S. support for Guatemala in strengthening democratic institutions and fighting transnational drug trafficking."
+        },
+        "content": {
+          "zh": "美國副國務卿蘭道(Landau)近日發表聲明，重申美國對瓜地馬拉政府的支持，特別是在強化民主制度、促進經濟繁榮以及打擊跨國犯罪與毒品恐怖主義方面。美國政府採取「零容忍」政策，針對與毒梟勾結的政治人物及威脅瓜地馬拉主權的外部勢力進行制裁，旨在遏止腐敗並維護該國的民主進程。 瓜地馬拉作為台灣在拉丁美洲的重要邦交國，其國內政局穩定與治安狀況直接關係到雙邊關係的穩固。美國透過外交與執法合作介入，有助於減少該地區受毒品犯罪影響的動盪，進而為台灣在當地的投資與外交活動提供相對穩定的環境。台灣政府需持續觀察美國在該地區的政策走向，以確保外交策略能與區域穩定趨勢保持一致，並防範外部勢力對邦交穩定造成的潛在干擾。",
+          "en": "U.S. Deputy Secretary Landau issued a statement reaffirming support for Guatemala's efforts to strengthen democratic institutions and combat transnational organized crime. The U.S. maintains a zero-tolerance policy toward narco-linked politicians and adversarial actors threatening Guatemala's sovereignty. This commitment is aimed at curbing corruption and ensuring the stability of democratic processes in the country. As Guatemala is a key diplomatic ally of Taiwan in Latin America, its political stability and security are vital to bilateral relations. U.S. intervention to stabilize the region helps mitigate risks associated with drug trafficking and corruption, creating a more secure environment for Taiwan's diplomatic and economic engagement. Taiwan must monitor these developments to maintain its strategic interests in the region."
+        },
+        "source": {
+          "id": "state_dept",
+          "name": "U.S. Department of State",
+          "zh": "U.S. Department of State",
+          "en": "U.S. Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala/",
+          "publishedAt": "2026-12-24T01:37:08+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of State〈Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "licenseUrl": "https://www.state.gov/copyright-information",
+          "attribution": "Source: U.S. Department of State〈Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+          "author": "Office of the Spokesman"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: U.S. Department of State〈Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+        }
+      },
+      {
+        "id": "2026-12-25-10",
+        "sourceIndex": 15,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國金融服務改革可能影響全球金融市場規則，台灣金融機構需評估其對國際業務與合規標準的潛在影響。",
+          "en": "U.S. financial service reforms may influence global market rules, requiring Taiwanese financial institutions to assess impacts on international operations and compliance.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "美國勞工部提案降低家庭金融服務成本",
+          "en": "U.S. Department of Labor Proposes Lowering Financial Service Costs"
+        },
+        "summary": {
+          "zh": "美國勞工部計畫放寬規定，鼓勵金融機構提供更優惠的綜合銀行與經紀服務，以減輕家庭負擔。",
+          "en": "The U.S. Department of Labor proposed a class exemption to encourage financial institutions to offer more affordable banking and brokerage services."
+        },
+        "content": {
+          "zh": "美國勞工部旗下的員工福利安全管理局(EBSA)宣布一項提案，旨在透過豁免條款，鼓勵更多金融機構為美國家庭提供「關係銀行」與經紀服務。該提案允許銀行與經紀商在評估客戶資格時，將其退休帳戶餘額或支付費用納入考量，從而提供帳戶費用減免或更低的經紀成本。此舉旨在透過市場競爭，降低一般家庭在理財與金融服務上的開支。 這項政策變動反映了美國在金融監管上的靈活調整，意在提升金融服務的普及度與便利性。對於台灣而言，雖然此提案主要針對美國國內市場，但美國金融政策的變動往往會引發全球金融市場的連鎖反應。台灣的金融業者與監管機構應關注此類改革對國際金融標準的影響，特別是在數位金融與跨國理財服務的合規性上，評估是否需要調整相關業務模式以應對全球金融環境的變化。",
+          "en": "The U.S. Department of Labor's Employee Benefits Security Administration has announced a proposal to make it easier for financial institutions to offer combined banking and brokerage programs to American families. By allowing institutions to consider account balances and fees from retirement accounts when determining eligibility for benefits, the proposal aims to reduce costs such as account fees and brokerage charges. This initiative is designed to increase the accessibility and affordability of financial services for households. While the proposal is domestic in scope, U.S. financial regulatory shifts often influence global market standards. Taiwanese financial institutions and regulators should monitor these changes to assess potential impacts on international compliance and the competitive landscape of cross-border financial services."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "U.S. Department of Labor",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+          "publishedAt": "2026-12-23T20:00:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of Labor〈US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+          "attribution": "Source: U.S. Department of Labor〈US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: U.S. Department of Labor〈US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families〉; summarised by TransBrief, not endorsed by U.S. Department of Labor"
+        }
+      },
+      {
+        "id": "2026-12-25-11",
+        "sourceIndex": 12,
+        "sourceId": "global_voices",
+        "region": "GLOBAL",
+        "continent": "North America",
+        "country": "Dominican Republic",
+        "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "海地與多明尼加的雙邊關係屬於區域性社會文化議題，對台灣無直接影響。",
+          "en": "The bilateral relationship between Haiti and the Dominican Republic is a regional socio-cultural issue with no direct impact on Taiwan.",
+          "relevant": false
+        },
+        "publishedAt": "2026-12-24T08:00:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "海地與多明尼加：共享島嶼的複雜共存史",
+          "en": "Haiti and the Dominican Republic: A Complex History of Coexistence"
+        },
+        "summary": {
+          "zh": "儘管歷史糾葛複雜，海地與多明尼加兩國人民在日常生活中仍展現出包容與共存的韌性。",
+          "en": "Despite a complicated history, the daily lives of people in Haiti and the Dominican Republic demonstrate resilience, tolerance, and coexistence."
+        },
+        "content": {
+          "zh": "海地與多明尼加共同位於伊斯帕尼奧拉島上，兩國之間有著長久且複雜的歷史糾葛。然而，根據報導，儘管國家層面的外交關係時有摩擦，兩國民眾在日常生活中卻展現出驚人的包容力與共存能力。透過貿易、勞動與個人情感連結，普通民眾在邊境地區建立起一種超越政治對立的互動模式，這種基層的連結成為維持區域穩定的重要力量。 這篇報導探討了邊境地區的社會文化動態，強調了民間交流在緩解歷史仇恨中的作用。對於台灣而言，這類區域性的社會文化議題主要反映了特定地理區域的歷史發展與民族互動，與台灣的國家利益或外交政策並無直接關聯。台灣在觀察國際社會時，會關注此類區域穩定議題，但目前並無具體的傳導路徑影響台灣的經濟、安全或科技發展。",
+          "en": "Haiti and the Dominican Republic share the island of Hispaniola and have a long, complex history of conflict and cooperation. Despite political tensions, the daily lives of ordinary citizens in both countries reveal a surprising degree of tolerance and resilience. Through trade, labor, and personal bonds, people living in border regions have established patterns of coexistence that transcend political divisions. This report highlights the importance of grassroots interaction in mitigating historical grievances. For Taiwan, this is a regional socio-cultural issue that does not directly impact its national interests or foreign policy. While Taiwan monitors global regional stability, there is no direct transmission path from this situation to Taiwan's economic, security, or technological sectors."
+        },
+        "source": {
+          "id": "global_voices",
+          "name": "Global Voices",
+          "zh": "Global Voices",
+          "en": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+          "publishedAt": "2026-12-24T08:00:00+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "來源：Jude Pierre Louis／Global Voices〈Shared island, complex history: How Haiti and the Dominican Republic coexist〉，CC BY 3.0，經摘要改寫",
+          "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "attribution": "來源：Jude Pierre Louis／Global Voices〈Shared island, complex history: How Haiti and the Dominican Republic coexist〉，CC BY 3.0，經摘要改寫",
+          "author": "Jude Pierre Louis"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源：Jude Pierre Louis／Global Voices〈Shared island, complex history: How Haiti and the Dominican Republic coexist〉，CC BY 3.0，經摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-12",
+        "sourceIndex": 17,
+        "sourceId": "global_voices",
+        "region": "GLOBAL",
+        "continent": "Africa",
+        "country": "Nigeria",
+        "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "奈及利亞維基百科志工的在地化內容貢獻，屬於全球數位文化推廣，對台灣無直接影響。",
+          "en": "The efforts of Wikipedia volunteers in Nigeria to localize content are part of global digital cultural promotion, with no direct impact on Taiwan.",
+          "relevant": false
+        },
+        "publishedAt": "2026-12-23T16:06:07+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "奈及利亞維基百科志工提升國家數位能見度",
+          "en": "Wikipedia Volunteers in Nigeria Boost Digital Visibility"
+        },
+        "summary": {
+          "zh": "奈及利亞的維基百科志工積極上傳在地內容，確保奈及利亞的故事能由自己人講述，提升網路能見度。",
+          "en": "Wikipedia volunteers in Nigeria are actively uploading local content to ensure their stories are told by Nigerians, enhancing their online presence."
+        },
+        "content": {
+          "zh": "在奈及利亞，一群維基百科志工正致力於提升該國在網路上的能見度。他們認為，如果奈及利亞人自己不主動上傳圖片與內容，該國的歷史與文化將可能被他人詮釋，甚至被遺忘。透過在拉哥斯與阿布加等地的志工活動，他們積極將在地知識數位化，確保奈及利亞在網際網路的全球敘事中佔有一席之地。 這項倡議反映了全球數位平權與文化保存的趨勢，強調在地聲音在數位時代的重要性。對於台灣而言，這屬於全球數位文化推廣的範疇，雖然台灣同樣重視數位內容的在地化與國際傳播，但奈及利亞的此項活動對台灣的科技發展、經濟或安全並無直接影響。台灣在數位轉型與文化輸出方面有自己的策略，與此類區域性志工活動無直接的政策傳導路徑。",
+          "en": "In Nigeria, a group of Wikipedia volunteers is working to increase the country's digital visibility. They believe that if Nigerians do not document their own history and culture, their stories may be told by others or lost entirely. Through volunteer efforts in cities like Lagos and Abuja, they are digitizing local knowledge to ensure Nigeria has a voice in the global digital narrative. This initiative reflects a broader trend of digital equity and cultural preservation. For Taiwan, while the importance of localizing digital content is recognized, this specific activity in Nigeria does not have a direct impact on Taiwan's technological development, economy, or security. There is no direct transmission path to Taiwan's strategic interests."
+        },
+        "source": {
+          "id": "global_voices",
+          "name": "Global Voices",
+          "zh": "Global Voices",
+          "en": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+          "publishedAt": "2026-12-23T16:06:07+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "來源：Guest Contributor／Global Voices〈From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online〉，CC BY 3.0，經摘要改寫",
+          "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "attribution": "來源：Guest Contributor／Global Voices〈From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online〉，CC BY 3.0，經摘要改寫",
+          "author": "Guest Contributor"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "來源：Guest Contributor／Global Voices〈From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online〉，CC BY 3.0，經摘要改寫"
+        }
+      },
+      {
+        "id": "2026-12-25-13",
+        "sourceIndex": 16,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "NASA太空站的節慶活動屬於科學與文化交流，對台灣無直接影響。",
+          "en": "NASA's holiday celebrations on the International Space Station are scientific and cultural events with no direct impact on Taiwan.",
+          "relevant": false
+        },
+        "publishedAt": "2026-12-23T23:53:02+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "國際太空站上的聖誕節慶祝活動",
+          "en": "Christmas Celebrations in Low Earth Orbit"
+        },
+        "summary": {
+          "zh": "NASA太空人分享國際太空站上的節慶氛圍，展示太空人如何在繞行地球的同時慶祝各類節日。",
+          "en": "NASA astronauts shared the holiday atmosphere aboard the International Space Station, showcasing how crews celebrate various holidays while orbiting Earth."
+        },
+        "content": {
+          "zh": "美國國家航空暨太空總署(NASA)太空人安尼爾·梅農(Anil Menon)近日在社群媒體上分享了國際太空站(ISS)上的聖誕節慶祝氛圍。國際太空站的機組人員在繞行地球的過程中，會定期慶祝感恩節、聖誕節、光明節、新年以及各國的國定假日。這些活動不僅是太空人心理調適的一部分，也展現了國際合作在極端環境下的文化融合。 這類活動展示了太空探索中的人性化一面，以及國際太空站作為跨國合作平台的獨特角色。對於台灣而言，雖然台灣在太空科技領域持續發展並與國際接軌，但此類太空站的節慶活動屬於科學與文化交流的範疇，對台灣的科技供應鏈、國家安全或金融市場並無直接影響。台灣在太空領域的參與主要集中在衛星研發與技術合作，與此類太空站的日常節慶活動無直接的政策傳導路徑。",
+          "en": "NASA astronaut Anil Menon recently shared images of the holiday atmosphere aboard the International Space Station (ISS). Crews aboard the ISS regularly mark various holidays, including Thanksgiving, Christmas, Hanukkah, and New Year's, while orbiting the Earth every 90 minutes. These celebrations are an important part of the astronauts' psychological well-being and highlight the cultural integration within international space missions. While these activities showcase the human side of space exploration, they do not have a direct impact on Taiwan's technological supply chain, national security, or financial markets. Taiwan's involvement in space technology focuses on satellite development and technical cooperation, with no direct transmission path from these routine holiday celebrations."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "NASA",
+          "en": "NASA",
+          "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+          "publishedAt": "2026-12-23T23:53:02+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: NASA〈Christmas in Low Earth Orbit〉; summarised by TransBrief, not endorsed by NASA",
+          "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "attribution": "Source: NASA〈Christmas in Low Earth Orbit〉; summarised by TransBrief, not endorsed by NASA",
+          "author": "HQ Web Team"
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: NASA〈Christmas in Low Earth Orbit〉; summarised by TransBrief, not endorsed by NASA"
+        }
+      },
+      {
+        "id": "2026-12-25-14",
+        "sourceIndex": 13,
+        "sourceId": "govuk",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "英國的冬季病毒監測數據可作為台灣季節性流感與呼吸道疾病防疫政策的參考指標。",
+          "en": "UK winter virus surveillance data serves as a reference for Taiwan's seasonal influenza and respiratory disease prevention policies.",
+          "relevant": true
+        },
+        "publishedAt": "2026-12-24T22:00:03+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國發布最新冬季呼吸道病毒監測報告",
+          "en": "UK Releases Latest Winter Respiratory Virus Surveillance Data"
+        },
+        "summary": {
+          "zh": "英國衛生安全局公布2026至2027年度冬季呼吸道病毒監測數據，以強化公共衛生預警。",
+          "en": "The UK Health Security Agency has published its surveillance report for the 2026-2027 winter season to strengthen public health warnings."
+        },
+        "content": {
+          "zh": "英國衛生安全局(UKHSA)近日發布了最新的冬季病毒監測數據，針對2026至2027年冬季期間的呼吸道病毒傳播情況進行了詳細分析。該報告旨在監控包括流感、新冠病毒及其他常見呼吸道病原體的流行趨勢，為醫療系統提供預警，並協助制定相應的公共衛生應對措施。 隨著冬季進入高峰期，英國政府強調透過數據監測來調整疫苗接種策略與醫療資源分配的重要性。這份報告不僅涵蓋了病毒的傳播率，還分析了不同年齡層的感染風險，為醫療機構提供科學依據。透過即時的監測系統，英國衛生部門期望能有效降低病毒對高風險族群的衝擊，並維持醫療體系的運作效率，確保公眾在冬季期間的健康安全。",
+          "en": "The UK Health Security Agency (UKHSA) has released its latest surveillance data for the 2026-2027 winter season, providing a detailed analysis of respiratory virus transmission. The report monitors trends in influenza, COVID-19, and other common pathogens to provide early warnings for the healthcare system. As winter peaks, the UK government emphasizes the importance of data-driven strategies for vaccination and resource allocation. By analyzing infection rates across different age groups, the report offers a scientific basis for public health interventions. This real-time monitoring system aims to mitigate the impact of viruses on high-risk populations and ensure the resilience of the healthcare system during the winter months."
+        },
+        "source": {
+          "id": "govuk",
+          "name": "GOV.UK",
+          "zh": "GOV.UK",
+          "en": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+          "publishedAt": "2026-12-24T22:00:03+08:00",
+          "accessedAt": "2026-12-25T12:03:58+08:00",
+          "status": "verified",
+          "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+          "author": ""
+        },
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+          "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【無直接關聯】本版沒有安全與外交主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "finance": "【間接影響】「明年元月多項福國利民新措施上路 共享經濟成長果實」涉及貿易與市場動向，（行政院宣佈明年度將實施最低工資調漲、軍公教調薪及普發現金等重大惠民措施。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「經濟部智慧局公告「生成式人工智慧著作權指引1.0版」」關係到科技與供應鏈布局，（智慧局正式發布生成式AI著作權指引，針對業者訓練與使用者操作提供實務建議。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "本期國際新聞多集中於英國的公共衛生與食品檢測標準，以及美國的外交人道議題，對台灣的影響主要體現在國際貿易規範的參考與外交策略的觀察。"
+    },
+    "taiwanImpactEn": {
+      "security": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "finance": "[Indirect impact] This edition's story \"Multiple Livelihood Measures to Take Effect Next January to Share Economic Growth\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"IPO Announces Version 1.0 of Generative Artificial Intelligence Copyright Guidelines\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "The international news this period focuses on UK public health and food testing standards, as well as U.S. diplomatic humanitarian issues, with impacts on Taiwan primarily reflected in international trade standard references and observations of diplomatic strategies."
+    },
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "fallbackNote": "本版 14 則新聞均為本次時段新抓取並通過完整驗證。"
+  },
+  {
+    "editionDate": "2026-12-25",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-25T08:10:33+08:00",
     "date": "2026-12-25",
     "hook": "台灣將於2027年全面禁止廚餘養豬並強化防疫，經濟部發布生成式AI著作權指引，且勞動部預告多項育兒及勞動新制全面上路。",
