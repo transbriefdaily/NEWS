@@ -320,7 +320,7 @@ def render_home(data: dict) -> str:
     big=pick_home_big(data["newsList"]); hook_zh,hook_en=pick_hook(data["newsList"])
     lead_idx=story_index(data,big[0]) if big else 1
     rows="".join(card_html(data,x,True) for x in big)
-    brief=[{"zh":f"{x['title']['zh']}。{zh_summary(x)}","en":f"{x['title']['en']}. {x.get('summary',{}).get('en','')}"} for x in big]
+    brief=[{"title":x['title']['zh'],"titleEn":x['title']['en'],"region":"台灣區" if zone_of(x)=="taiwan" else "國際區","zhText":f"{x['title']['zh']}。{zh_summary(x)}","enText":f"{x['title']['en']}. {x.get('summary',{}).get('en','')}"} for x in big]
     brief_json=json.dumps(brief,ensure_ascii=False).replace("</","<\/")
     body=f"""<section class="hero hero-compact">{brand_block()}
 <a class="home-hook" href="news-{lead_idx}.html"><span class="home-hook-zh">{esc(hook_zh)}</span><span class="home-hook-en" lang="en">{esc(hook_en)}</span></a>
@@ -336,7 +336,7 @@ def render_zone(data: dict, zone: str) -> str:
     label="台灣區" if zone=="taiwan" else "國際區"; en="TAIWAN" if zone=="taiwan" else "INTERNATIONAL"
     start=story_index(data,items[0])-1 if items else 0
     body=f"""<section class="story-page story-page--wide">{brand_block()}<p class="eyebrow page-title-eyebrow">{label} · {en}</p>
-<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-lang="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-lang="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-end="{start+len(items)}" data-play-lang="zh">▶ 播放中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{start}" data-play-end="{start+len(items)}" data-play-lang="en">▶ Play in English</button>{YESTERDAY_LINK}</div>
 {folded_section(data,items,label,zone+"-more")}</section>"""
     return page_shell(f"譯界簡報 TransBrief｜{label}",f"{label}{len(items)}則詳細新聞。",body,zone,f"/{zone}.html",data["editionDate"])
 
@@ -355,8 +355,8 @@ def render_story(data: dict, idx: int, item: dict) -> str:
   <h1>{esc(item["title"]["zh"])}</h1>
   {fallback_note}
   <div class="play-all">
-    <button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-lang="zh">▶ 中文</button>
-    <button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-lang="en">▶ English</button>{YESTERDAY_LINK}
+    <button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-end="{idx}" data-play-lang="zh">▶ 中文</button>
+    <button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-end="{idx}" data-play-lang="en">▶ English</button>{YESTERDAY_LINK}
   </div>
   <div class="article-block">{speech_paragraphs(item["content"]["zh"])}</div>
   <details class="english-fold" lang="en" open><summary>英文原文（本站取得內容）：{esc(item["title"]["en"])}</summary>

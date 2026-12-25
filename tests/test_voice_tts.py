@@ -1,0 +1,18 @@
+import pathlib, unittest
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+class VoiceTtsTest(unittest.TestCase):
+    def test_no_mp3_fallback(self):
+        for name in ("app.js","app.min.js"):
+            s=(ROOT/name).read_text()
+            self.assertNotIn("assets/audio",s);self.assertNotIn(".mp3",s);self.assertNotIn("new Audio",s)
+            self.assertIn("speechSynthesis",s);self.assertIn("EN_RATE_FACTOR=0.85",s)
+    def test_single_toggle_handler(self):
+        s=(ROOT/"app.js").read_text()
+        self.assertEqual(s.count("toggleBtn?.addEventListener"),1)
+    def test_generate_audio_retired(self):
+        s=(ROOT/"generate_audio.py").read_text()
+        self.assertIn("Retired",s);self.assertNotIn("edge_tts",s)
+    def test_play_ranges_and_brief_titles(self):
+        s=(ROOT/"build_site.py").read_text()
+        self.assertIn("data-play-end",s);self.assertIn('"zhText":f"{x',s)
+if __name__=="__main__":unittest.main()
