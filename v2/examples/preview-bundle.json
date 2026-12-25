@@ -2,66 +2,254 @@
   "sources": [
     {
       "schemaVersion": "2.0",
-      "sourceId": "tw-gov",
+      "sourceId": "moa",
       "name": {
-        "zh": "測試來源",
-        "en": "Test Source"
+        "zh": "農業部",
+        "en": "Ministry of Agriculture"
       },
       "zone": "taiwan",
-      "feedUrl": "https://tw-gov.example.gov/feed",
+      "feedUrl": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri",
       "allowedHosts": [
-        "tw-gov.example.gov"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源",
-        "verifiedAt": "2026-12-01T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "intl-gov",
-      "name": {
-        "zh": "測試來源",
-        "en": "Test Source"
-      },
-      "zone": "international",
-      "feedUrl": "https://intl-gov.example.gov/feed",
-      "allowedHosts": [
-        "intl-gov.example.gov"
-      ],
-      "license": {
-        "level": "green",
-        "usage": "summary",
-        "url": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源",
-        "verifiedAt": "2026-12-01T00:00:00+08:00",
-        "expiresAt": null
-      },
-      "enabled": true
-    },
-    {
-      "schemaVersion": "2.0",
-      "sourceId": "tw-yellow",
-      "name": {
-        "zh": "測試來源",
-        "en": "Test Source"
-      },
-      "zone": "taiwan",
-      "feedUrl": "https://tw-yellow.example.gov/feed",
-      "allowedHosts": [
-        "tw-yellow.example.gov"
+        "www.moa.gov.tw",
+        "moa.gov.tw"
       ],
       "license": {
         "level": "yellow",
         "usage": "facts_only",
-        "url": "https://tw-yellow.example.gov/license",
-        "attribution": "資料來源：測試來源",
-        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "url": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "只用事實並自撰摘要，註明農業部來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moea",
+      "name": {
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
+      "allowedHosts": [
+        "www.moea.gov.tw",
+        "moea.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mol",
+      "name": {
+        "zh": "勞動部",
+        "en": "Ministry of Labor"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mol.gov.tw/1607/1632/1633/RssList",
+      "allowedHosts": [
+        "www.mol.gov.tw",
+        "mol.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://data.gov.tw/license",
+        "attribution": "只用事實並自撰摘要，註明勞動部來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mohw",
+      "name": {
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mohw.gov.tw/rss-16-1.html",
+      "allowedHosts": [
+        "www.mohw.gov.tw",
+        "mohw.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw_ey",
+      "name": {
+        "zh": "行政院",
+        "en": "Executive Yuan"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3",
+      "allowedHosts": [
+        "www.ey.gov.tw",
+        "ey.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "state_dept",
+      "name": {
+        "zh": "美國國務院",
+        "en": "U.S. Department of State"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "allowedHosts": [
+        "www.state.gov",
+        "state.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.state.gov/copyright-information",
+        "attribution": "註明美國國務院，第三方照片除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "beehive",
+      "name": {
+        "zh": "紐西蘭政府 Beehive",
+        "en": "Beehive (New Zealand Government)"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.beehive.govt.nz/rss.xml",
+      "allowedHosts": [
+        "www.beehive.govt.nz",
+        "beehive.govt.nz"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.beehive.govt.nz/copyright",
+        "attribution": "只用事實並自撰摘要，準確並註明 Beehive 來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "govuk",
+      "name": {
+        "zh": "英國政府",
+        "en": "GOV.UK"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.gov.uk/search/news-and-communications.atom",
+      "allowedHosts": [
+        "www.gov.uk",
+        "gov.uk"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Open Government Licence v3.0 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "nasa",
+      "name": {
+        "zh": "美國國家航空暨太空總署",
+        "en": "NASA"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.nasa.gov/news-release/feed/",
+      "allowedHosts": [
+        "www.nasa.gov",
+        "nasa.gov"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "只用事實並自撰摘要，註明 NASA，第三方素材除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "dol",
+      "name": {
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.dol.gov/rss/releases.xml",
+      "allowedHosts": [
+        "www.dol.gov",
+        "dol.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "註明美國勞工部，第三方內容除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "global_voices",
+      "name": {
+        "zh": "全球之聲",
+        "en": "Global Voices"
+      },
+      "zone": "international",
+      "feedUrl": "https://globalvoices.org/feed/",
+      "allowedHosts": [
+        "globalvoices.org",
+        "www.globalvoices.org",
+        "zht.globalvoices.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "CC BY，作者署名置於文首",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
         "expiresAt": null
       },
       "enabled": true
@@ -71,26 +259,26 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-1",
-      "sourceId": "tw-gov",
+      "sourceId": "moa",
       "sourceIndex": 1,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 1",
-      "originalUrl": "https://tw-gov.example.gov/news/1",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+      "publishedAt": "2026-12-24T00:00:00+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
-      "licenseLevel": "green",
+      "licenseLevel": "yellow",
       "dedupeKey": "taiwan-1",
       "originalSummary": "Original summary"
     },
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-2",
-      "sourceId": "tw-gov",
+      "sourceId": "moea",
       "sourceIndex": 2,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 2",
-      "originalUrl": "https://tw-gov.example.gov/news/2",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124954",
+      "publishedAt": "2026-12-24T17:45:00+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "taiwan-2",
@@ -99,26 +287,26 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-3",
-      "sourceId": "tw-gov",
+      "sourceId": "mol",
       "sourceIndex": 3,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 3",
-      "originalUrl": "https://tw-gov.example.gov/news/3",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+      "publishedAt": "2026-12-23T23:30:39+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
-      "licenseLevel": "green",
+      "licenseLevel": "yellow",
       "dedupeKey": "taiwan-3",
       "originalSummary": "Original summary"
     },
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-4",
-      "sourceId": "tw-gov",
+      "sourceId": "mohw",
       "sourceIndex": 4,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 4",
-      "originalUrl": "https://tw-gov.example.gov/news/4",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+      "publishedAt": "2026-12-24T13:52:00+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "taiwan-4",
@@ -127,12 +315,12 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-5",
-      "sourceId": "tw-gov",
+      "sourceId": "moea",
       "sourceIndex": 5,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 5",
-      "originalUrl": "https://tw-gov.example.gov/news/5",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124955",
+      "publishedAt": "2026-12-24T18:45:00+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "taiwan-5",
@@ -141,12 +329,12 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-6",
-      "sourceId": "tw-gov",
+      "sourceId": "tw_ey",
       "sourceIndex": 6,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 6",
-      "originalUrl": "https://tw-gov.example.gov/news/6",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.ey.gov.tw/Page/9277F759E41CCD91//677ed44d-ffea-4871-b1d2-5907f2dc3c08",
+      "publishedAt": "2026-12-24T17:14:42+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "taiwan-6",
@@ -155,26 +343,26 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-taiwan-7",
-      "sourceId": "tw-gov",
+      "sourceId": "mol",
       "sourceIndex": 7,
       "zone": "taiwan",
       "originalTitle": "Original taiwan 7",
-      "originalUrl": "https://tw-gov.example.gov/news/7",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+      "publishedAt": "2026-12-24T00:14:34+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
-      "licenseLevel": "green",
+      "licenseLevel": "yellow",
       "dedupeKey": "taiwan-7",
       "originalSummary": "Original summary"
     },
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-1",
-      "sourceId": "intl-gov",
+      "sourceId": "state_dept",
       "sourceIndex": 1,
       "zone": "international",
       "originalTitle": "Original international 1",
-      "originalUrl": "https://intl-gov.example.gov/news/1",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+      "publishedAt": "2026-12-25T00:40:39+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "international-1",
@@ -183,26 +371,26 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-2",
-      "sourceId": "intl-gov",
+      "sourceId": "beehive",
       "sourceIndex": 2,
       "zone": "international",
       "originalTitle": "Original international 2",
-      "originalUrl": "https://intl-gov.example.gov/news/2",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+      "publishedAt": "2026-12-24T08:11:16+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
-      "licenseLevel": "green",
+      "licenseLevel": "yellow",
       "dedupeKey": "international-2",
       "originalSummary": "Original summary"
     },
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-3",
-      "sourceId": "intl-gov",
+      "sourceId": "govuk",
       "sourceIndex": 3,
       "zone": "international",
       "originalTitle": "Original international 3",
-      "originalUrl": "https://intl-gov.example.gov/news/3",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+      "publishedAt": "2026-12-24T20:04:49+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "international-3",
@@ -211,12 +399,12 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-4",
-      "sourceId": "intl-gov",
+      "sourceId": "state_dept",
       "sourceIndex": 4,
       "zone": "international",
       "originalTitle": "Original international 4",
-      "originalUrl": "https://intl-gov.example.gov/news/4",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+      "publishedAt": "2026-12-24T00:33:24+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "international-4",
@@ -225,26 +413,26 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-5",
-      "sourceId": "intl-gov",
+      "sourceId": "nasa",
       "sourceIndex": 5,
       "zone": "international",
       "originalTitle": "Original international 5",
-      "originalUrl": "https://intl-gov.example.gov/news/5",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "publishedAt": "2026-12-24T00:02:41+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
-      "licenseLevel": "green",
+      "licenseLevel": "yellow",
       "dedupeKey": "international-5",
       "originalSummary": "Original summary"
     },
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-6",
-      "sourceId": "intl-gov",
+      "sourceId": "dol",
       "sourceIndex": 6,
       "zone": "international",
       "originalTitle": "Original international 6",
-      "originalUrl": "https://intl-gov.example.gov/news/6",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
+      "publishedAt": "2026-12-23T20:00:00+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "international-6",
@@ -253,12 +441,12 @@
     {
       "schemaVersion": "2.0",
       "candidateId": "c-international-7",
-      "sourceId": "intl-gov",
+      "sourceId": "global_voices",
       "sourceIndex": 7,
       "zone": "international",
       "originalTitle": "Original international 7",
-      "originalUrl": "https://intl-gov.example.gov/news/7",
-      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "originalUrl": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+      "publishedAt": "2026-12-24T04:51:26+08:00",
       "fetchedAt": "2026-12-25T06:15:00+08:00",
       "licenseLevel": "green",
       "dedupeKey": "international-7",
@@ -272,7 +460,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-1",
       "sourceIndex": 1,
-      "sourceId": "tw-gov",
+      "sourceId": "moa",
       "zone": "taiwan",
       "category": {
         "zh": "能源與物價",
@@ -299,13 +487,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "農業部",
+          "en": "Ministry of Agriculture"
         },
-        "url": "https://tw-gov.example.gov/news/1",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+        "publishedAt": "2026-12-24T00:00:00+08:00",
+        "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "資料來源：農業部（Ministry of Agriculture）；只用事實並自撰摘要，註明農業部來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -323,7 +511,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-2",
       "sourceIndex": 2,
-      "sourceId": "tw-gov",
+      "sourceId": "moea",
       "zone": "taiwan",
       "category": {
         "zh": "科技與供應鏈",
@@ -350,13 +538,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "經濟部",
+          "en": "Ministry of Economic Affairs"
         },
-        "url": "https://tw-gov.example.gov/news/2",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124954",
+        "publishedAt": "2026-12-24T17:45:00+08:00",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（Ministry of Economic Affairs）；依政府資料開放授權條款－第1版利用，註明來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -374,7 +562,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-3",
       "sourceIndex": 3,
-      "sourceId": "tw-gov",
+      "sourceId": "mol",
       "zone": "taiwan",
       "category": {
         "zh": "健康與社會",
@@ -401,13 +589,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "勞動部",
+          "en": "Ministry of Labor"
         },
-        "url": "https://tw-gov.example.gov/news/3",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+        "publishedAt": "2026-12-23T23:30:39+08:00",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（Ministry of Labor）；只用事實並自撰摘要，註明勞動部來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -425,7 +613,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-4",
       "sourceIndex": 4,
-      "sourceId": "tw-gov",
+      "sourceId": "mohw",
       "zone": "taiwan",
       "category": {
         "zh": "健康與社會",
@@ -452,13 +640,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare"
         },
-        "url": "https://tw-gov.example.gov/news/4",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+        "publishedAt": "2026-12-24T13:52:00+08:00",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（Ministry of Health and Welfare）；依政府資料開放授權條款－第1版利用，註明來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -476,7 +664,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-5",
       "sourceIndex": 5,
-      "sourceId": "tw-gov",
+      "sourceId": "moea",
       "zone": "taiwan",
       "category": {
         "zh": "金融與貿易",
@@ -503,13 +691,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "經濟部",
+          "en": "Ministry of Economic Affairs"
         },
-        "url": "https://tw-gov.example.gov/news/5",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124955",
+        "publishedAt": "2026-12-24T18:45:00+08:00",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（Ministry of Economic Affairs）；依政府資料開放授權條款－第1版利用，註明來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -527,7 +715,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-6",
       "sourceIndex": 6,
-      "sourceId": "tw-gov",
+      "sourceId": "tw_ey",
       "zone": "taiwan",
       "category": {
         "zh": "氣候與災害",
@@ -554,13 +742,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "行政院",
+          "en": "Executive Yuan"
         },
-        "url": "https://tw-gov.example.gov/news/6",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//677ed44d-ffea-4871-b1d2-5907f2dc3c08",
+        "publishedAt": "2026-12-24T17:14:42+08:00",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（Executive Yuan）；依政府資料開放授權條款－第1版利用，註明來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -578,7 +766,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-taiwan-7",
       "sourceIndex": 7,
-      "sourceId": "tw-gov",
+      "sourceId": "mol",
       "zone": "taiwan",
       "category": {
         "zh": "健康與社會",
@@ -605,13 +793,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "勞動部",
+          "en": "Ministry of Labor"
         },
-        "url": "https://tw-gov.example.gov/news/7",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://tw-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+        "publishedAt": "2026-12-24T00:14:34+08:00",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（Ministry of Labor）；只用事實並自撰摘要，註明勞動部來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -629,7 +817,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-1",
       "sourceIndex": 1,
-      "sourceId": "intl-gov",
+      "sourceId": "state_dept",
       "zone": "international",
       "category": {
         "zh": "安全與外交",
@@ -656,13 +844,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "美國國務院",
+          "en": "U.S. Department of State"
         },
-        "url": "https://intl-gov.example.gov/news/1",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+        "publishedAt": "2026-12-25T00:40:39+08:00",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "資料來源：美國國務院（U.S. Department of State）；註明美國國務院，第三方照片除外；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -680,7 +868,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-2",
       "sourceIndex": 2,
-      "sourceId": "intl-gov",
+      "sourceId": "beehive",
       "zone": "international",
       "category": {
         "zh": "金融與貿易",
@@ -707,13 +895,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "紐西蘭政府 Beehive",
+          "en": "Beehive (New Zealand Government)"
         },
-        "url": "https://intl-gov.example.gov/news/2",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+        "publishedAt": "2026-12-24T08:11:16+08:00",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "資料來源：紐西蘭政府 Beehive（Beehive (New Zealand Government)）；只用事實並自撰摘要，準確並註明 Beehive 來源；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -731,7 +919,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-3",
       "sourceIndex": 3,
-      "sourceId": "intl-gov",
+      "sourceId": "govuk",
       "zone": "international",
       "category": {
         "zh": "安全與外交",
@@ -758,13 +946,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "英國政府",
+          "en": "GOV.UK"
         },
-        "url": "https://intl-gov.example.gov/news/3",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+        "publishedAt": "2026-12-24T20:04:49+08:00",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "資料來源：英國政府（GOV.UK）；Open Government Licence v3.0 署名；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -782,7 +970,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-4",
       "sourceIndex": 4,
-      "sourceId": "intl-gov",
+      "sourceId": "state_dept",
       "zone": "international",
       "category": {
         "zh": "安全與外交",
@@ -809,13 +997,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "美國國務院",
+          "en": "U.S. Department of State"
         },
-        "url": "https://intl-gov.example.gov/news/4",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+        "publishedAt": "2026-12-24T00:33:24+08:00",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "資料來源：美國國務院（U.S. Department of State）；註明美國國務院，第三方照片除外；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -833,7 +1021,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-5",
       "sourceIndex": 5,
-      "sourceId": "intl-gov",
+      "sourceId": "nasa",
       "zone": "international",
       "category": {
         "zh": "科技與供應鏈",
@@ -860,13 +1048,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "美國國家航空暨太空總署",
+          "en": "NASA"
         },
-        "url": "https://intl-gov.example.gov/news/5",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "publishedAt": "2026-12-24T00:02:41+08:00",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "資料來源：美國國家航空暨太空總署（NASA）；只用事實並自撰摘要，註明 NASA，第三方素材除外；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -884,7 +1072,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-6",
       "sourceIndex": 6,
-      "sourceId": "intl-gov",
+      "sourceId": "dol",
       "zone": "international",
       "category": {
         "zh": "金融與貿易",
@@ -911,13 +1099,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "美國勞工部",
+          "en": "U.S. Department of Labor"
         },
-        "url": "https://intl-gov.example.gov/news/6",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "資料來源：美國勞工部（U.S. Department of Labor）；註明美國勞工部，第三方內容除外；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",
@@ -935,7 +1123,7 @@
       "editionId": "2026-12-25-0700",
       "candidateId": "c-international-7",
       "sourceIndex": 7,
-      "sourceId": "intl-gov",
+      "sourceId": "global_voices",
       "zone": "international",
       "category": {
         "zh": "文化與生活",
@@ -962,13 +1150,13 @@
       },
       "source": {
         "name": {
-          "zh": "測試來源",
-          "en": "Test Source"
+          "zh": "全球之聲",
+          "en": "Global Voices"
         },
-        "url": "https://intl-gov.example.gov/news/7",
-        "publishedAt": "2026-12-25T06:00:00+08:00",
-        "licenseUrl": "https://intl-gov.example.gov/license",
-        "attribution": "資料來源：測試來源"
+        "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+        "publishedAt": "2026-12-24T04:51:26+08:00",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "資料來源：全球之聲（Global Voices）；CC BY，作者署名置於文首；本頁為 TransBrief 摘要改寫"
       },
       "verification": {
         "status": "verified",

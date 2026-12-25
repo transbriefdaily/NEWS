@@ -9,3 +9,13 @@
 GA4 Measurement ID 由設定注入，不寫死在程式；未設定時只記錄 dataLayer 事件，不載入 GA。事件包含 scroll_50、scroll_bottom、audio_play、social_click。
 
 安全：所有新聞文字 HTML 跳脫，JSON-LD 跳脫 `<`、`>`、`&`，避免 `</script>` 注入。
+
+## 正式站比對後補齊（2026-12-25）
+
+- 頁首與首頁 YouTube 大訂閱按鈕；FB／IG 只放頁尾 34px 小圖示，電子報與支持／捐贈為文字連結。
+- Portaly 支持連結經正式站支持頁與 repo 查證：https://portaly.cc/transbriefdaily/support
+- 頁尾電子報訂閱表單、分享這一頁／分享這則、跳至主要內容、品牌印章與浮水印文字。
+- 台灣區／國際區／今日新聞前 3 則大卡、其餘折疊展開；英文折疊；新聞頁上一則／下一則。
+- 播放器改 compact fixed-height 52px 底部 bar，預設隱藏，含播放／暫停、跳則、上一則、下一則、速度、語言、停止與進度；手機一列不換行，不隨字體放大。
+- 預覽資料改用正式版真實來源名稱、原文 URL、授權與署名，不再顯示「測試來源」。
+- SEO 補 canonical、keywords、robots、Open Graph、Twitter card、NewsMediaOrganization／NewsArticle JSON-LD、robots.txt、icon.svg；GA 事件補 stay_5_seconds、story_open、share_click。

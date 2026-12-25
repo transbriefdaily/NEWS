@@ -2,145 +2,410 @@
 
 只用標準函式庫。所有外部文字先跳脫；JSON-LD 另外跳脫 </script>。
 缺原文連結、7+7 不完整、GA4 ID 格式錯誤時直接失敗，不產生半成品。
+版面對齊正式站：YouTube 大訂閱按鈕、FB/IG 頁尾小圖示、Portaly 支持、
+電子報表單、分享、折疊展開、英文折疊、上一頁/下一頁、compact 播放器。
 """
 from __future__ import annotations
 import html, json, re
 from pathlib import Path
-from typing import Any, Mapping
+from typing import Any, Mapping, Sequence
 from xml.sax.saxutils import escape as xml_escape
 
-BRAND_ZH="譯界簡報"; BRAND_EN="TransBrief"
-NAV=[("index.html","首頁"),("taiwan.html","台灣區"),("international.html","國際區"),("today.html","今日新聞"),("yesterday.html","昨日短片"),("support.html","支持"),("font.html","字體")]
-GA_RE=re.compile(r"^G-[A-Z0-9]{6,20}$")
+BRAND_ZH = "譯界簡報"; BRAND_EN = "TransBrief"
+YOUTUBE_URL = "https://www.youtube.com/@TransBriefDaily"
+YOUTUBE_SUBSCRIBE_URL = "https://www.youtube.com/@TransBriefDaily?sub_confirmation=1"
+FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61597968384284"
+INSTAGRAM_URL = "https://www.instagram.com/transbrief/"
+SUBSTACK_URL = "https://transbriefdaily.substack.com"
+PORTALY_URL = "https://portaly.cc/transbriefdaily/support"
+NAV = [("index.html","首頁"),("taiwan.html","台灣區"),("international.html","國際區"),
+       ("today.html","今日新聞"),("yesterday.html","昨日短片"),("support.html","支持")]
+GA_RE = re.compile(r"^G-[A-Z0-9]{6,20}$")
+SEO_KEYWORDS = "台灣新聞,國際新聞,TransBrief,譯界簡報,台灣影響,雙語新聞"
 
-def esc(v:Any)->str: return html.escape(str(v),quote=True)
-def json_ld(data:Mapping[str,Any])->str:
-    return json.dumps(data,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
+def esc(v: Any) -> str: return html.escape(str(v), quote=True)
+def json_ld(data: Mapping[str, Any]) -> str:
+    return json.dumps(data, ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
 
-def validate_site_input(bundle:Mapping[str,Any],config:Mapping[str,Any])->list[str]:
-    errors=[]; stories=bundle.get("stories",[]); edition=bundle.get("edition",{})
-    tw=[s for s in stories if s.get("zone")=="taiwan"]; intl=[s for s in stories if s.get("zone")=="international"]
-    if len(tw)!=7 or len(intl)!=7: errors.append(f"必須台灣7+國際7，目前{len(tw)}+{len(intl)}")
+def validate_site_input(bundle: Mapping[str, Any], config: Mapping[str, Any]) -> list[str]:
+    errors = []; stories = bundle.get("stories", [])
+    tw = [s for s in stories if s.get("zone") == "taiwan"]
+    intl = [s for s in stories if s.get("zone") == "international"]
+    if len(tw) != 7 or len(intl) != 7:
+        errors.append(f"必須台灣7+國際7，目前{len(tw)}+{len(intl)}")
     for s in stories:
-        if not s.get("source",{}).get("url"): errors.append(f"{s.get('storyId')} 缺原文連結")
-        if not s.get("source",{}).get("licenseUrl"): errors.append(f"{s.get('storyId')} 缺授權連結")
-    ga=config.get("ga4MeasurementId")
+        src = s.get("source", {})
+        if not src.get("url"): errors.append(f"{s.get('storyId')} 缺原文連結")
+        if not src.get("licenseUrl"): errors.append(f"{s.get('storyId')} 缺授權連結")
+        if not src.get("name", {}).get("zh"): errors.append(f"{s.get('storyId')} 缺來源名稱")
+        if src.get("name", {}).get("zh") == "測試來源":
+            errors.append(f"{s.get('storyId')} 不得使用測試來源")
+    ga = config.get("ga4MeasurementId")
     if ga and not GA_RE.fullmatch(str(ga)): errors.append("GA4 Measurement ID 格式錯誤")
-    if not config.get("siteUrl","").startswith("https://"): errors.append("siteUrl 必須是 HTTPS")
+    if not config.get("siteUrl", "").startswith("https://"):
+        errors.append("siteUrl 必須是 HTTPS")
     return errors
 
-CSS="""
-:root{--bg:#07111f;--panel:#0e1d31;--panel2:#12263f;--text:#f4f7fb;--muted:#b8c6d8;--accent:#7dd3fc;--line:#24425f;--fs:18px}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#07111f,#0a1830);color:var(--text);font-family:system-ui,-apple-system,'Noto Sans TC',sans-serif;font-size:var(--fs);line-height:1.65}
-a{color:var(--accent)}header{position:sticky;top:0;background:rgba(7,17,31,.96);border-bottom:1px solid var(--line);z-index:5}
-.wrap{max-width:1120px;margin:auto;padding:0 20px}.brand{padding:18px 0 8px;color:var(--accent);font-size:clamp(30px,5vw,52px);font-weight:900;letter-spacing:.02em}.brand small{display:block;font-size:.42em;letter-spacing:.18em}
-nav{display:flex;gap:8px;overflow:auto;padding:10px 0 16px}nav a{white-space:nowrap;text-decoration:none;color:var(--text);border:1px solid var(--line);padding:7px 14px;border-radius:999px}nav a.active{background:var(--accent);color:#062033;font-weight:800}
-main{padding:28px 0 110px}.hook{font-size:clamp(26px,4vw,44px);line-height:1.35;font-weight:900;margin:12px 0}.hook-en{color:var(--muted);font-size:20px}.updated{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:24px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
-.card.featured{grid-column:span 2}.meta{color:var(--accent);font-weight:700;font-size:15px}.card h2,.card h3{line-height:1.4;margin:8px 0}.en{color:var(--muted)}.impact{border-left:4px solid var(--accent);background:rgba(125,211,252,.08);padding:12px 14px;border-radius:10px;margin:16px 0}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}button,.btn{border:1px solid var(--line);background:#173653;color:var(--text);border-radius:999px;padding:9px 15px;font-size:16px;cursor:pointer;text-decoration:none}
-.player{position:fixed;left:0;right:0;bottom:0;background:#0b1b2e;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:center;z-index:10}.player button{white-space:nowrap}.player span{max-width:420px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--muted)}.social{display:flex;gap:12px;flex-wrap:wrap}.big{font-size:22px;font-weight:800}
-@media(max-width:720px){.grid{grid-template-columns:1fr}.card.featured{grid-column:span 1}.wrap{padding:0 14px}main{padding-top:18px}.player{justify-content:flex-start;overflow:auto}}
+CSS = """
+:root{--bg:#07111f;--panel:#0e1d31;--panel2:#12263f;--text:#f4f7fb;--muted:#b8c6d8;--accent:#7dd3fc;--line:#24425f;--fs:18px;--player-h:52px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#07111f,#0a1830);color:var(--text);font-family:system-ui,-apple-system,'Noto Sans TC',sans-serif;font-size:var(--fs);line-height:1.65;padding-bottom:var(--player-h)}
+a{color:var(--accent)}header{position:sticky;top:0;background:rgba(7,17,31,.97);border-bottom:1px solid var(--line);z-index:20}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:12px;top:12px;background:#fff;color:#000;padding:8px;z-index:99}
+.brand-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 0 4px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--accent);font-size:clamp(28px,4.6vw,48px);font-weight:900;line-height:1.1}
+.brand small{display:block;font-size:13px;letter-spacing:.16em;color:var(--muted)}
+.seal{display:grid;place-items:center;width:52px;height:52px;border:2px solid var(--accent);border-radius:14px;font-size:30px;flex:none}
+.yt-big{display:inline-flex;align-items:center;gap:8px;background:#ff0033;color:#fff!important;text-decoration:none;font-weight:900;font-size:20px;padding:12px 22px;border-radius:999px;box-shadow:0 8px 24px rgba(255,0,51,.35)}
+.yt-big:hover{filter:brightness(1.12)}
+.share-button{margin-left:auto}
+nav{display:flex;gap:8px;overflow:auto;padding:10px 0 14px}nav a,nav button{white-space:nowrap;text-decoration:none;color:var(--text);border:1px solid var(--line);background:transparent;padding:7px 14px;border-radius:999px;font-size:16px;cursor:pointer}
+nav a.active{background:var(--accent);color:#062033;font-weight:800}
+main{padding:24px 0 44px}.hook{font-size:clamp(25px,4vw,42px);line-height:1.35;font-weight:900;margin:10px 0}
+.hook-en{color:var(--muted);font-size:19px}.updated,.muted{color:var(--muted)}
+.hero-actions,.entries{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.entries a{border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--text);background:rgba(125,211,252,.07);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.card.featured{grid-column:span 2}.meta{color:var(--accent);font-weight:700;font-size:15px}
+.card h2,.card h3{line-height:1.4;margin:8px 0}.card h2 a{color:var(--text);text-decoration:none}
+.en{color:var(--muted)}.impact{border-left:4px solid var(--accent);background:rgba(125,211,252,.08);padding:12px 14px;border-radius:10px;margin:16px 0}
+.source-line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.source-name{font-weight:900;color:var(--text);background:rgba(125,211,252,.14);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.license{color:var(--muted);font-size:14px}
+details.english-fold{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+details.english-fold summary{cursor:pointer;color:var(--muted);font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+button,.btn{border:1px solid var(--line);background:#173653;color:var(--text);border-radius:999px;padding:9px 15px;font-size:16px;cursor:pointer;text-decoration:none}
+.big{font-size:21px;font-weight:900;padding:12px 22px}
+.folded[hidden]{display:none}.expand-more{margin:18px 0;font-weight:900}
+.pagination{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0}
+.pagination a{border:1px solid var(--line);border-radius:999px;padding:9px 16px;text-decoration:none;color:var(--text)}
+.support-panel{border:1px solid var(--line);border-radius:20px;padding:24px;background:linear-gradient(160deg,var(--panel2),var(--panel))}
+footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--muted)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.social-icons{display:flex;gap:10px;align-items:center;margin-top:14px}
+.social-icons a.icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;text-decoration:none;color:var(--text);font-weight:900;font-size:16px;flex:none}
+.social-icons a.text-link{font-size:15px}
+.newsletter-form{display:flex;gap:8px;flex-wrap:wrap}.newsletter-form input{padding:10px 12px;border-radius:999px;border:1px solid var(--line);min-width:210px;font-size:16px}
+.player{position:fixed;left:0;right:0;bottom:0;height:var(--player-h);max-height:var(--player-h);background:#0b1b2e;border-top:1px solid var(--line);padding:6px 10px;display:flex;gap:6px;align-items:center;justify-content:center;z-index:30;font-size:13px;flex-wrap:nowrap;overflow:hidden}
+.player[hidden]{display:none}
+.player button,.player select{height:36px;min-height:36px;padding:4px 10px;font-size:13px;white-space:nowrap;flex:none;border-radius:999px}
+.player .player-main{width:40px;padding:4px 0;font-size:16px}
+.player-info{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 auto}
+#player-title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px;font-size:13px}
+#player-meta{color:var(--muted);white-space:nowrap;font-size:12px}
+#player-progress{flex:1 1 90px;min-width:50px;max-width:220px;height:20px}
+.watermark{position:fixed;right:14px;bottom:calc(var(--player-h) + 10px);opacity:.14;font-weight:900;color:var(--accent);pointer-events:none;z-index:1;font-size:15px}
+@media(max-width:720px){
+ .grid{grid-template-columns:1fr}.card.featured{grid-column:span 1}.wrap{padding:0 14px}
+ .brand{font-size:27px}.seal{width:42px;height:42px;font-size:24px}.yt-big{font-size:17px;padding:10px 16px}
+ .share-button{margin-left:0}.footer-grid{grid-template-columns:1fr}
+ .player{justify-content:flex-start;padding:6px 8px;gap:5px}
+ .player button,.player select{height:34px;min-height:34px;padding:3px 8px;font-size:12px}
+ #player-title{max-width:76px}#player-meta{display:none}#player-progress{display:none}
+ #player-jump{max-width:64px}
+}
 """
 
-JS="""
-const Player=(()=>{let state='idle',queue=[],idx=0,lang='zh',rate=1,page=document.body.dataset.page||'';
-function speakNext(){if(idx>=queue.length){state='idle';setLabel('本版播放完成');return;}
- const u=new SpeechSynthesisUtterance(queue[idx]);u.lang=lang==='zh'?'zh-TW':'en-US';u.rate=lang==='en'?rate*0.85:rate;
- u.onend=()=>{idx++;speakNext();};speechSynthesis.speak(u);state='playing';setLabel(queue[idx].slice(0,42));}
-function setLabel(t){const e=document.getElementById('player-label');if(e)e.textContent=t;}
-function play(texts,l,r=1){speechSynthesis.cancel();queue=texts;idx=0;lang=l;rate=r;speakNext();track('audio_play',{language:l,page});}
-function toggle(){if(state==='playing'){speechSynthesis.pause();state='paused';setLabel('已暫停');}else if(state==='paused'){speechSynthesis.resume();state='playing';setLabel('繼續播放');}}
-function stop(){speechSynthesis.cancel();state='idle';queue=[];idx=0;setLabel('已停止');}
-return{play,toggle,stop,get state(){return state}}})();
+JS = """
+const Tracks=JSON.parse(document.getElementById('playlist-data')?.textContent||'[]');
+const Player=(()=>{let state='idle',idx=0,lang='zh',rate=1,queue=[];
+ const el=id=>document.getElementById(id);
+ function label(){const t=Tracks[idx];if(el('player-title'))el('player-title').textContent=t?t.title[lang]:'本版新聞';
+  if(el('player-meta'))el('player-meta').textContent=Tracks.length?`${idx+1}／${Tracks.length} · ${lang==='zh'?'中文':'English'}`:'';
+  if(el('player-jump'))el('player-jump').value=String(idx);
+  if(el('player-toggle'))el('player-toggle').textContent=state==='playing'?'⏸':'▶';}
+ function speak(){if(idx>=Tracks.length){state='idle';label();if(el('player-title'))el('player-title').textContent='本版播放完成';return;}
+  queue=Tracks[idx].texts[lang];let qi=0;state='playing';label();
+  const next=()=>{if(qi>=queue.length){idx++;speak();return;}
+   const u=new SpeechSynthesisUtterance(queue[qi]);u.lang=lang==='zh'?'zh-TW':'en-US';u.rate=lang==='en'?rate*0.85:rate;
+   u.onend=()=>{qi++;if(el('player-progress'))el('player-progress').value=String(Math.round(qi/queue.length*100));next();};
+   speechSynthesis.speak(u);};next();}
+ function play(i=0,l=lang){if(!Tracks.length)return;speechSynthesis.cancel();idx=Math.max(0,Math.min(i,Tracks.length-1));lang=l;
+  el('player').hidden=false;track('audio_play',{language:l,page:document.body.dataset.page});speak();}
+ function toggle(){if(state==='playing'){speechSynthesis.pause();state='paused';}
+  else if(state==='paused'){speechSynthesis.resume();state='playing';}
+  else{play(idx,lang);return;}label();}
+ function stop(){speechSynthesis.cancel();state='idle';label();}
+ function setRate(r){rate=r;if(el('player-speed'))el('player-speed').textContent=r+'×';}
+ return{play,toggle,stop,setRate,get state(){return state},get lang(){return lang}};
+})();
 window.TransBriefPlayer=Player;
-function track(name,params={}){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,...params});if(window.gtag)gtag('event',name,params);}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-speech]');if(b){const d=JSON.parse(b.dataset.speech);Player.play(d.texts,d.lang,parseFloat(document.getElementById('speed')?.value||'1'));return;}
- if(e.target.id==='pause-btn')Player.toggle();if(e.target.id==='stop-btn')Player.stop();
- const s=e.target.closest('[data-social]');if(s)track('social_click',{platform:s.dataset.social});});
-let sent50=false,sentBottom=false;addEventListener('scroll',()=>{const h=document.documentElement,p=(h.scrollTop+h.clientHeight)/h.scrollHeight;
+function track(name,params={}){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,...params});
+ if(window.gtag)gtag('event',name,{page_path:location.pathname,page_title:document.title,...params});}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-play-index]');if(b){Player.play(Number(b.dataset.playIndex),b.dataset.playLang||'zh');return;}
+ const all=e.target.closest('[data-play-all]');if(all){Player.play(0,all.dataset.playAll);return;}
+ if(e.target.id==='player-toggle')Player.toggle();
+ if(e.target.id==='player-stop')Player.stop();
+ if(e.target.id==='player-prev')Player.play(Math.max(0,Number(document.getElementById('player-jump').value||0)-1),Player.lang);
+ if(e.target.id==='player-next')Player.play(Number(document.getElementById('player-jump').value||0)+1,Player.lang);
+ if(e.target.id==='player-lang')Player.play(Number(document.getElementById('player-jump').value||0),Player.lang==='zh'?'en':'zh');
+ if(e.target.id==='player-speed'){const speeds=[0.85,1,1.15,1.3];const cur=parseFloat(e.target.textContent)||1;
+  Player.setRate(speeds[(speeds.indexOf(cur)+1)%speeds.length]);}
+ const ex=e.target.closest('[data-expand-more]');if(ex){const box=document.getElementById(ex.dataset.expandMore);
+  const open=box.hidden;box.hidden=!open;ex.setAttribute('aria-expanded',String(open));
+  ex.textContent=open?'收合 ▴':ex.dataset.label;}
+ const s=e.target.closest('[data-social]');if(s)track('social_click',{platform:s.dataset.social});
+ const story=e.target.closest('[data-story-open]');if(story)track('story_open',{story_id:story.dataset.storyOpen});
+ const share=e.target.closest('.share-button');if(share){const payload={title:share.dataset.shareTitle||document.title,url:location.href};
+  if(navigator.share){navigator.share(payload).catch(()=>{});}
+  else if(navigator.clipboard){navigator.clipboard.writeText(payload.url);share.textContent='連結已複製';}
+  track('share_click',{});}
+});
+document.getElementById('player-jump')?.addEventListener('change',e=>Player.play(Number(e.target.value),Player.lang));
+let sent50=false,sentBottom=false;addEventListener('scroll',()=>{const h=document.documentElement;
+ const p=(h.scrollTop+h.clientHeight)/h.scrollHeight;
  if(p>.5&&!sent50){sent50=true;track('scroll_50')}if(p>.95&&!sentBottom){sentBottom=true;track('scroll_bottom')}});
+setTimeout(()=>{if(!document.hidden)track('stay_5_seconds')},5000);
 function setFont(px){document.documentElement.style.setProperty('--fs',px+'px');localStorage.setItem('tb-font',px)}
 const saved=localStorage.getItem('tb-font');if(saved)setFont(saved);
+document.getElementById('font-toggle')?.addEventListener('click',()=>{
+ const sizes=[16,18,21,24];const cur=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--fs'))||18;
+ setFont(sizes[(sizes.indexOf(cur)+1)%sizes.length]);});
 """
 
-def speech_attr(texts,lang):
-    return esc(json.dumps({"texts":texts,"lang":lang},ensure_ascii=False))
-
-def story_texts(s,lang,homepage=False):
-    if homepage: return [s["title"][lang],s["summary"][lang]]
-    texts=[s["title"][lang],s["summary"][lang],s["content"][lang]]
+def story_texts(s, lang, homepage=False):
+    if homepage: return [s["title"][lang], s["summary"][lang]]
+    texts = [s["title"][lang], s["summary"][lang], s["content"][lang]]
     if s["impact"].get("relevant"): texts.append(s["impact"][lang])
     return texts
 
-def card(s,featured=False,homepage=False):
-    zone="台灣區" if s["zone"]=="taiwan" else "國際區"
-    impact=""
+def playlist(stories, homepage=False):
+    return [{"title": s["title"],
+             "texts": {"zh": story_texts(s, "zh", homepage),
+                       "en": story_texts(s, "en", homepage)}} for s in stories]
+
+def card(s, index=0, featured=False, homepage=False, full=False):
+    zone = "台灣區" if s["zone"] == "taiwan" else "國際區"
+    impact = ""
     if s["impact"].get("relevant"):
-        label="在地影響 · Local impact" if s["zone"]=="taiwan" else f"台灣影響（{'直接' if s['impact']['kind']=='direct' else '間接'}） · Taiwan impact"
-        impact=f'<section class="impact"><strong>{esc(label)}</strong><p>{esc(s["impact"]["zh"])}</p><p class="en">{esc(s["impact"]["en"])}</p></section>'
+        label = ("在地影響 · Local impact" if s["zone"] == "taiwan"
+                 else f"台灣影響（{'直接' if s['impact']['kind']=='direct' else '間接'}） · Taiwan impact")
+        impact = (f'<section class="impact"><strong>{esc(label)}</strong>'
+                  f'<p>{esc(s["impact"]["zh"])}</p><p class="en">{esc(s["impact"]["en"])}</p></section>')
+    gv_top = ""
+    if s.get("sourceId") == "global_voices":
+        gv_top = f'<p class="license">作者署名：{esc(s["source"]["attribution"])}</p>'
+    english_open = " open" if full else ""
+    content_zh = f'<p>{esc(s["content"]["zh"])}</p>' if full else ""
     return f'''<article class="card {'featured' if featured else ''}" id="{esc(s['storyId'])}">
-<div class="meta">{esc(s['category']['zh'])} · {zone} · {esc(s['source']['publishedAt'][:16].replace('T',' '))}</div>
-<h2>{esc(s['title']['zh'])}</h2><p class="en">{esc(s['title']['en'])}</p>
-<p>{esc(s['summary']['zh'])}</p><p class="en">{esc(s['summary']['en'])}</p>{impact}
-<p class="en">{esc(s['source']['attribution'])} · <a href="{esc(s['source']['licenseUrl'])}">授權條款</a></p>
-<div class="actions"><a class="btn" href="{esc(s['source']['url'])}" target="_blank" rel="noopener">閱讀原文 ↗</a>
-<a class="btn" href="news-{esc(s['storyId'])}.html">新聞頁</a>
-<button data-speech="{speech_attr(story_texts(s,'zh',homepage),'zh')}">播放中文</button>
-<button data-speech="{speech_attr(story_texts(s,'en',homepage),'en')}">Play in English</button></div></article>'''
+<div class="meta">{esc(s['category']['zh'])} · {zone} · {esc(s['source']['publishedAt'][:16].replace('T',' '))}（台灣時間）</div>
+<h2><a data-story-open="{esc(s['storyId'])}" href="news-{esc(s['storyId'])}.html">{esc(s['title']['zh'])}</a></h2>
+<p>{esc(s['summary']['zh'])}</p>{content_zh}
+<details class="english-fold" lang="en"{english_open}><summary>{esc(s['title']['en'])}</summary>
+<p class="en">{esc(s['summary']['en'])}</p><p class="en">{esc(s['content']['en'])}</p></details>
+{impact}{gv_top}
+<div class="source-line"><span class="source-name">來源：{esc(s['source']['name']['zh'])}</span>
+<a class="btn" href="{esc(s['source']['url'])}" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+<p class="license">授權：{esc(s['source']['attribution'])} · <a href="{esc(s['source']['licenseUrl'])}" target="_blank" rel="noopener noreferrer">授權條款</a></p>
+<div class="actions"><a class="btn" href="news-{esc(s['storyId'])}.html">新聞頁</a>
+<button data-play-index="{index}" data-play-lang="zh">播放中文</button>
+<button data-play-index="{index}" data-play-lang="en">Play in English</button>
+<button class="share-button" data-share-title="{esc(s['title']['zh'])}">分享這則</button></div></article>'''
 
-def layout(title,page,body,config,description="台灣區與國際區新聞，每日更新。"):
-    ga=config.get("ga4MeasurementId"); ga_html=""
+def folded_cards(stories, uid, label, start_index=0):
+    if len(stories) <= 3:
+        return '<section class="grid">' + "".join(
+            card(s, start_index + i, i < 3) for i, s in enumerate(stories)) + "</section>"
+    head = "".join(card(s, start_index + i, True) for i, s in enumerate(stories[:3]))
+    rest = "".join(card(s, start_index + i) for i, s in enumerate(stories[3:], 3))
+    btn_label = f"展開{label}其餘 {len(stories[3:])} 則 ▾"
+    return (f'<section class="grid">{head}</section>'
+            f'<button type="button" class="expand-more" data-expand-more="{uid}" '
+            f'data-label="{esc(btn_label)}" aria-expanded="false">{esc(btn_label)}</button>'
+            f'<section class="grid folded" id="{uid}" hidden>{rest}</section>')
+
+def social_footer():
+    return f'''<p><a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 每日短片</a></p>
+<nav class="social-icons" aria-label="追蹤 {BRAND_ZH} {BRAND_EN}">
+<a class="icon" data-social="facebook" href="{FACEBOOK_URL}" target="_blank" rel="noopener noreferrer" aria-label="Facebook 粉專" title="Facebook 粉專">f</a>
+<a class="icon" data-social="instagram" href="{INSTAGRAM_URL}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">◎</a>
+<a class="text-link" data-social="substack" href="{SUBSTACK_URL}" target="_blank" rel="noopener noreferrer">電子報</a>
+<a class="text-link" href="{PORTALY_URL}" target="_blank" rel="noopener noreferrer">支持／捐贈</a></nav>'''
+
+def layout(title, page, body, config, description="台灣區與國際區新聞，每日更新。",
+           tracks: Sequence[Mapping[str, Any]] = (), og_type="website",
+           extra_ld: str = ""):
+    ga = config.get("ga4MeasurementId"); ga_html = ""
     if ga:
-        ga_html=f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(ga)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{esc(ga)}");</script>'
-    nav="".join(f'<a class="{"active" if href==page else ""}" href="{href}">{label}</a>' for href,label in NAV)
-    ld=json_ld({"@context":"https://schema.org","@type":"WebSite","name":f"{BRAND_ZH} {BRAND_EN}","url":config["siteUrl"],"inLanguage":["zh-Hant","en"]})
-    return f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}｜{BRAND_ZH} {BRAND_EN}</title><meta name="description" content="{esc(description)}">
-<meta property="og:title" content="{esc(title)}｜{BRAND_ZH} {BRAND_EN}"><meta property="og:description" content="{esc(description)}">
-<meta property="og:image" content="{esc(config['siteUrl'].rstrip('/'))}/share.svg"><link rel="alternate" type="application/rss+xml" href="feed.xml">
-<style>{CSS}</style><script type="application/ld+json">{ld}</script>{ga_html}</head>
-<body data-page="{esc(page)}"><header><div class="wrap"><div class="brand">{BRAND_ZH} <small>{BRAND_EN.upper()}</small></div><nav>{nav}</nav></div></header>
-<main><div class="wrap">{body}</div></main>
-<footer><div class="wrap"><p class="big">{BRAND_ZH} {BRAND_EN}</p><div class="social">
-<a data-social="youtube" href="https://www.youtube.com/@TransBriefDaily">YouTube 訂閱</a>
-<a data-social="facebook" href="https://www.facebook.com/profile.php?id=61597968384284">Facebook</a>
-<a data-social="instagram" href="https://www.instagram.com/transbrief/">Instagram</a>
-<a href="https://transbriefdaily.substack.com">電子報</a></div>
-<p>中文在上，英文在下。Taiwan and world news, explained for Taiwan.</p></div></footer>
-<div class="player"><button id="pause-btn">暫停／繼續</button><button id="stop-btn">停止</button>
-<label>速度 <select id="speed"><option>0.85</option><option selected>1</option><option>1.15</option></select></label>
-<span id="player-label">語音播放器</span></div><script>{JS}</script></body></html>'''
+        ga_html = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(ga)}"></script>'
+                   f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}'
+                   f'gtag("js",new Date());gtag("config","{esc(ga)}");</script>')
+    nav = "".join(f'<a class="{"active" if href==page else ""}" href="{href}">{label}</a>'
+                  for href, label in NAV)
+    base = config["siteUrl"].rstrip("/") + "/"
+    canonical = base + ("" if page == "index.html" else page)
+    org_ld = json_ld({"@context": "https://schema.org", "@type": "NewsMediaOrganization",
+                      "name": f"{BRAND_ZH} {BRAND_EN}", "url": base,
+                      "sameAs": [YOUTUBE_URL, FACEBOOK_URL, INSTAGRAM_URL, SUBSTACK_URL]})
+    jump_options = "".join(
+        f'<option value="{i}">第{i+1}則</option>' for i in range(len(tracks)))
+    playlist_json = json_ld({"tracks": list(tracks)}) if False else json.dumps(
+        list(tracks), ensure_ascii=False).replace("<", "\\u003c")
+    return f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}｜{BRAND_ZH} {BRAND_EN}</title>
+<meta name="description" content="{esc(description)}"><meta name="keywords" content="{SEO_KEYWORDS}">
+<link rel="canonical" href="{esc(canonical)}"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="{esc(og_type)}"><meta property="og:url" content="{esc(canonical)}">
+<meta property="og:site_name" content="{BRAND_ZH} {BRAND_EN}">
+<meta property="og:title" content="{esc(title)}｜{BRAND_ZH} {BRAND_EN}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:image" content="{esc(base)}share.svg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{BRAND_ZH} {BRAND_EN}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}｜{BRAND_ZH} {BRAND_EN}">
+<meta name="twitter:description" content="{esc(description)}">
+<meta name="twitter:image" content="{esc(base)}share.svg">
+<link rel="alternate" type="application/rss+xml" title="{BRAND_ZH} {BRAND_EN}" href="feed.xml">
+<style>{CSS}</style><script type="application/ld+json">{org_ld}</script>{extra_ld}{ga_html}</head>
+<body data-page="{esc(page)}"><a class="skip-link" href="#main">跳至主要內容</a>
+<header><div class="wrap"><div class="brand-row">
+<a class="brand" href="index.html"><span class="seal">譯</span><span>{BRAND_ZH} {BRAND_EN}<small>{BRAND_ZH} {BRAND_EN.upper()} · GLOBAL NEWS IN CHINESE</small></span></a>
+<a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a>
+<button type="button" class="share-button" data-share-title="{BRAND_ZH} {BRAND_EN}">分享這一頁</button></div>
+<nav aria-label="主要導覽">{nav}<button type="button" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header>
+<div class="watermark" aria-hidden="true">{BRAND_ZH} {BRAND_EN}</div>
+<main id="main"><div class="wrap">{body}</div></main>
+<footer><div class="wrap footer-grid"><div><p class="big">{BRAND_ZH} {BRAND_EN}</p>
+<p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>
+{social_footer()}<p>中文在上，英文在下。Taiwan and world news, explained for Taiwan.</p></div>
+<section><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p>
+<form class="newsletter-form" action="{SUBSTACK_URL}/api/v1/free?nojs=true" method="post" target="_blank">
+<label>電子信箱 <input type="email" name="email" required placeholder="you@example.com"></label>
+<button type="submit">訂閱</button></form></section></div></footer>
+<div class="player" id="player" hidden>
+<button type="button" class="player-main" id="player-toggle" aria-label="播放或暫停">▶</button>
+<div class="player-info"><strong id="player-title">本版新聞</strong><span id="player-meta"></span>
+<input type="range" id="player-progress" min="0" max="100" value="0" aria-label="播放進度"></div>
+<select id="player-jump" aria-label="跳到第幾則">{jump_options}</select>
+<button type="button" id="player-prev" aria-label="上一則">⏮</button>
+<button type="button" id="player-next" aria-label="下一則">⏭</button>
+<button type="button" id="player-speed" aria-label="播放速度">1×</button>
+<button type="button" id="player-lang" aria-label="切換語言">EN</button>
+<button type="button" id="player-stop" aria-label="停止">停止</button></div>
+<script id="playlist-data" type="application/json">{playlist_json}</script>
+<script>{JS}</script></body></html>'''
 
-def build_site(bundle,config,outdir):
-    errors=validate_site_input(bundle,config)
+def build_site(bundle, config, outdir):
+    errors = validate_site_input(bundle, config)
     if errors: raise ValueError("；".join(errors))
-    out=Path(outdir); out.mkdir(parents=True,exist_ok=True)
-    stories={s["storyId"]:s for s in bundle["stories"]}; edition=bundle["edition"]
-    tw=[stories[i] for i in edition["taiwanStoryIds"]]; intl=[stories[i] for i in edition["internationalStoryIds"]]
-    featured=[stories[i] for i in edition["homepage"]["featuredStoryIds"]]
-    updated=edition["publishedAt"][:16].replace("T"," ")
-    home=f'<p class="updated">最後更新：{esc(updated)}（台灣時間）</p><h1 class="hook">{esc(edition["hook"]["zh"])}</h1><p class="hook-en">{esc(edition["hook"]["en"])}</p><section class="grid">'+"".join(card(s,True,True) for s in featured)+'</section>'
-    pages={"index.html":layout("首頁","index.html",home,config)}
-    def zone_page(title,items,page):
-        body=f'<h1 class="hook">{title}</h1><p class="updated">最後更新：{esc(updated)}（台灣時間）· 共 {len(items)} 則</p><section class="grid">'+"".join(card(s,i<3) for i,s in enumerate(items))+"</section>"
-        return layout(title,page,body,config)
-    pages["taiwan.html"]=zone_page("台灣區",tw,"taiwan.html")
-    pages["international.html"]=zone_page("國際區",intl,"international.html")
-    pages["today.html"]=zone_page("今日新聞",tw+intl,"today.html")
-    pages["yesterday.html"]=layout("昨日短片","yesterday.html",'<h1 class="hook">昨日短片</h1><p>到 YouTube 看昨日新聞短片。</p><p><a class="btn big" data-social="youtube" href="https://www.youtube.com/@TransBriefDaily">YouTube 訂閱與觀看</a></p>',config)
-    pages["support.html"]=layout("支持","support.html",'<h1 class="hook">支持譯界簡報 TransBrief</h1><p>網站與 YouTube 是主要平台；Facebook、Instagram 與電子報把讀者帶回來。</p><div class="social"><a class="btn big" data-social="youtube" href="https://www.youtube.com/@TransBriefDaily">訂閱 YouTube</a><a class="btn" href="https://transbriefdaily.substack.com">訂閱電子報</a></div>',config)
-    pages["font.html"]=layout("字體","font.html",'<h1 class="hook">字體大小</h1><p>選擇閱讀字體大小。</p><div class="actions"><button onclick="setFont(16)">小</button><button onclick="setFont(18)">中</button><button onclick="setFont(21)">大</button><button onclick="setFont(24)">特大</button></div>',config)
-    pages["404.html"]=layout("找不到頁面","404.html",'<h1 class="hook">找不到這一頁</h1><p><a href="index.html">回到首頁</a></p>',config)
-    for s in tw+intl:
-        body='<section class="grid">'+card(s,True)+'</section>'
-        pages[f"news-{s['storyId']}.html"]=layout(s["title"]["zh"],f"news-{s['storyId']}.html",body,config,s["summary"]["zh"])
-    for name,content in pages.items(): (out/name).write_text(content,encoding="utf-8")
-    base=config["siteUrl"].rstrip("/")+"/"
-    items="".join(f"<item><title>{xml_escape(s['title']['zh'])}</title><link>{xml_escape(base+'news-'+s['storyId']+'.html')}</link><description>{xml_escape(s['summary']['zh'])}</description><pubDate>{xml_escape(s['source']['publishedAt'])}</pubDate></item>" for s in tw+intl)
-    (out/"feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{BRAND_ZH} {BRAND_EN}</title><link>{xml_escape(base)}</link><description>台灣區與國際區新聞</description>{items}</channel></rss>',encoding="utf-8")
-    urls="".join(f"<url><loc>{xml_escape(base+name)}</loc></url>" for name in pages if name!="404.html")
-    (out/"sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',encoding="utf-8")
-    (out/"share.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#07111f"/><text x="70" y="270" font-size="92" font-weight="900" fill="#7dd3fc">{BRAND_ZH}</text><text x="74" y="380" font-size="64" fill="#f4f7fb">{BRAND_EN}</text><text x="74" y="470" font-size="36" fill="#b8c6d8">台灣區與國際區新聞 · 每日更新</text></svg>',encoding="utf-8")
+    out = Path(outdir); out.mkdir(parents=True, exist_ok=True)
+    stories = {s["storyId"]: s for s in bundle["stories"]}; edition = bundle["edition"]
+    tw = [stories[i] for i in edition["taiwanStoryIds"]]
+    intl = [stories[i] for i in edition["internationalStoryIds"]]
+    featured = [stories[i] for i in edition["homepage"]["featuredStoryIds"]]
+    updated = edition["publishedAt"][:16].replace("T", " ")
+    home = f'''<p class="updated">最後更新：{esc(updated)}（台灣時間）</p>
+<h1 class="hook">{esc(edition["hook"]["zh"])}</h1><p class="hook-en">{esc(edition["hook"]["en"])}</p>
+<div class="hero-actions"><button class="big" data-play-all="zh">▶ 播放中文</button>
+<button class="big" data-play-all="en">▶ Play in English</button>
+<a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a></div>
+<div class="entries"><a href="taiwan.html">台灣區 · 7則</a><a href="international.html">國際區 · 7則</a>
+<a href="today.html">今日新聞 · 14則</a><a href="yesterday.html">🎬 昨日短片</a></div>
+<h2>本版重要新聞</h2><section class="grid">''' + "".join(
+        card(s, i, True, True) for i, s in enumerate(featured)) + "</section>"
+    pages = {"index.html": layout("首頁", "index.html", home, config,
+                                  tracks=playlist(featured, True))}
+    def zone_page(title, items, page):
+        body = (f'<h1 class="hook">{title}</h1>'
+                f'<p class="updated">最後更新：{esc(updated)}（台灣時間）· 共 {len(items)} 則</p>'
+                f'<div class="hero-actions"><button data-play-all="zh">▶ 播放全部 {len(items)} 則（中文）</button>'
+                f'<button data-play-all="en">▶ Play all {len(items)} in English</button></div>'
+                + folded_cards(items, f"fold-{page}", title))
+        return layout(title, page, body, config, tracks=playlist(items))
+    pages["taiwan.html"] = zone_page("台灣區", tw, "taiwan.html")
+    pages["international.html"] = zone_page("國際區", intl, "international.html")
+    today_body = (f'<h1 class="hook">今日新聞</h1><p class="updated">最後更新：{esc(updated)}（台灣時間）</p>'
+                  '<h2>台灣區 · TAIWAN</h2>' + folded_cards(tw, "fold-today-tw", "台灣區", 0) +
+                  '<h2>國際區 · INTERNATIONAL</h2>' + folded_cards(intl, "fold-today-intl", "國際區", 7) +
+                  '<p>也可以分開看<a href="taiwan.html">台灣區</a>與<a href="international.html">國際區</a>。</p>')
+    pages["today.html"] = layout("今日新聞", "today.html", today_body, config,
+                                 tracks=playlist(tw + intl))
+    pages["yesterday.html"] = layout(
+        "昨日短片", "yesterday.html",
+        f'''<h1 class="hook">昨日重點短片</h1>
+<p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p>
+<p><a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a></p>
+<p>今日最新新聞請看<a href="index.html">首頁</a>。</p>''', config)
+    pages["support.html"] = layout(
+        "支持", "support.html",
+        f'''<h1 class="hook">支持{BRAND_ZH} {BRAND_EN}</h1>
+<p>讓有來源依據的新聞整理，繼續被看見。網站與 YouTube 是主要平台；Facebook、Instagram 與電子報把讀者帶回來。</p>
+<section class="support-panel"><h2>如果這份簡報對你有幫助</h2>
+<p>你可以透過 Portaly 支持{BRAND_ZH} {BRAND_EN}的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p>
+<div class="actions"><a class="btn big" href="{PORTALY_URL}" target="_blank" rel="noopener noreferrer">前往 Portaly 支持{BRAND_ZH} {BRAND_EN} ↗</a>
+<a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a>
+<a class="btn" data-social="substack" href="{SUBSTACK_URL}" target="_blank" rel="noopener noreferrer">訂閱電子報</a></div>
+<p class="muted">小提醒：捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></section>
+<nav class="pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span>
+<a href="news-{esc((tw+intl)[0]['storyId'])}.html">開始閱讀第一則 →</a></nav>''', config)
+    pages["font.html"] = layout(
+        "字體", "font.html",
+        '<h1 class="hook">字體大小</h1><p>選擇閱讀字體大小，或用上方導覽的「字體」按鈕循環切換。</p>'
+        '<div class="actions"><button onclick="setFont(16)">小</button><button onclick="setFont(18)">中</button>'
+        '<button onclick="setFont(21)">大</button><button onclick="setFont(24)">特大</button></div>', config)
+    pages["404.html"] = layout("找不到頁面", "404.html",
+                               '<h1 class="hook">找不到這一頁</h1><p><a href="index.html">回到首頁</a></p>', config)
+    all_stories = tw + intl
+    for idx, s in enumerate(all_stories):
+        prev_s = all_stories[idx - 1] if idx > 0 else None
+        next_s = all_stories[idx + 1] if idx + 1 < len(all_stories) else None
+        prev_html = (f'<a href="news-{esc(prev_s["storyId"])}.html">← 上一則：{esc(prev_s["title"]["zh"])}</a>'
+                     if prev_s else '<a href="index.html">← 回到首頁</a>')
+        next_html = (f'<a href="news-{esc(next_s["storyId"])}.html">下一則：{esc(next_s["title"]["zh"])} →</a>'
+                     if next_s else '<a href="today.html">今日新聞 →</a>')
+        article_ld = '<script type="application/ld+json">' + json_ld({
+            "@context": "https://schema.org", "@type": "NewsArticle",
+            "headline": s["title"]["zh"], "description": s["summary"]["zh"],
+            "datePublished": s["source"]["publishedAt"],
+            "mainEntityOfPage": config["siteUrl"].rstrip("/") + f"/news-{s['storyId']}.html",
+            "publisher": {"@type": "Organization", "name": f"{BRAND_ZH} {BRAND_EN}"}}) + "</script>"
+        body = ('<section class="grid">' + card(s, 0, True, False, True) + "</section>"
+                f'<nav class="pagination" aria-label="新聞導覽">{prev_html}'
+                f'<span>{idx+1}／{len(all_stories)}</span>{next_html}</nav>')
+        pages[f"news-{s['storyId']}.html"] = layout(
+            s["title"]["zh"], f"news-{s['storyId']}.html", body, config,
+            s["summary"]["zh"], tracks=playlist([s]), og_type="article", extra_ld=article_ld)
+    for name, content in pages.items():
+        (out / name).write_text(content, encoding="utf-8")
+    base = config["siteUrl"].rstrip("/") + "/"
+    items = "".join(
+        f"<item><title>{xml_escape(s['title']['zh'])}</title>"
+        f"<link>{xml_escape(base+'news-'+s['storyId']+'.html')}</link>"
+        f"<guid>{xml_escape(base+'news-'+s['storyId']+'.html')}</guid>"
+        f"<description>{xml_escape(s['summary']['zh'])}</description>"
+        f"<pubDate>{xml_escape(s['source']['publishedAt'])}</pubDate></item>"
+        for s in all_stories)
+    (out / "feed.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+        f'<title>{BRAND_ZH} {BRAND_EN}</title><link>{xml_escape(base)}</link>'
+        f'<description>台灣區與國際區新聞</description>{items}</channel></rss>', encoding="utf-8")
+    urls = "".join(
+        f"<url><loc>{xml_escape(base + ('' if name=='index.html' else name))}</loc>"
+        f"<lastmod>{xml_escape(edition['publishedAt'][:10])}</lastmod></url>"
+        for name in pages if name != "404.html")
+    (out / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>'
+        f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
+        encoding="utf-8")
+    (out / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+    (out / "share.svg").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">'
+        f'<rect width="1200" height="630" fill="#07111f"/>'
+        f'<text x="70" y="270" font-size="92" font-weight="900" fill="#7dd3fc">{BRAND_ZH}</text>'
+        f'<text x="74" y="380" font-size="64" fill="#f4f7fb">{BRAND_EN}</text>'
+        f'<text x="74" y="470" font-size="36" fill="#b8c6d8">台灣區與國際區新聞 · 每日更新</text></svg>',
+        encoding="utf-8")
+    (out / "icon.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">'
+        '<rect width="128" height="128" rx="24" fill="#07111f"/>'
+        '<text x="64" y="88" font-size="72" font-weight="900" text-anchor="middle" fill="#7dd3fc">譯</text></svg>',
+        encoding="utf-8")
     return sorted(p.name for p in out.iterdir())

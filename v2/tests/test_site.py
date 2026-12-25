@@ -49,3 +49,38 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<rss',(out/'feed.xml').read_text());self.assertIn('taiwan.html',(out/'sitemap.xml').read_text())
         self.assertIn('譯界簡報',(out/'share.svg').read_text())
 if __name__=='__main__':unittest.main()
+
+class FormalParityTests(unittest.TestCase):
+    def setUp(self):
+        self.bundle=json.loads((ROOT/'examples/preview-bundle.json').read_text())
+        self.config={'siteUrl':'https://transbriefdaily.github.io/NEWS/','ga4MeasurementId':'G-ABC1234567'}
+        td=tempfile.TemporaryDirectory();self.addCleanup(td.cleanup)
+        build_site(self.bundle,self.config,td.name);self.out=Path(td.name)
+    def page(self,name): return (self.out/name).read_text()
+    def test_social_support_links(self):
+        home=self.page('index.html');support=self.page('support.html')
+        self.assertIn('yt-big',home);self.assertIn('youtube.com/@TransBriefDaily?sub_confirmation=1',home)
+        self.assertIn('social-icons',home);self.assertIn('facebook.com/profile.php?id=61597968384284',home)
+        self.assertIn('instagram.com/transbrief/',home)
+        self.assertIn('https://portaly.cc/transbriefdaily/support',support)
+        self.assertIn('https://portaly.cc/transbriefdaily/support',home)
+        self.assertIn('newsletter-form',home);self.assertIn('substack.com/api/v1/free',home)
+    def test_real_sources_no_test_source(self):
+        for name in ['index.html','taiwan.html','international.html','today.html']:
+            self.assertNotIn('測試來源',self.page(name))
+        self.assertIn('來源：農業部',self.page('taiwan.html'))
+        self.assertIn('來源：美國國務院',self.page('international.html'))
+        self.assertIn('來源：全球之聲',self.page('today.html'))
+    def test_compact_player(self):
+        home=self.page('index.html')
+        self.assertIn('--player-h:52px',home);self.assertIn('height:var(--player-h)',home)
+        self.assertIn('flex-wrap:nowrap',home);self.assertIn('id="player" hidden',home)
+        for cid in ['player-toggle','player-prev','player-next','player-speed','player-lang','player-stop','player-jump','player-progress']:
+            self.assertIn(cid,home)
+    def test_fold_share_pagination_seo(self):
+        tw=self.page('taiwan.html');self.assertIn('data-expand-more',tw);self.assertIn('english-fold',tw)
+        self.assertIn('share-button',tw);self.assertIn('rel="canonical"',tw)
+        self.assertIn('twitter:card',tw);self.assertIn('NewsMediaOrganization',tw)
+        story=sorted(self.out.glob('news-*.html'))[0].read_text()
+        self.assertIn('NewsArticle',story);self.assertIn('pagination',story)
+        self.assertTrue((self.out/'robots.txt').exists());self.assertTrue((self.out/'icon.svg').exists())
