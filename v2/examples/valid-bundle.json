@@ -1,0 +1,1044 @@
+{
+  "sources": [
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw-gov",
+      "name": {
+        "zh": "測試來源",
+        "en": "Test Source"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://tw-gov.example.gov/feed",
+      "allowedHosts": [
+        "tw-gov.example.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源",
+        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "intl-gov",
+      "name": {
+        "zh": "測試來源",
+        "en": "Test Source"
+      },
+      "zone": "international",
+      "feedUrl": "https://intl-gov.example.gov/feed",
+      "allowedHosts": [
+        "intl-gov.example.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源",
+        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw-yellow",
+      "name": {
+        "zh": "測試來源",
+        "en": "Test Source"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://tw-yellow.example.gov/feed",
+      "allowedHosts": [
+        "tw-yellow.example.gov"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://tw-yellow.example.gov/license",
+        "attribution": "資料來源：測試來源",
+        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    }
+  ],
+  "candidates": [
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-1",
+      "sourceId": "tw-gov",
+      "sourceIndex": 1,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 1",
+      "originalUrl": "https://tw-gov.example.gov/news/1",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-1",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-2",
+      "sourceId": "tw-gov",
+      "sourceIndex": 2,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 2",
+      "originalUrl": "https://tw-gov.example.gov/news/2",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-2",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-3",
+      "sourceId": "tw-gov",
+      "sourceIndex": 3,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 3",
+      "originalUrl": "https://tw-gov.example.gov/news/3",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-3",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-4",
+      "sourceId": "tw-gov",
+      "sourceIndex": 4,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 4",
+      "originalUrl": "https://tw-gov.example.gov/news/4",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-4",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-5",
+      "sourceId": "tw-gov",
+      "sourceIndex": 5,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 5",
+      "originalUrl": "https://tw-gov.example.gov/news/5",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-5",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-6",
+      "sourceId": "tw-gov",
+      "sourceIndex": 6,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 6",
+      "originalUrl": "https://tw-gov.example.gov/news/6",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-6",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-7",
+      "sourceId": "tw-gov",
+      "sourceIndex": 7,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 7",
+      "originalUrl": "https://tw-gov.example.gov/news/7",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-7",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-1",
+      "sourceId": "intl-gov",
+      "sourceIndex": 1,
+      "zone": "international",
+      "originalTitle": "Original international 1",
+      "originalUrl": "https://intl-gov.example.gov/news/1",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-1",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-2",
+      "sourceId": "intl-gov",
+      "sourceIndex": 2,
+      "zone": "international",
+      "originalTitle": "Original international 2",
+      "originalUrl": "https://intl-gov.example.gov/news/2",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-2",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-3",
+      "sourceId": "intl-gov",
+      "sourceIndex": 3,
+      "zone": "international",
+      "originalTitle": "Original international 3",
+      "originalUrl": "https://intl-gov.example.gov/news/3",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-3",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-4",
+      "sourceId": "intl-gov",
+      "sourceIndex": 4,
+      "zone": "international",
+      "originalTitle": "Original international 4",
+      "originalUrl": "https://intl-gov.example.gov/news/4",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-4",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-5",
+      "sourceId": "intl-gov",
+      "sourceIndex": 5,
+      "zone": "international",
+      "originalTitle": "Original international 5",
+      "originalUrl": "https://intl-gov.example.gov/news/5",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-5",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-6",
+      "sourceId": "intl-gov",
+      "sourceIndex": 6,
+      "zone": "international",
+      "originalTitle": "Original international 6",
+      "originalUrl": "https://intl-gov.example.gov/news/6",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-6",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-7",
+      "sourceId": "intl-gov",
+      "sourceIndex": 7,
+      "zone": "international",
+      "originalTitle": "Original international 7",
+      "originalUrl": "https://intl-gov.example.gov/news/7",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-7",
+      "originalSummary": "Original summary"
+    }
+  ],
+  "stories": [
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-1",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-1",
+      "sourceIndex": 1,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第1則",
+        "en": "Test taiwan story 1"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/1",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-2",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-2",
+      "sourceIndex": 2,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第2則",
+        "en": "Test taiwan story 2"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/2",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-3",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-3",
+      "sourceIndex": 3,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第3則",
+        "en": "Test taiwan story 3"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/3",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-4",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-4",
+      "sourceIndex": 4,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第4則",
+        "en": "Test taiwan story 4"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/4",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-5",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-5",
+      "sourceIndex": 5,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第5則",
+        "en": "Test taiwan story 5"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/5",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-6",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-6",
+      "sourceIndex": 6,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第6則",
+        "en": "Test taiwan story 6"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/6",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-7",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-7",
+      "sourceIndex": 7,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "台灣測試新聞第7則",
+        "en": "Test taiwan story 7"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，今天起需要注意新的辦理方式。",
+        "en": "Affects readers and businesses in Taiwan, who should note the new process today."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/7",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-1",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-1",
+      "sourceIndex": 1,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第1則",
+        "en": "Test international story 1"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/1",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-2",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-2",
+      "sourceIndex": 2,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第2則",
+        "en": "Test international story 2"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/2",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-3",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-3",
+      "sourceIndex": 3,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第3則",
+        "en": "Test international story 3"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/3",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-4",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-4",
+      "sourceIndex": 4,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第4則",
+        "en": "Test international story 4"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/4",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-5",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-5",
+      "sourceIndex": 5,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第5則",
+        "en": "Test international story 5"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/5",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-6",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-6",
+      "sourceIndex": 6,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第6則",
+        "en": "Test international story 6"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/6",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-7",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-7",
+      "sourceIndex": 7,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Technology & supply chains"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "國際測試新聞第7則",
+        "en": "Test international story 7"
+      },
+      "summary": {
+        "zh": "這是足夠長的中文摘要，說明事件重點與後續發展。",
+        "en": "This is a sufficiently long English summary of the event and its development."
+      },
+      "content": {
+        "zh": "這是足夠長的中文內容，完整說明事件背景、關鍵數字與後續影響。",
+        "en": "This is sufficiently long English content explaining the background, key figures, and impact."
+      },
+      "impact": {
+        "kind": "direct",
+        "relevant": true,
+        "zh": "透過供應鏈與價格傳導，直接影響台灣進口成本與相關產業。",
+        "en": "Directly affects Taiwan import costs and related industries through supply chains and prices."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/7",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    }
+  ],
+  "edition": {
+    "schemaVersion": "2.0",
+    "editionId": "2026-12-25-0700",
+    "slot": "0700",
+    "timezone": "Asia/Taipei",
+    "targetAt": "2026-12-25T07:00:00+08:00",
+    "publishedAt": "2026-12-25T07:01:00+08:00",
+    "hook": {
+      "zh": "台灣今日重點與國際情勢一次看懂。",
+      "en": "Today's Taiwan and world headlines at a glance."
+    },
+    "taiwanStoryIds": [
+      "s-taiwan-1",
+      "s-taiwan-2",
+      "s-taiwan-3",
+      "s-taiwan-4",
+      "s-taiwan-5",
+      "s-taiwan-6",
+      "s-taiwan-7"
+    ],
+    "internationalStoryIds": [
+      "s-international-1",
+      "s-international-2",
+      "s-international-3",
+      "s-international-4",
+      "s-international-5",
+      "s-international-6",
+      "s-international-7"
+    ],
+    "homepage": {
+      "hookStoryId": "s-taiwan-1",
+      "featuredStoryIds": [
+        "s-taiwan-1",
+        "s-taiwan-2",
+        "s-international-1"
+      ]
+    },
+    "validation": {
+      "status": "passed",
+      "checkedAt": "2026-12-25T06:45:00+08:00",
+      "errors": []
+    },
+    "deployment": {
+      "version": "test-sha",
+      "deployedAt": "2026-12-25T07:01:00+08:00"
+    }
+  },
+  "publicationRecord": {
+    "schemaVersion": "2.0",
+    "actionId": "2026-12-25-0700-website",
+    "idempotencyKey": "2026-12-25-0700-website",
+    "editionId": "2026-12-25-0700",
+    "channel": "website",
+    "status": "succeeded",
+    "attempt": 1,
+    "startedAt": "2026-12-25T07:00:00+08:00",
+    "completedAt": "2026-12-25T07:01:00+08:00",
+    "externalUrl": "https://transbriefdaily.github.io/NEWS/",
+    "error": null
+  }
+}

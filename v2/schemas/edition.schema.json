@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TransBrief v2 Edition",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "editionId",
+    "slot",
+    "timezone",
+    "targetAt",
+    "publishedAt",
+    "hook",
+    "taiwanStoryIds",
+    "internationalStoryIds",
+    "homepage",
+    "validation"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0"
+    },
+    "editionId": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-(0700|1200|1800)$"
+    },
+    "slot": {
+      "enum": [
+        "0700",
+        "1200",
+        "1800"
+      ]
+    },
+    "timezone": {
+      "const": "Asia/Taipei"
+    },
+    "targetAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "publishedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "hook": {
+      "type": "object",
+      "required": [
+        "zh",
+        "en"
+      ],
+      "properties": {
+        "zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "taiwanStoryIds": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "internationalStoryIds": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "homepage": {
+      "type": "object",
+      "required": [
+        "hookStoryId",
+        "featuredStoryIds"
+      ],
+      "properties": {
+        "hookStoryId": {
+          "type": "string"
+        },
+        "featuredStoryIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "status",
+        "checkedAt",
+        "errors"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed"
+          ]
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "deployment": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "deployedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
