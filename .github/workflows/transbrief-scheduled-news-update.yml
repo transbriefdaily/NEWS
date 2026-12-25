@@ -2,9 +2,19 @@ name: TransBrief scheduled news update
 
 on:
   schedule:
-    - cron: "15 22 * * *"
-    - cron: "15 3 * * *"
-    - cron: "15 9 * * *"
+    # GitHub cron 為 UTC；以下換算台北時間 (UTC+8)，避開整點與 :15 高峰。
+    # 抓取：06:13 / 11:13 / 17:13 台北 (對應 07:00 / 12:00 / 18:00 版)
+    - cron: "13 22 * * *"
+    - cron: "13 3 * * *"
+    - cron: "13 9 * * *"
+    # 補跑：版次後 17 / 47 分，即 07:17、07:47 / 12:17、12:47 / 18:17、18:47 台北。
+    # 補跑前先經「補跑防重複檢查」，本版已更新則略過，不重複抓取與提交。
+    - cron: "17 23 * * *"
+    - cron: "47 23 * * *"
+    - cron: "17 4 * * *"
+    - cron: "47 4 * * *"
+    - cron: "17 10 * * *"
+    - cron: "47 10 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,6 +25,7 @@ env:
   REQUIRE_OPEN_LICENSE: "1"
   GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
 
+# 防重複 (同時執行)：同一時間只跑一個更新，補跑排隊等待，不取消進行中的抓取。
 concurrency:
   group: transbrief-news-update-${{ github.ref }}
   cancel-in-progress: false
@@ -34,29 +45,71 @@ jobs:
       - name: 記錄起始版本
         run: echo "BASE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
+      - name: 補跑防重複檢查
+        id: dedupe
+        if: github.event_name == 'schedule'
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          # 補跑 cron (UTC) -> 本版抓取時刻的台北小時 (抓取為該時 13 分)
+          retry_cutoff_hour = {
+              "17 23 * * *": 6, "47 23 * * *": 6,
+              "17 4 * * *": 11, "47 4 * * *": 11,
+              "17 10 * * *": 17, "47 10 * * *": 17,
+          }
+          skip = "false"
+          cutoff_hour = retry_cutoff_hour.get(os.environ.get("SCHEDULE", ""))
+          if cutoff_hour is not None:
+              taipei = timezone(timedelta(hours=8))
+              cutoff = datetime.now(taipei).replace(hour=cutoff_hour, minute=13, second=0, microsecond=0)
+              try:
+                  with open("news.json", encoding="utf-8") as f:
+                      updated = datetime.fromisoformat(json.load(f)["updatedAt"])
+                  if updated.tzinfo is None:
+                      updated = updated.replace(tzinfo=taipei)
+                  if updated >= cutoff:
+                      skip = "true"
+                      print(f"本版已於 {updated.isoformat()} 更新 (抓取時刻 {cutoff.isoformat()})，補跑略過，避免重複。")
+                  else:
+                      print(f"本版尚未更新 (上次 {updated.isoformat()}，抓取時刻 {cutoff.isoformat()})，執行補跑。")
+              except Exception as exc:
+                  print(f"無法讀取 news.json updatedAt ({exc})，照常執行補跑。")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"skip={skip}\n")
+          PY
+
       - name: 設定 Python
+        if: steps.dedupe.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: 設定 Node.js
+        if: steps.dedupe.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: "20"
 
       - name: 安裝免費 Edge TTS
+        if: steps.dedupe.outputs.skip != 'true'
         continue-on-error: true
         run: python3 -m pip install --disable-pip-version-check --no-input edge-tts
 
       - name: 抓取、查證並產生七則雙語新聞
+        if: steps.dedupe.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 update_news.py
 
       - name: 執行離線測試
+        if: steps.dedupe.outputs.skip != 'true'
         run: npm test
 
       - name: 驗證新聞資料與建置網站
+        if: steps.dedupe.outputs.skip != 'true'
         run: |
           REQUIRE_OPEN_LICENSE=1 python3 validate_news.py news.json
           python3 -m py_compile build_site.py update_news.py validate_news.py check_build.py
@@ -65,6 +118,7 @@ jobs:
           python3 -m json.tool public/manus-routes.json >/dev/null
 
       - name: 提交本次更新
+        if: steps.dedupe.outputs.skip != 'true'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -120,4 +174,4 @@ jobs:
           gh issue create \
             --repo "${GITHUB_REPOSITORY}" \
             --title "新聞更新失敗：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
-            --body "TransBrief 新聞更新流程執行失敗。分支：${BRANCH_NAME}。請查看執行紀錄：${RUN_URL}"
+            --body "新聞自動更新失敗（分支 ${BRANCH_NAME}），請查看 Actions 紀錄：${RUN_URL}"
