@@ -15,6 +15,45 @@ CATEGORY_KEYWORDS = {
  "健康與社會": r"健康|醫療|疾病|疫情|社會|教育|勞工|防疫|廚餘|養豬|糧食|農業|缺工|求職|health|disease|hospital|social|fao|food|agricultur",
  "文化與生活": r"文化|影展|生活|旅遊|節慶|運動|culture|film|travel|festival|sport",
 }
+_ZH_DIGITS={"零":"0","○":"0","〇":"0","一":"1","二":"2","三":"3","四":"4","五":"5","六":"6","七":"7","八":"8","九":"9"}
+_ZH_DIGIT_CLASS="零○〇一二三四五六七八九"
+def _zh_digit_seq(seq):
+    return "".join(_ZH_DIGITS.get(ch,ch) for ch in seq)
+def _cn_small_number(text):
+    if "點" in text:
+        whole,frac=text.split("點",1)
+        w=_cn_small_number(whole)
+        if w is None or not frac or any(ch not in _ZH_DIGITS for ch in frac): return None
+        return f"{w}.{_zh_digit_seq(frac)}"
+    total=0; current=0; seen=False
+    for ch in text:
+        if ch in _ZH_DIGITS and ch not in "零○〇":
+            current=int(_ZH_DIGITS[ch]); seen=True
+        elif ch in "零○〇":
+            current=0; seen=True
+        elif ch=="十":
+            total+=(current or 1)*10; current=0; seen=True
+        elif ch=="百":
+            total+=(current or 1)*100; current=0; seen=True
+        else:
+            return None
+    return str(total+current) if seen else None
+def normalize_zh_numbers(text):
+    """年份/版本/小數/百分比保留阿拉伯數字：二○二七年->2027年、一一六年->116年、
+    一。零版/一點零版/1。0版->1.0版、百分之四十七->47%。一萬元等自然中文不動。"""
+    text=str(text or "")
+    text=text.translate(str.maketrans("０１２３４５６７８９","0123456789"))
+    text=re.sub(rf"([0-9{_ZH_DIGIT_CLASS}])\s*(?:點|。|．|\.)\s*([0-9{_ZH_DIGIT_CLASS}]{{1,3}})(?=\s*(?:版|倍|％|%))",
+                lambda m:f"{_zh_digit_seq(m.group(1))}.{_zh_digit_seq(m.group(2))}",text)
+    def _pct(m):
+        val=_cn_small_number(m.group(1))
+        return f"{val}%" if val is not None else m.group(0)
+    text=re.sub(rf"百分之([{_ZH_DIGIT_CLASS}十百點]+)",_pct,text)
+    text=re.sub(rf"([{_ZH_DIGIT_CLASS}])(?=個百分點)",lambda m:_zh_digit_seq(m.group(1)),text)
+    text=re.sub(r"([一二三四五六七八九])0(?=[週周年歲])",lambda m:f"{_ZH_DIGITS[m.group(1)]}0",text)
+    text=re.sub(rf"([{_ZH_DIGIT_CLASS}]{{3,4}})(?=年)",lambda m:_zh_digit_seq(m.group(1)),text)
+    text=re.sub(rf"[{_ZH_DIGIT_CLASS}]{{3,}}",lambda m:_zh_digit_seq(m.group(0)) if any(c in m.group(0) for c in "零○〇") else m.group(0),text)
+    return text
 def zone_of(story):
     """Derive zone from source provenance before trusting stored zone."""
     source_id=str(story.get("sourceId") or (story.get("source") or {}).get("id") or "").strip()

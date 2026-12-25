@@ -24,6 +24,7 @@ from pathlib import Path
 from typing import Any
 
 import edition_ops
+from redesign_rules import normalize_zh_numbers
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
 MAX_RETRIES = 2
@@ -758,7 +759,7 @@ def clean_zh_text(value: object) -> str:
         ch for ch in unicodedata.normalize("NFKD", text)
         if not unicodedata.combining(ch)
     )
-    text = re.sub(r"([一二三四五六七八九])0(?=[週周年歲])", r"\1十", text)
+    text = normalize_zh_numbers(text)
     # Half-width punctuation inside Chinese text (e.g. "凍漲,政府") reads
     # as a typo; convert it when it touches a CJK character. Decimals and
     # English phrases keep their half-width marks.
@@ -1243,6 +1244,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 "分類只能七類，不硬湊每類一則，分類必須符合標題：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。同一來源本區最多2則，同一分類本區最多3則；NASA最多一則並歸入tech。"
                 "選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。含近期熱門關鍵字者可優先，但不得犧牲重要性與事實正確性。"
                 "continent依新聞實際發生地正確標示，優先遵循 continentHint；只能使用Asia、Europe、Africa、North America、South America、Oceania。"
+                "年份、日期數字、版本號、金額、百分比一律用阿拉伯數字（如2027年、1.0版、47%），禁止寫成中文數字（二○二七年、一。零版、百分之四十七）。"
                 "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook盡量全中文，英文縮寫展開為中文名稱。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
                 + impact_rule
                 + "hook要具體點出本區最重要的兩三件事。taiwanImpact與taiwanImpactEn仍須提供五個欄位，只能根據本次回傳新聞推論；security/energy/finance/tech每段開頭標【直接影響】、【間接影響】或【無直接關聯】，英文對應[Direct impact]/[Indirect impact]/[No direct link]，並寫明原因與傳導路徑，無具體影響就標無直接關聯，不要寫套話。"
