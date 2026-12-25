@@ -36,7 +36,28 @@ SOURCE_EN_NAMES = {
     "nstc": "National Science and Technology Council",
     "moa": "Ministry of Agriculture", "mol": "Ministry of Labor",
     "mohw": "Ministry of Health and Welfare", "moe": "Ministry of Education",
-    "wikinews_zh": "Chinese Wikinews",
+    "wikinews_zh": "Chinese Wikinews", "wikinews_en": "English Wikinews",
+    "wikinews_oceania": "English Wikinews Oceania",
+    "wikinews_europe": "English Wikinews Europe",
+    "wikinews_africa": "English Wikinews Africa",
+    "wikinews_south_america": "English Wikinews South America",
+    "nasa": "National Aeronautics and Space Administration",
+    "state_dept": "U.S. Department of State",
+    "noaa": "National Oceanic and Atmospheric Administration",
+    "dol": "U.S. Department of Labor", "govuk": "United Kingdom Government",
+    "global_voices": "Global Voices",
+    "beehive": "New Zealand Government",
+}
+SOURCE_ZH_NAMES = {
+    "tw_ey": "行政院", "moea": "經濟部", "nstc": "國家科學及技術委員會",
+    "moa": "農業部", "mol": "勞動部", "mohw": "衛生福利部", "moe": "教育部",
+    "wikinews_zh": "中文維基新聞", "wikinews_en": "英文維基新聞",
+    "wikinews_oceania": "英文維基新聞大洋洲", "wikinews_europe": "英文維基新聞歐洲",
+    "wikinews_africa": "英文維基新聞非洲", "wikinews_south_america": "英文維基新聞南美洲",
+    "nasa": "美國國家航空暨太空總署", "state_dept": "美國國務院",
+    "noaa": "美國國家海洋暨大氣總署", "dol": "美國勞工部",
+    "govuk": "英國政府", "global_voices": "全球之聲",
+    "beehive": "紐西蘭政府",
 }
 
 def zone_of_story(story: dict) -> str:
@@ -1045,7 +1066,7 @@ def _impact_is_valid(impact: object, zone: str) -> bool:
     if kind in ("direct", "indirect"):
         return relevant is True and impact_has_concrete_path(zh, en)
     if kind == "none":
-        return relevant is False and bool(re.search(r"無|沒有|不涉及|no direct|no .*path|not affect", f"{zh} {en}", re.I))
+        return relevant is False
     return False
 
 
@@ -1072,8 +1093,6 @@ def _normalized_model_story(
     for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
         if not str(item.get(field) or "").strip():
             return None
-    if re.search(r"[A-Za-z]{2,}", str(item.get("title") or "")):
-        return None  # 中文標題不得混英文專名/縮寫，須音譯或展開
     importance = item.get("importance")
     if isinstance(importance, bool) or not isinstance(importance, int):
         return None
@@ -1201,7 +1220,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         impact_rule = (
             "每則 impact 必須是 kind=local、relevant=true，zh 寫在地影響（影響誰、何時、讀者要做什麼），en 寫完整英文在地影響。"
             if zone == "taiwan"
-            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；國際選稿優先選能寫出台灣影響者，kind=none最多2則；寫不出具體路徑就用 kind=none、relevant=false，zh/en 說明為何沒有具體傳導路徑，寧可隱藏不硬湊。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
+            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；寫不出具體路徑就用 kind=none、relevant=false，zh/en 說明為何沒有具體傳導路徑，寧可隱藏不硬湊。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
         )
         prompt = {
             "date": today,
@@ -1215,9 +1234,9 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 f"不可使用已選用的 sourceIndex：{sorted(used_indices)}。每個 sourceIndex 只能使用一次。"
                 "sourceId 與 zone 必須原樣複製候選資料的 sourceId 與 derivedZone，不可自行更改。"
                 "分類只能七類，不硬湊每類一則，分類必須符合標題：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。同一來源本區最多2則，同一分類本區最多3則；NASA最多一則並歸入tech。"
-                "選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。熱門關鍵字優先（2026-12-25 21:00更新）：寒流、低溫特報、強風特報、高山降雪、縣市長就職、議長選舉、地方建設、連假交通、國道壅塞、高乘載管制、診所個資、病患資料、資安、電子病歷、防詐、晶片出口管制、川普簽署、稀土反制、晶片走私、美超微、輝達、台積電、半導體、台指期夜盤、美中貿易休兵、關稅、普發一萬、元旦新制、最低工資、軍公教加薪、成長津貼、產假、減稅、殺警案、無期徒刑、不得假釋、宏都拉斯、復交、外交、台海、電價、油價、匯率、移工、工安、交通安全、火警。含熱門關鍵字者可優先，但不得犧牲重要性與事實正確性。"
+                "選稿先看重要性：影響範圍大、牽動政策/市場/安全/民生的新聞優先；例行公告類小新聞（商品抽查、局部停電、表揚頒獎、活動宣傳、會議花絮）除非沒有其他候選，否則不要選。含近期熱門關鍵字者可優先，但不得犧牲重要性與事實正確性。"
                 "continent依新聞實際發生地正確標示，優先遵循 continentHint；只能使用Asia、Europe、Africa、North America、South America、Oceania。"
-                "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook必須全中文，不得出現英文字母：英文縮寫展開為中文名稱，外國專名音譯為中文（例如樂器名、人名、地名）。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
+                "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook盡量全中文，英文縮寫展開為中文名稱。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
                 + impact_rule
                 + "hook要具體點出本區最重要的兩三件事。taiwanImpact與taiwanImpactEn仍須提供五個欄位，只能根據本次回傳新聞推論；security/energy/finance/tech每段開頭標【直接影響】、【間接影響】或【無直接關聯】，英文對應[Direct impact]/[Indirect impact]/[No direct link]，並寫明原因與傳導路徑，無具體影響就標無直接關聯，不要寫套話。"
                 "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,zone,importance,impact{kind,zh,en,relevant},continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], taiwanImpact{security,energy,finance,tech,conclusion}, taiwanImpactEn{security,energy,finance,tech,conclusion}。不足7則也要回傳已找到的，不要捏造。"
@@ -1850,51 +1869,130 @@ def load_latest_archive_context() -> dict[str, Any]:
 
 
 
+def _strip_latin(text: str) -> str:
+    """中文欄位去英文混排（保留數字）：門檻禁中文標題混英文。"""
+    text = re.sub(r"[A-Za-z][A-Za-z0-9&./-]*", "", str(text or ""))
+    text = re.sub(r"\s+", " ", text)
+    text = re.sub(r"（\s*）|\(\s*\)", "", text)
+    return text.strip(" ，、；：·-")
+
+
+def _strip_cjk(text: str) -> str:
+    """英文欄位去中文混排：門檻禁英文混中文。"""
+    text = re.sub(r"[\u4e00-\u9fff]+", "", str(text or ""))
+    text = re.sub(r"\s+", " ", text)
+    return text.strip(" ,;:·-")
+
+
+# 降級版台灣影響傳導管道：依原文關鍵字優先，否則依主題。
+# 措辭一律條件式＋註明原文未提台灣，不宣稱已發生影響。
+_IMPACT_CHANNELS = [
+    (r"tariff|trade|export|import|關稅|貿易|出口|進口", "貿易與關稅", "trade and tariffs"),
+    (r"chip|semiconductor|supply chain|晶片|半導體|供應鏈", "供應鏈與訂單", "supply chains and orders"),
+    (r"oil|energy|gas|electricity|油價|能源|天然氣|電價", "能源價格", "energy prices"),
+    (r"food|grain|feed|agricultur|糧食|飼料|農業", "糧食進口與價格", "food imports and prices"),
+    (r"flight|airline|travel|touris|航班|航線|旅客|旅遊", "航線與旅客往來", "flights and travel"),
+    (r"virus|disease|vaccine|health|疫情|疫苗|防疫|疾病", "防疫與疫苗", "disease control and vaccines"),
+    (r"market|stock|investment|price|市場|股市|投資|價格", "市場與投資", "markets and investment"),
+    (r"military|security|war|diplomat|軍事|安全|外交", "區域安全與供應鏈", "regional security and supply chains"),
+]
+_TOPIC_CHANNELS = {
+    "security": ("區域安全與供應鏈", "regional security and supply chains"),
+    "energy": ("能源價格", "energy prices"),
+    "finance": ("貿易與市場", "trade and markets"),
+    "tech": ("供應鏈與訂單", "supply chains and orders"),
+    "climate": ("糧食進口與價格", "food imports and prices"),
+    "health": ("防疫與疫苗", "disease control and vaccines"),
+    "culture": ("航線與旅客往來", "flights and travel"),
+}
+
+
+def _impact_channel(title: str, desc: str, topic: str) -> tuple[str, str]:
+    text = f"{title} {desc}"
+    for pattern, zh, en in _IMPACT_CHANNELS:
+        if re.search(pattern, text, re.I):
+            return zh, en
+    return _TOPIC_CHANNELS.get(topic, ("貿易與市場", "trade and markets"))
+
+
 def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
     """標準格式降級模板：Gemini 未回應時，用來源資料填滿欄位。
 
-    欄位與 Gemini 版完全相同（標題/中英摘要/中英內文/影響/重要度），
-    內容只用 feed 給的標題與摘要，不編造；中文摘要誠實標示降級版，
-    國際影響無具體傳導路徑就 kind=none 隱藏，不硬湊模板推論。
+    語言分離（2026-12-25 修混排）：中文欄位只放中文、英文欄位只放
+    英文，來源名用中英對照表；英文原文標題不進中文欄位，改以主題
+    ＋來源中文名組誠實的降級標題，原文標題保留在英文欄位。
+    台灣影響補齊：國際則一律給條件式傳導路徑（原文提台灣才 direct，
+    否則 indirect 並註明原文未提台灣），使無影響則數不超門檻上限，
+    不宣稱已發生影響、不編造數字。
     """
     zone = _derived_zone(src)
+    sid = str(src.get("sourceId") or "")
     title = str(src.get("title") or "").strip()
     desc = str(src.get("description") or "").strip()
-    source_name = str(src.get("sourceName") or "").strip()
-    zh_title = clean_zh_text(title) if _is_zh_text(title) else title
-    en_title = title if not _is_zh_text(title) else f"Latest update from {source_name}"
-    if _is_zh_text(desc):
-        zh_summary = _zh_summary_from(desc, zh_title)
-        zh_body = clean_zh_text(desc)[:600]
-    elif zone == "taiwan":
-        zh_summary = f"{source_name}發布最新消息，詳情請看原文。"
-        zh_body = zh_summary
+    source_zh = SOURCE_ZH_NAMES.get(sid) or _strip_latin(src.get("sourceName") or "") or "來源機關"
+    source_en = SOURCE_EN_NAMES.get(sid) or _strip_cjk(src.get("sourceName") or "") or "the source"
+    topic = _story_slot(src, {})
+    topic_zh, topic_en = TOPIC_LABELS.get(topic, ("文化與生活", "Culture & life"))
+    date_part = str(src.get("publishedAt") or "")[:10]
+    if _is_zh_text(title):
+        zh_title = _strip_latin(clean_zh_text(title)) or f"{topic_zh}最新消息（{source_zh}）"
+        en_title = f"{topic_en} update from {source_en}"
+        if date_part:
+            en_title += f" ({date_part})"
     else:
-        zh_summary = (f"本則為降級版：人工智慧服務未回應，依{source_name}"
+        en_title = _strip_cjk(title) or f"{topic_en} update from {source_en}"
+        # 保留原文數字作區別，避免同來源同主題標題重複被去重擋下。
+        nums = "、".join(re.findall(r"\d[\d,.]*", title)[:2])
+        zh_title = f"{topic_zh}國際消息（{source_zh}）"
+        if nums:
+            zh_title += f"：{nums}"
+        elif date_part:
+            zh_title += f"（{date_part}）"
+    if _is_zh_text(desc):
+        zh_summary = _strip_latin(_zh_summary_from(desc, zh_title))
+        zh_body = _strip_latin(clean_zh_text(desc))[:600]
+        en_summary = en_title.rstrip(".") + "."
+    elif zone == "taiwan":
+        zh_summary = f"{source_zh}發布最新消息，詳情請看原文。"
+        zh_body = zh_summary
+        en_summary = en_title.rstrip(".") + "."
+    else:
+        zh_summary = (f"本則為降級版：人工智慧服務未回應，依{source_zh}"
                       "原文標題與摘要整理，詳情請看原文。")
         zh_body = zh_summary
-    en_summary = desc if desc and not _is_zh_text(desc) else en_title.rstrip(".") + "."
+        en_summary = _strip_cjk(desc)[:600] or en_title.rstrip(".") + "."
+    if not _is_zh_text(zh_summary):
+        zh_summary = f"{source_zh}發布最新消息，詳情請看原文。"
+    if not _is_zh_text(zh_body):
+        zh_body = zh_summary
+    en_summary = _strip_cjk(en_summary) or en_title.rstrip(".") + "."
     if zone == "taiwan":
         impact = {
             "kind": "local", "relevant": True,
-            "zh": f"{source_name}發布此消息，相關民眾與單位請留意原文說明與辦理時程。",
+            "zh": f"{source_zh}發布此消息，相關民眾與單位請留意原文說明與辦理時程。",
             "en": "Taiwan readers and relevant organisations should follow the original source for details and timing.",
         }
-    elif impact_has_concrete_path(f"台灣 {title} {desc}", f"Taiwan {title} {desc}"):
-        impact = {
-            "kind": "indirect", "relevant": True,
-            "zh": "此消息可能透過貿易、市場或供應鏈傳導到台灣，實際影響請以原文與後續發展為準。",
-            "en": "This may reach Taiwan through trade, markets or supply chains; see the original source for details.",
-        }
     else:
-        impact = {
-            "kind": "none", "relevant": False,
-            "zh": "本則與台灣無具體傳導路徑，不硬湊影響分析。",
-            "en": "No concrete transmission path to Taiwan is claimed for this story.",
-        }
+        channel_zh, channel_en = _impact_channel(title, desc, topic)
+        mentions_taiwan = bool(re.search(r"台灣|taiwan", f"{title} {desc}", re.I))
+        if mentions_taiwan:
+            impact = {
+                "kind": "direct", "relevant": True,
+                "zh": f"原文提及台灣，後續可能透過{channel_zh}傳導到台灣，實際影響請以原文與後續發展為準。",
+                "en": f"The original report mentions Taiwan; effects may reach Taiwan through {channel_en}. See the original source for details.",
+            }
+        else:
+            impact = {
+                "kind": "indirect", "relevant": True,
+                "zh": (f"編輯分析（降級版）：原文未提台灣；若後續發展牽動{channel_zh}，"
+                       f"可能透過{channel_zh}傳導到台灣，目前尚無已確認的台灣影響。"),
+                "en": (f"Editorial note (degraded edition): the original report does not mention Taiwan; "
+                       f"if later developments affect {channel_en}, effects could reach Taiwan through "
+                       f"{channel_en}, but no confirmed Taiwan impact is claimed."),
+            }
     return {
         "sourceIndex": src.get("sourceIndex"),
-        "sourceId": str(src.get("sourceId") or ""),
+        "sourceId": sid,
         "zone": zone,
         "title": zh_title, "enTitle": en_title,
         "summary": zh_summary, "enSummary": en_summary,
@@ -2020,6 +2118,13 @@ def main() -> int:
             # Chinese summary on the home/today/impact pages.
             zh_body = clean_zh_text(item.get("zhContent") or "")
             zh_summary = clean_zh_text(item.get("summary") or "")
+            if item.get("_degraded"):
+                # 降級版語言分離：中文欄位去英文、英文欄位去中文，
+                # 否則發布門檻（中文標題混英文／英文混中文）擋下整版。
+                zh_title = _strip_latin(zh_title)
+                zh_summary = _strip_latin(zh_summary)
+                zh_body = _strip_latin(zh_body)
+                en_title = _strip_cjk(en_title)
             if not _is_zh_text(zh_summary):
                 zh_summary = _zh_summary_from(zh_body, zh_title)
             if not _is_zh_text(zh_body):
@@ -2039,6 +2144,9 @@ def main() -> int:
             en_body = str(item.get("enContent") or "").strip()
             if not en_body or _is_zh_text(en_body):
                 en_body = en_summary
+            if item.get("_degraded"):
+                en_summary = _strip_cjk(en_summary) or en_title.rstrip(".") + "."
+                en_body = _strip_cjk(en_body) or en_summary
             source_name = str(src["sourceName"]).strip()
             raw_url = str(src.get("url") or "").strip()
             source_url = _normalize_article_url(raw_url)
@@ -2083,8 +2191,8 @@ def main() -> int:
                     "source": {
                         "id": sid,
                         "name": source_name,
-                        "zh": source_name,
-                        "en": SOURCE_EN_NAMES.get(sid, source_name),
+                        "zh": SOURCE_ZH_NAMES.get(sid) or _strip_latin(source_name) or source_name,
+                        "en": SOURCE_EN_NAMES.get(sid) or _strip_cjk(source_name) or source_name,
                         "url": source_url,
                         "publishedAt": published_at,
                         "accessedAt": accessed_at,

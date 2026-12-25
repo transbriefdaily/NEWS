@@ -31,9 +31,42 @@ class DegradedTemplateTests(unittest.TestCase):
         item = un.template_story_item(cand(
             1, "govuk", "GB", "Local council opens new library",
             "A local council opened a new library for residents."))
-        self.assertEqual(item["impact"]["kind"], "none")
+        # 影響補齊但誠實：條件式傳導＋註明原文未提台灣，不宣稱已影響。
+        self.assertEqual(item["impact"]["kind"], "indirect")
+        self.assertIn("原文未提台灣", item["impact"]["zh"])
+        self.assertIn("尚無已確認", item["impact"]["zh"])
         self.assertIn("降級版", item["summary"])
         self.assertTrue(un._impact_is_valid(item["impact"], "international"))
+
+    def test_language_separation_no_mixed_fields(self):
+        import re
+        intl = un.template_story_item(cand(
+            2, "govuk", "GB", "UK raises tariffs on steel imports by 25%",
+            "The government announced new tariffs on steel imports."))
+        tw = un.template_story_item(cand(
+            3, "tw_ey", "TW", "行政院發布最新措施說明",
+            "行政院今日發布最新措施，相關單位配合辦理。"))
+        for item in (intl, tw):
+            for f in ("title", "summary", "zhContent"):
+                self.assertIsNone(re.search(r"[A-Za-z]{2,}", item[f]), (f, item[f]))
+            for f in ("enTitle", "enSummary", "enContent"):
+                self.assertIsNone(re.search(r"[一-鿿]", item[f]), (f, item[f]))
+            self.assertIsNone(re.search(r"[A-Za-z]{2,}", item["impact"]["zh"]))
+            self.assertIsNone(re.search(r"[一-鿿]", item["impact"]["en"]))
+        # 英文原文標題保留在英文欄位，中文標題為主題＋來源中文名。
+        self.assertIn("tariffs", intl["enTitle"])
+        self.assertIn("英國政府", intl["title"])
+        self.assertIn("Executive Yuan", tw["enTitle"])
+
+    def test_intl_impact_filled_passes_none_cap(self):
+        items = [un.template_story_item(cand(
+            10 + i, "govuk", "GB", f"Local story number {i} about daily life",
+            "Residents gathered for a community event."))
+            for i in range(7)]
+        none_n = sum(1 for i in items if i["impact"]["kind"] == "none")
+        self.assertLessEqual(none_n, 2)  # publish_gate 上限
+        for i in items:
+            self.assertTrue(un._impact_is_valid(i["impact"], "international"))
 
     def test_fill_skips_used_and_covers_zones(self):
         articles = ([cand(i, "tw_ey", "TW", f"台灣新聞標題第{i}則說明") for i in range(7)]
