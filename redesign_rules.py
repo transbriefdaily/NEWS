@@ -7,12 +7,12 @@ from datetime import datetime, timezone, timedelta
 CATEGORIES = ["安全與外交","能源與物價","金融與貿易","科技與供應鏈","氣候與災害","健康與社會","文化與生活"]
 TAIWAN_SOURCE_IDS = {"tw_ey","moea","nstc","moa","mol","mohw","moe"}
 CATEGORY_KEYWORDS = {
- "安全與外交": r"外交|國防|軍事|戰|安全|聯合國|使館|台海|飛彈|演習|summit|diplomat|military|security|war",
+ "安全與外交": r"外交|國防|軍事|戰|安全|聯合國|使館|台海|飛彈|演習|緝毒|毒品|summit|diplomat|military|security|war|drug|narcotic",
  "能源與物價": r"油價|電價|能源|物價|通膨|汽油|天然氣|oil|energy|price|inflation|gas",
  "金融與貿易": r"股|匯率|關稅|貿易|金融|銀行|貸款|出口|進口|tariff|trade|bank|stock|market",
  "科技與供應鏈": r"晶片|半導體|科技|人工智慧|供應鏈|台積電|chip|semiconductor|technology|supply",
  "氣候與災害": r"颱風|地震|洪水|氣候|災害|豪雨|寒流|storm|flood|climate|earthquake|weather",
- "健康與社會": r"健康|醫療|疾病|疫情|社會|教育|勞工|health|disease|hospital|social",
+ "健康與社會": r"健康|醫療|疾病|疫情|社會|教育|勞工|防疫|廚餘|養豬|糧食|農業|缺工|求職|health|disease|hospital|social|fao|food|agricultur",
  "文化與生活": r"文化|影展|生活|旅遊|節慶|運動|culture|film|travel|festival|sport",
 }
 def zone_of(story):
@@ -68,12 +68,24 @@ def pick_home_big(stories):
     if len(tw)>=2 and importance(tw[1])>=3:
         return tw[:2]+intl[:1]
     return tw[:1]+intl[:2]
+_VAGUE_IMPACT=re.compile(r"將影響全球|可能影響全球|影響全球.{0,6}政策|參與空間|可作為.{0,8}參考|值得.{0,4}關注|有助於提升|may affect global",re.I)
+_IMPACT_MECHANISM=re.compile(r"透過|經由|傳導|供應鏈|進口|出口|訂單|價格|油價|電價|匯率|市場|航線|航班|旅客|防疫|疫苗|糧食|飼料|晶片|半導體|能源|關稅|貿易|投資|through|via|supply chain|import|export|price|market|trade|tariff|energy|flight|touris|food|feed|chip|semiconductor",re.I)
+def impact_has_concrete_path(story):
+    """Direct/indirect impact needs Taiwan + a named transmission channel;
+    template inference is hidden instead of displayed."""
+    imp=story.get("impact") or {}
+    if str(imp.get("kind") or "") not in ("direct","indirect"): return True
+    text=f"{imp.get('zh') or ''} {imp.get('en') or ''}"
+    if _VAGUE_IMPACT.search(text) and not (re.search(r"\d",text) and _IMPACT_MECHANISM.search(text)):
+        return False
+    return bool(re.search(r"台灣|taiwan",text,re.I) and _IMPACT_MECHANISM.search(text))
 def impact_visible(story):
     imp=story.get("impact") or {}
     if imp.get("relevant") is False: return False
     if str(imp.get("kind") or "")=="none": return False
     zh=str(imp.get("zh") or "").strip()
-    return bool(zh) and not zh.startswith("【無直接關聯】")
+    if not zh or zh.startswith("【無直接關聯】"): return False
+    return impact_has_concrete_path(story)
 def is_fresh(published_iso, now=None, hours=48):
     try:
         p=datetime.fromisoformat(str(published_iso).replace("Z","+00:00"))
@@ -92,7 +104,7 @@ def dedupe(candidates, previous_urls=()):
         if title: seen.add(title)
         out.append(c)
     return out
-def publish_gate(stories):
+def publish_gate(stories, strict_impact_path=True):
     errors=[]
     tw,intl=split_zones(stories)
     if len(tw)!=7: errors.append(f"台灣區必須7則，目前{len(tw)}")
@@ -107,6 +119,8 @@ def publish_gate(stories):
             errors.append(f"第{i}則 zone 與來源推導不一致：{s['zone']} != {_zone}")
         if not impact_is_valid(s):
             errors.append(f"第{i}則 impact 缺失或與{_zone}區不一致")
+        elif strict_impact_path and not impact_has_concrete_path(s):
+            errors.append(f"第{i}則台灣影響無具體傳導路徑（模板推論），應改 kind=none 隱藏")
         _sid=str(s.get("sourceId") or (s.get("source") or {}).get("id") or "")
         _host=re.sub(r"^https?://","",urls[i-1]).split("/")[0].lower()
         if _sid in _red_ids or any(_host==h or _host.endswith("."+h) for h in _red_hosts):

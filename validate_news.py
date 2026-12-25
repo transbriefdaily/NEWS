@@ -205,7 +205,10 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     if len(news_list) == 14:
         try:
             from redesign_rules import publish_gate
-            errors.extend(publish_gate(news_list))
+            # Existing editions: template impact is hidden at display time,
+            # not a deploy blocker. New editions are gated strictly in
+            # update_news via publish_gate's default strict mode.
+            errors.extend(publish_gate(news_list, strict_impact_path=False))
         except Exception as exc:
             errors.append(f"發布門檻檢查失敗：{exc}")
     impact = data["taiwanImpact"]

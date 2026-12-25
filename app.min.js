@@ -8,7 +8,12 @@
     langBtn=document.getElementById('player-lang'),jumpSel=document.getElementById('player-jump');
   const speeds=[1,1.15,1.3,0.9],EN_RATE_FACTOR=0.75;
   let speedIndex=Math.max(0,speeds.indexOf(Number(localStorage.getItem('tb-speed'))||1));
-  let lang=localStorage.getItem('tb-lang')||'zh',queue=[],pos=-1,playing=false,paused=false,generation=0;
+  let lang=localStorage.getItem('tb-lang')||'zh',queue=[],pos=-1,playing=false,paused=false,generation=0,chunks=[],chunkPos=0,charInChunk=0;
+  const gaEvent=(name,params)=>{if(window.TRANSBRIEF_GA_ENABLED===true&&typeof window.gtag==='function')window.gtag('event',name,params);};
+  const textOf=(item)=>lang==='zh'?item.zhText:item.enText;
+  const splitChunks=(text)=>{const parts=String(text||'').match(/[^。！？.!?]+[。！？.!?]*/g)||[String(text||'')];const out=[];let buf='';for(const part of parts){if((buf+part).length>180&&buf){out.push(buf);buf=part;}else buf+=part;}if(buf)out.push(buf);return out.length?out:[''];};
+  const queueChars=()=>queue.reduce((n,item)=>n+textOf(item).length,0);
+  const spokenChars=()=>{let n=0;for(let i=0;i<pos;i++)n+=textOf(queue[i]).length;for(let i=0;i<chunkPos;i++)n+=(chunks[i]||'').length;return n+charInChunk;};
   if(speedBtn)speedBtn.textContent=`${speeds[speedIndex]}×`;
   const voiceScore=(v,l)=>{const lang=(v.lang||'').toLowerCase().replace('_','-'),name=(v.name||'').toLowerCase();let s=0;
     if(l==='zh'){if(lang==='zh-tw')s+=100;else if(lang.startsWith('zh-tw'))s+=90;else if(lang==='zh-hant'||lang.startsWith('zh-hant'))s+=60;else if(lang.startsWith('zh'))s+=10;else return -1;
@@ -24,29 +29,55 @@
     metaEl.textContent=`${item.region||''} · ${pos+1}/${queue.length}`;
     if(toggleBtn)toggleBtn.textContent=paused?'▶':'⏸';
     if(langBtn)langBtn.textContent=lang==='zh'?'EN':'中文';
-    if(progressEl)progressEl.value=String(queue.length?((pos+1)/queue.length)*100:0);
+    if(progressEl){const total=queueChars();progressEl.value=String(total?Math.min(100,(spokenChars()/total)*100):0);}
   }
-  function speakCurrent(){
-    const item=queue[pos];if(!item){playing=false;paused=false;if(toggleBtn)toggleBtn.textContent='▶';if(metaEl)metaEl.textContent='本版播放完成';return;}
+  function speakCurrent(fromChunk){
+    const item=queue[pos];if(!item){playing=false;paused=false;if(toggleBtn)toggleBtn.textContent='▶';if(metaEl)metaEl.textContent='本版播放完成';if(progressEl)progressEl.value='100';return;}
     if(!('speechSynthesis' in window)){if(metaEl)metaEl.textContent='此瀏覽器不支援語音播放';return;}
     const gen=++generation;window.speechSynthesis.cancel();
-    const utter=new SpeechSynthesisUtterance(lang==='zh'?item.zhText:item.enText);
-    utter.lang=lang==='zh'?'zh-TW':'en-US';
-    utter.rate=speeds[speedIndex]*(lang==='en'?EN_RATE_FACTOR:1);
-    const voice=voiceFor(lang);if(voice)utter.voice=voice;
-    utter.onend=()=>{if(gen!==generation||paused)return;pos+=1;speakCurrent();};
-    utter.onerror=(e)=>{if(gen!==generation||paused||e.error==='canceled'||e.error==='interrupted')return;pos+=1;speakCurrent();};
-    playing=true;paused=false;show(item);window.speechSynthesis.speak(utter);
+    chunks=splitChunks(textOf(item));chunkPos=Math.max(0,Math.min(fromChunk||0,chunks.length-1));charInChunk=0;
+    playing=true;paused=false;show(item);
+    const speakChunk=()=>{
+      if(gen!==generation||paused)return;
+      if(chunkPos>=chunks.length){pos+=1;speakCurrent();return;}
+      const utter=new SpeechSynthesisUtterance(chunks[chunkPos]);
+      utter.lang=lang==='zh'?'zh-TW':'en-US';
+      utter.rate=speeds[speedIndex]*(lang==='en'?EN_RATE_FACTOR:1);
+      const voice=voiceFor(lang);if(voice)utter.voice=voice;
+      utter.onboundary=(e)=>{if(gen!==generation)return;charInChunk=e.charIndex||0;show(item);};
+      utter.onend=()=>{if(gen!==generation||paused)return;chunkPos+=1;charInChunk=0;show(item);speakChunk();};
+      utter.onerror=(e)=>{if(gen!==generation||paused||e.error==='canceled'||e.error==='interrupted')return;chunkPos+=1;charInChunk=0;speakChunk();};
+      window.speechSynthesis.speak(utter);
+    };
+    speakChunk();
   }
   function playQueue(items,start,language){
     if(!items.length)return;lang=language||lang;localStorage.setItem('tb-lang',lang);
-    queue=items;pos=Math.max(0,Math.min(start,items.length-1));speakCurrent();
+    queue=items;pos=Math.max(0,Math.min(start,items.length-1));
+    gaEvent('audio_play',{page_path:location.pathname,page_title:document.title,lang});
+    speakCurrent();
   }
+  // Real progress: bar reflects characters actually spoken; dragging
+  // seeks to the nearest sentence chunk in the queue.
+  progressEl?.addEventListener('input',()=>{
+    if(!queue.length)return;
+    const total=queueChars();if(!total)return;
+    let target=(Number(progressEl.value)/100)*total;
+    for(let i=0;i<queue.length;i++){
+      const len=textOf(queue[i]).length;
+      if(target<=len){pos=i;const cs=splitChunks(textOf(queue[i]));let acc=0,idx=0;
+        while(idx<cs.length-1&&acc+cs[idx].length<target){acc+=cs[idx].length;idx++;}
+        gaEvent('audio_play',{page_path:location.pathname,page_title:document.title,lang,seek:true});
+        speakCurrent(idx);return;}
+      target-=len;
+    }
+    pos=queue.length-1;speakCurrent();
+  });
   const playTrack=(index,language,end)=>playQueue(tracks.slice(index,end??tracks.length),0,language);
   toggleBtn?.addEventListener('click',()=>{
     if(!queue.length){playTrack(0,lang);return;}
     if(!('speechSynthesis' in window))return;
-    if(paused){paused=false;window.speechSynthesis.resume();show(queue[pos]);}
+    if(paused){paused=false;window.speechSynthesis.resume();gaEvent('audio_play',{page_path:location.pathname,page_title:document.title,lang,resume:true});show(queue[pos]);}
     else if(playing){paused=true;window.speechSynthesis.pause();show(queue[pos]);}
     else speakCurrent();
   });
@@ -111,18 +142,17 @@
   checkScroll();
 
   // --- GA4: story open / audio play / social click ---
-  const gaEvent = (name, params) => { if (typeof window.gtag === 'function') window.gtag('event', name, params); };
   document.addEventListener('click', (e) => {
     const link = e.target.closest('a[href]');
     if (link) {
       const href = link.getAttribute('href') || '';
       const story = href.match(/^news-(\d+)\.html/);
       if (story) gaEvent('story_open', { story_index: Number(story[1]), story_title: (link.textContent || '').trim().slice(0, 100), page_path: location.pathname });
-      const platform = href.includes('youtube.com') ? 'youtube' : href.includes('facebook.com') ? 'facebook' : href.includes('instagram.com') ? 'instagram' : null;
+      const platform = href.includes('youtube.com') ? 'youtube' : href.includes('facebook.com') ? 'facebook' : href.includes('instagram.com') ? 'instagram' : href.includes('substack.com') ? 'substack' : href.includes('portaly.cc') ? 'portaly' : null;
       if (platform) gaEvent('social_click', { platform, page_path: location.pathname });
     }
-    const playBtn = e.target.closest('[data-play-all],[data-play-track],[data-play-brief],[data-play-brief-track],#player-toggle');
-    if (playBtn) gaEvent('audio_play', { page_path: location.pathname, page_title: document.title });
+    // audio_play is emitted by playQueue/resume/seek only, so pausing
+    // or toggling no longer inflates play counts.
   });
 
 })();

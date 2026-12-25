@@ -231,3 +231,6 @@ body.has-player{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .short-card h2{font-size:1.05rem;line-height:1.45;margin:12px 0 4px}
 .short-card p{color:var(--muted);margin:0 0 8px}
 @media(max-width:520px){.shorts-grid{grid-template-columns:1fr}.short-card{padding:12px}}
+.newsletter-privacy{color:var(--muted);font-size:.72rem;line-height:1.6;margin:8px 0 0}
+.editorial-analysis{border-left:3px solid #7dd3fc;padding-left:10px}
+.editorial-label{color:#7dd3fc;font-size:.78rem}

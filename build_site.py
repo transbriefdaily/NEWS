@@ -88,15 +88,28 @@ def zh_summary(item: dict) -> str:
 
 def speech_paragraphs(value: str) -> str:
     normalized = str(value).replace("\r\n", "\n").replace("\r", "\n")
+    # Split AI Taiwan-analysis sentences out of single-paragraph bodies
+    # so they can be labelled instead of blending into the facts.
+    normalized = re.sub(r"\s*(對於台灣而言|對台灣而言)", r"\n\n\1", normalized)
+    normalized = re.sub(r"\s+(For Taiwan\b)", r"\n\n\1", normalized)
     blocks = re.split(r"\n\s*\n", normalized)
     rendered = []
 
     for block in blocks:
         text = block.strip()
         if text:
-            rendered.append(
-                f'<p class="narrate-para"><span class="speech-text">{esc(text)}</span></p>'
-            )
+            # AI Taiwan-analysis paragraphs inside the body must be
+            # labelled as editorial analysis, not presented as fact.
+            if re.match(r"^(對於台灣而言|對台灣而言|For Taiwan\b)", text):
+                label = "編輯分析 · Editorial analysis" if text.startswith("對") else "Editorial analysis · 編輯分析"
+                rendered.append(
+                    f'<p class="narrate-para editorial-analysis"><strong class="editorial-label">{label}：</strong>'
+                    f'<span class="speech-text">{esc(text)}</span></p>'
+                )
+            else:
+                rendered.append(
+                    f'<p class="narrate-para"><span class="speech-text">{esc(text)}</span></p>'
+                )
 
     return "".join(rendered)
 
@@ -185,9 +198,9 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 <meta name="robots" content="max-image-preview:large"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{public_image_url}">
 <link rel="stylesheet" href="styles.min.css"><link rel="alternate" type="application/rss+xml" title="譯界簡報 TransBrief" href="feed.xml"><script type="application/ld+json">{organization_json}</script>{extra_structured_data}{analytics_tag()}
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報 TransBrief</strong><small>譯界簡報 TRANSBRIEF · GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav><button type="button" class="share-button header-share" data-share-title="譯界簡報 TransBrief">分享這一頁</button></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報 TransBrief</strong><small>GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav><button type="button" class="share-button header-share" data-share-title="譯界簡報 TransBrief">分享這一頁</button></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap footer-grid"><div class="footer-left"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}</div><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap footer-grid"><div class="footer-left"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}</div><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form><p class="newsletter-privacy">訂閱由 Substack 處理，信箱只用於寄送電子報；每封信末都有退訂連結，可隨時取消。送出後請到信箱點確認信完成訂閱。</p></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def source_button(item: dict) -> str:
@@ -229,7 +242,12 @@ def hook_items(data: dict) -> list[str]:
     return [x.strip() for x in re.split(r"[；;]", hook) if x.strip()]
 
 def hook_html(data: dict) -> str:
-    items = "".join(f"<li>{esc(x)}</li>" for x in hook_items(data))
+    # Rebuild from the selected stories so a stale/model hook can never
+    # describe news that is not in this edition.
+    ranked = sorted(data["newsList"],
+                    key=lambda x: (-int(x.get("importance") or 3),
+                                   0 if zone_of(x) == "taiwan" else 1))[:3]
+    items = "".join(f"<li>{esc(x['title']['zh'])}</li>" for x in ranked)
     return f'<div class="hook-block"><p class="hook-label">本版重點</p><ol class="hook-list">{items}</ol></div>'
 
 def home_hook_html(data: dict) -> str:
@@ -267,8 +285,13 @@ def license_note_html(source: dict) -> str:
     CC BY / OGL / 政府資料開放授權顯名聲明都要求授權連結，
     licenseUrl 必須顯示成連結才算標示完整。
     """
-    lic = esc(source.get("license") or "依原始來源條款")
-    attr = esc(source.get("attribution") or source.get("name") or "")
+    lic_text = str(source.get("license") or "").strip()
+    attr_text = str(source.get("attribution") or "").strip()
+    # Old data stored the same paragraph in both fields; show it once.
+    parts = [lic_text] if lic_text else []
+    if attr_text and attr_text != lic_text:
+        parts.append(attr_text)
+    lic = esc(" · ".join(parts) or "依原始來源條款")
     url = str(source.get("licenseUrl") or "").strip()
     # 舊版資料 licenseUrl 可能等於原文網址，不得誤標為授權條款；
     # 已知來源改用官方條款頁，未知來源不顯示連結。
@@ -295,7 +318,7 @@ def license_note_html(source: dict) -> str:
                 f'target="_blank" rel="noopener noreferrer">授權條款</a>')
     return (f'<span class="license-wrap" tabindex="0" role="button" aria-label="授權資訊" aria-expanded="false">'
             f'<span class="license-label">授權</span>'
-            f'<small class="license-note">授權：{lic} · 署名：{attr}{link}</small></span>')
+            f'<small class="license-note">{lic}{link}</small></span>')
 
 
 def gv_top_attribution_html(item: dict) -> str:
@@ -325,7 +348,7 @@ def card_html(data,item,big=True):
 <p class="row-summary">{esc(zh_summary(item))}</p>
 <details class="english-fold" lang="en"><summary>{esc(item["title"]["en"])}</summary><p>{esc(item["content"]["en"])}</p></details>
 {impact_html(item)}
-<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-lang="zh">▶ 中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-lang="en">▶ English</button></div>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-end="{idx}" data-play-lang="zh">▶ 中文</button><button type="button" class="play-all-button play-all-en" data-play-track="{idx-1}" data-play-end="{idx}" data-play-lang="en">▶ English</button></div>
 {lic}<p class="row-actions"><span class="source-name">{esc(source["name"])}</span>{source_button(item)}</p></div></article>"""
 
 def folded_section(data,items,label,uid):
@@ -336,7 +359,9 @@ def folded_section(data,items,label,uid):
 <button type="button" class="expand-more" data-expand-more="{uid}" aria-expanded="false">展開{label}其餘 {len(items[3:])} 則 ▾</button></div>"""
 
 def brand_block():
-    return '<p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p>'
+    # Brand lives once in the header (and once in the footer); page
+    # bodies no longer repeat a third brand layer.
+    return ""
 
 def render_home(data: dict) -> str:
     big=pick_home_big(data["newsList"]); hook_zh,hook_en=pick_hook(data["newsList"])
@@ -410,7 +435,7 @@ def render_today(data: dict) -> str:
 
 
 def render_yesterday(data: dict) -> str:
-    body = f"""<section class="story-page story-page--wide"><p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORTS</p><h1 class="visually-hidden">昨日重點短片</h1><p>台灣區與國際區完整版短片，直接在這裡看。每天一分鐘，看懂新聞對台灣的影響。</p><div class="play-all"><a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a><a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 全部短片</a></div>{yesterday_shorts_html()}<p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
+    body = f"""<section class="story-page story-page--wide"><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORTS</p><h1 class="visually-hidden">昨日重點短片</h1><p>台灣區與國際區完整版短片，直接在這裡看。每天一分鐘，看懂新聞對台灣的影響。</p><div class="play-all"><a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a><a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 全部短片</a></div>{yesterday_shorts_html()}<p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
@@ -461,12 +486,16 @@ def render_feed(data: dict) -> str:
             f"<description>{esc(zh_summary(item))}</description>"
             f"<category>{esc(category_label(item))}</category></item>"
         )
+    ranked = sorted(data["newsList"],
+                    key=lambda x: (-int(x.get("importance") or 3),
+                                   0 if zone_of(x) == "taiwan" else 1))[:3]
+    feed_hook = "本版重點：" + "；".join(x["title"]["zh"] for x in ranked)
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0"><channel>'
         "<title>譯界簡報 TransBrief</title>"
         f"<link>{PUBLIC_ORIGIN}</link>"
-        f"<description>{esc(data['hook'])}</description>"
+        f"<description>{esc(feed_hook)}</description>"
         "<language>zh-Hant</language>\n" + "\n".join(items) + "\n</channel></rss>\n"
     )
 

@@ -31,6 +31,13 @@ DISCOVERED_MODELS: list[str] = []
 MAX_FALLBACK_STORIES = 6  # 補位超過 6 則就保留上一版，不降低品質門檻
 TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
+SOURCE_EN_NAMES = {
+    "tw_ey": "Executive Yuan", "moea": "Ministry of Economic Affairs",
+    "nstc": "National Science and Technology Council",
+    "moa": "Ministry of Agriculture", "mol": "Ministry of Labor",
+    "mohw": "Ministry of Health and Welfare", "moe": "Ministry of Education",
+    "wikinews_zh": "Chinese Wikinews",
+}
 
 def zone_of_story(story: dict) -> str:
     """Derive zone from trusted source fields before any stored zone.
@@ -246,7 +253,57 @@ def _normalize_article_url(url: str) -> str:
     parsed = urllib.parse.urlparse(raw)
     if _FEED_PATH_RE.search(parsed.path or "") or _FEED_PATH_RE.search(parsed.query or ""):
         return ""
-    return raw
+    # Feed links sometimes contain a doubled slash (ey.gov.tw/Page/...//id);
+    # collapse it so the published original link is the canonical article URL.
+    clean_path = re.sub(r"/{2,}", "/", parsed.path or "")
+    return urllib.parse.urlunparse(parsed._replace(path=clean_path))
+
+
+_DEAD_PAGE_MARKERS = (
+    "page not found", "no news releases found", "404 not found",
+    "the page you requested could not be found",
+)
+_LINK_LIVE_CACHE: dict[str, bool] = {}
+
+
+def article_url_is_live(url: str, timeout: int = 6) -> bool:
+    """Return False only for a definitively dead original-article link.
+
+    The URL always comes from the source feed (the model never supplies
+    it); this gate drops candidates whose article page is gone (HTTP
+    404/410, or a 200 soft-404 page such as DOL's "No News Releases
+    found") before they can be selected.  Timeouts, 403/429 and 5xx are
+    inconclusive (bot walls / transient errors), so the candidate is
+    kept rather than failing the whole edition on a network hiccup.
+    """
+    if os.environ.get("TRANSBRIEF_SKIP_LINK_CHECK") == "1":
+        return True
+    if url in _LINK_LIVE_CACHE:
+        return _LINK_LIVE_CACHE[url]
+    live = True
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Range": "bytes=0-8191",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            final_url = response.geturl()
+            if not _is_allowed_https_url(final_url):
+                live = False
+            else:
+                body = response.read(8192).decode("utf-8", errors="replace").lower()
+                if any(marker in body for marker in _DEAD_PAGE_MARKERS):
+                    live = False
+    except urllib.error.HTTPError as exc:
+        if exc.code in (404, 410):
+            live = False
+    except Exception:
+        live = True  # inconclusive: keep, do not kill the edition
+    _LINK_LIVE_CACHE[url] = live
+    return live
 
 
 def _strip_html(raw: str) -> str:
@@ -533,6 +590,9 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                 return False
         except ValueError:
             pass
+        if not article_url_is_live(str(entry.get("url") or "")):
+            print(f"SKIP: 原文連結已失效，淘汰候選 {entry.get('title')}（{entry.get('url')}）", flush=True)
+            return False
         source_id = str(entry.get("sourceId") or "")
         # NASA is capped at one story per edition; cap it in the pool too.
         if source_id == "nasa" and per_source.get("nasa", 0) >= 1:
@@ -812,12 +872,12 @@ _TOPIC_ALIASES = {
     "global": "security",
 }
 _TOPIC_KEYWORDS = {
-    "security": r"外交|軍事|國防|戰爭|衝突|攻擊|襲擊|爆炸|入侵|停火|和談|軍隊|武器|制裁|北約|nato|軍演|飛彈|missile|war|military|defen[cs]e|sanction|diplomat|summit|峰會|難民|refugee|attack|explosion|invasion|ceasefire|troops|weapon|bombing",
+    "security": r"外交|軍事|國防|戰爭|衝突|攻擊|襲擊|爆炸|入侵|停火|和談|軍隊|武器|制裁|北約|nato|軍演|飛彈|緝毒|毒品|走私|missile|war|military|defen[cs]e|sanction|diplomat|summit|峰會|難民|refugee|attack|explosion|invasion|ceasefire|troops|weapon|bombing|drug|narcotic|trafficking",
     "energy": r"能源|油價|天然氣|電力|電價|石油|再生能源|核能|energy|oil|gas price|electricity|renewable|nuclear|fuel",
-    "finance": r"金融|股市|匯率|貿易|關稅|通膨|物價|就業|失業|罷工|航空|貨運|market|stock|trade|tariff|inflation|jobs|strike|airline|cargo|econom",
+    "finance": r"金融|股市|匯率|貿易|關稅|通膨|物價|航空|貨運|market|stock|trade|tariff|inflation|airline|cargo|econom",
     "tech": r"半導體|晶片|供應鏈|人工智慧|\bAI\b|科技|太空|衛星|semiconductor|chip|supply chain|artificial intelligence|satellite|space|nasa|technology",
     "climate": r"氣候|颱風|地震|洪水|乾旱|野火|暴雨|climate|typhoon|earthquake|flood|drought|wildfire|storm|hurricane",
-    "health": r"健康|醫療|疫情|病毒|疫苗|醫院|health|medical|virus|vaccine|hospital|disease|outbreak",
+    "health": r"健康|醫療|疫情|病毒|疫苗|醫院|防疫|廚餘|養豬|豬瘟|糧食|農業|植物保護|缺工|就業獎勵|求職|勞工|失業|罷工|health|medical|virus|vaccine|hospital|disease|outbreak|fao|food security|agricultur|plant protection|jobs|strike|labour|labor",
     "culture": r"文化|藝術|電影|音樂|體育|奧運|教育|culture|film|music|sport|olympic|education|festival",
 }
 
@@ -828,11 +888,16 @@ def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
     Keyword evidence in the story itself wins over the model's category
     label, which wins over the source's default category.
     """
-    text = " ".join(str(item.get(k) or "") for k in ("title", "summary", "enTitle", "enSummary")) \
-        + " " + str(src.get("title") or "") + " " + str(src.get("description") or "")
+    title_text = " ".join(str(item.get(k) or "") for k in ("title", "enTitle")) \
+        + " " + str(src.get("title") or "")
+    body_text = " ".join(str(item.get(k) or "") for k in ("summary", "enSummary")) \
+        + " " + str(src.get("description") or "")
     best, best_hits = "", 0
     for topic, pattern in _TOPIC_KEYWORDS.items():
-        hits = len(re.findall(pattern, text, re.I))
+        # Title evidence outweighs body mentions: a story is categorised
+        # by what it is about, not by a passing word in the summary.
+        hits = 3 * len(re.findall(pattern, title_text, re.I)) \
+            + len(re.findall(pattern, body_text, re.I))
         if hits > best_hits:
             best, best_hits = topic, hits
     if best:
@@ -865,6 +930,38 @@ def _derived_zone(source: dict[str, Any]) -> str:
     return "international"
 
 
+_VAGUE_IMPACT_RE = re.compile(
+    r"將影響全球|可能影響全球|影響全球.{0,6}政策|參與空間|可作為.{0,8}參考|"
+    r"值得.{0,4}關注|有助於提升|may affect global|global .{0,20}polic",
+    re.I,
+)
+_IMPACT_PATH_RE = re.compile(
+    r"台灣|taiwan", re.I)
+_IMPACT_MECHANISM_RE = re.compile(
+    r"透過|經由|傳導|供應鏈|進口|出口|訂單|價格|油價|電價|匯率|市場|航線|"
+    r"航班|旅客|防疫|疫苗|糧食|飼料|晶片|半導體|能源|關稅|貿易|投資|"
+    r"through|via|supply chain|import|export|price|market|trade|tariff|"
+    r"energy|flight|touris|food|feed|chip|semiconductor",
+    re.I,
+)
+
+
+def impact_has_concrete_path(zh: str, en: str) -> bool:
+    """Direct/indirect Taiwan impact needs a named transmission path.
+
+    Template inference ("將影響全球糧食供應鏈政策與台灣參與空間",
+    "可作為台灣防疫參考") is rejected so the model must either write
+    who/what in Taiwan is affected through which channel, or honestly
+    return kind=none and have the block hidden.
+    """
+    text = f"{zh} {en}"
+    if _VAGUE_IMPACT_RE.search(text):
+        # Vague framing only survives with a concrete number + mechanism.
+        if not (re.search(r"\d", text) and _IMPACT_MECHANISM_RE.search(text)):
+            return False
+    return bool(_IMPACT_PATH_RE.search(text) and _IMPACT_MECHANISM_RE.search(text))
+
+
 def _impact_is_valid(impact: object, zone: str) -> bool:
     """Return whether an impact object is complete and zone-consistent."""
     if not isinstance(impact, dict):
@@ -878,7 +975,7 @@ def _impact_is_valid(impact: object, zone: str) -> bool:
     if zone == "taiwan":
         return kind == "local" and relevant is True
     if kind in ("direct", "indirect"):
-        return relevant is True
+        return relevant is True and impact_has_concrete_path(zh, en)
     if kind == "none":
         return relevant is False
     return False
@@ -1034,7 +1131,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         impact_rule = (
             "每則 impact 必須是 kind=local、relevant=true，zh 寫在地影響（影響誰、何時、讀者要做什麼），en 寫完整英文在地影響。"
             if zone == "taiwan"
-            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑；kind=none 時 relevant=false，zh/en 都要說明為何沒有具體傳導路徑。不得省略 impact。"
+            else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；寫不出具體路徑就用 kind=none、relevant=false，zh/en 說明為何沒有具體傳導路徑，寧可隱藏不硬湊。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
         )
         prompt = {
             "date": today,
@@ -1608,6 +1705,8 @@ def load_recent_fallback_stories(
                 continue
             if fallback_use_counts.get(key, 0) >= 3:
                 continue
+            if not article_url_is_live(source_url):
+                continue
             filler = copy.deepcopy(archived)
             filler_text = json.dumps(filler, ensure_ascii=False).lower()
             if re.search(r"伊朗|iran", filler_text):
@@ -1731,8 +1830,10 @@ def main() -> int:
                 continue
             if not _impact_is_valid(item.get("impact"), story_zone):
                 continue
-            supplied_category = str(item.get("category") or "").strip().lower()
-            cat = supplied_category if supplied_category in TOPIC_LABELS else _story_slot(src, item)
+            # Category is derived from title/body keyword evidence, not
+            # the model's label (FAO->文化, 緝毒->金融 errors came from
+            # trusting the label over the story itself).
+            cat = _story_slot(src, item)
             # 與分區累積一致：全版單一來源最多3則、單一類別最多4則。
             if source_use_counts.get(sid, 0) >= MAX_SOURCE_PER_EDITION:
                 continue
@@ -1819,20 +1920,22 @@ def main() -> int:
                         "id": sid,
                         "name": source_name,
                         "zh": source_name,
-                        "en": source_name,
+                        "en": SOURCE_EN_NAMES.get(sid, source_name),
                         "url": source_url,
                         "publishedAt": published_at,
                         "accessedAt": accessed_at,
                         "status": "verified",
+                        # Single copy: license holds the full attribution
+                        # statement; attribution stays empty so displays
+                        # never print the same paragraph twice.
                         "license": license_text,
                         "licenseUrl": license_url,
-                        "attribution": license_text,
+                        "attribution": "",
                         "author": str(src.get("author") or "").strip(),
                     },
                     "editorial": {
                         "verified": True,
                         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-                        "license": license_text,
                     },
                 }
             )
@@ -2005,10 +2108,16 @@ def main() -> int:
                 impact_en[key] = en_label + section_en
                 break
     generated["taiwanImpactEn"] = impact_en
-    hook = clean_zh_text(generated.get("hook") or "")
-    if sum(1 for s in enriched_stories if _references(hook, s)) < 2:
-        hook = "本版重點：" + "；".join(s["title"]["zh"] for s in enriched_stories[:3]) + "。"
-    generated["hook"] = hook
+    # Hook is built only from the selected 14 stories (highest
+    # importance first, Taiwan zone first on ties).  The model's hook
+    # is discarded: it repeatedly described unselected candidates.
+    hook_stories = sorted(
+        enriched_stories,
+        key=lambda s: (-int(s.get("importance") or 3),
+                       0 if zone_of_story(s) == "taiwan" else 1),
+    )[:3]
+    generated["hook"] = "本版重點：" + "；".join(
+        s["title"]["zh"].rstrip("。") for s in hook_stories) + "。"
 
     news_payload = {
         "editionDate": today_str,
