@@ -1,655 +1,1517 @@
 {
-  "editionDate": "2026-12-24",
+  "editionDate": "2026-12-25",
   "timezone": "Asia/Taipei",
   "updateSchedule": [
     "07:00",
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-24T17:56:00+08:00",
-  "date": "2026-12-24",
-  "hook": "本版重點：烏俄達成兩天聖誕停火協議；經濟部推動綠電以提升產業競爭力；美國太空總署研發月球探索無人機。",
+  "updatedAt": "2026-12-25T08:10:33+08:00",
+  "date": "2026-12-25",
+  "hook": "台灣將於2027年全面禁止廚餘養豬並強化防疫，經濟部發布生成式AI著作權指引，且勞動部預告多項育兒及勞動新制全面上路。",
   "newsList": [
     {
-      "id": "2026-12-24-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:44:03+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "烏俄達成兩天聖誕停火協議",
-        "en": "Ukraine and Russia observe two-day Christmas ceasefire"
-      },
-      "summary": {
-        "zh": "烏克蘭與俄羅斯達成兩天聖誕停火協議，為持續的戰爭帶來短暫平靜。",
-        "en": "Ukraine and Russia have initiated a two-day Christmas ceasefire following heavy recent bombardment."
-      },
-      "content": {
-        "zh": "烏克蘭與俄羅斯在經歷近期猛烈轟炸後，正式進入為期兩天的聖誕停火期。這是自今年春季以來，首次全國性的停火協議，旨在為飽受戰火蹂躪的平民提供短暫的喘息空間。儘管停火生效，聯合國指出，近期針對基輔與札波羅熱的大規模攻擊已造成至少二十名平民死亡、超過七十人受傷。 這項停火協議被視為人道救援進入受災地區的脆弱契機，但由於雙方軍事對峙態勢未變，長期和平前景依然不明朗。國際社會持續密切關注此區域動態，因為這場衝突不僅造成嚴重人道危機，也是全球地緣政治不穩定的主要因素之一，各界仍對停火後的局勢發展保持高度警惕。",
-        "en": "Ukraine and Russia have entered a two-day Christmas ceasefire following a period of intense bombardment. The truce, the first nationwide pause in hostilities since the spring, provides a brief respite for civilians in war-torn areas. Despite the temporary cessation, the UN reported that at least 20 civilians were killed and over 70 injured in recent large-scale attacks on Kyiv and Zaporizhzhia. The international community continues to monitor the situation closely, as the conflict remains a significant source of global instability. This ceasefire is seen as a fragile opportunity for humanitarian aid to reach affected populations, though the long-term prospects for peace remain uncertain as both sides maintain their military positions."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T16:44:03+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-24-2",
-      "sourceIndex": 22,
-      "sourceId": "moea",
+      "id": "2026-12-25-1",
+      "sourceIndex": 5,
+      "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953",
-      "publishedAt": "2026-12-24T17:30:00+08:00",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+      "zone": "taiwan",
+      "importance": 5,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全台養豬業者與防疫體系，自2027年1月1日起全面禁止廚餘養豬，養豬場須落實轉型並配合聯合稽查。",
+        "en": "Affects all pig farmers and biosecurity systems in Taiwan as the ban on food waste for pigs takes full effect on January 1, 2027, requiring farm transitions and joint inspections.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "經濟部推動綠電以提升產業競爭力",
-        "en": "Taiwan promotes green energy to boost industrial competitiveness"
+        "zh": "我國即將全面禁止廚餘養豬，政府強力輔導產業轉型",
+        "en": "Taiwan Implements Total Ban on Food Waste for Pigs"
       },
       "summary": {
-        "zh": "經濟部強調綠電對半導體與人工智慧產業的重要性，將持續推動再生能源發展。",
-        "en": "Taiwan's Ministry of Economic Affairs accelerates green energy development to maintain industrial competitiveness."
+        "zh": "行政院與農業部宣布自2027年起全國禁止廚餘養豬，加速推動循環原料飼料產業與跨部會聯合稽查。",
+        "en": "The government announced a complete ban on feeding food waste to pigs starting in 2027, accelerating feed industry transition and joint inspections."
       },
       "content": {
-        "zh": "經濟部今日表示，隨著台灣半導體與人工智慧等高科技產業蓬勃發展，綠電已成為維持國際競爭力的關鍵基礎。面對國際供應鏈日益嚴格的減碳要求，政府正全力推動太陽光電與離岸風電建置，預計二零二六年再生能源發電量將突破四百億度，以滿足產業需求。 為解決企業對綠電的迫切需求，經濟部正透過簡化流程與強化法規溝通，加速太陽光電的設置進度。針對企業綠電需求調查顯示，二零三零年需求將達四百九十七億度，電子資訊業需求最為強勁。政府將持續推動屋頂型光電與土地複合利用，確保綠電供應能支撐台灣產業的成長動能，並協助企業爭取國際訂單，鞏固台灣在全球供應鏈中的核心地位。",
-        "en": "The Ministry of Economic Affairs has reaffirmed the importance of green energy for Taiwan's industrial competitiveness, particularly for the semiconductor and AI sectors. As international supply chains demand stricter carbon reduction, the government is accelerating the development of solar and offshore wind power. By 2026, renewable energy generation is expected to exceed 40 billion kilowatt-hours. The Ministry is addressing challenges related to land use and regulatory processes to ensure a stable supply of green electricity for businesses. This initiative is crucial for Taiwan to secure international orders and maintain its position as a key player in the global technology market, meeting the growing demand for sustainable energy."
+        "zh": "為有效降低非洲豬瘟等重大疫病傳播風險，政府已確立自民國116年1月1日起，全面禁止全國養豬場使用廚餘飼養豬隻。農業部與相關部會全力推動第二階段轉型補助，積極引導養豬業者改用合法飼料，並輔導循環原料飼料工廠的建置，確保國內飼料供應體系的安全性與可追溯性。同時，中央與地方將啟動檢警環聯合稽查機制，防止違規使用廚餘或任意傾倒，確保防疫滴水不漏。 在推動政策轉型的過程中，政府也同步強化黑豬產業的育種與品牌行銷，並透過環境部與地方政府的區域聯防調度，確保國內廚餘去化量能大於產出量。相關配套措施將全面落實，兼顧動物防疫、環保去化與產業永續發展。",
+        "en": "To mitigate the transmission risks of African Swine Fever and other animal diseases, Taiwan will completely ban the use of food waste for feeding pigs starting January 1, 2027. The Ministry of Agriculture is actively assisting pig farmers with transition subsidies and promoting safe commercial feed alternatives. Meanwhile, authorities are establishing legal recycling channels for feed production to ensure traceability and environmental safety.\n\nIn addition, central and local governments will launch joint inspections involving police, prosecutors, and environmental agencies to prevent illegal food waste dumping or unauthorized feeding practices. These comprehensive measures aim to safeguard animal health while maintaining sustainable waste management and supporting the local livestock industry."
+      },
+      "source": {
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "農業部",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+        "publishedAt": "2026-12-24T00:00:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20024"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-2",
+      "sourceIndex": 7,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124954",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內生成式AI開發業者與使用者，提供著作權法遵循參考與降低侵權風險的實務建議。",
+        "en": "Affects domestic generative AI developers and users by providing copyright compliance guidelines and practical recommendations to reduce infringement risks.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T17:45:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "經濟部智慧局正式公告生成式人工智慧著作權指引",
+        "en": "Ministry of Economic Affairs Releases Generative AI Copyright Guidelines"
+      },
+      "summary": {
+        "zh": "智慧局發布生成式AI著作權指引1.0版，明確規範業者訓練與使用者操作時的智慧財產權注意事項。",
+        "en": "The Intellectual Property Office released the GenAI Copyright Guidelines Version 1.0 to clarify legal responsibilities for developers and users."
+      },
+      "content": {
+        "zh": "因應人工智慧技術的快速革新，經濟部智慧財產局於日前正式公告「生成式人工智慧著作權指引1.0版」。該指引針對生成式人工智慧的業者與使用者，提供明確的著作權法遵循建議與實務參考，協助各界在創新應用與權利保護之間取得平衡。指引內容涵蓋系統運作流程、訓練階段的授權建議，以及生成階段的風險降低措施。 在業者端，建議優先取得合法授權或採用不受著作權保護的資料；在使用者端，則提醒注意使用者條款並避免產生與既有著作高度相似的內容。此指引雖不具強制法律拘束力，但提供清晰的風險預防架構，有助於國內人工智慧產業在合規環境中健全發展。",
+        "en": "In response to rapid technological advancements, Taiwan's Intellectual Property Office has officially announced the Generative AI Copyright Guidelines Version 1.0. The guidelines provide practical recommendations and legal references for both AI developers and users to balance innovation with intellectual property protection. The document outlines operation workflows, authorization suggestions during the training phase, and risk-mitigation measures during generation.\n\nFor developers, the guidelines advise prioritizing authorized or public domain training data. For users, they recommend reviewing platform terms and avoiding the generation of works strikingly similar to existing copyrighted material. Although non-binding, these guidelines establish a clear framework to help the domestic AI industry grow within a compliant environment."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953",
-        "publishedAt": "2026-12-24T17:30:00+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124954",
+        "publishedAt": "2026-12-24T17:45:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
+        "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20011"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
       }
     },
     {
-      "id": "2026-12-24-3",
-      "sourceIndex": 13,
+      "id": "2026-12-25-3",
+      "sourceIndex": 30,
+      "sourceId": "mol",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全台約220萬名勞工及企業雇主，最低工資調升及育兒友善職場新制將於2027年1月全面上路。",
+        "en": "Affects approximately 2.2 million workers and employers in Taiwan as the minimum wage hike and family-friendly workplace policies take effect in January 2027.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-23T23:30:39+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "2027年勞動新制全面上路，調升最低工資並擴大育兒保障",
+        "en": "New Labor Regulations and Minimum Wage Hikes Set for 2027"
+      },
+      "summary": {
+        "zh": "勞動部宣布明起每月最低工資調升至30,900元，並正式實施延長產假與育兒留職停薪等家庭友善新制。",
+        "en": "The Ministry of Labor announced that the monthly minimum wage will rise to NT$30,900 alongside new family-friendly parental leave policies."
+      },
+      "content": {
+        "zh": "為持續保障勞工基本生活並因應少子化挑戰，勞動部宣布多項重大勞動新制將於116年1月1日起正式施行。其中，每月最低工資將調升至30,900元，每小時最低工資調升為205元，預計約有220萬名本國勞工受惠。同時，外送員每筆訂單基本報酬保障金額也將隨之調高，確保基層勞工的合理報酬。 此外，性別平等工作法相關新制同步上路，包含將陪產檢及陪產假延長至14日、產假由8週延長為14週，並將育兒留職停薪的子女年齡門檻提高至8歲以下。政府針對新增加的假別日數提供雇主薪資全額補助，透過完善的托育支援與經濟支持，與企業攜手打造兼顧工作與家庭的友善職場環境。",
+        "en": "To safeguard workers' livelihoods and address demographic challenges, the Ministry of Labor announced major new labor policies effective January 1, 2027. The monthly minimum wage will increase to NT$30,900, with the hourly rate rising to NT$205, benefiting roughly 2.2 million local workers. Delivery workers will also see increased baseline pay per order to ensure fair compensation for short-distance deliveries.\n\nAdditionally, updated gender equality in employment regulations will take effect, extending paternity and prenatal check-up leaves to 14 days, maternity leave from 8 to 14 weeks, and raising the age limit for parental leave eligibility to children under eight. The government will subsidize employers for these additional leave days to encourage family-friendly corporate cultures."
+      },
+      "source": {
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "勞動部",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+        "publishedAt": "2026-12-23T23:30:39+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-4",
+      "sourceIndex": 1,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124955",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內民眾與經貿資訊查詢者，提醒切勿點擊冒名架設的經貿網站以免個資外洩或受騙。",
+        "en": "Affects citizens and economic researchers in Taiwan, warning them not to click on impersonated trade websites to prevent data leaks or scams.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T18:45:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "經濟部提醒原WTO及RTA中心網站遭第三方冒名架設",
+        "en": "MOEA Warns Public About Impersonated WTO and RTA Center Website"
+      },
+      "summary": {
+        "zh": "貿易署發現舊有經貿網域遭未授權第三方冒名架設，已通報打詐平台並呼籲民眾切勿點擊相關連結。",
+        "en": "The International Trade Administration reported an unauthorized third-party clone of an old trade website and urged citizens to avoid clicking links."
+      },
+      "content": {
+        "zh": "經濟部國際貿易署發布緊急警報指出，過去委託中華經濟研究院建置的「WTO及RTA中心」官方網站已於今年1月停止服務，但近期發現有第三方未經授權，利用原網域與舊版網頁內容冒名架設網站。貿易署已通報相關資安主管機關及打詐平台，並透過網路服務業者提出商標侵權申訴與下架申請。 貿易署呼籲社會大眾提高警覺，切勿點擊該冒名網站連結或在不明網頁上輸入任何個人資料。民眾若有查詢國際經貿資訊的需求，應透過貿易署官方網站等正式管道取得，以保障自身資訊安全並避免遭受詐騙。",
+        "en": "The International Trade Administration of the Ministry of Economic Affairs issued an alert stating that an unauthorized third party has impersonated the previously retired 'WTO and RTA Center' website using its former domain and content. Authorities have reported the incident to anti-fraud platforms and requested domain suspension and copyright takedowns through service providers.\n\nThe administration urged citizens to remain vigilant and avoid clicking on the fraudulent links or submitting personal information. Individuals seeking international trade information should use official government portals to ensure cybersecurity and prevent potential fraud."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124955",
+        "publishedAt": "2026-12-24T18:45:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈原「WTO及RTA中心」網站遭第三方冒名架設，提醒民眾勿點擊連結〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈原「WTO及RTA中心」網站遭第三方冒名架設，提醒民眾勿點擊連結〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20134"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：經濟部（2026）〈原「WTO及RTA中心」網站遭第三方冒名架設，提醒民眾勿點擊連結〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-5",
+      "sourceIndex": 9,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內公衛防疫與出入境旅客，疾管署持續監測中國呼吸道疫情與新疆疫情，呼籲民眾注意個人防護。",
+        "en": "Affects public health monitoring and travelers in Taiwan; the CDC is closely monitoring respiratory outbreaks in China and advising personal precautions.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T13:52:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "疾管署說明中國呼吸道疫情處高峰，國內流感與新冠維持低點",
+        "en": "Taiwan CDC Clarifies Respiratory Outbreak in China and Domestic Status"
+      },
+      "summary": {
+        "zh": "針對網傳中國醫院爆滿及MERS疑慮，疾管署澄清主要為A型流感高峰，國內疫情則處於低點並持續監測。",
+        "en": "Addressing online rumors, the CDC clarified that China's peak is mainly H1N1 influenza, while domestic infection rates remain low."
+      },
+      "content": {
+        "zh": "針對近日社群平台流傳中國北方醫院就醫人潮增加及中東呼吸症候群(MERS)的疑慮，疾病管制署說明指出，中國目前正值冬季呼吸道傳染病流行季，主要病原體以A型H1N1流感為主，並無證據顯示相關情況與MERS疫情擴大有關。至於新疆通報的少數MERS病例，經評估其人際傳播能力有限，社區持續擴散風險較低。 在國內疫情方面，疾管署指出目前臺灣的流感及新冠肺炎疫情均處於低點且維持平穩。衛生單位將持續密切監測國際疫情動態，並呼籲民眾在佳節聚會及出國旅遊時，應落實手部衛生與咳嗽禮節，必要時接種疫苗以維護健康。",
+        "en": "Regarding social media rumors about overcrowded hospitals in northern China and concerns over MERS, Taiwan's Centers for Disease Control clarified that China is experiencing a winter respiratory infection peak driven primarily by H1N1 influenza, with no evidence linking it to widespread MERS transmission. The few reported MERS cases in Xinjiang show limited human-to-human transmission capability.\n\nDomestically, Taiwan's influenza and COVID-19 infection rates remain low and stable. Health authorities will continue monitoring international disease trends and advise travelers and the public to maintain good personal hygiene and get vaccinated during the holiday season."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "衛生福利部",
+        "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+        "publishedAt": "2026-12-24T13:52:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：衛生福利部（2026）〈網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-6",
+      "sourceIndex": 0,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//677ed44d-ffea-4871-b1d2-5907f2dc3c08",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響行憲紀念日連假出遊與居家安全之民眾，政院呼籲加強防寒準備並注意用電及行車安全。",
+        "en": "Affects citizens traveling during the Constitution Day long holiday or staying home, with government warnings on cold preparedness and fire safety.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T17:14:42+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "行憲紀念日連假寒流來襲，行政院呼籲落實保暖與防災準備",
+        "en": "Cold Wave Hits Taiwan During Long Holiday; Executive Yuan Urges Preparedness"
+      },
+      "summary": {
+        "zh": "中央氣象署發布低溫特報，行政院要求各部會啟動低溫關懷，並呼籲民眾注意居家防火、瓦斯安全與山區旅遊防寒。",
+        "en": "As a cold wave approaches, the Executive Yuan activated low-temperature care mechanisms and urged public safety awareness for holidays."
+      },
+      "content": {
+        "zh": "受強烈寒流影響，臺灣各地自12月25日起氣溫明顯下降，中部以北、東北部及東部地區預計將出現低溫特報。行政院災害防救辦公室表示，政府各機關已啟動低溫關懷機制，加強訪視街友及獨居長者，提供禦寒物資與緊急救援協助。同時，內政部也呼籲民眾注意居家保暖，使用電暖器具時切勿超載延長線，並保持瓦斯熱水器通風以防範一氧化碳中毒。 適逢行憲紀念日連續假期，民眾若規劃出遊或前往山區露營，務必隨時掌握氣象與道路管制資訊，備妥足夠防寒裝備以防失溫。農業部也已提醒農漁牧業預先做好寒害防範，減少農業經濟損失，確保假期平安順利。",
+        "en": "A strong cold wave is affecting Taiwan with low temperatures expected across northern and eastern regions. The Executive Yuan's disaster response office has activated low-temperature care mechanisms, assisting vulnerable groups and the elderly. The Ministry of the Interior urged citizens to practice fire safety by avoiding overloaded extension cords and ensuring ventilation when using gas heaters to prevent carbon monoxide poisoning.\n\nDuring the Constitution Day long holiday, travelers heading to mountainous areas are advised to check weather updates and prepare adequate thermal gear. The Ministry of Agriculture also reminded farmers and fisheries to implement cold-damage prevention measures to safeguard agricultural production."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//677ed44d-ffea-4871-b1d2-5907f2dc3c08",
+        "publishedAt": "2026-12-24T17:14:42+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：行政院（2026）〈行憲紀念日連假期間寒流來襲 政院籲請國人加強防寒準備與防範火災及一氧化碳中毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（2026）〈行憲紀念日連假期間寒流來襲 政院籲請國人加強防寒準備與防範火災及一氧化碳中毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：行政院（2026）〈行憲紀念日連假期間寒流來襲 政院籲請國人加強防寒準備與防範火災及一氧化碳中毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-7",
+      "sourceIndex": 8,
+      "sourceId": "mol",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內企業雇主與職場工作者，勞動部將於2027年正式啟動友善家庭照顧職場標章認證。",
+        "en": "Affects employers and workers in Taiwan as the Ministry of Labor launches the family-friendly workplace certification mark in January 2027.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:14:34+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "勞動部推動「友善家庭照顧職場標章」，號召企業打造留才環境",
+        "en": "Ministry of Labor Launches Family-Friendly Workplace Certification"
+      },
+      "summary": {
+        "zh": "勞動部宣布自2027年起推動全國性友善家庭職場標章，鼓勵企業提供彈性育兒與照顧支持以留住人才。",
+        "en": "The Ministry announced a national workplace certification program starting in 2027 to encourage corporate support for employee family care needs."
+      },
+      "content": {
+        "zh": "為協助勞工兼顧工作與家庭照顧需求，勞動部舉辦記者會宣示於116年1月正式啟動全國性的「友善家庭照顧職場標章」。此政策結合經濟部與金管會等跨部會資源，透過標章認證與相關獎勵措施，肯定願意提供超越法定標準的企業，將照顧支持轉化為企業留才與永續發展的核心競爭力。 勞動部強調，面對少子化與高齡化挑戰，政府除推動彈性育兒留停與延長產假補助外，更希望透過標章認證鼓勵企業營造友善組織文化。讓受僱者在面對育兒與長輩照顧需求時，不再被迫在職場與家庭間二選一，透過政府與企業聯手撐起員工的家。",
+        "en": "To help workers balance employment and family care responsibilities, the Ministry of Labor announced the official launch of a national 'Family-Friendly Workplace Certification Mark' starting January 2027. Collaborating across ministries, the initiative uses certification and incentives to reward enterprises that implement supportive care policies exceeding legal minimums.\n\nThe ministry emphasized that facing demographic challenges requires corporate partnership. By offering flexible parental leave and institutional support, the certification aims to transform family care into a core competitive advantage for employee retention and sustainable corporate development."
+      },
+      "source": {
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "勞動部",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+        "publishedAt": "2026-12-24T00:14:34+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-8",
+      "sourceIndex": 15,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+      "zone": "international",
+      "importance": 5,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美韓同盟與印太安全架構的鞏固，間接牽動台海周邊的區域安全與戰略嚇阻態勢。",
+        "en": "The strengthening of the US-ROK alliance and Indo-Pacific security architecture indirectly influences regional security and strategic deterrence around the Taiwan Strait.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-25T00:40:39+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美韓外長通話重申同盟 強化印太戰略合作",
+        "en": "US Secretary of State Calls ROK Foreign Minister to Reaffirm Alliance"
+      },
+      "summary": {
+        "zh": "美國國務卿與南韓新任外長通話，重申堅定防衛承諾並深化三邊合作。",
+        "en": "The US Secretary of State spoke with the South Korean Foreign Minister to reaffirm defense commitments and deepen trilateral cooperation."
+      },
+      "content": {
+        "zh": "美國國務卿於日前與南韓外交部長進行通話，恭賀其上任並再次強調美國基於相互防衛條約對南韓國防的堅定承諾。雙方在對話中深入探討了如何進一步現代化同盟關係，並擴大與日本的三邊安全合作，以共同應對印太地區日益複雜的戰略挑戰。 這項外交接觸凸顯了華府持續鞏固其在亞洲核心盟友網路的決心。隨著區域安全情勢的不斷演變，美韓及美日韓的戰略協調被視為維持台海及整體東亞穩定的重要基石，對於區域嚇阻力的建構具有深遠影響。",
+        "en": "The United States Secretary of State recently spoke with the Republic of Korea Foreign Minister to congratulate him on his appointment and reaffirm the ironclad U.S. defense commitment grounded in their mutual treaty. Both officials discussed modernizing the alliance and deepening trilateral cooperation with Japan to address regional challenges.\n\nThis high-level diplomatic contact highlights Washington's ongoing efforts to consolidate its core Asian alliance network. As regional security dynamics continue to evolve, strategic coordination among the U.S., South Korea, and Japan remains a crucial cornerstone for maintaining overall stability in East Asia."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+        "publishedAt": "2026-12-25T00:40:39+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with ROK Foreign Minister Lim〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Secretary Rubio’s Call with ROK Foreign Minister Lim〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with ROK Foreign Minister Lim〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+      }
+    },
+    {
+      "id": "2026-12-25-9",
+      "sourceIndex": 14,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國農產品關稅政策變動可能改變全球肉品貿易流向，間接影響台灣進口肉品的市場成本。",
+        "en": "Changes in US agricultural tariff policies may alter global meat trade flows, indirectly affecting market costs for imported meat in Taiwan.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T08:11:16+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "紐西蘭反對美國擬對進口羊肉加徵關稅",
+        "en": "New Zealand Opposes Proposed US Tariffs on Imported Lamb"
+      },
+      "summary": {
+        "zh": "美國國際貿易委員會研議對紐西蘭羊肉加徵關稅，引發紐國政府強烈不滿。",
+        "en": "New Zealand's trade minister expressed disappointment over the US International Trade Commission's proposal to impose tariffs on New Zealand lamb."
+      },
+      "content": {
+        "zh": "紐西蘭貿易與投資部長針對美國國際貿易委員會建議對紐西蘭羊肉加徵關稅一事表達強烈失望。紐方強調其出口至美國的羊肉不僅未損害當地產業，反而帶動了美國市場對高品質羊肉的消費需求，提高關稅只會加重農民負擔並推高美國消費者的購物價格。 這項貿易摩擦反映出當前各國在雙邊貿易保護主義升溫之際面臨的挑戰。對於高度依賴國際貿易的經濟體而言，此類關稅調整可能產生骨牌效應，進而干擾全球農產品供應鏈與市場價格的穩定。",
+        "en": "New Zealand's Trade and Investment Minister expressed deep disappointment regarding the U.S. International Trade Commission's recommendation to impose tariffs on New Zealand lamb. Wellington emphasized that its exports have helped grow American consumer demand without harming domestic industries, warning that higher tariffs would burden farmers and raise prices for consumers.\n\nThis trade friction reflects the ongoing challenges as bilateral protectionism grows. For globally integrated economies, such tariff adjustments can trigger ripple effects that disrupt international agricultural supply chains."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "Beehive (New Zealand Government)",
+        "en": "Beehive (New Zealand Government)",
+        "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+        "publishedAt": "2026-12-24T08:11:16+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief"
+      }
+    },
+    {
+      "id": "2026-12-25-10",
+      "sourceIndex": 19,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "英國強化防衛設施反無人機安全措施，反映全球對低空小型無人機防禦的重視，間接影響防衛科技發展。",
+        "en": "The UK enhancing anti-drone security at defense sites reflects global prioritization of low-altitude drone defense, indirectly influencing defense technology development.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T20:04:49+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "英國擴大防衛設施禁航區 嚴防無人機安全威脅",
+        "en": "UK Introduces Anti-Drone Restricted Airspace Over 150 Defense Sites"
+      },
+      "summary": {
+        "zh": "英國政府在全國一百多處重要防衛設施上空設立反無人機禁航區，提升基地安全。",
+        "en": "The British government has introduced restricted airspace over numerous defense sites to protect against hostile drones and enhance base security."
+      },
+      "content": {
+        "zh": "為了防範日益升高的敵對無人機威脅，英國國防部門宣布在全國超過一百五十個關鍵防衛設施上空實施嚴格的禁航管制。這項強化基地安全的舉措旨在透過設立專屬的反無人機區域，確保軍事設施免受現代低空偵察與攻擊手段的侵害。 隨著烏克蘭戰事等現代衝突凸顯無人機的戰術價值，各國軍方正加速升級自身的反無人機防禦體系。這項政策轉變也帶動了相關軍工科技與電子反制設備的研發需求，對全球國防供應鏈產生深遠影響。",
+        "en": "To counter escalating threats from hostile drones, the British defense sector announced strict restricted airspace over more than 150 key defense sites nationwide. This initiative aims to protect military installations from modern low-altitude reconnaissance and attack methods by establishing dedicated anti-drone zones.\n\nAs modern conflicts highlight the tactical value of drones, militaries worldwide are rapidly upgrading their counter-drone defense systems. This policy shift also drives demand for related military technology and electronic countermeasures, influencing global defense supply chains."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "GOV.UK",
+        "en": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+        "publishedAt": "2026-12-24T20:04:49+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief"
+      }
+    },
+    {
+      "id": "2026-12-25-11",
+      "sourceIndex": 24,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美英深化國防工業合作與生化安全規範，對國際軍事技術標準與供應鏈規範具指標性影響。",
+        "en": "U.S.-U.K. deepening of defense industrial cooperation and biosecurity standards has a benchmark impact on international military technology and supply chain norms.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:33:24+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國務院高層訪問歐亞 推動生化安全與美英防衛合作",
+        "en": "U.S. State Department Advances Biosecurity and U.S.-U.K. Defense Cooperation"
+      },
+      "summary": {
+        "zh": "美國國務次卿赴日內瓦與倫敦推進生化研究安全及AUKUS防衛夥伴關係。",
+        "en": "A top U.S. State Department official traveled to Geneva and London to promote biosecurity research safety and deepen defense industrial cooperation."
+      },
+      "content": {
+        "zh": "美國國務院主管軍備管制與國際安全事務的次卿日前赴日內瓦與倫敦進行訪問，主要任務在於落實提升生化研究安全與防衛安全的行政命令，並進一步深化美英兩國在反恐、防衛整合以及澳英美三方安全夥伴關係下一階段的合作。 此次外交與國防高層的密集對話，展現了西方盟友在敏感科技管控與軍工產業鏈整合上的緊密協調。這類國際標準的制定對於全球高科技研發及敏感物資供應鏈的安全審查具有指標性作用。",
+        "en": "The U.S. Under Secretary of State for Arms Control and International Security recently traveled to Geneva and London. The visit focused on advancing executive orders on biosecurity research safety and deepening U.S.-U.K. cooperation on counterterrorism, defense integration, and the next phases of the AUKUS security partnership.\n\nThis high-level diplomatic and defense engagement demonstrates close coordination among Western allies in sensitive technology control and defense industrial integration. The establishment of such international standards plays a critical role in global high-tech research and supply chain security."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+        "publishedAt": "2026-12-24T00:33:24+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+      }
+    },
+    {
+      "id": "2026-12-25-12",
+      "sourceIndex": 17,
       "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "publishedAt": "2026-12-24T01:00:09+08:00",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "太空探測技術的長期運作突破，間接激勵全球航太科技與精密儀器製造的技術創新。",
+        "en": "Long-term operational breakthroughs in space exploration technology indirectly inspire global innovation in aerospace technology and precision instrument manufacturing.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:02:41+08:00",
       "category": {
         "zh": "科技與供應鏈",
         "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "美國太空總署研發月球探索無人機",
-        "en": "NASA develops MoonFall lunar drones for South Pole exploration"
+        "zh": "美國國家航空暨太空總署好奇號火星車創下最長運作紀錄",
+        "en": "NASA Curiosity Mars Rover Sets Record as Longest-Operating Surface Mission"
       },
       "summary": {
-        "zh": "美國太空總署正在研發「月球墜落」任務，計畫派遣無人機探索月球南極。",
-        "en": "NASA is developing the MoonFall mission, featuring flying drones for lunar exploration at the South Pole."
+        "zh": "美國太空總署的好奇號火星車打破火星表面任務最長運作天數紀錄。",
+        "en": "NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface after completing thousands of Martian days."
       },
       "content": {
-        "zh": "美國太空總署正在加州噴射推進實驗室開發「月球墜落」任務，計畫派遣一組飛行無人機前往月球南極區域進行探索。這項計畫受到火星直升機「機智號」成功的啟發，旨在利用無人機技術進入月球崎嶇地形，進行科學研究與資源勘查。 作為「月球基地」計畫的第一階段，此任務將為人類未來的月球探索提供關鍵數據。透過自主飛行技術，美國太空總署希望能夠更深入了解月球南極的環境條件與潛在資源。這項技術突破不僅展現了航太科技的進步，也為未來建立長期月球基地奠定了基礎，標誌著人類在深空探索領域邁出了重要的一步。",
-        "en": "NASA is advancing its MoonFall mission, which involves deploying a fleet of flying drones to the Moon's South Pole. Inspired by the success of the Ingenuity Mars Helicopter, this project is currently under development at the Jet Propulsion Laboratory in Southern California. The MoonFall mission is a key component of the broader Moon Base initiative, aiming to explore lunar terrain and conduct scientific research in previously inaccessible areas. By utilizing autonomous drone technology, NASA hopes to gather critical data on lunar resources and environmental conditions, paving the way for future human exploration and long-term sustainable presence on the Moon's surface."
+        "zh": "美國國家航空暨太空總署的好奇號火星車正式打破紀錄，成為火星表面歷史上運行時間最長的探測任務。自從二○一二年降落於蓋爾撞擊坑以來，該探測車已經度過超過五千個火星日，並在達成這項歷史性里程碑前自拍紀念。 這項成就充分展現了人類在極端環境下深空探測工程的耐用度與技術水準。長期太空任務所累積的數據與工程經驗，持續推動著全球航太科技、材料科學以及自動化控制領域的技術革新與發展。",
+        "en": "NASA's Curiosity rover has officially broken the record for the longest-operating mission on the Martian surface. Landing in Gale Crater in 2012, the rover has operated for over 5,000 Martian days, capturing a commemorative selfie in anticipation of the historic milestone.\n\nThis achievement demonstrates the durability and technical prowess of human deep-space exploration engineering in extreme environments. The data and engineering experience accumulated from long-term space missions continue to drive technological innovation globally."
       },
       "source": {
         "id": "nasa",
         "name": "NASA",
         "zh": "NASA",
         "en": "NASA",
-        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-        "publishedAt": "2026-12-24T01:00:09+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "publishedAt": "2026-12-24T00:02:41+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
+        "license": "Source: NASA〈NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission〉; summarised by TransBrief, not endorsed by NASA",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "Source: NASA〈NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission〉; summarised by TransBrief, not endorsed by NASA",
+        "author": "Jet Propulsion Laboratory"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
+        "license": "Source: NASA〈NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission〉; summarised by TransBrief, not endorsed by NASA"
       }
     },
     {
-      "id": "2026-12-24-4",
-      "sourceIndex": 6,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-      "publishedAt": "2026-12-24T17:22:21+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "紐西蘭坎特伯雷森林大火復燃",
-        "en": "Canterbury forest fire reignites in New Zealand"
-      },
-      "summary": {
-        "zh": "紐西蘭坎特伯雷森林大火復燃，當局出動大量消防人力與航空器進行滅火。",
-        "en": "A major forest fire in Canterbury, New Zealand, has reignited, triggering a large-scale emergency response."
-      },
-      "content": {
-        "zh": "紐西蘭坎特伯雷地區的森林大火近日復燃，引發了大規模的緊急應變行動。紐西蘭消防與緊急服務部門已緊急調派七架直升機、一架飛機以及至少十八支地面消防隊前往現場進行撲救。這場火災先前一度受到控制，但受天氣變化影響再度失控，對周邊地區構成嚴重威脅。 目前，消防人員正努力在險峻地形中對抗火勢，試圖阻止火勢進一步蔓延。當地政府已對周邊社區發布警報，呼籲居民保持警覺並遵循官方的安全指示。這場大火凸顯了氣候變遷下極端天氣對森林防火帶來的挑戰，當局將持續監控火勢發展，直到完全撲滅為止。",
-        "en": "A major forest fire in Canterbury, New Zealand, has reignited, prompting a significant emergency response. Fire and Emergency New Zealand has deployed seven helicopters, one plane, and at least 18 firefighting crews to contain the blaze. The fire, which had previously been under control, flared up due to changing weather conditions, posing a threat to the surrounding area. Authorities are working tirelessly to prevent the fire from spreading further, while residents in nearby communities are being advised to stay alert and follow official safety instructions. The situation remains critical as crews battle the flames in challenging terrain."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-        "publishedAt": "2026-12-24T17:22:21+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-24-5",
+      "id": "2026-12-25-13",
       "sourceIndex": 18,
-      "sourceId": "un_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "Kenya",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "publishedAt": "2026-12-23T20:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "South America",
+      "country": "Brazil",
+      "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "此為巴西原住民運動領袖逝世的社會文化新聞，對台灣無直接政治或經濟傳導路徑。",
+        "en": "This is a socio-cultural news regarding the passing of an indigenous leader in Brazil, with no direct political or economic transmission path to Taiwan.",
+        "relevant": false
       },
-      "title": {
-        "zh": "世界衛生組織宣布肯亞伊波拉疫情結束",
-        "en": "WHO declares Kenya free of Ebola"
-      },
-      "summary": {
-        "zh": "世界衛生組織宣布肯亞伊波拉疫情結束，並呼籲持續保持警覺。",
-        "en": "The World Health Organization commends Kenya for ending its Ebola outbreak after 42 days without new cases."
-      },
-      "content": {
-        "zh": "世界衛生組織於週三正式祝賀肯亞成功終結伊波拉疫情。肯亞在過去四十二天內未出現任何確診病例，達到世界衛生組織規定的疫情結束標準。儘管取得此項成就，衛生官員仍強調，該地區必須持續保持警覺，並強化監測系統，以防範未來可能出現的疫情反彈。 世界衛生組織承諾將繼續支持肯亞的衛生基礎設施，並提升其應對傳染病的能力。這項成果被視為東非公共衛生的一大勝利，證明了協調一致的防疫措施與社區參與在控制病毒傳播方面的有效性。肯亞的經驗將作為區域內其他國家應對類似公共衛生危機的重要參考。",
-        "en": "The World Health Organization has officially congratulated Kenya for successfully ending its Ebola outbreak. The country achieved this milestone after completing 42 days without reporting any new confirmed cases. Despite this success, health officials emphasize the need for continued vigilance and robust surveillance systems to prevent future outbreaks in the region. The WHO remains committed to supporting Kenya's health infrastructure and strengthening its capacity to respond to infectious diseases. This achievement is a significant victory for public health in East Africa, demonstrating the effectiveness of coordinated response efforts and community engagement in controlling the spread of the virus."
-      },
-      "source": {
-        "id": "un_africa",
-        "name": "UN News Africa",
-        "zh": "UN News Africa",
-        "en": "UN News Africa",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-        "publishedAt": "2026-12-23T20:00:00+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-24-6",
-      "sourceIndex": 17,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "Somalia",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:40:13+08:00",
+      "publishedAt": "2026-12-24T04:51:26+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "索馬利亞拳擊手拉姆拉·阿里成為世界冠軍",
-        "en": "Somali boxer Ramla Ali inspires nation as world champion"
+        "zh": "巴西原住民權益先驅領袖辭世 各界表達哀悼",
+        "en": "Brazil Bids Farewell to Indigenous Rights Leader Raoni"
       },
       "summary": {
-        "zh": "索馬利亞拳擊手拉姆拉·阿里成為該國首位女子世界冠軍，激勵了無數國民。",
-        "en": "Ramla Ali, Somalia's first female world boxing champion, inspires her nation despite facing extremist threats."
+        "zh": "畢生為巴西原住民權益與雨林保護奮鬥的知名領袖拉奧尼辭世。",
+        "en": "Raoni, a prominent indigenous leader who dedicated decades to fighting for indigenous rights and rainforest protection in Brazil, has passed away."
       },
       "content": {
-        "zh": "索馬利亞職業拳擊手拉姆拉·阿里已成為該國韌性與希望的象徵。她被譽為「索馬利亞的碧昂絲」，並於十一月寫下歷史，成為索馬利亞史上首位在任何運動項目中獲得世界冠軍的女性。儘管面臨極端組織青年黨的威脅，阿里仍堅持拳擊生涯，並積極為女性權益發聲。 她的成功不僅為索馬利亞帶來榮耀，更凸顯了索馬利亞運動員在國際舞台上的潛力。從難民到世界冠軍的奮鬥歷程，阿里向索馬利亞及全球的年輕人傳遞了強而有力的訊息。她的故事激勵了無數國民，證明了即便在艱困的環境中，透過毅力與勇氣，依然能夠實現夢想並改變社會對女性運動員的刻板印象。",
-        "en": "Ramla Ali, a professional boxer, has become a symbol of resilience and inspiration in Somalia. Known as the 'Beyoncé of Somalia,' she made history in November by becoming the country's first female world champion in any sport. Despite facing threats from the extremist group al-Shabab, Ali continues to pursue her boxing career and advocate for women's rights. Her success has brought pride to her homeland and highlighted the potential for Somali athletes on the global stage. Ali's journey from a refugee to a world champion serves as a powerful message of hope and determination for young people in Somalia and beyond."
+        "zh": "巴西各界近日為長期捍衛原住民權益的傳奇領袖拉奧尼舉行告別儀式。他在過去七十多年間始終站在保護叢林與原住民生存權的最前線，曾與多國元首進行對話並透過國際巡迴宣導原住民困境，其一生對全球環保與原住民文化保存運動影響深遠。 這則新聞引發國際社會對熱帶雨林保護及原住民權益議題的重新關注。雖然此事件屬於區域性的人文與社會新聞，但它凸顯了全球對於氣候變遷與生態保育日益增加的價值共識。",
+        "en": "Brazil recently bid farewell to Raoni, a legendary leader who championed indigenous rights. For over 70 years, he stood on the front lines of the indigenous struggle, debating with presidents and touring globally to highlight their plight, leaving a profound impact on environmental and cultural preservation movements worldwide.\n\nThis news has sparked renewed international attention on rainforest protection and indigenous rights. Although it is a regional socio-cultural event, it underscores the growing global consensus regarding climate change and ecological conservation."
       },
       "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T16:40:13+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "Global Voices",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+        "publishedAt": "2026-12-24T04:51:26+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "license": "來源：Liam Anderson／Global Voices〈Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Liam Anderson／Global Voices〈Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world〉，CC BY 3.0，經摘要改寫",
+        "author": "Liam Anderson"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "來源：Liam Anderson／Global Voices〈Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world〉，CC BY 3.0，經摘要改寫"
       }
     },
     {
-      "id": "2026-12-24-fallback-7-noaa",
-      "sourceIndex": 12,
-      "sourceId": "noaa",
+      "id": "2026-12-25-14",
+      "sourceIndex": 21,
+      "sourceId": "dol",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-      "publishedAt": "2026-12-22T00:11:08+08:00",
+      "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國勞動市場數據反映當地經濟與通膨動向，間接牽動美國聯準會的貨幣政策與全球金融市場波動。",
+        "en": "U.S. labor market data reflects domestic economic and inflation trends, indirectly influencing the Federal Reserve's monetary policy and global financial market volatility.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-23T20:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "美國冬季風暴帶來極地寒流與交通混亂",
-        "en": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles"
+        "zh": "美國公布最新失業金請領統計 數據保持穩定",
+        "en": "US Department of Labor Releases Weekly Unemployment Insurance Claims Report"
       },
       "summary": {
-        "zh": "美國中部遭遇強烈冬季風暴，帶來極地寒流並嚴重影響假期交通。",
-        "en": "A strong winter storm in the US is causing travel disruptions and arctic temperatures."
+        "zh": "美國勞工部公布最新初次申請失業保險金人數維持穩定，顯示就業市場具韌性。",
+        "en": "The U.S. Department of Labor reported that initial unemployment claims remained stable, reflecting resilience in the domestic labor market."
       },
       "content": {
-        "zh": "美國中部地區近日遭遇強烈冬季風暴襲擊，帶來極地寒流與劇烈的氣溫變化，嚴重影響了假期期間的交通運輸。美國國家海洋暨大氣總署已發布預警，指出大雪與惡劣天氣將導致公路、鐵路與航空運輸面臨重大延誤與安全風險。數百萬名計畫在假期出行的民眾受到影響，相關單位呼籲旅客密切關注天氣預報，並做好行程調整的準備。 這場風暴凸顯了極端氣候事件對於現代社會運作的衝擊，特別是在交通高峰期，氣候變遷導致的天氣不穩定性已成為不可忽視的風險。政府與交通部門正全力應對，以降低災害帶來的經濟損失與人員安全威脅。此次事件也提醒各界，在面對日益頻繁的極端天氣時，提升基礎設施的抗災能力與建立完善的預警系統，是保障社會運作與民眾安全的重要課題。",
-        "en": "A powerful winter storm is currently moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel for millions. The National Oceanic and Atmospheric Administration has issued warnings regarding severe temperature swings, heavy snow, and hazardous conditions on roads, rails, and air routes. This weather event is expected to cause significant delays and safety concerns during the peak holiday week. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations. The storm highlights the increasing volatility of weather patterns and the importance of robust infrastructure to withstand extreme climate events during critical travel periods."
+        "zh": "美國勞工部發布最新的失業保險金統計報告指出，在截至十二月中旬的一週中，經過季節性調整的初次申請失業救濟人數維持在穩定水準，四周移動平均數也呈現微幅下降。這項數據顯示出美國國內就業市場在面對經濟環境變化時依然展現出一定程度的韌性。 勞動市場的健康狀況向來是評估美國經濟景氣與通膨壓力的關鍵指標。相關數據的公布直接牽動市場對於美國央行未來利率決策的預期，並透過資本流向對全球金融市場產生間接影響。",
+        "en": "The U.S. Department of Labor released its weekly unemployment insurance report, showing that seasonally adjusted initial claims remained stable through mid-December, while the four-week moving average decreased slightly. The data indicates that the domestic labor market maintains resilience amidst economic shifts.\n\nLabor market health is a key indicator for evaluating U.S. economic activity and inflationary pressures. The release of these figures directly influences market expectations regarding future central bank interest rate decisions and indirectly affects global financial markets."
       },
       "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "publishedAt": "2026-12-22T00:11:08+08:00",
-        "accessedAt": "2026-12-24T12:36:01+08:00",
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
+        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
       },
       "editorial": {
         "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-24",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor"
+      }
     }
   ],
   "stories": [
     {
-      "id": "2026-12-24-1",
-      "sourceIndex": 1,
-      "sourceId": "bbc_europe",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:44:03+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "烏俄達成兩天聖誕停火協議",
-        "en": "Ukraine and Russia observe two-day Christmas ceasefire"
-      },
-      "summary": {
-        "zh": "烏克蘭與俄羅斯達成兩天聖誕停火協議，為持續的戰爭帶來短暫平靜。",
-        "en": "Ukraine and Russia have initiated a two-day Christmas ceasefire following heavy recent bombardment."
-      },
-      "content": {
-        "zh": "烏克蘭與俄羅斯在經歷近期猛烈轟炸後，正式進入為期兩天的聖誕停火期。這是自今年春季以來，首次全國性的停火協議，旨在為飽受戰火蹂躪的平民提供短暫的喘息空間。儘管停火生效，聯合國指出，近期針對基輔與札波羅熱的大規模攻擊已造成至少二十名平民死亡、超過七十人受傷。 這項停火協議被視為人道救援進入受災地區的脆弱契機，但由於雙方軍事對峙態勢未變，長期和平前景依然不明朗。國際社會持續密切關注此區域動態，因為這場衝突不僅造成嚴重人道危機，也是全球地緣政治不穩定的主要因素之一，各界仍對停火後的局勢發展保持高度警惕。",
-        "en": "Ukraine and Russia have entered a two-day Christmas ceasefire following a period of intense bombardment. The truce, the first nationwide pause in hostilities since the spring, provides a brief respite for civilians in war-torn areas. Despite the temporary cessation, the UN reported that at least 20 civilians were killed and over 70 injured in recent large-scale attacks on Kyiv and Zaporizhzhia. The international community continues to monitor the situation closely, as the conflict remains a significant source of global instability. This ceasefire is seen as a fragile opportunity for humanitarian aid to reach affected populations, though the long-term prospects for peace remain uncertain as both sides maintain their military positions."
-      },
-      "source": {
-        "id": "bbc_europe",
-        "name": "BBC News Europe",
-        "zh": "BBC News Europe",
-        "en": "BBC News Europe",
-        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T16:44:03+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
-        "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Europe；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-24-2",
-      "sourceIndex": 22,
-      "sourceId": "moea",
+      "id": "2026-12-25-1",
+      "sourceIndex": 5,
+      "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953",
-      "publishedAt": "2026-12-24T17:30:00+08:00",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+      "zone": "taiwan",
+      "importance": 5,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全台養豬業者與防疫體系，自2027年1月1日起全面禁止廚餘養豬，養豬場須落實轉型並配合聯合稽查。",
+        "en": "Affects all pig farmers and biosecurity systems in Taiwan as the ban on food waste for pigs takes full effect on January 1, 2027, requiring farm transitions and joint inspections.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:00:00+08:00",
       "category": {
         "zh": "能源與物價",
         "en": "Energy & prices"
       },
       "title": {
-        "zh": "經濟部推動綠電以提升產業競爭力",
-        "en": "Taiwan promotes green energy to boost industrial competitiveness"
+        "zh": "我國即將全面禁止廚餘養豬，政府強力輔導產業轉型",
+        "en": "Taiwan Implements Total Ban on Food Waste for Pigs"
       },
       "summary": {
-        "zh": "經濟部強調綠電對半導體與人工智慧產業的重要性，將持續推動再生能源發展。",
-        "en": "Taiwan's Ministry of Economic Affairs accelerates green energy development to maintain industrial competitiveness."
+        "zh": "行政院與農業部宣布自2027年起全國禁止廚餘養豬，加速推動循環原料飼料產業與跨部會聯合稽查。",
+        "en": "The government announced a complete ban on feeding food waste to pigs starting in 2027, accelerating feed industry transition and joint inspections."
       },
       "content": {
-        "zh": "經濟部今日表示，隨著台灣半導體與人工智慧等高科技產業蓬勃發展，綠電已成為維持國際競爭力的關鍵基礎。面對國際供應鏈日益嚴格的減碳要求，政府正全力推動太陽光電與離岸風電建置，預計二零二六年再生能源發電量將突破四百億度，以滿足產業需求。 為解決企業對綠電的迫切需求，經濟部正透過簡化流程與強化法規溝通，加速太陽光電的設置進度。針對企業綠電需求調查顯示，二零三零年需求將達四百九十七億度，電子資訊業需求最為強勁。政府將持續推動屋頂型光電與土地複合利用，確保綠電供應能支撐台灣產業的成長動能，並協助企業爭取國際訂單，鞏固台灣在全球供應鏈中的核心地位。",
-        "en": "The Ministry of Economic Affairs has reaffirmed the importance of green energy for Taiwan's industrial competitiveness, particularly for the semiconductor and AI sectors. As international supply chains demand stricter carbon reduction, the government is accelerating the development of solar and offshore wind power. By 2026, renewable energy generation is expected to exceed 40 billion kilowatt-hours. The Ministry is addressing challenges related to land use and regulatory processes to ensure a stable supply of green electricity for businesses. This initiative is crucial for Taiwan to secure international orders and maintain its position as a key player in the global technology market, meeting the growing demand for sustainable energy."
+        "zh": "為有效降低非洲豬瘟等重大疫病傳播風險，政府已確立自民國116年1月1日起，全面禁止全國養豬場使用廚餘飼養豬隻。農業部與相關部會全力推動第二階段轉型補助，積極引導養豬業者改用合法飼料，並輔導循環原料飼料工廠的建置，確保國內飼料供應體系的安全性與可追溯性。同時，中央與地方將啟動檢警環聯合稽查機制，防止違規使用廚餘或任意傾倒，確保防疫滴水不漏。 在推動政策轉型的過程中，政府也同步強化黑豬產業的育種與品牌行銷，並透過環境部與地方政府的區域聯防調度，確保國內廚餘去化量能大於產出量。相關配套措施將全面落實，兼顧動物防疫、環保去化與產業永續發展。",
+        "en": "To mitigate the transmission risks of African Swine Fever and other animal diseases, Taiwan will completely ban the use of food waste for feeding pigs starting January 1, 2027. The Ministry of Agriculture is actively assisting pig farmers with transition subsidies and promoting safe commercial feed alternatives. Meanwhile, authorities are establishing legal recycling channels for feed production to ensure traceability and environmental safety.\n\nIn addition, central and local governments will launch joint inspections involving police, prosecutors, and environmental agencies to prevent illegal food waste dumping or unauthorized feeding practices. These comprehensive measures aim to safeguard animal health while maintaining sustainable waste management and supporting the local livestock industry."
+      },
+      "source": {
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "農業部",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+        "publishedAt": "2026-12-24T00:00:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20024"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-2",
+      "sourceIndex": 7,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124954",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內生成式AI開發業者與使用者，提供著作權法遵循參考與降低侵權風險的實務建議。",
+        "en": "Affects domestic generative AI developers and users by providing copyright compliance guidelines and practical recommendations to reduce infringement risks.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T17:45:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "經濟部智慧局正式公告生成式人工智慧著作權指引",
+        "en": "Ministry of Economic Affairs Releases Generative AI Copyright Guidelines"
+      },
+      "summary": {
+        "zh": "智慧局發布生成式AI著作權指引1.0版，明確規範業者訓練與使用者操作時的智慧財產權注意事項。",
+        "en": "The Intellectual Property Office released the GenAI Copyright Guidelines Version 1.0 to clarify legal responsibilities for developers and users."
+      },
+      "content": {
+        "zh": "因應人工智慧技術的快速革新，經濟部智慧財產局於日前正式公告「生成式人工智慧著作權指引1.0版」。該指引針對生成式人工智慧的業者與使用者，提供明確的著作權法遵循建議與實務參考，協助各界在創新應用與權利保護之間取得平衡。指引內容涵蓋系統運作流程、訓練階段的授權建議，以及生成階段的風險降低措施。 在業者端，建議優先取得合法授權或採用不受著作權保護的資料；在使用者端，則提醒注意使用者條款並避免產生與既有著作高度相似的內容。此指引雖不具強制法律拘束力，但提供清晰的風險預防架構，有助於國內人工智慧產業在合規環境中健全發展。",
+        "en": "In response to rapid technological advancements, Taiwan's Intellectual Property Office has officially announced the Generative AI Copyright Guidelines Version 1.0. The guidelines provide practical recommendations and legal references for both AI developers and users to balance innovation with intellectual property protection. The document outlines operation workflows, authorization suggestions during the training phase, and risk-mitigation measures during generation.\n\nFor developers, the guidelines advise prioritizing authorized or public domain training data. For users, they recommend reviewing platform terms and avoiding the generation of works strikingly similar to existing copyrighted material. Although non-binding, these guidelines establish a clear framework to help the domestic AI industry grow within a compliant environment."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "經濟部",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953",
-        "publishedAt": "2026-12-24T17:30:00+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124954",
+        "publishedAt": "2026-12-24T17:45:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準",
-        "licenseUrl": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124953",
-        "attribution": "經濟部；本頁為自行整理摘要與分析"
+        "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20011"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "臺灣政府網站資料使用條款，請以來源頁為準"
+        "license": "資料來源：經濟部（2026）〈智慧局公告「生成式人工智慧著作權指引1.0版」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
       }
     },
     {
-      "id": "2026-12-24-3",
-      "sourceIndex": 13,
+      "id": "2026-12-25-3",
+      "sourceIndex": 30,
+      "sourceId": "mol",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全台約220萬名勞工及企業雇主，最低工資調升及育兒友善職場新制將於2027年1月全面上路。",
+        "en": "Affects approximately 2.2 million workers and employers in Taiwan as the minimum wage hike and family-friendly workplace policies take effect in January 2027.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-23T23:30:39+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "2027年勞動新制全面上路，調升最低工資並擴大育兒保障",
+        "en": "New Labor Regulations and Minimum Wage Hikes Set for 2027"
+      },
+      "summary": {
+        "zh": "勞動部宣布明起每月最低工資調升至30,900元，並正式實施延長產假與育兒留職停薪等家庭友善新制。",
+        "en": "The Ministry of Labor announced that the monthly minimum wage will rise to NT$30,900 alongside new family-friendly parental leave policies."
+      },
+      "content": {
+        "zh": "為持續保障勞工基本生活並因應少子化挑戰，勞動部宣布多項重大勞動新制將於116年1月1日起正式施行。其中，每月最低工資將調升至30,900元，每小時最低工資調升為205元，預計約有220萬名本國勞工受惠。同時，外送員每筆訂單基本報酬保障金額也將隨之調高，確保基層勞工的合理報酬。 此外，性別平等工作法相關新制同步上路，包含將陪產檢及陪產假延長至14日、產假由8週延長為14週，並將育兒留職停薪的子女年齡門檻提高至8歲以下。政府針對新增加的假別日數提供雇主薪資全額補助，透過完善的托育支援與經濟支持，與企業攜手打造兼顧工作與家庭的友善職場環境。",
+        "en": "To safeguard workers' livelihoods and address demographic challenges, the Ministry of Labor announced major new labor policies effective January 1, 2027. The monthly minimum wage will increase to NT$30,900, with the hourly rate rising to NT$205, benefiting roughly 2.2 million local workers. Delivery workers will also see increased baseline pay per order to ensure fair compensation for short-distance deliveries.\n\nAdditionally, updated gender equality in employment regulations will take effect, extending paternity and prenatal check-up leaves to 14 days, maternity leave from 8 to 14 weeks, and raising the age limit for parental leave eligibility to children under eight. The government will subsidize employers for these additional leave days to encourage family-friendly corporate cultures."
+      },
+      "source": {
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "勞動部",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+        "publishedAt": "2026-12-23T23:30:39+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-4",
+      "sourceIndex": 1,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124955",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內民眾與經貿資訊查詢者，提醒切勿點擊冒名架設的經貿網站以免個資外洩或受騙。",
+        "en": "Affects citizens and economic researchers in Taiwan, warning them not to click on impersonated trade websites to prevent data leaks or scams.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T18:45:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "經濟部提醒原WTO及RTA中心網站遭第三方冒名架設",
+        "en": "MOEA Warns Public About Impersonated WTO and RTA Center Website"
+      },
+      "summary": {
+        "zh": "貿易署發現舊有經貿網域遭未授權第三方冒名架設，已通報打詐平台並呼籲民眾切勿點擊相關連結。",
+        "en": "The International Trade Administration reported an unauthorized third-party clone of an old trade website and urged citizens to avoid clicking links."
+      },
+      "content": {
+        "zh": "經濟部國際貿易署發布緊急警報指出，過去委託中華經濟研究院建置的「WTO及RTA中心」官方網站已於今年1月停止服務，但近期發現有第三方未經授權，利用原網域與舊版網頁內容冒名架設網站。貿易署已通報相關資安主管機關及打詐平台，並透過網路服務業者提出商標侵權申訴與下架申請。 貿易署呼籲社會大眾提高警覺，切勿點擊該冒名網站連結或在不明網頁上輸入任何個人資料。民眾若有查詢國際經貿資訊的需求，應透過貿易署官方網站等正式管道取得，以保障自身資訊安全並避免遭受詐騙。",
+        "en": "The International Trade Administration of the Ministry of Economic Affairs issued an alert stating that an unauthorized third party has impersonated the previously retired 'WTO and RTA Center' website using its former domain and content. Authorities have reported the incident to anti-fraud platforms and requested domain suspension and copyright takedowns through service providers.\n\nThe administration urged citizens to remain vigilant and avoid clicking on the fraudulent links or submitting personal information. Individuals seeking international trade information should use official government portals to ensure cybersecurity and prevent potential fraud."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "經濟部",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124955",
+        "publishedAt": "2026-12-24T18:45:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈原「WTO及RTA中心」網站遭第三方冒名架設，提醒民眾勿點擊連結〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈原「WTO及RTA中心」網站遭第三方冒名架設，提醒民眾勿點擊連結〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20134"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：經濟部（2026）〈原「WTO及RTA中心」網站遭第三方冒名架設，提醒民眾勿點擊連結〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-5",
+      "sourceIndex": 9,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內公衛防疫與出入境旅客，疾管署持續監測中國呼吸道疫情與新疆疫情，呼籲民眾注意個人防護。",
+        "en": "Affects public health monitoring and travelers in Taiwan; the CDC is closely monitoring respiratory outbreaks in China and advising personal precautions.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T13:52:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "疾管署說明中國呼吸道疫情處高峰，國內流感與新冠維持低點",
+        "en": "Taiwan CDC Clarifies Respiratory Outbreak in China and Domestic Status"
+      },
+      "summary": {
+        "zh": "針對網傳中國醫院爆滿及MERS疑慮，疾管署澄清主要為A型流感高峰，國內疫情則處於低點並持續監測。",
+        "en": "Addressing online rumors, the CDC clarified that China's peak is mainly H1N1 influenza, while domestic infection rates remain low."
+      },
+      "content": {
+        "zh": "針對近日社群平台流傳中國北方醫院就醫人潮增加及中東呼吸症候群(MERS)的疑慮，疾病管制署說明指出，中國目前正值冬季呼吸道傳染病流行季，主要病原體以A型H1N1流感為主，並無證據顯示相關情況與MERS疫情擴大有關。至於新疆通報的少數MERS病例，經評估其人際傳播能力有限，社區持續擴散風險較低。 在國內疫情方面，疾管署指出目前臺灣的流感及新冠肺炎疫情均處於低點且維持平穩。衛生單位將持續密切監測國際疫情動態，並呼籲民眾在佳節聚會及出國旅遊時，應落實手部衛生與咳嗽禮節，必要時接種疫苗以維護健康。",
+        "en": "Regarding social media rumors about overcrowded hospitals in northern China and concerns over MERS, Taiwan's Centers for Disease Control clarified that China is experiencing a winter respiratory infection peak driven primarily by H1N1 influenza, with no evidence linking it to widespread MERS transmission. The few reported MERS cases in Xinjiang show limited human-to-human transmission capability.\n\nDomestically, Taiwan's influenza and COVID-19 infection rates remain low and stable. Health authorities will continue monitoring international disease trends and advise travelers and the public to maintain good personal hygiene and get vaccinated during the holiday season."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "衛生福利部",
+        "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+        "publishedAt": "2026-12-24T13:52:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：衛生福利部（2026）〈網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-6",
+      "sourceIndex": 0,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//677ed44d-ffea-4871-b1d2-5907f2dc3c08",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響行憲紀念日連假出遊與居家安全之民眾，政院呼籲加強防寒準備並注意用電及行車安全。",
+        "en": "Affects citizens traveling during the Constitution Day long holiday or staying home, with government warnings on cold preparedness and fire safety.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T17:14:42+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "行憲紀念日連假寒流來襲，行政院呼籲落實保暖與防災準備",
+        "en": "Cold Wave Hits Taiwan During Long Holiday; Executive Yuan Urges Preparedness"
+      },
+      "summary": {
+        "zh": "中央氣象署發布低溫特報，行政院要求各部會啟動低溫關懷，並呼籲民眾注意居家防火、瓦斯安全與山區旅遊防寒。",
+        "en": "As a cold wave approaches, the Executive Yuan activated low-temperature care mechanisms and urged public safety awareness for holidays."
+      },
+      "content": {
+        "zh": "受強烈寒流影響，臺灣各地自12月25日起氣溫明顯下降，中部以北、東北部及東部地區預計將出現低溫特報。行政院災害防救辦公室表示，政府各機關已啟動低溫關懷機制，加強訪視街友及獨居長者，提供禦寒物資與緊急救援協助。同時，內政部也呼籲民眾注意居家保暖，使用電暖器具時切勿超載延長線，並保持瓦斯熱水器通風以防範一氧化碳中毒。 適逢行憲紀念日連續假期，民眾若規劃出遊或前往山區露營，務必隨時掌握氣象與道路管制資訊，備妥足夠防寒裝備以防失溫。農業部也已提醒農漁牧業預先做好寒害防範，減少農業經濟損失，確保假期平安順利。",
+        "en": "A strong cold wave is affecting Taiwan with low temperatures expected across northern and eastern regions. The Executive Yuan's disaster response office has activated low-temperature care mechanisms, assisting vulnerable groups and the elderly. The Ministry of the Interior urged citizens to practice fire safety by avoiding overloaded extension cords and ensuring ventilation when using gas heaters to prevent carbon monoxide poisoning.\n\nDuring the Constitution Day long holiday, travelers heading to mountainous areas are advised to check weather updates and prepare adequate thermal gear. The Ministry of Agriculture also reminded farmers and fisheries to implement cold-damage prevention measures to safeguard agricultural production."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "行政院",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//677ed44d-ffea-4871-b1d2-5907f2dc3c08",
+        "publishedAt": "2026-12-24T17:14:42+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：行政院（2026）〈行憲紀念日連假期間寒流來襲 政院籲請國人加強防寒準備與防範火災及一氧化碳中毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（2026）〈行憲紀念日連假期間寒流來襲 政院籲請國人加強防寒準備與防範火災及一氧化碳中毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：行政院（2026）〈行憲紀念日連假期間寒流來襲 政院籲請國人加強防寒準備與防範火災及一氧化碳中毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-7",
+      "sourceIndex": 8,
+      "sourceId": "mol",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內企業雇主與職場工作者，勞動部將於2027年正式啟動友善家庭照顧職場標章認證。",
+        "en": "Affects employers and workers in Taiwan as the Ministry of Labor launches the family-friendly workplace certification mark in January 2027.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:14:34+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "勞動部推動「友善家庭照顧職場標章」，號召企業打造留才環境",
+        "en": "Ministry of Labor Launches Family-Friendly Workplace Certification"
+      },
+      "summary": {
+        "zh": "勞動部宣布自2027年起推動全國性友善家庭職場標章，鼓勵企業提供彈性育兒與照顧支持以留住人才。",
+        "en": "The Ministry announced a national workplace certification program starting in 2027 to encourage corporate support for employee family care needs."
+      },
+      "content": {
+        "zh": "為協助勞工兼顧工作與家庭照顧需求，勞動部舉辦記者會宣示於116年1月正式啟動全國性的「友善家庭照顧職場標章」。此政策結合經濟部與金管會等跨部會資源，透過標章認證與相關獎勵措施，肯定願意提供超越法定標準的企業，將照顧支持轉化為企業留才與永續發展的核心競爭力。 勞動部強調，面對少子化與高齡化挑戰，政府除推動彈性育兒留停與延長產假補助外，更希望透過標章認證鼓勵企業營造友善組織文化。讓受僱者在面對育兒與長輩照顧需求時，不再被迫在職場與家庭間二選一，透過政府與企業聯手撐起員工的家。",
+        "en": "To help workers balance employment and family care responsibilities, the Ministry of Labor announced the official launch of a national 'Family-Friendly Workplace Certification Mark' starting January 2027. Collaborating across ministries, the initiative uses certification and incentives to reward enterprises that implement supportive care policies exceeding legal minimums.\n\nThe ministry emphasized that facing demographic challenges requires corporate partnership. By offering flexible parental leave and institutional support, the certification aims to transform family care into a core competitive advantage for employee retention and sustainable corporate development."
+      },
+      "source": {
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "勞動部",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+        "publishedAt": "2026-12-24T00:14:34+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫"
+      }
+    },
+    {
+      "id": "2026-12-25-8",
+      "sourceIndex": 15,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+      "zone": "international",
+      "importance": 5,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美韓同盟與印太安全架構的鞏固，間接牽動台海周邊的區域安全與戰略嚇阻態勢。",
+        "en": "The strengthening of the US-ROK alliance and Indo-Pacific security architecture indirectly influences regional security and strategic deterrence around the Taiwan Strait.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-25T00:40:39+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美韓外長通話重申同盟 強化印太戰略合作",
+        "en": "US Secretary of State Calls ROK Foreign Minister to Reaffirm Alliance"
+      },
+      "summary": {
+        "zh": "美國國務卿與南韓新任外長通話，重申堅定防衛承諾並深化三邊合作。",
+        "en": "The US Secretary of State spoke with the South Korean Foreign Minister to reaffirm defense commitments and deepen trilateral cooperation."
+      },
+      "content": {
+        "zh": "美國國務卿於日前與南韓外交部長進行通話，恭賀其上任並再次強調美國基於相互防衛條約對南韓國防的堅定承諾。雙方在對話中深入探討了如何進一步現代化同盟關係，並擴大與日本的三邊安全合作，以共同應對印太地區日益複雜的戰略挑戰。 這項外交接觸凸顯了華府持續鞏固其在亞洲核心盟友網路的決心。隨著區域安全情勢的不斷演變，美韓及美日韓的戰略協調被視為維持台海及整體東亞穩定的重要基石，對於區域嚇阻力的建構具有深遠影響。",
+        "en": "The United States Secretary of State recently spoke with the Republic of Korea Foreign Minister to congratulate him on his appointment and reaffirm the ironclad U.S. defense commitment grounded in their mutual treaty. Both officials discussed modernizing the alliance and deepening trilateral cooperation with Japan to address regional challenges.\n\nThis high-level diplomatic contact highlights Washington's ongoing efforts to consolidate its core Asian alliance network. As regional security dynamics continue to evolve, strategic coordination among the U.S., South Korea, and Japan remains a crucial cornerstone for maintaining overall stability in East Asia."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+        "publishedAt": "2026-12-25T00:40:39+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with ROK Foreign Minister Lim〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Secretary Rubio’s Call with ROK Foreign Minister Lim〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with ROK Foreign Minister Lim〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+      }
+    },
+    {
+      "id": "2026-12-25-9",
+      "sourceIndex": 14,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國農產品關稅政策變動可能改變全球肉品貿易流向，間接影響台灣進口肉品的市場成本。",
+        "en": "Changes in US agricultural tariff policies may alter global meat trade flows, indirectly affecting market costs for imported meat in Taiwan.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T08:11:16+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "紐西蘭反對美國擬對進口羊肉加徵關稅",
+        "en": "New Zealand Opposes Proposed US Tariffs on Imported Lamb"
+      },
+      "summary": {
+        "zh": "美國國際貿易委員會研議對紐西蘭羊肉加徵關稅，引發紐國政府強烈不滿。",
+        "en": "New Zealand's trade minister expressed disappointment over the US International Trade Commission's proposal to impose tariffs on New Zealand lamb."
+      },
+      "content": {
+        "zh": "紐西蘭貿易與投資部長針對美國國際貿易委員會建議對紐西蘭羊肉加徵關稅一事表達強烈失望。紐方強調其出口至美國的羊肉不僅未損害當地產業，反而帶動了美國市場對高品質羊肉的消費需求，提高關稅只會加重農民負擔並推高美國消費者的購物價格。 這項貿易摩擦反映出當前各國在雙邊貿易保護主義升溫之際面臨的挑戰。對於高度依賴國際貿易的經濟體而言，此類關稅調整可能產生骨牌效應，進而干擾全球農產品供應鏈與市場價格的穩定。",
+        "en": "New Zealand's Trade and Investment Minister expressed deep disappointment regarding the U.S. International Trade Commission's recommendation to impose tariffs on New Zealand lamb. Wellington emphasized that its exports have helped grow American consumer demand without harming domestic industries, warning that higher tariffs would burden farmers and raise prices for consumers.\n\nThis trade friction reflects the ongoing challenges as bilateral protectionism grows. For globally integrated economies, such tariff adjustments can trigger ripple effects that disrupt international agricultural supply chains."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "Beehive (New Zealand Government)",
+        "en": "Beehive (New Zealand Government)",
+        "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+        "publishedAt": "2026-12-24T08:11:16+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief"
+      }
+    },
+    {
+      "id": "2026-12-25-10",
+      "sourceIndex": 19,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "英國強化防衛設施反無人機安全措施，反映全球對低空小型無人機防禦的重視，間接影響防衛科技發展。",
+        "en": "The UK enhancing anti-drone security at defense sites reflects global prioritization of low-altitude drone defense, indirectly influencing defense technology development.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T20:04:49+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "英國擴大防衛設施禁航區 嚴防無人機安全威脅",
+        "en": "UK Introduces Anti-Drone Restricted Airspace Over 150 Defense Sites"
+      },
+      "summary": {
+        "zh": "英國政府在全國一百多處重要防衛設施上空設立反無人機禁航區，提升基地安全。",
+        "en": "The British government has introduced restricted airspace over numerous defense sites to protect against hostile drones and enhance base security."
+      },
+      "content": {
+        "zh": "為了防範日益升高的敵對無人機威脅，英國國防部門宣布在全國超過一百五十個關鍵防衛設施上空實施嚴格的禁航管制。這項強化基地安全的舉措旨在透過設立專屬的反無人機區域，確保軍事設施免受現代低空偵察與攻擊手段的侵害。 隨著烏克蘭戰事等現代衝突凸顯無人機的戰術價值，各國軍方正加速升級自身的反無人機防禦體系。這項政策轉變也帶動了相關軍工科技與電子反制設備的研發需求，對全球國防供應鏈產生深遠影響。",
+        "en": "To counter escalating threats from hostile drones, the British defense sector announced strict restricted airspace over more than 150 key defense sites nationwide. This initiative aims to protect military installations from modern low-altitude reconnaissance and attack methods by establishing dedicated anti-drone zones.\n\nAs modern conflicts highlight the tactical value of drones, militaries worldwide are rapidly upgrading their counter-drone defense systems. This policy shift also drives demand for related military technology and electronic countermeasures, influencing global defense supply chains."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "GOV.UK",
+        "en": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+        "publishedAt": "2026-12-24T20:04:49+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief"
+      }
+    },
+    {
+      "id": "2026-12-25-11",
+      "sourceIndex": 24,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美英深化國防工業合作與生化安全規範，對國際軍事技術標準與供應鏈規範具指標性影響。",
+        "en": "U.S.-U.K. deepening of defense industrial cooperation and biosecurity standards has a benchmark impact on international military technology and supply chain norms.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:33:24+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國務院高層訪問歐亞 推動生化安全與美英防衛合作",
+        "en": "U.S. State Department Advances Biosecurity and U.S.-U.K. Defense Cooperation"
+      },
+      "summary": {
+        "zh": "美國國務次卿赴日內瓦與倫敦推進生化研究安全及AUKUS防衛夥伴關係。",
+        "en": "A top U.S. State Department official traveled to Geneva and London to promote biosecurity research safety and deepen defense industrial cooperation."
+      },
+      "content": {
+        "zh": "美國國務院主管軍備管制與國際安全事務的次卿日前赴日內瓦與倫敦進行訪問，主要任務在於落實提升生化研究安全與防衛安全的行政命令，並進一步深化美英兩國在反恐、防衛整合以及澳英美三方安全夥伴關係下一階段的合作。 此次外交與國防高層的密集對話，展現了西方盟友在敏感科技管控與軍工產業鏈整合上的緊密協調。這類國際標準的制定對於全球高科技研發及敏感物資供應鏈的安全審查具有指標性作用。",
+        "en": "The U.S. Under Secretary of State for Arms Control and International Security recently traveled to Geneva and London. The visit focused on advancing executive orders on biosecurity research safety and deepening U.S.-U.K. cooperation on counterterrorism, defense integration, and the next phases of the AUKUS security partnership.\n\nThis high-level diplomatic and defense engagement demonstrates close coordination among Western allies in sensitive technology control and defense industrial integration. The establishment of such international standards plays a critical role in global high-tech research and supply chain security."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "U.S. Department of State",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+        "publishedAt": "2026-12-24T00:33:24+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉; summarised by TransBrief, not endorsed by U.S. Department of State"
+      }
+    },
+    {
+      "id": "2026-12-25-12",
+      "sourceIndex": 17,
       "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "publishedAt": "2026-12-24T01:00:09+08:00",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "太空探測技術的長期運作突破，間接激勵全球航太科技與精密儀器製造的技術創新。",
+        "en": "Long-term operational breakthroughs in space exploration technology indirectly inspire global innovation in aerospace technology and precision instrument manufacturing.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-24T00:02:41+08:00",
       "category": {
         "zh": "科技與供應鏈",
         "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "美國太空總署研發月球探索無人機",
-        "en": "NASA develops MoonFall lunar drones for South Pole exploration"
+        "zh": "美國國家航空暨太空總署好奇號火星車創下最長運作紀錄",
+        "en": "NASA Curiosity Mars Rover Sets Record as Longest-Operating Surface Mission"
       },
       "summary": {
-        "zh": "美國太空總署正在研發「月球墜落」任務，計畫派遣無人機探索月球南極。",
-        "en": "NASA is developing the MoonFall mission, featuring flying drones for lunar exploration at the South Pole."
+        "zh": "美國太空總署的好奇號火星車打破火星表面任務最長運作天數紀錄。",
+        "en": "NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface after completing thousands of Martian days."
       },
       "content": {
-        "zh": "美國太空總署正在加州噴射推進實驗室開發「月球墜落」任務，計畫派遣一組飛行無人機前往月球南極區域進行探索。這項計畫受到火星直升機「機智號」成功的啟發，旨在利用無人機技術進入月球崎嶇地形，進行科學研究與資源勘查。 作為「月球基地」計畫的第一階段，此任務將為人類未來的月球探索提供關鍵數據。透過自主飛行技術，美國太空總署希望能夠更深入了解月球南極的環境條件與潛在資源。這項技術突破不僅展現了航太科技的進步，也為未來建立長期月球基地奠定了基礎，標誌著人類在深空探索領域邁出了重要的一步。",
-        "en": "NASA is advancing its MoonFall mission, which involves deploying a fleet of flying drones to the Moon's South Pole. Inspired by the success of the Ingenuity Mars Helicopter, this project is currently under development at the Jet Propulsion Laboratory in Southern California. The MoonFall mission is a key component of the broader Moon Base initiative, aiming to explore lunar terrain and conduct scientific research in previously inaccessible areas. By utilizing autonomous drone technology, NASA hopes to gather critical data on lunar resources and environmental conditions, paving the way for future human exploration and long-term sustainable presence on the Moon's surface."
+        "zh": "美國國家航空暨太空總署的好奇號火星車正式打破紀錄，成為火星表面歷史上運行時間最長的探測任務。自從二○一二年降落於蓋爾撞擊坑以來，該探測車已經度過超過五千個火星日，並在達成這項歷史性里程碑前自拍紀念。 這項成就充分展現了人類在極端環境下深空探測工程的耐用度與技術水準。長期太空任務所累積的數據與工程經驗，持續推動著全球航太科技、材料科學以及自動化控制領域的技術革新與發展。",
+        "en": "NASA's Curiosity rover has officially broken the record for the longest-operating mission on the Martian surface. Landing in Gale Crater in 2012, the rover has operated for over 5,000 Martian days, capturing a commemorative selfie in anticipation of the historic milestone.\n\nThis achievement demonstrates the durability and technical prowess of human deep-space exploration engineering in extreme environments. The data and engineering experience accumulated from long-term space missions continue to drive technological innovation globally."
       },
       "source": {
         "id": "nasa",
         "name": "NASA",
         "zh": "NASA",
         "en": "NASA",
-        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-        "publishedAt": "2026-12-24T01:00:09+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "publishedAt": "2026-12-24T00:02:41+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "NASA 公開資料條款，請以來源頁為準",
-        "licenseUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-        "attribution": "NASA；本頁為自行整理摘要與分析"
+        "license": "Source: NASA〈NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission〉; summarised by TransBrief, not endorsed by NASA",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "Source: NASA〈NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission〉; summarised by TransBrief, not endorsed by NASA",
+        "author": "Jet Propulsion Laboratory"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "NASA 公開資料條款，請以來源頁為準"
+        "license": "Source: NASA〈NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission〉; summarised by TransBrief, not endorsed by NASA"
       }
     },
     {
-      "id": "2026-12-24-4",
-      "sourceIndex": 6,
-      "sourceId": "rnz_oceania",
-      "region": "NZ",
-      "continent": "Oceania",
-      "country": "New Zealand",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-      "publishedAt": "2026-12-24T17:22:21+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "紐西蘭坎特伯雷森林大火復燃",
-        "en": "Canterbury forest fire reignites in New Zealand"
-      },
-      "summary": {
-        "zh": "紐西蘭坎特伯雷森林大火復燃，當局出動大量消防人力與航空器進行滅火。",
-        "en": "A major forest fire in Canterbury, New Zealand, has reignited, triggering a large-scale emergency response."
-      },
-      "content": {
-        "zh": "紐西蘭坎特伯雷地區的森林大火近日復燃，引發了大規模的緊急應變行動。紐西蘭消防與緊急服務部門已緊急調派七架直升機、一架飛機以及至少十八支地面消防隊前往現場進行撲救。這場火災先前一度受到控制，但受天氣變化影響再度失控，對周邊地區構成嚴重威脅。 目前，消防人員正努力在險峻地形中對抗火勢，試圖阻止火勢進一步蔓延。當地政府已對周邊社區發布警報，呼籲居民保持警覺並遵循官方的安全指示。這場大火凸顯了氣候變遷下極端天氣對森林防火帶來的挑戰，當局將持續監控火勢發展，直到完全撲滅為止。",
-        "en": "A major forest fire in Canterbury, New Zealand, has reignited, prompting a significant emergency response. Fire and Emergency New Zealand has deployed seven helicopters, one plane, and at least 18 firefighting crews to contain the blaze. The fire, which had previously been under control, flared up due to changing weather conditions, posing a threat to the surrounding area. Authorities are working tirelessly to prevent the fire from spreading further, while residents in nearby communities are being advised to stay alert and follow official safety instructions. The situation remains critical as crews battle the flames in challenging terrain."
-      },
-      "source": {
-        "id": "rnz_oceania",
-        "name": "RNZ New Zealand",
-        "zh": "RNZ New Zealand",
-        "en": "RNZ New Zealand",
-        "url": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-        "publishedAt": "2026-12-24T17:22:21+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
-        "status": "verified",
-        "license": "RNZ 來源條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-        "attribution": "RNZ New Zealand；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "RNZ 來源條款，請以原始來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-24-5",
+      "id": "2026-12-25-13",
       "sourceIndex": 18,
-      "sourceId": "un_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "Kenya",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "publishedAt": "2026-12-23T20:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "South America",
+      "country": "Brazil",
+      "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "此為巴西原住民運動領袖逝世的社會文化新聞，對台灣無直接政治或經濟傳導路徑。",
+        "en": "This is a socio-cultural news regarding the passing of an indigenous leader in Brazil, with no direct political or economic transmission path to Taiwan.",
+        "relevant": false
       },
-      "title": {
-        "zh": "世界衛生組織宣布肯亞伊波拉疫情結束",
-        "en": "WHO declares Kenya free of Ebola"
-      },
-      "summary": {
-        "zh": "世界衛生組織宣布肯亞伊波拉疫情結束，並呼籲持續保持警覺。",
-        "en": "The World Health Organization commends Kenya for ending its Ebola outbreak after 42 days without new cases."
-      },
-      "content": {
-        "zh": "世界衛生組織於週三正式祝賀肯亞成功終結伊波拉疫情。肯亞在過去四十二天內未出現任何確診病例，達到世界衛生組織規定的疫情結束標準。儘管取得此項成就，衛生官員仍強調，該地區必須持續保持警覺，並強化監測系統，以防範未來可能出現的疫情反彈。 世界衛生組織承諾將繼續支持肯亞的衛生基礎設施，並提升其應對傳染病的能力。這項成果被視為東非公共衛生的一大勝利，證明了協調一致的防疫措施與社區參與在控制病毒傳播方面的有效性。肯亞的經驗將作為區域內其他國家應對類似公共衛生危機的重要參考。",
-        "en": "The World Health Organization has officially congratulated Kenya for successfully ending its Ebola outbreak. The country achieved this milestone after completing 42 days without reporting any new confirmed cases. Despite this success, health officials emphasize the need for continued vigilance and robust surveillance systems to prevent future outbreaks in the region. The WHO remains committed to supporting Kenya's health infrastructure and strengthening its capacity to respond to infectious diseases. This achievement is a significant victory for public health in East Africa, demonstrating the effectiveness of coordinated response efforts and community engagement in controlling the spread of the virus."
-      },
-      "source": {
-        "id": "un_africa",
-        "name": "UN News Africa",
-        "zh": "UN News Africa",
-        "en": "UN News Africa",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-        "publishedAt": "2026-12-23T20:00:00+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
-        "status": "verified",
-        "license": "UN News source terms，請以來源頁為準",
-        "licenseUrl": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-        "attribution": "UN News Africa；本頁為自行整理摘要與分析"
-      },
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "UN News source terms，請以來源頁為準"
-      }
-    },
-    {
-      "id": "2026-12-24-6",
-      "sourceIndex": 17,
-      "sourceId": "bbc_africa",
-      "region": "AF",
-      "continent": "Africa",
-      "country": "Somalia",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:40:13+08:00",
+      "publishedAt": "2026-12-24T04:51:26+08:00",
       "category": {
         "zh": "文化與生活",
         "en": "Culture & life"
       },
       "title": {
-        "zh": "索馬利亞拳擊手拉姆拉·阿里成為世界冠軍",
-        "en": "Somali boxer Ramla Ali inspires nation as world champion"
+        "zh": "巴西原住民權益先驅領袖辭世 各界表達哀悼",
+        "en": "Brazil Bids Farewell to Indigenous Rights Leader Raoni"
       },
       "summary": {
-        "zh": "索馬利亞拳擊手拉姆拉·阿里成為該國首位女子世界冠軍，激勵了無數國民。",
-        "en": "Ramla Ali, Somalia's first female world boxing champion, inspires her nation despite facing extremist threats."
+        "zh": "畢生為巴西原住民權益與雨林保護奮鬥的知名領袖拉奧尼辭世。",
+        "en": "Raoni, a prominent indigenous leader who dedicated decades to fighting for indigenous rights and rainforest protection in Brazil, has passed away."
       },
       "content": {
-        "zh": "索馬利亞職業拳擊手拉姆拉·阿里已成為該國韌性與希望的象徵。她被譽為「索馬利亞的碧昂絲」，並於十一月寫下歷史，成為索馬利亞史上首位在任何運動項目中獲得世界冠軍的女性。儘管面臨極端組織青年黨的威脅，阿里仍堅持拳擊生涯，並積極為女性權益發聲。 她的成功不僅為索馬利亞帶來榮耀，更凸顯了索馬利亞運動員在國際舞台上的潛力。從難民到世界冠軍的奮鬥歷程，阿里向索馬利亞及全球的年輕人傳遞了強而有力的訊息。她的故事激勵了無數國民，證明了即便在艱困的環境中，透過毅力與勇氣，依然能夠實現夢想並改變社會對女性運動員的刻板印象。",
-        "en": "Ramla Ali, a professional boxer, has become a symbol of resilience and inspiration in Somalia. Known as the 'Beyoncé of Somalia,' she made history in November by becoming the country's first female world champion in any sport. Despite facing threats from the extremist group al-Shabab, Ali continues to pursue her boxing career and advocate for women's rights. Her success has brought pride to her homeland and highlighted the potential for Somali athletes on the global stage. Ali's journey from a refugee to a world champion serves as a powerful message of hope and determination for young people in Somalia and beyond."
+        "zh": "巴西各界近日為長期捍衛原住民權益的傳奇領袖拉奧尼舉行告別儀式。他在過去七十多年間始終站在保護叢林與原住民生存權的最前線，曾與多國元首進行對話並透過國際巡迴宣導原住民困境，其一生對全球環保與原住民文化保存運動影響深遠。 這則新聞引發國際社會對熱帶雨林保護及原住民權益議題的重新關注。雖然此事件屬於區域性的人文與社會新聞，但它凸顯了全球對於氣候變遷與生態保育日益增加的價值共識。",
+        "en": "Brazil recently bid farewell to Raoni, a legendary leader who championed indigenous rights. For over 70 years, he stood on the front lines of the indigenous struggle, debating with presidents and touring globally to highlight their plight, leaving a profound impact on environmental and cultural preservation movements worldwide.\n\nThis news has sparked renewed international attention on rainforest protection and indigenous rights. Although it is a regional socio-cultural event, it underscores the growing global consensus regarding climate change and ecological conservation."
       },
       "source": {
-        "id": "bbc_africa",
-        "name": "BBC News Africa",
-        "zh": "BBC News Africa",
-        "en": "BBC News Africa",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T16:40:13+08:00",
-        "accessedAt": "2026-12-24T17:56:00+08:00",
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "Global Voices",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+        "publishedAt": "2026-12-24T04:51:26+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-        "attribution": "BBC News Africa；本頁為自行整理摘要與分析"
+        "license": "來源：Liam Anderson／Global Voices〈Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Liam Anderson／Global Voices〈Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world〉，CC BY 3.0，經摘要改寫",
+        "author": "Liam Anderson"
       },
       "editorial": {
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-        "license": "來源網站條款，請以原始來源頁為準"
+        "license": "來源：Liam Anderson／Global Voices〈Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world〉，CC BY 3.0，經摘要改寫"
       }
     },
     {
-      "id": "2026-12-24-fallback-7-noaa",
-      "sourceIndex": 12,
-      "sourceId": "noaa",
+      "id": "2026-12-25-14",
+      "sourceIndex": 21,
+      "sourceId": "dol",
       "region": "US",
       "continent": "North America",
       "country": "United States",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-      "publishedAt": "2026-12-22T00:11:08+08:00",
+      "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國勞動市場數據反映當地經濟與通膨動向，間接牽動美國聯準會的貨幣政策與全球金融市場波動。",
+        "en": "U.S. labor market data reflects domestic economic and inflation trends, indirectly influencing the Federal Reserve's monetary policy and global financial market volatility.",
+        "relevant": true
+      },
+      "publishedAt": "2026-12-23T20:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "美國冬季風暴帶來極地寒流與交通混亂",
-        "en": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles"
+        "zh": "美國公布最新失業金請領統計 數據保持穩定",
+        "en": "US Department of Labor Releases Weekly Unemployment Insurance Claims Report"
       },
       "summary": {
-        "zh": "美國中部遭遇強烈冬季風暴，帶來極地寒流並嚴重影響假期交通。",
-        "en": "A strong winter storm in the US is causing travel disruptions and arctic temperatures."
+        "zh": "美國勞工部公布最新初次申請失業保險金人數維持穩定，顯示就業市場具韌性。",
+        "en": "The U.S. Department of Labor reported that initial unemployment claims remained stable, reflecting resilience in the domestic labor market."
       },
       "content": {
-        "zh": "美國中部地區近日遭遇強烈冬季風暴襲擊，帶來極地寒流與劇烈的氣溫變化，嚴重影響了假期期間的交通運輸。美國國家海洋暨大氣總署已發布預警，指出大雪與惡劣天氣將導致公路、鐵路與航空運輸面臨重大延誤與安全風險。數百萬名計畫在假期出行的民眾受到影響，相關單位呼籲旅客密切關注天氣預報，並做好行程調整的準備。 這場風暴凸顯了極端氣候事件對於現代社會運作的衝擊，特別是在交通高峰期，氣候變遷導致的天氣不穩定性已成為不可忽視的風險。政府與交通部門正全力應對，以降低災害帶來的經濟損失與人員安全威脅。此次事件也提醒各界，在面對日益頻繁的極端天氣時，提升基礎設施的抗災能力與建立完善的預警系統，是保障社會運作與民眾安全的重要課題。",
-        "en": "A powerful winter storm is currently moving across the Central United States, bringing an arctic blast that threatens to disrupt holiday travel for millions. The National Oceanic and Atmospheric Administration has issued warnings regarding severe temperature swings, heavy snow, and hazardous conditions on roads, rails, and air routes. This weather event is expected to cause significant delays and safety concerns during the peak holiday week. Travelers are urged to monitor local forecasts closely and prepare for potential cancellations. The storm highlights the increasing volatility of weather patterns and the importance of robust infrastructure to withstand extreme climate events during critical travel periods."
+        "zh": "美國勞工部發布最新的失業保險金統計報告指出，在截至十二月中旬的一週中，經過季節性調整的初次申請失業救濟人數維持在穩定水準，四周移動平均數也呈現微幅下降。這項數據顯示出美國國內就業市場在面對經濟環境變化時依然展現出一定程度的韌性。 勞動市場的健康狀況向來是評估美國經濟景氣與通膨壓力的關鍵指標。相關數據的公布直接牽動市場對於美國央行未來利率決策的預期，並透過資本流向對全球金融市場產生間接影響。",
+        "en": "The U.S. Department of Labor released its weekly unemployment insurance report, showing that seasonally adjusted initial claims remained stable through mid-December, while the four-week moving average decreased slightly. The data indicates that the domestic labor market maintains resilience amidst economic shifts.\n\nLabor market health is a key indicator for evaluating U.S. economic activity and inflationary pressures. The release of these figures directly influences market expectations regarding future central bank interest rate decisions and indirectly affects global financial markets."
       },
       "source": {
-        "id": "noaa",
-        "name": "NOAA",
-        "zh": "NOAA",
-        "en": "NOAA",
-        "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "publishedAt": "2026-12-22T00:11:08+08:00",
-        "accessedAt": "2026-12-24T12:36:01+08:00",
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "U.S. Department of Labor",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
+        "publishedAt": "2026-12-23T20:00:00+08:00",
+        "accessedAt": "2026-12-25T08:10:33+08:00",
         "status": "verified",
-        "license": "來源網站條款，請以原始來源頁為準",
-        "licenseUrl": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-        "attribution": "NOAA；本頁為自行整理摘要與分析"
+        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
       },
       "editorial": {
         "verified": true,
-        "note": "編輯備註：本則為歷史新聞補位，依缺主題優先選取，非本時段新抓取新聞。",
-        "license": "來源網站條款，請以原始來源頁為準"
-      },
-      "isFallback": true,
-      "fallbackFromEditionDate": "2026-12-24",
-      "fallbackReason": "本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor"
+      }
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「烏俄達成兩天聖誕停火協議」影響區域安全與供應鏈風險，（烏克蘭與俄羅斯達成兩天聖誕停火協議，為持續的戰爭帶來短暫平靜。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【間接影響】「經濟部推動綠電以提升產業競爭力」與能源供應和物價有關，（經濟部強調綠電對半導體與人工智慧產業的重要性，將持續推動再生能源發展。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "finance": "【間接影響】「紐西蘭坎特伯雷森林大火復燃」涉及貿易與市場動向，（紐西蘭坎特伯雷森林大火復燃，當局出動大量消防人力與航空器進行滅火。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】「美國太空總署研發月球探索無人機」關係到科技與供應鏈布局，（美國太空總署正在研發「月球墜落」任務，計畫派遣無人機探索月球南極。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "conclusion": "以上為本版新聞的台灣視角整理，實際影響請以原始來源與後續發展為準。"
+    "security": "【間接影響】「行憲紀念日連假寒流來襲，行政院呼籲落實保暖與防災準備」影響區域安全與供應鏈風險，（中央氣象署發布低溫特報，行政院要求各部會啟動低溫關懷，並呼籲民眾注意居家防火、瓦斯安全與山區旅遊防寒。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「我國即將全面禁止廚餘養豬，政府強力輔導產業轉型」與能源供應和物價有關，（行政院與農業部宣布自2027年起全國禁止廚餘養豬，加速推動循環原料飼料產業與跨部會聯合稽查。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「經濟部提醒原WTO及RTA中心網站遭第三方冒名架設」涉及貿易與市場動向，（貿易署發現舊有經貿網域遭未授權第三方冒名架設，已通報打詐平台並呼籲民眾切勿點擊相關連結。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】「經濟部智慧局正式公告生成式人工智慧著作權指引」關係到科技與供應鏈布局，（智慧局發布生成式AI著作權指引1.0版，明確規範業者訓練與使用者操作時的智慧財產權注意事項。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "總結而言，本日國際新聞多聚焦於美歐同盟的安全合作、外交協調與總體經濟數據，對台灣的主要影響體現在印太戰略安全環境的建構、全球供應鏈成本波動及金融市場的傳導路徑上。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"Ukraine and Russia observe two-day Christmas ceasefire\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[Indirect impact] This edition's story \"Taiwan promotes green energy to boost industrial competitiveness\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "finance": "[Indirect impact] This edition's story \"Canterbury forest fire reignites in New Zealand\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] This edition's story \"NASA develops MoonFall lunar drones for South Pole exploration\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "conclusion": "This is this edition's Taiwan-focused summary; see the original sources for the authoritative details."
+    "security": "[Indirect impact] This edition's story \"Cold Wave Hits Taiwan During Long Holiday; Executive Yuan Urges Preparedness\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Taiwan Implements Total Ban on Food Waste for Pigs\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"MOEA Warns Public About Impersonated WTO and RTA Center Website\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"Ministry of Economic Affairs Releases Generative AI Copyright Guidelines\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "In conclusion, today's international news primarily focuses on U.S.-led security cooperation, diplomatic coordination, and macroeconomic data, impacting Taiwan through strategic security environments, global supply chain cost fluctuations, and financial market transmission."
   },
-  "fallbackUsed": true,
-  "fallbackCount": 1,
-  "fallbackNote": "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
+  "fallbackUsed": false,
+  "fallbackCount": 0,
+  "fallbackNote": "本版 14 則新聞均為本次時段新抓取並通過完整驗證。"
 }
