@@ -1519,7 +1519,7 @@ def _fill_impact(value: object, fallback_text: str) -> dict[str, str]:
     }
 
 
-def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
+def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool = False) -> None:
     """Topic-based edition checks.
 
     Regions are only where stories are fetched from, so there is no
@@ -1575,7 +1575,7 @@ def validate_editorial_set(stories: list[dict[str, Any]]) -> None:
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
     none_n = sum(1 for s in stories if zone_of_story(s) == "international"
                  and str((s.get("impact") or {}).get("kind") or "") == "none")
-    if none_n > 3:
+    if none_n > 3 and not allow_degraded:
         raise RuntimeError(f"國際區無台灣影響欄位 {none_n} 則過多（上限3），換選有傳導路徑的新聞，不硬湊模板")
     if len(category_counts) < 5:
         raise RuntimeError(f"主題太集中：14 則至少要涵蓋 5 個主題（{category_counts}）")
@@ -1849,6 +1849,85 @@ def load_latest_archive_context() -> dict[str, Any]:
     return {}
 
 
+
+def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
+    """標準格式降級模板：Gemini 未回應時，用來源資料填滿欄位。
+
+    欄位與 Gemini 版完全相同（標題/中英摘要/中英內文/影響/重要度），
+    內容只用 feed 給的標題與摘要，不編造；中文摘要誠實標示降級版，
+    國際影響無具體傳導路徑就 kind=none 隱藏，不硬湊模板推論。
+    """
+    zone = _derived_zone(src)
+    title = str(src.get("title") or "").strip()
+    desc = str(src.get("description") or "").strip()
+    source_name = str(src.get("sourceName") or "").strip()
+    zh_title = clean_zh_text(title) if _is_zh_text(title) else title
+    en_title = title if not _is_zh_text(title) else f"Latest update from {source_name}"
+    if _is_zh_text(desc):
+        zh_summary = _zh_summary_from(desc, zh_title)
+        zh_body = clean_zh_text(desc)[:600]
+    elif zone == "taiwan":
+        zh_summary = f"{source_name}發布最新消息，詳情請看原文。"
+        zh_body = zh_summary
+    else:
+        zh_summary = (f"本則為降級版：人工智慧服務未回應，依{source_name}"
+                      "原文標題與摘要整理，詳情請看原文。")
+        zh_body = zh_summary
+    en_summary = desc if desc and not _is_zh_text(desc) else en_title.rstrip(".") + "."
+    if zone == "taiwan":
+        impact = {
+            "kind": "local", "relevant": True,
+            "zh": f"{source_name}發布此消息，相關民眾與單位請留意原文說明與辦理時程。",
+            "en": "Taiwan readers and relevant organisations should follow the original source for details and timing.",
+        }
+    elif impact_has_concrete_path(f"台灣 {title} {desc}", f"Taiwan {title} {desc}"):
+        impact = {
+            "kind": "indirect", "relevant": True,
+            "zh": "此消息可能透過貿易、市場或供應鏈傳導到台灣，實際影響請以原文與後續發展為準。",
+            "en": "This may reach Taiwan through trade, markets or supply chains; see the original source for details.",
+        }
+    else:
+        impact = {
+            "kind": "none", "relevant": False,
+            "zh": "本則與台灣無具體傳導路徑，不硬湊影響分析。",
+            "en": "No concrete transmission path to Taiwan is claimed for this story.",
+        }
+    return {
+        "sourceIndex": src.get("sourceIndex"),
+        "sourceId": str(src.get("sourceId") or ""),
+        "zone": zone,
+        "title": zh_title, "enTitle": en_title,
+        "summary": zh_summary, "enSummary": en_summary,
+        "zhContent": zh_body, "enContent": en_summary,
+        "importance": 3, "impact": impact,
+        "_degraded": True,
+    }
+
+
+def template_fill_items(articles: list[dict[str, Any]],
+                        existing: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """為未被 Gemini 選用的候選產生降級模板，依來源/主題多樣性排序。"""
+    used = {item.get("sourceIndex") for item in existing if isinstance(item, dict)}
+    pool = [a for a in articles if a.get("sourceIndex") not in used]
+    picked: list[dict[str, Any]] = []
+    source_counts: dict[str, int] = {}
+    category_counts: dict[str, int] = {}
+    remaining = list(pool)
+    while remaining:
+        def score(a: dict[str, Any]) -> tuple:
+            cat = _story_slot(a, {})
+            return (source_counts.get(str(a.get("sourceId")), 0),
+                    category_counts.get(cat, 0))
+        remaining.sort(key=score)
+        chosen = remaining.pop(0)
+        picked.append(template_story_item(chosen))
+        sid = str(chosen.get("sourceId"))
+        source_counts[sid] = source_counts.get(sid, 0) + 1
+        cat = _story_slot(chosen, {})
+        category_counts[cat] = category_counts.get(cat, 0) + 1
+    return picked
+
+
 def main() -> int:
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
@@ -1872,10 +1951,15 @@ def main() -> int:
             if not isinstance(stories, list):
                 print("WARN: AI 回傳 stories 格式錯誤，改用歷史新聞補位")
                 stories = []
-    if len(stories) < 14:
+    degraded_items: list[dict[str, Any]] = []
+    if len(stories) < 14 and articles:
+        # 降級模板：Gemini 當機/限流/不足時不等他，用來源資料照
+        # 標準格式填滿 14 則準時出刊，標示降級版。
+        degraded_items = template_fill_items(articles, stories)
+        stories = list(stories) + degraded_items
         print(
-            f"INFO: AI 本次回傳／累積 {len(stories)}/14 則，"
-            "不足 14 則，由昨天開始依日期往更早且尚未補位過的歷史新聞補位。"
+            f"WARN: Gemini 不足 14 則，降級模板以來源資料補 {len(degraded_items)} 則候選，"
+            "照標準格式出刊並標示降級版。"
         )
 
     source_map = {a["sourceIndex"]: a for a in articles}
@@ -2014,9 +2098,12 @@ def main() -> int:
                         "attribution": license_text,
                         "author": corrected_author(source_url, str(src.get("author") or "").strip()),
                     },
+                    "degraded": bool(item.get("_degraded")),
                     "editorial": {
                         "verified": True,
-                        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+                        "note": ("降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+                                 if item.get("_degraded") else
+                                 "編輯分析：依公開來源整理，供雙語閱讀參考。"),
                     },
                 }
             )
@@ -2062,7 +2149,7 @@ def main() -> int:
         return 1
 
     try:
-        validate_editorial_set(enriched_stories)
+        validate_editorial_set(enriched_stories, allow_degraded=any(s.get('degraded') for s in enriched_stories))
     except RuntimeError as exc:
         print(f"WARN: 14 則新抓取新聞未通過完整編輯驗證：{exc}")
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
@@ -2211,6 +2298,10 @@ def main() -> int:
         "stories": enriched_stories,
         "taiwanImpact": _fill_impact(generated.get("taiwanImpact"), "本時段分析資料不足，請以原始來源為準。"),
         "taiwanImpactEn": _fill_impact(generated.get("taiwanImpactEn"), "Analysis is limited this edition; please consult the original sources."),
+        "degradedUsed": any(s.get("degraded") for s in enriched_stories),
+        "degradedCount": sum(1 for s in enriched_stories if s.get("degraded")),
+        "degradedNote": ("本版含降級版新聞：人工智慧服務未回應時，依來源資料照標準格式整理，詳情請看原文。"
+                         if any(s.get("degraded") for s in enriched_stories) else ""),
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
         "fallbackNote": (
