@@ -79,6 +79,14 @@ class LicenseDedupeTests(unittest.TestCase):
         self.assertNotIn("授權：資料來源", html)
         self.assertIn("授權條款</a>", html)
 
+    def test_generated_attribution_not_empty(self):
+        # Regression (run #59, 2026-12-25): generated stories set
+        # attribution="" and validate_news rejected the edition under
+        # REQUIRE_OPEN_LICENSE=1, blocking publication.
+        src = (ROOT / "update_news.py").read_text(encoding="utf-8")
+        self.assertNotIn('"attribution": ""', src)
+        self.assertIn('"attribution": license_text', src)
+
 
 class HookAndBrandTests(unittest.TestCase):
     def _data(self):

@@ -1925,12 +1925,13 @@ def main() -> int:
                         "publishedAt": published_at,
                         "accessedAt": accessed_at,
                         "status": "verified",
-                        # Single copy: license holds the full attribution
-                        # statement; attribution stays empty so displays
-                        # never print the same paragraph twice.
+                        # license and attribution both hold the full
+                        # attribution statement (validate_news requires
+                        # attribution non-empty under REQUIRE_OPEN_LICENSE);
+                        # build_site dedupes identical text at display.
                         "license": license_text,
                         "licenseUrl": license_url,
-                        "attribution": "",
+                        "attribution": license_text,
                         "author": str(src.get("author") or "").strip(),
                     },
                     "editorial": {
