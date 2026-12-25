@@ -22,3 +22,8 @@
 generate_instagram_post / generate_substack_post / DistributionLedger /
 check_links / format_ga4_daily_report / format_ga4_weekly_report /
 build_report_or_notify。
+
+## 2027-01-02 測試週報告指標（2026-12-25 批准加入）
+
+回訪率、外部→站內導流 CTR、短片前3秒留存與完播、單版成功率、
+人工介入次數、單位工時產出。詳見 `external-evaluation-five-items.md`。
