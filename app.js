@@ -8,7 +8,7 @@
     langBtn=document.getElementById('player-lang'),jumpSel=document.getElementById('player-jump');
   const speeds=[1,1.15,1.3,0.9],EN_RATE_FACTOR=0.75;
   let speedIndex=Math.max(0,speeds.indexOf(Number(localStorage.getItem('tb-speed'))||1));
-  let lang=localStorage.getItem('tb-lang')||'zh',queue=[],pos=-1,playing=false,paused=false,generation=0,chunks=[],chunkPos=0,charInChunk=0;
+  let lang=localStorage.getItem('tb-lang')||'zh',queue=[],queueOffset=0,pos=-1,playing=false,paused=false,generation=0,chunks=[],chunkPos=0,charInChunk=0;
   const gaEvent=(name,params)=>{if(window.TRANSBRIEF_GA_ENABLED===true&&typeof window.gtag==='function')window.gtag('event',name,params);};
   const textOf=(item)=>lang==='zh'?item.zhText:item.enText;
   const splitChunks=(text)=>{const parts=String(text||'').match(/[^。！？.!?]+[。！？.!?]*/g)||[String(text||'')];const out=[];let buf='';for(const part of parts){if((buf+part).length>180&&buf){out.push(buf);buf=part;}else buf+=part;}if(buf)out.push(buf);return out.length?out:[''];};
@@ -26,9 +26,12 @@
   function show(item){
     if(!player)return;player.hidden=false;document.body.classList.add('has-player');
     titleEl.textContent=lang==='zh'?item.title:item.titleEn;
-    metaEl.textContent=`${item.region||''} · ${pos+1}/${queue.length}`;
+    metaEl.textContent=`${item.region||''} · ${queueOffset+pos+1}/${queueOffset+queue.length}`;
     if(toggleBtn)toggleBtn.textContent=paused?'▶':'⏸';
     if(langBtn)langBtn.textContent=lang==='zh'?'EN':'中文';
+    if(jumpSel&&jumpSel.dataset.queueKey!==`${queueOffset}:${queue.length}`){jumpSel.dataset.queueKey=`${queueOffset}:${queue.length}`;jumpSel.innerHTML='';queue.forEach((t,i)=>{const o=document.createElement('option');o.value=String(queueOffset+i);o.textContent=`跳到第${queueOffset+i+1}則`;jumpSel.appendChild(o);});}
+    if(jumpSel)jumpSel.value=String(queueOffset+pos);
+    document.querySelectorAll('[data-play-track]').forEach(b=>{const on=Number(b.dataset.playTrack)===queueOffset+pos&&playing&&!paused;b.textContent=(on?'⏸ ':'▶ ')+(b.dataset.playLang==='en'?'English':'中文');});
     if(progressEl){const total=queueChars();progressEl.value=String(total?Math.min(100,(spokenChars()/total)*100):0);}
   }
   function speakCurrent(fromChunk){
@@ -53,7 +56,7 @@
   }
   function playQueue(items,start,language){
     if(!items.length)return;lang=language||lang;localStorage.setItem('tb-lang',lang);
-    queue=items;pos=Math.max(0,Math.min(start,items.length-1));
+    queue=items;queueOffset=items===tracks?0:(tracks.indexOf(items[0])>=0?tracks.indexOf(items[0]):0);pos=Math.max(0,Math.min(start,items.length-1));
     gaEvent('audio_play',{page_path:location.pathname,page_title:document.title,lang});
     speakCurrent();
   }
@@ -81,8 +84,7 @@
     else if(playing){paused=true;window.speechSynthesis.pause();show(queue[pos]);}
     else speakCurrent();
   });
-  if(jumpSel){tracks.forEach((t,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=`跳到第${i+1}則`;jumpSel.appendChild(o);});
-    jumpSel.addEventListener('change',()=>playTrack(Number(jumpSel.value),lang));}
+  if(jumpSel){jumpSel.addEventListener('change',()=>playTrack(Number(jumpSel.value),lang));}
   document.getElementById('player-prev')?.addEventListener('click',()=>{if(pos>0){pos-=1;speakCurrent();}});
   document.getElementById('player-next')?.addEventListener('click',()=>{if(pos<queue.length-1){pos+=1;speakCurrent();}});
   speedBtn?.addEventListener('click',()=>{speedIndex=(speedIndex+1)%speeds.length;speedBtn.textContent=`${speeds[speedIndex]}×`;localStorage.setItem('tb-speed',String(speeds[speedIndex]));if(playing&&!paused)speakCurrent();});
