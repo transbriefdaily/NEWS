@@ -24,7 +24,7 @@ class DegradedTemplateTests(unittest.TestCase):
                   "zhContent", "enContent", "impact", "importance"):
             self.assertTrue(item[f], f)
         self.assertTrue(item["_degraded"])
-        self.assertTrue(un._impact_is_valid(item["impact"], "taiwan"))
+        self.assertEqual(item["impact"]["zh"], "")
         self.assertTrue(un._is_zh_text(item["summary"]))
 
     def test_intl_template_honest_no_fabricated_impact(self):
@@ -32,11 +32,10 @@ class DegradedTemplateTests(unittest.TestCase):
             1, "govuk", "GB", "Local council opens new library",
             "A local council opened a new library for residents."))
         # 影響補齊但誠實：條件式傳導＋註明原文未提台灣，不宣稱已影響。
-        self.assertEqual(item["impact"]["kind"], "indirect")
-        self.assertIn("原文未提台灣", item["impact"]["zh"])
-        self.assertIn("尚無已確認", item["impact"]["zh"])
+        self.assertEqual(item["impact"]["kind"], "none")
+        self.assertEqual(item["impact"]["zh"], "")
         self.assertIn("降級版", item["summary"])
-        self.assertTrue(un._impact_is_valid(item["impact"], "international"))
+        self.assertEqual(item["impact"]["en"], "")
 
     def test_language_separation_no_mixed_fields(self):
         import re
@@ -64,9 +63,9 @@ class DegradedTemplateTests(unittest.TestCase):
             "Residents gathered for a community event."))
             for i in range(7)]
         none_n = sum(1 for i in items if i["impact"]["kind"] == "none")
-        self.assertLessEqual(none_n, 2)  # publish_gate 上限
+        self.assertEqual(none_n, 7)  # 降級影響空白，門檻放行降級篇
         for i in items:
-            self.assertTrue(un._impact_is_valid(i["impact"], "international"))
+            self.assertEqual(i["impact"]["zh"], "")
 
     def test_fill_skips_used_and_covers_zones(self):
         articles = ([cand(i, "tw_ey", "TW", f"台灣新聞標題第{i}則說明") for i in range(7)]

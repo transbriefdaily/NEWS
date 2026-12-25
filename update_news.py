@@ -1067,6 +1067,7 @@ def _impact_is_valid(impact: object, zone: str) -> bool:
     relevant = impact.get("relevant")
     zh = str(impact.get("zh") or "").strip()
     en = str(impact.get("en") or "").strip()
+    if kind=="none" and relevant is False and not zh and not en: return True
     if not zh or not en or not isinstance(relevant, bool):
         return False
     if zone == "taiwan":
@@ -2000,6 +2001,8 @@ def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
                        f"if later developments affect {channel_en}, effects could reach Taiwan through "
                        f"{channel_en}, but no confirmed Taiwan impact is claimed."),
             }
+    # Claude P0：降級版翻譯/影響不套句硬填，影響空白隱藏。
+    impact = {"kind": "none", "relevant": False, "zh": "", "en": ""}
     return {
         "sourceIndex": src.get("sourceIndex"),
         "sourceId": sid,
@@ -2037,6 +2040,10 @@ def template_fill_items(articles: list[dict[str, Any]],
 
 
 def main() -> int:
+    import safeguards
+    if safeguards.kill_switch_on(ROOT_DIR):
+        print("STOP: 一鍵停發啟動，保留上一版，不出刊。")
+        return 0
     _started = time.monotonic()
     GEMINI_STATS.update({"calls": 0, "429": 0, "503": 0})
     DEDUP_STATS.update({"blocked": 0, "event_updates": 0})
@@ -2442,6 +2449,9 @@ def main() -> int:
             links_ok=len(enriched_stories), links_total=len(enriched_stories),
             published=True, kept_previous=False,
         ),
+        "distribution": __import__("safeguards").distribution_flags(enriched_stories),
+        "quota": __import__("safeguards").quota_record(GEMINI_STATS["calls"], GEMINI_STATS["429"], GEMINI_STATS["503"]),
+        "scheduleSlots": __import__("safeguards").SCHEDULE_SLOTS,
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
         "fallbackNote": (

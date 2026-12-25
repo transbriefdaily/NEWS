@@ -175,7 +175,7 @@ def publish_gate(stories, strict_impact_path=True):
         if "\ufffd" in str(s): errors.append(f"第{i}則亂碼")
         if not urls[i-1].startswith("https://"): errors.append(f"第{i}則原文網址無效")
     if strict_impact_path:
-        none_count=sum(1 for s in intl if str((s.get("impact") or {}).get("kind") or "")=="none")
+        none_count=sum(1 for s in intl if str((s.get("impact") or {}).get("kind") or "")=="none" and not s.get("degraded"))
         if none_count>2:
             errors.append(f"國際區無台灣影響 {none_count} 則超過上限2則，應改選與台灣有關新聞")
     return errors
