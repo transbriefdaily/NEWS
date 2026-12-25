@@ -1,0 +1,1044 @@
+{
+  "sources": [
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw-gov",
+      "name": {
+        "zh": "測試來源",
+        "en": "Test Source"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://tw-gov.example.gov/feed",
+      "allowedHosts": [
+        "tw-gov.example.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源",
+        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "intl-gov",
+      "name": {
+        "zh": "測試來源",
+        "en": "Test Source"
+      },
+      "zone": "international",
+      "feedUrl": "https://intl-gov.example.gov/feed",
+      "allowedHosts": [
+        "intl-gov.example.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源",
+        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw-yellow",
+      "name": {
+        "zh": "測試來源",
+        "en": "Test Source"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://tw-yellow.example.gov/feed",
+      "allowedHosts": [
+        "tw-yellow.example.gov"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://tw-yellow.example.gov/license",
+        "attribution": "資料來源：測試來源",
+        "verifiedAt": "2026-12-01T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    }
+  ],
+  "candidates": [
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-1",
+      "sourceId": "tw-gov",
+      "sourceIndex": 1,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 1",
+      "originalUrl": "https://tw-gov.example.gov/news/1",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-1",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-2",
+      "sourceId": "tw-gov",
+      "sourceIndex": 2,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 2",
+      "originalUrl": "https://tw-gov.example.gov/news/2",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-2",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-3",
+      "sourceId": "tw-gov",
+      "sourceIndex": 3,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 3",
+      "originalUrl": "https://tw-gov.example.gov/news/3",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-3",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-4",
+      "sourceId": "tw-gov",
+      "sourceIndex": 4,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 4",
+      "originalUrl": "https://tw-gov.example.gov/news/4",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-4",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-5",
+      "sourceId": "tw-gov",
+      "sourceIndex": 5,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 5",
+      "originalUrl": "https://tw-gov.example.gov/news/5",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-5",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-6",
+      "sourceId": "tw-gov",
+      "sourceIndex": 6,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 6",
+      "originalUrl": "https://tw-gov.example.gov/news/6",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-6",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-taiwan-7",
+      "sourceId": "tw-gov",
+      "sourceIndex": 7,
+      "zone": "taiwan",
+      "originalTitle": "Original taiwan 7",
+      "originalUrl": "https://tw-gov.example.gov/news/7",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "taiwan-7",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-1",
+      "sourceId": "intl-gov",
+      "sourceIndex": 1,
+      "zone": "international",
+      "originalTitle": "Original international 1",
+      "originalUrl": "https://intl-gov.example.gov/news/1",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-1",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-2",
+      "sourceId": "intl-gov",
+      "sourceIndex": 2,
+      "zone": "international",
+      "originalTitle": "Original international 2",
+      "originalUrl": "https://intl-gov.example.gov/news/2",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-2",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-3",
+      "sourceId": "intl-gov",
+      "sourceIndex": 3,
+      "zone": "international",
+      "originalTitle": "Original international 3",
+      "originalUrl": "https://intl-gov.example.gov/news/3",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-3",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-4",
+      "sourceId": "intl-gov",
+      "sourceIndex": 4,
+      "zone": "international",
+      "originalTitle": "Original international 4",
+      "originalUrl": "https://intl-gov.example.gov/news/4",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-4",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-5",
+      "sourceId": "intl-gov",
+      "sourceIndex": 5,
+      "zone": "international",
+      "originalTitle": "Original international 5",
+      "originalUrl": "https://intl-gov.example.gov/news/5",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-5",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-6",
+      "sourceId": "intl-gov",
+      "sourceIndex": 6,
+      "zone": "international",
+      "originalTitle": "Original international 6",
+      "originalUrl": "https://intl-gov.example.gov/news/6",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-6",
+      "originalSummary": "Original summary"
+    },
+    {
+      "schemaVersion": "2.0",
+      "candidateId": "c-international-7",
+      "sourceId": "intl-gov",
+      "sourceIndex": 7,
+      "zone": "international",
+      "originalTitle": "Original international 7",
+      "originalUrl": "https://intl-gov.example.gov/news/7",
+      "publishedAt": "2026-12-25T06:00:00+08:00",
+      "fetchedAt": "2026-12-25T06:15:00+08:00",
+      "licenseLevel": "green",
+      "dedupeKey": "international-7",
+      "originalSummary": "Original summary"
+    }
+  ],
+  "stories": [
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-1",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-1",
+      "sourceIndex": 1,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "能源與物價",
+        "en": "能源與物價"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "我國即將全面禁止廚餘養豬，政府強力輔導產業轉型",
+        "en": "Taiwan Implements Total Ban on Food Waste for Pigs"
+      },
+      "summary": {
+        "zh": "我國即將全面禁止廚餘養豬，政府強力輔導產業轉型。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Taiwan Implements Total Ban on Food Waste for Pigs. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "我國即將全面禁止廚餘養豬，政府強力輔導產業轉型。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Taiwan Implements Total Ban on Food Waste for Pigs. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/1",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-2",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-2",
+      "sourceIndex": 2,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "科技與供應鏈"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "經濟部智慧局正式公告生成式人工智慧著作權指引",
+        "en": "Taiwan Releases Generative AI Copyright Guidelines"
+      },
+      "summary": {
+        "zh": "經濟部智慧局正式公告生成式人工智慧著作權指引。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Taiwan Releases Generative AI Copyright Guidelines. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "經濟部智慧局正式公告生成式人工智慧著作權指引。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Taiwan Releases Generative AI Copyright Guidelines. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/2",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-3",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-3",
+      "sourceIndex": 3,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "健康與社會",
+        "en": "健康與社會"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "2027年勞動新制全面上路，調升最低工資並擴大育兒保障",
+        "en": "Taiwan Labor Rules Raise Wages and Childcare Support"
+      },
+      "summary": {
+        "zh": "2027年勞動新制全面上路，調升最低工資並擴大育兒保障。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Taiwan Labor Rules Raise Wages and Childcare Support. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "2027年勞動新制全面上路，調升最低工資並擴大育兒保障。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Taiwan Labor Rules Raise Wages and Childcare Support. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/3",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-4",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-4",
+      "sourceIndex": 4,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "健康與社會",
+        "en": "健康與社會"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "疾管署說明中國呼吸道疫情處高峰，國內流感與新冠維持低點",
+        "en": "Respiratory Illness Peaks in China, Taiwan Remains Low"
+      },
+      "summary": {
+        "zh": "疾管署說明中國呼吸道疫情處高峰，國內流感與新冠維持低點。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Respiratory Illness Peaks in China, Taiwan Remains Low. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "疾管署說明中國呼吸道疫情處高峰，國內流感與新冠維持低點。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Respiratory Illness Peaks in China, Taiwan Remains Low. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/4",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-5",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-5",
+      "sourceIndex": 5,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "金融與貿易"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "經濟部提醒原WTO及RTA中心網站遭第三方冒名架設",
+        "en": "Economics Ministry Warns of Fake Trade Websites"
+      },
+      "summary": {
+        "zh": "經濟部提醒原WTO及RTA中心網站遭第三方冒名架設。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Economics Ministry Warns of Fake Trade Websites. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "經濟部提醒原WTO及RTA中心網站遭第三方冒名架設。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Economics Ministry Warns of Fake Trade Websites. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/5",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-6",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-6",
+      "sourceIndex": 6,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "氣候與災害"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "行憲紀念日連假寒流來襲，行政院呼籲落實保暖與防災準備",
+        "en": "Cold Wave Expected During Holiday Weekend"
+      },
+      "summary": {
+        "zh": "行憲紀念日連假寒流來襲，行政院呼籲落實保暖與防災準備。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Cold Wave Expected During Holiday Weekend. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "行憲紀念日連假寒流來襲，行政院呼籲落實保暖與防災準備。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Cold Wave Expected During Holiday Weekend. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/6",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-taiwan-7",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-taiwan-7",
+      "sourceIndex": 7,
+      "sourceId": "tw-gov",
+      "zone": "taiwan",
+      "category": {
+        "zh": "健康與社會",
+        "en": "健康與社會"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "勞動部推動友善家庭照顧職場標章，號召企業打造留才環境",
+        "en": "Taiwan Promotes Family-Friendly Workplace Label"
+      },
+      "summary": {
+        "zh": "勞動部推動友善家庭照顧職場標章，號召企業打造留才環境。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Taiwan Promotes Family-Friendly Workplace Label. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "勞動部推動友善家庭照顧職場標章，號召企業打造留才環境。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Taiwan Promotes Family-Friendly Workplace Label. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "local",
+        "relevant": true,
+        "zh": "影響台灣讀者與相關業者，請留意生效時間與後續辦理方式。",
+        "en": "Affects readers and related businesses in Taiwan; note the effective date and next steps."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://tw-gov.example.gov/news/7",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://tw-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-1",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-1",
+      "sourceIndex": 1,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "安全與外交",
+        "en": "安全與外交"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "美韓外長通話重申同盟，強化印太戰略合作",
+        "en": "US and South Korea Reaffirm Alliance"
+      },
+      "summary": {
+        "zh": "美韓外長通話重申同盟，強化印太戰略合作。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "US and South Korea Reaffirm Alliance. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "美韓外長通話重申同盟，強化印太戰略合作。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "US and South Korea Reaffirm Alliance. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/1",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-2",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-2",
+      "sourceIndex": 2,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "金融與貿易"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "紐西蘭反對美國擬對進口羊肉加徵關稅",
+        "en": "New Zealand Opposes Proposed US Lamb Tariffs"
+      },
+      "summary": {
+        "zh": "紐西蘭反對美國擬對進口羊肉加徵關稅。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "New Zealand Opposes Proposed US Lamb Tariffs. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "紐西蘭反對美國擬對進口羊肉加徵關稅。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "New Zealand Opposes Proposed US Lamb Tariffs. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/2",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-3",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-3",
+      "sourceIndex": 3,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "安全與外交",
+        "en": "安全與外交"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "英國擴大防衛設施禁航區，嚴防無人機安全威脅",
+        "en": "UK Expands Drone Restrictions Near Defense Sites"
+      },
+      "summary": {
+        "zh": "英國擴大防衛設施禁航區，嚴防無人機安全威脅。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "UK Expands Drone Restrictions Near Defense Sites. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "英國擴大防衛設施禁航區，嚴防無人機安全威脅。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "UK Expands Drone Restrictions Near Defense Sites. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/3",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-4",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-4",
+      "sourceIndex": 4,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "安全與外交",
+        "en": "安全與外交"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "美國務院高層訪問歐亞，推動生化安全與美英防衛合作",
+        "en": "US Officials Visit Europe and Asia on Security"
+      },
+      "summary": {
+        "zh": "美國務院高層訪問歐亞，推動生化安全與美英防衛合作。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "US Officials Visit Europe and Asia on Security. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "美國務院高層訪問歐亞，推動生化安全與美英防衛合作。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "US Officials Visit Europe and Asia on Security. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/4",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-5",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-5",
+      "sourceIndex": 5,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "科技與供應鏈"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "美國國家航空暨太空總署好奇號火星車創下最長運作紀錄",
+        "en": "NASA Curiosity Rover Sets Longevity Record"
+      },
+      "summary": {
+        "zh": "美國國家航空暨太空總署好奇號火星車創下最長運作紀錄。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "NASA Curiosity Rover Sets Longevity Record. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "美國國家航空暨太空總署好奇號火星車創下最長運作紀錄。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "NASA Curiosity Rover Sets Longevity Record. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/5",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-6",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-6",
+      "sourceIndex": 6,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "金融與貿易"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "美國公布最新失業金請領統計，數據保持穩定",
+        "en": "US Jobless Claims Remain Stable"
+      },
+      "summary": {
+        "zh": "美國公布最新失業金請領統計，數據保持穩定。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "US Jobless Claims Remain Stable. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "美國公布最新失業金請領統計，數據保持穩定。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "US Jobless Claims Remain Stable. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/6",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    },
+    {
+      "schemaVersion": "2.0",
+      "storyId": "s-international-7",
+      "editionId": "2026-12-25-0700",
+      "candidateId": "c-international-7",
+      "sourceIndex": 7,
+      "sourceId": "intl-gov",
+      "zone": "international",
+      "category": {
+        "zh": "文化與生活",
+        "en": "文化與生活"
+      },
+      "importance": 4,
+      "title": {
+        "zh": "巴西原住民權益先驅領袖辭世，各界表達哀悼",
+        "en": "Brazil Indigenous Rights Leader Dies"
+      },
+      "summary": {
+        "zh": "巴西原住民權益先驅領袖辭世，各界表達哀悼。這是階段5預覽摘要，正式內容將由已驗證版次資料產生。",
+        "en": "Brazil Indigenous Rights Leader Dies. This is a stage-five preview summary generated from validated edition data."
+      },
+      "content": {
+        "zh": "巴西原住民權益先驅領袖辭世，各界表達哀悼。預覽頁用來檢查版面、雙語順序、原文連結、授權標示與語音播放。",
+        "en": "Brazil Indigenous Rights Leader Dies. This preview checks layout, bilingual order, source links, licensing, and audio playback."
+      },
+      "impact": {
+        "kind": "indirect",
+        "relevant": true,
+        "zh": "透過區域安全、貿易或供應鏈路徑，間接影響台灣的政策與產業判斷。",
+        "en": "Indirectly affects Taiwan through regional security, trade, or supply-chain channels."
+      },
+      "source": {
+        "name": {
+          "zh": "測試來源",
+          "en": "Test Source"
+        },
+        "url": "https://intl-gov.example.gov/news/7",
+        "publishedAt": "2026-12-25T06:00:00+08:00",
+        "licenseUrl": "https://intl-gov.example.gov/license",
+        "attribution": "資料來源：測試來源"
+      },
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-25T06:30:00+08:00",
+        "checks": [
+          "source",
+          "license",
+          "impact"
+        ]
+      }
+    }
+  ],
+  "edition": {
+    "schemaVersion": "2.0",
+    "editionId": "2026-12-25-0700",
+    "slot": "0700",
+    "timezone": "Asia/Taipei",
+    "targetAt": "2026-12-25T07:00:00+08:00",
+    "publishedAt": "2026-12-25T07:01:00+08:00",
+    "hook": {
+      "zh": "廚餘養豬將全面禁止，台灣今日重點一次看懂。",
+      "en": "Taiwan headlines and world developments at a glance."
+    },
+    "taiwanStoryIds": [
+      "s-taiwan-1",
+      "s-taiwan-2",
+      "s-taiwan-3",
+      "s-taiwan-4",
+      "s-taiwan-5",
+      "s-taiwan-6",
+      "s-taiwan-7"
+    ],
+    "internationalStoryIds": [
+      "s-international-1",
+      "s-international-2",
+      "s-international-3",
+      "s-international-4",
+      "s-international-5",
+      "s-international-6",
+      "s-international-7"
+    ],
+    "homepage": {
+      "hookStoryId": "s-taiwan-1",
+      "featuredStoryIds": [
+        "s-taiwan-1",
+        "s-taiwan-2",
+        "s-international-1"
+      ]
+    },
+    "validation": {
+      "status": "passed",
+      "checkedAt": "2026-12-25T06:45:00+08:00",
+      "errors": []
+    },
+    "deployment": {
+      "version": "test-sha",
+      "deployedAt": "2026-12-25T07:01:00+08:00"
+    }
+  },
+  "publicationRecord": {
+    "schemaVersion": "2.0",
+    "actionId": "2026-12-25-0700-website",
+    "idempotencyKey": "2026-12-25-0700-website",
+    "editionId": "2026-12-25-0700",
+    "channel": "website",
+    "status": "succeeded",
+    "attempt": 1,
+    "startedAt": "2026-12-25T07:00:00+08:00",
+    "completedAt": "2026-12-25T07:01:00+08:00",
+    "externalUrl": "https://transbriefdaily.github.io/NEWS/",
+    "error": null
+  }
+}
