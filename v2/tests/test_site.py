@@ -74,6 +74,9 @@ class FormalParityTests(unittest.TestCase):
     def test_compact_player(self):
         home=self.page('index.html')
         self.assertIn('--player-h:52px',home);self.assertIn('height:var(--player-h)',home)
+        self.assertIn(':root{--player-h:44px}',home)
+        self.assertIn('.player button,.player select{height:28px;min-height:28px;padding:2px 6px;font-size:11px}',home)
+        self.assertIn('.player .player-main{width:32px;font-size:13px}',home)
         self.assertIn('flex-wrap:nowrap',home);self.assertIn('id="player" hidden',home)
         for cid in ['player-toggle','player-prev','player-next','player-speed','player-lang','player-stop','player-jump','player-progress']:
             self.assertIn(cid,home)

@@ -18,7 +18,7 @@ GA4 Measurement ID 由設定注入，不寫死在程式；未設定時只記錄 
 - 來源名稱直接連到原文，與分享同放該則右下方並縮小；授權文靠右對齊；無「新聞頁」按鈕。
 - 播放鈕靠左並縮小，文字「中文／English」；播放全部「中文七則／English (7)」，今日新聞「中文十四則／English (14)」。
 - 台灣區／國際區／今日新聞前 3 則大卡、其餘折疊展開；英文折疊；新聞頁上一則／下一則。
-- 播放器改 compact fixed-height 52px 底部 bar，預設隱藏，含播放／暫停、跳則、上一則、下一則、速度、語言、停止與進度；手機一列不換行，不隨字體放大。
+- 播放器改 compact fixed-height 底部 bar（桌面 52px、手機 44px，按鈕 28px），預設隱藏，含播放／暫停、跳則、上一則、下一則、速度、語言、停止與進度；手機一列不換行、不遮內容，不隨字體放大。
 - 預覽資料改用正式版真實來源名稱、原文 URL、授權與署名，不再顯示「測試來源」。
 - SEO 補 canonical、keywords、robots、Open Graph、Twitter card、NewsMediaOrganization／NewsArticle JSON-LD、robots.txt、icon.svg；GA 事件補 stay_5_seconds、story_open、share_click。
 

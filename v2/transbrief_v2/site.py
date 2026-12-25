@@ -152,10 +152,12 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--muted)}
  .entries{grid-template-columns:repeat(3,1fr);gap:7px}
  .entries a{font-size:13px;padding:8px 2px;border-radius:11px}
  .entries a:last-child{grid-column:span 3;padding:7px 2px}
- .player{justify-content:flex-start;padding:6px 8px;gap:5px}
- .player button,.player select{height:34px;min-height:34px;padding:3px 8px;font-size:12px}
- #player-title{max-width:76px}#player-meta{display:none}#player-progress{display:none}
- #player-jump{max-width:64px}
+ :root{--player-h:44px}
+ .player{justify-content:flex-start;padding:4px 6px;gap:4px;font-size:11px}
+ .player button,.player select{height:28px;min-height:28px;padding:2px 6px;font-size:11px}
+ .player .player-main{width:32px;font-size:13px}
+ #player-title{max-width:48px;font-size:11px}#player-meta{display:none}#player-progress{display:none}
+ #player-jump{max-width:56px}
  .impact-path{grid-template-columns:1fr;gap:6px}.impact-path .arrow{transform:rotate(90deg)}
  .related-grid{grid-template-columns:1fr}.short-card{flex-basis:172px}
  .edition-timeline .slot{min-width:52px}.key-number strong{font-size:27px}
