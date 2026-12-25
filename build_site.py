@@ -203,6 +203,26 @@ def source_button(item: dict) -> str:
 
 YESTERDAY_LINK = '<a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 昨日短片</a>'
 
+# 昨日短片頁嵌入的公開完整版短片（新到舊；更新短片時改這裡即可）
+YESTERDAY_SHORTS = (
+    ("qzRLuAj0mD0", "批發業暴增47%", "最新完整版"),
+    ("bKO4sTUqrYM", "關稅貸款229億", "完整版"),
+    ("mnFTATeRemY", "核二再運轉", "完整版"),
+    ("1UdwUUKDS-o", "油價凍漲", "完整版"),
+)
+
+def yesterday_shorts_html() -> str:
+    cards = "".join(
+        f'<article class="short-card"><div class="short-frame">'
+        f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="譯界簡報 TransBrief 短片：{esc(title)}" '
+        f'loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+        f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+        f'<h2>{esc(title)}</h2><p>{esc(label)}</p>'
+        f'<a class="hl-link" href="https://www.youtube.com/shorts/{vid}" target="_blank" rel="noopener noreferrer">在 YouTube 觀看 ↗</a></article>'
+        for vid, title, label in YESTERDAY_SHORTS
+    )
+    return f'<div class="shorts-grid">{cards}</div>'
+
 def hook_items(data: dict) -> list[str]:
     hook = str(data.get("hook") or "").strip()
     hook = re.sub(r"^本版重點[:：]\s*", "", hook).rstrip("。")
@@ -390,7 +410,7 @@ def render_today(data: dict) -> str:
 
 
 def render_yesterday(data: dict) -> str:
-    body = """<section class="story-page"><p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORT</p><h1 class="visually-hidden">昨日重點短片</h1><p>每天一分鐘，看懂國際新聞對台灣的影響。短片挑選昨日三版中與台灣最相關的新聞。</p><div class="play-all"><a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a></div><p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
+    body = f"""<section class="story-page story-page--wide"><p class="eyebrow brand-eyebrow">譯界簡報 TRANSBRIEF</p><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORTS</p><h1 class="visually-hidden">昨日重點短片</h1><p>台灣區與國際區完整版短片，直接在這裡看。每天一分鐘，看懂新聞對台灣的影響。</p><div class="play-all"><a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a><a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 全部短片</a></div>{yesterday_shorts_html()}<p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
     return page_shell("譯界簡報 TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
