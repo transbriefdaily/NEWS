@@ -1,6 +1,6 @@
 # 譯界簡報 TransBrief v2（重建中）
 
-這是整個系統完全免費重建的階段 1–2：資料核心、來源與候選池。
+這是整個系統完全免費重建的階段 1–3：資料核心、來源與候選池、AI 產生與內容驗證。
 
 目前建立資料格式、驗證規則、狀態機、冪等、歷史轉換、20 個既有來源登錄表與候選池。
 它不會出刊、不會改正式網站、不會呼叫 Gemini，也不會發布社群貼文。
@@ -26,4 +26,4 @@ python3 -m unittest discover -s v2/tests -t v2 -v
 
 只使用 Python 標準函式庫，不需付費服務或額外套件。
 
-階段 2 說明見 `v2/docs/sources-and-candidate-pool.md`。
+階段 2 說明見 `v2/docs/sources-and-candidate-pool.md`；階段 3 說明見 `v2/docs/ai-and-content-validation.md`（只用 Mock，不呼叫真實 Gemini）。
