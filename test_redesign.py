@@ -2,11 +2,13 @@ import json,unittest
 from redesign_rules import *
 from validate_news import validate
 class T(unittest.TestCase):
-    def setUp(self): self.d=json.load(open('tests/fixtures/news14.json')); self.s=self.d['newsList']
+    def setUp(self):
+        with open('tests/fixtures/news14.json',encoding='utf-8') as f: self.d=json.load(f)
+        self.s=self.d['newsList']
     def test_gate(self): self.assertEqual(publish_gate(self.s),[])
     def test_validate(self): self.assertEqual(validate(self.d),[])
     def test_validate_legacy7_transition(self):
-        legacy=json.load(open('tests/fixtures/news7-legacy.json'))
+        with open('tests/fixtures/news7-legacy.json',encoding='utf-8') as f: legacy=json.load(f)
         self.assertEqual(len(legacy['newsList']),7)
         self.assertEqual(validate(legacy),[])
     def test_zones(self):
