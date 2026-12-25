@@ -368,7 +368,7 @@ def render_home(data: dict) -> str:
     lead_idx=story_index(data,big[0]) if big else 1
     rows="".join(card_html(data,x,True) for x in big)
     brief=[{"title":x['title']['zh'],"titleEn":x['title']['en'],"region":"台灣區" if zone_of(x)=="taiwan" else "國際區","zhText":f"{x['title']['zh']}。{zh_summary(x)}","enText":f"{x['title']['en']}. {x.get('summary',{}).get('en','')}"} for x in big]
-    brief_json=json.dumps(brief,ensure_ascii=False).replace("</","<\/")
+    brief_json=json.dumps(brief,ensure_ascii=False).replace("</","<\\/")
     body=f"""<section class="hero hero-compact">{brand_block()}
 <a class="home-hook" href="news-{lead_idx}.html"><span class="home-hook-zh">{esc(hook_zh)}</span><span class="home-hook-en" lang="en">{esc(hook_en)}</span></a>
 <div class="meta"><span>最後更新：{esc(format_taipei_time(data["updatedAt"]))}</span></div>
