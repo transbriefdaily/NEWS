@@ -1,6 +1,7 @@
 import copy, json, unittest
 from pathlib import Path
 import build_site
+from check_build import REQUIRED_FILES
 from redesign_rules import publish_gate, impact_is_valid
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -12,6 +13,16 @@ class TestPrivacyImpactTitle(unittest.TestCase):
                        "transbriefdaily@gmail.com", "Substack"):
             self.assertIn(needle, html)
         self.assertTrue((ROOT / "privacy.html").is_file())
+
+    def test_build_copies_every_required_file(self):
+        # Deploy run #314: privacy.html was required by check_build and linked
+        # from every footer, but package.json build never copied it to dist/.
+        build = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["scripts"]["build"]
+        for name in REQUIRED_FILES:
+            if name.startswith("news-"):
+                self.assertIn("news-*.html", build)
+            else:
+                self.assertIn(name, build, f"build script does not copy {name} to dist/")
 
     def _stories(self):
         data = json.loads((ROOT / "news.json").read_text(encoding="utf-8"))
