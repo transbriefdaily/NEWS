@@ -15,6 +15,27 @@ GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
 PREFERRED = ("gemini-3.5-flash-lite","gemini-3.8-flash","gemini-3.6-flash",
  "gemini-flash-lite-latest","gemini-3.1-flash-lite","gemini-flash-latest","gemini-3-flash-preview")
 
+_EDITION_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(0700|1200|1800)$")
+_DATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
+
+def normalize_edition_id(raw: str, *, now: datetime | None = None) -> str:
+    """版次編號正規化：契約要求 YYYY-MM-DD-0700/1200/1800。
+
+    run#9 教訓：觸發時填了不合格式的 edition_id（如 trial／只有日期），
+    validate_story 把每一則（含降級模板）全擋下，58 候選×2 次呼叫全白跑、0 則。
+    不合格式時保留輸入中的日期（無日期用台北今天），時段取台北現在時刻
+    之前最近的出刊時段（未到 07:00 用 0700），確保模板一定能出刊。
+    """
+    raw = (raw or "").strip()
+    if _EDITION_RE.fullmatch(raw):
+        return raw
+    taipei = (now or datetime.now(timezone(timedelta(hours=8)))).astimezone(
+        timezone(timedelta(hours=8)))
+    m = _DATE_RE.search(raw)
+    day = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else taipei.date().isoformat()
+    slot = "1800" if taipei.hour >= 18 else "1200" if taipei.hour >= 12 else "0700"
+    return f"{day}-{slot}"
+
 def _write(out: Path, name: str, data) -> None:
     out.mkdir(parents=True, exist_ok=True)
     (out/name).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -80,6 +101,8 @@ class CountingTransport:
         return re.sub(r"^```(?:json)?\s*|\s*```$","",text.strip(),flags=re.I|re.M)
 
 def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
+    requested_edition_id = edition_id
+    edition_id = normalize_edition_id(edition_id)
     api_key=os.environ.get("GEMINI_API_KEY","").strip()
     if not api_key:
         summary={"step":"real_gemini","passed":False,"error":"GEMINI_API_KEY 未設定（需 GitHub Secrets 注入 workflow）"}
@@ -97,7 +120,8 @@ def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
         zr=generate_zone(candidates, sources, provider, policy,
                          edition_id=edition_id, zone=zone, target=7, time_budget_seconds=240)
         results[zone]={"stories":zr.stories,"failures":zr.failures,"publishable":zr.publishable}
-    summary={"step":"real_gemini","editionId":edition_id,"models":models[:8],
+    summary={"step":"real_gemini","editionId":edition_id,
+        "requestedEditionId":requested_edition_id,"models":models[:8],
         "calls":transport.calls,"httpStatusCounts":transport.status_counts,
         "sourceCounts":src_summary["counts"],
         "taiwanStories":len(results["taiwan"]["stories"]),
