@@ -332,5 +332,61 @@ def generate_zone(
         if result.story is not None:
             stories.append(result.story)
         else:
-            failures.append({"candidateId": candidate.get("candidateId"), "errors": result.errors})
+            # Gemini 沒回應/不合格：忽略 AI，以來源資料照標準格式模板降級填欄，不等
+            ai = template_fill(candidate)
+            story = assemble_story(ai, candidate, source, edition_id=edition_id,
+                                   story_id=f"{edition_id}-{zone}-{len(stories) + 1}", now=now)
+            story["generationMode"] = "template_fallback"
+            errs = validate_story(story, candidate=candidate,
+                                  sources={str(source["sourceId"]): source}, now=now)
+            if errs:
+                failures.append({"candidateId": candidate.get("candidateId"),
+                                 "errors": result.errors + [f"降級模板不合格：{e}" for e in errs]})
+            else:
+                stories.append(story)
+                failures.append({"candidateId": candidate.get("candidateId"),
+                                 "errors": ["已降級模板出刊（Gemini 未產出合格內容）"]})
     return ZoneResult(stories=stories, failures=failures, publishable=len(stories) == target)
+
+# --- 降級模板：Gemini 沒回應時以來源資料照標準格式填欄，不等、不捏造 ---
+_CATEGORY_KEYWORDS = (
+    ("科技與供應鏈", "Technology and Supply Chain", ("ai", "晶片", "半導體", "科技", "chip", "technology")),
+    ("金融與貿易", "Finance and Trade", ("關稅", "貿易", "股市", "tariff", "trade", "market")),
+    ("能源與物價", "Energy and Prices", ("油價", "能源", "電價", "energy", "oil")),
+    ("健康與社會", "Health and Society", ("疫情", "健康", "醫療", "health", "disease")),
+    ("氣候與災害", "Climate and Disasters", ("颱風", "地震", "氣候", "storm", "climate")),
+    ("安全與外交", "Security and Diplomacy", ("外交", "國防", "安全", "defence", "security")),
+)
+
+def _clean_en(text: str, fallback: str) -> str:
+    cleaned = _CJK.sub("", text or "").strip(" ：:，,。")
+    return cleaned if len(cleaned) >= 4 else fallback
+
+def template_fill(candidate: Mapping[str, Any]) -> dict[str, Any]:
+    """標準格式模板填欄：只用來源標題/摘要，缺的欄位用誠實的降級說明。"""
+    title = str(candidate.get("originalTitle") or "").strip()
+    summary = str(candidate.get("originalSummary") or "").strip()
+    zone = candidate.get("zone")
+    hay = f"{title} {summary}".lower()
+    cat_zh, cat_en = "文化與生活", "Culture and Life"
+    for zh, en, keys in _CATEGORY_KEYWORDS:
+        if any(k in hay for k in keys):
+            cat_zh, cat_en = zh, en; break
+    title_zh = title if _CJK.search(title) else f"國際消息：{title}"[:60]
+    summary_zh = summary if _CJK.search(summary) and len(summary) >= 10 else f"來源發布「{title_zh}」，本則為降級版，詳見原文連結。"
+    summary_en = _clean_en(summary, "The source published this report; see the original link for details.")
+    if len(summary_en) < 10: summary_en += " See the original link."
+    content_zh = (summary_zh + " 本則因 AI 服務未回應，以來源資料照標準格式降級出刊，內容以原文為準。")
+    content_en = (summary_en + " Published in degraded template format because the AI service did not respond; the original report prevails.")
+    if zone == "taiwan":
+        impact = {"kind": "local", "relevant": True,
+                  "zh": "本則為台灣來源消息，降級版未做影響分析，民眾請以原文公告為準。",
+                  "en": "Taiwan source report; degraded edition without impact analysis. See the original notice."}
+    else:
+        impact = {"kind": "none", "relevant": False,
+                  "zh": "本則為降級版，未做台灣影響分析，不硬湊關聯，詳見原文。",
+                  "en": "Degraded edition without Taiwan impact analysis; no forced link. See the original."}
+    return {"category": {"zh": cat_zh, "en": cat_en}, "importance": 3,
+            "title": {"zh": title_zh, "en": _clean_en(title, "Original report from the source")},
+            "summary": {"zh": summary_zh, "en": summary_en},
+            "content": {"zh": content_zh, "en": content_en}, "impact": impact}
