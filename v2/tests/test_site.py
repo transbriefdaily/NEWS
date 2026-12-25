@@ -129,3 +129,52 @@ class LayoutFix20261225Tests(unittest.TestCase):
     def test_no_duplicate_subscribe_anywhere(self):
         for f in self.out.glob('*.html'):
             self.assertLessEqual(f.read_text().count('sub_confirmation=1'),1,f.name)
+
+class Features20261225Tests(unittest.TestCase):
+    """授權浮現＋10項版面特色（使用者 2026-12-25 全做決定）。"""
+    def setUp(self):
+        self.bundle=json.loads((ROOT/'examples/preview-bundle.json').read_text())
+        self.config={'siteUrl':'https://transbriefdaily.github.io/NEWS/','ga4MeasurementId':'G-ABC1234567'}
+        td=tempfile.TemporaryDirectory();self.addCleanup(td.cleanup)
+        build_site(self.bundle,self.config,td.name);self.out=Path(td.name)
+    def page(self,name): return (self.out/name).read_text()
+    def test_license_popover(self):
+        tw=self.page('taiwan.html')
+        self.assertIn('class="license-tag"',tw);self.assertIn('class="license-pop"',tw)
+        self.assertIn('bottom:calc(100% + 10px)',tw)  # 浮現在來源按鈕上方
+        self.assertIn('@media(hover:hover){.license-wrap:hover .license-pop',tw)
+        self.assertIn("closest('.license-tag')",tw)  # 手機 tap 切換
+        self.assertIn('授權條款',tw)
+        self.assertNotIn('<p class="license">授權：',tw)  # 長文不常駐
+        card=tw[tw.index('<article'):tw.index('</article>')]
+        self.assertLess(card.index('license-pop'),card.index('source-name'))
+    def test_homepage_timeline_progress_shorts_path(self):
+        home=self.page('index.html')
+        for t in ['07:00','12:00','18:00','edition-timeline','slot current',
+                  '本版 14 則 · 約 3 分鐘','read-progress-fill','shorts-strip','short-card']:
+            self.assertIn(t,home)
+        self.assertIn('impact-path',home)
+        for step in ['<b>事件</b>','<b>傳導</b>','<b>台灣</b>']:self.assertIn(step,home)
+        self.assertNotIn('class="impact-path"',self.page('taiwan.html'))
+    def test_zone_chip_meter_next_read(self):
+        for name in ['taiwan.html','international.html','today.html']:
+            html=self.page(name)
+            self.assertIn('cat-chip',html,name);self.assertIn('--cat:#',html,name)
+            self.assertIn('impact-meter',html,name);self.assertIn('影響強度',html,name)
+            self.assertIn('next-teaser',html,name);self.assertIn('下一則：',html,name)
+            self.assertIn('data-story-id=',html,name)
+        home=self.page('index.html')
+        self.assertIn("localStorage.getItem('tb-read')",home)
+        self.assertIn('.card.read{opacity:.58}',home)
+        self.assertNotIn('/10',self.page('international.html'))  # 不寫正式分數
+    def test_news_key_numbers_related(self):
+        story=self.page('news-s-taiwan-3.html')  # 2027年勞動新制
+        self.assertIn('key-numbers',story);self.assertIn('2027年',story)
+        self.assertIn('相關新聞',story);self.assertEqual(story.count('class="related-card"'),2)
+    def test_prior_layout_rules_kept(self):
+        for f in self.out.glob('*.html'):
+            html=f.read_text()
+            self.assertLessEqual(html.count('sub_confirmation=1'),1,f.name)
+            self.assertNotIn('分享這一頁',html,f.name)
+        self.assertIn('▶ 中文七則</button>',self.page('taiwan.html'))
+        self.assertIn('▶ English (7)</button>',self.page('taiwan.html'))

@@ -2,7 +2,7 @@
 
 只用標準函式庫。所有外部文字先跳脫；JSON-LD 另外跳脫 </script>。
 缺原文連結、7+7 不完整、GA4 ID 格式錯誤時直接失敗，不產生半成品。
-版面依使用者 2026-12-25 逐頁修正：訂閱 YouTube 每頁只留一個，放在英文播放鍵右手邊
+版面依使用者 2026-12-25 逐頁修正與全做決定（授權浮現＋10項特色，照層次排版）：訂閱 YouTube 每頁只留一個，放在英文播放鍵右手邊
 （昨日短片／支持頁放主要動作區）；頁首無訂閱鈕、無「分享這一頁」；來源名稱直接連原文，
 與縮小的「分享這則」同放該則右下方；授權文靠右；無「新聞頁」按鈕；播放鈕靠左縮小，
 文字「中文／English」，播放全部「中文七則／English (7)」（今日十四則比照）。
@@ -104,6 +104,44 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--muted)}
 #player-meta{color:var(--muted);white-space:nowrap;font-size:12px}
 #player-progress{flex:1 1 90px;min-width:50px;max-width:220px;height:20px}
 .watermark{position:fixed;right:14px;bottom:calc(var(--player-h) + 10px);opacity:.14;font-weight:900;color:var(--accent);pointer-events:none;z-index:1;font-size:15px}
+
+.timeline-panel{border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:18px 0;background:rgba(125,211,252,.05)}
+.edition-timeline{display:flex;align-items:center;gap:0}
+.edition-timeline .slot{display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:14px;min-width:64px}
+.edition-timeline .dot{width:13px;height:13px;border-radius:50%;border:2px solid var(--line);background:transparent}
+.edition-timeline .slot.current{color:var(--accent);font-weight:900}
+.edition-timeline .slot.current .dot{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px rgba(125,211,252,.18)}
+.edition-timeline .track{flex:1;height:2px;background:var(--line);margin-bottom:22px}
+.reading-progress{margin-top:12px;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:12px}
+.reading-progress .bar{flex:1;height:8px;border-radius:99px;background:rgba(125,211,252,.15);overflow:hidden}
+.reading-progress .fill{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .2s}
+.shorts-strip{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory}
+.short-card{flex:0 0 210px;scroll-snap-align:start;border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;color:var(--text);background:linear-gradient(160deg,rgba(255,0,51,.16),var(--panel))}
+.short-card .play{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#ff0033;color:#fff;font-size:20px;margin-bottom:12px}
+.short-card strong{display:block;line-height:1.4}.short-card span{color:var(--muted);font-size:14px}
+.cat-chip{display:inline-block;padding:1px 10px;border-radius:999px;font-size:13px;font-weight:900;color:#07111f;background:var(--cat,#7dd3fc);vertical-align:1px}
+.impact-meter{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px;color:var(--muted)}
+.impact-meter .bar{flex:0 0 120px;height:7px;border-radius:99px;background:rgba(125,211,252,.16);overflow:hidden}
+.impact-meter .fill{display:block;height:100%;background:var(--accent);border-radius:99px}
+.impact-path{display:grid;grid-template-columns:1fr 22px 1.4fr 22px 1fr;align-items:stretch;gap:4px;margin:16px 0}
+.impact-path .step{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:rgba(125,211,252,.06);font-size:14px;line-height:1.5}
+.impact-path .step b{display:block;color:var(--accent);font-size:13px;letter-spacing:.08em}
+.impact-path .arrow{display:grid;place-items:center;color:var(--accent);font-weight:900}
+.next-teaser{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.next-teaser a{color:var(--muted);text-decoration:none}.next-teaser a:hover{color:var(--accent)}
+.card.read{opacity:.58}.card.read h2 a{color:var(--muted)}
+.license-wrap{position:relative;display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+.license-tag{font-size:13px;padding:3px 9px;color:var(--muted)}
+.license-pop{position:absolute;right:0;bottom:calc(100% + 10px);width:min(430px,86vw);background:#0b1b2e;border:1px solid var(--accent);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;color:var(--text);text-align:right;box-shadow:0 14px 36px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .18s,transform .18s,visibility .18s;z-index:25}
+.license-wrap.open .license-pop,.license-wrap:focus-within .license-pop{opacity:1;visibility:visible;transform:none}
+@media(hover:hover){.license-wrap:hover .license-pop{opacity:1;visibility:visible;transform:none}}
+.key-numbers{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+.key-number{border:1px solid var(--line);border-radius:16px;padding:14px 20px;background:rgba(125,211,252,.06);text-align:center}
+.key-number strong{display:block;font-size:34px;line-height:1.15;color:var(--accent)}
+.key-number span{font-size:13px;color:var(--muted)}
+.related-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:14px 0 26px}
+.related-card{border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--text);background:var(--panel)}
+.related-card strong{display:block;line-height:1.45;margin-top:8px}
 @media(max-width:720px){
  .grid{grid-template-columns:1fr}.card.featured{grid-column:span 1}.wrap{padding:0 14px}
  .brand{font-size:27px}.seal{width:42px;height:42px;font-size:24px}.yt-big{font-size:13px;padding:8px 11px;white-space:nowrap}
@@ -114,6 +152,9 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--muted)}
  .player button,.player select{height:34px;min-height:34px;padding:3px 8px;font-size:12px}
  #player-title{max-width:76px}#player-meta{display:none}#player-progress{display:none}
  #player-jump{max-width:64px}
+ .impact-path{grid-template-columns:1fr;gap:6px}.impact-path .arrow{transform:rotate(90deg)}
+ .related-grid{grid-template-columns:1fr}.short-card{flex-basis:172px}
+ .edition-timeline .slot{min-width:52px}.key-number strong{font-size:27px}
 }
 """
 
@@ -143,7 +184,20 @@ const Player=(()=>{let state='idle',idx=0,lang='zh',rate=1,queue=[];
 window.TransBriefPlayer=Player;
 function track(name,params={}){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,...params});
  if(window.gtag)gtag('event',name,{page_path:location.pathname,page_title:document.title,...params});}
+
+const readSet=new Set(JSON.parse(localStorage.getItem('tb-read')||'[]'));
+function markRead(id){if(!id)return;readSet.add(id);localStorage.setItem('tb-read',JSON.stringify([...readSet]));
+ document.querySelectorAll(`[data-story-id="${id}"]`).forEach(c=>c.classList.add('read'));}
+document.querySelectorAll('[data-story-id]').forEach(c=>{if(readSet.has(c.dataset.storyId))c.classList.add('read')});
+if(document.body.dataset.page.startsWith('news-'))markRead(document.body.dataset.page.slice(5,-5));
 document.addEventListener('click',e=>{
+ const lt=e.target.closest('.license-tag');
+ if(lt){const w=lt.closest('.license-wrap');const open=w.classList.contains('open');
+  document.querySelectorAll('.license-wrap.open').forEach(x=>x.classList.remove('open'));
+  if(!open)w.classList.add('open');lt.setAttribute('aria-expanded',String(!open));return;}
+ if(!e.target.closest('.license-wrap'))
+  document.querySelectorAll('.license-wrap.open').forEach(x=>x.classList.remove('open'));
+ const rl=e.target.closest('[data-story-open]');if(rl)markRead(rl.dataset.storyOpen);
  const b=e.target.closest('[data-play-index]');if(b){Player.play(Number(b.dataset.playIndex),b.dataset.playLang||'zh');return;}
  const all=e.target.closest('[data-play-all]');if(all){Player.play(0,all.dataset.playAll);return;}
  if(e.target.id==='player-toggle')Player.toggle();
@@ -165,6 +219,8 @@ document.addEventListener('click',e=>{
 });
 document.getElementById('player-jump')?.addEventListener('change',e=>Player.play(Number(e.target.value),Player.lang));
 let sent50=false,sentBottom=false;addEventListener('scroll',()=>{const h=document.documentElement;
+ const fill=document.getElementById('read-progress-fill');
+ if(fill){const max=h.scrollHeight-h.clientHeight;fill.style.width=(max>0?Math.min(100,h.scrollTop/max*100):100)+'%';}
  const p=(h.scrollTop+h.clientHeight)/h.scrollHeight;
  if(p>.5&&!sent50){sent50=true;track('scroll_50')}if(p>.95&&!sentBottom){sentBottom=true;track('scroll_bottom')}});
 setTimeout(()=>{if(!document.hidden)track('stay_5_seconds')},5000);
@@ -186,39 +242,72 @@ def playlist(stories, homepage=False):
              "texts": {"zh": story_texts(s, "zh", homepage),
                        "en": story_texts(s, "en", homepage)}} for s in stories]
 
-def card(s, index=0, featured=False, homepage=False, full=False):
+
+CATEGORY_COLORS = {"安全與外交": "#fda4af", "能源與物價": "#fcd34d", "金融與貿易": "#6ee7b7",
+                   "科技與供應鏈": "#93c5fd", "氣候與災害": "#5eead4", "健康與社會": "#c4b5fd",
+                   "文化與生活": "#f9a8d4"}
+def cat_chip(s):
+    color = CATEGORY_COLORS.get(s["category"]["zh"], "#7dd3fc")
+    return (f'<span class="cat-chip" style="--cat:{color}">{esc(s["category"]["zh"])}</span>')
+def impact_meter(s):
+    kind = s["impact"].get("kind")
+    width = {"direct": 88, "indirect": 56}.get(kind, min(92, max(30, int(s.get("importance", 3)) * 20)))
+    return (f'<div class="impact-meter" aria-label="影響強度"><span>影響強度</span>'
+            f'<span class="bar"><span class="fill" style="width:{width}%"></span></span></div>')
+def impact_path(s):
+    kind = "直接影響" if s["impact"].get("kind") == "direct" else "間接影響"
+    return (f'<div class="impact-path" aria-label="台灣影響路徑">'
+            f'<div class="step"><b>事件</b>{esc(s["title"]["zh"])}</div><div class="arrow">→</div>'
+            f'<div class="step"><b>傳導</b>{esc(s["impact"]["zh"])}</div><div class="arrow">→</div>'
+            f'<div class="step"><b>台灣</b>{kind}，請留意後續發展與辦理方式。</div></div>')
+def license_block(s):
+    return (f'<span class="license-wrap"><button type="button" class="license-tag" '
+            f'aria-expanded="false" aria-label="查看授權說明">授權</button>'
+            f'<span class="license-pop" role="note">授權：{esc(s["source"]["attribution"])} · '
+            f'<a href="{esc(s["source"]["licenseUrl"])}" target="_blank" rel="noopener noreferrer">授權條款</a></span>'
+            f'<a class="source-name" href="{esc(s["source"]["url"])}" target="_blank" rel="noopener noreferrer" '
+            f'aria-label="來源：{esc(s["source"]["name"]["zh"])}（閱讀原文）" '
+            f'title="來源：{esc(s["source"]["name"]["zh"])}（閱讀原文）">{esc(s["source"]["name"]["zh"])} ↗</a></span>')
+
+def card(s, index=0, featured=False, homepage=False, full=False, next_story=None, show_path=False):
     zone = "台灣區" if s["zone"] == "taiwan" else "國際區"
     impact = ""
     if s["impact"].get("relevant"):
         label = ("在地影響 · Local impact" if s["zone"] == "taiwan"
                  else f"台灣影響（{'直接' if s['impact']['kind']=='direct' else '間接'}） · Taiwan impact")
         impact = (f'<section class="impact"><strong>{esc(label)}</strong>'
-                  f'<p>{esc(s["impact"]["zh"])}</p><p class="en">{esc(s["impact"]["en"])}</p></section>')
+                  f'<p>{esc(s["impact"]["zh"])}</p><p class="en">{esc(s["impact"]["en"])}</p>'
+                  f'{impact_meter(s)}</section>')
     gv_top = ""
     if s.get("sourceId") == "global_voices":
         gv_top = f'<p class="license">作者署名：{esc(s["source"]["attribution"])}</p>'
     english_open = " open" if full else ""
     content_zh = f'<p>{esc(s["content"]["zh"])}</p>' if full else ""
-    return f'''<article class="card {'featured' if featured else ''}" id="{esc(s['storyId'])}">
-<div class="meta">{esc(s['category']['zh'])} · {zone} · {esc(s['source']['publishedAt'][:16].replace('T',' '))}（台灣時間）</div>
+    path = impact_path(s) if (show_path and s["zone"] == "international"
+                              and s["impact"].get("relevant")) else ""
+    teaser = (f'<p class="next-teaser">下一則：<a data-story-open="{esc(next_story["storyId"])}" '
+              f'href="news-{esc(next_story["storyId"])}.html">{esc(next_story["title"]["zh"])} →</a></p>'
+              if next_story else "")
+    return f'''<article class="card {'featured' if featured else ''}" id="{esc(s['storyId'])}" data-story-id="{esc(s['storyId'])}">
+<div class="meta">{cat_chip(s)} {zone} · {esc(s['source']['publishedAt'][:16].replace('T',' '))}（台灣時間）</div>
 <h2><a data-story-open="{esc(s['storyId'])}" href="news-{esc(s['storyId'])}.html">{esc(s['title']['zh'])}</a></h2>
 <p>{esc(s['summary']['zh'])}</p>{content_zh}
 <details class="english-fold" lang="en"{english_open}><summary>{esc(s['title']['en'])}</summary>
 <p class="en">{esc(s['summary']['en'])}</p><p class="en">{esc(s['content']['en'])}</p></details>
-{impact}{gv_top}
-<p class="license">授權：{esc(s['source']['attribution'])} · <a href="{esc(s['source']['licenseUrl'])}" target="_blank" rel="noopener noreferrer">授權條款</a></p>
+{path}{impact}{gv_top}
 <div class="actions"><button data-play-index="{index}" data-play-lang="zh">▶ 中文</button>
 <button data-play-index="{index}" data-play-lang="en">▶ English</button>
 <span class="spacer"></span>
 <button class="share-button" data-share-title="{esc(s['title']['zh'])}">分享這則</button>
-<a class="source-name" href="{esc(s['source']['url'])}" target="_blank" rel="noopener noreferrer" aria-label="來源：{esc(s['source']['name']['zh'])}（閱讀原文）" title="來源：{esc(s['source']['name']['zh'])}（閱讀原文）">{esc(s['source']['name']['zh'])} ↗</a></div></article>'''
+{license_block(s)}</div>{teaser}</article>'''
 
 def folded_cards(stories, uid, label, start_index=0):
+    nxt = lambda i: stories[i + 1] if i + 1 < len(stories) else None
     if len(stories) <= 3:
         return '<section class="grid">' + "".join(
-            card(s, start_index + i, i < 3) for i, s in enumerate(stories)) + "</section>"
-    head = "".join(card(s, start_index + i, True) for i, s in enumerate(stories[:3]))
-    rest = "".join(card(s, start_index + i) for i, s in enumerate(stories[3:], 3))
+            card(s, start_index + i, i < 3, next_story=nxt(i)) for i, s in enumerate(stories)) + "</section>"
+    head = "".join(card(s, start_index + i, True, next_story=nxt(i)) for i, s in enumerate(stories[:3]))
+    rest = "".join(card(s, start_index + i, next_story=nxt(i)) for i, s in enumerate(stories[3:], 3))
     btn_label = f"展開{label}其餘 {len(stories[3:])} 則 ▾"
     return (f'<section class="grid">{head}</section>'
             f'<button type="button" class="expand-more" data-expand-more="{uid}" '
@@ -316,15 +405,31 @@ def build_site(bundle, config, outdir):
     intl = [stories[i] for i in edition["internationalStoryIds"]]
     featured = [stories[i] for i in edition["homepage"]["featuredStoryIds"]]
     updated = edition["publishedAt"][:16].replace("T", " ")
+    slot = str(edition.get("slot", "0700"))
+    slots = [("0700", "07:00", "早版"), ("1200", "12:00", "午版"), ("1800", "18:00", "晚版")]
+    timeline = '<div class="edition-timeline" aria-label="每日三版時間">' + '<span class="track"></span>'.join(
+        f'<span class="slot{" current" if code == slot else ""}"><span class="dot"></span>{label}<small>{name}</small></span>'
+        for code, label, name in slots) + "</div>"
+    shorts_strip = ('<h2>昨日短片</h2><div class="shorts-strip">'
+        + "".join(
+            f'<a class="short-card" data-social="youtube" href="{YOUTUBE_URL}" target="_blank" rel="noopener noreferrer">'
+            f'<span class="play">▶</span><strong>{t}</strong><span>{d}</span></a>'
+            for t, d in [("台灣區短片", "昨日台灣重點一分鐘"), ("國際區短片", "國際新聞對台灣的影響"),
+                         ("每日短片", "三版重點短片合輯")])
+        + "</div>")
     home = f'''<p class="updated">最後更新：{esc(updated)}（台灣時間）</p>
 <h1 class="hook">{esc(edition["hook"]["zh"])}</h1><p class="hook-en">{esc(edition["hook"]["en"])}</p>
 <div class="hero-actions"><button data-play-all="zh">▶ 中文</button>
 <button data-play-all="en">▶ English</button>
 {subscribe_button()}</div>
+<section class="timeline-panel">{timeline}
+<div class="reading-progress"><span>本版 14 則 · 約 3 分鐘</span>
+<span class="bar"><span class="fill" id="read-progress-fill"></span></span></div></section>
 <div class="entries"><a href="taiwan.html">台灣區 · 7則</a><a href="international.html">國際區 · 7則</a>
 <a href="today.html">今日新聞 · 14則</a><a href="yesterday.html">🎬 昨日短片</a></div>
 <h2>本版重要新聞</h2><section class="grid">''' + "".join(
-        card(s, i, True, True) for i, s in enumerate(featured)) + "</section>"
+        card(s, i, True, True, next_story=featured[i + 1] if i + 1 < len(featured) else None,
+             show_path=True) for i, s in enumerate(featured)) + "</section>" + shorts_strip
     pages = {"index.html": layout("首頁", "index.html", home, config,
                                   tracks=playlist(featured, True))}
     def zone_page(title, items, page):
@@ -381,8 +486,25 @@ def build_site(bundle, config, outdir):
             "datePublished": s["source"]["publishedAt"],
             "mainEntityOfPage": config["siteUrl"].rstrip("/") + f"/news-{s['storyId']}.html",
             "publisher": {"@type": "Organization", "name": f"{BRAND_ZH} {BRAND_EN}"}}) + "</script>"
+        nums = []
+        for m in re.finditer(r"(\d[\d,\.]*\s*(?:%|億|萬|倍|元|人|年|天|小時|分鐘))",
+                             s["title"]["zh"] + s["summary"]["zh"] + s["content"]["zh"]):
+            v = m.group(1).replace(" ", "")
+            if v not in nums: nums.append(v)
+        key_numbers = ('<div class="key-numbers" aria-label="重點數字">' + "".join(
+            f'<div class="key-number"><strong>{esc(v)}</strong><span>重點數字</span></div>'
+            for v in nums[:3]) + "</div>") if nums else ""
+        related = [x for x in all_stories if x["storyId"] != s["storyId"]
+                   and x["category"]["zh"] == s["category"]["zh"]]
+        related += [x for x in all_stories if x["storyId"] != s["storyId"]
+                    and x not in related and x["zone"] == s["zone"]]
+        related_html = ('<h2>相關新聞</h2><div class="related-grid">' + "".join(
+            f'<a class="related-card" data-story-open="{esc(x["storyId"])}" href="news-{esc(x["storyId"])}.html">'
+            f'{cat_chip(x)}<strong>{esc(x["title"]["zh"])}</strong></a>'
+            for x in related[:2]) + "</div>") if related else ""
         body = ('<section class="grid">' + card(s, 0, True, False, True) + "</section>"
-                f'<nav class="pagination" aria-label="新聞導覽">{prev_html}'
+                + key_numbers + related_html
+                + f'<nav class="pagination" aria-label="新聞導覽">{prev_html}'
                 f'<span>{idx+1}／{len(all_stories)}</span>{next_html}</nav>')
         pages[f"news-{s['storyId']}.html"] = layout(
             s["title"]["zh"], f"news-{s['storyId']}.html", body, config,
