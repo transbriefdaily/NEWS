@@ -13,7 +13,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from validate_news import validate
-from redesign_rules import split_zones, pick_hook, pick_home_big, impact_visible, zone_of
+from redesign_rules import split_zones, pick_hook, pick_home_big, impact_visible, zone_of, normalize_zh_numbers
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "news.json"
@@ -470,9 +470,19 @@ def write_atomically(path: Path, content: str) -> None:
         raise RuntimeError(f"無法寫入 {path.name}：{exc}") from exc
 
 
+def _normalize_numbers(obj):
+    if isinstance(obj, str):
+        return normalize_zh_numbers(obj)
+    if isinstance(obj, list):
+        return [_normalize_numbers(v) for v in obj]
+    if isinstance(obj, dict):
+        return {k: (v if k in ("url", "sourceUrl", "licenseUrl", "id", "sourceId") else _normalize_numbers(v)) for k, v in obj.items()}
+    return obj
+
+
 def load_data() -> dict:
     try:
-        return json.loads(DATA_PATH.read_text(encoding="utf-8"))
+        return _normalize_numbers(json.loads(DATA_PATH.read_text(encoding="utf-8")))
     except FileNotFoundError as exc:
         raise RuntimeError(f"找不到新聞資料檔案：{DATA_PATH.name}") from exc
     except json.JSONDecodeError as exc:
