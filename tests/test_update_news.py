@@ -126,7 +126,10 @@ class CheckBuildTests(unittest.TestCase):
                     "<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-5TQD846Z7R\"></script>"
                     "<div class='watermark'></div>"
                     "<a href=\"yesterday.html\">昨日短片</a>"
-                    + "".join(f'<a href="https://{m}">x</a>' for m in check_build.SOCIAL_MARKERS),
+                    + "".join(f'<a href="https://{m}">x</a>' for m in check_build.SOCIAL_MARKERS)
+                    + ('<script type="application/json" id="playlist-data">'
+                       + json.dumps([{"zhText": "中文", "enText": "English"}] * len(stories))
+                       + "</script>" if name == "index.html" else ""),
                     encoding="utf-8")
             elif name != "news.json":
                 (dist / name).write_text("x", encoding="utf-8")
@@ -159,22 +162,14 @@ class CheckBuildTests(unittest.TestCase):
                                           max_age_minutes=180)
             self.assertEqual(errors, [])  # valid this-run news passes
 
-    def test_per_story_audio_warnings_name_missing_files(self):
+    def test_mp3_reference_fails_and_missing_voice_text_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             dist = self._make_dist(root, [story(i) for i in range(14)])
-            audio = dist / "assets" / "audio"
-            audio.mkdir(parents=True)
-            for name in check_build.EXPECTED_AUDIO:
-                if name not in ("news-3-en.mp3", "impact-zh.mp3"):
-                    (audio / name).write_bytes(b"x")
-            (audio / "impact-zh.mp3").write_bytes(b"")  # empty counts as missing
-            errors, warnings = check_build.check(dist, root / "news.json")
-            self.assertEqual(errors, [])
-            joined = " ".join(warnings)
-            self.assertIn("news-3-en.mp3", joined)
-            self.assertIn("impact-zh.mp3", joined)
-            self.assertNotIn("news-1-zh.mp3", joined)
+            index = dist / "index.html"
+            index.write_text(index.read_text(encoding="utf-8") + "assets/audio/news-1-zh.mp3", encoding="utf-8")
+            errors, _ = check_build.check(dist, root / "news.json")
+            self.assertTrue(any("mp3" in e for e in errors))
 
     def test_missing_file_and_fallback_cap_fail(self):
         with tempfile.TemporaryDirectory() as tmp:

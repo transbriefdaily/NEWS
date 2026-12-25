@@ -25,11 +25,6 @@ SOCIAL_MARKERS = (
     "instagram.com/transbrief",
 )
 
-EXPECTED_AUDIO = (
-    [f"news-{i}-{lang}.mp3" for i in range(1, 15) for lang in ("zh", "en")]
-    + ["impact-zh.mp3", "impact-en.mp3"]
-)
-
 BASE_PATH = "/NEWS"
 
 
@@ -283,26 +278,27 @@ def check(
         if "yesterday.html" not in html_text:
             errors.append("index.html 缺少昨日短片連結 yesterday.html")
 
-    audio_dir = dist / "assets" / "audio"
-
-    expected_audio = (
-        [f"news-{i}-{lang}.mp3" for i in range(1, len(stories) + 1)
-         for lang in ("zh", "en")]
-        + ["impact-zh.mp3", "impact-en.mp3"]
-    )
-    missing_audio = [
-        name for name in expected_audio
-        if not (audio_dir / name).is_file()
-        or (audio_dir / name).stat().st_size == 0
-    ]
-
-    if missing_audio:
-        warnings.append(
-            f"音檔警告：應有 {len(expected_audio)} 個"
-            f"（{len(stories)} 則中英文＋台灣影響中英文），"
-            f"缺少或空白 {len(missing_audio)} 個："
-            f"{', '.join(missing_audio)}（不擋發布）"
-        )
+    # Voice is browser TTS: every playlist track must carry bilingual text
+    # and no page may reference retired mp3 audio.
+    for html_file in sorted(dist.glob("*.html")):
+        text = html_file.read_text(encoding="utf-8", errors="replace")
+        if "assets/audio/" in text or ".mp3" in text:
+            errors.append(f"{html_file.name} 仍引用已退役 mp3 音檔")
+    if index.is_file():
+        m = re.search(r'id="playlist-data">(.*?)</script>', html_text, re.S)
+        if not m:
+            errors.append("index.html 缺少 playlist-data 語音資料")
+        else:
+            try:
+                playlist = json.loads(m.group(1))
+            except json.JSONDecodeError:
+                playlist = []
+                errors.append("playlist-data 不是有效 JSON")
+            if len(playlist) != len(stories):
+                errors.append(f"playlist 則數 {len(playlist)} != 新聞則數 {len(stories)}")
+            for i, track in enumerate(playlist, 1):
+                if not track.get("zhText") or not track.get("enText"):
+                    errors.append(f"playlist 第{i}則缺少中英文語音文字")
 
     return errors, warnings
 
