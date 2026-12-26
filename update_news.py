@@ -34,7 +34,7 @@ TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
 MAX_FALLBACK_STORIES = 6  # 補位工具函式上限（防護用）；2026-12-26 彈性門檻起，正式出刊路徑不再以歷史舊稿補位湊數，改以每區最低 ZONE_STORY_MIN 則判定
 TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe",
-                     "motc", "moi", "fsc", "cbc", "cdc"}
+                     "motc", "moi", "fsc", "cbc", "cdc", "mof"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 SOURCE_EN_NAMES = {
     "tw_ey": "Executive Yuan", "moea": "Ministry of Economic Affairs",
@@ -125,6 +125,7 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.fsc.gov.tw", "fsc.gov.tw",
     "www.cbc.gov.tw", "cbc.gov.tw",
     "www.cdc.gov.tw", "cdc.gov.tw",
+    "www.mof.gov.tw", "mof.gov.tw",
     "www.mod.go.jp", "mod.go.jp",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
@@ -176,6 +177,10 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "fsc", "name": "金融監督管理委員會", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese"},
     {"id": "cbc", "name": "中央銀行", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.cbc.gov.tw/tw/lp-302-1.html", "fetch": "html_list", "list_style": "cbc"},
     {"id": "cdc", "name": "疾病管制署", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ", "fetch": "html_list", "list_style": "cdc"},
+    # Added 2026-12-26（擴池第二批，站主批准「8 個全收」）：財政部授權
+    # 綠燈（政府資料開放授權條款第 1 版）；RSS 頁 JS 驅動、舊 feed 404，
+    # 改走官網「本部新聞」HTML 列表頁（伺服器端渲染，已實測可用）。
+    {"id": "mof", "name": "財政部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.mof.gov.tw/multiplehtml/384fb3077bb349ea973e7fc6f13b6974", "fetch": "html_list", "list_style": "mof"},
     {"id": "japan_mod", "name": "日本防衛省", "category": "diplomacy", "region": "JP", "continent": "Asia", "url": "https://www.mod.go.jp/js/press/index-en.html", "fetch": "html_list", "list_style": "japan_mod"},
 ]
 
@@ -183,7 +188,7 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
-               "motc", "moi", "fsc", "cbc", "cdc"],
+               "motc", "moi", "fsc", "cbc", "cdc", "mof"],
     "asia": ["japan_mod"],
     "china": ["wikinews_zh", "global_voices"],
     "europe": ["govuk", "wikinews_europe", "wikinews_en", "global_voices"],
@@ -207,6 +212,8 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
     "motc": dict(_TW_LICENSE), "moi": dict(_TW_LICENSE),
     "fsc": dict(_TW_LICENSE), "cbc": dict(_TW_LICENSE),
     "cdc": dict(_TW_LICENSE),
+    # 2026-12-26 擴池第二批：財政部同政府資料開放授權條款，查證報告確認綠燈。
+    "mof": dict(_TW_LICENSE),
     # 日本政府標準利用規約第 2.0 版：明文可商用、可翻譯改作、須標示
     # 來源，與 CC BY 4.0 相容（2026-12-26 查證 mod.go.jp/en/notice.html）。
     "japan_mod": {"tier": "green", "license_name": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容）",
@@ -317,6 +324,7 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     "fsc": {"www.fsc.gov.tw", "fsc.gov.tw"},
     "cbc": {"www.cbc.gov.tw", "cbc.gov.tw"},
     "cdc": {"www.cdc.gov.tw", "cdc.gov.tw"},
+    "mof": {"www.mof.gov.tw", "mof.gov.tw"},
     "japan_mod": {"www.mod.go.jp", "mod.go.jp"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
@@ -679,6 +687,9 @@ def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: 
                 icon-year/icon-date blocks carrying the release date.
     - japan_mod: index anchors to /js/pdf/<year>/p<YYYYMMDD>_<nn>e.pdf;
                 the date comes from the file name, never from page text.
+    - mof:      table rows <tr> holding
+                <a href="/singlehtml/<node>?cntId=<hex>" title='...'>
+                plus a YYYY-MM-DD release date in the same row.
     Links still pass _normalize_article_url + source_host_matches, the
     same gates feed items pass; a page that does not match (layout
     change, bot wall) simply yields no candidates.
@@ -719,6 +730,21 @@ def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: 
             title = re.sub(r"^Press Release\s*", "", title, flags=re.I)
             date_text = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
             item = _html_list_item(source, title, href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "mof":
+        link_pattern = re.compile(
+            r"<a href=\"(/singlehtml/[0-9a-f]+\?cntId=[0-9a-f]+)\"\s+title='([^']*)'>")
+        date_pattern = re.compile(r"(\d{4}-\d{2}-\d{2})")
+        for row in re.findall(r"<tr>(.*?)</tr>", page_html, re.S):
+            link = link_pattern.search(row)
+            date = date_pattern.search(row)
+            if not link or not date:
+                continue
+            item = _html_list_item(source, _strip_html(link.group(2)),
+                                   link.group(1), date.group(1))
             if item:
                 items.append(item)
             if len(items) >= max_items:

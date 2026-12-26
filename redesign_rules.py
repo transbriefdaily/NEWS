@@ -7,7 +7,7 @@ from datetime import datetime, timezone, timedelta
 CATEGORIES = ["安全與外交","能源與物價","金融與貿易","科技與供應鏈","氣候與災害","健康與社會","文化與生活"]
 ZONE_STORY_TARGET = 7  # 每區目標則數（完整版）
 ZONE_STORY_MIN = 4     # 彈性門檻（2026-12-26 站主批准）：每區最低則數，低於此不出刊、不拿舊稿湊數
-TAIWAN_SOURCE_IDS = {"tw_ey","moea","nstc","moa","mol","mohw","moe","motc","moi","fsc","cbc","cdc"}
+TAIWAN_SOURCE_IDS = {"tw_ey","moea","nstc","moa","mol","mohw","moe","motc","moi","fsc","cbc","cdc","mof"}
 CATEGORY_KEYWORDS = {
  "安全與外交": r"外交|國防|軍事|戰|安全|聯合國|使館|台海|飛彈|演習|緝毒|毒品|summit|diplomat|military|security|war|drug|narcotic",
  "能源與物價": r"油價|電價|能源|物價|通膨|汽油|天然氣|oil|energy|price|inflation|gas",

@@ -29,7 +29,7 @@ APPROVED_SOURCE_HOSTS = {
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
     "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "motc.gov.tw", "moi.gov.tw", "fsc.gov.tw", "cbc.gov.tw",
-    "cdc.gov.tw", "mod.go.jp",
+    "cdc.gov.tw", "mof.gov.tw", "mod.go.jp",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }
