@@ -188,6 +188,7 @@ def validate_story(
     *,
     candidate: Mapping[str, Any] | None = None,
     sources: Mapping[str, Mapping[str, Any]] | None = None,
+    candidates: Mapping[str, Mapping[str, Any]] | None = None,
     now: datetime | None = None,
 ) -> list[str]:
     errors: list[str] = []
@@ -280,6 +281,57 @@ def validate_story(
                 hosts = {str(h).lower() for h in registered.get("allowedHosts", [])}
                 if _host(source["url"]) not in hosts:
                     errors.append("原文連結網域不在來源 allowedHosts")
+
+    # 選填：多來源交叉補深度的補充來源清單（由程式從候選衍生，逐筆驗證）。
+    additional = story.get("additionalSources")
+    if additional is not None:
+        if not isinstance(additional, list):
+            errors.append("additionalSources 必須是清單")
+        else:
+            for idx, item in enumerate(additional):
+                prefix = f"additionalSources[{idx}]"
+                if not isinstance(item, Mapping):
+                    errors.append(f"{prefix} 必須是物件")
+                    continue
+                if not _is_text(item.get("sourceId")):
+                    errors.append(f"{prefix}.sourceId 不可空白")
+                _bilingual(item.get("name"), f"{prefix}.name", errors)
+                if not _https_url(item.get("url")):
+                    errors.append(f"{prefix}.url 必須是安全的 HTTPS 網址")
+                if _parse_time(item.get("publishedAt")) is None:
+                    errors.append(f"{prefix}.publishedAt 必須含時區")
+                if sources is not None and _is_text(item.get("sourceId")):
+                    supp_source = sources.get(str(item["sourceId"]))
+                    if supp_source is None:
+                        errors.append(f"{prefix}.sourceId 不存在於來源登錄表")
+                    elif _https_url(item.get("url")):
+                        hosts = {str(h).lower() for h in supp_source.get("allowedHosts", [])}
+                        if _host(item["url"]) not in hosts:
+                            errors.append(f"{prefix}.url 網域不在該來源 allowedHosts")
+                if candidates is not None and item.get("candidateId") is not None:
+                    ref = candidates.get(str(item["candidateId"]))
+                    if ref is None:
+                        errors.append(f"{prefix}.candidateId 不存在於候選池")
+                    else:
+                        if ref.get("sourceId") != item.get("sourceId"):
+                            errors.append(f"{prefix}.sourceId 與候選不一致")
+                        if ref.get("originalUrl") != item.get("url"):
+                            errors.append(f"{prefix}.url 與候選原文連結不一致")
+
+    # 選填：本則實際使用的來源編號（第一筆必須是主來源），供數字追溯。
+    used_ids = story.get("usedSourceIds")
+    if used_ids is not None:
+        if not isinstance(used_ids, list) or not used_ids or not all(_is_text(x) for x in used_ids):
+            errors.append("usedSourceIds 必須是非空字串清單")
+        else:
+            if used_ids[0] != story.get("sourceId"):
+                errors.append("usedSourceIds 第一筆必須是主來源 sourceId")
+            if len(set(used_ids)) != len(used_ids):
+                errors.append("usedSourceIds 不可重複")
+            if sources is not None:
+                for sid in used_ids:
+                    if str(sid) not in sources:
+                        errors.append(f"usedSourceIds 含未註冊來源 {sid}")
     return errors
 
 

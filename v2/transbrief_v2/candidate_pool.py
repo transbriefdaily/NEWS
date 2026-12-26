@@ -15,7 +15,8 @@ import hashlib
 import html
 import json
 import re
-from datetime import datetime, timezone
+import unicodedata
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Callable, Mapping
@@ -188,6 +189,65 @@ def similarity(a: str, b: str) -> float:
 
 def yellow_summary_ok(generated: str, original: str) -> bool:
     return similarity(generated, original) <= YELLOW_SIMILARITY_LIMIT
+
+
+_EVENT_NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
+_EVENT_DATE = re.compile(r"(\d{4})[-/年](\d{1,2})[-/月](\d{1,2})")
+EVENT_WINDOW = timedelta(hours=48)
+EVENT_TITLE_THRESHOLD = 0.5
+
+
+def _event_facts(candidate: Mapping[str, Any]) -> tuple[set[str], set[tuple[int, int, int]]]:
+    """從候選標題＋摘要抽出數字與日期集合，供同事件比對與數字追溯。"""
+    text = unicodedata.normalize(
+        "NFKC", f"{candidate.get('originalTitle', '')} {candidate.get('originalSummary', '')}"
+    )
+    numbers: set[str] = set()
+    for raw in _EVENT_NUMBER.findall(text):
+        try:
+            value = float(raw.replace(",", ""))
+        except ValueError:
+            continue
+        numbers.add(str(int(value)) if value == int(value) else str(value))
+    dates = {(int(y), int(m), int(d)) for y, m, d in _EVENT_DATE.findall(text)}
+    return numbers, dates
+
+
+def same_event(
+    a: Mapping[str, Any],
+    b: Mapping[str, Any],
+    *,
+    window: timedelta = EVENT_WINDOW,
+    title_threshold: float = EVENT_TITLE_THRESHOLD,
+) -> bool:
+    """保守判定兩候選是否同一事件：同區、不同原文連結、時間窗內、
+    共享至少一個數字或完整日期，且標題相似度達門檻。寧可判否，不誤併。"""
+    if a.get("candidateId") == b.get("candidateId"):
+        return False
+    if not a.get("zone") or a.get("zone") != b.get("zone"):
+        return False
+    if a.get("originalUrl") and a.get("originalUrl") == b.get("originalUrl"):
+        return False  # 同一連結是重複，不是補充來源
+    title_a, title_b = str(a.get("originalTitle") or ""), str(b.get("originalTitle") or "")
+    if not title_a or not title_b:
+        return False
+    published_a = parse_date(str(a.get("publishedAt") or ""))
+    published_b = parse_date(str(b.get("publishedAt") or ""))
+    if published_a is not None and published_b is not None and abs(published_a - published_b) > window:
+        return False
+    numbers_a, dates_a = _event_facts(a)
+    numbers_b, dates_b = _event_facts(b)
+    if not ((numbers_a & numbers_b) or (dates_a & dates_b)):
+        return False
+    return similarity(title_a, title_b) >= title_threshold
+
+
+def find_event_group(
+    primary: Mapping[str, Any],
+    candidates: Any,
+) -> list[Mapping[str, Any]]:
+    """回傳與 primary 同一事件的其他候選（不含 primary 本人）。"""
+    return [c for c in candidates if same_event(primary, c)]
 
 
 def build_candidate_pool(

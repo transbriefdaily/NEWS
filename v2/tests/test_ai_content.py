@@ -158,7 +158,9 @@ class AIContentTests(unittest.TestCase):
                                edition_id="2026-12-25-0700", zone="taiwan", now=NOW)
         self.assertEqual(len(result.stories), 7)
         self.assertTrue(result.publishable)
-        self.assertEqual(len(result.failures), 1)
+        # J6 記錄語意：降級成功出刊記入 degraded，不再混入 failures。
+        self.assertEqual(len(result.failures), 0)
+        self.assertEqual(len(result.degraded), 1)
 
     def test_zone_short_is_not_padded(self):
         result = generate_zone([candidate()], {"tw-gov": source()},
