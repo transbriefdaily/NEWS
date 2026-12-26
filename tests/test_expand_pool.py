@@ -1,6 +1,8 @@
 """擴池第一批（2026-12-26 站主批准）：交通部、內政部、金管會、
 中央銀行、疾管署、日本防衛省收錄測試。
 擴池第二批（2026-12-26 站主批准「8 個全收」）：財政部收錄測試。
+目錄對齊批（2026-12-27 站主確認）：移除 Wikinews 6 個 id、
+收錄 EU 執委會 Press Corner，初手版目錄與驗證版一致（22 個）。
 
 只驗證目錄/授權/白名單一致性與 HTML 列表解析器（fixture），
 不連網、不呼叫 Gemini。
@@ -150,6 +152,73 @@ class Batch2CatalogTest(unittest.TestCase):
     def test_mof_foreign_host_rejected(self):
         self.assertFalse(un.source_host_matches("mof", "https://www.ey.gov.tw/x"))
         self.assertFalse(un.source_host_matches("mof", "https://service.mof.gov.tw/x"))
+
+
+WIKINEWS_IDS = {"wikinews_zh", "wikinews_en", "wikinews_oceania",
+                "wikinews_europe", "wikinews_africa",
+                "wikinews_south_america"}
+EU_LICENSE_URL = ("https://commission.europa.eu/resources/europa-web-guide/"
+                  "design-content-and-development/privacy-security-and-"
+                  "legal-notices/legal-notice-and-copyright_en")
+
+
+class AlignCatalog20261227Test(unittest.TestCase):
+    """目錄對齊批：移除 Wikinews、收錄 EU 執委會（對齊驗證版 22 個）。"""
+
+    def test_catalog_total_and_zones_match_v2(self):
+        ids = [s["id"] for s in un.SOURCE_CATALOG]
+        self.assertEqual(len(ids), 22)
+        taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
+        self.assertEqual(len(taiwan), 13)
+        self.assertEqual(len(ids) - len(taiwan), 9)
+
+    def test_wikinews_fully_removed(self):
+        ids = {s["id"] for s in un.SOURCE_CATALOG}
+        self.assertTrue(ids.isdisjoint(WIKINEWS_IDS))
+        self.assertNotIn("en.wikinews.org", un.ALLOWED_SOURCE_HOSTS)
+        self.assertNotIn("zh.wikinews.org", un.ALLOWED_SOURCE_HOSTS)
+        for host in ("en.wikinews.org", "zh.wikinews.org"):
+            self.assertFalse(
+                any(host == h or host.endswith("." + h)
+                    for h in APPROVED_SOURCE_HOSTS), host)
+        for sid in WIKINEWS_IDS:
+            self.assertNotIn(sid, un.SOURCE_EN_NAMES)
+            self.assertNotIn(sid, un.SOURCE_ZH_NAMES)
+            self.assertNotIn(sid, un.SOURCE_LICENSE_METADATA)
+            self.assertNotIn(sid, un.SOURCE_ARTICLE_HOSTS)
+            for group in un.SOURCE_FALLBACK_GROUPS.values():
+                self.assertNotIn(sid, group)
+
+    def test_eu_present_and_green(self):
+        src = _source("eu_commission")
+        self.assertEqual(src["url"],
+                         "https://ec.europa.eu/commission/presscorner/api/rss?language=en")
+        self.assertEqual(src["region"], "EU")
+        meta = un.license_metadata("eu_commission")
+        self.assertEqual(meta["tier"], "green")
+        self.assertEqual(meta["action"], "publish")
+        self.assertIn("CC BY 4.0", meta["license_name"])
+        self.assertEqual(meta["license_url"], EU_LICENSE_URL)
+
+    def test_eu_is_international(self):
+        self.assertNotIn("eu_commission", un.TAIWAN_SOURCE_IDS)
+        self.assertNotIn("eu_commission", RR_TAIWAN_IDS)
+        self.assertIn("eu_commission", un.SOURCE_FALLBACK_GROUPS["europe"])
+        self.assertEqual(un.zone_of_story(
+            {"sourceId": "eu_commission", "region": "EU"}), "international")
+
+    def test_eu_hosts_whitelisted(self):
+        self.assertIn("ec.europa.eu", un.ALLOWED_SOURCE_HOSTS)
+        self.assertIn("commission.europa.eu", un.ALLOWED_SOURCE_HOSTS)
+        for host in ("ec.europa.eu", "commission.europa.eu"):
+            self.assertTrue(
+                any(host == h or host.endswith("." + h)
+                    for h in APPROVED_SOURCE_HOSTS), host)
+        self.assertTrue(un.source_host_matches(
+            "eu_commission",
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1"))
+        self.assertFalse(un.source_host_matches(
+            "eu_commission", "https://example.com/x"))
 
 
 class CdataUrlTest(unittest.TestCase):

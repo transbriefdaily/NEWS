@@ -37,7 +37,7 @@ REGION_LABELS = {
     "mol": "台灣", "mohw": "台灣", "moe": "台灣",
     "motc": "台灣", "moi": "台灣", "fsc": "台灣", "cbc": "台灣",
     "cdc": "台灣", "mof": "台灣", "japan_mod": "日本",
-    "wikinews_zh": "中國", "govuk": "歐洲", "beehive": "大洋洲",
+    "govuk": "歐洲", "eu_commission": "歐洲", "beehive": "大洋洲",
 }
 CONTINENT_LABELS = {
     "Asia": "亞洲", "Europe": "歐洲", "Africa": "非洲",
@@ -318,6 +318,7 @@ def license_note_html(source: dict) -> str:
             "state_dept": "https://www.state.gov/copyright-information",
             "dol": "https://www.dol.gov/general/aboutdol/copyright",
             "govuk": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+            "eu_commission": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
             "global_voices": "https://globalvoices.org/about/global-voices-attribution-policy/",
             "beehive": "https://www.beehive.govt.nz/copyright",
         }.get(str(source.get("id") or ""), "")
