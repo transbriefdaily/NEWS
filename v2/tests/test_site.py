@@ -153,16 +153,25 @@ class Features20261225Tests(unittest.TestCase):
         td=tempfile.TemporaryDirectory();self.addCleanup(td.cleanup)
         build_site(self.bundle,self.config,td.name);self.out=Path(td.name)
     def page(self,name): return (self.out/name).read_text()
-    def test_license_popover(self):
+    def test_license_toggle_formal_style(self):
+        # 遷移註記（2026-12-27 B1，使用者指示對齊初手版 PR #21）：取代
+        # 2026-12-25 階段5「授權浮現」的絕對定位 popover 設計，改為
+        # 初手版條狀面板：短標籤「授權」在原文鈕上方原地展開、再點或
+        # 點別處收合、Esc 收合。保留原測試本意：授權長文不常駐、
+        # 點開才展開、授權區塊位於原文鈕（來源列）上方。
         tw=self.page('taiwan.html')
-        self.assertIn('class="license-tag"',tw);self.assertIn('class="license-pop"',tw)
-        self.assertIn('bottom:calc(100% + 10px)',tw)  # 浮現在來源按鈕上方
-        self.assertIn('@media(hover:hover){.license-wrap:hover .license-pop',tw)
-        self.assertIn("closest('.license-tag')",tw)  # 手機 tap 切換
+        self.assertIn('class="license-label">授權</span>',tw)
+        self.assertIn('class="license-note"',tw)
+        self.assertIn('tabindex="0" role="button" aria-label="授權資訊" aria-expanded="false"',tw)
+        self.assertIn('.license-wrap.is-open .license-note{display:block}',tw)
+        self.assertIn('.license-wrap:hover .license-note{display:block}',tw)
+        self.assertIn("closest('.license-note')",tw)  # 點面板本身不收合（比照初手版 app.js）
+        self.assertIn("e.key==='Escape'",tw)  # Esc 收合
         self.assertIn('授權條款',tw)
         self.assertNotIn('<p class="license">授權：',tw)  # 長文不常駐
+        self.assertNotIn('license-pop',tw)  # 舊 popover 已移除
         card=tw[tw.index('<article'):tw.index('</article>')]
-        self.assertLess(card.index('license-pop'),card.index('source-name'))
+        self.assertLess(card.index('license-note'),card.index('source-name'))
     def test_homepage_timeline_progress_shorts_path(self):
         home=self.page('index.html')
         for t in ['07:00','12:00','18:00','edition-timeline','slot current',

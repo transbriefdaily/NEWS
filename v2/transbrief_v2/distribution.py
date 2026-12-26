@@ -3,6 +3,9 @@
 硬規則：
 - 網站出刊成功（publicationRecord channel=website, status=succeeded,
   editionId 與版次一致）才可分發；失敗或舊版一律拒絕，不重貼舊版。
+- 降級版不自動發社群（初手版 PR #30 明文規定，B7）：版次任一則
+  generationMode=template_fallback 即整版視為降級版，社群與電子報
+  草稿一律擋下，不靠流程未接充數。
 - 同一版次同一頻道只產生一次（冪等鍵查重），重跑回傳既有紀錄。
 - FB 網站連結放內文；IG 連結在簡介（內文不放裸連結）。
 - GA4 只做報表格式與通知介面，不寄信、不讀真實數據。
@@ -36,6 +39,14 @@ def _ordered(bundle: Mapping[str, Any], zone: str) -> list[Mapping[str, Any]]:
     return [by_id[sid] for sid in bundle["edition"].get(key, []) if sid in by_id]
 
 
+def edition_is_degraded(bundle: Mapping[str, Any]) -> bool:
+    """降級版判定（初手版 PR #30，B7）：任一則故事的 generationMode 為
+    template_fallback，整版即降級版。只認 template_fallback；
+    stockpile 補版（generationMode=stockpile）不在此禁令內。"""
+    return any(s.get("generationMode") == "template_fallback"
+               for s in bundle.get("stories", []))
+
+
 def assert_website_published(bundle: Mapping[str, Any]) -> None:
     edition = bundle.get("edition") or {}
     record = bundle.get("publicationRecord") or {}
@@ -45,6 +56,9 @@ def assert_website_published(bundle: Mapping[str, Any]) -> None:
         raise DistributionBlocked("發布紀錄版次與內容版次不一致（疑似舊版），不分發")
     if (edition.get("validation") or {}).get("status") != "passed":
         raise DistributionBlocked("版次驗證未通過，不分發")
+    if edition_is_degraded(bundle):
+        raise DistributionBlocked(
+            "降級版不自動發社群（初手版 PR #30 明文規定）：本版含降級模板故事，不產生社群/電子報草稿")
     tw, intl = _ordered(bundle, "taiwan"), _ordered(bundle, "international")
     if len(tw) != 7 or len(intl) != 7:
         raise DistributionBlocked(f"版次不完整（台灣{len(tw)}+國際{len(intl)}），不分發")

@@ -1,6 +1,8 @@
 """階段7：短片系統（選題/腳本/字幕/封面/背景/旁白/影片/發布介面）。
 
 只做系統與介面：不正式發布、不接新 TTS/素材服務。
+硬規則：降級版不做短片（初手版 PR #30 明文規定，B7）——版次任一則
+generationMode=template_fallback 即整版擋下，入口 plan_day 明文檢查。
 規則：台灣/國際分開；19:00 台灣先、20:00 國際；4 支影片 6 則貼文；
 完整版 3 則講完（YouTube），引流版最強 1 則留懸念（FB/IG），
 畫面與旁白不得出現製作術語；第一幀即封面；字幕中文上英文下約52px、
@@ -190,8 +192,18 @@ def check_render(probe: Mapping[str, Any]) -> list[str]:
     return errors
 
 
+def assert_not_degraded(bundle: Mapping[str, Any]) -> None:
+    """降級版明文禁令（初手版 PR #30，B7）：任一則 generationMode 為
+    template_fallback 即整版不做短片；stockpile 補版不在此禁令內。"""
+    if any(s.get("generationMode") == "template_fallback"
+           for s in bundle.get("stories", [])):
+        raise ShortBlocked(
+            "降級版不做短片（初手版 PR #30 明文規定）：本版含降級模板故事，不產生短片計畫")
+
+
 def plan_day(bundle: Mapping[str, Any], used_titles: Sequence[str] = (),
              used_story_ids: Sequence[str] = ()) -> dict[str, Any]:
+    assert_not_degraded(bundle)
     by_id = {s["storyId"]: s for s in bundle["stories"]}
     videos, posts = [], []
     for zone, key in (("taiwan", "taiwanStoryIds"), ("international", "internationalStoryIds")):

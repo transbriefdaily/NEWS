@@ -6,7 +6,10 @@
 2026-12-27 使用者指示分享／訂閱鈕對齊初手版後改為：頁首右上「分享這一頁」（全頁，比照初手版 page_shell）；
 頁尾社群連結第一項是 YouTube 訂閱大鈕「▶ 訂閱 YouTube 每日短片」（全頁，比照初手版 SOCIAL_LINKS）；
 內文區訂閱鈕維持放在英文播放鍵右手邊（昨日短片／支持頁放主要動作區）；「分享這則」只放單篇頁內文
-（與來源連結同列），卡片／列表不放；來源名稱直接連原文；授權文靠右；無「新聞頁」按鈕；播放鈕靠左縮小，
+（與來源連結同列），卡片／列表不放；來源名稱直接連原文；無「新聞頁」按鈕；播放鈕靠左縮小，
+2026-12-27 B 批對齊：授權改初手版 PR #21 樣式（短標籤「授權」在原文鈕上方原地展開成條狀面板、
+再點或點別處收合），授權顯示去重比照 PR #22（同一段授權/署名文字一卡只出現一次），
+NewsArticle／Organization JSON-LD 補 image、author、publisher logo（比照 PR #36）；
 文字「中文／English」，播放全部「中文七則／English (7)」（今日十四則比照）。
 FB/IG 頁尾小圖示、Portaly 支持、電子報表單、折疊展開、英文折疊、compact 播放器。
 """
@@ -135,11 +138,12 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--muted)}
 .next-teaser{margin:14px 0 0;font-size:14px;color:var(--muted)}
 .next-teaser a{color:var(--muted);text-decoration:none}.next-teaser a:hover{color:var(--accent)}
 .card.read{opacity:.58}.card.read h2 a{color:var(--muted)}
-.license-wrap{position:relative;display:inline-flex;gap:6px;align-items:center;margin-left:auto}
-.license-tag{font-size:13px;padding:3px 9px;color:var(--muted)}
-.license-pop{position:absolute;right:0;bottom:calc(100% + 10px);width:min(430px,86vw);background:#0b1b2e;border:1px solid var(--accent);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;color:var(--text);text-align:right;box-shadow:0 14px 36px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .18s,transform .18s,visibility .18s;z-index:25}
-.license-wrap.open .license-pop,.license-wrap:focus-within .license-pop{opacity:1;visibility:visible;transform:none}
-@media(hover:hover){.license-wrap:hover .license-pop{opacity:1;visibility:visible;transform:none}}
+.license-wrap{display:block;box-sizing:border-box;max-width:100%;text-align:right;margin:6px 0 2px;cursor:pointer}
+.license-label{display:inline-block;color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.license-wrap .license-note{display:none;box-sizing:border-box;width:100%;max-width:100%;margin:6px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#0b1b2e;color:var(--text);text-align:left;line-height:1.6;overflow-wrap:anywhere;word-break:break-word}
+.license-wrap.is-open .license-note{display:block}
+.license-wrap:hover .license-note{display:block}
+.license-note .license-link{color:inherit;text-decoration:underline}
 .key-numbers{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
 .key-number{border:1px solid var(--line);border-radius:16px;padding:14px 20px;background:rgba(125,211,252,.06);text-align:center}
 .key-number strong{display:block;font-size:34px;line-height:1.15;color:var(--accent)}
@@ -200,13 +204,24 @@ function markRead(id){if(!id)return;readSet.add(id);localStorage.setItem('tb-rea
  document.querySelectorAll(`[data-story-id="${id}"]`).forEach(c=>c.classList.add('read'));}
 document.querySelectorAll('[data-story-id]').forEach(c=>{if(readSet.has(c.dataset.storyId))c.classList.add('read')});
 if(document.body.dataset.page.startsWith('news-'))markRead(document.body.dataset.page.slice(5,-5));
+const licenseWraps=[...document.querySelectorAll('.license-wrap')];
+const closeLicense=el=>{el.classList.remove('is-open');el.setAttribute('aria-expanded','false');};
+const toggleLicense=el=>{const willOpen=!el.classList.contains('is-open');
+ licenseWraps.forEach(closeLicense);
+ if(willOpen){el.classList.add('is-open');el.setAttribute('aria-expanded','true');}
+ else el.blur();};
+licenseWraps.forEach(el=>{
+ el.addEventListener('click',e=>{
+  if(e.target.closest('a'))return;
+  if(e.target.closest('.license-note'))return;
+  toggleLicense(el);});
+ el.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleLicense(el);}
+  if(e.key==='Escape'){closeLicense(el);el.blur();}});
+});
 document.addEventListener('click',e=>{
- const lt=e.target.closest('.license-tag');
- if(lt){const w=lt.closest('.license-wrap');const open=w.classList.contains('open');
-  document.querySelectorAll('.license-wrap.open').forEach(x=>x.classList.remove('open'));
-  if(!open)w.classList.add('open');lt.setAttribute('aria-expanded',String(!open));return;}
- if(!e.target.closest('.license-wrap'))
-  document.querySelectorAll('.license-wrap.open').forEach(x=>x.classList.remove('open'));
+ if(!e.target.closest('.license-wrap'))licenseWraps.forEach(closeLicense);});
+document.addEventListener('click',e=>{
  const rl=e.target.closest('[data-story-open]');if(rl)markRead(rl.dataset.storyOpen);
  const b=e.target.closest('[data-play-index]');if(b){Player.play(Number(b.dataset.playIndex),b.dataset.playLang||'zh');return;}
  const all=e.target.closest('[data-play-all]');if(all){Player.play(0,all.dataset.playAll);return;}
@@ -274,14 +289,34 @@ def impact_path(s):
             f'<div class="step"><b>事件</b>{esc(s["title"]["zh"])}</div><div class="arrow">→</div>'
             f'<div class="step"><b>傳導</b>{esc(s["impact"]["zh"])}</div><div class="arrow">→</div>'
             f'<div class="step"><b>台灣</b>{kind}，請留意後續發展與辦理方式。</div></div>')
+def license_note_text(source):
+    """授權顯示文字（初手版 PR #22 顯示層去重，B3）：授權文字與署名
+    兩欄內容相同時只顯示一次，不同才以「 · 」併列；兩者皆空時
+    用「依原始來源條款」。作法對照初手版 license_note_html。"""
+    lic = str(source.get("license") or "").strip()
+    attr = str(source.get("attribution") or "").strip()
+    parts = [lic] if lic else []
+    if attr and attr != lic:
+        parts.append(attr)
+    return " · ".join(parts) or "依原始來源條款"
+
 def license_block(s):
-    return (f'<span class="license-wrap"><button type="button" class="license-tag" '
-            f'aria-expanded="false" aria-label="查看授權說明">授權</button>'
-            f'<span class="license-pop" role="note">授權：{esc(s["source"]["attribution"])} · '
-            f'<a href="{esc(s["source"]["licenseUrl"])}" target="_blank" rel="noopener noreferrer">授權條款</a></span>'
-            f'<a class="source-name" href="{esc(s["source"]["url"])}" target="_blank" rel="noopener noreferrer" '
+    """授權標籤（初手版 PR #21 樣式，B1）：短標籤「授權」，放在原文鈕
+    上方；點開原地展開成條狀面板（不絕對定位、不溢出、不遮擋），
+    再點或點別處收合，滑鼠停留也展開；行為邏輯在頁尾 JS。"""
+    src = s["source"]
+    return (f'<span class="license-wrap" tabindex="0" role="button" aria-label="授權資訊" '
+            f'aria-expanded="false"><span class="license-label">授權</span>'
+            f'<small class="license-note">{esc(license_note_text(src))} · '
+            f'<a class="license-link" href="{esc(src["licenseUrl"])}" target="_blank" '
+            f'rel="noopener noreferrer">授權條款</a></small></span>')
+
+def source_line(s):
+    return (f'<p class="source-line"><a class="source-name" href="{esc(s["source"]["url"])}" '
+            f'target="_blank" rel="noopener noreferrer" '
             f'aria-label="來源：{esc(s["source"]["name"]["zh"])}（閱讀原文）" '
-            f'title="來源：{esc(s["source"]["name"]["zh"])}（閱讀原文）">{esc(s["source"]["name"]["zh"])} ↗</a></span>')
+            f'title="來源：{esc(s["source"]["name"]["zh"])}（閱讀原文）">'
+            f'{esc(s["source"]["name"]["zh"])} ↗</a></p>')
 
 def card(s, index=0, featured=False, homepage=False, full=False, next_story=None, show_path=False):
     zone = "台灣區" if s["zone"] == "taiwan" else "國際區"
@@ -294,7 +329,14 @@ def card(s, index=0, featured=False, homepage=False, full=False, next_story=None
                   f'{impact_meter(s)}</section>')
     gv_top = ""
     if s.get("sourceId") == "global_voices":
-        gv_top = f'<p class="license">作者署名：{esc(s["source"]["attribution"])}</p>'
+        # 作者署名置於文首（對照初手版 gv_top_attribution_html）：只放
+        # 來源名、原文與 CC BY 連結，不重複整段授權文字——同一段授權
+        # 文字在一張卡只出現一次（授權面板內），顯示層去重（B3）。
+        gv_top = (f'<p class="license">來源：{esc(s["source"]["name"]["zh"])}'
+                  f'（{esc(s["source"]["name"]["en"])}） · '
+                  f'<a href="{esc(s["source"]["url"])}" target="_blank" rel="noopener noreferrer">原文</a> · '
+                  f'<a href="{esc(s["source"]["licenseUrl"])}" target="_blank" rel="noopener noreferrer">CC BY</a>'
+                  f'，經摘要改寫</p>')
     english_open = " open" if full else ""
     content_zh = f'<p>{esc(s["content"]["zh"])}</p>' if full else ""
     path = impact_path(s) if (show_path and s["zone"] == "international"
@@ -315,8 +357,9 @@ def card(s, index=0, featured=False, homepage=False, full=False, next_story=None
 <div class="actions"><button data-play-index="{index}" data-play-lang="zh">▶ 中文</button>
 <button data-play-index="{index}" data-play-lang="en">▶ English</button>
 <span class="spacer"></span>
-{share_btn}
-{license_block(s)}</div>{teaser}</article>'''
+{share_btn}</div>
+{license_block(s)}
+{source_line(s)}{teaser}</article>'''
 
 def folded_cards(stories, uid, label, start_index=0):
     nxt = lambda i: stories[i + 1] if i + 1 < len(stories) else None
@@ -352,6 +395,7 @@ def layout(title, page, body, config, description="台灣區與國際區新聞�
     canonical = base + ("" if page == "index.html" else page)
     org_ld = json_ld({"@context": "https://schema.org", "@type": "NewsMediaOrganization",
                       "name": f"{BRAND_ZH} {BRAND_EN}", "url": base,
+                      "logo": {"@type": "ImageObject", "url": base + "icon.svg"},
                       "sameAs": [YOUTUBE_URL, FACEBOOK_URL, INSTAGRAM_URL, SUBSTACK_URL]})
     jump_options = "".join(
         f'<option value="{i}">第{i+1}則</option>' for i in range(len(tracks)))
@@ -499,12 +543,18 @@ def build_site(bundle, config, outdir):
                      if prev_s else '<a href="index.html">← 回到首頁</a>')
         next_html = (f'<a href="news-{esc(next_s["storyId"])}.html">下一則：{esc(next_s["title"]["zh"])} →</a>'
                      if next_s else '<a href="today.html">今日新聞 →</a>')
+        article_base = config["siteUrl"].rstrip("/") + "/"
         article_ld = '<script type="application/ld+json">' + json_ld({
             "@context": "https://schema.org", "@type": "NewsArticle",
             "headline": s["title"]["zh"], "description": s["summary"]["zh"],
+            "image": [article_base + "share.svg"],
             "datePublished": s["source"]["publishedAt"],
-            "mainEntityOfPage": config["siteUrl"].rstrip("/") + f"/news-{s['storyId']}.html",
-            "publisher": {"@type": "Organization", "name": f"{BRAND_ZH} {BRAND_EN}"}}) + "</script>"
+            "author": {"@type": "Organization", "name": f"{BRAND_ZH} {BRAND_EN}",
+                       "url": article_base},
+            "mainEntityOfPage": article_base + f"news-{s['storyId']}.html",
+            "publisher": {"@type": "Organization", "name": f"{BRAND_ZH} {BRAND_EN}",
+                          "logo": {"@type": "ImageObject",
+                                   "url": article_base + "icon.svg"}}}) + "</script>"
         nums = []
         for m in re.finditer(r"(\d[\d,\.]*\s*(?:%|億|萬|倍|元|人|年|天|小時|分鐘))",
                              s["title"]["zh"] + s["summary"]["zh"] + s["content"]["zh"]):

@@ -9,6 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from .ai_content import AIError, GeminiProvider, ModelPolicy, generate_zone, zone_cap_errors
 from .candidate_pool import build_candidate_pool, fetch_feed, load_sources
+from .edition_rules import flatten_history
 from .parallel_trial import REQUIRED_CHECKS, expected_slots, switch_rollback_drill
 
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
@@ -100,7 +101,29 @@ class CountingTransport:
             raise AIError("Gemini 回應格式異常", status=None) from e
         return re.sub(r"^```(?:json)?\s*|\s*```$","",text.strip(),flags=re.I|re.M)
 
-def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
+def load_history(history_path: str) -> list:
+    """讀近 6 版已刊故事供跨版去重（B6）：history 檔可為版次清單
+    （每版含 newsList／stories，或 taiwan＋international 分區清單，
+    如前幾次試跑寫出的 edition.json 單版 dict）。檔案不存在或格式
+    不符回空清單（無歷史可比對，不擋出刊）。"""
+    if not history_path:
+        return []
+    path = Path(history_path)
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    if isinstance(data, dict):
+        data = [data]
+    if not isinstance(data, list):
+        return []
+    return flatten_history(data)
+
+
+def run_gemini(out: Path, sources_path: str, edition_id: str,
+               history_path: str = "") -> dict:
     requested_edition_id = edition_id
     edition_id = normalize_edition_id(edition_id)
     api_key=os.environ.get("GEMINI_API_KEY","").strip()
@@ -114,11 +137,13 @@ def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
     models=discover_models(api_key)
     transport=CountingTransport(api_key)
     provider=GeminiProvider(transport)
+    history=load_history(history_path)
     results={}
     for zone in ("taiwan","international"):
         policy=ModelPolicy(models=models, max_attempts_per_story=2, backoff_seconds=(2.0,))
         zr=generate_zone(candidates, sources, provider, policy,
-                         edition_id=edition_id, zone=zone, target=7, time_budget_seconds=240)
+                         edition_id=edition_id, zone=zone, target=7, time_budget_seconds=240,
+                         published_history=history)
         results[zone]={"stories":zr.stories,"failures":zr.failures,"publishable":zr.publishable}
     cap_errors=(zone_cap_errors(results["taiwan"]["stories"])
                 + zone_cap_errors(results["international"]["stories"]))
@@ -126,6 +151,7 @@ def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
         "requestedEditionId":requested_edition_id,"models":models[:8],
         "calls":transport.calls,"httpStatusCounts":transport.status_counts,
         "sourceCounts":src_summary["counts"],
+        "historyStories":len(history),
         "taiwanStories":len(results["taiwan"]["stories"]),
         "internationalStories":len(results["international"]["stories"]),
         "degradedStories":sum(1 for z in results.values() for st in z["stories"] if st.get("generationMode")=="template_fallback"),
@@ -166,11 +192,12 @@ def main(argv=None):
     p.add_argument("--out",default="trial-output")
     p.add_argument("--sources",default="v2/data/sources.json")
     p.add_argument("--start-date",default="")
+    p.add_argument("--history",default="")
     a=p.parse_args(argv); out=Path(a.out)
     start=date.fromisoformat(a.start_date) if a.start_date else datetime.now(timezone(timedelta(hours=8))).date()+timedelta(days=1)
     results=[]
     if a.mode in ("sources","all"): results.append(run_sources(out,a.sources))
-    if a.mode in ("gemini","all"): results.append(run_gemini(out,a.sources,a.edition_id))
+    if a.mode in ("gemini","all"): results.append(run_gemini(out,a.sources,a.edition_id,a.history))
     if a.mode in ("drill","all"): results.append(run_drill(out))
     if a.mode in ("prep","all"): results.append(run_prep(out,start))
     print(json.dumps(results,ensure_ascii=False,indent=2))

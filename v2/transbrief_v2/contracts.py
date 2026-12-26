@@ -418,6 +418,20 @@ def validate_edition(
         featured = homepage.get("featuredStoryIds")
         if not isinstance(featured, list) or not featured or any(x not in listed_ids for x in featured):
             errors.append("homepage.featuredStoryIds 必須屬於本版")
+        else:
+            # 首頁大卡配比（初手版 pick_home_big，B8）：恰 3 則不重複，
+            # 台灣2+國際1，或第二則台灣重要度不足時的台灣1+國際2。
+            if len(featured) != len(set(featured)):
+                errors.append("homepage.featuredStoryIds 不可重複")
+            if len(featured) != 3:
+                errors.append("首頁大卡必須恰好 3 則（台灣2+國際1，或台灣1+國際2）")
+            else:
+                tw_n = sum(1 for x in featured
+                           if by_id.get(str(x), {}).get("zone") == "taiwan")
+                intl_n = len(featured) - tw_n
+                if (tw_n, intl_n) not in {(2, 1), (1, 2)}:
+                    errors.append(
+                        f"首頁大卡配比必須台灣2+國際1或台灣1+國際2，目前台灣{tw_n}+國際{intl_n}")
     validation = edition.get("validation")
     if not isinstance(validation, Mapping) or validation.get("status") not in {"passed", "failed"}:
         errors.append("validation.status 必須是 passed 或 failed")
