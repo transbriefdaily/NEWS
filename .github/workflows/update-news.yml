@@ -39,6 +39,7 @@ jobs:
       - name: 抓取、查證並產生七則雙語新聞
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
         run: python3 update_news.py
       - name: 驗證新聞資料與重新建置網站
         run: |
