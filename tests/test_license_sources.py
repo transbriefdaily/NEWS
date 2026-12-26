@@ -62,9 +62,19 @@ class LicenseCleanupTest(unittest.TestCase):
         self.assertTrue({"govuk", "global_voices", "beehive"} <= ids)
 
     def test_yellow_sources_are_facts_only(self):
-        for sid in ("mol", "moa", "nstc"):
+        # 2026-12-27：NASA、Beehive 照複查結論改回黃燈（強制自撰摘要），
+        # 與驗證版 sources.json 登錄一致，一併納入本測試。
+        for sid in ("mol", "moa", "nstc", "nasa", "beehive"):
             self.assertEqual(un.license_tier(sid), "yellow")
             self.assertEqual(un.license_metadata(sid)["action"], "facts_only")
+
+    def test_catalog_tiers_match_v2_registry(self):
+        # 2026-12-27 目錄燈號與驗證版逐一對齊：22 來源、綠 17／黃 5。
+        tiers = {s["id"]: un.license_tier(s["id"]) for s in un.SOURCE_CATALOG}
+        self.assertEqual(len(tiers), 22)
+        yellow = {sid for sid, t in tiers.items() if t == "yellow"}
+        self.assertEqual(yellow, {"moa", "mol", "nstc", "nasa", "beehive"})
+        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 17)
 
     def test_attribution_texts(self):
         tw, tw_url = un.source_license({

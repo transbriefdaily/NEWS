@@ -226,8 +226,12 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
     # 第三方素材除外；授權頁照驗證版登錄的歐盟執委會法律聲明頁。
     "eu_commission": {"tier": "green", "license_name": "CC BY 4.0（European Commission，第三方素材除外）",
                       "license_url": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en", "action": "publish"},
-    "nasa": {"tier": "green", "license_name": "NASA 公開資料（原則上無著作權，第三方素材除外）",
-             "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/", "action": "publish"},
+    # 2026-12-27 改回黃燈（照 2026-12-25 複查結論與驗證版登錄）：媒體使用
+    # 條款對標誌、背書意象、第三方素材與商用用途有限制，強制自撰摘要。
+    "nasa": {"tier": "yellow", "license_name": "NASA 公開資料（原則上無著作權，第三方素材除外）",
+             "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+             "action": "facts_only",
+             "note": "媒體條款限標誌使用、不暗示背書、第三方素材除外，只用改寫版"},
     "noaa": {"tier": "green", "license_name": "NOAA 公有領域（第三方素材除外）",
              "license_url": "https://www.noaa.gov/noaa-collections/photo-library", "action": "publish"},
     "state_dept": {"tier": "green", "license_name": "美國國務院公有領域（未標示著作權者；第三方照片除外）",
@@ -248,8 +252,12 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
             "license_url": "https://www.insidevoa.com/a/1686739.html", "action": "disabled"},
     "global_voices": {"tier": "green", "license_name": "CC BY 3.0（Global Voices）",
                       "license_url": "https://globalvoices.org/about/global-voices-attribution-policy/", "action": "publish"},
-    "beehive": {"tier": "green", "license_name": "Beehive Crown copyright（免費重製含翻譯，準確＋註明來源）",
-                "license_url": "https://www.beehive.govt.nz/copyright", "action": "publish"},
+    # 2026-12-27 改回黃燈（照 2026-12-25 複查結論與驗證版登錄）：Crown
+    # copyright 未明文商用與摘要改寫範圍、照片禁用，強制自撰摘要。
+    "beehive": {"tier": "yellow", "license_name": "Beehive Crown copyright（免費重製含翻譯，準確＋註明來源）",
+                "license_url": "https://www.beehive.govt.nz/copyright",
+                "action": "facts_only",
+                "note": "未明文商用與摘要改寫範圍、照片禁用，只用改寫版"},
 }
 
 def license_metadata(source_id: str) -> dict[str, str]:
