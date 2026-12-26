@@ -70,11 +70,15 @@ class LicenseCleanupTest(unittest.TestCase):
 
     def test_catalog_tiers_match_v2_registry(self):
         # 2026-12-27 目錄燈號與驗證版逐一對齊：22 來源、綠 17／黃 5。
+        # 2026-12-27 遷移：氣象署（cwa）先行收錄於初手版（綠燈，OGDL
+        # 第 1 版；驗證版同步不在該批），目錄改為 23 來源、綠 18／黃 5；
+        # 黃燈集合與其餘燈號仍與驗證版登錄一致。
         tiers = {s["id"]: un.license_tier(s["id"]) for s in un.SOURCE_CATALOG}
-        self.assertEqual(len(tiers), 22)
+        self.assertEqual(len(tiers), 23)
         yellow = {sid for sid, t in tiers.items() if t == "yellow"}
         self.assertEqual(yellow, {"moa", "mol", "nstc", "nasa", "beehive"})
-        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 17)
+        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 18)
+        self.assertEqual(tiers["cwa"], "green")
 
     def test_attribution_texts(self):
         tw, tw_url = un.source_license({

@@ -3,6 +3,8 @@
 擴池第二批（2026-12-26 站主批准「8 個全收」）：財政部收錄測試。
 目錄對齊批（2026-12-27 站主確認）：移除 Wikinews 6 個 id、
 收錄 EU 執委會 Press Corner，初手版目錄與驗證版一致（22 個）。
+氣象署批（2026-12-27 站主交辦）：cwa 先行收錄於初手版（23 個、
+台灣 14），細部 API 測試見 tests/test_cwa_api.py。
 
 只驗證目錄/授權/白名單一致性與 HTML 列表解析器（fixture），
 不連網、不呼叫 Gemini。
@@ -166,11 +168,14 @@ class AlignCatalog20261227Test(unittest.TestCase):
     """目錄對齊批：移除 Wikinews、收錄 EU 執委會（對齊驗證版 22 個）。"""
 
     def test_catalog_total_and_zones_match_v2(self):
+        # 2026-12-27 遷移：氣象署（cwa）先行收錄於初手版（驗證版同步
+        # 不在該批），總數 22 -> 23、台灣 13 -> 14、國際維持 9。
         ids = [s["id"] for s in un.SOURCE_CATALOG]
-        self.assertEqual(len(ids), 22)
+        self.assertEqual(len(ids), 23)
         taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
-        self.assertEqual(len(taiwan), 13)
+        self.assertEqual(len(taiwan), 14)
         self.assertEqual(len(ids) - len(taiwan), 9)
+        self.assertIn("cwa", ids)
 
     def test_wikinews_fully_removed(self):
         ids = {s["id"] for s in un.SOURCE_CATALOG}

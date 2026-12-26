@@ -34,7 +34,7 @@ TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
 MAX_FALLBACK_STORIES = 6  # 補位工具函式上限（防護用）；2026-12-26 彈性門檻起，正式出刊路徑不再以歷史舊稿補位湊數，改以每區最低 ZONE_STORY_MIN 則判定
 TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe",
-                     "motc", "moi", "fsc", "cbc", "cdc", "mof"}
+                     "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 SOURCE_EN_NAMES = {
     "tw_ey": "Executive Yuan", "moea": "Ministry of Economic Affairs",
@@ -122,6 +122,10 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.cbc.gov.tw", "cbc.gov.tw",
     "www.cdc.gov.tw", "cdc.gov.tw",
     "www.mof.gov.tw", "mof.gov.tw",
+    # 氣象署公開頁（警特報頁 www.cwa.gov.tw、地震報告頁 scweb.cwa.gov.tw）；
+    # 開放資料 API 主機 opendata.cwa.gov.tw 只作後台抓取，絕不列入
+    # 原文連結白名單（API 網址含金鑰，外洩即出事）。
+    "www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw",
     "www.mod.go.jp", "mod.go.jp",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
@@ -175,6 +179,15 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     # 綠燈（政府資料開放授權條款第 1 版）；RSS 頁 JS 驅動、舊 feed 404，
     # 改走官網「本部新聞」HTML 列表頁（伺服器端渲染，已實測可用）。
     {"id": "mof", "name": "財政部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.mof.gov.tw/multiplehtml/384fb3077bb349ea973e7fc6f13b6974", "fetch": "html_list", "list_style": "mof"},
+    # Added 2026-12-27（氣象署收錄，站主交辦；授權查證綠燈——政府資料
+    # 開放授權條款第 1 版，平臺使用規範確認可商用、需顯名聲明）：
+    # 不是 RSS，是開放資料 API（JSON），走 fetch=cwa_api 自訂抓取；
+    # 金鑰只從環境變數 CWA_API_KEY 讀（GitHub Secrets 注入 workflow），
+    # 未設定時自動跳過、不報錯。收三組資料集：天氣警特報
+    # W-C0033-002、颱風警報 W-C0034-001、顯著有感地震 E-A0015-001
+    # （地震門檻：規模 5.0 以上或最大震度 4 級以上，見解析器）。
+    # url 欄位是 API 基底網址（不含金鑰），只作抓取用，不是原文連結。
+    {"id": "cwa", "name": "中央氣象署", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://opendata.cwa.gov.tw/api/v1/rest/datastore", "fetch": "cwa_api"},
     {"id": "japan_mod", "name": "日本防衛省", "category": "diplomacy", "region": "JP", "continent": "Asia", "url": "https://www.mod.go.jp/js/press/index-en.html", "fetch": "html_list", "list_style": "japan_mod"},
 ]
 
@@ -182,7 +195,7 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
-               "motc", "moi", "fsc", "cbc", "cdc", "mof"],
+               "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa"],
     "asia": ["japan_mod"],
     "china": ["global_voices"],
     "europe": ["govuk", "eu_commission", "global_voices"],
@@ -208,6 +221,9 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
     "cdc": dict(_TW_LICENSE),
     # 2026-12-26 擴池第二批：財政部同政府資料開放授權條款，查證報告確認綠燈。
     "mof": dict(_TW_LICENSE),
+    # 2026-12-27 收錄：氣象署開放資料平臺使用規範明文依政府資料開放
+    # 授權條款第 1 版釋出（可商用、需顯名聲明），查證確認綠燈。
+    "cwa": dict(_TW_LICENSE),
     # 日本政府標準利用規約第 2.0 版：明文可商用、可翻譯改作、須標示
     # 來源，與 CC BY 4.0 相容（2026-12-26 查證 mod.go.jp/en/notice.html）。
     "japan_mod": {"tier": "green", "license_name": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容）",
@@ -319,6 +335,10 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     "cbc": {"www.cbc.gov.tw", "cbc.gov.tw"},
     "cdc": {"www.cdc.gov.tw", "cdc.gov.tw"},
     "mof": {"www.mof.gov.tw", "mof.gov.tw"},
+    # 警特報指向氣象署官網警特報頁；地震報告的 Web 欄位指向地震
+    # 測報中心（scweb.cwa.gov.tw）的單則報告頁。opendata API 主機
+    # 不在此列：故事連結絕不可是 API 網址。
+    "cwa": {"www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw"},
     "japan_mod": {"www.mod.go.jp", "mod.go.jp"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
@@ -757,9 +777,316 @@ def fetch_html_list_articles(source: dict[str, str], max_items: int = 5) -> list
     return items
 
 
+# --- 氣象署開放資料 API（2026-12-27 收錄） -----------------------------
+# 不是 RSS：opendata.cwa.gov.tw 的 REST datastore（JSON），授權碼以
+# Authorization 查詢參數帶入。金鑰只從環境變數 CWA_API_KEY 讀
+# （GitHub Secrets 注入兩支 workflow 的抓取步驟），未設定時自動跳過。
+# 金鑰不得寫進程式、fixture 或紀錄；錯誤訊息也不得印出請求網址
+# （網址含金鑰）。故事的公開連結一律指向氣象署公開頁面（警特報頁／
+# 地震報告頁），絕不使用 API 網址。內容只轉述氣象署發布的警特報、
+# 颱風警報與地震報告，不自行發布預報（氣象法界線）。
+CWA_API_BASE = "https://opendata.cwa.gov.tw/api/v1/rest/datastore"
+# 氣象署官網「天氣警特報」公開頁（警特報與颱風警報的故事連結）。
+CWA_WARNING_PAGE = "https://www.cwa.gov.tw/V8/C/P/Warning/FIFOWS.html"
+# 氣象署官網「最近地震」公開頁（地震報告 Web 欄位缺失時的備援連結）。
+CWA_EARTHQUAKE_PAGE = "https://www.cwa.gov.tw/V8/C/E/index.html"
+# 顯著有感地震收錄門檻：規模 5.0 以上，或最大震度 4 級以上（站主定案）。
+CWA_QUAKE_MIN_MAGNITUDE = 5.0
+CWA_QUAKE_MIN_INTENSITY = 4
+
+
+def _cwa_api_key() -> str:
+    return (os.environ.get("CWA_API_KEY") or "").strip()
+
+
+def _cwa_dataset_url(dataset_id: str, api_key: str) -> str:
+    query = urllib.parse.urlencode({"Authorization": api_key, "format": "JSON"})
+    return f"{CWA_API_BASE}/{dataset_id}?{query}"
+
+
+def _fetch_cwa_json(dataset_id: str, api_key: str) -> dict[str, Any]:
+    """Fetch one CWA dataset as JSON; {} on any failure (never raises).
+
+    Error output names only the dataset and the HTTP status / exception
+    type — the request URL carries the API key and is never printed.
+    """
+    req = urllib.request.Request(
+        _cwa_dataset_url(dataset_id, api_key),
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        return _request_json(req, timeout=20)
+    except urllib.error.HTTPError as exc:
+        print(f"SKIP: 中央氣象署 {dataset_id} 抓取失敗（HTTP {exc.code}），略過此資料集")
+    except Exception as exc:  # _request_json wraps network/JSON errors
+        print(f"SKIP: 中央氣象署 {dataset_id} 抓取失敗（{type(exc).__name__}），略過此資料集")
+    return {}
+
+
+def _cwa_datetime(value: Any) -> dt.datetime:
+    """Parse a CWA timestamp as Taipei time.
+
+    CWA timestamps are Taipei local time and often carry no offset;
+    _parse_date treats offset-less values as UTC (8 hours off), so an
+    explicit +08:00 is appended first when no offset is present.
+    """
+    text = str(value or "").strip()
+    if not text:
+        return dt.datetime.now(TZ_TPE)
+    iso = text.replace(" ", "T")
+    if not re.search(r"(?:Z|[+-]\d{2}:?\d{2})$", iso):
+        iso += "+08:00"
+    return _parse_date(iso)
+
+
+def _as_list(value: Any) -> list:
+    """XML->JSON conversions emit a dict for a single element, a list
+    for repeated ones; normalise both to a list."""
+    if isinstance(value, list):
+        return value
+    if isinstance(value, dict):
+        return [value]
+    return []
+
+
+def _walk_dicts(node: Any):
+    """Yield every dict in a nested JSON structure, depth-first."""
+    if isinstance(node, dict):
+        yield node
+        for value in node.values():
+            yield from _walk_dicts(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from _walk_dicts(value)
+
+
+def _first_text(node: Any, key: str) -> str:
+    for sub in _walk_dicts(node):
+        value = sub.get(key)
+        if isinstance(value, str) and value.strip():
+            return value.strip()
+    return ""
+
+
+def _all_texts(node: Any, key: str) -> list[str]:
+    out: list[str] = []
+    for sub in _walk_dicts(node):
+        value = sub.get(key)
+        if isinstance(value, str) and value.strip() and value.strip() not in out:
+            out.append(value.strip())
+    return out
+
+
+def _cwa_item(source: dict[str, str], title: str, url: str,
+              description: str, published: dt.datetime) -> dict[str, Any] | None:
+    """Build one candidate with the same URL gates feed/list items pass."""
+    safe_url = _normalize_article_url(url)
+    if not title or not safe_url or not source_host_matches(source["id"], safe_url):
+        return None
+    return {
+        "sourceId": source["id"],
+        "sourceName": source["name"],
+        "category": source["category"],
+        "region": source["region"],
+        "continentHint": source.get("continent", ""),
+        "title": title,
+        "url": safe_url,
+        "description": (description or "")[:600],
+        "author": "",
+        "publishedAt": published.isoformat(),
+    }
+
+
+def parse_cwa_warnings(source: dict[str, str], payload: dict[str, Any],
+                       max_items: int = 5) -> list[dict[str, Any]]:
+    """Parse W-C0033-002（天氣警特報：各別警特報內容及影響區域）.
+
+    The JSON mirrors the product XML: one dataset node per warning type
+    carrying datasetDescription + issueTime + contents/contentText +
+    hazardConditions (phenomena/significance/locationName).  The walk
+    tolerates the CAP-style envelope some deliveries wrap it in.  A
+    warning whose valid end time has passed is skipped.
+    """
+    items: list[dict[str, Any]] = []
+    seen: set[tuple[str, str]] = set()
+    now = dt.datetime.now(TZ_TPE)
+    for node in _walk_dicts(payload.get("records") or {}):
+        name = str(node.get("datasetDescription") or "").strip()
+        issue = str(node.get("issueTime") or "").strip()
+        if not name or not issue:
+            continue
+        if not (_first_text(node, "contentText") or "hazardConditions" in node):
+            continue
+        end_text = str(node.get("endTime") or "").strip()
+        valid = node.get("validTime")
+        if not end_text and isinstance(valid, dict):
+            end_text = str(valid.get("endTime") or "").strip()
+        if end_text and _cwa_datetime(end_text) < now:
+            continue  # 特報有效期已過，不再是新聞
+        phenomena = _first_text(node, "phenomena")
+        significance = _first_text(node, "significance")
+        base = f"{phenomena}{significance}" if phenomena else name
+        key = (base, issue)
+        if key in seen:
+            continue
+        seen.add(key)
+        content = _strip_html(_first_text(node, "contentText"))
+        item = _cwa_item(source, f"中央氣象署發布{base}", CWA_WARNING_PAGE,
+                         content, _cwa_datetime(issue))
+        if item:
+            items.append(item)
+        if len(items) >= max_items:
+            break
+    return items
+
+
+def parse_cwa_typhoon(source: dict[str, str], payload: dict[str, Any],
+                      max_items: int = 5) -> list[dict[str, Any]]:
+    """Parse W-C0034-001（颱風警報，CAP 格式）.
+
+    Each CAP info block carries headline / description / effective /
+    areaDesc and usually a web element pointing at the public warning
+    page; the typhoon name rides in cwa_typhoon_name.  Only info blocks
+    about typhoons are taken.
+    """
+    items: list[dict[str, Any]] = []
+    sent = _first_text(payload, "sent")
+    for node in _walk_dicts(payload.get("records") or {}):
+        headline = str(node.get("headline") or "").strip()
+        if not headline:
+            continue
+        event = str(node.get("event") or "")
+        if "颱風" not in headline and "颱風" not in event:
+            continue
+        # 颱風中文名在 <typhoon-info> 區塊是元素鍵；在 CAP parameter
+        # 形式則是 valueName/value 配對，兩種都收。
+        typhoon_name = _first_text(node, "cwa_typhoon_name")
+        if not typhoon_name:
+            for sub in _walk_dicts(node):
+                if "cwa_typhoon_name" in str(sub.get("valueName") or ""):
+                    typhoon_name = str(sub.get("value") or "").strip()
+                    if typhoon_name:
+                        break
+        title = headline
+        if typhoon_name and typhoon_name not in headline:
+            title = f"{typhoon_name}颱風：{headline}"
+        description = _strip_html(str(node.get("description") or ""))
+        areas = _all_texts(node, "areaDesc")
+        if areas:
+            area_line = f"警戒區域：{'、'.join(areas)}"
+            if area_line not in description:
+                description = f"{description}（{area_line}）" if description else area_line
+        url = str(node.get("web") or "").strip() or CWA_WARNING_PAGE
+        published = _cwa_datetime(node.get("effective") or node.get("onset") or sent)
+        item = _cwa_item(source, title, url, description, published)
+        if item:
+            items.append(item)
+        if len(items) >= max_items:
+            break
+    return items
+
+
+def _cwa_max_intensity(quake: dict[str, Any]) -> tuple[int, str]:
+    """Highest AreaIntensity in a quake record ('5強' -> (5, '5強'))."""
+    best, best_text = 0, ""
+    intensity = quake.get("Intensity")
+    areas = intensity.get("ShakingArea") if isinstance(intensity, dict) else None
+    for area in _as_list(areas):
+        if not isinstance(area, dict):
+            continue
+        text = str(area.get("AreaIntensity") or "").strip()
+        match = re.match(r"(\d+)", text)
+        if match and int(match.group(1)) > best:
+            best, best_text = int(match.group(1)), text
+    return best, best_text
+
+
+def parse_cwa_earthquakes(source: dict[str, str], payload: dict[str, Any],
+                          max_items: int = 5) -> list[dict[str, Any]]:
+    """Parse E-A0015-001（顯著有感地震報告）with the站主門檻.
+
+    A report enters the pool only at magnitude >= 5.0 or maximum
+    intensity >= 4 （級）; smaller reports are dropped here, not later.
+    The public link is the record's own Web field (地震測報中心 report
+    page); the API URL is never used as a story link.
+    """
+    items: list[dict[str, Any]] = []
+    records = payload.get("records") or {}
+    quakes = records.get("Earthquake") if isinstance(records, dict) else None
+    for quake in _as_list(quakes):
+        if not isinstance(quake, dict):
+            continue
+        info = quake.get("EarthquakeInfo") or {}
+        magnitude_info = info.get("EarthquakeMagnitude") or {}
+        try:
+            magnitude = float(magnitude_info.get("MagnitudeValue"))
+        except (TypeError, ValueError):
+            continue
+        max_intensity, max_intensity_text = _cwa_max_intensity(quake)
+        if magnitude < CWA_QUAKE_MIN_MAGNITUDE and max_intensity < CWA_QUAKE_MIN_INTENSITY:
+            continue
+        content = _strip_html(str(quake.get("ReportContent") or ""))
+        title = re.sub(r"^\d{1,2}/\d{1,2}-\d{1,2}:\d{2}", "", content).strip().rstrip("。")
+        if not title:
+            epicenter = info.get("Epicenter") or {}
+            location = str(epicenter.get("Location") or "").strip()
+            title = f"{location}發生規模 {magnitude:g} 有感地震"
+            if max_intensity_text:
+                title += f"，最大震度{max_intensity_text}"
+        url = str(quake.get("Web") or "").strip() or CWA_EARTHQUAKE_PAGE
+        published = _cwa_datetime(
+            info.get("OriginTime") or quake.get("OriginTime") or "")
+        item = _cwa_item(source, title, url, content, published)
+        if item:
+            items.append(item)
+        if len(items) >= max_items:
+            break
+    return items
+
+
+# 資料集 -> 解析器（順序即合併優先序：警特報、颱風、地震）。
+CWA_DATASET_PARSERS = (
+    ("W-C0033-002", parse_cwa_warnings),
+    ("W-C0034-001", parse_cwa_typhoon),
+    ("E-A0015-001", parse_cwa_earthquakes),
+)
+
+
+def fetch_cwa_api_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    api_key = _cwa_api_key()
+    if not api_key:
+        print(f"SKIP: {source['name']} 未設定 CWA_API_KEY，自動略過（不影響其他來源）")
+        return []
+    per_dataset = max(2, max_items // 2)
+    warnings: list[dict[str, Any]] = []
+    typhoons: list[dict[str, Any]] = []
+    quakes: list[dict[str, Any]] = []
+    buckets = {"W-C0033-002": warnings, "W-C0034-001": typhoons,
+               "E-A0015-001": quakes}
+    for dataset_id, parser in CWA_DATASET_PARSERS:
+        payload = _fetch_cwa_json(dataset_id, api_key)
+        if payload:
+            buckets[dataset_id].extend(parser(source, payload, max_items=per_dataset))
+    # W-C0033-002 也含颱風警報條目；已有專屬 CAP 颱風警報時，
+    # 丟掉警特報那邊的泛用颱風條目，避免同一事件兩則候選。
+    if typhoons:
+        warnings = [w for w in warnings if w["title"] != "中央氣象署發布颱風警報"]
+    items = warnings + typhoons + quakes
+    items.sort(key=lambda entry: entry["publishedAt"], reverse=True)
+    items = items[:max_items]
+    if not items:
+        print(f"SKIP: {source['name']} 三組資料集目前無符合門檻的內容，自動改用下一個替補來源")
+    return items
+
+
 def fetch_source_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
     if source.get("fetch") == "html_list":
         return fetch_html_list_articles(source, max_items=max_items)
+    if source.get("fetch") == "cwa_api":
+        return fetch_cwa_api_articles(source, max_items=max_items)
     return fetch_feed_articles(source, max_items=max_items)
 
 
