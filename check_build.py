@@ -130,18 +130,18 @@ def check(
 
     stories = data.get("newsList") or data.get("stories") or []
 
-    if len(stories) not in (7, 14):
-        errors.append(f"news.json 必須 14 則（或過渡期舊版 7 則），目前 {len(stories)} 則")
+    if len(stories) != 7 and not (8 <= len(stories) <= 14):
+        errors.append(f"news.json 必須 14 則（完整版）、重點版每區 4–7 則，或過渡期舊版 7 則，目前 {len(stories)} 則")
 
-    if len(stories) == 14:
+    if len(stories) != 7 and 8 <= len(stories) <= 14:
         dict_stories = [story for story in stories if isinstance(story, dict)]
         taiwan_count = sum(1 for story in dict_stories if _derived_zone(story) == "taiwan")
         international_count = sum(
             1 for story in dict_stories if _derived_zone(story) == "international"
         )
-        if taiwan_count != 7 or international_count != 7:
+        if not (4 <= taiwan_count <= 7 and 4 <= international_count <= 7):
             errors.append(
-                f"news.json 必須台灣7+國際7，目前台灣 {taiwan_count} 則、國際 {international_count} 則"
+                f"news.json 必須台灣7+國際7（完整版）或每區 4–7 則（重點版），目前台灣 {taiwan_count} 則、國際 {international_count} 則"
             )
         for index, story in enumerate(dict_stories, 1):
             derived_zone = _derived_zone(story)
@@ -153,7 +153,7 @@ def check(
                 errors.append(f"第{index}則 impact 缺失或與{derived_zone}區不一致")
 
     # Legacy 7-story editions only generate news-1..7; new editions
-    # must ship all six pages plus news-1..14.
+    # must ship all six pages plus one page per story (news-1..N).
     required = [n for n in REQUIRED_FILES
                 if not (n.startswith("news-") and n.endswith(".html"))]
     required += [f"news-{i}.html" for i in range(1, len(stories) + 1)]

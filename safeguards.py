@@ -4,8 +4,9 @@ import hashlib, os, re
 from pathlib import Path
 from typing import Any
 
-# 門檻分開：網站湊滿14準時出刊；短片低於6分不收不湊數。
+# 門檻分開：網站每區目標7則、最低4則重點版（2026-12-26 彈性門檻），低於4則保留舊版、不拿舊稿湊數；短片低於6分不收不湊數。
 WEBSITE_REQUIRED = {"taiwan": 7, "international": 7}
+WEBSITE_MIN = {"taiwan": 4, "international": 4}
 SHORTS_MIN_SCORE = 6
 # 排程避整點：抓取提前、補跑錯開；版次編號防重複出刊。
 SCHEDULE_SLOTS = [

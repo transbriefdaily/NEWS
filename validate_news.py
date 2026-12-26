@@ -125,12 +125,13 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
     if not isinstance(news_list, list):
         errors.append("newsList 必須是 JSON array")
         news_list = []
-    elif len(news_list) not in (7, 14):
+    elif len(news_list) != 7 and not (8 <= len(news_list) <= 14):
         # 7 = pre-redesign legacy edition (transition only, so merging
         # redesign-v2 does not freeze the live site before the first
         # 14-story edition). update_news.py never writes 7 any more;
-        # new editions must pass the 14-story publish gate below.
-        errors.append("newsList 必須是 14 則（台灣7+國際7），或過渡期舊版 7 則")
+        # new editions are full (7+7) or focused (each zone 4-7), and
+        # the per-zone split is enforced by the publish gate below.
+        errors.append("newsList 必須是完整版 14 則（台灣7+國際7）、重點版每區 4–7 則，或過渡期舊版 7 則")
 
     hosts = allowed_source_hosts()
     if len(news_list) == 7:
@@ -181,7 +182,7 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
                 errors.append(f"{prefix}.source.status 必須是非空字串")
             elif source["status"] != "verified" and not allow_unverified:
                 errors.append(f"{prefix} 來源尚未核對：status={source['status']!r}")
-            if require_open_license and len(news_list) == 14:
+            if require_open_license and len(news_list) != 7:
                 source_host = (urlparse(source.get("url", "")).hostname or "").lower().rstrip(".")
                 if not any(source_host == host or source_host.endswith("." + host) for host in OPEN_LICENSE_ALLOWED_SOURCE_HOSTS):
                     errors.append(f"{prefix}.source.url 不是開放授權白名單來源")
@@ -199,10 +200,11 @@ def validate(data: object, allow_unverified: bool = False) -> list[str]:
         elif editorial.get("verified") is not True and not allow_unverified:
             errors.append(f"{prefix} editorial.verified 必須為 true")
 
-    # redesign-v2 發布門檻（14 則新版才套用；舊版 7 則過渡顯示）。
+    # redesign-v2 發布門檻（新版才套用；舊版 7 則過渡顯示）。
     # publish_gate derives zone from source provenance and requires
-    # Taiwan 7 + international 7 plus complete, zone-consistent impact.
-    if len(news_list) == 14:
+    # each zone within 4-7 stories (full 7+7 or focused edition) plus
+    # complete, zone-consistent impact.
+    if len(news_list) != 7:
         try:
             from redesign_rules import publish_gate
             # Existing editions: template impact is hidden at display time,

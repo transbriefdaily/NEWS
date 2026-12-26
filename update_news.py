@@ -31,7 +31,7 @@ MAX_RETRIES = 2
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
-MAX_FALLBACK_STORIES = 6  # 補位超過 6 則就保留上一版，不降低品質門檻
+MAX_FALLBACK_STORIES = 6  # 補位工具函式上限（防護用）；2026-12-26 彈性門檻起，正式出刊路徑不再以歷史舊稿補位湊數，改以每區最低 ZONE_STORY_MIN 則判定
 TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 SOURCE_EN_NAMES = {
@@ -1005,6 +1005,7 @@ def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
     return _TOPIC_ALIASES.get(cat, "culture")
 
 ZONE_STORY_TARGET = 7
+ZONE_STORY_MIN = 4  # 彈性門檻（2026-12-26 站主批准）：每區最低 4 則重點版，低於 4 則才不出刊
 MAX_SOURCE_PER_ZONE = 2
 MAX_SOURCE_PER_EDITION = 3
 MAX_CATEGORY_PER_ZONE = 3
@@ -1556,16 +1557,20 @@ def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool =
 
     Regions are only where stories are fetched from, so there is no
     continent/Taiwan/China/Oceania quota any more. What must hold:
-    seven stories, at least five distinct topics, no topic or source
-    dominating, and stories from at least three continents so the
-    edition stays global. Geography labels must still be truthful.
+    each zone between ZONE_STORY_MIN and ZONE_STORY_TARGET stories
+    (flexible gate: full 7+7 when supply allows, focused edition down
+    to 4 per zone, never padded with old stories), at least five
+    distinct topics, no topic or source dominating, and stories from
+    at least three continents so the edition stays global. Geography
+    labels must still be truthful.
     """
-    if len(stories) != 14:
-        raise RuntimeError(f"本版必須是 14 則新聞（台灣7+國際7），目前 {len(stories)} 則")
     tw_n = sum(1 for s in stories if zone_of_story(s) == "taiwan")
     intl_n = sum(1 for s in stories if zone_of_story(s) == "international")
-    if tw_n != 7 or intl_n != 7:
-        raise RuntimeError(f"分區必須台灣7+國際7，目前台灣 {tw_n} 則、國際 {intl_n} 則")
+    if not (ZONE_STORY_MIN <= tw_n <= ZONE_STORY_TARGET
+            and ZONE_STORY_MIN <= intl_n <= ZONE_STORY_TARGET):
+        raise RuntimeError(
+            f"分區必須每區 {ZONE_STORY_MIN}–{ZONE_STORY_TARGET} 則"
+            f"（目標 {ZONE_STORY_TARGET} 則），目前台灣 {tw_n} 則、國際 {intl_n} 則")
     for index, story in enumerate(stories, 1):
         zone = zone_of_story(story)
         if story.get("zone") in ("taiwan", "international") and story["zone"] != zone:
@@ -2050,10 +2055,11 @@ def main() -> int:
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
     articles = collect_diverse_articles()
-    if len(articles) < 14:
+    if len(articles) < ZONE_STORY_MIN * 2:
         print(
-            f"INFO: 可用白名單來源只有 {len(articles)}/14 則；"
-            "由昨天開始依日期往更早歷史新聞補位。"
+            f"INFO: 可用白名單來源只有 {len(articles)} 則，"
+            f"低於每區最低 {ZONE_STORY_MIN} 則的總量門檻；"
+            "僅以現有候選走降級模板，仍須通過每區最低則數門檻才出刊。"
         )
         generated = {}
         stories = []
@@ -2250,36 +2256,29 @@ def main() -> int:
         deduped_stories.append(story)
     enriched_stories = deduped_stories
 
+    # 彈性門檻（2026-12-26 站主批准）：每區以本時段新稿判定，目標 7 則、
+    # 最低 4 則（重點版）；任一區低於 4 則才保留上一版。不再以歷史舊稿
+    # 補位湊數——有幾則合格新稿就出幾則，內容比數量重要。
     fallback_stories: list[dict[str, Any]] = []
-    if len(enriched_stories) < 14 - MAX_FALLBACK_STORIES:
+    _tw_fresh = sum(1 for s in enriched_stories if zone_of_story(s) == "taiwan")
+    _intl_fresh = len(enriched_stories) - _tw_fresh
+    if _tw_fresh < ZONE_STORY_MIN or _intl_fresh < ZONE_STORY_MIN:
         print(
-            f"WARN: 新新聞只有 {len(enriched_stories)}/14 則，補位需超過上限 "
-            f"{MAX_FALLBACK_STORIES} 則，本時段保留上一版，不降低品質門檻。"
+            f"WARN: 本時段新稿台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則，"
+            f"未達每區最低 {ZONE_STORY_MIN} 則；本時段保留上一版，"
+            "不拿舊稿補位灌水，等待下個時段重新嘗試。"
         )
         return 1
     if len(enriched_stories) < 14:
-        fallback_stories = load_recent_fallback_stories(
-            today_str,
-            enriched_stories,
-            14 - len(enriched_stories),
-        )
-        enriched_stories.extend(fallback_stories)
-        if fallback_stories:
-            print(
-                f"WARN: 已從昨天開始往更早日期，使用尚未補位過的新聞補位 "
-                f"{len(fallback_stories)} 則"
-            )
-    if len(enriched_stories) < 14:
         print(
-            f"INFO: 新抓取與昨日／前日歷史補位後只有 {len(enriched_stories)}/14 則；"
-            "本時段保留上一版，等待下個時段重新嘗試。"
+            f"INFO: 本版為重點版：台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則"
+            "（完整版目標 7+7），以實際新稿出刊，不補位湊數。"
         )
-        return 1
 
     try:
         validate_editorial_set(enriched_stories, allow_degraded=any(s.get('degraded') for s in enriched_stories))
     except RuntimeError as exc:
-        print(f"WARN: 14 則新抓取新聞未通過完整編輯驗證：{exc}")
+        print(f"WARN: 新抓取新聞未通過完整編輯驗證：{exc}")
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
         return 1
 
@@ -2298,7 +2297,7 @@ def main() -> int:
         if item.get("sourceId") == "nasa"
     )
     if nasa_count > 1:
-        print("WARN: 本次 14 則新聞超過 NASA 每版最多一則的限制")
+        print("WARN: 本次新聞超過 NASA 每版最多一則的限制")
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
         return 1
 
@@ -2454,9 +2453,14 @@ def main() -> int:
         "scheduleSlots": __import__("safeguards").SCHEDULE_SLOTS,
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
+        "editionSize": (
+            "full" if _tw_fresh == ZONE_STORY_TARGET and _intl_fresh == ZONE_STORY_TARGET
+            else "focused"
+        ),
         "fallbackNote": (
             "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
-            if fallback_stories else "本版 14 則新聞均為本次時段新抓取並通過完整驗證。"
+            if fallback_stories else
+            f"本版 {len(enriched_stories)} 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。"
         ),
     }
     atomic_write_json(NEWS_JSON_PATH, news_payload)
