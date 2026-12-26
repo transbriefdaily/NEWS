@@ -320,11 +320,14 @@ def generate_story(
     )
 
 
+ZONE_MIN_STORIES = 4  # 彈性門檻（2026-12-26 站主批准）：每區最低則數，目標仍為 7
+
+
 @dataclass
 class ZoneResult:
     stories: list[dict[str, Any]]
     failures: list[dict[str, Any]]
-    publishable: bool  # 恰好 7 則合格才可進正式版次
+    publishable: bool  # 每區 ZONE_MIN_STORIES–target 則合格即可進正式版次（重點版/完整版）
     # 降級成功出刊的紀錄與 failures 分開，避免把成功誤讀成失敗。
     degraded: list[dict[str, Any]] = field(default_factory=list)
 
@@ -414,7 +417,8 @@ def generate_zone(
                              "reason": reason,
                              "note": "已降級模板出刊（Gemini 未產出合格內容）"})
     return ZoneResult(stories=stories, failures=failures,
-                      publishable=len(stories) == target, degraded=degraded)
+                      publishable=ZONE_MIN_STORIES <= len(stories) <= target,
+                      degraded=degraded)
 
 # --- 降級模板：Gemini 沒回應時以來源資料照標準格式填欄，不等、不捏造 ---
 # 分類關鍵字分中英：中文用子字串比對；英文必須詞界比對，避免 "said" 誤中 "ai"。

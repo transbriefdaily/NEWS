@@ -50,8 +50,8 @@ def run_sources(out: Path, sources_path: str) -> dict:
         "sourceOk": sum(1 for h in health if h["status"]=="ok"),
         "sourceFailed": [ {"sourceId":h["sourceId"],"zone":h["zone"],"error":h.get("error","")} for h in health if h["status"]!="ok"],
         "counts": pool["counts"],
-        "passed": pool["counts"]["taiwan"]>=7 and pool["counts"]["international"]>=7,
-        "note": "GitHub 環境真實抓取；合格候選台灣與國際各至少7才算供稿足夠",
+        "passed": pool["counts"]["taiwan"]>=4 and pool["counts"]["international"]>=4,
+        "note": "GitHub 環境真實抓取；合格候選台灣與國際各至少4則可出重點版（7則為完整版目標）",
     }
     _write(out, "candidates.json", pool)
     _write(out, "source-health.json", {"summary": summary, "health": health})
@@ -127,6 +127,7 @@ def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
         "taiwanStories":len(results["taiwan"]["stories"]),
         "internationalStories":len(results["international"]["stories"]),
         "degradedStories":sum(1 for z in results.values() for st in z["stories"] if st.get("generationMode")=="template_fallback"),
+        "editionSize":("full" if len(results["taiwan"]["stories"])==7 and len(results["international"]["stories"])==7 else "focused"),
         "passed":results["taiwan"]["publishable"] and results["international"]["publishable"],
         "note":"真實 Gemini 一版驗證，只產 artifact，不上正式站；Gemini未回應以標準格式模板降級填欄，格式不變"}
     _write(out,"edition.json",{"editionId":edition_id,"taiwan":results["taiwan"]["stories"],
