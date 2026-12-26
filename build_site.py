@@ -750,7 +750,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html", "guides.html", "guide-1.html"]
+    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html", "impact.html", "guides.html", "guide-1.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
