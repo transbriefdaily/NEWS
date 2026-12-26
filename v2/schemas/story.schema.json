@@ -209,6 +209,13 @@
       "type": "string",
       "minLength": 1
     },
+    "fromStockpile": {
+      "type": "boolean"
+    },
+    "stockId": {
+      "type": "string",
+      "minLength": 1
+    },
     "usedSourceIds": {
       "type": "array",
       "items": {

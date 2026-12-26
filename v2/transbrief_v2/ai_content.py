@@ -361,6 +361,8 @@ class ZoneResult:
     publishable: bool  # 每區 ZONE_MIN_STORIES–target 則合格即可進正式版次（重點版/完整版）
     # 降級成功出刊的紀錄與 failures 分開，避免把成功誤讀成失敗。
     degraded: list[dict[str, Any]] = field(default_factory=list)
+    # 常備庫存補版實際用到的 stockId（呼叫端負責 mark_used 落帳）。
+    stockpile_used: list[str] = field(default_factory=list)
 
 
 def generate_zone(
@@ -374,6 +376,8 @@ def generate_zone(
     target: int = 7,
     time_budget_seconds: float = 600.0,
     now: datetime | None = None,
+    stockpile_entries: Sequence[Mapping[str, Any]] | None = None,
+    published_history: Sequence[Mapping[str, Any]] = (),
 ) -> ZoneResult:
     """台灣/國際分開產生；單則失敗只記失敗並換下一候選，不拖垮整區、不降門檻。"""
     deadline = policy.clock() + time_budget_seconds
@@ -447,9 +451,43 @@ def generate_zone(
             degraded.append({"candidateId": candidate.get("candidateId"),
                              "reason": reason,
                              "note": "已降級模板出刊（Gemini 未產出合格內容）"})
+    # 常備庫存補版（連假/缺稿模式）：本區新稿不足最低則數時自動觸發，
+    # 只補到 ZONE_MIN_STORIES，不墊高到 target。庫存稿照常過
+    # content_errors、validate_story 與每區來源/分類上限；國際區庫存稿
+    # 的台灣影響沿用降級模板規則（寫不出路徑即 kind=none 隱藏）。
+    stockpile_used: list[str] = []
+    if len(stories) < ZONE_MIN_STORIES and stockpile_entries:
+        from . import stockpile as _stockpile
+        today = (now or datetime.now(timezone.utc)).date().isoformat()
+        history = list(published_history) + list(stories)
+        for entry in _stockpile.eligible_entries(stockpile_entries, zone,
+                                                  history, today):
+            if len(stories) >= ZONE_MIN_STORIES:
+                break
+            cand = entry.get("candidate") or {}
+            source = sources.get(str(cand.get("sourceId")))
+            if source is None:
+                continue
+            ai = template_fill(cand, source, reason="no_response")
+            if content_errors(ai, cand, source):
+                continue
+            story = assemble_story(
+                ai, cand, source, edition_id=edition_id,
+                story_id=f"{edition_id}-{zone}-stock-{len(stockpile_used) + 1}",
+                now=now)
+            story["generationMode"] = "stockpile"
+            story["fromStockpile"] = True
+            story["stockId"] = entry.get("stockId")
+            if zone_cap_errors(stories + [story]):
+                continue
+            errs = validate_story(story, candidate=cand, sources=sources, now=now)
+            if errs:
+                continue
+            stories.append(story)
+            stockpile_used.append(str(entry.get("stockId") or ""))
     return ZoneResult(stories=stories, failures=failures,
                       publishable=ZONE_MIN_STORIES <= len(stories) <= target,
-                      degraded=degraded)
+                      degraded=degraded, stockpile_used=stockpile_used)
 
 # --- 降級模板：Gemini 沒回應時以來源資料照標準格式填欄，不等、不捏造 ---
 # 分類關鍵字分中英：中文用子字串比對；英文必須詞界比對，避免 "said" 誤中 "ai"。
