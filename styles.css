@@ -234,3 +234,48 @@ body.has-player{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .newsletter-privacy{color:var(--muted);font-size:.72rem;line-height:1.6;margin:8px 0 0}
 .editorial-analysis{border-left:3px solid #7dd3fc;padding-left:10px}
 .editorial-label{color:#7dd3fc;font-size:.78rem}
+
+/* 民生指南（2026-12-27 上線；版面照測試站定稿移植） */
+.expand-more-arrow{display:grid;place-items:center;flex:0 0 auto;width:32px;height:32px;border:1px solid rgba(255,189,46,.65);border-radius:50%;transition:transform .25s ease}
+.expand-more-arrow svg{display:block}
+@media(prefers-reduced-motion:reduce){.expand-more-arrow{transition:none}}
+.eg-intro{max-width:760px;margin:18px 0 0;color:#dbe7f5;font-size:1.06rem;line-height:1.8}
+.eg-card{margin-top:26px}
+.eg-card h3 a{text-decoration:none}
+.eg-card h3 a:hover{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.eg-read{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-top:14px;color:var(--gold);font-weight:800;font-size:.9rem;text-decoration:none}
+.eg-read .eg-read-text{text-decoration:underline;text-underline-offset:4px}
+.eg-read:hover .eg-read-text{color:#ffd978}
+.eg-article{padding-top:6px}
+.eg-updated{margin:0 0 6px;color:var(--muted);font-size:.88rem}
+.eg-article h2{margin:34px 0 14px;font:800 clamp(1.45rem,3vw,2rem)/1.35 Georgia,"Noto Serif TC",serif;color:var(--gold)}
+.eg-article h3{margin:24px 0 10px;font:800 1.18rem/1.5 Georgia,"Noto Serif TC",serif;color:var(--text)}
+.eg-article p{line-height:1.9}
+.eg-article ul,.eg-article ol{margin:10px 0 16px;padding-left:1.5em;line-height:1.85}
+.eg-article li{margin:6px 0}
+.eg-callout{margin:20px 0;padding:18px 20px;border:1px solid rgba(255,189,46,.5);border-radius:14px;background:rgba(255,189,46,.08)}
+.eg-callout-label{margin:0 0 6px;color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.1em}
+.eg-callout p{margin:0}
+.eg-table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0 20px;border:1px solid var(--line);border-radius:12px;background:rgba(14,38,68,.55)}
+.eg-table{width:100%;min-width:540px;border-collapse:collapse;font-size:.95rem}
+.eg-table th,.eg-table td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.65}
+.eg-table thead th{color:var(--gold);background:rgba(255,189,46,.09);white-space:nowrap}
+.eg-table tbody tr:last-child td{border-bottom:0}
+.eg-table td:first-child{white-space:nowrap;color:#dbe7f5;font-weight:700}
+.eg-faq{margin:0 0 18px}
+.eg-faq .eg-q{margin:0 0 4px;color:var(--gold);font-weight:800}
+.eg-faq p{margin:0}
+.eg-sources{margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.eg-sources a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.eg-sources a:hover{color:#ffd978}
+.eg-license{margin:2px 0 16px}
+.eg-fold-toggle{display:flex;align-items:center;gap:14px;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.eg-fold-toggle .expand-more-arrow{margin-left:auto}
+.eg-fold-toggle:hover .expand-more-arrow{background:rgba(255,189,46,.16)}
+.eg-fold-toggle:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.eg-fold-toggle[aria-expanded="true"] .expand-more-arrow{transform:rotate(180deg)}
+.eg-fold-body[hidden]{display:none}
+.eg-fold-body{animation:eg-more-in .28s ease}
+@keyframes eg-more-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.eg-fold-body{animation:none}}
+@media(max-width:520px){.eg-callout{padding:15px 16px}.eg-table{font-size:.9rem}.eg-table th,.eg-table td{padding:9px 12px}}

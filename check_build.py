@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlsplit
 REQUIRED_FILES = [
     "index.html", "taiwan.html", "international.html", "impact.html",
     "support.html", "yesterday.html", "today.html", "privacy.html",
+    "guides.html", "guide-1.html",
     "404.html", "feed.xml", "sitemap.xml", "robots.txt", "news.json",
     "app.js", "styles.css",
 ] + [f"news-{i}.html" for i in range(1, 15)]

@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "scripts": {
-    "build": "python3 build_site.py && rm -rf dist && mkdir -p dist && cp index.html taiwan.html international.html news-*.html impact.html support.html yesterday.html today.html privacy.html styles.css styles.min.css app.js app.min.js news.json robots.txt sitemap.xml feed.xml 404.html manus-routes.json dist/ && cp -r public dist/public && cp -r assets dist/assets",
+    "build": "python3 build_site.py && rm -rf dist && mkdir -p dist && cp index.html taiwan.html international.html news-*.html impact.html support.html yesterday.html today.html privacy.html guides.html guide-1.html styles.css styles.min.css app.js app.min.js news.json robots.txt sitemap.xml feed.xml 404.html manus-routes.json dist/ && cp -r public dist/public && cp -r assets dist/assets",
     "test": "python3 -m unittest discover -s tests && python3 validate_news.py news.json && python3 -m json.tool public/manus-routes.json >/dev/null"
   }
 }

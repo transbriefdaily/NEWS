@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"首頁"},{"path":"/taiwan.html","title":"台灣區"},{"path":"/international.html","title":"國際區"},{"path":"/today.html","title":"今日新聞"},{"path":"/yesterday.html","title":"昨日短片"},{"path":"/support.html","title":"支持"}]}
+{"routes":[{"path":"/","title":"首頁"},{"path":"/taiwan.html","title":"台灣區"},{"path":"/international.html","title":"國際區"},{"path":"/today.html","title":"今日新聞"},{"path":"/yesterday.html","title":"昨日短片"},{"path":"/support.html","title":"支持"},{"path":"/guides.html","title":"民生指南"}]}
