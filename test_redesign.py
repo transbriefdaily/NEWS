@@ -5,8 +5,22 @@ class T(unittest.TestCase):
     def setUp(self):
         with open('tests/fixtures/news14.json',encoding='utf-8') as f: self.d=json.load(f)
         self.s=self.d['newsList']
-    def test_gate(self): self.assertEqual(publish_gate(self.s),[])
-    def test_validate(self): self.assertEqual(validate(self.d),[])
+    def compliant_subset(self):
+        # news14.json 是 2026-12-26「每區每來源≤2、每分類≤2」新規則之前
+        # 的歷史版次（台灣區行政院4則），原樣保留供分區/鉤子/首頁測試；
+        # 門檻全清斷言改用依新規則裁切的合規子集（台灣4+國際7）。
+        kept=[]; counts={}
+        for s in self.s:
+            z=zone_of(s); sid=str(s.get('sourceId') or (s.get('source') or {}).get('id') or '')
+            cat=str((s.get('category') or {}).get('zh') or '')
+            c=counts.setdefault(z,{'s':{},'c':{}})
+            if c['s'].get(sid,0)>=2 or c['c'].get(cat,0)>=2: continue
+            c['s'][sid]=c['s'].get(sid,0)+1; c['c'][cat]=c['c'].get(cat,0)+1; kept.append(s)
+        return kept
+    def test_gate(self): self.assertEqual(publish_gate(self.compliant_subset()),[])
+    def test_validate(self):
+        d=json.loads(json.dumps(self.d)); d['newsList']=self.compliant_subset()
+        self.assertEqual(validate(d),[])
     def test_validate_legacy7_transition(self):
         with open('tests/fixtures/news7-legacy.json',encoding='utf-8') as f: legacy=json.load(f)
         self.assertEqual(len(legacy['newsList']),7)

@@ -24,7 +24,7 @@ from pathlib import Path
 from typing import Any
 
 import edition_ops
-from redesign_rules import normalize_zh_numbers
+from redesign_rules import normalize_zh_numbers, zone_concentration_errors
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
 MAX_RETRIES = 2
@@ -1164,7 +1164,7 @@ ZONE_STORY_TARGET = 7
 ZONE_STORY_MIN = 4  # 彈性門檻（2026-12-26 站主批准）：每區最低 4 則重點版，低於 4 則才不出刊
 MAX_SOURCE_PER_ZONE = 2
 MAX_SOURCE_PER_EDITION = 3
-MAX_CATEGORY_PER_ZONE = 3
+MAX_CATEGORY_PER_ZONE = 2  # 與出刊門檻一致（2026-12-26）：每區單一分類最多 2 則，選稿階段先擋，避免整版被門檻退回
 MAX_CATEGORY_PER_EDITION = 4
 GEMINI_ATTEMPTS_PER_ZONE = 8
 
@@ -1772,10 +1772,13 @@ def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool =
         raise RuntimeError(f"國際區無台灣影響欄位 {none_n} 則過多（上限3），換選有傳導路徑的新聞，不硬湊模板")
     if len(category_counts) < 5:
         raise RuntimeError(f"主題太集中：14 則至少要涵蓋 5 個主題（{category_counts}）")
-    if any(count > 3 for count in source_counts.values()):
-        raise RuntimeError(f"來源集中度過高：單一來源最多 3 則（{source_counts}）")
-    if any(count > 4 for count in category_counts.values()):
-        raise RuntimeError(f"主題集中度過高：單一主題最多 4 則（{category_counts}）")
+    # 單一來源／單一分類不得占滿一區（2026-12-26 站主規則）：每區每來源
+    # 最多 2 則、每區每分類最多 2 則，與 publish_gate／check_build 共用
+    # redesign_rules.zone_concentration_errors 同一套邏輯（取代舊版整版
+    # 來源 ≤3／主題 ≤4 的寬鬆檢查；主題 ≥5 下限保留不動）。
+    concentration_errors = zone_concentration_errors(stories)
+    if concentration_errors:
+        raise RuntimeError("；".join(concentration_errors))
     if len(continents) < 3:
         raise RuntimeError(f"來源地太集中：至少要來自 3 個洲（{sorted(continents)}）")
 
