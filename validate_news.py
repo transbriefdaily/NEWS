@@ -22,10 +22,12 @@ REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 # Approved source hosts for NEW 14-story editions (2026-12-24 license
 # cleanup): red sources (BBC, RNZ, ABC Australia, Australian Health,
 # Brazil gov.br, UN News, VOA) are removed and must never publish again.
+# 2026-12-27: Wikinews removed (site closed read-only, zero output);
+# EU Commission Press Corner added (green, CC BY 4.0), matching v2.
 # Keep in sync
 # with ALLOWED_SOURCE_HOSTS / SOURCE_LICENSE_METADATA in update_news.py.
 APPROVED_SOURCE_HOSTS = {
-    "en.wikinews.org", "zh.wikinews.org",
+    "ec.europa.eu", "commission.europa.eu",
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
     "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "motc.gov.tw", "moi.gov.tw", "fsc.gov.tw", "cbc.gov.tw",

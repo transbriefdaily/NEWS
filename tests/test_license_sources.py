@@ -74,12 +74,15 @@ class LicenseCleanupTest(unittest.TestCase):
         self.assertIn("資料來源：行政院（2026）〈測試標題〉", tw)
         self.assertIn("政府資料開放授權條款－第1版", tw)
         self.assertEqual(tw_url, "https://data.gov.tw/license")
-        wiki, wiki_url = un.source_license({
-            "sourceId": "wikinews_zh", "sourceName": "中文維基新聞", "title": "標題",
+        # 2026-12-27 遷移：Wikinews 已移除（站台關閉），CC BY 署名案例
+        # 改用同日收錄的 EU 執委會（CC BY 4.0），測試標的不變。
+        eu, eu_url = un.source_license({
+            "sourceId": "eu_commission", "sourceName": "European Commission",
+            "title": "標題",
         })
-        self.assertIn("CC BY", wiki)
-        self.assertIn("經摘要改寫", wiki)
-        self.assertIn("creativecommons.org", wiki_url)
+        self.assertIn("CC BY", eu)
+        self.assertIn("經摘要改寫", eu)
+        self.assertIn("commission.europa.eu", eu_url)
         nasa, _ = un.source_license({
             "sourceId": "nasa", "sourceName": "NASA", "title": "Launch",
         })

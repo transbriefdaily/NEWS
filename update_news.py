@@ -41,12 +41,8 @@ SOURCE_EN_NAMES = {
     "nstc": "National Science and Technology Council",
     "moa": "Ministry of Agriculture", "mol": "Ministry of Labor",
     "mohw": "Ministry of Health and Welfare", "moe": "Ministry of Education",
-    "wikinews_zh": "Chinese Wikinews", "wikinews_en": "English Wikinews",
-    "wikinews_oceania": "English Wikinews Oceania",
-    "wikinews_europe": "English Wikinews Europe",
-    "wikinews_africa": "English Wikinews Africa",
-    "wikinews_south_america": "English Wikinews South America",
     "nasa": "National Aeronautics and Space Administration",
+    "eu_commission": "European Commission",
     "state_dept": "U.S. Department of State",
     "noaa": "National Oceanic and Atmospheric Administration",
     "dol": "U.S. Department of Labor", "govuk": "United Kingdom Government",
@@ -56,10 +52,8 @@ SOURCE_EN_NAMES = {
 SOURCE_ZH_NAMES = {
     "tw_ey": "行政院", "moea": "經濟部", "nstc": "國家科學及技術委員會",
     "moa": "農業部", "mol": "勞動部", "mohw": "衛生福利部", "moe": "教育部",
-    "wikinews_zh": "中文維基新聞", "wikinews_en": "英文維基新聞",
-    "wikinews_oceania": "英文維基新聞大洋洲", "wikinews_europe": "英文維基新聞歐洲",
-    "wikinews_africa": "英文維基新聞非洲", "wikinews_south_america": "英文維基新聞南美洲",
     "nasa": "美國國家航空暨太空總署", "state_dept": "美國國務院",
+    "eu_commission": "歐盟執委會",
     "noaa": "美國國家海洋暨大氣總署", "dol": "美國勞工部",
     "govuk": "英國政府", "global_voices": "全球之聲",
     "beehive": "紐西蘭政府",
@@ -107,10 +101,12 @@ STOCKPILE_JSON_PATH = (
 # （RNZ、BBC、ABC Australia、澳洲衛生部、巴西 gov.br）；
 # UN News 於 2026-12-24 移除（站主決定不寄通知聯合國）；
 # VOA 於 2026-12-25 移除（官方條款限個人非商業使用）。
+# Wikinews 於 2026-12-27 移除（全站約 2026-05 起關閉唯讀、產量 0）；
+# 同日收錄 EU 執委會 Press Corner（綠燈 CC BY 4.0），目錄對齊驗證版。
 ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.nasa.gov", "nasa.gov",
     "www.state.gov", "state.gov",
-    "en.wikinews.org", "zh.wikinews.org",
+    "ec.europa.eu", "commission.europa.eu",
     "www.ey.gov.tw", "ey.gov.tw",
     "www.moea.gov.tw", "moea.gov.tw",
     "www.nstc.gov.tw", "nstc.gov.tw",
@@ -146,17 +142,15 @@ RED_LICENSE_HOSTS = {
 
 SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "tw_ey", "name": "行政院", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"},
-    {"id": "wikinews_zh", "name": "中文維基新聞", "category": "china", "region": "CN", "continent": "Asia", "url": "https://zh.wikinews.org/w/api.php?action=feedrecentchanges&feedformat=atom&namespace=0&limit=20"},
-    {"id": "wikinews_oceania", "name": "English Wikinews Oceania", "category": "oceania", "region": "AU", "continent": "Oceania", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Oceania&feed=atom&days=30&namespace=0"},
-    {"id": "wikinews_europe", "name": "English Wikinews Europe", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Europe&feed=atom&days=30&namespace=0"},
-    {"id": "wikinews_africa", "name": "English Wikinews Africa", "category": "africa", "region": "AF", "continent": "Africa", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:Africa&feed=atom&days=30&namespace=0"},
-    {"id": "wikinews_south_america", "name": "English Wikinews South America", "category": "south_america", "region": "SA", "continent": "South America", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChangesLinked&target=Portal:South_America&feed=atom&days=30&namespace=0"},
     {"id": "nasa", "name": "NASA", "category": "space", "region": "US", "continent": "North America", "url": "https://www.nasa.gov/news-release/feed/"},
     {"id": "state_dept", "name": "U.S. Department of State", "category": "diplomacy", "region": "US", "continent": "North America", "url": "https://www.state.gov/rss-feed/press-releases/feed/"},
     {"id": "noaa", "name": "NOAA", "category": "science", "region": "US", "continent": "North America", "url": "https://www.noaa.gov/rss.xml"},
     {"id": "dol", "name": "U.S. Department of Labor", "category": "economy", "region": "US", "continent": "North America", "url": "https://www.dol.gov/rss/releases.xml"},
-    {"id": "wikinews_en", "name": "English Wikinews", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://en.wikinews.org/w/index.php?title=Special:RecentChanges&feed=atom&days=30&namespace=0"},
     {"id": "govuk", "name": "GOV.UK", "category": "europe", "region": "GB", "continent": "Europe", "url": "https://www.gov.uk/search/news-and-communications.atom"},
+    # Added 2026-12-27（目錄對齊驗證版）：EU 執委會 Press Corner，
+    # 接法照驗證版 sources.json 的 eu_commission（RSS、國際區、
+    # 綠燈 CC BY 4.0，第三方素材除外）。
+    {"id": "eu_commission", "name": "European Commission", "category": "europe", "region": "EU", "continent": "Europe", "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en"},
     {"id": "global_voices", "name": "Global Voices", "category": "world", "region": "GLOBAL", "continent": "Global", "url": "https://globalvoices.org/feed/"},
     {"id": "beehive", "name": "Beehive (New Zealand Government)", "category": "oceania", "region": "NZ", "continent": "Oceania", "url": "https://www.beehive.govt.nz/rss.xml"},
     {"id": "moea", "name": "經濟部", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1"},
@@ -190,12 +184,12 @@ SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
                "motc", "moi", "fsc", "cbc", "cdc", "mof"],
     "asia": ["japan_mod"],
-    "china": ["wikinews_zh", "global_voices"],
-    "europe": ["govuk", "wikinews_europe", "wikinews_en", "global_voices"],
-    "africa": ["wikinews_africa", "wikinews_en", "global_voices"],
+    "china": ["global_voices"],
+    "europe": ["govuk", "eu_commission", "global_voices"],
+    "africa": ["global_voices"],
     "north_america": ["state_dept", "noaa", "dol", "nasa"],
-    "south_america": ["wikinews_south_america", "global_voices", "wikinews_en"],
-    "oceania": ["beehive", "wikinews_oceania", "global_voices"],
+    "south_america": ["global_voices"],
+    "oceania": ["beehive", "global_voices"],
 }
 
 # 每來源授權 metadata（2026-12-24 官方條款查證）。
@@ -228,18 +222,10 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
              "note": "RSS 頁限個人/非營利非商業與開放宣告矛盾，只用改寫版"},
     "mol": {**_TW_LICENSE, "tier": "yellow", "action": "facts_only",
             "note": "RSS 專頁「僅供閱讀」與開放宣告矛盾，只用改寫版"},
-    "wikinews_zh": {"tier": "green", "license_name": "CC BY 4.0（2025-01-30 前內容為 CC BY 2.5）",
-                    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hant", "action": "publish"},
-    "wikinews_en": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
-                    "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
-    "wikinews_oceania": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
-                         "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
-    "wikinews_europe": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
-                        "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
-    "wikinews_africa": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
-                        "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
-    "wikinews_south_america": {"tier": "green", "license_name": "CC BY 4.0（2024-12-16 前內容為 CC BY 2.5）",
-                               "license_url": "https://creativecommons.org/licenses/by/4.0/", "action": "publish"},
+    # 2026-12-27 收錄（對齊驗證版 eu_commission 登錄）：CC BY 4.0 署名，
+    # 第三方素材除外；授權頁照驗證版登錄的歐盟執委會法律聲明頁。
+    "eu_commission": {"tier": "green", "license_name": "CC BY 4.0（European Commission，第三方素材除外）",
+                      "license_url": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en", "action": "publish"},
     "nasa": {"tier": "green", "license_name": "NASA 公開資料（原則上無著作權，第三方素材除外）",
              "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/", "action": "publish"},
     "noaa": {"tier": "green", "license_name": "NOAA 公有領域（第三方素材除外）",
@@ -331,6 +317,7 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     "noaa": {"www.noaa.gov", "noaa.gov"},
     "dol": {"www.dol.gov", "dol.gov"},
     "govuk": {"www.gov.uk", "gov.uk"},
+    "eu_commission": {"ec.europa.eu", "commission.europa.eu"},
     "global_voices": {"globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org"},
     "beehive": {"www.beehive.govt.nz", "beehive.govt.nz"},
 }
@@ -985,8 +972,8 @@ def source_license(source: dict[str, Any]) -> tuple[str, str]:
     """具標示效力的授權文字＋授權條款連結（不是原文連結）。
 
     source 是候選 dict（sourceId/sourceName/title/publishedAt/author）
-    或 catalog dict（id/name）。台灣來源顯名＋第1版聲明；維基新聞
-    CC BY 三要素（標示＋授權連結＋標明改寫）；美國來源事實標示。
+    或 catalog dict（id/name）。台灣來源顯名＋第1版聲明；CC BY 來源
+    （歐盟執委會）三要素（標示＋授權連結＋標明改寫）；美國來源事實標示。
     """
     sid = str(source.get("sourceId") or source.get("id") or "")
     meta = license_metadata(sid)
@@ -1003,7 +990,7 @@ def source_license(source: dict[str, Any]) -> tuple[str, str]:
                 + f"{title_part}，{basis}；"
                   "本頁為 TransBrief 摘要改寫")
         return text, meta["license_url"]
-    if sid.startswith("wikinews"):
+    if sid == "eu_commission":
         return (f"來源：{name}{title_part}，{meta['license_name']}，經摘要改寫",
                 meta["license_url"])
     if sid == "global_voices":
@@ -1719,7 +1706,7 @@ def _resolve_continent(src: dict[str, str], item: dict[str, Any], zh_title: str,
         return "Asia"
     if re.search(r"古巴|cuba", text):
         return "North America"
-    if str(src.get("sourceId")) in {"tw_ey", "moea", "nstc", "moa", "wikinews_zh"}:
+    if str(src.get("sourceId")) in {"tw_ey", "moea", "nstc", "moa"}:
         return "Asia"
     ai_continent = str(item.get("continent") or "").strip()
     if ai_continent in _VALID_CONTINENTS:
@@ -1935,7 +1922,7 @@ def load_recent_fallback_stories(
     if not isinstance(archive, list):
         return []
     fallback_hosts = {
-        "en.wikinews.org", "zh.wikinews.org", "nstc.gov.tw",
+        "nstc.gov.tw",
         "ey.gov.tw", "moea.gov.tw", "moa.gov.tw", "mol.gov.tw",
         "mohw.gov.tw", "moe.gov.tw", "edu.tw", "nasa.gov", "noaa.gov",
         "state.gov", "dol.gov", "beehive.govt.nz", "gov.uk",
