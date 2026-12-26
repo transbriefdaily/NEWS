@@ -147,6 +147,36 @@ def dedupe(candidates, previous_urls=()):
         if title: seen.add(title)
         out.append(c)
     return out
+MAX_PER_ZONE_SOURCE = 2    # 每區單一來源上限（2026-12-26 站主規則）
+MAX_PER_ZONE_CATEGORY = 2  # 每區單一分類上限（2026-12-26 站主規則）
+def _story_source_id(story):
+    source = story.get("source")
+    return str(story.get("sourceId") or (source.get("id") if isinstance(source, dict) else "") or "").strip()
+def _story_category_zh(story):
+    cat = story.get("category")
+    if isinstance(cat, dict): return str(cat.get("zh") or "").strip()
+    return str(cat or "").strip()
+def zone_concentration_errors(stories):
+    """單一來源／單一分類不得占滿一區（2026-12-26 站主規則）：同一區內
+    同一來源最多 2 則、同一分類最多 2 則，每區分別計算。publish_gate、
+    validate_editorial_set、check_build 共用這一套邏輯，結果一致。"""
+    errors=[]
+    grouped={"taiwan":[],"international":[]}
+    for s in stories: grouped[zone_of(s)].append(s)
+    for zone, label in (("taiwan","台灣區"),("international","國際區")):
+        source_counts={}; category_counts={}
+        for s in grouped[zone]:
+            sid=_story_source_id(s)
+            if sid: source_counts[sid]=source_counts.get(sid,0)+1
+            cat=_story_category_zh(s)
+            if cat: category_counts[cat]=category_counts.get(cat,0)+1
+        for sid,count in source_counts.items():
+            if count>MAX_PER_ZONE_SOURCE:
+                errors.append(f"{label}來源集中度過高：{sid} 共 {count} 則，每區單一來源最多 {MAX_PER_ZONE_SOURCE} 則")
+        for cat,count in category_counts.items():
+            if count>MAX_PER_ZONE_CATEGORY:
+                errors.append(f"{label}分類集中度過高：{cat} 共 {count} 則，每區單一分類最多 {MAX_PER_ZONE_CATEGORY} 則")
+    return errors
 def publish_gate(stories, strict_impact_path=True):
     errors=[]
     tw,intl=split_zones(stories)
@@ -180,4 +210,5 @@ def publish_gate(stories, strict_impact_path=True):
         none_count=sum(1 for s in intl if str((s.get("impact") or {}).get("kind") or "")=="none" and not s.get("degraded"))
         if none_count>2:
             errors.append(f"國際區無台灣影響 {none_count} 則超過上限2則，應改選與台灣有關新聞")
+    errors.extend(zone_concentration_errors(stories))
     return errors

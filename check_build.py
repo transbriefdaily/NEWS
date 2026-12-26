@@ -151,6 +151,14 @@ def check(
                 )
             if not _impact_is_valid(story):
                 errors.append(f"第{index}則 impact 缺失或與{derived_zone}區不一致")
+        # 單一來源／單一分類不得占滿一區（2026-12-26 站主規則）：與
+        # publish_gate／validate_editorial_set 共用 redesign_rules 的
+        # zone_concentration_errors，每區每來源 ≤2、每區每分類 ≤2。
+        try:
+            from redesign_rules import zone_concentration_errors
+            errors.extend(zone_concentration_errors(dict_stories))
+        except Exception as exc:
+            errors.append(f"來源／分類集中度檢查失敗：{exc}")
 
     # Legacy 7-story editions only generate news-1..7; new editions
     # must ship all six pages plus one page per story (news-1..N).

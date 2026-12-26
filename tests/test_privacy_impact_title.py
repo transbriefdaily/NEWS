@@ -38,19 +38,36 @@ class TestPrivacyImpactTitle(unittest.TestCase):
                     s["impact"] = {"kind": "indirect", "relevant": True,
                         "zh": "透過國際貿易市場價格傳導，影響台灣進口成本。",
                         "en": "Transmitted to Taiwan through trade market prices and import costs."}
-        return stories
+        # 2026-12-26 新規則：每區每來源≤2、每分類≤2。repo 內現行版次
+        # 可能是新規則上線前的版次，建構合規版次時一併裁掉超額則數
+        # （每區仍保留至少 4 則，維持重點版下限）。
+        from redesign_rules import zone_of
+        kept, counts = [], {}
+        for s in stories:
+            z = zone_of(s)
+            sid = str(s.get("sourceId") or (s.get("source") or {}).get("id") or "")
+            cat = str((s.get("category") or {}).get("zh") or "")
+            c = counts.setdefault(z, {"s": {}, "c": {}})
+            if c["s"].get(sid, 0) >= 2 or c["c"].get(cat, 0) >= 2:
+                continue
+            c["s"][sid] = c["s"].get(sid, 0) + 1
+            c["c"][cat] = c["c"].get(cat, 0) + 1
+            kept.append(s)
+        return kept
 
     def test_compliant_edition_passes(self):
         self.assertEqual(publish_gate(self._stories()), [])
 
     def test_latin_title_rejected(self):
         stories = self._stories()
-        stories[8]["title"]["zh"] = "竹製樂器Tirudui ped文化傳承"
+        stories[-1]["title"]["zh"] = "竹製樂器Tirudui ped文化傳承"
         self.assertTrue(any("中文標題混英文" in e for e in publish_gate(stories)))
 
     def test_too_many_none_rejected(self):
         stories = self._stories()
-        for s in stories[7:10]:
+        # 重點版則數浮動，改為把國際區全數改成 none（至少 4 則 > 上限 2）。
+        from redesign_rules import zone_of
+        for s in [x for x in stories if zone_of(x) == "international"]:
             s["impact"] = {"kind": "none", "relevant": False,
                 "zh": "與台灣無直接傳導路徑。", "en": "No direct path to Taiwan."}
         self.assertTrue(any("超過上限2則" in e for e in publish_gate(stories)))

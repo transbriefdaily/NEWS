@@ -88,14 +88,32 @@ class LicenseCleanupTest(unittest.TestCase):
 
     def test_publish_gate_blocks_red(self):
         data = json.loads((ROOT / "tests/fixtures/news14.json").read_text(encoding="utf-8"))
-        stories = copy.deepcopy(data["newsList"])
+        # news14.json 是 2026-12-26「每區每來源≤2、每分類≤2」新規則之前
+        # 的歷史版次；紅燈斷言改用依新規則裁切的合規子集，基準先全清，
+        # 再驗證換上紅燈來源會被擋（本測試標的：授權紅燈，不是集中度）。
+        from redesign_rules import zone_of
+        kept = []
+        counts = {}
+        for s in copy.deepcopy(data["newsList"]):
+            z = zone_of(s)
+            sid = str(s.get("sourceId") or (s.get("source") or {}).get("id") or "")
+            cat = str((s.get("category") or {}).get("zh") or "")
+            c = counts.setdefault(z, {"s": {}, "c": {}})
+            if c["s"].get(sid, 0) >= 2 or c["c"].get(cat, 0) >= 2:
+                continue
+            c["s"][sid] = c["s"].get(sid, 0) + 1
+            c["c"][cat] = c["c"].get(cat, 0) + 1
+            kept.append(s)
+        stories = kept
         self.assertEqual(publish_gate(stories), [])
-        voa_stories = copy.deepcopy(data["newsList"])
-        voa_stories[7]["sourceId"] = "voa"
-        voa_stories[7]["url"] = "https://www.voanews.com/a/example"
+        intl_idx = next(i for i, s in enumerate(stories)
+                        if zone_of(s) == "international")
+        voa_stories = copy.deepcopy(stories)
+        voa_stories[intl_idx]["sourceId"] = "voa"
+        voa_stories[intl_idx]["url"] = "https://www.voanews.com/a/example"
         self.assertTrue(any("紅燈" in e for e in publish_gate(voa_stories)))
-        stories[7]["sourceId"] = "rnz_oceania"
-        stories[7]["url"] = "https://www.rnz.co.nz/news/example"
+        stories[intl_idx]["sourceId"] = "rnz_oceania"
+        stories[intl_idx]["url"] = "https://www.rnz.co.nz/news/example"
         errors = publish_gate(stories)
         self.assertTrue(any("紅燈" in e for e in errors), errors)
 

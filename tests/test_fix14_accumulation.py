@@ -241,8 +241,10 @@ class CallModelZoneTests(unittest.TestCase):
 
         result, _ = self.run_call(articles, handler)
         taiwan_stories = [s for s in result["stories"] if s["zone"] == "taiwan"]
-        # Same source cap 2 and same category cap 3 per zone.
-        self.assertEqual(len(taiwan_stories), 3)
+        # 每區單一來源上限 2、單一分類上限 2（2026-12-26 起分類上限由 3
+        # 收緊為 2，與出刊門檻一致；斷言隨新上限語意遷移，擋下行為不變）：
+        # 7 則同來源同分類候選只收 2 則，其餘同分類候選也被分類上限擋下。
+        self.assertEqual(len(taiwan_stories), 2)
         self.assertEqual(sum(s["sourceId"] == "same_source" for s in taiwan_stories), 2)
 
 
