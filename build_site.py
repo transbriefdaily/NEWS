@@ -146,7 +146,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
+    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持"), ("guides", "guides.html", "民生指南")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""
@@ -187,7 +187,7 @@ def player_html() -> str:
 def page_shell(title: str, description: str, body: str, active: str, path: str, edition_date: str, extra_structured_data: str = "") -> str:
     public_url = PUBLIC_ORIGIN if path == "/" else f"{PUBLIC_ORIGIN}{path.lstrip('/')}"
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"
-    og_type = "article" if active.startswith("news-") else "website"
+    og_type = "article" if active.startswith("news-") or path.startswith("/guide-") else "website"
     organization_json = json.dumps(
         {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "logo": f"{PUBLIC_ORIGIN}assets/images/icon-128.webp", "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/", "https://transbriefdaily.substack.com"]},
         ensure_ascii=False,
@@ -468,6 +468,254 @@ def render_privacy(data: dict) -> str:
     return page_shell("隱私政策 Privacy Policy｜譯界簡報 TransBrief", "譯界簡報 TransBrief 隱私政策：GA4、cookie、電子報與聯絡方式。", body, "privacy", "/privacy.html", data["editionDate"])
 
 
+# --- 民生指南（2026-12-27 上線；版面照測試站定稿移植，欄名用「民生指南」） ---
+GUIDE_TITLE = "普發 NT$10,000 元懶人包：2027 年 1 月 20 日預登記、1 月 26 日首批入帳"
+GUIDE_INTRO = "民生問題一次講清楚，附上官方來源，有新消息就更新。第一篇：普發一萬元懶人包。"
+GUIDE_SUMMARY = "財政部已公布初步時程。符合資格者每人可領 NT$10,000 元；登記入帳預登記為 2027 年 1 月 20 日至 1 月 24 日，依身分證字號或居留證號尾數分流，1 月 25 日起全面開放；首批入帳日為 1 月 26 日。現在尚未開放領取，官方登記網站也尚未公布，請不要提前在來路不明的網站填資料。"
+GUIDE_DESCRIPTION = "普發一萬元懶人包：誰可以領、5 種領取方式、2027 年 1 月 20 日預登記與 1 月 26 日首批入帳時程、防詐提醒與官方來源，一次看懂。譯界簡報 TransBrief 民生指南。"
+GUIDE_LIST_DESCRIPTION = "民生指南：民生問題一次講清楚，附上官方來源，有新消息就更新。第一篇：普發一萬元懶人包。"
+GUIDE_DATE_LABEL = "2026/12/26 21:30（台灣時間）"
+GUIDE_PUBLISHED_ISO = "2026-12-26T21:30:00+08:00"
+GUIDE_SOURCE_NAME = "財政部、行政院、刑事警察局等政府機關"
+GUIDE_LICENSE_SOURCE = {
+    "id": "guide",
+    "license": "本專題由譯界簡報 TransBrief 自行整理撰寫。文中事實資料引用財政部、行政院、內政部警政署刑事警察局等政府機關公開資訊；政府資料依『政府資料開放授權條款』使用。本站自撰內容歡迎註明出處『譯界簡報 TransBrief』後分享；引用內容之權利仍屬各原機關所有。",
+    "attribution": "",
+    "licenseUrl": "https://data.gov.tw/license",
+    "url": "",
+}
+
+GUIDE_MAIN_HTML = """<div class="eg-callout"><p class="eg-callout-label">先講結論</p><p>財政部已公布初步時程。符合資格者每人可領 NT$10,000 元；登記入帳預登記為 2027 年 1 月 20 日至 1 月 24 日，依身分證字號或居留證號尾數分流，1 月 25 日起全面開放；首批入帳日為 1 月 26 日。現在尚未開放領取，官方登記網站也尚未公布，請不要提前在來路不明的網站填資料。</p></div>
+<h2>一、重要時程先看懂</h2>
+<div class="eg-table-scroll"><table class="eg-table"><thead><tr><th scope="col">日期</th><th scope="col">事項</th></tr></thead><tbody>
+<tr><td>2027 年 1 月 8 日至 1 月 12 日</td><td>特定偏鄉地區辦理造冊登記</td></tr>
+<tr><td>2027 年 1 月 20 日至 1 月 24 日</td><td>登記入帳預登記，依身分證字號或居留證號尾數分流</td></tr>
+<tr><td>2027 年 1 月 25 日起</td><td>登記入帳全面開放</td></tr>
+<tr><td>2027 年 1 月 26 日</td><td>首批入帳；完成偏鄉造冊登記者也自這天起開放領取</td></tr>
+<tr><td>2027 年 2 月 15 日起</td><td>ATM 領現開放</td></tr>
+<tr><td>2027 年 2 月 22 日起</td><td>郵局領現開放</td></tr>
+<tr><td>2027 年 8 月 31 日</td><td>一般民眾領取期限，依財政部目前規劃</td></tr>
+<tr><td>2028 年 1 月 31 日</td><td>2027 年 8 月 1 日至 12 月 31 日出生新生兒的領取期限，依財政部目前規劃</td></tr>
+</tbody></table></div>
+<p>財政部把上述時程稱為「初步規劃」。立法院已於 2026 年 12 月 18 日通過決議，同意 2027 年度中央政府總預算案中的普發現金預算先行動支；行政院於 2026 年 12 月 23 日接獲同意函。登記網站何時啟動、登記細節如何辦理，行政院預計於 2027 年 1 月上旬再召開記者會說明。</p>
+<h2>二、誰可以領？</h2>
+<p>財政部目前公布的領取資格，原則上比照 2023 年及 2025 年普發現金方式，包括：</p>
+<ul>
+<li>國內現有戶籍國民。</li>
+<li>取得居留許可的無戶籍國民。</li>
+<li>取得永久居留許可的外國人。</li>
+<li>大陸地區、港澳或外國人，為我國國民的配偶並取得居留許可者。</li>
+<li>政府機關因公派駐國外人員，及其具我國國籍的眷屬。</li>
+<li>2027 年 12 月 31 日前在國內出生的新生兒，依財政部規劃納入發放對象。</li>
+</ul>
+<p>這次普發現金預算為 NT$235,700,000,000 元，發放金額為每人 NT$10,000 元。</p>
+<div class="eg-callout"><p class="eg-callout-label">還沒公布的部分</p><p>本輪「直接入帳」的完整適用對象名單、登記時要填哪些資料、預登記尾數分流對照表，財政部在 2026 年 12 月 23 日的新聞稿中尚未逐項公布。要等行政院 2027 年 1 月上旬的正式說明，不要先用過去年度的資料自行推定這一輪的細節。</p></div>
+<h2>三、5 種領取方式</h2>
+<h3>1. 登記入帳</h3>
+<ul>
+<li>2027 年 1 月 20 日至 1 月 24 日先開放預登記，並依身分證字號或居留證號尾數分流。</li>
+<li>2027 年 1 月 25 日起全面開放登記入帳。</li>
+<li>在 1 月 20 日至 1 月 24 日完成預登記者，列入 1 月 26 日首批入帳。</li>
+<li>官方登記網站尚未公布。在財政部或行政院正式公布前，不要點選簡訊、LINE、社群貼文或陌生網站提供的「提前登記」連結。</li>
+</ul>
+<h3>2. 直接入帳</h3>
+<ul>
+<li>財政部已公布，首批入帳對象包含直接入帳民眾，入帳日為 2027 年 1 月 26 日。</li>
+<li>本輪直接入帳的完整適用對象與作業細節尚未公布，請等行政院 2027 年 1 月上旬的正式說明。</li>
+</ul>
+<h3>3. ATM 領現</h3>
+<ul>
+<li>預計自 2027 年 2 月 15 日起開放。</li>
+<li>可使用哪些金融機構、ATM 機臺與操作方式，等官方後續公告。</li>
+</ul>
+<h3>4. 郵局領現</h3>
+<ul>
+<li>預計自 2027 年 2 月 22 日起開放。</li>
+<li>臨櫃要帶的文件與代領規定，等官方後續公告。</li>
+</ul>
+<h3>5. 造冊發放</h3>
+<ul>
+<li>特定偏鄉地區先於 2027 年 1 月 8 日至 1 月 12 日辦理造冊登記。</li>
+<li>完成造冊登記者，自 2027 年 1 月 26 日起開放領取。</li>
+<li>哪些地區與指定地點適用造冊發放，等官方後續公告。</li>
+</ul>
+<h2>四、現在可以先做什麼？</h2>
+<ul>
+<li>先記住 3 個日期：2027 年 1 月 20 日預登記開始、1 月 25 日全面開放登記、1 月 26 日首批入帳。</li>
+<li>等行政院公布官方登記網站後，再從財政部或行政院官方網站進入，不要從陌生訊息附的連結進入。</li>
+<li>如果想在農曆春節前收到款項，財政部建議多利用「登記入帳」，不必出門排隊。</li>
+<li>不要提前把身分證字號、銀行帳號、信用卡資料、銀行密碼或簡訊驗證碼交給任何自稱可以「提前登記」的人或網站。</li>
+</ul>
+<h2>五、防詐提醒：政府不會這樣要你的資料</h2>
+<p>刑事警察局提醒，詐騙集團可能假冒政府機關，透過簡訊、LINE 或社群平台散布「提前登記」、「確認領取資格」、「補填帳戶資料」或「逾期未領取」等訊息，再用假網站騙取個資與金融資料。</p>
+<p>請記住以下原則：</p>
+<ul>
+<li><strong>不點擊不明連結：</strong>收到宣稱可提前登記、查詢資格或領取現金的訊息，先到政府官方網站查證，不要直接點訊息裡的網址。</li>
+<li><strong>不提供個人及金融資料：</strong>不要依照陌生訊息指示，輸入身分證字號、銀行帳號、信用卡資料或簡訊驗證碼。</li>
+<li><strong>不依指示操作 ATM 或網路銀行：</strong>政府不會要求民眾透過 ATM 解除分期付款、設定約定帳戶或轉帳，也不會要求提供銀行密碼或驗證碼才能領取現金。</li>
+<li><strong>政府不會主動通知你去登錄：</strong>財政部歷次官方防詐提醒均指出，政府不會主動發送簡訊或電子郵件通知領錢或登錄，也不會主動以電話要求民眾到 ATM 或使用網路銀行操作轉帳。</li>
+<li><strong>只認正式公布的官方網站：</strong>這一輪普發現金的唯一官方網站目前尚未公布。任何在官方公布前就要求你登記、填帳號或繳費的網站與訊息，都應先停下來查證。</li>
+<li><strong>有疑問打 165：</strong>遇到可疑網站、簡訊或電話，撥打 165 反詐騙專線。若已提供個人或金融資料，刑事警察局提醒應立即聯繫銀行處理，並儘速向警方報案。</li>
+</ul>
+<h2>六、常見問題</h2>
+<div class="eg-faq"><p class="eg-q">現在就可以登記了嗎？</p><p>不行。財政部表示目前尚未開放領取，預登記要到 2027 年 1 月 20 日才開始，而且官方登記網站尚未公布。</p></div>
+<div class="eg-faq"><p class="eg-q">預登記只有 1 月 20 日一天嗎？</p><p>不是。預登記期間是 2027 年 1 月 20 日至 1 月 24 日，期間依身分證字號或居留證號尾數分流；1 月 25 日起全面開放登記入帳。</p></div>
+<div class="eg-faq"><p class="eg-q">1 月 26 日一定領得到嗎？</p><p>財政部公布的首批入帳對象，包括 1 月 20 日至 1 月 24 日完成預登記者，以及直接入帳民眾，款項將於 1 月 26 日當日入帳。完成偏鄉造冊登記者，也自 1 月 26 日起開放領取。</p></div>
+<div class="eg-faq"><p class="eg-q">不想上網登記，可以領現金嗎？</p><p>可以等後續管道：ATM 領現預計 2027 年 2 月 15 日開放，郵局領現預計 2 月 22 日開放。詳細操作與文件規定仍要等官方公告。</p></div>
+<div class="eg-faq"><p class="eg-q">官方登記網站是哪一個？</p><p>尚未公布。行政院預計於 2027 年 1 月上旬說明相關細節及登記網站啟動事宜。在正式公布前，不要使用搜尋廣告、簡訊或社群訊息提供的登記網址。</p></div>
+<div class="eg-faq"><p class="eg-q">直接入帳有哪些人適用？</p><p>財政部只公布首批入帳包含直接入帳民眾，尚未在這次新聞稿逐項公布本輪完整適用名單。請等行政院 2027 年 1 月上旬的正式說明，不要直接把過去年度名單當成本輪最終名單。</p></div>"""
+GUIDE_FACTS_HTML = """<h3>關鍵事實對照</h3>
+<ol>
+<li>每人 NT$10,000 元、預算 NT$235,700,000,000 元——財政部 2026 年 10 月 8 日新聞稿：普發現金每人 1 萬元，歲出編列 2,357 億元。來源：財政部全球資訊網。</li>
+<li>領取資格——財政部 2026 年 10 月 8 日新聞稿列出：國內現有戶籍國民、取得居留許可的無戶籍國民、取得永久居留許可的外國人、大陸地區／港澳／外國人為我國國民配偶並取得居留許可、政府機關因公派駐國外人員及其具我國國籍眷屬。同稿規劃將 2027 年 12 月 31 日前國內出生新生兒納入發放對象。來源：財政部全球資訊網。</li>
+<li>一般領取期限與新生兒期限——財政部 2026 年 10 月 8 日新聞稿：一般民眾原則可領取至 2027 年 8 月 31 日；2027 年 8 月 1 日至 12 月 31 日出生新生兒，領取期限至 2028 年 1 月 31 日。來源：財政部全球資訊網。</li>
+<li>預登記、全面開放與首批入帳——財政部 2026 年 12 月 23 日新聞稿：2027 年 1 月 20 日至 1 月 24 日開放登記網站預登記並依證號尾數分流，1 月 25 日起全面開放登記入帳，1 月 26 日為首批入帳日。同稿指出，首批包含預登記與直接入帳民眾；完成偏鄉造冊登記者自 1 月 26 日起開放領取。來源：財政部全球資訊網。</li>
+<li>ATM 與郵局領現日期——財政部 2026 年 12 月 23 日新聞稿：ATM 領現於 2027 年 2 月 15 日開放，郵局領現於 2 月 22 日開放。來源：財政部全球資訊網。</li>
+<li>官方登記網站尚未公布——財政部國庫署 2026 年 12 月 4 日新聞稿：正式啟動後應認明普發現金唯一官方網站，但該網站目前尚未公布。財政部 2026 年 12 月 23 日新聞稿：相關細節及登記網站啟動事宜，行政院將於 2027 年 1 月上旬另召開記者會說明。來源：財政部全球資訊網、行政院全球資訊網轉載財政部國庫署資訊。</li>
+<li>防詐原則——刑事警察局 2026 年 12 月 20 日公告：詐騙集團可能透過簡訊、LINE 及社群平台散布假登記與假連結；民眾應不點擊不明連結、不提供身分證字號／銀行帳號／信用卡資料／簡訊驗證碼、不依指示操作 ATM 或網路銀行。同公告指出，政府不會要求民眾透過 ATM 解除分期付款、設定約定帳戶或進行轉帳，也不會要求提供銀行密碼或驗證碼才能領取現金。財政部歷次普發現金官方防詐提醒：政府不會主動發送簡訊或電子郵件通知領錢或登錄，也不會主動以電話要求至 ATM 或網銀操作轉帳。來源：內政部警政署刑事警察局、財政部全球資訊網。</li>
+</ol>"""
+
+GUIDE_LINKS_HTML = """<ul>
+<li>財政部，2026 年 12 月 23 日，<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33" target="_blank" rel="noopener noreferrer">「『AI紅利全民共享』普發現金規劃於116年1月20日起開放預登記，民眾最快可於1月26日領取普發現金」</a></li>
+<li>財政部，2026 年 10 月 8 日，<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=538f88e21aca46359e4ced28c7d8ce2e" target="_blank" rel="noopener noreferrer">「『AI紅利 全民共享』普發現金1萬元將於116年度中央政府總預算案完成法定程序後儘速發放」</a></li>
+<li>財政部國庫署，2026 年 12 月 4 日，<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=78beacb247c84f02a108b61f890e54b4" target="_blank" rel="noopener noreferrer">「116年度普發現金1萬元尚未開始發放 提醒民眾留意假訊息，遇可疑網站或訊息請撥打165反詐騙專線」</a></li>
+<li>行政院全球資訊網，2026 年 12 月 4 日，<a href="https://www.ey.gov.tw/Page/88F151FFCE5C741E/aa9f9cac-2472-4979-bbf8-30a0cedd1643" target="_blank" rel="noopener noreferrer">同題消費資（警）訊</a></li>
+<li>內政部警政署刑事警察局，2026 年 12 月 20 日，<a href="https://www.cib.npa.gov.tw/ch/app/news/view?module=news&amp;id=1887&amp;serno=cbbfb800-9afd-4151-9a7c-3e253c35522c" target="_blank" rel="noopener noreferrer">「普發現金尚未發放 小心詐團假通知、假連結騙個資」</a></li>
+</ul>"""
+
+GUIDE_PENDING_HTML = """<ul>
+<li>本輪普發現金唯一官方登記網站網址：尚未公布。</li>
+<li>預登記尾數分流的完整對照表：尚未公布。</li>
+<li>登記入帳要填寫或準備的完整資料清單：尚未公布。</li>
+<li>本輪直接入帳的完整適用對象名單：尚未公布。</li>
+<li>ATM 可使用的完整機臺範圍與操作步驟：尚未公布。</li>
+<li>郵局領現的完整文件與代領規定：尚未公布。</li>
+<li>造冊發放的完整適用地區與指定地點：尚未公布。</li>
+</ul>"""
+
+_EG_ARROW = '<span class="expand-more-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>'
+
+# 收合區塊互動（照測試站定稿）：手風琴一次只開一個、展開後捲動讓標題停在
+# 固定頁首下方（扣頁首實際高度）；收合不捲、區內授權標籤開合不觸發捲動。
+GUIDE_FOLD_SCRIPT = """<script>
+(function(){
+  var egFolds=[['eg-sources-toggle','eg-sources-body'],['eg-pending-toggle','eg-pending-body']].map(function(ids){
+    return {toggle:document.getElementById(ids[0]), body:document.getElementById(ids[1])};
+  }).filter(function(f){ return !!(f.toggle && f.body); });
+  function egScrollToFold(f){
+    requestAnimationFrame(function(){
+      var header=document.querySelector('.site-header');
+      var offset=(header?header.offsetHeight:0)+10;
+      var top=f.toggle.getBoundingClientRect().top+window.pageYOffset-offset;
+      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+        var de=document.documentElement, prevBehavior=de.style.scrollBehavior;
+        de.style.scrollBehavior='auto';
+        window.scrollTo(0, Math.max(0,top));
+        de.style.scrollBehavior=prevBehavior;
+      }else{
+        window.scrollTo({top:Math.max(0,top), behavior:'smooth'});
+      }
+    });
+  }
+  egFolds.forEach(function(f){
+    f.toggle.addEventListener('click',function(e){
+      e.stopPropagation();
+      var opening=f.body.hidden;
+      if(opening){
+        egFolds.forEach(function(other){
+          if(other!==f && !other.body.hidden){
+            other.body.hidden=true;
+            other.toggle.setAttribute('aria-expanded','false');
+          }
+        });
+      }
+      f.body.hidden=!opening;
+      f.toggle.setAttribute('aria-expanded', opening?'true':'false');
+      if(opening) egScrollToFold(f);
+    });
+  });
+  document.addEventListener('click',function(e){
+    egFolds.forEach(function(f){
+      if(!f.body.hidden && !f.body.contains(e.target) && !f.toggle.contains(e.target)){
+        f.body.hidden=true;
+        f.toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+})();
+</script>"""
+
+
+def _guide_speech_text() -> str:
+    # 中文朗讀稿：標題＋先講結論＋第一至第六節（不含查證註記與來源清單），
+    # 由本文 HTML 去標籤產生，確保朗讀內容與頁面文字一致。
+    text = re.sub(r"<[^>]+>", " ", GUIDE_MAIN_HTML)
+    return GUIDE_TITLE + "。" + re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+GUIDE_SPEECH_ZH = _guide_speech_text()
+
+
+def set_guide_playlist() -> None:
+    global PLAYLIST
+    PLAYLIST = [{
+        "title": GUIDE_TITLE, "titleEn": GUIDE_TITLE,
+        "region": "民生指南",
+        "zhText": GUIDE_SPEECH_ZH, "enText": GUIDE_SPEECH_ZH,
+        "href": "guide-1.html",
+    }]
+
+
+def render_guides(data: dict) -> str:
+    lic = license_note_html(GUIDE_LICENSE_SOURCE)
+    body = f"""<section class="story-page story-page--wide">{brand_block()}
+<p class="eyebrow page-title-eyebrow">民生指南 · <span lang="en">EVERYDAY GUIDES</span></p>
+<h1 class="visually-hidden">民生指南</h1>
+<p class="eg-intro">{esc(GUIDE_INTRO)}</p>
+<article class="story-row story-row--big eg-card"><div class="row-main">
+<p class="row-meta"><span class="region-tag">民生指南</span><span>{GUIDE_DATE_LABEL}</span></p>
+<h3><a href="guide-1.html">{esc(GUIDE_TITLE)}</a></h3>
+<p class="row-summary">{esc(GUIDE_SUMMARY)}</p>
+<a class="eg-read" href="guide-1.html"><span class="eg-read-text">閱讀全文</span><span class="eg-read-arrow" aria-hidden="true">↓</span></a>
+{lic}<p class="row-actions"><span class="source-name">{esc(GUIDE_SOURCE_NAME)}</span></p>
+</div></article>
+</section>
+<nav class="page-pagination" aria-label="民生指南導覽"><a href="support.html">← 支持</a><span>民生指南</span><a href="index.html">回到首頁</a></nav>"""
+    return page_shell("民生指南｜譯界簡報 TransBrief", GUIDE_LIST_DESCRIPTION, body, "guides", "/guides.html", data["editionDate"])
+
+
+def render_guide_article(data: dict) -> str:
+    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": GUIDE_TITLE, "description": GUIDE_SUMMARY, "image": [f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"], "datePublished": GUIDE_PUBLISHED_ISO, "dateModified": GUIDE_PUBLISHED_ISO, "author": {"@type": "Organization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN}, "mainEntityOfPage": f"{PUBLIC_ORIGIN}guide-1.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief", "logo": {"@type": "ImageObject", "url": f"{PUBLIC_ORIGIN}assets/images/icon-128.webp"}}}, ensure_ascii=False)
+    lic = license_note_html(GUIDE_LICENSE_SOURCE)
+    body = f"""<article class="story-page eg-article">
+<p class="row-meta"><span class="region-tag">民生指南</span><span>發布：{GUIDE_DATE_LABEL}</span><span>最後更新：{GUIDE_DATE_LABEL}</span></p>
+<h1>{esc(GUIDE_TITLE)}</h1>
+<p class="eg-updated">最後更新：{GUIDE_DATE_LABEL}</p>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="0" data-play-end="1" data-play-lang="zh">▶ 中文</button></div>
+{GUIDE_MAIN_HTML}
+<section class="eg-sources">
+<h2><button type="button" class="eg-fold-toggle" id="eg-sources-toggle" aria-expanded="false" aria-controls="eg-sources-body"><span>查證註記與資料來源</span>{_EG_ARROW}</button></h2>
+<div class="eg-fold-body" id="eg-sources-body" hidden>
+{GUIDE_FACTS_HTML}
+<h3>官方來源連結</h3>
+<div class="eg-license">{lic}</div>
+{GUIDE_LINKS_HTML}
+</div>
+<h3><button type="button" class="eg-fold-toggle" id="eg-pending-toggle" aria-expanded="false" aria-controls="eg-pending-body"><span>尚未公布、寫稿時不得自行補上的事項</span>{_EG_ARROW}</button></h3>
+<div class="eg-fold-body" id="eg-pending-body" hidden>
+{GUIDE_PENDING_HTML}
+</div>
+</section>
+<footer class="story-source">
+<div class="story-source-row"><button type="button" class="share-button" data-share-title="{esc(GUIDE_TITLE)}">分享這則</button>
+<a class="source-link" href="guides.html"><span class="source-name">民生指南</span> · 回專區</a></div>
+</footer>
+</article>
+<nav class="page-pagination" aria-label="民生指南導覽"><a href="guides.html">← 民生指南</a><span>民生指南</span><a href="index.html">回到首頁</a></nav>
+{GUIDE_FOLD_SCRIPT}"""
+    return page_shell(f"譯界簡報 TransBrief｜{GUIDE_TITLE}", GUIDE_DESCRIPTION, body, "guides", "/guide-1.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
+
+
 def write_atomically(path: Path, content: str) -> None:
     temporary_path: str | None = None
     try:
@@ -502,7 +750,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html"]
+    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html", "guides.html", "guide-1.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
@@ -552,12 +800,16 @@ def main() -> int:
         write_atomically(ROOT / "support.html", render_support(data))
         write_atomically(ROOT / "privacy.html", render_privacy(data))
         write_atomically(ROOT / "yesterday.html", render_yesterday(data))
+        write_atomically(ROOT / "guides.html", render_guides(data))
+        set_guide_playlist()
+        write_atomically(ROOT / "guide-1.html", render_guide_article(data))
+        set_playlist(data)
         write_atomically(ROOT / "today.html", render_today(data))
         write_atomically(ROOT / "taiwan.html", render_zone(data, "taiwan"))
         write_atomically(ROOT / "international.html", render_zone(data, "international"))
         write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         write_atomically(ROOT / "feed.xml", render_feed(data))
-        routes = {"routes": [{"path": "/", "title": "首頁"}, {"path": "/taiwan.html", "title": "台灣區"}, {"path": "/international.html", "title": "國際區"}, {"path": "/today.html", "title": "今日新聞"}, {"path": "/yesterday.html", "title": "昨日短片"}, {"path": "/support.html", "title": "支持"}]}
+        routes = {"routes": [{"path": "/", "title": "首頁"}, {"path": "/taiwan.html", "title": "台灣區"}, {"path": "/international.html", "title": "國際區"}, {"path": "/today.html", "title": "今日新聞"}, {"path": "/yesterday.html", "title": "昨日短片"}, {"path": "/support.html", "title": "支持"}, {"path": "/guides.html", "title": "民生指南"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")
         write_atomically(ROOT / "public" / "manus-routes.json", route_json + "\n")
