@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TransBrief v2 Publication Record",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "actionId",
+    "idempotencyKey",
+    "editionId",
+    "channel",
+    "status",
+    "attempt",
+    "startedAt",
+    "completedAt",
+    "externalUrl",
+    "error"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0"
+    },
+    "actionId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "idempotencyKey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "editionId": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-(0700|1200|1800)$"
+    },
+    "channel": {
+      "enum": [
+        "website",
+        "facebook",
+        "instagram",
+        "youtube",
+        "substack"
+      ]
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "running",
+        "succeeded",
+        "failed",
+        "skipped"
+      ]
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "startedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "completedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "externalUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

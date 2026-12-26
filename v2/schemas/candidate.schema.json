@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TransBrief v2 Candidate",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "candidateId",
+    "sourceId",
+    "sourceIndex",
+    "zone",
+    "originalTitle",
+    "originalUrl",
+    "publishedAt",
+    "fetchedAt",
+    "licenseLevel",
+    "dedupeKey"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0"
+    },
+    "candidateId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceId": {
+      "type": "string"
+    },
+    "sourceIndex": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "zone": {
+      "enum": [
+        "taiwan",
+        "international"
+      ]
+    },
+    "originalTitle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "originalUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "publishedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "fetchedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "licenseLevel": {
+      "enum": [
+        "green",
+        "yellow",
+        "red",
+        "unknown"
+      ]
+    },
+    "dedupeKey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "originalSummary": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

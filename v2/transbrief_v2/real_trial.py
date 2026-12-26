@@ -1,0 +1,206 @@
+"""真實環境試跑接線：來源驗證、Gemini 一版、切換演練、三天準備。
+
+只寫 trial-output artifact，不部署、不改正式新聞、不發布社群。
+Gemini 金鑰只從環境變數 GEMINI_API_KEY 讀（GitHub Secrets 注入），不輸出。
+"""
+from __future__ import annotations
+import argparse, json, os, re, urllib.error, urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from .ai_content import AIError, GeminiProvider, ModelPolicy, generate_zone, zone_cap_errors
+from .candidate_pool import build_candidate_pool, fetch_feed, load_sources
+from .edition_rules import flatten_history
+from .parallel_trial import REQUIRED_CHECKS, expected_slots, switch_rollback_drill
+
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+PREFERRED = ("gemini-3.5-flash-lite","gemini-3.8-flash","gemini-3.6-flash",
+ "gemini-flash-lite-latest","gemini-3.1-flash-lite","gemini-flash-latest","gemini-3-flash-preview")
+
+_EDITION_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(0700|1200|1800)$")
+_DATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
+
+def normalize_edition_id(raw: str, *, now: datetime | None = None) -> str:
+    """版次編號正規化：契約要求 YYYY-MM-DD-0700/1200/1800。
+
+    run#9 教訓：觸發時填了不合格式的 edition_id（如 trial／只有日期），
+    validate_story 把每一則（含降級模板）全擋下，58 候選×2 次呼叫全白跑、0 則。
+    不合格式時保留輸入中的日期（無日期用台北今天），時段取台北現在時刻
+    之前最近的出刊時段（未到 07:00 用 0700），確保模板一定能出刊。
+    """
+    raw = (raw or "").strip()
+    if _EDITION_RE.fullmatch(raw):
+        return raw
+    taipei = (now or datetime.now(timezone(timedelta(hours=8)))).astimezone(
+        timezone(timedelta(hours=8)))
+    m = _DATE_RE.search(raw)
+    day = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else taipei.date().isoformat()
+    slot = "1800" if taipei.hour >= 18 else "1200" if taipei.hour >= 12 else "0700"
+    return f"{day}-{slot}"
+
+def _write(out: Path, name: str, data) -> None:
+    out.mkdir(parents=True, exist_ok=True)
+    (out/name).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def run_sources(out: Path, sources_path: str) -> dict:
+    sources = load_sources(sources_path)
+    pool = build_candidate_pool(sources, lambda s: fetch_feed(s, timeout=25))
+    health = pool["health"]
+    summary = {
+        "step": "real_sources", "generatedAt": pool["generatedAt"],
+        "sourceTotal": len(health),
+        "sourceOk": sum(1 for h in health if h["status"]=="ok"),
+        "sourceFailed": [ {"sourceId":h["sourceId"],"zone":h["zone"],"error":h.get("error","")} for h in health if h["status"]!="ok"],
+        "counts": pool["counts"],
+        "passed": pool["counts"]["taiwan"]>=4 and pool["counts"]["international"]>=4,
+        "note": "GitHub 環境真實抓取；合格候選台灣與國際各至少4則可出重點版（7則為完整版目標）",
+    }
+    _write(out, "candidates.json", pool)
+    _write(out, "source-health.json", {"summary": summary, "health": health})
+    return summary
+
+def discover_models(api_key: str) -> list[str]:
+    req = urllib.request.Request(f"{GEMINI_BASE}/models?pageSize=1000",
+                                 headers={"x-goog-api-key": api_key})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            payload = json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return list(PREFERRED)
+    supported=[]
+    for item in payload.get("models",[]):
+        if "generateContent" not in item.get("supportedGenerationMethods",[]):
+            continue
+        name=str(item.get("name","")).removeprefix("models/").strip()
+        low=name.lower()
+        if name and not any(t in low for t in ("embedding","imagen","veo","tts","audio","image","omni","2.5")):
+            supported.append(name)
+    ordered=[m for m in PREFERRED if m in supported]
+    ordered += [m for m in supported if m not in ordered and "flash" in m.lower()]
+    return ordered or list(PREFERRED)
+
+class CountingTransport:
+    def __init__(self, api_key: str):
+        self.api_key=api_key; self.calls=0; self.status_counts={}
+    def __call__(self, *, model: str, prompt: str, timeout: float) -> str:
+        self.calls+=1
+        body=json.dumps({"contents":[{"parts":[{"text":prompt}]}],
+            "generationConfig":{"responseMimeType":"application/json","temperature":0.2}}).encode()
+        req=urllib.request.Request(f"{GEMINI_BASE}/models/{model}:generateContent", data=body,
+            headers={"Content-Type":"application/json; charset=utf-8","x-goog-api-key":self.api_key})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                payload=json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            self.status_counts[str(e.code)]=self.status_counts.get(str(e.code),0)+1
+            raise AIError(f"Gemini HTTP {e.code}", status=e.code) from e
+        except Exception as e:
+            raise AIError(f"Gemini 連線失敗：{e}", status=None) from e
+        try:
+            text=payload["candidates"][0]["content"]["parts"][0]["text"]
+        except Exception as e:
+            raise AIError("Gemini 回應格式異常", status=None) from e
+        return re.sub(r"^```(?:json)?\s*|\s*```$","",text.strip(),flags=re.I|re.M)
+
+def load_history(history_path: str) -> list:
+    """讀近 6 版已刊故事供跨版去重（B6）：history 檔可為版次清單
+    （每版含 newsList／stories，或 taiwan＋international 分區清單，
+    如前幾次試跑寫出的 edition.json 單版 dict）。檔案不存在或格式
+    不符回空清單（無歷史可比對，不擋出刊）。"""
+    if not history_path:
+        return []
+    path = Path(history_path)
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    if isinstance(data, dict):
+        data = [data]
+    if not isinstance(data, list):
+        return []
+    return flatten_history(data)
+
+
+def run_gemini(out: Path, sources_path: str, edition_id: str,
+               history_path: str = "") -> dict:
+    requested_edition_id = edition_id
+    edition_id = normalize_edition_id(edition_id)
+    api_key=os.environ.get("GEMINI_API_KEY","").strip()
+    if not api_key:
+        summary={"step":"real_gemini","passed":False,"error":"GEMINI_API_KEY 未設定（需 GitHub Secrets 注入 workflow）"}
+        _write(out,"gemini-validation.json",summary); return summary
+    src_summary=run_sources(out, sources_path)
+    pool=json.loads((out/"candidates.json").read_text(encoding="utf-8"))
+    sources=load_sources(sources_path)
+    candidates=[p["candidate"] for p in pool["candidates"]]
+    models=discover_models(api_key)
+    transport=CountingTransport(api_key)
+    provider=GeminiProvider(transport)
+    history=load_history(history_path)
+    results={}
+    for zone in ("taiwan","international"):
+        policy=ModelPolicy(models=models, max_attempts_per_story=2, backoff_seconds=(2.0,))
+        zr=generate_zone(candidates, sources, provider, policy,
+                         edition_id=edition_id, zone=zone, target=7, time_budget_seconds=240,
+                         published_history=history)
+        results[zone]={"stories":zr.stories,"failures":zr.failures,"publishable":zr.publishable}
+    cap_errors=(zone_cap_errors(results["taiwan"]["stories"])
+                + zone_cap_errors(results["international"]["stories"]))
+    summary={"step":"real_gemini","editionId":edition_id,
+        "requestedEditionId":requested_edition_id,"models":models[:8],
+        "calls":transport.calls,"httpStatusCounts":transport.status_counts,
+        "sourceCounts":src_summary["counts"],
+        "historyStories":len(history),
+        "taiwanStories":len(results["taiwan"]["stories"]),
+        "internationalStories":len(results["international"]["stories"]),
+        "degradedStories":sum(1 for z in results.values() for st in z["stories"] if st.get("generationMode")=="template_fallback"),
+        "editionSize":("full" if len(results["taiwan"]["stories"])==7 and len(results["international"]["stories"])==7 else "focused"),
+        # passed 判定同步站主規則（2026-12-26）：每區每來源 ≤2、每區每
+        # 分類 ≤2，任一區超標即不算通過，原因記在 capErrors。
+        "capErrors":cap_errors,
+        "passed":results["taiwan"]["publishable"] and results["international"]["publishable"]
+                 and not cap_errors,
+        "note":"真實 Gemini 一版驗證，只產 artifact，不上正式站；Gemini未回應以標準格式模板降級填欄，格式不變"}
+    _write(out,"edition.json",{"editionId":edition_id,"taiwan":results["taiwan"]["stories"],
+                               "international":results["international"]["stories"]})
+    _write(out,"gemini-validation.json",{**summary,
+        "taiwanFailures":results["taiwan"]["failures"],
+        "internationalFailures":results["international"]["failures"]})
+    return summary
+
+def run_drill(out: Path) -> dict:
+    drill=switch_rollback_drill()
+    summary={"step":"switch_rollback_drill","passed":bool(drill.get("rollbackOk")),
+             "formalSwitch":False,"drill":drill,
+             "note":"離線演練：切換後檢查失敗能回退舊系統；未正式切換"}
+    _write(out,"switch-rollback-drill.json",summary); return summary
+
+def run_prep(out: Path, start: date) -> dict:
+    slots=expected_slots(start)
+    summary={"step":"three_day_trial_prep","startDate":start.isoformat(),"slots":slots,
+        "requiredChecks":list(REQUIRED_CHECKS),"editions":len(slots),
+        "rules":["連續三天每天07:00/12:00/18:00共九版","九版九項全過才申請切換批准",
+                  "任一失敗修正後重計三天","模擬不計入","切換前等使用者批准"],
+        "passed":len(slots)==9}
+    _write(out,"three-day-trial-prep.json",summary); return summary
+
+def main(argv=None):
+    p=argparse.ArgumentParser()
+    p.add_argument("--mode",choices=("sources","gemini","drill","prep","all"),required=True)
+    p.add_argument("--edition-id",default="trial")
+    p.add_argument("--out",default="trial-output")
+    p.add_argument("--sources",default="v2/data/sources.json")
+    p.add_argument("--start-date",default="")
+    p.add_argument("--history",default="")
+    a=p.parse_args(argv); out=Path(a.out)
+    start=date.fromisoformat(a.start_date) if a.start_date else datetime.now(timezone(timedelta(hours=8))).date()+timedelta(days=1)
+    results=[]
+    if a.mode in ("sources","all"): results.append(run_sources(out,a.sources))
+    if a.mode in ("gemini","all"): results.append(run_gemini(out,a.sources,a.edition_id,a.history))
+    if a.mode in ("drill","all"): results.append(run_drill(out))
+    if a.mode in ("prep","all"): results.append(run_prep(out,start))
+    print(json.dumps(results,ensure_ascii=False,indent=2))
+    return 0
+if __name__=="__main__":
+    raise SystemExit(main())

@@ -1,0 +1,514 @@
+{
+  "schemaVersion": "2.0",
+  "sources": [
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "tw_ey",
+      "name": {
+        "zh": "行政院",
+        "en": "Executive Yuan"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3",
+      "allowedHosts": [
+        "www.ey.gov.tw",
+        "ey.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moea",
+      "name": {
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
+      "allowedHosts": [
+        "www.moea.gov.tw",
+        "moea.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mohw",
+      "name": {
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mohw.gov.tw/rss-16-1.html",
+      "allowedHosts": [
+        "www.mohw.gov.tw",
+        "mohw.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moe",
+      "name": {
+        "zh": "教育部",
+        "en": "Ministry of Education"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moe.gov.tw/Rss_News.aspx?n=9E7AC85F1954DDA8",
+      "allowedHosts": [
+        "www.moe.gov.tw",
+        "moe.gov.tw",
+        "www.edu.tw",
+        "edu.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moa",
+      "name": {
+        "zh": "農業部",
+        "en": "Ministry of Agriculture"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moa.gov.tw/open_data.php?format=rss&func=news_agri",
+      "allowedHosts": [
+        "www.moa.gov.tw",
+        "moa.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "只用事實並自撰摘要，註明農業部來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "nstc",
+      "name": {
+        "zh": "國家科學及技術委員會",
+        "en": "National Science and Technology Council"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.nstc.gov.tw/nstc/rss/news",
+      "allowedHosts": [
+        "www.nstc.gov.tw",
+        "nstc.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://data.gov.tw/license",
+        "attribution": "只用事實並自撰摘要，註明國科會來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mol",
+      "name": {
+        "zh": "勞動部",
+        "en": "Ministry of Labor"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mol.gov.tw/1607/1632/1633/RssList",
+      "allowedHosts": [
+        "www.mol.gov.tw",
+        "mol.gov.tw"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://data.gov.tw/license",
+        "attribution": "只用事實並自撰摘要，註明勞動部來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "nasa",
+      "name": {
+        "zh": "美國國家航空暨太空總署",
+        "en": "NASA"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.nasa.gov/news-release/feed/",
+      "allowedHosts": [
+        "www.nasa.gov",
+        "nasa.gov"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "只用事實並自撰摘要，註明 NASA，第三方素材除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "beehive",
+      "name": {
+        "zh": "紐西蘭政府 Beehive",
+        "en": "Beehive (New Zealand Government)"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.beehive.govt.nz/rss.xml",
+      "allowedHosts": [
+        "www.beehive.govt.nz",
+        "beehive.govt.nz"
+      ],
+      "license": {
+        "level": "yellow",
+        "usage": "facts_only",
+        "url": "https://www.beehive.govt.nz/copyright",
+        "attribution": "只用事實並自撰摘要，準確並註明 Beehive 來源",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "noaa",
+      "name": {
+        "zh": "美國國家海洋暨大氣總署",
+        "en": "NOAA"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.noaa.gov/rss.xml",
+      "allowedHosts": [
+        "www.noaa.gov",
+        "noaa.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.noaa.gov/noaa-collections/photo-library",
+        "attribution": "註明 NOAA，第三方素材除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "state_dept",
+      "name": {
+        "zh": "美國國務院",
+        "en": "U.S. Department of State"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "allowedHosts": [
+        "www.state.gov",
+        "state.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.state.gov/copyright-information",
+        "attribution": "註明美國國務院，第三方照片除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "dol",
+      "name": {
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.dol.gov/rss/releases.xml",
+      "allowedHosts": [
+        "www.dol.gov",
+        "dol.gov"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "註明美國勞工部，第三方內容除外",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "govuk",
+      "name": {
+        "zh": "英國政府",
+        "en": "GOV.UK"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.gov.uk/search/news-and-communications.atom",
+      "allowedHosts": [
+        "www.gov.uk",
+        "gov.uk"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Open Government Licence v3.0 署名",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "global_voices",
+      "name": {
+        "zh": "全球之聲",
+        "en": "Global Voices"
+      },
+      "zone": "international",
+      "feedUrl": "https://globalvoices.org/feed/",
+      "allowedHosts": [
+        "globalvoices.org",
+        "www.globalvoices.org",
+        "zht.globalvoices.org"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "CC BY，作者署名置於文首",
+        "verifiedAt": "2026-12-25T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "motc",
+      "name": {
+        "zh": "交通部",
+        "en": "Ministry of Transportation and Communications"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.motc.gov.tw/ch/app/rss/News",
+      "allowedHosts": [
+        "www.motc.gov.tw",
+        "motc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moi",
+      "name": {
+        "zh": "內政部",
+        "en": "Ministry of the Interior"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moi.gov.tw/OpenData.aspx?SN=76F358C679FAD4CF",
+      "allowedHosts": [
+        "www.moi.gov.tw",
+        "moi.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "fsc",
+      "name": {
+        "zh": "金融監督管理委員會",
+        "en": "Financial Supervisory Commission"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese",
+      "allowedHosts": [
+        "www.fsc.gov.tw",
+        "fsc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "cbc",
+      "name": {
+        "zh": "中央銀行",
+        "en": "Central Bank of the Republic of China (Taiwan)"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.cbc.gov.tw/tw/lp-302-1.html",
+      "allowedHosts": [
+        "www.cbc.gov.tw",
+        "cbc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "cdc",
+      "name": {
+        "zh": "疾病管制署",
+        "en": "Taiwan Centers for Disease Control"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ",
+      "allowedHosts": [
+        "www.cdc.gov.tw",
+        "cdc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "mof",
+      "name": {
+        "zh": "財政部",
+        "en": "Ministry of Finance"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mof.gov.tw/multiplehtml/384fb3077bb349ea973e7fc6f13b6974",
+      "allowedHosts": [
+        "www.mof.gov.tw",
+        "mof.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "japan_mod",
+      "name": {
+        "zh": "日本防衛省",
+        "en": "Japan Ministry of Defense (Joint Staff)"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.mod.go.jp/js/press/index-en.html",
+      "allowedHosts": [
+        "www.mod.go.jp",
+        "mod.go.jp"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.mod.go.jp/en/notice.html",
+        "attribution": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "eu_commission",
+      "name": {
+        "zh": "歐盟執委會",
+        "en": "European Commission"
+      },
+      "zone": "international",
+      "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+      "allowedHosts": [
+        "ec.europa.eu",
+        "commission.europa.eu"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+        "attribution": "European Commission，CC BY 4.0 署名，第三方素材除外",
+        "verifiedAt": "2026-12-25T11:43:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    }
+  ]
+}
