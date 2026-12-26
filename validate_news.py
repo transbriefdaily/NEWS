@@ -24,6 +24,9 @@ REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 # Brazil gov.br, UN News, VOA) are removed and must never publish again.
 # 2026-12-27: Wikinews removed (site closed read-only, zero output);
 # EU Commission Press Corner added (green, CC BY 4.0), matching v2.
+# 2026-12-27: CWA （中央氣象署） added (green, OGDL v1) — base domain
+# covers www.cwa.gov.tw （警特報頁） and scweb.cwa.gov.tw （地震報告頁）;
+# the opendata API host is a fetch endpoint only, never a story link.
 # Keep in sync
 # with ALLOWED_SOURCE_HOSTS / SOURCE_LICENSE_METADATA in update_news.py.
 APPROVED_SOURCE_HOSTS = {
@@ -31,7 +34,7 @@ APPROVED_SOURCE_HOSTS = {
     "nstc.gov.tw", "ey.gov.tw", "moea.gov.tw", "moa.gov.tw",
     "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "motc.gov.tw", "moi.gov.tw", "fsc.gov.tw", "cbc.gov.tw",
-    "cdc.gov.tw", "mof.gov.tw", "mod.go.jp",
+    "cdc.gov.tw", "mof.gov.tw", "cwa.gov.tw", "mod.go.jp",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }
