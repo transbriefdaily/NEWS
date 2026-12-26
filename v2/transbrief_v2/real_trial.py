@@ -7,7 +7,7 @@ from __future__ import annotations
 import argparse, json, os, re, urllib.error, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from .ai_content import AIError, GeminiProvider, ModelPolicy, generate_zone
+from .ai_content import AIError, GeminiProvider, ModelPolicy, generate_zone, zone_cap_errors
 from .candidate_pool import build_candidate_pool, fetch_feed, load_sources
 from .parallel_trial import REQUIRED_CHECKS, expected_slots, switch_rollback_drill
 
@@ -120,6 +120,8 @@ def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
         zr=generate_zone(candidates, sources, provider, policy,
                          edition_id=edition_id, zone=zone, target=7, time_budget_seconds=240)
         results[zone]={"stories":zr.stories,"failures":zr.failures,"publishable":zr.publishable}
+    cap_errors=(zone_cap_errors(results["taiwan"]["stories"])
+                + zone_cap_errors(results["international"]["stories"]))
     summary={"step":"real_gemini","editionId":edition_id,
         "requestedEditionId":requested_edition_id,"models":models[:8],
         "calls":transport.calls,"httpStatusCounts":transport.status_counts,
@@ -128,7 +130,11 @@ def run_gemini(out: Path, sources_path: str, edition_id: str) -> dict:
         "internationalStories":len(results["international"]["stories"]),
         "degradedStories":sum(1 for z in results.values() for st in z["stories"] if st.get("generationMode")=="template_fallback"),
         "editionSize":("full" if len(results["taiwan"]["stories"])==7 and len(results["international"]["stories"])==7 else "focused"),
-        "passed":results["taiwan"]["publishable"] and results["international"]["publishable"],
+        # passed 判定同步站主規則（2026-12-26）：每區每來源 ≤2、每區每
+        # 分類 ≤2，任一區超標即不算通過，原因記在 capErrors。
+        "capErrors":cap_errors,
+        "passed":results["taiwan"]["publishable"] and results["international"]["publishable"]
+                 and not cap_errors,
         "note":"真實 Gemini 一版驗證，只產 artifact，不上正式站；Gemini未回應以標準格式模板降級填欄，格式不變"}
     _write(out,"edition.json",{"editionId":edition_id,"taiwan":results["taiwan"]["stories"],
                                "international":results["international"]["stories"]})

@@ -322,6 +322,37 @@ def generate_story(
 
 ZONE_MIN_STORIES = 4  # 彈性門檻（2026-12-26 站主批准）：每區最低則數，目標仍為 7
 
+MAX_PER_ZONE_SOURCE = 2    # 每區單一來源上限（2026-12-26 站主規則，v2 同步正式系統）
+MAX_PER_ZONE_CATEGORY = 2  # 每區單一分類上限（2026-12-26 站主規則，v2 同步正式系統）
+
+
+def zone_cap_errors(stories: Sequence[Mapping[str, Any]]) -> list[str]:
+    """單一來源／單一分類不得占滿一區：單區故事清單內同一 sourceId
+    最多 MAX_PER_ZONE_SOURCE 則、同一分類（category.zh）最多
+    MAX_PER_ZONE_CATEGORY 則。合規回空 list，否則回錯誤訊息 list。
+    試跑 passed 判定（real_trial / parallel_trial）與正式系統
+    publish_gate／validate_editorial_set／check_build 同一條規則。"""
+    errors: list[str] = []
+    source_counts: dict[str, int] = {}
+    category_counts: dict[str, int] = {}
+    for story in stories:
+        sid = str(story.get("sourceId") or "")
+        if sid:
+            source_counts[sid] = source_counts.get(sid, 0) + 1
+        cat_obj = story.get("category")
+        cat = str(cat_obj.get("zh") or "") if isinstance(cat_obj, dict) else str(cat_obj or "")
+        if cat:
+            category_counts[cat] = category_counts.get(cat, 0) + 1
+    for sid, count in source_counts.items():
+        if count > MAX_PER_ZONE_SOURCE:
+            errors.append(
+                f"來源集中度過高：{sid} 共 {count} 則，每區單一來源最多 {MAX_PER_ZONE_SOURCE} 則")
+    for cat, count in category_counts.items():
+        if count > MAX_PER_ZONE_CATEGORY:
+            errors.append(
+                f"分類集中度過高：{cat} 共 {count} 則，每區單一分類最多 {MAX_PER_ZONE_CATEGORY} 則")
+    return errors
+
 
 @dataclass
 class ZoneResult:

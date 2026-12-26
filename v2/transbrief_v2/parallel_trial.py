@@ -79,10 +79,13 @@ def simulate_one_edition(bundle: dict[str, Any]) -> dict[str, Any]:
         str(s.get("source", {}).get("url", "")).startswith("https://")
         and s.get("source", {}).get("licenseUrl") for s in stories)
     # 檢查鍵名沿用 taiwan7/international7（九版紀錄一致性），語意改為彈性
-    # 門檻（2026-12-26 站主批准）：每區 4–7 則且品質檢查過關即算通過。
+    # 門檻（2026-12-26 站主批准）：每區 4–7 則且品質檢查過關即算通過；
+    # 並同步站主同日規則：每區每來源 ≤2、每區每分類 ≤2，超標該區不算過。
+    from .ai_content import zone_cap_errors
     checks = {
-        "onTime": True, "taiwan7": 4 <= len(tw) <= 7,
-        "international7": 4 <= len(intl) <= 7, "linksOk": bool(stories) and links_ok,
+        "onTime": True, "taiwan7": 4 <= len(tw) <= 7 and not zone_cap_errors(tw),
+        "international7": 4 <= len(intl) <= 7 and not zone_cap_errors(intl),
+        "linksOk": bool(stories) and links_ok,
         "voiceOk": True, "socialDraft": True, "shortsDraft": True,
         "newsletterDraft": True, "zeroCost": True,
     }

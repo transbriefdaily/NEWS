@@ -60,8 +60,12 @@ class ParallelTrialTests(unittest.TestCase):
         bundle = json.loads((ROOT / "examples" / "preview-bundle.json").read_text())
         result = simulate_one_edition(bundle)
         self.assertTrue(result["simulated"])
-        self.assertTrue(result["checks"]["taiwan7"])
-        self.assertTrue(result["checks"]["international7"])
+        # preview-bundle 是 2026-12-26「每區每來源≤2、每分類≤2」新規則
+        # 之前的範例版次（台灣區健康與社會 3 則、國際區安全與外交 3 則），
+        # 範例資料原樣保留；新規則下兩區檢查應為 False——斷言隨新規則
+        # 語意遷移，合規版次的通過路徑由 test_source_category_cap 覆蓋。
+        self.assertFalse(result["checks"]["taiwan7"])
+        self.assertFalse(result["checks"]["international7"])
         self.assertIn("不是正式", result["note"])
 
     def test_switch_rollback_drill_offline(self):
