@@ -443,6 +443,29 @@
     },
     {
       "schemaVersion": "2.0",
+      "sourceId": "mof",
+      "name": {
+        "zh": "財政部",
+        "en": "Ministry of Finance"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.mof.gov.tw/multiplehtml/384fb3077bb349ea973e7fc6f13b6974",
+      "allowedHosts": [
+        "www.mof.gov.tw",
+        "mof.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
       "sourceId": "japan_mod",
       "name": {
         "zh": "日本防衛省",
