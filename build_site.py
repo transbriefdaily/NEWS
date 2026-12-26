@@ -187,9 +187,9 @@ def player_html() -> str:
 def page_shell(title: str, description: str, body: str, active: str, path: str, edition_date: str, extra_structured_data: str = "") -> str:
     public_url = PUBLIC_ORIGIN if path == "/" else f"{PUBLIC_ORIGIN}{path.lstrip('/')}"
     public_image_url = f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"
-    og_type = "website" if active in {"home", "support"} else "article"
+    og_type = "article" if active.startswith("news-") else "website"
     organization_json = json.dumps(
-        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/", "https://transbriefdaily.substack.com"]},
+        {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN, "logo": f"{PUBLIC_ORIGIN}assets/images/icon-128.webp", "sameAs": ["https://www.youtube.com/@TransBriefDaily", "https://www.facebook.com/profile.php?id=61597968384284", "https://www.instagram.com/transbrief/", "https://transbriefdaily.substack.com"]},
         ensure_ascii=False,
     )
     return f'''<!doctype html>
@@ -398,7 +398,7 @@ def render_zone(data: dict, zone: str) -> str:
 def render_story(data: dict, idx: int, item: dict) -> str:
     source = item["source"]
     fallback_note = '<p class="fallback-notice" role="status">本則為最近成功版本補位新聞，並非本時段新抓取內容。</p>' if item.get("isFallback") else ""
-    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": zh_summary(item), "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief"}}, ensure_ascii=False)
+    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": item["title"]["zh"], "description": zh_summary(item), "image": [f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"], "datePublished": source["publishedAt"], "dateModified": source["accessedAt"], "author": {"@type": "Organization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN}, "mainEntityOfPage": f"{PUBLIC_ORIGIN}news-{idx}.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief", "logo": {"@type": "ImageObject", "url": f"{PUBLIC_ORIGIN}assets/images/icon-128.webp"}}}, ensure_ascii=False)
     prev_href = "index.html" if idx == 1 else f"news-{idx - 1}.html"
     prev_label = "首頁" if idx == 1 else f"第{idx-1}則"
     total = len(data["newsList"])
