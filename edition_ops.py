@@ -271,7 +271,9 @@ def edition_record(*, date: str, slot: str, updated_at: str,
                    summary_quality: str = "未抽查",
                    mobile_checked: str = "未驗證",
                    voice_checked: str = "未驗證",
-                   problems: list[str] | None = None) -> dict[str, Any]:
+                   problems: list[str] | None = None,
+                   stockpile_used: int = 0,
+                   stockpile_ids: list[str] | None = None) -> dict[str, Any]:
     total = selected_taiwan + selected_international
     if degraded_count == 0:
         mode = "normal"
@@ -301,6 +303,9 @@ def edition_record(*, date: str, slot: str, updated_at: str,
         "mobileChecked": mobile_checked, "voiceChecked": voice_checked,
         "published": published, "keptPrevious": kept_previous,
         "problems": list(problems or []),
+        # 常備庫存（2026-12-26）：本版用了幾則庫存稿、是哪幾則（故事 id）。
+        "stockpileUsed": int(stockpile_used),
+        "stockpileStoryIds": list(stockpile_ids or []),
     }
 
 
