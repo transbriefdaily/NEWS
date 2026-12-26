@@ -1,5 +1,6 @@
 """擴池第一批（2026-12-26 站主批准）：交通部、內政部、金管會、
 中央銀行、疾管署、日本防衛省收錄測試。
+擴池第二批（2026-12-26 站主批准「8 個全收」）：財政部收錄測試。
 
 只驗證目錄/授權/白名單一致性與 HTML 列表解析器（fixture），
 不連網、不呼叫 Gemini。
@@ -89,11 +90,66 @@ class HtmlListParseTest(unittest.TestCase):
                          "https://www.mod.go.jp/js/pdf/2026/p20261225_01e.pdf")
         self.assertTrue(items[0]["publishedAt"].startswith("2026-12-25"))
 
+    def test_mof(self):
+        page = ('<table class="table-list"><tbody>'
+                '<tr><td data-title="序號："><span>1</span></td>'
+                '<td data-title="標題："><span> '
+                '<a href="/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=d90b70ca45f04c59a8b55d2603fe51dd"'
+                "   title='核釋未辦所有權第一次登記之房屋契稅申報簡政便民規定'>"
+                '核釋未辦所有權第一次登記之房屋契稅申報簡政便民規定</a></span></td>'
+                '<td data-title="發布日期："><span>2026-12-24</span></td></tr>'
+                '<tr><td data-title="序號："><span>2</span></td>'
+                '<td data-title="標題："><span> '
+                '<a href="/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=bc4ececf69cb4bb39121a43d32cc828c"'
+                "   title='國家金融安定基金澄清早期執行任務並無虧損'>"
+                '國家金融安定基金澄清早期執行任務並無虧損</a></span></td>'
+                '<td data-title="發布日期："><span>2026-12-23</span></td></tr>'
+                '</tbody></table>')
+        items = un.parse_html_list_articles(_source("mof"), page, max_items=5)
+        self.assertEqual(len(items), 2)
+        self.assertEqual(items[0]["title"],
+                         "核釋未辦所有權第一次登記之房屋契稅申報簡政便民規定")
+        self.assertEqual(items[0]["url"],
+                         "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974"
+                         "?cntId=d90b70ca45f04c59a8b55d2603fe51dd")
+        self.assertTrue(items[0]["publishedAt"].startswith("2026-12-24"))
+        self.assertTrue(items[1]["publishedAt"].startswith("2026-12-23"))
+
     def test_unmatched_page_yields_nothing(self):
-        for sid in ("cbc", "cdc", "japan_mod"):
+        for sid in ("cbc", "cdc", "japan_mod", "mof"):
             self.assertEqual(
                 un.parse_html_list_articles(_source(sid), "<html>Just a moment...</html>"),
                 [])
+
+
+class Batch2CatalogTest(unittest.TestCase):
+    """擴池第二批：財政部（mof）。"""
+
+    def test_mof_present_and_green(self):
+        ids = {s["id"] for s in un.SOURCE_CATALOG}
+        self.assertIn("mof", ids)
+        meta = un.license_metadata("mof")
+        self.assertEqual(meta["tier"], "green")
+        self.assertEqual(meta["action"], "publish")
+        self.assertTrue(meta["license_url"].startswith("https://"))
+
+    def test_mof_taiwan_ids_synced(self):
+        self.assertIn("mof", un.TAIWAN_SOURCE_IDS)
+        self.assertIn("mof", RR_TAIWAN_IDS)
+        self.assertIn("mof", un.SOURCE_FALLBACK_GROUPS["taiwan"])
+
+    def test_mof_hosts_whitelisted(self):
+        self.assertIn("www.mof.gov.tw", un.ALLOWED_SOURCE_HOSTS)
+        self.assertIn("mof.gov.tw", un.ALLOWED_SOURCE_HOSTS)
+        self.assertTrue(
+            any("mof.gov.tw" == h or "mof.gov.tw".endswith("." + h)
+                for h in APPROVED_SOURCE_HOSTS))
+        self.assertTrue(un.source_host_matches(
+            "mof", "https://www.mof.gov.tw/singlehtml/x?cntId=abc"))
+
+    def test_mof_foreign_host_rejected(self):
+        self.assertFalse(un.source_host_matches("mof", "https://www.ey.gov.tw/x"))
+        self.assertFalse(un.source_host_matches("mof", "https://service.mof.gov.tw/x"))
 
 
 class CdataUrlTest(unittest.TestCase):

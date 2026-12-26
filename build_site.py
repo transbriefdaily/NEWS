@@ -36,7 +36,7 @@ REGION_LABELS = {
     "tw_ey": "台灣", "moea": "台灣", "nstc": "台灣", "moa": "台灣",
     "mol": "台灣", "mohw": "台灣", "moe": "台灣",
     "motc": "台灣", "moi": "台灣", "fsc": "台灣", "cbc": "台灣",
-    "cdc": "台灣", "japan_mod": "日本",
+    "cdc": "台灣", "mof": "台灣", "japan_mod": "日本",
     "wikinews_zh": "中國", "govuk": "歐洲", "beehive": "大洋洲",
 }
 CONTINENT_LABELS = {
@@ -308,6 +308,7 @@ def license_note_html(source: dict) -> str:
             "fsc": "https://data.gov.tw/license",
             "cbc": "https://data.gov.tw/license",
             "cdc": "https://data.gov.tw/license",
+            "mof": "https://data.gov.tw/license",
             "japan_mod": "https://www.mod.go.jp/en/notice.html",
             "mol": "https://data.gov.tw/license",
             "nstc": "https://data.gov.tw/license",

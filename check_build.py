@@ -80,7 +80,7 @@ def _resolve_local_ref(ref: str, dist: Path) -> Path | None:
     return target
 
 _TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe",
-                      "motc", "moi", "fsc", "cbc", "cdc"}
+                      "motc", "moi", "fsc", "cbc", "cdc", "mof"}
 
 
 def _derived_zone(story: dict) -> str:
