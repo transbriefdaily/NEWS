@@ -29,7 +29,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn('台灣影響',(out/'international.html').read_text())
     def test_voice_rules(self):
         out,_=self.build();home=(out/'index.html').read_text();tw=(out/'taiwan.html').read_text()
-        self.assertIn('rate*0.85',home);self.assertIn('speechSynthesis.pause',home);self.assertIn('speechSynthesis.resume',home)
+        # 英文倍率 2026-12-27 使用者指示對齊初手版 0.75（原 0.85 斷言隨之遷移）
+        self.assertIn('rate*0.75',home);self.assertNotIn('rate*0.85',home)
+        self.assertIn('speechSynthesis.pause',home);self.assertIn('speechSynthesis.resume',home)
         self.assertIn('TransBriefPlayer',home);self.assertNotIn('預覽頁用來檢查',home)
         self.assertIn('預覽頁用來檢查',tw)
     def test_xss_and_jsonld(self):
@@ -97,14 +99,16 @@ class LayoutFix20261225Tests(unittest.TestCase):
         build_site(self.bundle,self.config,td.name);self.out=Path(td.name)
     def page(self,name): return (self.out/name).read_text()
     def test_single_subscribe_right_of_english(self):
+        # 2026-12-27 使用者指示對齊初手版，取代 2026-12-25「每頁只留一個訂閱、頁首無分享」：
+        # 內文訂閱鈕維持英文播放鍵右邊一顆，頁尾再加大鈕一顆（每頁共 2）；頁首改放「分享這一頁」。
         for name in ['index.html','taiwan.html','international.html','today.html','yesterday.html','support.html']:
-            self.assertEqual(self.page(name).count('sub_confirmation=1'),1,name)
+            self.assertEqual(self.page(name).count('sub_confirmation=1'),2,name)
         for name in ['index.html','taiwan.html','international.html','today.html']:
             html=self.page(name)
             self.assertLess(html.index('data-play-all="en"'),html.index('sub_confirmation=1'),name)
             header=html[html.index('<header>'):html.index('</header>')]
             self.assertNotIn('訂閱 YouTube',header,name)
-            self.assertNotIn('分享這一頁',html,name)
+            self.assertIn('分享這一頁',header,name)
     def test_play_labels(self):
         home=self.page('index.html')
         self.assertIn('▶ 中文</button>',home);self.assertIn('▶ English</button>',home)
@@ -124,14 +128,22 @@ class LayoutFix20261225Tests(unittest.TestCase):
         self.assertIn('農業部 ↗</a>',tw)
         self.assertIn('text-align:right',tw)  # 授權文靠右
         self.assertIn('.share-button{font-size:13px',tw)
-        # 卡片動作列：播放靠左在前，分享與來源在右（spacer 之後）
+        # 2026-12-27 對齊初手版：列表卡片不放「分享這則」，只放單篇頁內文。
         card=tw[tw.index('<article'):tw.index('</article>')]
         self.assertLess(card.index('▶ 中文'),card.index('class="spacer"'))
-        self.assertLess(card.index('class="spacer"'),card.index('分享這則'))
-        self.assertLess(card.index('分享這則'),card.index('source-name'))
+        self.assertNotIn('分享這則',card)
+        # 單篇頁動作列：播放靠左在前，分享與來源在右（spacer 之後）
+        story=sorted(self.out.glob('news-*.html'))[0].read_text()
+        scard=story[story.index('<article'):story.index('</article>')]
+        self.assertLess(scard.index('▶ 中文'),scard.index('class="spacer"'))
+        self.assertLess(scard.index('class="spacer"'),scard.index('分享這則'))
+        self.assertLess(scard.index('分享這則'),scard.index('source-name'))
     def test_no_duplicate_subscribe_anywhere(self):
+        # 2026-12-27 對齊初手版後，上限改為 2（內文一顆＋頁尾大鈕一顆），頁尾大鈕每頁恰一顆。
         for f in self.out.glob('*.html'):
-            self.assertLessEqual(f.read_text().count('sub_confirmation=1'),1,f.name)
+            html=f.read_text()
+            self.assertLessEqual(html.count('sub_confirmation=1'),2,f.name)
+            self.assertEqual(html.count('class="footer-yt"'),1,f.name)
 
 class Features20261225Tests(unittest.TestCase):
     """授權浮現＋10項版面特色（使用者 2026-12-25 全做決定）。"""
@@ -175,12 +187,49 @@ class Features20261225Tests(unittest.TestCase):
         self.assertIn('key-numbers',story);self.assertIn('2027年',story)
         self.assertIn('相關新聞',story);self.assertEqual(story.count('class="related-card"'),2)
     def test_prior_layout_rules_kept(self):
+        # 2026-12-27 對齊初手版：訂閱上限改 2（內文＋頁尾），頁首改為必有「分享這一頁」。
         for f in self.out.glob('*.html'):
             html=f.read_text()
-            self.assertLessEqual(html.count('sub_confirmation=1'),1,f.name)
-            self.assertNotIn('分享這一頁',html,f.name)
+            self.assertLessEqual(html.count('sub_confirmation=1'),2,f.name)
+            self.assertIn('分享這一頁',html,f.name)
         self.assertIn('▶ 中文七則</button>',self.page('taiwan.html'))
         self.assertIn('▶ English (7)</button>',self.page('taiwan.html'))
+
+class FormalAlignment20261227Tests(unittest.TestCase):
+    """2026-12-27 使用者指示：英文倍率與分享／訂閱鈕對齊初手版。"""
+    def setUp(self):
+        self.bundle=json.loads((ROOT/'examples/preview-bundle.json').read_text())
+        self.config={'siteUrl':'https://transbriefdaily.github.io/NEWS/','ga4MeasurementId':'G-ABC1234567'}
+        td=tempfile.TemporaryDirectory();self.addCleanup(td.cleanup)
+        build_site(self.bundle,self.config,td.name);self.out=Path(td.name)
+    def page(self,name): return (self.out/name).read_text()
+    def test_english_rate_075(self):
+        home=self.page('index.html')
+        self.assertIn('rate*0.75',home);self.assertNotIn('rate*0.85',home)
+    def test_header_share_every_page(self):
+        for f in sorted(self.out.glob('*.html')):
+            html=f.read_text();header=html[html.index('<header>'):html.index('</header>')]
+            self.assertIn('class="share-button header-share"',header,f.name)
+            self.assertIn('data-share-title="譯界簡報 TransBrief"',header,f.name)
+            self.assertIn('分享這一頁',header,f.name)
+    def test_footer_youtube_big_every_page(self):
+        for f in sorted(self.out.glob('*.html')):
+            html=f.read_text();footer=html[html.index('<footer>'):html.index('</footer>')]
+            self.assertIn('class="footer-yt"',footer,f.name)
+            self.assertIn('▶ 訂閱 YouTube 每日短片',footer,f.name)
+            self.assertIn('youtube.com/@TransBriefDaily?sub_confirmation=1',footer,f.name)
+            # 頁尾大鈕是社群連結第一項：在 FB/IG 圖示列之前
+            self.assertLess(footer.index('footer-yt'),footer.index('social-icons'),f.name)
+    def test_story_share_only_on_story_pages(self):
+        for name in ['index.html','taiwan.html','international.html','today.html']:
+            self.assertNotIn('分享這則',self.page(name),name)
+        for f in sorted(self.out.glob('news-*.html')):
+            self.assertEqual(f.read_text().count('分享這則'),1,f.name)
+    def test_share_behavior_matches_formal(self):
+        home=self.page('index.html')
+        for t in ["err.name!=='AbortError'",'連結已複製','複製失敗，請複製網址',
+                  "document.execCommand('copy')",'setTimeout(()=>{share.textContent=original;},2000)']:
+            self.assertIn(t,home)
 
 class MobileEntries20261225Tests(unittest.TestCase):
     def test_entries_three_in_row_mobile(self):

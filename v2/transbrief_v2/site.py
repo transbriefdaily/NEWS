@@ -2,9 +2,11 @@
 
 只用標準函式庫。所有外部文字先跳脫；JSON-LD 另外跳脫 </script>。
 缺原文連結、7+7 不完整、GA4 ID 格式錯誤時直接失敗，不產生半成品。
-版面依使用者 2026-12-25 逐頁修正與全做決定（授權浮現＋10項特色，照層次排版）：訂閱 YouTube 每頁只留一個，放在英文播放鍵右手邊
-（昨日短片／支持頁放主要動作區）；頁首無訂閱鈕、無「分享這一頁」；來源名稱直接連原文，
-與縮小的「分享這則」同放該則右下方；授權文靠右；無「新聞頁」按鈕；播放鈕靠左縮小，
+版面依使用者 2026-12-25 逐頁修正與全做決定（授權浮現＋10項特色，照層次排版），
+2026-12-27 使用者指示分享／訂閱鈕對齊初手版後改為：頁首右上「分享這一頁」（全頁，比照初手版 page_shell）；
+頁尾社群連結第一項是 YouTube 訂閱大鈕「▶ 訂閱 YouTube 每日短片」（全頁，比照初手版 SOCIAL_LINKS）；
+內文區訂閱鈕維持放在英文播放鍵右手邊（昨日短片／支持頁放主要動作區）；「分享這則」只放單篇頁內文
+（與來源連結同列），卡片／列表不放；來源名稱直接連原文；授權文靠右；無「新聞頁」按鈕；播放鈕靠左縮小，
 文字「中文／English」，播放全部「中文七則／English (7)」（今日十四則比照）。
 FB/IG 頁尾小圖示、Portaly 支持、電子報表單、折疊展開、英文折疊、compact 播放器。
 """
@@ -63,6 +65,8 @@ a{color:var(--accent)}header{position:sticky;top:0;background:rgba(7,17,31,.97);
 .yt-big{display:inline-flex;align-items:center;gap:6px;background:#ff0033;color:#fff!important;text-decoration:none;font-weight:900;font-size:16px;padding:9px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(255,0,51,.3)}
 .yt-big:hover{filter:brightness(1.12)}
 .share-button{font-size:13px;padding:5px 10px}
+.header-share{margin-left:auto;flex:0 0 auto;white-space:nowrap}
+.footer-yt{margin:16px 0 6px}
 nav{display:flex;gap:8px;overflow:auto;padding:10px 0 14px}nav a,nav button{white-space:nowrap;text-decoration:none;color:var(--text);border:1px solid var(--line);background:transparent;padding:7px 14px;border-radius:999px;font-size:16px;cursor:pointer}
 nav a.active{background:var(--accent);color:#062033;font-weight:800}
 main{padding:24px 0 44px}.hook{font-size:clamp(25px,4vw,42px);line-height:1.35;font-weight:900;margin:10px 0}
@@ -175,7 +179,7 @@ const Player=(()=>{let state='idle',idx=0,lang='zh',rate=1,queue=[];
  function speak(){if(idx>=Tracks.length){state='idle';label();if(el('player-title'))el('player-title').textContent='本版播放完成';return;}
   queue=Tracks[idx].texts[lang];let qi=0;state='playing';label();
   const next=()=>{if(qi>=queue.length){idx++;speak();return;}
-   const u=new SpeechSynthesisUtterance(queue[qi]);u.lang=lang==='zh'?'zh-TW':'en-US';u.rate=lang==='en'?rate*0.85:rate;
+   const u=new SpeechSynthesisUtterance(queue[qi]);u.lang=lang==='zh'?'zh-TW':'en-US';u.rate=lang==='en'?rate*0.75:rate;
    u.onend=()=>{qi++;if(el('player-progress'))el('player-progress').value=String(Math.round(qi/queue.length*100));next();};
    speechSynthesis.speak(u);};next();}
  function play(i=0,l=lang){if(!Tracks.length)return;speechSynthesis.cancel();idx=Math.max(0,Math.min(i,Tracks.length-1));lang=l;
@@ -219,8 +223,12 @@ document.addEventListener('click',e=>{
  const s=e.target.closest('[data-social]');if(s)track('social_click',{platform:s.dataset.social});
  const story=e.target.closest('[data-story-open]');if(story)track('story_open',{story_id:story.dataset.storyOpen});
  const share=e.target.closest('.share-button');if(share){const payload={title:share.dataset.shareTitle||document.title,url:location.href};
-  if(navigator.share){navigator.share(payload).catch(()=>{});}
-  else if(navigator.clipboard){navigator.clipboard.writeText(payload.url);share.textContent='連結已複製';}
+  const original=share.textContent;
+  const copied=ok=>{share.textContent=ok?'連結已複製':'複製失敗，請複製網址';setTimeout(()=>{share.textContent=original;},2000);};
+  const fallback=()=>{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(payload.url).then(()=>copied(true),()=>copied(false));}
+   else{try{const ta=document.createElement('textarea');ta.value=payload.url;document.body.appendChild(ta);ta.select();copied(document.execCommand('copy'));ta.remove();}catch(_){copied(false);}}};
+  if(navigator.share){navigator.share(payload).catch(err=>{if(!err||err.name!=='AbortError')fallback();});}
+  else fallback();
   track('share_click',{});}
 });
 document.getElementById('player-jump')?.addEventListener('change',e=>Player.play(Number(e.target.value),Player.lang));
@@ -294,6 +302,9 @@ def card(s, index=0, featured=False, homepage=False, full=False, next_story=None
     teaser = (f'<p class="next-teaser">下一則：<a data-story-open="{esc(next_story["storyId"])}" '
               f'href="news-{esc(next_story["storyId"])}.html">{esc(next_story["title"]["zh"])} →</a></p>'
               if next_story else "")
+    # 「分享這則」只放單篇頁內文（full），比照初手版：卡片／列表不放（2026-12-27 對齊）
+    share_btn = (f'<button class="share-button" data-share-title="{esc(s["title"]["zh"])}">分享這則</button>'
+                 if full else "")
     return f'''<article class="card {'featured' if featured else ''}" id="{esc(s['storyId'])}" data-story-id="{esc(s['storyId'])}">
 <div class="meta">{cat_chip(s)} {zone} · {esc(s['source']['publishedAt'][:16].replace('T',' '))}（台灣時間）</div>
 <h2><a data-story-open="{esc(s['storyId'])}" href="news-{esc(s['storyId'])}.html">{esc(s['title']['zh'])}</a></h2>
@@ -304,7 +315,7 @@ def card(s, index=0, featured=False, homepage=False, full=False, next_story=None
 <div class="actions"><button data-play-index="{index}" data-play-lang="zh">▶ 中文</button>
 <button data-play-index="{index}" data-play-lang="en">▶ English</button>
 <span class="spacer"></span>
-<button class="share-button" data-share-title="{esc(s['title']['zh'])}">分享這則</button>
+{share_btn}
 {license_block(s)}</div>{teaser}</article>'''
 
 def folded_cards(stories, uid, label, start_index=0):
@@ -367,12 +378,14 @@ def layout(title, page, body, config, description="台灣區與國際區新聞�
 <style>{CSS}</style><script type="application/ld+json">{org_ld}</script>{extra_ld}{ga_html}</head>
 <body data-page="{esc(page)}"><a class="skip-link" href="#main">跳至主要內容</a>
 <header><div class="wrap"><div class="brand-row">
-<a class="brand" href="index.html"><span class="seal">譯</span><span>{BRAND_ZH} {BRAND_EN}<small>{BRAND_ZH} {BRAND_EN.upper()} · GLOBAL NEWS IN CHINESE</small></span></a></div>
+<a class="brand" href="index.html"><span class="seal">譯</span><span>{BRAND_ZH} {BRAND_EN}<small>{BRAND_ZH} {BRAND_EN.upper()} · GLOBAL NEWS IN CHINESE</small></span></a>
+<button type="button" class="share-button header-share" data-share-title="{BRAND_ZH} {BRAND_EN}">分享這一頁</button></div>
 <nav aria-label="主要導覽">{nav}<button type="button" id="font-toggle" aria-label="切換字體大小">字體</button></nav></div></header>
 <div class="watermark" aria-hidden="true">{BRAND_ZH} {BRAND_EN}</div>
 <main id="main"><div class="wrap">{body}</div></main>
 <footer><div class="wrap footer-grid"><div><p class="big">{BRAND_ZH} {BRAND_EN}</p>
 <p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>
+<p class="footer-yt"><a class="yt-big" data-social="youtube" href="{YOUTUBE_SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 每日短片</a></p>
 {social_footer()}<p>中文在上，英文在下。Taiwan and world news, explained for Taiwan.</p></div>
 <section><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p>
 <form class="newsletter-form" action="{SUBSTACK_URL}/api/v1/free?nojs=true" method="post" target="_blank">
