@@ -5,6 +5,8 @@ import re
 from datetime import datetime, timezone, timedelta
 
 CATEGORIES = ["安全與外交","能源與物價","金融與貿易","科技與供應鏈","氣候與災害","健康與社會","文化與生活"]
+ZONE_STORY_TARGET = 7  # 每區目標則數（完整版）
+ZONE_STORY_MIN = 4     # 彈性門檻（2026-12-26 站主批准）：每區最低則數，低於此不出刊、不拿舊稿湊數
 TAIWAN_SOURCE_IDS = {"tw_ey","moea","nstc","moa","mol","mohw","moe"}
 CATEGORY_KEYWORDS = {
  "安全與外交": r"外交|國防|軍事|戰|安全|聯合國|使館|台海|飛彈|演習|緝毒|毒品|summit|diplomat|military|security|war|drug|narcotic",
@@ -148,8 +150,8 @@ def dedupe(candidates, previous_urls=()):
 def publish_gate(stories, strict_impact_path=True):
     errors=[]
     tw,intl=split_zones(stories)
-    if len(tw)!=7: errors.append(f"台灣區必須7則，目前{len(tw)}")
-    if len(intl)!=7: errors.append(f"國際區必須7則，目前{len(intl)}")
+    if not (ZONE_STORY_MIN <= len(tw) <= ZONE_STORY_TARGET): errors.append(f"台灣區必須7則（完整版）或重點版{ZONE_STORY_MIN}–{ZONE_STORY_TARGET}則，目前{len(tw)}")
+    if not (ZONE_STORY_MIN <= len(intl) <= ZONE_STORY_TARGET): errors.append(f"國際區必須7則（完整版）或重點版{ZONE_STORY_MIN}–{ZONE_STORY_TARGET}則，目前{len(intl)}")
     urls=[str(s.get("url") or (s.get("source") or {}).get("url") or "") for s in stories]
     if len(set(urls))!=len(urls): errors.append("原文網址重複")
     _red_ids={"bbc_china","bbc_europe","bbc_africa","rnz_oceania","abc_oceania","au_health_oceania","br_planalto","br_mdic","un_news","un_europe","un_africa","voa"}

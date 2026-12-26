@@ -287,6 +287,8 @@ def edition_record(*, date: str, slot: str, updated_at: str,
         "selectedInternational": selected_international,
         "selectedTotal": total,
         "sevenPlusSeven": selected_taiwan == 7 and selected_international == 7,
+        "editionSize": ("full" if selected_taiwan == 7 and selected_international == 7
+                        else "focused"),
         "generationMode": mode,
         "degradedCount": degraded_count, "fallbackCount": fallback_count,
         "geminiCalls": gemini_calls, "gemini429": gemini_429,

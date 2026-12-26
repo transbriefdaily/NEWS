@@ -306,9 +306,11 @@ class GateTests(unittest.TestCase):
         self.assertEqual(validate_news.validate(good), [])
 
     def test_publish_gate_and_validate_reject_8_plus_6(self):
+        # 2026-12-26 彈性門檻：國際 6 則已在重點版 4–7 範圍內，8+6 被擋是因
+        # 台灣 8 則超過每區上限 7；斷言隨新門檻語意遷移，拒絕行為不變。
         bad = edition(8, 6)
         self.assertTrue(any("台灣區必須7則" in e for e in redesign_rules.publish_gate(bad["newsList"])))
-        self.assertTrue(any("國際區必須7則" in e for e in validate_news.validate(bad)))
+        self.assertTrue(any("台灣區必須7則" in e for e in validate_news.validate(bad)))
 
     def test_forged_zone_and_missing_impact_fail_gate(self):
         data = edition(7, 7)
