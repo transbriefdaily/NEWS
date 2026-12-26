@@ -48,11 +48,13 @@ class DeadProvider:
 
 
 def cand(i, zone):
+    # 遷移註記（2026-12-26 降級選稿分散修復）：標題改為逐則不同，
+    # 避免標題去重先把候選擋下，讓本檔測試專注驗來源／分類上限本身。
     return {"candidateId": f"c{i}", "sourceId": "s1", "sourceIndex": i,
             "zone": zone,
-            "originalTitle": "行政院公布新措施" if zone == "taiwan" else "UK announces new plan",
+            "originalTitle": f"行政院公布新措施（{i + 1}）" if zone == "taiwan" else f"UK announces new plan {i + 1}",
             "originalSummary": "行政院公布新措施，民眾可查詢原文了解細節與時程。" if zone == "taiwan" else "The government announced a new plan with details in the report.",
-            "originalUrl": "https://example.gov.tw/news/1",
+            "originalUrl": f"https://example.gov.tw/news/{i}",
             "licenseLevel": "green",
             "publishedAt": "2026-12-25T00:00:00+00:00"}
 
@@ -69,17 +71,22 @@ SRC = {"s1": {"schemaVersion": "2.0", "zone": "taiwan", "enabled": True,
 
 
 class GenerateZoneCapJudgmentTests(unittest.TestCase):
-    def test_single_source_zone_fails_cap_judgment(self):
-        # 單一來源填滿一區（降級模板情境）：則數可出刊，但 passed 判定
-        # 必須因來源集中度把這一區判為不合規。
+    def test_single_source_pool_no_longer_fills_zone(self):
+        # 遷移註記（2026-12-26 降級選稿分散修復）：原測試預期產生端先把
+        # 單一來源塞滿 7 則、再靠 zone_cap_errors 在 passed 判定擋下。
+        # 分散修復後產生端選稿時即遵守每區單一來源 ≤2：單一來源候選池
+        # 只能組出 2 則、不足最低則數判不可出刊，且產出本身合規。
+        # 判定層對「已組好的超標版次」之擋下行為，仍由 ZoneCapErrorsTests
+        # 與 SimulateOneEditionCapTests 覆蓋，強度不變。
         now = datetime(2026, 12, 25, 1, 0, tzinfo=timezone.utc)
         pol = ModelPolicy(models=["m1"], max_attempts_per_story=1,
                           backoff_seconds=(0,), sleep=lambda s: None)
         r = generate_zone([cand(i, "taiwan") for i in range(7)], SRC,
                           DeadProvider(), pol,
                           edition_id="2026-12-25-0700", zone="taiwan", now=now)
-        self.assertEqual(len(r.stories), 7)
-        self.assertTrue(zone_cap_errors(r.stories))
+        self.assertEqual(len(r.stories), 2)
+        self.assertFalse(r.publishable)
+        self.assertEqual(zone_cap_errors(r.stories), [])
 
 
 def bundle_story(sid, cat, zone, i):

@@ -384,73 +384,143 @@ def generate_zone(
     stories: list[dict[str, Any]] = []
     failures: list[dict[str, Any]] = []
     degraded: list[dict[str, Any]] = []
+    used_titles: set[str] = set()
+    # AI 失敗的候選先登記為待補，不立即降級組版；每輪統一以
+    # 「來源／分類輪替分散」方式補選（見下方補選段），避免先到先塞滿
+    # 單一來源／分類、最後被 zone_cap_errors 整區擋下。
     candidate_map = {str(c.get("candidateId")): c for c in candidates}
-    for candidate in candidates:
-        if len(stories) >= target:
-            break
-        if candidate.get("zone") != zone:
-            failures.append({"candidateId": candidate.get("candidateId"), "errors": ["zone 不符，跳過"]})
-            continue
-        source = sources.get(str(candidate.get("sourceId")))
-        if source is None:
-            failures.append({"candidateId": candidate.get("candidateId"), "errors": ["來源不存在"]})
-            continue
-        result = generate_story(
-            candidate, source, provider, policy,
-            edition_id=edition_id,
-            story_id=f"{edition_id}-{zone}-{len(stories) + 1}",
-            deadline=deadline, now=now,
-        )
-        if result.story is not None:
-            stories.append(result.story)
-            continue
-        # Gemini 沒回應/不合格：忽略 AI，以來源資料照標準格式模板降級填欄，不等。
-        # 同事件的其他核准來源可交叉補深度；降級稿與正常 AI 稿共用同一套
-        # content_errors 驗證（數字/日期/專名/混雜/注入/黃燈相似度），不過就退件。
-        supplements: list[dict[str, Any]] = []
-        for other in find_event_group(candidate, candidates):
-            other_source = sources.get(str(other.get("sourceId")))
-            if other_source is not None:
-                supplements.append({"candidate": other, "source": other_source})
-        reason = result.failure_kind or "no_response"
-        ai = template_fill(candidate, source, supplements=supplements, reason=reason)
-        problems = content_errors(
-            ai, candidate, source,
-            extra_candidates=[s["candidate"] for s in supplements],
-        )
-        if problems:
-            failures.append({"candidateId": candidate.get("candidateId"),
-                             "errors": result.errors + [f"降級模板未通過內容驗證：{p}" for p in problems]})
-            continue
-        story = assemble_story(ai, candidate, source, edition_id=edition_id,
-                               story_id=f"{edition_id}-{zone}-{len(stories) + 1}", now=now)
-        story["generationMode"] = "template_fallback"
-        if supplements:
-            story["additionalSources"] = [
-                {
-                    "candidateId": s["candidate"].get("candidateId"),
-                    "sourceId": s["candidate"].get("sourceId"),
-                    "name": s["source"].get("name"),
-                    "url": s["candidate"].get("originalUrl"),
-                    "publishedAt": s["candidate"].get("publishedAt"),
-                }
-                for s in supplements
-            ]
-            used_ids: list[str] = []
-            for sid in [candidate.get("sourceId")] + [s["candidate"].get("sourceId") for s in supplements]:
-                if sid is not None and str(sid) not in used_ids:
-                    used_ids.append(str(sid))
-            story["usedSourceIds"] = used_ids
-        errs = validate_story(story, candidate=candidate, sources=sources,
-                              candidates=candidate_map, now=now)
-        if errs:
-            failures.append({"candidateId": candidate.get("candidateId"),
-                             "errors": result.errors + [f"降級模板不合格：{e}" for e in errs]})
-        else:
-            stories.append(story)
-            degraded.append({"candidateId": candidate.get("candidateId"),
-                             "reason": reason,
-                             "note": "已降級模板出刊（Gemini 未產出合格內容）"})
+    processed = 0
+    # 分輪處理：每輪先依原順序嘗試 AI（成功即收、失敗登記待補），
+    # 待補數達本輪需求即停；接著以輪替分散方式補選降級稿。若補選後
+    # 仍不足目標且還有未處理候選，進下一輪繼續嘗試後段候選——避免
+    # 待補名額被不可用的候選（超上限／撞題）佔住後，後段可用候選
+    # 沒機會進來。每位候選最多被嘗試與補選各一次，不重複處理。
+    while len(stories) < target and processed < len(candidates):
+        pending: list[dict[str, Any]] = []
+        while processed < len(candidates) and len(stories) + len(pending) < target:
+            candidate = candidates[processed]
+            processed += 1
+            if candidate.get("zone") != zone:
+                failures.append({"candidateId": candidate.get("candidateId"), "errors": ["zone 不符，跳過"]})
+                continue
+            source = sources.get(str(candidate.get("sourceId")))
+            if source is None:
+                failures.append({"candidateId": candidate.get("candidateId"), "errors": ["來源不存在"]})
+                continue
+            result = generate_story(
+                candidate, source, provider, policy,
+                edition_id=edition_id,
+                story_id=f"{edition_id}-{zone}-{len(stories) + 1}",
+                deadline=deadline, now=now,
+            )
+            if result.story is not None:
+                stories.append(result.story)
+                used_titles.add(str((result.story.get("title") or {}).get("zh") or ""))
+                continue
+            # Gemini 沒回應/不合格：登記待補，補選時才以來源資料降級填欄。
+            # 同事件的其他核准來源可交叉補深度，先一併算好補充來源清單。
+            supplements: list[dict[str, Any]] = []
+            for other in find_event_group(candidate, candidates):
+                other_source = sources.get(str(other.get("sourceId")))
+                if other_source is not None:
+                    supplements.append({"candidate": other, "source": other_source})
+            pending.append({
+                "candidate": candidate, "source": source, "result": result,
+                "supplements": supplements,
+                "reason": result.failure_kind or "no_response",
+                "index": len(pending),
+            })
+        # --- 降級補選：主動分散，不要先塞滿再靠把關退回 ---
+        # 每輪從待補候選中挑「目前本區來源則數最少、其次分類則數最少」的一則
+        # （同分取原順序較前者），組版後即更新計數，效果等同來源／分類輪替取稿。
+        # 計數包含已選的 AI 稿：補稿不得讓任一來源／分類超過
+        # MAX_PER_ZONE_SOURCE／MAX_PER_ZONE_CATEGORY（與 zone_cap_errors 同一組常數）。
+        # 標題與本區已選故事（AI 稿＋已補降級稿）撞題的候選直接略過、換下一位，
+        # 不為了湊數破上限或重複標題；分散後不足最低則數就照實不足。
+        if pending:
+            for item in pending:
+                item["ai"] = template_fill(item["candidate"], item["source"],
+                                           supplements=item["supplements"],
+                                           reason=item["reason"])
+            remaining = list(pending)
+            while remaining and len(stories) < target:
+                def _rank(item: dict[str, Any]) -> tuple[int, int, int]:
+                    cand = item["candidate"]
+                    cat_zh = str((item["ai"].get("category") or {}).get("zh") or "")
+                    return (
+                        sum(1 for s in stories if str(s.get("sourceId")) == str(cand.get("sourceId"))),
+                        sum(1 for s in stories
+                            if str((s.get("category") or {}).get("zh") or "") == cat_zh),
+                        int(item["index"]),
+                    )
+
+                item = min(remaining, key=_rank)
+                remaining.remove(item)
+                candidate = item["candidate"]
+                source = item["source"]
+                result = item["result"]
+                supplements = item["supplements"]
+                ai = item["ai"]
+                source_count, category_count, _ = _rank(item)
+                if source_count >= MAX_PER_ZONE_SOURCE:
+                    failures.append({"candidateId": candidate.get("candidateId"),
+                                     "errors": result.errors + [
+                                         f"降級選稿分散：來源 {candidate.get('sourceId')} 本區已達"
+                                         f"每區單一來源上限 {MAX_PER_ZONE_SOURCE} 則，略過不選"]})
+                    continue
+                title_zh = str((ai.get("title") or {}).get("zh") or "")
+                if title_zh in used_titles:
+                    failures.append({"candidateId": candidate.get("candidateId"),
+                                     "errors": result.errors + [
+                                         "降級選稿分散：降級標題與本區已選故事重複，略過不選"]})
+                    continue
+                if category_count >= MAX_PER_ZONE_CATEGORY:
+                    failures.append({"candidateId": candidate.get("candidateId"),
+                                     "errors": result.errors + [
+                                         f"降級選稿分散：分類 {ai['category']['zh']} 本區已達"
+                                         f"每區單一分類上限 {MAX_PER_ZONE_CATEGORY} 則，略過不選"]})
+                    continue
+                # 降級稿與正常 AI 稿共用同一套 content_errors 驗證
+                # （數字/日期/專名/混雜/注入/黃燈相似度），不過就退件。
+                problems = content_errors(
+                    ai, candidate, source,
+                    extra_candidates=[s["candidate"] for s in supplements],
+                )
+                if problems:
+                    failures.append({"candidateId": candidate.get("candidateId"),
+                                     "errors": result.errors + [f"降級模板未通過內容驗證：{p}" for p in problems]})
+                    continue
+                story = assemble_story(ai, candidate, source, edition_id=edition_id,
+                                       story_id=f"{edition_id}-{zone}-{len(stories) + 1}", now=now)
+                story["generationMode"] = "template_fallback"
+                if supplements:
+                    story["additionalSources"] = [
+                        {
+                            "candidateId": s["candidate"].get("candidateId"),
+                            "sourceId": s["candidate"].get("sourceId"),
+                            "name": s["source"].get("name"),
+                            "url": s["candidate"].get("originalUrl"),
+                            "publishedAt": s["candidate"].get("publishedAt"),
+                        }
+                        for s in supplements
+                    ]
+                    used_ids: list[str] = []
+                    for sid in [candidate.get("sourceId")] + [s["candidate"].get("sourceId") for s in supplements]:
+                        if sid is not None and str(sid) not in used_ids:
+                            used_ids.append(str(sid))
+                    story["usedSourceIds"] = used_ids
+                errs = validate_story(story, candidate=candidate, sources=sources,
+                                      candidates=candidate_map, now=now)
+                if errs:
+                    failures.append({"candidateId": candidate.get("candidateId"),
+                                     "errors": result.errors + [f"降級模板不合格：{e}" for e in errs]})
+                else:
+                    stories.append(story)
+                    used_titles.add(title_zh)
+                    degraded.append({"candidateId": candidate.get("candidateId"),
+                                     "reason": item["reason"],
+                                     "note": "已降級模板出刊（Gemini 未產出合格內容）"})
+
     # 常備庫存補版（連假/缺稿模式）：本區新稿不足最低則數時自動觸發，
     # 只補到 ZONE_MIN_STORIES，不墊高到 target。庫存稿照常過
     # content_errors、validate_story 與每區來源/分類上限；國際區庫存稿
@@ -480,10 +550,13 @@ def generate_zone(
             story["stockId"] = entry.get("stockId")
             if zone_cap_errors(stories + [story]):
                 continue
+            if str((story.get("title") or {}).get("zh") or "") in used_titles:
+                continue
             errs = validate_story(story, candidate=cand, sources=sources, now=now)
             if errs:
                 continue
             stories.append(story)
+            used_titles.add(str((story.get("title") or {}).get("zh") or ""))
             stockpile_used.append(str(entry.get("stockId") or ""))
     return ZoneResult(stories=stories, failures=failures,
                       publishable=ZONE_MIN_STORIES <= len(stories) <= target,
@@ -545,6 +618,39 @@ _DEGRADED_NOTES = {
 }
 
 
+_TITLE_NUMBER = re.compile(
+    r"\d+(?:[.,]\d+)?\s*(?:億元|萬元|元|%|％|人次|人|年|月|日|家|項|倍|美元|英鎊|歐元)?")
+_ISO_DATE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
+
+
+def _distinctive_fallback_title(
+    candidate: Mapping[str, Any],
+    source: Mapping[str, Any] | None,
+    cat_zh: str,
+) -> str:
+    """原標題非中文、又借不到中文標題時的組題：以「來源中文名＋分類」打底，
+    再加上該則候選自身的區別資訊——原標題裡的專有名詞、數字（含單位）、
+    發布日期——讓同區多則降級稿的標題彼此不同。全部取自候選自身欄位，
+    不編造事實、不用流水號充數；真的組不出區別時由 generate_zone 的
+    標題去重把關略過該候選、換下一位。"""
+    name_zh = str(((source or {}).get("name") or {}).get("zh") or "新聞來源")
+    base = f"{name_zh}發布{cat_zh}消息"
+    raw_title = unicodedata.normalize("NFKC", str(candidate.get("originalTitle") or ""))
+    extras: list[str] = []
+    extras.extend(_PROPER.findall(raw_title)[:2])
+    for num in _TITLE_NUMBER.findall(raw_title):
+        num = num.strip()
+        if num:
+            extras.append(num)
+            break
+    if extras:
+        return f"{base}：{' '.join(extras)}"
+    matched = _ISO_DATE.search(str(candidate.get("publishedAt") or ""))
+    if matched:
+        return f"{base}（{int(matched.group(2))}月{int(matched.group(3))}日發布）"
+    return base
+
+
 def template_fill(
     candidate: Mapping[str, Any],
     source: Mapping[str, Any] | None = None,
@@ -578,8 +684,7 @@ def template_fill(
                 title_zh = supp_title
                 break
         if not title_zh:
-            name_zh = str(((source or {}).get("name") or {}).get("zh") or "新聞來源")
-            title_zh = f"{name_zh}發布{cat_zh}消息"
+            title_zh = _distinctive_fallback_title(candidate, source, cat_zh)
 
     if _CJK.search(summary) and len(summary) >= 10:
         summary_zh = summary

@@ -148,13 +148,22 @@ class AIContentTests(unittest.TestCase):
         self.assertTrue(any("黃燈" in e for e in result.errors))
 
     def test_zone_partial_failure_not_publishable(self):
+        # 遷移註記（2026-12-26 降級選稿分散修復）：原 fixture 8 則候選全部
+        # 來自同一來源 tw-gov；分散修復後降級補選會把同來源的 AI 成功稿
+        # 一起計入每區單一來源上限，第一則的降級稿會因來源已滿被略過，
+        # 原斷言前提不再成立。改為 8 個不同來源，保留「一則 AI 失敗、
+        # 降級補上、整區仍達 7 則可出刊、降級紀錄獨立」的測試本意。
         cands = []
+        sources = {}
         for i in range(8):
             c = candidate(); c["candidateId"] = f"c-{i}"; c["sourceIndex"] = i
+            c["sourceId"] = f"tw-gov-{i}"
             c["originalUrl"] = f"https://tw-gov.example.gov/news/{i}"
             cands.append(c)
+            s = source(); s["sourceId"] = f"tw-gov-{i}"
+            sources[f"tw-gov-{i}"] = s
         script = [AIError("busy", status=503)] * 6 + [good_ai()] * 7
-        result = generate_zone(cands, {"tw-gov": source()}, MockProvider(script), policy(),
+        result = generate_zone(cands, sources, MockProvider(script), policy(),
                                edition_id="2026-12-25-0700", zone="taiwan", now=NOW)
         self.assertEqual(len(result.stories), 7)
         self.assertTrue(result.publishable)
