@@ -32,7 +32,8 @@ RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
 MAX_FALLBACK_STORIES = 6  # 補位工具函式上限（防護用）；2026-12-26 彈性門檻起，正式出刊路徑不再以歷史舊稿補位湊數，改以每區最低 ZONE_STORY_MIN 則判定
-TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe"}
+TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe",
+                     "motc", "moi", "fsc", "cbc", "cdc"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 SOURCE_EN_NAMES = {
     "tw_ey": "Executive Yuan", "moea": "Ministry of Economic Affairs",
@@ -115,6 +116,12 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.mol.gov.tw", "mol.gov.tw",
     "www.mohw.gov.tw", "mohw.gov.tw",
     "www.moe.gov.tw", "moe.gov.tw", "www.edu.tw", "edu.tw",
+    "www.motc.gov.tw", "motc.gov.tw",
+    "www.moi.gov.tw", "moi.gov.tw",
+    "www.fsc.gov.tw", "fsc.gov.tw",
+    "www.cbc.gov.tw", "cbc.gov.tw",
+    "www.cdc.gov.tw", "cdc.gov.tw",
+    "www.mod.go.jp", "mod.go.jp",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
     "globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org",
@@ -156,12 +163,24 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "mol", "name": "勞動部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.mol.gov.tw/1607/1632/1633/RssList"},
     {"id": "mohw", "name": "衛生福利部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.mohw.gov.tw/rss-16-1.html"},
     {"id": "moe", "name": "教育部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moe.gov.tw/Rss_News.aspx?n=9E7AC85F1954DDA8"},
+    # Added 2026-12-26（擴池第一批，站主批准；授權查證報告
+    # 2026-12-26-TransBrief擴池第一批查證報告.md，六個全綠燈）：
+    # 交通部/內政部/金管會 feed 已驗證；央行/疾管署無新聞 RSS、
+    # 日本防衛省只有索引頁，三者走 HTML 列表頁解析（fetch=html_list）。
+    {"id": "motc", "name": "交通部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.motc.gov.tw/ch/app/rss/News"},
+    {"id": "moi", "name": "內政部", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.moi.gov.tw/OpenData.aspx?SN=76F358C679FAD4CF"},
+    {"id": "fsc", "name": "金融監督管理委員會", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese"},
+    {"id": "cbc", "name": "中央銀行", "category": "economy", "region": "TW", "continent": "Asia", "url": "https://www.cbc.gov.tw/tw/lp-302-1.html", "fetch": "html_list", "list_style": "cbc"},
+    {"id": "cdc", "name": "疾病管制署", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ", "fetch": "html_list", "list_style": "cdc"},
+    {"id": "japan_mod", "name": "日本防衛省", "category": "diplomacy", "region": "JP", "continent": "Asia", "url": "https://www.mod.go.jp/js/press/index-en.html", "fetch": "html_list", "list_style": "japan_mod"},
 ]
 
 
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
-    "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa"],
+    "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
+               "motc", "moi", "fsc", "cbc", "cdc"],
+    "asia": ["japan_mod"],
     "china": ["wikinews_zh", "global_voices"],
     "europe": ["govuk", "wikinews_europe", "wikinews_en", "global_voices"],
     "africa": ["wikinews_africa", "wikinews_en", "global_voices"],
@@ -180,6 +199,14 @@ _TW_LICENSE = {
 SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
     "tw_ey": dict(_TW_LICENSE), "moea": dict(_TW_LICENSE),
     "mohw": dict(_TW_LICENSE), "moe": dict(_TW_LICENSE),
+    # 2026-12-26 擴池第一批：同政府資料開放授權條款，查證報告確認綠燈。
+    "motc": dict(_TW_LICENSE), "moi": dict(_TW_LICENSE),
+    "fsc": dict(_TW_LICENSE), "cbc": dict(_TW_LICENSE),
+    "cdc": dict(_TW_LICENSE),
+    # 日本政府標準利用規約第 2.0 版：明文可商用、可翻譯改作、須標示
+    # 來源，與 CC BY 4.0 相容（2026-12-26 查證 mod.go.jp/en/notice.html）。
+    "japan_mod": {"tier": "green", "license_name": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容）",
+                  "license_url": "https://www.mod.go.jp/en/notice.html", "action": "publish"},
     # 2026-12-25 複查降黃：網站開放宣告與 RSS 專頁非商業條款矛盾，
     # 強制自撰摘要；農業部宣告未明文採 OGDL，標示改網站資料開放宣告。
     "moa": {"tier": "yellow", "license_name": "農業部網站資料開放宣告",
@@ -281,6 +308,12 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     "mol": {"www.mol.gov.tw", "mol.gov.tw"},
     "mohw": {"www.mohw.gov.tw", "mohw.gov.tw"},
     "moe": {"www.moe.gov.tw", "moe.gov.tw", "www.edu.tw", "edu.tw"},
+    "motc": {"www.motc.gov.tw", "motc.gov.tw"},
+    "moi": {"www.moi.gov.tw", "moi.gov.tw"},
+    "fsc": {"www.fsc.gov.tw", "fsc.gov.tw"},
+    "cbc": {"www.cbc.gov.tw", "cbc.gov.tw"},
+    "cdc": {"www.cdc.gov.tw", "cdc.gov.tw"},
+    "japan_mod": {"www.mod.go.jp", "mod.go.jp"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
     "noaa": {"www.noaa.gov", "noaa.gov"},
@@ -315,7 +348,10 @@ def _normalize_article_url(url: str) -> str:
     Some feeds (e.g. U.S. Department of Labor) give http:// article
     links; those must be upgraded, not replaced with the RSS feed URL.
     """
-    raw = (url or "").strip()
+    # CDATA links (e.g. 交通部 feed) keep a literal "&amp;" after the
+    # pre-parse escaping in fetch_feed_articles; unescape so the query
+    # string stays usable (?module=news&id=..., not &amp;id=...).
+    raw = html.unescape((url or "").strip())
     if raw.startswith("http://"):
         raw = "https://" + raw[len("http://"):]
     if not _is_allowed_https_url(raw):
@@ -582,6 +618,126 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     return items
 
 
+def _fetch_url_text(source: dict[str, str]) -> str:
+    """Fetch one list page as text with the same retry policy as feeds."""
+    req = urllib.request.Request(
+        source["url"],
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "text/html, */*",
+        },
+    )
+    last_error = ""
+    for fetch_attempt in range(1, 3):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                raw = resp.read()
+                if raw[:2] == b"\x1f\x8b" or "gzip" in (resp.headers.get("Content-Encoding") or ""):
+                    raw = gzip.decompress(raw)
+            return raw.decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            last_error = f"HTTP {exc.code}"
+            if exc.code < 500 and exc.code != 429:
+                break
+        except Exception as exc:
+            last_error = str(exc)
+        if fetch_attempt < 2:
+            print(f"RETRY: {source['name']} 第 {fetch_attempt}/2 次失敗（{last_error}），繼續重試")
+            time.sleep(2)
+    print(f"SKIP: {source['name']} 列表頁重試後仍失敗（{last_error}），自動改用下一個替補來源")
+    return ""
+
+
+def _html_list_item(source: dict[str, str], title: str, href: str, date_text: str) -> dict[str, Any] | None:
+    safe_url = _normalize_article_url(urllib.parse.urljoin(source["url"], href))
+    if not title or not safe_url or not source_host_matches(source["id"], safe_url):
+        return None
+    return {
+        "sourceId": source["id"],
+        "sourceName": source["name"],
+        "category": source["category"],
+        "region": source["region"],
+        "continentHint": source.get("continent", ""),
+        "title": title,
+        "url": safe_url,
+        "description": "",
+        "author": "",
+        "publishedAt": _parse_date(date_text).isoformat(),
+    }
+
+
+def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: int = 5) -> list[dict[str, Any]]:
+    """Parse a no-RSS official news list page (2026-12-26 擴池第一批).
+
+    Each style targets one verified page structure:
+    - cbc:      <time>YYYY-MM-DD</time><a href="/tw/cp-302-..." title="...">
+    - cdc:      <a href="/Bulletin/Detail/..." title="..."> followed by
+                icon-year/icon-date blocks carrying the release date.
+    - japan_mod: index anchors to /js/pdf/<year>/p<YYYYMMDD>_<nn>e.pdf;
+                the date comes from the file name, never from page text.
+    Links still pass _normalize_article_url + source_host_matches, the
+    same gates feed items pass; a page that does not match (layout
+    change, bot wall) simply yields no candidates.
+    """
+    style = source.get("list_style", "")
+    items: list[dict[str, Any]] = []
+    if style == "cbc":
+        pattern = re.compile(
+            r"<time>(\d{4}-\d{2}-\d{2})</time>\s*<a href=\"([^\"]+)\" title=\"([^\"]*)\"")
+        for date_text, href, title in pattern.findall(page_html):
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "cdc":
+        pattern = re.compile(r"<a href=\"(/Bulletin/Detail/[^\"]+)\" title=\"([^\"]*)\"")
+        for match in pattern.finditer(page_html):
+            tail = page_html[match.end():match.end() + 1500]
+            year = re.search(r"icon-year\">(\d{4})\s*-\s*(\d{1,2})<", tail)
+            day = re.search(r"icon-date\">(\d{1,2})<", tail)
+            if not year or not day:
+                continue
+            date_text = f"{year.group(1)}-{int(year.group(2)):02d}-{int(day.group(1)):02d}"
+            item = _html_list_item(source, _strip_html(match.group(2)), match.group(1), date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "japan_mod":
+        pattern = re.compile(
+            r"<a href=\"([^\"]*/js/pdf/\d{4}/p(\d{8})_\d+e\.pdf)\"[^>]*>(.*?)</a>", re.S)
+        for href, ymd, raw_title in pattern.findall(page_html):
+            title = _strip_html(raw_title)
+            title = re.sub(
+                r"^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}\s+",
+                "", title)
+            title = re.sub(r"^Press Release\s*", "", title, flags=re.I)
+            date_text = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
+            item = _html_list_item(source, title, href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    return items
+
+
+def fetch_html_list_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    page_html = _fetch_url_text(source)
+    if not page_html:
+        return []
+    items = parse_html_list_articles(source, page_html, max_items=max_items)
+    if not items:
+        print(f"SKIP: {source['name']} 列表頁解析不到新聞（版面變更或被擋），自動改用下一個替補來源")
+    return items
+
+
+def fetch_source_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    if source.get("fetch") == "html_list":
+        return fetch_html_list_articles(source, max_items=max_items)
+    return fetch_feed_articles(source, max_items=max_items)
+
+
 def _log_candidate_pool(collected: list[dict[str, Any]]) -> None:
     counts: dict[str, int] = {}
     for entry in collected:
@@ -621,7 +777,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
                 SOURCE_HEALTH[source["name"]] = {"ok": False, "count": 0, "reason": "budget"}
                 cache[source_id] = []
             else:
-                cache[source_id] = fetch_feed_articles(source, max_items=8)
+                cache[source_id] = fetch_source_articles(source, max_items=8)
                 SOURCE_HEALTH[source["name"]] = {
                     "ok": bool(cache[source_id]),
                     "count": len(cache[source_id]),
@@ -651,7 +807,7 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     # capping Taiwan candidates at 4 and making 台灣7 impossible.
     group_order = [
         "china", "europe", "africa", "south_america",
-        "oceania", "north_america",
+        "oceania", "north_america", "asia",
     ]
     target_candidates = 42
     collected: list[dict[str, Any]] = []
