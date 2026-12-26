@@ -328,6 +328,144 @@
     },
     {
       "schemaVersion": "2.0",
+      "sourceId": "motc",
+      "name": {
+        "zh": "交通部",
+        "en": "Ministry of Transportation and Communications"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.motc.gov.tw/ch/app/rss/News",
+      "allowedHosts": [
+        "www.motc.gov.tw",
+        "motc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "moi",
+      "name": {
+        "zh": "內政部",
+        "en": "Ministry of the Interior"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.moi.gov.tw/OpenData.aspx?SN=76F358C679FAD4CF",
+      "allowedHosts": [
+        "www.moi.gov.tw",
+        "moi.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "fsc",
+      "name": {
+        "zh": "金融監督管理委員會",
+        "en": "Financial Supervisory Commission"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese",
+      "allowedHosts": [
+        "www.fsc.gov.tw",
+        "fsc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "cbc",
+      "name": {
+        "zh": "中央銀行",
+        "en": "Central Bank of the Republic of China (Taiwan)"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.cbc.gov.tw/tw/lp-302-1.html",
+      "allowedHosts": [
+        "www.cbc.gov.tw",
+        "cbc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "cdc",
+      "name": {
+        "zh": "疾病管制署",
+        "en": "Taiwan Centers for Disease Control"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ",
+      "allowedHosts": [
+        "www.cdc.gov.tw",
+        "cdc.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "japan_mod",
+      "name": {
+        "zh": "日本防衛省",
+        "en": "Japan Ministry of Defense (Joint Staff)"
+      },
+      "zone": "international",
+      "feedUrl": "https://www.mod.go.jp/js/press/index-en.html",
+      "allowedHosts": [
+        "www.mod.go.jp",
+        "mod.go.jp"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://www.mod.go.jp/en/notice.html",
+        "attribution": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），註明來源",
+        "verifiedAt": "2026-12-26T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
       "sourceId": "eu_commission",
       "name": {
         "zh": "歐盟執委會",

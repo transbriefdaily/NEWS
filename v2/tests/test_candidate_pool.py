@@ -21,10 +21,12 @@ def feed(items):
 
 class CandidatePoolTests(unittest.TestCase):
     def test_registry_counts_and_tiers(self):
-        self.assertEqual(len(SOURCES), 15)
-        self.assertEqual(sum(s["zone"] == "taiwan" for s in SOURCES.values()), 7)
-        self.assertEqual(sum(s["zone"] == "international" for s in SOURCES.values()), 8)
-        self.assertEqual(sum(s["license"]["level"] == "green" for s in SOURCES.values()), 10)
+        # 2026-12-26 擴池第一批：+6 全綠燈（台灣 +5、國際 +1 日本防衛省），
+        # 總數 15→21、台灣 7→12、國際 8→9、綠燈 10→16、黃燈不變。
+        self.assertEqual(len(SOURCES), 21)
+        self.assertEqual(sum(s["zone"] == "taiwan" for s in SOURCES.values()), 12)
+        self.assertEqual(sum(s["zone"] == "international" for s in SOURCES.values()), 9)
+        self.assertEqual(sum(s["license"]["level"] == "green" for s in SOURCES.values()), 16)
         self.assertEqual(sum(s["license"]["level"] == "yellow" for s in SOURCES.values()), 5)
 
     def test_wikinews_removed_eu_commission_added(self):
