@@ -24,6 +24,7 @@ from pathlib import Path
 from typing import Any
 
 import edition_ops
+import stockpile
 from redesign_rules import normalize_zh_numbers, zone_concentration_errors
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
@@ -96,6 +97,9 @@ PUBLIC_DIR = ROOT_DIR / "public"
 NEWS_JSON_PATH = (PUBLIC_DIR / "news.json") if (PUBLIC_DIR / "news.json").exists() else (ROOT_DIR / "news.json")
 ARCHIVE_JSON_PATH = (
     (PUBLIC_DIR / "news_archive.json") if (PUBLIC_DIR / "news_archive.json").exists() else (ROOT_DIR / "news_archive.json")
+)
+STOCKPILE_JSON_PATH = (
+    (PUBLIC_DIR / "stockpile.json") if (PUBLIC_DIR / "stockpile.json").exists() else (ROOT_DIR / "stockpile.json")
 )
 
 # 連結網域白名單：只控制原文連結可指向哪些網域，不代表授權狀態。
@@ -2203,6 +2207,72 @@ def template_fill_items(articles: list[dict[str, Any]],
     return picked
 
 
+def _load_stockpile() -> list[dict[str, Any]]:
+    try:
+        data = json.loads(STOCKPILE_JSON_PATH.read_text(encoding="utf-8"))
+        return data if isinstance(data, list) else []
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def _load_history_stories(editions: int = 6) -> list[dict[str, Any]]:
+    try:
+        archive = json.loads(ARCHIVE_JSON_PATH.read_text(encoding="utf-8"))
+        return edition_ops.history_stories(archive, editions=editions)
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def _stockpile_injection(entries: list[dict[str, Any]],
+                         history: list[dict[str, Any]],
+                         today_str: str,
+                         next_index: int,
+                         ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """連假/缺稿模式的候選注入：把合格庫存稿還原成候選＋模板稿，
+    附加在本時段候選與稿件之後（新稿優先，庫存只補缺）。
+
+    注入前再驗一次原文連結存活與來源網域（庫存放了幾天，連結可能
+    已失效）；驗不過的條目本版不用。回傳 (額外候選, 額外稿件)。
+    真正用不用、用幾則，由出刊前的 trim_stock_stories 決定：
+    只補到每區最低則數，多注入的不出刊、也不標記用過。
+    """
+    extra_candidates: list[dict[str, Any]] = []
+    extra_items: list[dict[str, Any]] = []
+    for zone in ("taiwan", "international"):
+        for entry in stockpile.eligible_entries(entries, zone, history, today_str):
+            if not source_host_matches(str(entry.get("sourceId") or ""),
+                                       str(entry.get("url") or "")):
+                print(f"SKIP: 庫存稿來源網域不一致，不用：{entry.get('title')}", flush=True)
+                continue
+            if not article_url_is_live(str(entry.get("url") or ""),
+                                        expected_title=str(entry.get("title") or "")):
+                print(f"SKIP: 庫存稿原文連結已失效，不用：{entry.get('title')}", flush=True)
+                continue
+            candidate = {
+                "sourceIndex": next_index,
+                "sourceId": entry.get("sourceId"),
+                "sourceName": entry.get("sourceName"),
+                "title": entry.get("title"),
+                "description": entry.get("description"),
+                "url": entry.get("url"),
+                "publishedAt": entry.get("publishedAt"),
+                "region": entry.get("region"),
+                "continentHint": entry.get("continentHint"),
+                "category": entry.get("category"),
+                "author": entry.get("author"),
+            }
+            next_index += 1
+            item = template_story_item(candidate)
+            item["_stockpile"] = True
+            item["stockId"] = entry.get("stockId")
+            extra_candidates.append(candidate)
+            extra_items.append(item)
+    if extra_items:
+        print(f"INFO: 常備庫存注入 {len(extra_items)} 則候選（僅在新稿不足每區"
+              f" {ZONE_STORY_MIN} 則時補到最低則數）", flush=True)
+    return extra_candidates, extra_items
+
+
 def main() -> int:
     import safeguards
     if safeguards.kill_switch_on(ROOT_DIR):
@@ -2245,7 +2315,20 @@ def main() -> int:
             "照標準格式出刊並標示降級版。"
         )
 
-    source_map = {a["sourceIndex"]: a for a in articles}
+    # 常備庫存（連假/缺稿模式）：新稿不足時自動觸發，不靠人事先設定。
+    # 先把合格庫存稿注入候選尾端（新稿優先），出刊前再修剪到
+    # 「只補到每區最低則數」；本版沒用到的庫存稿不標記用過。
+    stock_entries = _load_stockpile()
+    _history = _load_history_stories(editions=6)
+    _next_index = max((int(a.get("sourceIndex") or 0) for a in articles),
+                      default=-1) + 1
+    _stock_candidates, _stock_items = _stockpile_injection(
+        stock_entries, _history, today_str, _next_index)
+    enrich_articles = list(articles) + _stock_candidates
+    if _stock_items:
+        stories = list(stories) + _stock_items
+
+    source_map = {a["sourceIndex"]: a for a in enrich_articles}
     enriched_stories: list[dict[str, Any]] = []
     used_indices: set[int] = set()
     used_sources: set[str] = set()
@@ -2392,6 +2475,8 @@ def main() -> int:
                         "author": corrected_author(source_url, str(src.get("author") or "").strip()),
                     },
                     "degraded": bool(item.get("_degraded")),
+                    "fromStockpile": bool(item.get("_stockpile")),
+                    "stockId": str(item.get("stockId") or ""),
                     "editorial": {
                         "verified": True,
                         "note": ("降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
@@ -2415,22 +2500,42 @@ def main() -> int:
         deduped_stories.append(story)
     enriched_stories = deduped_stories
 
+    # 常備庫存修剪：庫存稿只補到每區最低則數。新稿已達最低則數的
+    # 區，庫存稿全數退回（不出刊、不標記用過）；不足的區依序保留
+    # 庫存稿補到最低則數，且不得因此超過每區來源/分類上限。
+    enriched_stories, _stock_used_ids = stockpile.trim_stock_stories(
+        enriched_stories, zone_of_story, ZONE_STORY_MIN,
+        MAX_PER_ZONE_SOURCE, MAX_PER_ZONE_CATEGORY)
+    stock_used_stories = [s for s in enriched_stories if s.get("fromStockpile")]
+    if stock_used_stories:
+        print(
+            f"INFO: 連假/缺稿模式：本版使用常備庫存 {len(stock_used_stories)} 則"
+            f"（{', '.join(str(s.get('stockId') or '') for s in stock_used_stories)}）"
+            "補到每區最低則數，庫存稿已照常通過全部出刊把關。"
+        )
+
     # 彈性門檻（2026-12-26 站主批准）：每區以本時段新稿判定，目標 7 則、
     # 最低 4 則（重點版）；任一區低於 4 則才保留上一版。不再以歷史舊稿
-    # 補位湊數——有幾則合格新稿就出幾則，內容比數量重要。
+    # 補位湊數——有幾則合格新稿就出幾則，內容比數量重要。庫存補稿是
+    # 唯一例外：只存選稿後沒用上的不易過期新稿，且只補到最低則數。
     fallback_stories: list[dict[str, Any]] = []
-    _tw_fresh = sum(1 for s in enriched_stories if zone_of_story(s) == "taiwan")
-    _intl_fresh = len(enriched_stories) - _tw_fresh
-    if _tw_fresh < ZONE_STORY_MIN or _intl_fresh < ZONE_STORY_MIN:
+    _tw_fresh = sum(1 for s in enriched_stories
+                    if zone_of_story(s) == "taiwan" and not s.get("fromStockpile"))
+    _intl_fresh = sum(1 for s in enriched_stories
+                      if zone_of_story(s) != "taiwan" and not s.get("fromStockpile"))
+    _tw_total = sum(1 for s in enriched_stories if zone_of_story(s) == "taiwan")
+    _intl_total = len(enriched_stories) - _tw_total
+    if _tw_total < ZONE_STORY_MIN or _intl_total < ZONE_STORY_MIN:
         print(
-            f"WARN: 本時段新稿台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則，"
+            f"WARN: 本時段新稿台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則"
+            f"（含庫存補稿後 {_tw_total}/{_intl_total} 則），"
             f"未達每區最低 {ZONE_STORY_MIN} 則；本時段保留上一版，"
             "不拿舊稿補位灌水，等待下個時段重新嘗試。"
         )
         return 1
     if len(enriched_stories) < 14:
         print(
-            f"INFO: 本版為重點版：台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則"
+            f"INFO: 本版為重點版：台灣 {_tw_total} 則、國際 {_intl_total} 則"
             "（完整版目標 7+7），以實際新稿出刊，不補位湊數。"
         )
 
@@ -2573,6 +2678,33 @@ def main() -> int:
     generated["hook"] = "本版重點：" + "；".join(
         s["title"]["zh"].rstrip("。") for s in hook_stories) + "。"
 
+    # 常備庫存結算（出刊確定後才做）：用掉的庫存稿標記用過永不再出；
+    # 本時段選稿後沒用上的不易過期新稿入庫，供日後缺稿時補版。
+    stock_entries = stockpile.mark_used(
+        stock_entries, _stock_used_ids,
+        f"{today_str}-{edition_ops.slot_for_hour(now.hour)}",
+        now.isoformat(timespec="seconds"))
+    _deposit: list[dict[str, Any]] = []
+    for a in articles:
+        if int(a.get("sourceIndex") or 0) in used_indices:
+            continue
+        _cat_key = _story_slot(a, {})
+        if not stockpile.is_evergreen(a, _cat_key, license_tier(str(a.get("sourceId") or ""))):
+            continue
+        _lic_text, _lic_url = source_license(a)
+        _entry_src = dict(a)
+        _entry_src["_license"] = {"text": _lic_text, "url": _lic_url}
+        _deposit.append(stockpile.make_entry(
+            _entry_src, _cat_key, zone_of_story(a), today_str))
+    stock_entries, _stock_added = stockpile.deposit(stock_entries, _deposit)
+    stock_entries = stockpile.purge_expired(stock_entries, today_str)
+    try:
+        atomic_write_json(STOCKPILE_JSON_PATH, stock_entries)
+        print(f"INFO: 常備庫存結算：本版用 {len(_stock_used_ids)} 則、"
+              f"新入庫 {_stock_added} 則、庫存共 {len(stock_entries)} 則")
+    except Exception as exc:  # 庫存寫入失敗不擋出刊（穩定優先）
+        print(f"WARN: 常備庫存存檔失敗（不影響出刊）：{exc}")
+
     news_payload = {
         "editionDate": today_str,
         "timezone": "Asia/Taipei",
@@ -2606,6 +2738,8 @@ def main() -> int:
             event_updates=DEDUP_STATS["event_updates"],
             links_ok=len(enriched_stories), links_total=len(enriched_stories),
             published=True, kept_previous=False,
+            stockpile_used=len(stock_used_stories),
+            stockpile_ids=[str(s.get("id") or "") for s in stock_used_stories],
         ),
         "distribution": __import__("safeguards").distribution_flags(enriched_stories),
         "quota": __import__("safeguards").quota_record(GEMINI_STATS["calls"], GEMINI_STATS["429"], GEMINI_STATS["503"]),
@@ -2613,9 +2747,11 @@ def main() -> int:
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
         "editionSize": (
-            "full" if _tw_fresh == ZONE_STORY_TARGET and _intl_fresh == ZONE_STORY_TARGET
+            "full" if _tw_total == ZONE_STORY_TARGET and _intl_total == ZONE_STORY_TARGET
             else "focused"
         ),
+        "stockpileUsed": len(stock_used_stories),
+        "stockpileStoryIds": [str(s.get("id") or "") for s in stock_used_stories],
         "fallbackNote": (
             "本版部分新聞因新來源不足或 Gemini 每日額度耗盡，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"
             if fallback_stories else
