@@ -115,6 +115,46 @@ class DiscoverFallbackTests(unittest.TestCase):
         self.assertEqual(un.DISCOVERED_MODELS, list(un.BUILTIN_GEMINI_MODELS))
 
 
+class GeminiModelPriorityTests(unittest.TestCase):
+    """2026-12-27 站主定案：gemini-2.5-flash-lite 第一優先，原名單後備齊全且相對順序不變。"""
+
+    ORIGINAL_BACKUPS = (
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-4-hydrogen",
+        "gemini-flash-lite-latest",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-flash-latest",
+        "gemini-3-flash-preview",
+    )
+
+    def test_builtin_first_is_25_flash_lite(self):
+        self.assertEqual(un.BUILTIN_GEMINI_MODELS[0], "gemini-2.5-flash-lite")
+
+    def test_builtin_backups_complete_in_original_order(self):
+        self.assertEqual(tuple(un.BUILTIN_GEMINI_MODELS[1:]), self.ORIGINAL_BACKUPS)
+
+    def test_discovery_prefers_25_flash_lite_when_listed(self):
+        payload = {"models": [
+            {"name": "models/gemini-3.5-flash-lite",
+             "supportedGenerationMethods": ["generateContent"]},
+            {"name": "models/gemini-2.5-flash-lite",
+             "supportedGenerationMethods": ["generateContent"]},
+            {"name": "models/gemini-3.8-flash",
+             "supportedGenerationMethods": ["generateContent"]},
+        ]}
+        with mock.patch.dict("os.environ", {}, clear=False) as _env:
+            import os
+            os.environ.pop("GEMINI_MODEL", None)
+            with mock.patch.object(un, "_request_json", return_value=payload):
+                model = un.discover_model_v1beta("fake-key")
+        self.assertEqual(model, "gemini-2.5-flash-lite")
+        self.assertEqual(un.DISCOVERED_MODELS[0], "gemini-2.5-flash-lite")
+        self.assertEqual(un.DISCOVERED_MODELS[1:], ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
+
+
 class CheckBuildTests(unittest.TestCase):
     def _make_dist(self, root: Path, stories):
         dist = root / "dist"
