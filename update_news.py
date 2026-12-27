@@ -1347,6 +1347,9 @@ def source_license(source: dict[str, Any]) -> tuple[str, str]:
             f"not endorsed by {name}", meta["license_url"])
 
 BUILTIN_GEMINI_MODELS = (
+    # 2026-12-27 站主定案：付費試行以 gemini-2.5-flash-lite 為第一優先；
+    # 原有名單全數保留作後備輪替（相對順序不變），它被停用或 429 時自動退後備。
+    "gemini-2.5-flash-lite",
     "gemini-3.5-flash-lite",
     "gemini-3.8-flash",
     "gemini-3.6-flash",
@@ -1415,7 +1418,7 @@ def discover_model_v1beta(api_key: str) -> str:
             continue
         name = str(item.get("name", "")).removeprefix("models/").strip()
         lowered = name.lower()
-        # 只保留文字模型；排除圖片、嵌入、影片、TTS 與 2.5 舊模型。
+        # 只保留文字模型；排除圖片、嵌入、影片、TTS（2.5 系列自 2026-12-27 起為第一優先，不排除）。
         if name and not any(
             tag in lowered for tag in ("embedding", "imagen", "veo", "tts", "audio", "image")
         ):
