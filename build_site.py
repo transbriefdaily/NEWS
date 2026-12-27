@@ -146,7 +146,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持"), ("guides", "guides.html", "民生指南")]
+    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("guides", "guides.html", "民生指南"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""

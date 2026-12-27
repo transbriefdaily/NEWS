@@ -24,11 +24,16 @@ class EvergreenGuides(unittest.TestCase):
         self.article_html = build_site.render_guide_article(self.data)
         build_site.set_playlist(self.data)
 
-    def test_nav_has_guides_after_support(self):
+    def test_nav_has_guides_after_today(self):
+        # 站主 2026-12-27 指示：民生指南放在今日新聞的右手邊
         html = build_site.render_support(self.data)
         self.assertIn('href="guides.html">民生指南<', html)
-        self.assertLess(html.index('href="support.html">支持<'),
+        self.assertLess(html.index('href="today.html">今日新聞<'),
                         html.index('href="guides.html">民生指南<'))
+        self.assertLess(html.index('href="guides.html">民生指南<'),
+                        html.index('href="yesterday.html">昨日短片<'))
+        self.assertLess(html.index('href="yesterday.html">昨日短片<'),
+                        html.index('href="support.html">支持<'))
 
     def test_list_page_final_layout(self):
         html = self.list_html
