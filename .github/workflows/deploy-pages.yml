@@ -4,10 +4,21 @@ on:
   push:
     branches:
       - main
+    # 預排發布（2026-12-27）：paths-ignore 防的是「非 GITHUB_TOKEN 的推送」
+    # ——準備 workflow 用 GITHUB_TOKEN 推的 pending commit 本來就不會產生
+    # push 事件；但 GitHub App／人工推送（例如 Muse 人工把成品放進
+    # pending、人工補版）會正常觸發部署，只動 pending/** 時應跳過，
+    # 避免白跑一次舊版重部署與無謂的部署延遲（第二輪審查必改 4）。
+    # paths-ignore 只作用於 push 觸發；workflow_run／workflow_dispatch 不受影響。
+    paths-ignore:
+      - 'pending/**'
   workflow_run:
     workflows:
       - TransBrief scheduled news update
       - TransBrief manual news update (no audio)
+      # 預排發布切換成功結束後自動接著部署（切換以 GITHUB_TOKEN 推送，
+      # 不會觸發 push 事件，必須靠 workflow_run 這條路）。
+      - TransBrief switch 07:00 edition (staged publish)
     types:
       - completed
   workflow_dispatch:
