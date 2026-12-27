@@ -25,7 +25,8 @@ from typing import Any
 
 import edition_ops
 import stockpile
-from redesign_rules import normalize_zh_numbers, zone_concentration_errors
+from redesign_rules import (MAX_PER_ZONE_CATEGORY, MAX_PER_ZONE_SOURCE,
+                            normalize_zh_numbers, zone_concentration_errors)
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
 MAX_RETRIES = 2
