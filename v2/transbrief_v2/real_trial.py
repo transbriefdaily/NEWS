@@ -9,6 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from .ai_content import AIError, GeminiProvider, ModelPolicy, generate_zone, zone_cap_errors
 from .candidate_pool import build_candidate_pool, fetch_feed, load_sources
+from .gemini_cache import CACHE_REJECT_STATUSES, build_generate_body, prepare_cache
 from .edition_rules import flatten_history
 from .parallel_trial import REQUIRED_CHECKS, expected_slots, switch_rollback_drill
 
@@ -78,23 +79,71 @@ def discover_models(api_key: str) -> list[str]:
     ordered += [m for m in supported if m not in ordered and "flash" in m.lower()]
     return ordered or list(PREFERRED)
 
+def _cache_post(api_key: str):
+    """主動快取建立用的 post 注入函式：回 (status, payload)，不 raise
+    HTTP 狀態（建立失敗要轉成退路原因，不是例外）。金鑰只在這裡以
+    header 帶入，不進 body、不進 log。"""
+    def post(url: str, body: dict):
+        data=json.dumps(body).encode()
+        req=urllib.request.Request(url, data=data,
+            headers={"Content-Type":"application/json; charset=utf-8","x-goog-api-key":api_key})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            try:
+                return e.code, json.loads(e.read().decode("utf-8"))
+            except Exception:
+                return e.code, {}
+    return post
+
 class CountingTransport:
-    def __init__(self, api_key: str):
+    """Gemini 真實 transport。post_json 可注入（離線測試用 mock）。
+
+    主動快取（gemini_cache）：cache_name 有值且呼叫模型與快取綁定模型
+    相同時，改送快取引用＋payload；快取被拒（400/403/404）→ 記退路、
+    本次 run 停用快取、同一呼叫立即改送完整 prompt。無快取時請求
+    body 與未改版前逐欄相同。
+    """
+    def __init__(self, api_key: str, *, cache_name: str | None = None,
+                 cache_model: str = "", post_json=None):
         self.api_key=api_key; self.calls=0; self.status_counts={}
-    def __call__(self, *, model: str, prompt: str, timeout: float) -> str:
-        self.calls+=1
-        body=json.dumps({"contents":[{"parts":[{"text":prompt}]}],
-            "generationConfig":{"responseMimeType":"application/json","temperature":0.2}}).encode()
-        req=urllib.request.Request(f"{GEMINI_BASE}/models/{model}:generateContent", data=body,
+        self.cache_name=cache_name; self.cache_model=cache_model
+        self.cache_hits=0; self.cache_fallbacks=0; self.cache_fallback_reasons=[]
+        self._post_json=post_json or self._post_json_urllib
+    def _post_json_urllib(self, url: str, body: dict, timeout: float) -> dict:
+        data=json.dumps(body).encode()
+        req=urllib.request.Request(url, data=data,
             headers={"Content-Type":"application/json; charset=utf-8","x-goog-api-key":self.api_key})
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                payload=json.loads(r.read().decode("utf-8"))
+                return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             self.status_counts[str(e.code)]=self.status_counts.get(str(e.code),0)+1
             raise AIError(f"Gemini HTTP {e.code}", status=e.code) from e
         except Exception as e:
             raise AIError(f"Gemini 連線失敗：{e}", status=None) from e
+    def __call__(self, *, model: str, prompt: str, timeout: float) -> str:
+        self.calls+=1
+        url=f"{GEMINI_BASE}/models/{model}:generateContent"
+        body, used_cache=build_generate_body(prompt, cache_name=self.cache_name,
+                                             model=model, cache_model=self.cache_model)
+        try:
+            payload=self._post_json(url, body, timeout)
+        except AIError as e:
+            if not (used_cache and e.status in CACHE_REJECT_STATUSES):
+                raise
+            # 快取被拒（過期/不存在/模型不符）：退回完整 prompt，本次
+            # run 後續呼叫不再嘗試快取；這次呼叫本身照常完成。
+            self.cache_fallbacks+=1
+            self.cache_fallback_reasons.append(
+                f"快取引用被拒（HTTP {e.status}），退回完整 prompt")
+            self.cache_name=None
+            body, _=build_generate_body(prompt)
+            payload=self._post_json(url, body, timeout)
+            used_cache=False  # 這次是靠完整 prompt 成功的，不記 cache hit
+        if used_cache:
+            self.cache_hits+=1
         try:
             text=payload["candidates"][0]["content"]["parts"][0]["text"]
         except Exception as e:
@@ -135,7 +184,12 @@ def run_gemini(out: Path, sources_path: str, edition_id: str,
     sources=load_sources(sources_path)
     candidates=[p["candidate"] for p in pool["candidates"]]
     models=discover_models(api_key)
-    transport=CountingTransport(api_key)
+    # 主動快取：run 開始嘗試建立（未達門檻/建立失敗自動不啟用，走現行
+    # 完整 prompt；見 gemini_cache 模組 docstring）。prepare_cache 不
+    # raise，setup.name 為 None 時 transport 行為與未改版前完全相同。
+    cache_setup=prepare_cache(_cache_post(api_key), models[0] if models else "")
+    transport=CountingTransport(api_key, cache_name=cache_setup.name,
+                                cache_model=cache_setup.model if cache_setup.name else "")
     provider=GeminiProvider(transport)
     history=load_history(history_path)
     results={}
@@ -150,6 +204,11 @@ def run_gemini(out: Path, sources_path: str, edition_id: str,
     summary={"step":"real_gemini","editionId":edition_id,
         "requestedEditionId":requested_edition_id,"models":models[:8],
         "calls":transport.calls,"httpStatusCounts":transport.status_counts,
+        "cache":{"established":cache_setup.name is not None,
+                 "model":cache_setup.model,"reason":cache_setup.reason,
+                 "fixedTokens":cache_setup.fixed_tokens,"minTokens":cache_setup.min_tokens,
+                 "hits":transport.cache_hits,"fallbacks":transport.cache_fallbacks,
+                 "fallbackReasons":transport.cache_fallback_reasons},
         "sourceCounts":src_summary["counts"],
         "historyStories":len(history),
         "taiwanStories":len(results["taiwan"]["stories"]),
