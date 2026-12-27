@@ -70,6 +70,11 @@ def impact_is_valid(story):
     if not isinstance(imp,dict): return False
     kind=str(imp.get("kind") or "").strip()
     relevant=imp.get("relevant")
+    # 降級版 impact 依設計空白隱藏（update_news.template_story_item 明文
+    # 覆寫為 kind=none＋relevant=False＋zh/en 全空，update_news 的
+    # _impact_is_valid 同步放行）；此豁免只限帶 degraded 標記的故事，
+    # AI 稿的空白/缺失 impact 仍照下方規則擋下。
+    if story.get("degraded") and kind=="none" and relevant is False and not str(imp.get("zh") or "").strip() and not str(imp.get("en") or "").strip(): return True
     if not str(imp.get("zh") or "").strip() or not str(imp.get("en") or "").strip(): return False
     if not isinstance(relevant,bool): return False
     if zone=="taiwan": return kind=="local" and relevant is True

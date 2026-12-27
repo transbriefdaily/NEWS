@@ -112,5 +112,52 @@ class DegradedTemplateTests(unittest.TestCase):
         un.validate_editorial_set(stories, allow_degraded=True)
 
 
+    def test_publish_gate_allows_degraded_blank_impact(self):
+        # 回歸（2026-12-27 Run #91）：降級版 impact 依設計空白隱藏
+        # （kind=none＋relevant=False＋zh/en 全空），update_news 的
+        # _impact_is_valid 放行，但 redesign_rules.publish_gate 與
+        # check_build 的 impact 檢查沒有同步豁免，任何含降級稿的
+        # 重點版都被「impact 缺失或不一致」整版擋下、無法出刊。
+        import check_build
+        from redesign_rules import publish_gate
+
+        def st(sid, region, zone, degraded, impact, cat, continent):
+            return {"sourceId": sid, "region": region, "zone": zone,
+                    "url": f"https://example.gov/{sid}/x",
+                    "category": {"zh": cat}, "continent": continent,
+                    "country": "Taiwan" if zone == "taiwan" else "US",
+                    "title": {"zh": "測試標題新聞", "en": "Test headline"},
+                    "summary": {"zh": "摘要", "en": "s"},
+                    "content": {"zh": "內文", "en": "Body text"},
+                    "impact": impact, "degraded": degraded}
+
+        ai_tw = {"kind": "local", "relevant": True,
+                 "zh": "影響台灣民眾辦理時程，請留意公告。", "en": "Affects Taiwan residents."}
+        ai_intl = {"kind": "indirect", "relevant": True,
+                   "zh": "可能透過供應鏈與晶片出口傳導到台灣市場價格。",
+                   "en": "May reach Taiwan through supply chain and chip exports."}
+        blank = {"kind": "none", "relevant": False, "zh": "", "en": ""}
+        stories = [
+            st("tw_ey", "TW", "taiwan", False, ai_tw, "科技與供應鏈", "Asia"),
+            st("moea", "TW", "taiwan", False, ai_tw, "能源與物價", "Asia"),
+            st("mohw", "TW", "taiwan", True, dict(blank), "健康與社會", "Asia"),
+            st("motc", "TW", "taiwan", True, dict(blank), "文化與生活", "Asia"),
+            st("state_dept", "US", "international", False, ai_intl, "安全與外交", "North America"),
+            st("govuk", "GB", "international", False, ai_intl, "金融與貿易", "Europe"),
+            st("noaa", "US", "international", True, dict(blank), "氣候與災害", "North America"),
+            st("ec", "EU", "international", True, dict(blank), "科技與供應鏈", "Europe"),
+        ]
+        for s in stories:
+            s["url"] = f"https://example.gov/{s['sourceId']}/{stories.index(s)}"
+        self.assertEqual(publish_gate(stories), [])
+        self.assertEqual(publish_gate(stories, strict_impact_path=False), [])
+        for s in stories:
+            if s["degraded"]:
+                self.assertTrue(check_build._impact_is_valid(s))
+        # 豁免只限降級稿：同樣空白 impact 的 AI 稿仍須被擋。
+        stories[2]["degraded"] = False
+        self.assertTrue(any("impact 缺失" in e for e in publish_gate(stories)))
+
+
 if __name__ == "__main__":
     unittest.main()

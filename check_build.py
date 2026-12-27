@@ -103,6 +103,11 @@ def _impact_is_valid(story: dict) -> bool:
         return False
     kind = str(impact.get("kind") or "").strip()
     relevant = impact.get("relevant")
+    # 降級版 impact 依設計空白隱藏（kind=none＋relevant=False＋zh/en
+    # 全空），與 redesign_rules.impact_is_valid 的豁免一致：只限帶
+    # degraded 標記的故事，AI 稿不適用。
+    if story.get("degraded") and kind == "none" and relevant is False and not str(impact.get("zh") or "").strip() and not str(impact.get("en") or "").strip():
+        return True
     if not str(impact.get("zh") or "").strip() or not str(impact.get("en") or "").strip():
         return False
     if not isinstance(relevant, bool):
