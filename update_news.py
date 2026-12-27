@@ -1347,9 +1347,10 @@ def source_license(source: dict[str, Any]) -> tuple[str, str]:
             f"not endorsed by {name}", meta["license_url"])
 
 BUILTIN_GEMINI_MODELS = (
-    # 2026-12-27 站主定案：付費試行以 gemini-2.5-flash-lite 為第一優先；
-    # 原有名單全數保留作後備輪替（相對順序不變），它被停用或 429 時自動退後備。
-    "gemini-2.5-flash-lite",
+    # 2026-12-27 晚間探針實測（Actions Run 52110846689）：gemini-2.5-flash-lite 在本專案
+    # ListModels 列得到、generateContent 卻回 404（Google 限制 2.5 系列僅供舊用戶），
+    # 故第一優先改為實測 HTTP 200 的 gemini-3.5-flash-lite；2.5 保留在名單最後作後備
+    # （日後若開放存取可自動啟用），其餘相對順序不變。
     "gemini-3.5-flash-lite",
     "gemini-3.8-flash",
     "gemini-3.6-flash",
@@ -1359,6 +1360,7 @@ BUILTIN_GEMINI_MODELS = (
     "gemini-3.1-flash-lite",
     "gemini-flash-latest",
     "gemini-3-flash-preview",
+    "gemini-2.5-flash-lite",
 )
 
 

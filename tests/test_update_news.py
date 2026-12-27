@@ -116,10 +116,11 @@ class DiscoverFallbackTests(unittest.TestCase):
 
 
 class GeminiModelPriorityTests(unittest.TestCase):
-    """2026-12-27 站主定案：gemini-2.5-flash-lite 第一優先，原名單後備齊全且相對順序不變。"""
+    """2026-12-27 晚間探針實測修正：gemini-2.5-flash-lite 在本專案呼叫回 404（Google 限制
+    2.5 僅供舊用戶），第一優先改為實測 HTTP 200 的 gemini-3.5-flash-lite；2.5 移到名單
+    最後作後備，其餘相對順序不變（Actions Run 52110846689）。"""
 
     ORIGINAL_BACKUPS = (
-        "gemini-3.5-flash-lite",
         "gemini-3.8-flash",
         "gemini-3.6-flash",
         "gemini-4-hydrogen",
@@ -128,15 +129,16 @@ class GeminiModelPriorityTests(unittest.TestCase):
         "gemini-3.1-flash-lite",
         "gemini-flash-latest",
         "gemini-3-flash-preview",
+        "gemini-2.5-flash-lite",
     )
 
-    def test_builtin_first_is_25_flash_lite(self):
-        self.assertEqual(un.BUILTIN_GEMINI_MODELS[0], "gemini-2.5-flash-lite")
+    def test_builtin_first_is_35_flash_lite(self):
+        self.assertEqual(un.BUILTIN_GEMINI_MODELS[0], "gemini-3.5-flash-lite")
 
     def test_builtin_backups_complete_in_original_order(self):
         self.assertEqual(tuple(un.BUILTIN_GEMINI_MODELS[1:]), self.ORIGINAL_BACKUPS)
 
-    def test_discovery_prefers_25_flash_lite_when_listed(self):
+    def test_discovery_prefers_35_flash_lite_when_listed(self):
         payload = {"models": [
             {"name": "models/gemini-3.5-flash-lite",
              "supportedGenerationMethods": ["generateContent"]},
@@ -150,9 +152,9 @@ class GeminiModelPriorityTests(unittest.TestCase):
             os.environ.pop("GEMINI_MODEL", None)
             with mock.patch.object(un, "_request_json", return_value=payload):
                 model = un.discover_model_v1beta("fake-key")
-        self.assertEqual(model, "gemini-2.5-flash-lite")
-        self.assertEqual(un.DISCOVERED_MODELS[0], "gemini-2.5-flash-lite")
-        self.assertEqual(un.DISCOVERED_MODELS[1:], ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
+        self.assertEqual(model, "gemini-3.5-flash-lite")
+        self.assertEqual(un.DISCOVERED_MODELS[0], "gemini-3.5-flash-lite")
+        self.assertEqual(un.DISCOVERED_MODELS[1:], ["gemini-3.8-flash", "gemini-2.5-flash-lite"])
 
 
 class CheckBuildTests(unittest.TestCase):
