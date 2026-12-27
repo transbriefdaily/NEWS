@@ -1,0 +1,122 @@
+name: TransBrief switch 07:00 edition (staged publish)
+
+# 預排發布第一階段（07:00 版）：06:47 主切換、06:57 備援切換，把 pending/
+# 待發成品換成正式版。切換成功結束後，deploy-pages.yml 會經 workflow_run
+# 自動接著部署（其 workflow_run 清單已加入本 workflow 名稱）。
+# 影子模式：排程切換一律看 repo 變數 STAGED_PUBLISH_DRY_RUN——未設定或
+# 非 "false" 時都是 dry-run（只複驗與記錄，不真切換）；手動觸發以輸入為準。
+# 本檔須由站主在 GitHub 網頁貼上 main 才會生效（GitHub App 推不了 workflow 檔）。
+
+on:
+  schedule:
+    # GitHub cron 為 UTC；以下換算台北時間 (UTC+8)：06:47 主切換、06:57 備援。
+    - cron: "47 22 * * *"
+    - cron: "57 22 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "影子模式：true 只驗證與記錄、不真切換；false 真切換"
+        type: choice
+        options:
+          - "true"
+          - "false"
+        default: "true"
+
+permissions:
+  contents: write
+  issues: write
+
+env:
+  REQUIRE_OPEN_LICENSE: "1"
+
+# 防重複（同時執行）：主切換／備援切換／手動觸發共用一組，永不並行。
+# queue: max＝FIFO 真排隊（預設 queue: single 會讓第三個 run 取消等待
+# 中的那個）；後到者啟動時會被切換程式的冪等檢查秒速略過。
+concurrency:
+  group: transbrief-switch-${{ github.ref }}
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  switch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 下載目前分支原始碼
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+
+      - name: 設定 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 設定 git 身分
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: 決定影子模式（dry-run）
+        id: mode
+        shell: bash
+        run: |
+          DRY="true"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            DRY="${{ inputs.dry_run }}"
+          elif [ "${{ vars.STAGED_PUBLISH_DRY_RUN }}" = "false" ]; then
+            DRY="false"
+          fi
+          echo "dry_run=$DRY" >> "$GITHUB_OUTPUT"
+          echo "本次切換 dry_run=$DRY（true=影子模式，只驗證與記錄，不真切換）"
+
+      - name: 切換前備份（全資料快照，先推上 main）
+        if: steps.mode.outputs.dry_run == 'false'
+        shell: bash
+        run: |
+          # 最後防線：真切換之前，先把正式版當下全部資料檔快照進
+          # backups/<日期>-0700/，以獨立 backup commit 先推上 main，
+          # 之後才輪到切換 commit（歷史順序固定 backup → switch）。
+          # 本步失敗（備份沒到位）job 就停在這裡，不會進行切換。
+          # 程式內部會先複驗：確定會切換才備份，不會切換就直接略過。
+          python3 switch_edition.py --slot 07:00 --backup --commit --push
+
+      - name: 複驗、切換並推送待發成品
+        shell: bash
+        run: |
+          if [ "${{ steps.mode.outputs.dry_run }}" = "false" ]; then
+            # 真切換：commit 與 push 都由 switch_edition.py 執行——push 前
+            # 的競態程序（fetch→逐檔 diff→動到資料檔以「已被取代」正常
+            # 結束、只動其他檔才 rebase 後再推、基底雜湊最後一刻再比）
+            # 寫在程式裡、併入離線測試（第二輪審查必改 1、2）。
+            python3 switch_edition.py --slot 07:00 --commit --push
+          else
+            python3 switch_edition.py --slot 07:00 --dry-run
+          fi
+
+  notify-failure:
+    needs: switch
+    if: ${{ always() && needs.switch.result == 'failure' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 建立 GitHub Issue 失敗通知
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BRANCH_NAME: ${{ github.ref_name }}
+        run: |
+          if ! EXISTING=$(gh issue list --repo "${GITHUB_REPOSITORY}" --state open --search "預排發布切換失敗：${BRANCH_NAME} in:title" --json number --jq 'length'); then
+            echo "::error::gh issue list 搜尋失敗"
+            exit 1
+          fi
+          if [ "$EXISTING" -gt 0 ]; then
+            echo "已有相同分支未結案失敗 Issue，不重複建立"
+            exit 0
+          fi
+          gh issue create \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "預排發布切換失敗：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
+            --body "預排發布 07:00 版切換失敗（分支 ${BRANCH_NAME}），正式版未更新；請查看 Actions 紀錄：${RUN_URL}"
