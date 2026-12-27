@@ -668,10 +668,18 @@ def set_guide_playlist() -> None:
 
 def render_guides(data: dict) -> str:
     lic = license_note_html(GUIDE_LICENSE_SOURCE)
+    lic2 = license_note_html(GUIDE2_LICENSE_SOURCE)
     body = f"""<section class="story-page story-page--wide">{brand_block()}
 <p class="eyebrow page-title-eyebrow">民生指南 · <span lang="en">EVERYDAY GUIDES</span></p>
 <h1 class="visually-hidden">民生指南</h1>
 <p class="eg-intro">{esc(GUIDE_INTRO)}</p>
+<article class="story-row story-row--big eg-card"><div class="row-main">
+<p class="row-meta"><span class="region-tag">民生指南</span><span>{GUIDE2_DATE_LABEL}</span></p>
+<h3><a href="guide-2.html">{esc(GUIDE2_TITLE)}</a></h3>
+<p class="row-summary">{esc(GUIDE2_SUMMARY)}</p>
+<a class="eg-read" href="guide-2.html"><span class="eg-read-text">閱讀全文</span></a>
+{lic2}<p class="row-actions"><span class="source-name">{esc(GUIDE2_SOURCE_NAME)}</span></p>
+</div></article>
 <article class="story-row story-row--big eg-card"><div class="row-main">
 <p class="row-meta"><span class="region-tag">民生指南</span><span>{GUIDE_DATE_LABEL}</span></p>
 <h3><a href="guide-1.html">{esc(GUIDE_TITLE)}</a></h3>
@@ -716,6 +724,288 @@ def render_guide_article(data: dict) -> str:
     return page_shell(f"譯界簡報 TransBrief｜{GUIDE_TITLE}", GUIDE_DESCRIPTION, body, "guides", "/guide-1.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
 
 
+# --- 民生指南第二篇（2026-12-27 上線；元旦新制懶人包，站主核准修訂稿） ---
+GUIDE2_TITLE = "2027 年元旦新制懶人包：最低工資 30,900 元、產假 14 週、減稅與租金補貼一次看"
+GUIDE2_SUMMARY = "2027 年 1 月 1 日起，最低工資月薪調高到 30,900 元、時薪 205 元；2027 年 5 月報稅時，免稅額、扣除額、基本生活費全面調高，荷包直接有感；租金補貼 116 年申請開跑、舊戶免重新申請；產假從 8 週拉長到 14 週。20 項元旦新制一次整理，每項都附官方來源，尚未定案的項目也清楚標示。"
+GUIDE2_DESCRIPTION = "2027 年元旦新制懶人包：最低工資 30,900 元、減稅、租金補貼、產假 14 週、遺產稅免稅額等 20 項新制，附官方來源與查證註記，一次看懂。譯界簡報 TransBrief 民生指南。"
+GUIDE2_DATE_LABEL = "2026/12/27 13:03（台灣時間）"
+GUIDE2_PUBLISHED_ISO = "2026-12-27T13:03:00+08:00"
+GUIDE2_SOURCE_NAME = "勞動部、財政部、衛福部、內政部、交通部、行政院等政府機關"
+GUIDE2_LICENSE_SOURCE = {
+    "id": "guide",
+    "license": "本專題由譯界簡報 TransBrief 自行整理撰寫。文中事實資料引用勞動部、財政部、衛生福利部、內政部、交通部、行政院等政府機關公開資訊；政府資料依『政府資料開放授權條款』使用。本站自撰內容歡迎註明出處『譯界簡報 TransBrief』後分享；引用內容之權利仍屬各原機關所有。",
+    "attribution": "",
+    "licenseUrl": "https://data.gov.tw/license",
+    "url": "",
+}
+
+GUIDE2_MAIN_HTML_A = """<div class="eg-callout"><p class="eg-callout-label">先講最有感的幾件事</p><p>2027 年 1 月 1 日起，<strong>最低工資月薪調高到 30,900 元、時薪 205 元</strong>；2027 年 5 月報稅時，<strong>免稅額、扣除額、基本生活費</strong>全面調高，荷包直接有感；<strong>租金補貼</strong> 116 年申請開跑、舊戶免重新申請。家裡有新生兒的家庭，產假從 8 週拉長到 14 週；家裡有 0 到未滿 18 歲孩子的家庭，行政院規劃每名孩子<strong>每月 5,000 元</strong>的「兒少成長津貼」（尚未定案，見第三區）。另外還有勞保費率、台鐵青少年票價優惠等，一篇整理完。每一項都附官方出處，數字以政府公告為準。</p></div>
+<p><strong>這篇的編排方式：</strong>先分清楚「錢是誰出的」，才不會看混。（一）<strong>政府直接發錢</strong>：津貼、補貼、點數幣，錢從國庫到你手上。（二）<strong>政府規定雇主多付</strong>：像最低工資，是政府訂標準、雇主付錢，不是政府發錢。（三）<strong>政府少收</strong>：免稅額、扣除額調高或停徵，政府少收你的錢。每一項都會標明它是哪一種錢。順序則是：每月都會碰到的排最前，政府少收（減稅）與政府發錢接著，一生碰到一兩次的大事（生產、失業、繼承）放後段但寫最完整，小額、特定情況才碰到的簡寫墊底。</p>
+<h2>一、每月都會碰到：薪水與保險費</h2>
+<h3>1. 最低工資調升（勞動部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府規定雇主多付。最低工資是政府訂的法定下限，調高的薪水是<strong>雇主付給你的</strong>，不是政府發錢。</li>
+<li><strong>怎麼變：</strong>月薪由 29,500 元調高到 <strong>30,900 元</strong>（多 1,400 元），時薪由 196 元調高到 <strong>205 元</strong>（多 9 元），自 2027 年 1 月 1 日起實施。這是 2016 年以來連續第 11 年調漲，也是調漲金額最大的一次（調幅 4.745%）。</li>
+<li><strong>影響誰：</strong>行政院估計約 261 萬名勞工受惠（勞動部口徑：本國勞工約 220 萬人）。不管是本國勞工還是外籍移工，只要在台灣受僱，約定工資都不能低於這個標準，雇主必須依法調整，不用勞工自己申請。</li>
+<li><strong>官方連結：</strong>勞動部「2027 年勞動新制上路」新聞稿 <a href="https://www.mol.gov.tw/1607/1632/1633/102791/" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/1632/1633/102791/</a>；勞動部歷年最低工資頁 <a href="https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016</a></li>
+</ul>
+<h3>2. 勞保費率調升與投保薪資分級表（勞動部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>三種都不是。這是每月從薪水扣繳的<strong>社會保險費調整</strong>，是你和雇主、政府按比例分攤的保費變貴，不是發錢、也不是減稅。</li>
+<li><strong>怎麼變：</strong>勞保普通事故保險費率由 <strong>11.5% 調高到 12%</strong>（這是勞工保險條例規定的法定上限），加上就業保險 1%，合計費率由 12.5% 變成 <strong>13%</strong>。投保薪資分級表配合最低工資調整：第 1 級改為 <strong>30,900 元</strong>、刪除原 30,300 元級距、總共 10 級、最高 45,800 元不變；職災保險分級表第 1 級同步改為 30,900 元；勞退月提繳分級表也同步修正（第 26 級改為 30,900 元）。</li>
+<li><strong>影響誰：</strong>所有勞保被保險人。以投保第 1 級（30,900 元）為例，勞工每月自付保費 <strong>804 元</strong>，比 2026 年多約 66 元。原本投保薪資在第 1 級以下的人，勞保局會主動逕行調整，<strong>不用自己申報</strong>。</li>
+<li><strong>官方連結：</strong>勞動部勞工保險局投保薪資分級表專頁 <a href="https://www.bli.gov.tw/0103175.html" target="_blank" rel="noopener noreferrer">https://www.bli.gov.tw/0103175.html</a>（116 年 1 月 1 日起適用版本已上架；修正令：勞動部 2026 年 11 月 17 日勞動保 2 字第 1150092891 號）</li>
+</ul>
+<h3>3. 健保費率維持 5.17%，投保金額第 1 級跟著最低工資走（衛福部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>三種都不是。同樣是每月扣繳的<strong>保險費</strong>；這次費率不調，只有最低級距的人每月多付一點。</li>
+<li><strong>怎麼變：</strong>全民健保會 2026 年 11 月 25 日審議，<strong>建議一般保險費率維持 5.17% 不調整</strong>（依法仍待行政院核定，正式結果以公告為準）。投保金額分級表配合最低工資調整：第 1 級由 29,500 元改為 <strong>30,900 元</strong>、刪除 30,300 元級距、共 57 級。健保署已公布 116 年 1 月 1 日生效的保險費負擔金額表（頁面目前標示「草案」）：受僱者投保 30,900 元者，本人每月自付 <strong>479 元</strong>（2026 年為 458 元，多 21 元）；投保金額 31,800 元以上的人，金額不變。</li>
+<li><strong>影響誰：</strong>領最低工資附近的受僱者每月多付約 21 元；其他級距的人健保費不變。</li>
+<li><strong>官方連結：</strong>衛生福利部中央健康保險署保險費負擔金額表（116.1.1 生效）<a href="https://www.nhi.gov.tw/ch/cp-20789-fd959-2576-1.html" target="_blank" rel="noopener noreferrer">https://www.nhi.gov.tw/ch/cp-20789-fd959-2576-1.html</a></li>
+</ul>
+<h3>4. 外送員每筆訂單基本報酬保障（勞動部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府規定多付。是政府訂的報酬下限，由平台／業者付給外送員，不是政府發錢。</li>
+<li><strong>怎麼變：</strong>外送員每筆訂單的基本報酬保障，由 <strong>45 元提高到 47.1 元</strong>。</li>
+<li><strong>影響誰：</strong>以外送平台接單的外送員。</li>
+<li><strong>官方連結：</strong>勞動部「2027 年勞動新制上路」新聞稿 <a href="https://www.mol.gov.tw/1607/1632/1633/102791/" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/1632/1633/102791/</a></li>
+</ul>
+<h3>5. 軍公教通案調薪 4%【尚未定案：待總預算完成法定程序】</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府規定雇主多付——只是這次的雇主就是政府本身，調的是軍公教人員的薪水，不是對一般民眾發錢。</li>
+<li><strong>怎麼變：</strong>行政院已核定軍公教通案調增待遇 <strong>4%</strong>，行政院會 2026 年 12 月 24 日通過相關方案；再加上 2026 年 7 月起實施的專業、主管加給定額調整，一般人員整體調幅約 5.88% 至 9.98%。2027 年起薪參考：初等考試及格 38,820 元、普通考試 47,370 元、高考三級 60,050 元。</li>
+<li><strong>影響誰：</strong>約 73 萬名軍公教人員。</li>
+<li><strong>為什麼標尚未定案：</strong>調薪經費編在 116 年度中央政府總預算案，人事行政總處明言要待<strong>立法院審議通過、總統公布後</strong>，才自 2027 年 1 月 1 日起實施。預算還沒通過前，這項不能當成已確定入帳。</li>
+<li><strong>官方連結：</strong>行政院人事行政總處 <a href="https://www.dgpa.gov.tw/" target="_blank" rel="noopener noreferrer">https://www.dgpa.gov.tw/</a>（調薪方案與說明）；行政院 2026 年 12 月 24 日院會後記者會資料 <a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17</a></li>
+</ul>
+<h2>二、政府少收：減稅</h2>
+<p>這一區是<strong>政府少收你的錢</strong>：免稅額、扣除額調高，你要繳的稅變少。先提醒：所得稅的部分是 <strong>115 年度（2026 年所得）</strong> 的調整，<strong>2027 年 5 月申報所得稅時適用</strong>。</p>
+<p>官方連結：財政部新聞稿（116 年實施 9 項利民便民措施）<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4" target="_blank" rel="noopener noreferrer">https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4</a></p>
+<h3>6. 綜合所得稅免稅額與扣除額調高（2027 年 5 月申報適用）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府少收。免稅額與扣除額調高，你的應稅所得變低、稅繳得比較少。</li>
+<li><strong>怎麼變：</strong>免稅額由 9.7 萬元調高到 <strong>10.1 萬元</strong>；70 歲免稅額 15.15 萬元；受扶養<strong>未成年子女</strong>免稅額修法加成 50%，同為 <strong>15.15 萬元</strong>。標準扣除額：單身 13.1 萬元 → <strong>13.6 萬元</strong>、有配偶 26.2 萬元 → <strong>27.2 萬元</strong>；薪資所得及身心障礙特別扣除額 21.8 萬元 → <strong>22.7 萬元</strong>；課稅級距金額同步按物價指數調整。另外，勞保、農保、國民年金、軍公教保險的保費，修法後比照健保費可以<strong>核實列舉扣除</strong>，不受 2.4 萬元上限限制。</li>
+<li><strong>影響誰：</strong>行政院估計約 711 萬戶受惠，減稅利益約 215 億元。2027 年 5 月報稅時自動適用，不用申請。</li>
+<li><strong>補充：</strong>116 年度（2027 年所得、2028 年申報）的免稅額與扣除額，財政部已宣布<strong>不調整</strong>（物價漲幅 1.87% 未達 3% 的調整門檻），不要誤傳明年還會再調一次。</li>
+</ul>
+<h3>7. 基本生活費調高到 22 萬元</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府少收。基本生活費調高，申報戶可以少繳一點稅。</li>
+<li><strong>怎麼變：</strong>每人基本生活費由 21.3 萬元調高到 <strong>22 萬元</strong>（115 年度，2027 年 5 月申報適用），財政部 2026 年 12 月 1 日公告。</li>
+<li><strong>影響誰：</strong>約 178 萬戶受惠，扶養人數多的家庭感受較明顯；申報時由系統自動比較，免申請。</li>
+</ul>"""
+
+
+GUIDE2_MAIN_HTML_B = """<h2>三、政府直接發錢：補貼、津貼、點數幣</h2>
+<p>這一區的錢，都是<strong>政府直接出錢</strong>給民眾：補貼、津貼，或是文化幣這類點數幣。</p>
+<h3>8. 租金補貼 2027 年申請開跑，新增「同址戶數上限」（內政部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接發錢。補貼款由政府撥付給租屋族。</li>
+<li><strong>怎麼變：</strong>116 年「300 億元中央擴大租金補貼」自 <strong>2027 年 1 月 1 日上午 9 時起至 12 月 31 日下午 5 時</strong>受理，隨到隨辦，計畫戶數 <strong>74 萬戶，額滿就停止受理</strong>。舊戶由系統直接帶入資料，<strong>不用重新申請</strong>（租約消滅後 3 個月內要補新租約）。今年新增重要規定：<strong>同一租賃地址的核定戶數上限 = 房屋稅籍總面積 ÷ 6.88 平方公尺</strong>（小數點無條件捨去；例如 50 平方公尺最多 7 戶、10 坪約 4 戶），超過上限又沒有人撤件，該地址申請會<strong>全數駁回</strong>；頂樓加蓋、違建、無保存登記建物的新申請不符合資格。</li>
+<li><strong>補貼金額：</strong>每戶每月 2,000 元至 8,000 元的基本額度，再依身分加碼（單身青年 1.2 倍、新婚家庭 1.3 至 1.5 倍、育兒家庭 1.4 至 3 倍、弱勢家庭 1.2 至 1.4 倍）。所得門檻：一般家庭每人每月所得低於最低生活費 3 倍，新婚、育兒家庭為 3.5 倍。</li>
+<li><strong>影響誰：</strong>在外租屋的家庭、青年與分租套房族；分租的人要特別注意同址戶數上限，建議先和同址其他承租人協調。</li>
+<li><strong>官方連結：</strong>內政部國土管理署 <a href="https://www.nlma.gov.tw/" target="_blank" rel="noopener noreferrer">https://www.nlma.gov.tw/</a>（重要政策 → 300 億元中央擴大租金補貼專區）；線上申請與紙本申請書下載 <a href="https://pip.moi.gov.tw/V3/B/SCRB0102.aspx" target="_blank" rel="noopener noreferrer">https://pip.moi.gov.tw/V3/B/SCRB0102.aspx</a>；諮詢專線 (02)7729-8003（國土管理署 2026 年 10 月 13 日國署住字第 1151195952 號公告）</li>
+</ul>
+<h3>9. 兒少成長津貼：每名孩子每月 5,000 元【尚未定案：待總預算與申請辦法】</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接發錢。定案後是政府按月發給兒少家庭的津貼；但目前<strong>尚未定案</strong>，還不能申請。</li>
+<li><strong>怎麼變：</strong>行政院「臺灣人口對策新戰略—家庭支持篇」規劃：<strong>0 歲到未滿 18 歲</strong>的孩子，每人每月發 <strong>5,000 元</strong>。未滿 6 歲全額匯入申請人（監護人、實際照顧者或兒童本人）帳戶；<strong>6 歲到未滿 18 歲</strong>改為一半現金（2,500 元）加一半存入政府開立的「兒少成長津貼專戶」（2,500 元），由政府管理投資並有定存利率保底。這筆錢是在現行育兒津貼、托育補助<strong>之外另外發</strong>，不會互相排擠。</li>
+<li><strong>影響誰：</strong>具中華民國國籍、在台灣設有戶籍的 0 到未滿 18 歲兒少，行政院估計約 306.6 萬人；方案沒有列所得門檻（不排富）。</li>
+<li><strong>為什麼標尚未定案：</strong>經費編在 116 年度總預算案，要等立法院審議；<strong>申請方式與第一次撥款日期都還沒有公告</strong>，目前不用、也不能申請。網路流傳「出生到 18 歲共領 114 萬元」的說法，來自立法院三讀的另一部法案，行政院已宣布不予副署、總統未公布，<strong>沒有生效</strong>，不要混淆。</li>
+<li><strong>官方連結：</strong>行政院「臺灣人口對策新戰略—家庭支持篇」 <a href="https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02</a></li>
+</ul>
+<h3>10. 免費心理諮商年齡下修到 12 歲（衛福部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接出錢。諮商費用由政府負擔，你不用付錢，是政府出錢買服務給你用。</li>
+<li><strong>怎麼變：</strong>「年輕族群心理健康支持方案」自 2027 年 1 月 1 日起，年齡下限由 15 歲下修到 <strong>12 歲</strong>（適用 12 至 45 歲），每人每年可使用 <strong>3 次免費心理諮商</strong>；衛福部投入約 4.3 億元。</li>
+<li><strong>影響誰：</strong>12 至 45 歲民眾，新增納入國中年齡層的青少年。</li>
+<li><strong>官方連結：</strong>行政院 2026 年 12 月 24 日院會後記者會資料 <a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17</a>（衛福部心理健康司方案說明）</li>
+</ul>
+<h3>11. 幼兒輪狀病毒疫苗納入公費（衛福部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接出錢。疫苗改由公費負擔，家長省下原本要自費的錢。</li>
+<li><strong>怎麼變：</strong>自 2027 年 1 月 1 日起，幼兒輪狀病毒口服疫苗納入<strong>公費接種</strong>，家長不用再自費。</li>
+<li><strong>影響誰：</strong>適齡幼兒，衛福部估計約 12.5 萬名幼兒受惠；輪狀病毒是幼兒嚴重腹瀉常見原因，疫苗保護力達 9 成以上。</li>
+<li><strong>官方連結：</strong>行政院 2026 年 12 月 24 日院會後記者會資料 <a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17</a>（衛福部疾病管制署公費疫苗政策）</li>
+</ul>
+<h3>12. 文化幣、運動幣、客家幣（文化部、運動部、客委會）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接發錢（點數幣形式）。政府把點數發到你手上，在指定範圍內消費使用。</li>
+<li><strong>文化幣：</strong>13 至 22 歲每人 <strong>1,200 點</strong>常態發放（2027 年適用 2005 年至 2014 年出生者）；2027 年新增「文化平權點數」，指定地區青年再<strong>加發 1,200 點</strong>（約 80 個地區、約 6.6 萬名青年）。</li>
+<li><strong>運動幣：</strong>改為任務型，自 <strong>2027 年 1 月 18 日</strong>起，年滿 16 歲、設有戶籍的國民，每週完成指定運動任務並上傳通過審核，可領 <strong>50 元運動幣</strong>，每季最高 600 元、全年最高 <strong>2,400 元</strong>；每季限量 200 萬份，發完為止；65 歲以上部分任務門檻降低。</li>
+<li><strong>客家幣 2.0：</strong>擴大客語學習者領用，累計指定客語學習時數滿 <strong>30 小時</strong>，發放 <strong>1,000 元</strong>客家幣。</li>
+<li><strong>官方連結：</strong>行政院 2026 年 12 月 24 日院會後記者會資料 <a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17</a>；運動部「116 年揮汗有禮推動方案」（2026 年 12 月 22 日公布）</li>
+</ul>
+<h3>13. 受國際情勢影響產業的薪資補貼（經濟部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接發錢，但<strong>領的人是雇主</strong>。這是政府補貼雇主穩定僱用的錢，勞工不用、也不能個別申請，不要誤以為是發給員工的。</li>
+<li><strong>怎麼變：</strong>製造業、服務業雇主，在 2026 年 5 月至 2027 年 4 月之間，任一連續 2 個月合計營業額比前一年同期衰退 <strong>10% 以上</strong>，可以申請薪資補貼：全職員工每人每月 <strong>1,400 元</strong>、部分工時員工 <strong>720 元</strong>。辦理期間 2027 年 1 月 1 日至 6 月 30 日（媒體報導受理自 1 月 4 日起，以經濟部公告為準）。</li>
+<li><strong>影響誰：</strong>受影響產業的雇主與其員工，行政院估計約 21.3 萬名勞工、約 22,800 家廠商適用；這是補貼給雇主穩定僱用的措施，勞工不用個別申請。</li>
+<li><strong>官方連結：</strong>行政院 2026 年 12 月 24 日院會後記者會資料 <a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17</a>（經濟部最低工資補貼方案）</li>
+</ul>
+<h2>四、人生大事：不常碰到，碰到就是大事</h2>
+<p>這一區的事，一輩子可能只碰到一兩次——生孩子、失業、家人過世留下的遺產。正因為不常碰到、金額又大，最容易因為不熟悉規定而吃大虧，所以這一區寫得最完整，請逐項看仔細。</p>
+<h3>14. 產假與陪產假升級（勞動部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>各半。請假期間的薪水是<strong>雇主先付</strong>；但這次修法<strong>新增</strong>的假別日數，雇主給薪後可以向勞動部申請<strong>全額補助</strong>，等於新增的部分最後由政府出錢。所以不是單純的雇主多付，也不是單純的政府發錢，是兩邊各出一部分。</li>
+<li><strong>怎麼變：</strong>女性受僱者產假由 <strong>8 週延長到 14 週</strong>；陪產檢及陪產假由 <strong>7 日增加到 14 日</strong>。產檢假如果沒有休完，可以留到分娩後、併入產假一起請。這次修法新增的假別日數，雇主給薪後可以向勞動部申請<strong>全額補助</strong>。</li>
+<li><strong>影響誰：</strong>2027 年起懷孕、生產的勞工與其配偶；雇主給付新增假別的薪資可申請補助，不用自己吸收。</li>
+<li><strong>官方連結：</strong>勞動部「2027 年勞動新制上路」新聞稿 <a href="https://www.mol.gov.tw/1607/1632/1633/102791/" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/1632/1633/102791/</a></li>
+</ul>
+<h3>15. 育兒留職停薪與育嬰津貼升級（勞動部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>兩部分。<strong>育嬰留職停薪津貼</strong>是政府直接發錢（就業保險給付，錢發到你手上）；<strong>留職停薪年齡放寬與新增育兒假</strong>是請假權利的放寬，本身不是發錢。兩件事不要混在一起看。</li>
+<li><strong>怎麼變：</strong>申請育兒留職停薪的子女年齡，由未滿 3 歲放寬到 <strong>8 歲以下（滿 9 歲前）</strong>；並新增 <strong>60 日育兒假</strong>，可以搭配留職停薪一起運用（併入每名子女最長 2 年的留停額度）。育嬰留職停薪津貼的請領條件也放寬：子女年齡上限同步放寬到 8 歲以下、投保年資由滿 1 年降為<strong>滿 6 個月</strong>；雙親都領滿 6 個月後，可以<strong>各再多領 3 個月</strong>（合計最長 18 個月）。同時，就業保險投保薪資分級表與勞保脫鉤，投保薪資上限提高到 <strong>50,600 元</strong>，津貼金額跟著變高。</li>
+<li><strong>影響誰：</strong>家有 8 歲以下幼兒的雙薪父母，尤其是原本因年資未滿 1 年、或孩子超過 3 歲而無法請領的人。</li>
+<li><strong>官方連結：</strong>勞動部「2027 年勞動新制上路」新聞稿 <a href="https://www.mol.gov.tw/1607/1632/1633/102791/" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/1632/1633/102791/</a></li>
+</ul>
+<h3>16. 就業保險促進就業新制（勞動部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府直接發錢（保險給付）。失業給付與提早就業獎助津貼，都是就業保險在你非自願離職時發給你的錢；這次是把領錢的條件放寬、等待時間縮短。</li>
+<li><strong>怎麼變：</strong>三項放寬：(1) 刪除 <strong>65 歲</strong>的投保年齡上限，高齡工作者也能繼續加保；(2) 失業給付等待期由 <strong>14 日縮短為 7 日</strong>——非自願離職後，錢可以早一週開始領，對頓失收入的家庭差很多；(3) 提早就業獎助津貼由給付金額的 <strong>50% 提高到 60%</strong>，找到新工作還能領到的獎勵變多。</li>
+<li><strong>影響誰：</strong>65 歲以上仍在工作的勞工、非自願離職待業者。失業不是常態，但一旦碰到就是家計大事，這三項請先記住：高齡可續保、等待期只剩 7 日、提早就業獎助提高到 60%。</li>
+<li><strong>官方連結：</strong>勞動部「2027 年勞動新制上路」新聞稿 <a href="https://www.mol.gov.tw/1607/1632/1633/102791/" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/1632/1633/102791/</a></li>
+</ul>
+<h3>17. 遺產稅、贈與稅免稅額調高（2027 年 1 月 1 日起發生的案件）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府少收。免稅額調高，要繳的遺產稅、贈與稅變少。</li>
+<li><strong>怎麼變：</strong>遺產稅免稅額由 1,333 萬元調高到 <strong>1,492 萬元</strong>（多了 <strong>159 萬元</strong>）；贈與稅免稅額由每年 244 萬元調高到 <strong>273 萬元</strong>（多了 <strong>29 萬元</strong>）。課稅級距與各項扣除額（配偶 553 萬元、子女每人 56 萬元、喪葬費 138 萬元等）維持不變。</li>
+<li><strong>最重要的一句：看日期是看「死亡日」與「贈與日」，不是申報日。</strong>2027 年 1 月 1 日以後<strong>死亡</strong>的被繼承人案件、以及同日起的<strong>贈與</strong>案件，才用新額度；2026 年底發生的案件，就算 2027 年才去申報，仍然用舊額度。遺產稅免稅額新舊差了 159 萬元，家裡遇到這種事，先確認死亡日落在哪一年，再談後面的申報，一步都不要弄錯。</li>
+<li><strong>影響誰：</strong>2027 年 1 月 1 日以後死亡的被繼承人案件、以及同日起的贈與案件。這種事一生可能只辦一兩次，金額大、又沒有重來的機會，建議辦之前先把日期與額度核對清楚。</li>
+<li><strong>官方連結：</strong>財政部 2026 年 12 月 1 日公告（台財稅字第 11504670220 號），行政院公報 <a href="https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num5/Eg.htm" target="_blank" rel="noopener noreferrer">https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num5/Eg.htm</a></li>
+</ul>"""
+
+
+GUIDE2_MAIN_HTML_C = """<h2>五、小額或特定情況才碰到（簡寫）</h2>
+<h3>18. 台鐵青少年優惠擴大到國、高中生（交通部）</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>三種都不是。這是票價優惠，符合年齡的學生搭車直接付比較少的票價。</li>
+<li><strong>怎麼變：</strong>台鐵大專學生優惠擴大適用對象：乘車日<strong>年滿 12 歲、未滿 19 歲</strong>（國、高中生）也可使用，搭乘 50 公里以上對號列車<strong>指定車次</strong>，全票享 <strong>5 折、7 折或 8 折</strong>優惠。適用乘車日自 <strong>2027 年 1 月 12 日</strong>起，2026 年 12 月 15 日起開放預訂。</li>
+<li><strong>影響誰：</strong>國、高中生通勤與出遊族群。乘車要攜帶附照片及出生年月日的證件查驗；騰雲座艙、自由座、無座票、鐵公路聯運票不適用，也不能和其他折扣併用。</li>
+<li><strong>官方連結：</strong>交通部新聞稿 <a href="https://www.motc.gov.tw/ch/app/data/view?module=news&amp;id=14&amp;serno=3dcf4e1f-8f60-47d0-aa50-2c23938a09b6" target="_blank" rel="noopener noreferrer">https://www.motc.gov.tw/ch/app/data/view?module=news&amp;id=14&amp;serno=3dcf4e1f-8f60-47d0-aa50-2c23938a09b6</a></li>
+</ul>
+<h3>19. 國道、快速公路拖救費調漲（交通部）【簡寫】</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>三種都不是。這是費用調漲——車子在國道上故障要拖吊時，你要付的錢變貴了。</li>
+<li><strong>怎麼變：</strong>自 2027 年 1 月 1 日起，國道及快速公路車輛拖救費調漲約 1 至 2 成。以小型車基本費（10 公里內）為例，由 1,500 元調高到 <strong>1,800 元</strong>；另<strong>新增夜間作業費 500 元</strong>（每日晚間 8 時至翌日上午 6 時），超過 10 公里的里程費由每公里 50 元調高到 60 元。</li>
+<li><strong>影響誰：</strong>在國道、快速公路故障或事故需要拖吊的駕駛人；夜間用路人要多估這筆費用。</li>
+<li><strong>官方連結：</strong>交通部高速公路局 2026 年 11 月 30 日公告「國道車輛拖救費率基準」，快速公路由交通部公路局同步公告調整（公告內容見高速公路局、公路局官網最新消息）。</li>
+</ul>
+<h3>20. 債券與債券 ETF 證交稅停徵延長【簡寫】</h3>
+<ul>
+<li><strong>這是哪種錢：</strong>政府少收。本來要課的證券交易稅繼續停徵，政府少收這筆稅。</li>
+<li><strong>怎麼變：</strong>公司債、金融債券與被動式債券 ETF 的證券交易稅停徵，延長 10 年到 <strong>2036 年 12 月 31 日</strong>；主動式債券 ETF 自 2027 年 1 月 1 日起也納入停徵。</li>
+<li><strong>影響誰：</strong>持有或交易債券、債券 ETF 的投資人，交易成本維持免徵。</li>
+</ul>
+<h2>特別提醒：這不是元旦新制（2026 年 7 月就已生效），但 2027 年 1 月入帳金額會變</h2>
+<p><strong>八大津貼調增 23.5%，其實是 2026 年 7 月 1 日就追溯生效，不是元旦新制</strong>，不要誤傳；但因為補發與入帳時程落在年底到 1 月，領這些津貼的人 1 月會看到金額變多，先講清楚：</p>
+<ul>
+<li><strong>老農津貼：</strong>每月 8,110 元 → <strong>10,000 元</strong>。12 月份的老農津貼在 <strong>2027 年 1 月 20 日</strong>入帳，就是全額 1 萬元。</li>
+<li><strong>國民年金基本保障：</strong>老年年金基本保障、原住民給付由 4,049 元 → <strong>5,000 元</strong>（1 月 25 日入帳）；身心障礙年金基本保障 5,437 元 → <strong>6,715 元</strong>（1 月 29 日入帳）；其他國保給付同日在 1 月 29 日入帳。</li>
+<li><strong>六大社福津貼：</strong>低收入戶家庭生活補助、兒童生活補助、就學生活補助、中低收入老人生活津貼、弱勢兒童及少年生活扶助、身心障礙者生活補助，同步調增 23.5%。</li>
+<li>約 <strong>318 萬人</strong>受惠，<strong>不用申請</strong>，政府會自動以新金額入帳；2026 年 7 月至 11 月的差額，在 2026 年 12 月 28 日至 31 日間補發。</li>
+<li>官方連結：衛生福利部 2026 年 12 月 17 日說明 <a href="https://www.mohw.gov.tw/cp-16-88782-1.html" target="_blank" rel="noopener noreferrer">https://www.mohw.gov.tw/cp-16-88782-1.html</a> 及 <a href="https://www.mohw.gov.tw/cp-16-88789-1.html" target="_blank" rel="noopener noreferrer">https://www.mohw.gov.tw/cp-16-88789-1.html</a></li>
+</ul>
+<h2>常見問題</h2>
+<div class="eg-faq"><p class="eg-q">我領最低工資，要自己去申請調薪嗎？</p><p>不用。最低工資是法定下限，雇主必須自 2027 年 1 月 1 日起依法調整；如果 1 月薪資單還是舊金額，先向公司人資確認，再向勞動部或地方勞工局申訴。</p></div>
+<div class="eg-faq"><p class="eg-q">勞保費變貴多少？</p><p>費率由 12.5% 調到 13%（含就保 1%）。以投保第 1 級 30,900 元計算，勞工每月自付 804 元，比 2026 年多約 66 元；投保薪資在第 1 級以下的人，勞保局會主動調整級距，不用申報。</p></div>
+<div class="eg-faq"><p class="eg-q">租金補貼舊戶要重新申請嗎？</p><p>不用。舊戶由國土管理署系統直接帶入資料審核；只有租約消滅的舊戶，要在 3 個月內補上新租約。新戶在 2027 年 1 月 1 日上午 9 時起線上或紙本申請，額滿（74 萬戶）就停止受理。</p></div>
+<div class="eg-faq"><p class="eg-q">兒少成長津貼什麼時候可以申請？</p><p>還不能。這項經費在 116 年度總預算案裡，要等立法院審議，申請方式與第一次撥款日期都還沒公告。本站會在官方公布申請辦法後更新這一篇；在那之前，任何要你先繳費、先提供帳戶密碼代辦的訊息都是詐騙。</p></div>
+<div class="eg-faq"><p class="eg-q">遺產稅新免稅額看哪一天？</p><p>看被繼承人<strong>死亡日</strong>：2027 年 1 月 1 日以後死亡的案件，才適用 1,492 萬元的新免稅額；贈與稅看<strong>贈與日</strong>，2027 年起的贈與適用每年 273 萬元。</p></div>"""
+
+GUIDE2_MAIN_HTML = GUIDE2_MAIN_HTML_A + GUIDE2_MAIN_HTML_B + GUIDE2_MAIN_HTML_C
+
+GUIDE2_NOTES_HTML = """<p>查證日期：2026-12-27。查證方式：逐項開啟下列機關官方頁面核對實施日期、金額與適用對象；數字一律以官方公告為準。</p>"""
+
+GUIDE2_LINKS_HTML = """<ul>
+<li>勞動部 2026 年 12 月 23 日「2027 年勞動新制上路」新聞稿（最低工資、外送員報酬、產假與陪產假、育兒留停與津貼、就保促進就業、友善職場補助）：<a href="https://www.mol.gov.tw/1607/1632/1633/102791/" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/1632/1633/102791/</a></li>
+<li>勞動部「歷年最低工資」專頁（2026 年 9 月 24 日最低工資審議會決議、行政院核定、勞動部 2026 年 10 月 16 日公告勞動條 2 字第 1150148692 號）：<a href="https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016" target="_blank" rel="noopener noreferrer">https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016</a></li>
+<li>勞動部 2026 年 11 月 17 日勞動保 2 字第 1150092891 號令（勞保、職災投保薪資分級表修正，116 年 1 月 1 日施行）；勞工保險局投保薪資分級表專頁：<a href="https://www.bli.gov.tw/0103175.html" target="_blank" rel="noopener noreferrer">https://www.bli.gov.tw/0103175.html</a></li>
+<li>衛生福利部中央健康保險署「保險費負擔金額表（116.1.1 生效）」（發布 2026 年 12 月 16 日，頁面標示草案）：<a href="https://www.nhi.gov.tw/ch/cp-20789-fd959-2576-1.html" target="_blank" rel="noopener noreferrer">https://www.nhi.gov.tw/ch/cp-20789-fd959-2576-1.html</a>；全民健保會 2026 年 11 月 25 日費率審議（建議維持 5.17%，待行政院核定）。</li>
+<li>衛生福利部 2026 年 12 月 17 日「八大津貼調增」說明：<a href="https://www.mohw.gov.tw/cp-16-88782-1.html" target="_blank" rel="noopener noreferrer">https://www.mohw.gov.tw/cp-16-88782-1.html</a>、<a href="https://www.mohw.gov.tw/cp-16-88789-1.html" target="_blank" rel="noopener noreferrer">https://www.mohw.gov.tw/cp-16-88789-1.html</a>（生效日為 2026 年 7 月 1 日追溯，本篇列於提醒區，不列為元旦新制）</li>
+<li>財政部 2026 年 12 月 24 日「116 年實施 9 項利民便民措施」新聞稿：<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4" target="_blank" rel="noopener noreferrer">https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4</a></li>
+<li>財政部 2026 年 12 月 1 日公告（台財稅字第 11504670220 號，遺產及贈與稅課稅級距與免稅額調整），行政院公報：<a href="https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num5/Eg.htm" target="_blank" rel="noopener noreferrer">https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num5/Eg.htm</a>；財政部同日公告 115 年度每人基本生活費 22 萬元。</li>
+<li>行政院 2026 年 12 月 24 日第 3984 次院會後記者會資料（軍公教調薪、心理健康方案、輪狀病毒疫苗、產業薪資補貼、文化幣、運動幣、客家幣）：<a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/9277F759E41CCD91/01737ba8-3033-444a-bd57-9712cdef5e17</a></li>
+<li>行政院「臺灣人口對策新戰略—家庭支持篇」（兒少成長津貼）：<a href="https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02" target="_blank" rel="noopener noreferrer">https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02</a></li>
+<li>行政院人事行政總處（軍公教調薪方案與起薪）：<a href="https://www.dgpa.gov.tw/" target="_blank" rel="noopener noreferrer">https://www.dgpa.gov.tw/</a></li>
+<li>內政部國土管理署 2026 年 10 月 13 日國署住字第 1151195952 號公告（116 年 300 億元中央擴大租金補貼）：<a href="https://www.nlma.gov.tw/" target="_blank" rel="noopener noreferrer">https://www.nlma.gov.tw/</a>；申請書下載：<a href="https://pip.moi.gov.tw/V3/B/SCRB0102.aspx" target="_blank" rel="noopener noreferrer">https://pip.moi.gov.tw/V3/B/SCRB0102.aspx</a></li>
+<li>交通部 2026 年 12 月 11 日新聞稿（台鐵青少年優惠擴大）：<a href="https://www.motc.gov.tw/ch/app/data/view?module=news&amp;id=14&amp;serno=3dcf4e1f-8f60-47d0-aa50-2c23938a09b6" target="_blank" rel="noopener noreferrer">https://www.motc.gov.tw/ch/app/data/view?module=news&amp;id=14&amp;serno=3dcf4e1f-8f60-47d0-aa50-2c23938a09b6</a></li>
+<li>交通部高速公路局 2026 年 11 月 30 日公告「國道車輛拖救費率基準」（116 年 1 月 1 日生效）；交通部公路局快速公路拖救費同步調整。</li>
+<li>運動部 2026 年 12 月 22 日「116 年揮汗有禮推動方案」（運動幣任務型）。</li>
+</ul>"""
+
+GUIDE2_EXCLUDED_HTML = """<h3>本篇排除的常見說法（查無官方依據或與官方不符）</h3>
+<ul>
+<li>「兒少成長津貼出生到 18 歲共領 114 萬元、全是現金」：混淆立法院版法案（未生效）；行政院版 6 歲起一半入專戶，18 年合計約 108 萬元。</li>
+<li>「2027 年健保費率要調漲」：健保會審議結論是建議維持 5.17%。</li>
+<li>「長照 3.0 是 2027 年新制」：長照 3.0 已於 2026 年 1 月 1 日上路，非本次元旦新制。</li>
+<li>「老農津貼 1 萬元是元旦新制」：2026 年 7 月 1 日追溯生效，本篇改列提醒區。</li>
+<li>「2028 年報稅免稅額還會再調」：財政部已宣布 116 年度不調整（物價漲幅未達門檻）。</li>
+</ul>"""
+
+GUIDE2_PENDING_HTML = """<ul>
+<li><strong>兒少成長津貼</strong>：方案已公布，但經費待 116 年度總預算審議，申請方式與首次撥款日未公告（本篇第 9 項已標示）。</li>
+<li><strong>軍公教調薪 4%</strong>：行政院已核定、院會通過，待總預算完成法定程序後回溯自 2027 年 1 月 1 日實施（本篇第 5 項已標示）。退休軍公教退休金調整幅度僅為預算估列（消費者物價指數 5.89%），要依主計總處實際值核定，未列入新制。</li>
+<li><strong>健保費率 5.17%</strong>：健保會建議維持，待行政院核定；健保署負擔金額表頁面目前標示「草案」，正式公告如有調整以公告為準。</li>
+<li><strong>大型柴油車汰舊換新減徵貨物稅延長</strong>（至 2030 年底、納入車齡 10 年以上、最高減徵 40 萬元）：僅立法院財政委員會 2026 年 12 月 23 日初審通過，待三讀與總統公布，未列入新制。<strong>汽機車汰舊換新補助延長</strong>至 2030 年底仍在行政院規劃、待修法，同樣未列入。</li>
+<li><strong>國民年金保險費率 2027 年是否調整</strong>：勞保局尚未公告（現行費率 10.5%、月投保金額 21,103 元）；網路流傳「2027 年調高至 11%」是民間推估，非官方數字，未列入。</li>
+<li><strong>勞保年金 2027 年調整</strong>：屬 2027 年 5 月依消費者物價指數檢討的議題，勞動部尚未公告，非元旦新制，未列入。</li>
+</ul>"""
+
+
+def _guide2_speech_text() -> str:
+    # 中文朗讀稿：標題＋本文（五區、特別提醒、常見問題），不含查證註記與來源清單，
+    # 與第一篇相同作法，由本文 HTML 去標籤產生。
+    text = re.sub(r"<[^>]+>", " ", GUIDE2_MAIN_HTML)
+    return GUIDE2_TITLE + "。" + re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+GUIDE2_SPEECH_ZH = _guide2_speech_text()
+
+
+def set_guide2_playlist() -> None:
+    global PLAYLIST
+    PLAYLIST = [{
+        "title": GUIDE2_TITLE, "titleEn": GUIDE2_TITLE,
+        "region": "民生指南",
+        "zhText": GUIDE2_SPEECH_ZH, "enText": GUIDE2_SPEECH_ZH,
+        "href": "guide-2.html",
+    }]
+
+
+def render_guide2_article(data: dict) -> str:
+    article_json = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": GUIDE2_TITLE, "description": GUIDE2_SUMMARY, "image": [f"{PUBLIC_ORIGIN}assets/images/share-1200x630.jpg"], "datePublished": GUIDE2_PUBLISHED_ISO, "dateModified": GUIDE2_PUBLISHED_ISO, "author": {"@type": "Organization", "name": "譯界簡報 TransBrief", "url": PUBLIC_ORIGIN}, "mainEntityOfPage": f"{PUBLIC_ORIGIN}guide-2.html", "publisher": {"@type": "Organization", "name": "譯界簡報 TransBrief", "logo": {"@type": "ImageObject", "url": f"{PUBLIC_ORIGIN}assets/images/icon-128.webp"}}}, ensure_ascii=False)
+    lic = license_note_html(GUIDE2_LICENSE_SOURCE)
+    body = f"""<article class="story-page eg-article">
+<p class="row-meta"><span class="region-tag">民生指南</span><span>發布：{GUIDE2_DATE_LABEL}</span><span>最後更新：{GUIDE2_DATE_LABEL}</span></p>
+<h1>{esc(GUIDE2_TITLE)}</h1>
+<p class="eg-updated">最後更新：{GUIDE2_DATE_LABEL}</p>
+<div class="play-all"><button type="button" class="play-all-button play-all-en" data-play-track="0" data-play-end="1" data-play-lang="zh">▶ 中文</button></div>
+{GUIDE2_MAIN_HTML}
+<section class="eg-sources">
+<h2><button type="button" class="eg-fold-toggle" id="eg-sources-toggle" aria-expanded="false" aria-controls="eg-sources-body"><span>查證註記與資料來源</span>{_EG_ARROW}</button></h2>
+<div class="eg-fold-body" id="eg-sources-body" hidden>
+{GUIDE2_NOTES_HTML}
+<h3>資料來源</h3>
+<div class="eg-license">{lic}</div>
+{GUIDE2_LINKS_HTML}
+{GUIDE2_EXCLUDED_HTML}
+</div>
+<h3><button type="button" class="eg-fold-toggle" id="eg-pending-toggle" aria-expanded="false" aria-controls="eg-pending-body"><span>尚未定案／尚未公告清單（本篇未寫成既定新制，後續追蹤）</span>{_EG_ARROW}</button></h3>
+<div class="eg-fold-body" id="eg-pending-body" hidden>
+{GUIDE2_PENDING_HTML}
+</div>
+</section>
+<footer class="story-source">
+<div class="story-source-row"><button type="button" class="share-button" data-share-title="{esc(GUIDE2_TITLE)}">分享這則</button>
+<a class="source-link" href="guides.html"><span class="source-name">民生指南</span> · 回專區</a></div>
+</footer>
+</article>
+<nav class="page-pagination" aria-label="民生指南導覽"><a href="guides.html">← 民生指南</a><span>民生指南</span><a href="index.html">回到首頁</a></nav>
+{GUIDE_FOLD_SCRIPT}"""
+    return page_shell(f"譯界簡報 TransBrief｜{GUIDE2_TITLE}", GUIDE2_DESCRIPTION, body, "guides", "/guide-2.html", data["editionDate"], f'<script type="application/ld+json">{article_json}</script>')
+
+
 def write_atomically(path: Path, content: str) -> None:
     temporary_path: str | None = None
     try:
@@ -750,7 +1040,7 @@ def load_data() -> dict:
 
 def render_sitemap(data: dict) -> str:
     updated = str(data.get("updatedAt") or data.get("editionDate") or "")[:10]
-    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html", "impact.html", "guides.html", "guide-1.html"]
+    paths = ["index.html", "taiwan.html", "international.html", "today.html"] + [f"news-{idx}.html" for idx in range(1, len(data["newsList"]) + 1)] + ["support.html", "yesterday.html", "privacy.html", "impact.html", "guides.html", "guide-1.html", "guide-2.html"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path in paths:
         loc = PUBLIC_ORIGIN if path == "index.html" else f"{PUBLIC_ORIGIN}{path}"
@@ -803,6 +1093,8 @@ def main() -> int:
         write_atomically(ROOT / "guides.html", render_guides(data))
         set_guide_playlist()
         write_atomically(ROOT / "guide-1.html", render_guide_article(data))
+        set_guide2_playlist()
+        write_atomically(ROOT / "guide-2.html", render_guide2_article(data))
         set_playlist(data)
         write_atomically(ROOT / "today.html", render_today(data))
         write_atomically(ROOT / "taiwan.html", render_zone(data, "taiwan"))

@@ -7,7 +7,7 @@
 - 檔頭宣告正確、無 BOM
 - 每條 loc 為站內絕對網址、不重複、不得有未跳脫的 &
 - 每條 lastmod 為合法 W3C 日期格式
-- 固定頁面（含 impact.html、guides.html、guide-1.html）不得漏列
+- 固定頁面（含 impact.html、guides.html、guide-1.html、guide-2.html）不得漏列
 """
 
 import re
@@ -71,6 +71,7 @@ class SitemapFormat(unittest.TestCase):
             f"{build_site.PUBLIC_ORIGIN}impact.html",
             f"{build_site.PUBLIC_ORIGIN}guides.html",
             f"{build_site.PUBLIC_ORIGIN}guide-1.html",
+            f"{build_site.PUBLIC_ORIGIN}guide-2.html",
         }
         self.assertEqual(set(self.locs), expected)
 
