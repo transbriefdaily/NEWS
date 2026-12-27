@@ -1,1 +1,1309 @@
-{"editionDate":"2026-12-27","timezone":"Asia/Taipei","updateSchedule":["07:00","12:00","18:00"],"updatedAt":"2026-12-27T08:57:14+08:00","date":"2026-12-27","hook":"本版重點：首屆總統盃無人機競賽決賽臺南登場 無人機產值今年估破200億元；出生嬰兒從母姓比率6.5%創新高 臺東16.3%居首；俄羅斯驅逐艦航經與那國島南方海域 日本海上自衛隊全程監控。","newsList":[{"id":"2026-12-27-1","sourceIndex":1,"sourceId":"moea","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124957","zone":"taiwan","importance":4,"impact":{"kind":"local","relevant":true,"zh":"國內無人機業者與供應鏈直接受惠：政府未來5年投入逾440億元並擴大公部門採購，飛控、通訊與光電酬載等關鍵零組件訂單可望成長。","en":"Taiwan's drone makers and component suppliers benefit directly, as the government commits over NT$44 billion in five years and expands public-sector procurement."},"publishedAt":"2026-12-25T18:46:00+08:00","category":{"zh":"科技與供應鏈","en":"Tech & supply chains"},"title":{"zh":"首屆總統盃無人機競賽決賽臺南登場 產值今年估破200億元","en":"First Presidential Cup Drone Competition Final Held in Tainan as Industry Output Eyes NT$20 Billion"},"summary":{"zh":"首屆總統盃無人機競賽25日在臺南舉行決賽，超過400隊次報名，經濟部預估今年無人機產值突破200億元。","en":"The first Presidential Cup drone competition held its final in Tainan on December 25, drawing over 400 team entries, with Taiwan's drone industry output forecast to exceed NT$20 billion this year."},"content":{"zh":"由總統府指導，經濟部、教育部與國科會共同辦理的首屆總統盃無人機競賽，25日在大臺南會展中心舉行決賽，自7月啟動以來累計吸引超過400隊次報名，決賽日結合五項競賽、四項展示與一項體驗，吸引逾3000人參與，展現臺灣無人機技術創新與人才培育成果。\n\n經濟部指出，臺灣無人機產值由2024年50.6億元成長至2025年129.4億元，今年預估突破200億元，整機出口額也預估突破100億元。未來5年將編列逾440億元推動統籌型計畫，從市場、技術、場域與法規四大面向支持產業，並結合公部門採購約5萬架無人機，加速建立非紅供應鏈。","en":"The first Presidential Cup drone competition, guided by the Presidential Office and organized by the economics, education and science ministries, held its final at the ICC Tainan exhibition center on December 25. Since its launch in July, the event drew more than 400 team entries, and the final day combined five contests, four exhibitions and one hands-on experience, attracting over 3,000 participants.\n\nThe Ministry of Economic Affairs said Taiwan's drone industry output grew from NT$5.06 billion in 2024 to NT$12.94 billion in 2025 and is forecast to exceed NT$20 billion this year, while complete-drone exports may top NT$10 billion. Over the next five years, more than NT$44 billion will support the sector across markets, technology, test fields and regulation, alongside public procurement of about 50,000 drones to build a non-China supply chain."},"source":{"id":"moea","name":"經濟部","zh":"經濟部","en":"Ministry of Economic Affairs","url":"https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124957","author":"經濟部","publishedAt":"2026-12-25T18:46:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：經濟部（2026）〈首屆總統盃無人機競賽決賽臺南登場 匯聚產官學研能量 展現臺灣無人機產業新高度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：經濟部（2026）〈首屆總統盃無人機競賽決賽臺南登場 匯聚產官學研能量 展現臺灣無人機產業新高度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-2","sourceIndex":2,"sourceId":"moe","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26","zone":"taiwan","importance":3,"impact":{"kind":"local","relevant":true,"zh":"國內樂齡族群直接受惠：免費數位教材含詐騙辨識與隱私保護單元，協助長者提升數位能力並降低受詐風險。","en":"Taiwan's senior learners benefit directly: the free materials include fraud-recognition and privacy units that build digital skills and reduce scam risks."},"publishedAt":"2026-12-27T07:26:00+08:00","category":{"zh":"科技與供應鏈","en":"Tech & supply chains"},"title":{"zh":"教育部推樂齡數位教材 人工智慧講師與虛擬學伴陪長者學上網","en":"Education Ministry Launches Digital Learning Materials for Seniors with AI Instructors and Virtual Companions"},"summary":{"zh":"教育部推出115年樂齡學習數位教材，含人工智慧生活應用、詐騙辨識等10個單元，並提供臺灣台語版免費線上學習。","en":"The Ministry of Education has released new digital learning materials for senior learners, covering ten units from AI in daily life to fraud recognition, with a Taiwanese-language version available free online."},"content":{"zh":"教育部為提升樂齡族群的數位科技知能，製作115年樂齡學習數位教材，內容涵蓋實用數位工具操作、人工智慧生活應用、網路互動與溝通、詐騙辨識、個人資料與隱私保護、數位創作及著作權觀念等10個單元主題，並同步提供臺灣台語版，讓長者透過線上學習增進科技運用能力。\n\n本次教材有別於傳統線上教學影片，加入樂齡專屬虛擬學習夥伴與人工智慧數位講師等創新元素，搭配情境動畫營造陪伴感，降低長者對數位科技的陌生感。系列影片開放民眾免費觀看，不受時間地點限制，可至教育部樂齡數位導航平臺瀏覽。","en":"To strengthen digital skills among older adults, the Ministry of Education has produced a new set of senior learning materials covering ten units, including practical digital tools, artificial intelligence in daily life, online communication, fraud recognition, personal data and privacy protection, digital creation and copyright basics. A Taiwanese-language version is offered alongside the Mandarin one.\n\nUnlike conventional teaching videos, the materials feature virtual learning companions designed for seniors and an AI digital instructor, with situational animation to create a sense of companionship and lower the barrier to technology. All videos are free to watch online at any time through the ministry's senior digital learning platform."},"source":{"id":"moe","name":"教育部","zh":"教育部","en":"Ministry of Education","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26","author":"教育部","publishedAt":"2026-12-27T07:26:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-3","sourceIndex":3,"sourceId":"moe","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55","zone":"taiwan","importance":2,"impact":{"kind":"local","relevant":true,"zh":"國內幼兒園師生與家長直接受影響：試辦計畫提供閱讀環境與借書機制，協助幼兒從小養成自主閱讀習慣。","en":"Kindergarten teachers, children and parents in Taiwan are directly affected, as the pilot provides reading spaces and book-lending systems that build early reading habits."},"publishedAt":"2026-12-27T07:24:00+08:00","category":{"zh":"文化與生活","en":"Culture & life"},"title":{"zh":"學前明日閱讀計畫走進幼兒園 屏東宜蘭讓書香融入幼兒日常","en":"Early Reading Program Brings Books into Daily Life at Kindergartens in Pingtung and Yilan"},"summary":{"zh":"教育部國教署推動幼兒園明日閱讀試辦計畫，以身教式持續安靜閱讀與聊書活動，讓閱讀自然融入幼兒校園與家庭生活。","en":"The K-12 Education Administration is piloting a kindergarten reading program that uses modeled sustained silent reading and book talks to make reading part of children's daily life at school and at home."},"content":{"zh":"學前階段是啟發閱讀興趣與養成習慣的關鍵時期，教育部國教署委請國立中央大學推動「幼兒園明日閱讀推廣試辦計畫」，鼓勵幼兒園透過身教式持續安靜閱讀及聊書活動，營造輕鬆自在的閱讀氛圍，讓孩子在班級角落、戶外空間或家庭生活中都能隨時親近書本。\n\n屏東縣長榮百合國小附設幼兒園運用原住民家庭常見的月桃蓆布置戶外閱讀區，並將閱讀融入在地文化與農耕課程；宜蘭縣礁溪國小附設幼兒園則規劃幼兒專屬閱讀室、行動書車與每週借書機制，並邀請家長入班擔任故事志工，讓閱讀從校園延伸到家庭，成為親師生共享的生活日常。","en":"Preschool years are critical for sparking reading interest and habits. The K-12 Education Administration has commissioned National Central University to run a pilot kindergarten reading program that encourages modeled sustained silent reading and book-talk activities, creating a relaxed atmosphere where children can pick up a book in classroom corners, outdoor spaces or at home.\n\nIn Pingtung, the kindergarten attached to Chang Jung Bai He Elementary School set up an outdoor reading area with shell-ginger mats common in Indigenous households and wove reading into local culture and farming lessons. In Yilan, Jiaoxi Elementary School's kindergarten built a dedicated reading room, a mobile book cart and a weekly lending system, inviting parents in as story volunteers so reading extends from school into family life."},"source":{"id":"moe","name":"教育部","zh":"教育部","en":"Ministry of Education","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55","author":"教育部","publishedAt":"2026-12-27T07:24:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-4","sourceIndex":4,"sourceId":"moi","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123","zone":"taiwan","importance":3,"impact":{"kind":"local","relevant":true,"zh":"國內新生兒家庭直接相關：從母姓比率創新高反映姓氏約定漸趨多元，父母可依民法約定子女姓氏，戶政登記實務也隨之調整。","en":"Taiwanese families are directly concerned: the record share reflects more diverse surname agreements, with parents able to choose a child's surname under the Civil Code."},"publishedAt":"2026-12-26T08:30:00+08:00","category":{"zh":"健康與社會","en":"Health & society"},"title":{"zh":"出生嬰兒從母姓比率6.5%創新高 臺東16.3%居全台之首","en":"Share of Newborns Taking Mother's Surname Hits Record 6.5 Percent, Led by Taitung at 16.3 Percent"},"summary":{"zh":"內政部統計，2026年1至11月出生嬰兒8萬5404人，從母姓比率達6.5%創新高，臺東縣16.3%居全台第一。","en":"Interior Ministry statistics show 85,404 babies were born in the first eleven months of 2026, with a record 6.5 percent taking their mother's surname, led by Taitung County at 16.3 percent."},"content":{"zh":"內政部統計處26日發布2026年1至11月出生嬰兒從姓統計通報，期間出生嬰兒共8萬5404人，從父姓者占93.4%，從母姓者占6.5%，創歷年新高。從父姓比率自2021年的94.8%逐年下降，從母姓比率則由5.1%一路增加至6.5%，顯示新生兒姓氏選擇漸趨多元。\n\n以縣市來看，從母姓比率以臺東縣16.3%最高，其次為花蓮縣14.4%與連江縣10.2%。內政部說明，依民法第1059條等規定，姓氏決定方式包括父母雙方約定、一方決定與抽籤決定等；今年1至11月由父母雙方約定姓氏者共8萬3031人，占97.2%，其中約定從父姓比率為96.0%。","en":"The Ministry of the Interior's statistics department reported on December 26 that 85,404 babies were born in Taiwan in the first eleven months of 2026. Of these, 93.4 percent took their father's surname and 6.5 percent their mother's, a record high. The paternal-surname share has fallen steadily from 94.8 percent in 2021, while the maternal share has climbed from 5.1 percent, showing increasingly diverse choices.\n\nBy county and city, Taitung recorded the highest maternal-surname share at 16.3 percent, followed by Hualien at 14.4 percent and Lienchiang at 10.2 percent. Under Article 1059 of the Civil Code, a child's surname may be decided by parental agreement, one parent, or by lot; 83,031 newborns, or 97.2 percent, had their surnames set by parental agreement this year."},"source":{"id":"moi","name":"內政部","zh":"內政部","en":"Ministry of the Interior","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123","author":"內政部","publishedAt":"2026-12-26T08:30:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-5","sourceIndex":5,"sourceId":"moi","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344122","zone":"taiwan","importance":2,"impact":{"kind":"local","relevant":true,"zh":"國內宗教團體與信眾直接參與：活動匯聚千家宮廟與海外團體交流，並結合防災士培訓，擴大宗教團體的社會服務量能。","en":"Taiwan's temples and believers take part directly: the festival links a thousand temples with overseas groups and disaster-prevention volunteer training."},"publishedAt":"2026-12-25T20:21:00+08:00","category":{"zh":"文化與生活","en":"Culture & life"},"title":{"zh":"世界神明聯誼會佛光山登場 千家宮廟三千尊神明齊聚","en":"World Festival of Deities Gathers a Thousand Temples and Three Thousand Deity Statues at Fo Guang Shan"},"summary":{"zh":"2026世界神明聯誼會25日在佛光山登場，逾千家宮廟、三千尊神明與海內外宗教團體齊聚，展現臺灣宗教多元共融。","en":"The 2026 World Festival of Deities opened at Fo Guang Shan on December 25, bringing together more than a thousand temples, three thousand deity statues and religious groups from home and abroad."},"content":{"zh":"由中華傳統宗教總會與高雄市政府共同主辦的2026世界神明聯誼會，25日在佛光山佛陀紀念館登場，內政部長劉世芳出席，與逾千家宮廟、三千尊神明、近130頂神轎及海內外宗教團體齊聚一堂，並有青年學子帶來傳統鼓陣與藝陣展演。\n\n今年活動以「百轎雲集會佛館，與佛共慶耀人間」為主題，並邀請美國、菲律賓與巴西等海外宗教團體共襄盛舉。內政部表示，佛光山響應政府防災士培訓政策，今年將辦理13場次、培訓1150位合格防災士；政府也將持續保障宗教信仰自由，營造各宗教平等發展的環境。","en":"The 2026 World Festival of Deities, co-hosted by the Chung Hua Association of Traditional Religions and the Kaohsiung City Government, opened on December 25 at the Fo Guang Shan Buddha Museum. Interior Minister Liu Shyh-fang attended alongside more than a thousand temples, three thousand deity statues, nearly 130 palanquins and religious groups from Taiwan and overseas, with students performing traditional drum and folk formations.\n\nThis year's theme celebrated the gathering of a hundred palanquins at the museum, and groups from the United States, the Philippines and Brazil joined the event. The Interior Ministry noted that Fo Guang Shan supports the government's disaster-prevention volunteer program, running 13 sessions this year to train 1,150 certified volunteers, and pledged to keep safeguarding religious freedom and equal development for all faiths."},"source":{"id":"moi","name":"內政部","zh":"內政部","en":"Ministry of the Interior","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344122","author":"內政部","publishedAt":"2026-12-25T20:21:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：內政部（2026）〈千家宮廟、三千尊神明齊聚佛光山 各國宗教團體見證臺灣宗教多元共融〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：內政部（2026）〈千家宮廟、三千尊神明齊聚佛光山 各國宗教團體見證臺灣宗教多元共融〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-6","sourceIndex":6,"sourceId":"japan_mod","region":"JP","continent":"Asia","country":"日本","url":"https://www.mod.go.jp/js/pdf/2026/p20261225_01e.pdf","zone":"international","importance":4,"impact":{"kind":"indirect","relevant":true,"zh":"中國軍機在東海的情報蒐集活動，經由第一島鏈空域情勢傳導，同步牽動台灣周邊航線安全與空防監控需求，國軍需持續掌握周邊空域動態。","en":"Chinese intelligence flights over the East China Sea transmit through first-island-chain airspace conditions, raising monitoring needs along air routes around Taiwan."},"publishedAt":"2026-12-25T09:00:00+09:00","category":{"zh":"安全與外交","en":"Security & diplomacy"},"title":{"zh":"中國運9情報收集機現身東海 日本航空自衛隊戰機緊急升空監控","en":"Chinese Y-9 Intelligence Aircraft Spotted over East China Sea as Japanese Fighters Scramble"},"summary":{"zh":"日本防衛省25日發布，中國運9情報收集機23日下午在東海活動，日本航空自衛隊戰機緊急升空應對監控。","en":"Japan's Defense Ministry said on December 25 that a Chinese Y-9 intelligence-gathering aircraft flew over the East China Sea on December 23, prompting Air Self-Defense Force fighters to scramble."},"content":{"zh":"日本防衛省統合幕僚監部25日發布消息指出，23日下午，日本航空自衛隊在東海上空發現一架中國運9情報收集機活動，航空自衛隊隨即派遣戰鬥機緊急升空，對該架中國軍機實施監控與應對。\n\n運9情報收集機是中國軍方用於電子情報蒐集的特種任務飛機，可蒐集雷達與通訊訊號。日本防衛省公布的航跡概覽顯示，該機在東海上空飛行。日本今年以來已多次發布中國軍機在日本周邊空域的活動通報，自衛隊持續以雷達與戰機監控周邊海空域動態。","en":"Japan's Joint Staff announced on December 25 that on the afternoon of December 23, the Air Self-Defense Force spotted a Chinese Y-9 intelligence-gathering aircraft operating over the East China Sea, and Japanese fighters scrambled to monitor and respond to the flight.\n\nThe Y-9 is a special-mission aircraft used by China's military to collect electronic intelligence, including radar and communications signals. The Defense Ministry published an overview of the aircraft's track over the East China Sea. Japan has issued a series of such notices this year on Chinese military flights around its airspace, and the Self-Defense Forces continue to watch surrounding air and sea areas with radar and fighters."},"source":{"id":"japan_mod","name":"日本防衛省","zh":"日本防衛省","en":"Japan Ministry of Defense","url":"https://www.mod.go.jp/js/pdf/2026/p20261225_01e.pdf","author":"日本防衛省","publishedAt":"2026-12-25T09:00:00+09:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"來源：日本防衛省〈Chinese aircraft activity around Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","attribution":"來源：日本防衛省〈Chinese aircraft activity around Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","licenseUrl":"https://www.mod.go.jp/en/notice.html"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-7","sourceIndex":7,"sourceId":"global_voices","region":"GLOBAL","continent":"Africa","country":"Nigeria","url":"https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/","zone":"international","importance":2,"impact":{"kind":"none","relevant":false,"zh":"此為奈及利亞在地語言文化推廣紀錄，與台灣的產業、經濟或安全無直接傳導路徑。","en":"This is a local language-preservation record from Nigeria with no direct transmission path to Taiwan's industries, economy or security."},"publishedAt":"2026-12-26T16:23:49+08:00","category":{"zh":"文化與生活","en":"Culture & life"},"title":{"zh":"奈及利亞青年推動伊博語數位保存 對抗母語消退危機","en":"Nigerian Activist Works to Keep the Igbo Language Alive in Digital Spaces"},"summary":{"zh":"奈及利亞語言工作者奧布推動伊博語線上課程與數位平臺，並投入人工智慧語料專案，對抗母語在年輕世代消退的危機。","en":"Nigerian language activist Onyekachi Ogbu runs online Igbo courses and digital platforms and contributes to AI language projects, pushing back against the decline of his mother tongue among younger generations."},"content":{"zh":"奈及利亞東南部的伊博語是當地主要語言之一，但許多離開家鄉的伊博族人逐漸改用英語或皮欽語，能自信使用母語的年輕人越來越少。語言工作者奧涅卡奇・奧布因此創辦數位平臺，推動伊博語教育與推廣，透過線上課程與方言內容，協助更多人學習與書寫伊博語。\n\n奧布同時參與自然語言處理、新詞創造與人工智慧訓練等伊博語專案，並擔任奈及利亞語言資料與科技會議籌備委員會主席。他指出，許多裝置與輸入系統仍不支援伊博語的特殊字母，是母語數位化的主要障礙；但他相信在年輕世代積極投入下，伊博語不會如外界預測般消失。","en":"Igbo is one of the major languages of southeastern Nigeria, yet many Igbo people living away from home increasingly switch to English or Pidgin, and fewer young people can use their mother tongue with confidence. Language activist Onyekachi Ogbu founded a digital platform to promote Igbo education, offering online classes and dialect-focused content that help more people learn and write the language.\n\nOgbu has also worked on Igbo natural-language-processing, neologism, AI training and glossary projects, and chairs the organizing committee of the Nigerian Languages Data and Sci-Tech Conference. He says many devices and input systems still do not support Igbo's special letters, a key barrier to digital use, but believes that with young people actively involved, Igbo will not disappear as once predicted."},"source":{"id":"global_voices","name":"Global Voices","zh":"全球之聲","en":"Global Voices","url":"https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/","author":"Umasoye","publishedAt":"2026-12-26T16:23:49+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"來源：Umasoye／Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫","attribution":"來源：Umasoye／Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫","licenseUrl":"https://globalvoices.org/about/global-voices-attribution-policy/"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-8","sourceIndex":8,"sourceId":"nasa","region":"US","continent":"North America","country":"美國","url":"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/","zone":"international","importance":2,"impact":{"kind":"none","relevant":false,"zh":"此為美國太空總署的天文與藝術介紹，與台灣的產業、經濟或安全沒有直接傳導路徑。","en":"This is an astronomy and art feature from NASA with no direct transmission path to Taiwan's industries, economy or security."},"publishedAt":"2026-12-26T13:05:00+08:00","category":{"zh":"科技與供應鏈","en":"Tech & supply chains"},"title":{"zh":"每日天文圖選米勒星夜畫作 流星與天狼星點亮19世紀夜空","en":"Astronomy Picture of the Day Features Millet's Starry Night with Meteors and Sirius"},"summary":{"zh":"美國太空總署每日天文圖26日選介法國畫家米勒約1850年的油畫星夜，畫中流星、天狼星與獵戶座腰帶星點亮夜空。","en":"NASA's Astronomy Picture of the Day for December 26 features Jean-François Millet's oil painting Starry Night from around 1850, with meteors, Sirius and Orion's belt shining over a rural landscape."},"content":{"zh":"美國太空總署每日天文圖26日選介法國畫家讓・弗朗索瓦・米勒約1850年創作的油畫「星夜」。畫面呈現戲劇性的暗夜天空，流星劃過天際，左側可見大犬座的天狼星，右側則有獵戶座的腰帶與佩劍星群，下方是微光中的鄉間小路與遠處的馬車剪影。\n\n米勒出身諾曼第農家，以農村與農民生活題材聞名，這幅畫是他移居巴黎東南方約30公里的巴比松後所作，當地幾乎沒有19世紀的光害。他曾寫信給弟弟說，夜晚的美麗與寧靜宏大令人震撼。後來，仰慕米勒的荷蘭畫家梵谷也畫下兩幅動人的星夜作品。","en":"NASA's Astronomy Picture of the Day for December 26 presents Starry Night, an oil painting created around 1850 by French artist Jean-François Millet. The atmospheric nocturnal landscape shows a dramatic dark sky with shooting stars, the bright star Sirius in Canis Major on the left, and the belt and sword of Orion on the right, above a faintly lit country path and a cart silhouetted on the horizon.\n\nMillet was raised in a farming family in Normandy and is known for rural scenes of peasant life. He painted Starry Night after moving to Barbizon, about 30 kilometers southeast of Paris, far from nineteenth-century light pollution, and wrote to his brother that the calm and grandeur of the night overwhelmed him. Vincent van Gogh, an admirer of Millet, later painted two celebrated starry nights of his own."},"source":{"id":"nasa","name":"NASA","zh":"美國國家航空暨太空總署","en":"National Aeronautics and Space Administration","url":"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/","author":"NASA","publishedAt":"2026-12-26T13:05:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"Source: NASA〈APOD: 2026 December 26 – Starry Night by Jean-François Millet〉; summarised by TransBrief, not endorsed by NASA","attribution":"Source: NASA〈APOD: 2026 December 26 – Starry Night by Jean-François Millet〉; summarised by TransBrief, not endorsed by NASA","licenseUrl":"https://www.nasa.gov/nasa-brand-center/images-and-media/"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-fallback-9-japan_mod","sourceIndex":9,"sourceId":"japan_mod","region":"JP","continent":"Asia","country":"日本","url":"https://www.mod.go.jp/js/pdf/2026/p20261224_02e.pdf","zone":"international","importance":4,"impact":{"kind":"indirect","relevant":true,"zh":"俄羅斯軍艦航經與那國島南方海域，經由台灣東部外海航線傳導，直接牽動台灣周邊海域的安全情勢與國軍監控應變需求。","en":"Russian warships passing south of Yonaguni transmit through sea routes east of Taiwan, directly affecting the security situation and monitoring needs in waters around Taiwan."},"publishedAt":"2026-12-24T09:00:00+09:00","category":{"zh":"安全與外交","en":"Security & diplomacy"},"title":{"zh":"俄羅斯兩艘驅逐艦航經與那國島南方海域 日本海上自衛隊監控","en":"Two Russian Destroyers Sail South of Yonaguni Island under Japanese Maritime Monitoring"},"summary":{"zh":"日本防衛省24日發布，俄羅斯海軍兩艘驅逐艦23日航經與那國島與西表島之間海域進入東海，海上自衛隊全程監控。","en":"Japan's Defense Ministry said on December 24 that two Russian Navy destroyers sailed between Yonaguni and Iriomote islands into the East China Sea on December 23, monitored throughout by the Maritime Self-Defense Force."},"content":{"zh":"日本防衛省統合幕僚監部24日發布，23日凌晨3時左右，日本海上自衛隊在與那國島南方約60公里海域，發現俄羅斯海軍一艘無畏3級與一艘無畏1級驅逐艦向東北航行，隨後兩艦穿越與那國島與西表島之間海域，進入東海。\n\n防衛省指出，這兩艘俄羅斯驅逐艦今年9月曾通過津輕海峽，並航經日本周邊海域，海上自衛隊持續以艦艇與飛機監控其活動。與那國島是日本最西端的島嶼，距離台灣東部海岸約110公里，周邊海域是西太平洋的重要航行水道。","en":"Japan's Joint Staff announced on December 24 that at around 3 a.m. on December 23, the Maritime Self-Defense Force spotted one Udaloy III-class and one Udaloy I-class Russian Navy destroyer sailing northeast in waters about 60 kilometers south of Yonaguni Island. The two vessels then passed between Yonaguni and Iriomote islands into the East China Sea.\n\nThe ministry noted that the same destroyers transited the Tsugaru Strait in September and sailed around Japan, and that Japanese vessels and aircraft continue to monitor their activities. Yonaguni is Japan's westernmost island, lying only about 110 kilometers from Taiwan's east coast, and its surrounding waters are an important shipping corridor in the western Pacific."},"source":{"id":"japan_mod","name":"日本防衛省","zh":"日本防衛省","en":"Japan Ministry of Defense","url":"https://www.mod.go.jp/js/pdf/2026/p20261224_02e.pdf","author":"日本防衛省","publishedAt":"2026-12-24T09:00:00+09:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"來源：日本防衛省〈The activity of Russian Navy vessels in the waters surrounding Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","attribution":"來源：日本防衛省〈The activity of Russian Navy vessels in the waters surrounding Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","licenseUrl":"https://www.mod.go.jp/en/notice.html"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"isFallback":true,"fallbackFromEditionDate":"2026-12-27","fallbackReason":"本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"}],"stories":[{"id":"2026-12-27-1","sourceIndex":1,"sourceId":"moea","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124957","zone":"taiwan","importance":4,"impact":{"kind":"local","relevant":true,"zh":"國內無人機業者與供應鏈直接受惠：政府未來5年投入逾440億元並擴大公部門採購，飛控、通訊與光電酬載等關鍵零組件訂單可望成長。","en":"Taiwan's drone makers and component suppliers benefit directly, as the government commits over NT$44 billion in five years and expands public-sector procurement."},"publishedAt":"2026-12-25T18:46:00+08:00","category":{"zh":"科技與供應鏈","en":"Tech & supply chains"},"title":{"zh":"首屆總統盃無人機競賽決賽臺南登場 產值今年估破200億元","en":"First Presidential Cup Drone Competition Final Held in Tainan as Industry Output Eyes NT$20 Billion"},"summary":{"zh":"首屆總統盃無人機競賽25日在臺南舉行決賽，超過400隊次報名，經濟部預估今年無人機產值突破200億元。","en":"The first Presidential Cup drone competition held its final in Tainan on December 25, drawing over 400 team entries, with Taiwan's drone industry output forecast to exceed NT$20 billion this year."},"content":{"zh":"由總統府指導，經濟部、教育部與國科會共同辦理的首屆總統盃無人機競賽，25日在大臺南會展中心舉行決賽，自7月啟動以來累計吸引超過400隊次報名，決賽日結合五項競賽、四項展示與一項體驗，吸引逾3000人參與，展現臺灣無人機技術創新與人才培育成果。\n\n經濟部指出，臺灣無人機產值由2024年50.6億元成長至2025年129.4億元，今年預估突破200億元，整機出口額也預估突破100億元。未來5年將編列逾440億元推動統籌型計畫，從市場、技術、場域與法規四大面向支持產業，並結合公部門採購約5萬架無人機，加速建立非紅供應鏈。","en":"The first Presidential Cup drone competition, guided by the Presidential Office and organized by the economics, education and science ministries, held its final at the ICC Tainan exhibition center on December 25. Since its launch in July, the event drew more than 400 team entries, and the final day combined five contests, four exhibitions and one hands-on experience, attracting over 3,000 participants.\n\nThe Ministry of Economic Affairs said Taiwan's drone industry output grew from NT$5.06 billion in 2024 to NT$12.94 billion in 2025 and is forecast to exceed NT$20 billion this year, while complete-drone exports may top NT$10 billion. Over the next five years, more than NT$44 billion will support the sector across markets, technology, test fields and regulation, alongside public procurement of about 50,000 drones to build a non-China supply chain."},"source":{"id":"moea","name":"經濟部","zh":"經濟部","en":"Ministry of Economic Affairs","url":"https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124957","author":"經濟部","publishedAt":"2026-12-25T18:46:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：經濟部（2026）〈首屆總統盃無人機競賽決賽臺南登場 匯聚產官學研能量 展現臺灣無人機產業新高度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：經濟部（2026）〈首屆總統盃無人機競賽決賽臺南登場 匯聚產官學研能量 展現臺灣無人機產業新高度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-2","sourceIndex":2,"sourceId":"moe","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26","zone":"taiwan","importance":3,"impact":{"kind":"local","relevant":true,"zh":"國內樂齡族群直接受惠：免費數位教材含詐騙辨識與隱私保護單元，協助長者提升數位能力並降低受詐風險。","en":"Taiwan's senior learners benefit directly: the free materials include fraud-recognition and privacy units that build digital skills and reduce scam risks."},"publishedAt":"2026-12-27T07:26:00+08:00","category":{"zh":"科技與供應鏈","en":"Tech & supply chains"},"title":{"zh":"教育部推樂齡數位教材 人工智慧講師與虛擬學伴陪長者學上網","en":"Education Ministry Launches Digital Learning Materials for Seniors with AI Instructors and Virtual Companions"},"summary":{"zh":"教育部推出115年樂齡學習數位教材，含人工智慧生活應用、詐騙辨識等10個單元，並提供臺灣台語版免費線上學習。","en":"The Ministry of Education has released new digital learning materials for senior learners, covering ten units from AI in daily life to fraud recognition, with a Taiwanese-language version available free online."},"content":{"zh":"教育部為提升樂齡族群的數位科技知能，製作115年樂齡學習數位教材，內容涵蓋實用數位工具操作、人工智慧生活應用、網路互動與溝通、詐騙辨識、個人資料與隱私保護、數位創作及著作權觀念等10個單元主題，並同步提供臺灣台語版，讓長者透過線上學習增進科技運用能力。\n\n本次教材有別於傳統線上教學影片，加入樂齡專屬虛擬學習夥伴與人工智慧數位講師等創新元素，搭配情境動畫營造陪伴感，降低長者對數位科技的陌生感。系列影片開放民眾免費觀看，不受時間地點限制，可至教育部樂齡數位導航平臺瀏覽。","en":"To strengthen digital skills among older adults, the Ministry of Education has produced a new set of senior learning materials covering ten units, including practical digital tools, artificial intelligence in daily life, online communication, fraud recognition, personal data and privacy protection, digital creation and copyright basics. A Taiwanese-language version is offered alongside the Mandarin one.\n\nUnlike conventional teaching videos, the materials feature virtual learning companions designed for seniors and an AI digital instructor, with situational animation to create a sense of companionship and lower the barrier to technology. All videos are free to watch online at any time through the ministry's senior digital learning platform."},"source":{"id":"moe","name":"教育部","zh":"教育部","en":"Ministry of Education","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26","author":"教育部","publishedAt":"2026-12-27T07:26:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-3","sourceIndex":3,"sourceId":"moe","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55","zone":"taiwan","importance":2,"impact":{"kind":"local","relevant":true,"zh":"國內幼兒園師生與家長直接受影響：試辦計畫提供閱讀環境與借書機制，協助幼兒從小養成自主閱讀習慣。","en":"Kindergarten teachers, children and parents in Taiwan are directly affected, as the pilot provides reading spaces and book-lending systems that build early reading habits."},"publishedAt":"2026-12-27T07:24:00+08:00","category":{"zh":"文化與生活","en":"Culture & life"},"title":{"zh":"學前明日閱讀計畫走進幼兒園 屏東宜蘭讓書香融入幼兒日常","en":"Early Reading Program Brings Books into Daily Life at Kindergartens in Pingtung and Yilan"},"summary":{"zh":"教育部國教署推動幼兒園明日閱讀試辦計畫，以身教式持續安靜閱讀與聊書活動，讓閱讀自然融入幼兒校園與家庭生活。","en":"The K-12 Education Administration is piloting a kindergarten reading program that uses modeled sustained silent reading and book talks to make reading part of children's daily life at school and at home."},"content":{"zh":"學前階段是啟發閱讀興趣與養成習慣的關鍵時期，教育部國教署委請國立中央大學推動「幼兒園明日閱讀推廣試辦計畫」，鼓勵幼兒園透過身教式持續安靜閱讀及聊書活動，營造輕鬆自在的閱讀氛圍，讓孩子在班級角落、戶外空間或家庭生活中都能隨時親近書本。\n\n屏東縣長榮百合國小附設幼兒園運用原住民家庭常見的月桃蓆布置戶外閱讀區，並將閱讀融入在地文化與農耕課程；宜蘭縣礁溪國小附設幼兒園則規劃幼兒專屬閱讀室、行動書車與每週借書機制，並邀請家長入班擔任故事志工，讓閱讀從校園延伸到家庭，成為親師生共享的生活日常。","en":"Preschool years are critical for sparking reading interest and habits. The K-12 Education Administration has commissioned National Central University to run a pilot kindergarten reading program that encourages modeled sustained silent reading and book-talk activities, creating a relaxed atmosphere where children can pick up a book in classroom corners, outdoor spaces or at home.\n\nIn Pingtung, the kindergarten attached to Chang Jung Bai He Elementary School set up an outdoor reading area with shell-ginger mats common in Indigenous households and wove reading into local culture and farming lessons. In Yilan, Jiaoxi Elementary School's kindergarten built a dedicated reading room, a mobile book cart and a weekly lending system, inviting parents in as story volunteers so reading extends from school into family life."},"source":{"id":"moe","name":"教育部","zh":"教育部","en":"Ministry of Education","url":"https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55","author":"教育部","publishedAt":"2026-12-27T07:24:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-4","sourceIndex":4,"sourceId":"moi","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123","zone":"taiwan","importance":3,"impact":{"kind":"local","relevant":true,"zh":"國內新生兒家庭直接相關：從母姓比率創新高反映姓氏約定漸趨多元，父母可依民法約定子女姓氏，戶政登記實務也隨之調整。","en":"Taiwanese families are directly concerned: the record share reflects more diverse surname agreements, with parents able to choose a child's surname under the Civil Code."},"publishedAt":"2026-12-26T08:30:00+08:00","category":{"zh":"健康與社會","en":"Health & society"},"title":{"zh":"出生嬰兒從母姓比率6.5%創新高 臺東16.3%居全台之首","en":"Share of Newborns Taking Mother's Surname Hits Record 6.5 Percent, Led by Taitung at 16.3 Percent"},"summary":{"zh":"內政部統計，2026年1至11月出生嬰兒8萬5404人，從母姓比率達6.5%創新高，臺東縣16.3%居全台第一。","en":"Interior Ministry statistics show 85,404 babies were born in the first eleven months of 2026, with a record 6.5 percent taking their mother's surname, led by Taitung County at 16.3 percent."},"content":{"zh":"內政部統計處26日發布2026年1至11月出生嬰兒從姓統計通報，期間出生嬰兒共8萬5404人，從父姓者占93.4%，從母姓者占6.5%，創歷年新高。從父姓比率自2021年的94.8%逐年下降，從母姓比率則由5.1%一路增加至6.5%，顯示新生兒姓氏選擇漸趨多元。\n\n以縣市來看，從母姓比率以臺東縣16.3%最高，其次為花蓮縣14.4%與連江縣10.2%。內政部說明，依民法第1059條等規定，姓氏決定方式包括父母雙方約定、一方決定與抽籤決定等；今年1至11月由父母雙方約定姓氏者共8萬3031人，占97.2%，其中約定從父姓比率為96.0%。","en":"The Ministry of the Interior's statistics department reported on December 26 that 85,404 babies were born in Taiwan in the first eleven months of 2026. Of these, 93.4 percent took their father's surname and 6.5 percent their mother's, a record high. The paternal-surname share has fallen steadily from 94.8 percent in 2021, while the maternal share has climbed from 5.1 percent, showing increasingly diverse choices.\n\nBy county and city, Taitung recorded the highest maternal-surname share at 16.3 percent, followed by Hualien at 14.4 percent and Lienchiang at 10.2 percent. Under Article 1059 of the Civil Code, a child's surname may be decided by parental agreement, one parent, or by lot; 83,031 newborns, or 97.2 percent, had their surnames set by parental agreement this year."},"source":{"id":"moi","name":"內政部","zh":"內政部","en":"Ministry of the Interior","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123","author":"內政部","publishedAt":"2026-12-26T08:30:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-5","sourceIndex":5,"sourceId":"moi","region":"TW","continent":"Asia","country":"臺灣","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344122","zone":"taiwan","importance":2,"impact":{"kind":"local","relevant":true,"zh":"國內宗教團體與信眾直接參與：活動匯聚千家宮廟與海外團體交流，並結合防災士培訓，擴大宗教團體的社會服務量能。","en":"Taiwan's temples and believers take part directly: the festival links a thousand temples with overseas groups and disaster-prevention volunteer training."},"publishedAt":"2026-12-25T20:21:00+08:00","category":{"zh":"文化與生活","en":"Culture & life"},"title":{"zh":"世界神明聯誼會佛光山登場 千家宮廟三千尊神明齊聚","en":"World Festival of Deities Gathers a Thousand Temples and Three Thousand Deity Statues at Fo Guang Shan"},"summary":{"zh":"2026世界神明聯誼會25日在佛光山登場，逾千家宮廟、三千尊神明與海內外宗教團體齊聚，展現臺灣宗教多元共融。","en":"The 2026 World Festival of Deities opened at Fo Guang Shan on December 25, bringing together more than a thousand temples, three thousand deity statues and religious groups from home and abroad."},"content":{"zh":"由中華傳統宗教總會與高雄市政府共同主辦的2026世界神明聯誼會，25日在佛光山佛陀紀念館登場，內政部長劉世芳出席，與逾千家宮廟、三千尊神明、近130頂神轎及海內外宗教團體齊聚一堂，並有青年學子帶來傳統鼓陣與藝陣展演。\n\n今年活動以「百轎雲集會佛館，與佛共慶耀人間」為主題，並邀請美國、菲律賓與巴西等海外宗教團體共襄盛舉。內政部表示，佛光山響應政府防災士培訓政策，今年將辦理13場次、培訓1150位合格防災士；政府也將持續保障宗教信仰自由，營造各宗教平等發展的環境。","en":"The 2026 World Festival of Deities, co-hosted by the Chung Hua Association of Traditional Religions and the Kaohsiung City Government, opened on December 25 at the Fo Guang Shan Buddha Museum. Interior Minister Liu Shyh-fang attended alongside more than a thousand temples, three thousand deity statues, nearly 130 palanquins and religious groups from Taiwan and overseas, with students performing traditional drum and folk formations.\n\nThis year's theme celebrated the gathering of a hundred palanquins at the museum, and groups from the United States, the Philippines and Brazil joined the event. The Interior Ministry noted that Fo Guang Shan supports the government's disaster-prevention volunteer program, running 13 sessions this year to train 1,150 certified volunteers, and pledged to keep safeguarding religious freedom and equal development for all faiths."},"source":{"id":"moi","name":"內政部","zh":"內政部","en":"Ministry of the Interior","url":"https://www.moi.gov.tw/News_Content.aspx?n=4&s=344122","author":"內政部","publishedAt":"2026-12-25T20:21:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"資料來源：內政部（2026）〈千家宮廟、三千尊神明齊聚佛光山 各國宗教團體見證臺灣宗教多元共融〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","attribution":"資料來源：內政部（2026）〈千家宮廟、三千尊神明齊聚佛光山 各國宗教團體見證臺灣宗教多元共融〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫","licenseUrl":"https://data.gov.tw/license"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-6","sourceIndex":6,"sourceId":"japan_mod","region":"JP","continent":"Asia","country":"日本","url":"https://www.mod.go.jp/js/pdf/2026/p20261225_01e.pdf","zone":"international","importance":4,"impact":{"kind":"indirect","relevant":true,"zh":"中國軍機在東海的情報蒐集活動，經由第一島鏈空域情勢傳導，同步牽動台灣周邊航線安全與空防監控需求，國軍需持續掌握周邊空域動態。","en":"Chinese intelligence flights over the East China Sea transmit through first-island-chain airspace conditions, raising monitoring needs along air routes around Taiwan."},"publishedAt":"2026-12-25T09:00:00+09:00","category":{"zh":"安全與外交","en":"Security & diplomacy"},"title":{"zh":"中國運9情報收集機現身東海 日本航空自衛隊戰機緊急升空監控","en":"Chinese Y-9 Intelligence Aircraft Spotted over East China Sea as Japanese Fighters Scramble"},"summary":{"zh":"日本防衛省25日發布，中國運9情報收集機23日下午在東海活動，日本航空自衛隊戰機緊急升空應對監控。","en":"Japan's Defense Ministry said on December 25 that a Chinese Y-9 intelligence-gathering aircraft flew over the East China Sea on December 23, prompting Air Self-Defense Force fighters to scramble."},"content":{"zh":"日本防衛省統合幕僚監部25日發布消息指出，23日下午，日本航空自衛隊在東海上空發現一架中國運9情報收集機活動，航空自衛隊隨即派遣戰鬥機緊急升空，對該架中國軍機實施監控與應對。\n\n運9情報收集機是中國軍方用於電子情報蒐集的特種任務飛機，可蒐集雷達與通訊訊號。日本防衛省公布的航跡概覽顯示，該機在東海上空飛行。日本今年以來已多次發布中國軍機在日本周邊空域的活動通報，自衛隊持續以雷達與戰機監控周邊海空域動態。","en":"Japan's Joint Staff announced on December 25 that on the afternoon of December 23, the Air Self-Defense Force spotted a Chinese Y-9 intelligence-gathering aircraft operating over the East China Sea, and Japanese fighters scrambled to monitor and respond to the flight.\n\nThe Y-9 is a special-mission aircraft used by China's military to collect electronic intelligence, including radar and communications signals. The Defense Ministry published an overview of the aircraft's track over the East China Sea. Japan has issued a series of such notices this year on Chinese military flights around its airspace, and the Self-Defense Forces continue to watch surrounding air and sea areas with radar and fighters."},"source":{"id":"japan_mod","name":"日本防衛省","zh":"日本防衛省","en":"Japan Ministry of Defense","url":"https://www.mod.go.jp/js/pdf/2026/p20261225_01e.pdf","author":"日本防衛省","publishedAt":"2026-12-25T09:00:00+09:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"來源：日本防衛省〈Chinese aircraft activity around Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","attribution":"來源：日本防衛省〈Chinese aircraft activity around Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","licenseUrl":"https://www.mod.go.jp/en/notice.html"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-7","sourceIndex":7,"sourceId":"global_voices","region":"GLOBAL","continent":"Africa","country":"Nigeria","url":"https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/","zone":"international","importance":2,"impact":{"kind":"none","relevant":false,"zh":"此為奈及利亞在地語言文化推廣紀錄，與台灣的產業、經濟或安全無直接傳導路徑。","en":"This is a local language-preservation record from Nigeria with no direct transmission path to Taiwan's industries, economy or security."},"publishedAt":"2026-12-26T16:23:49+08:00","category":{"zh":"文化與生活","en":"Culture & life"},"title":{"zh":"奈及利亞青年推動伊博語數位保存 對抗母語消退危機","en":"Nigerian Activist Works to Keep the Igbo Language Alive in Digital Spaces"},"summary":{"zh":"奈及利亞語言工作者奧布推動伊博語線上課程與數位平臺，並投入人工智慧語料專案，對抗母語在年輕世代消退的危機。","en":"Nigerian language activist Onyekachi Ogbu runs online Igbo courses and digital platforms and contributes to AI language projects, pushing back against the decline of his mother tongue among younger generations."},"content":{"zh":"奈及利亞東南部的伊博語是當地主要語言之一，但許多離開家鄉的伊博族人逐漸改用英語或皮欽語，能自信使用母語的年輕人越來越少。語言工作者奧涅卡奇・奧布因此創辦數位平臺，推動伊博語教育與推廣，透過線上課程與方言內容，協助更多人學習與書寫伊博語。\n\n奧布同時參與自然語言處理、新詞創造與人工智慧訓練等伊博語專案，並擔任奈及利亞語言資料與科技會議籌備委員會主席。他指出，許多裝置與輸入系統仍不支援伊博語的特殊字母，是母語數位化的主要障礙；但他相信在年輕世代積極投入下，伊博語不會如外界預測般消失。","en":"Igbo is one of the major languages of southeastern Nigeria, yet many Igbo people living away from home increasingly switch to English or Pidgin, and fewer young people can use their mother tongue with confidence. Language activist Onyekachi Ogbu founded a digital platform to promote Igbo education, offering online classes and dialect-focused content that help more people learn and write the language.\n\nOgbu has also worked on Igbo natural-language-processing, neologism, AI training and glossary projects, and chairs the organizing committee of the Nigerian Languages Data and Sci-Tech Conference. He says many devices and input systems still do not support Igbo's special letters, a key barrier to digital use, but believes that with young people actively involved, Igbo will not disappear as once predicted."},"source":{"id":"global_voices","name":"Global Voices","zh":"全球之聲","en":"Global Voices","url":"https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/","author":"Umasoye","publishedAt":"2026-12-26T16:23:49+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"來源：Umasoye／Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫","attribution":"來源：Umasoye／Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫","licenseUrl":"https://globalvoices.org/about/global-voices-attribution-policy/"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-8","sourceIndex":8,"sourceId":"nasa","region":"US","continent":"North America","country":"美國","url":"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/","zone":"international","importance":2,"impact":{"kind":"none","relevant":false,"zh":"此為美國太空總署的天文與藝術介紹，與台灣的產業、經濟或安全沒有直接傳導路徑。","en":"This is an astronomy and art feature from NASA with no direct transmission path to Taiwan's industries, economy or security."},"publishedAt":"2026-12-26T13:05:00+08:00","category":{"zh":"科技與供應鏈","en":"Tech & supply chains"},"title":{"zh":"每日天文圖選米勒星夜畫作 流星與天狼星點亮19世紀夜空","en":"Astronomy Picture of the Day Features Millet's Starry Night with Meteors and Sirius"},"summary":{"zh":"美國太空總署每日天文圖26日選介法國畫家米勒約1850年的油畫星夜，畫中流星、天狼星與獵戶座腰帶星點亮夜空。","en":"NASA's Astronomy Picture of the Day for December 26 features Jean-François Millet's oil painting Starry Night from around 1850, with meteors, Sirius and Orion's belt shining over a rural landscape."},"content":{"zh":"美國太空總署每日天文圖26日選介法國畫家讓・弗朗索瓦・米勒約1850年創作的油畫「星夜」。畫面呈現戲劇性的暗夜天空，流星劃過天際，左側可見大犬座的天狼星，右側則有獵戶座的腰帶與佩劍星群，下方是微光中的鄉間小路與遠處的馬車剪影。\n\n米勒出身諾曼第農家，以農村與農民生活題材聞名，這幅畫是他移居巴黎東南方約30公里的巴比松後所作，當地幾乎沒有19世紀的光害。他曾寫信給弟弟說，夜晚的美麗與寧靜宏大令人震撼。後來，仰慕米勒的荷蘭畫家梵谷也畫下兩幅動人的星夜作品。","en":"NASA's Astronomy Picture of the Day for December 26 presents Starry Night, an oil painting created around 1850 by French artist Jean-François Millet. The atmospheric nocturnal landscape shows a dramatic dark sky with shooting stars, the bright star Sirius in Canis Major on the left, and the belt and sword of Orion on the right, above a faintly lit country path and a cart silhouetted on the horizon.\n\nMillet was raised in a farming family in Normandy and is known for rural scenes of peasant life. He painted Starry Night after moving to Barbizon, about 30 kilometers southeast of Paris, far from nineteenth-century light pollution, and wrote to his brother that the calm and grandeur of the night overwhelmed him. Vincent van Gogh, an admirer of Millet, later painted two celebrated starry nights of his own."},"source":{"id":"nasa","name":"NASA","zh":"美國國家航空暨太空總署","en":"National Aeronautics and Space Administration","url":"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/","author":"NASA","publishedAt":"2026-12-26T13:05:00+08:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"Source: NASA〈APOD: 2026 December 26 – Starry Night by Jean-François Millet〉; summarised by TransBrief, not endorsed by NASA","attribution":"Source: NASA〈APOD: 2026 December 26 – Starry Night by Jean-François Millet〉; summarised by TransBrief, not endorsed by NASA","licenseUrl":"https://www.nasa.gov/nasa-brand-center/images-and-media/"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"degraded":false},{"id":"2026-12-27-fallback-9-japan_mod","sourceIndex":9,"sourceId":"japan_mod","region":"JP","continent":"Asia","country":"日本","url":"https://www.mod.go.jp/js/pdf/2026/p20261224_02e.pdf","zone":"international","importance":4,"impact":{"kind":"indirect","relevant":true,"zh":"俄羅斯軍艦航經與那國島南方海域，經由台灣東部外海航線傳導，直接牽動台灣周邊海域的安全情勢與國軍監控應變需求。","en":"Russian warships passing south of Yonaguni transmit through sea routes east of Taiwan, directly affecting the security situation and monitoring needs in waters around Taiwan."},"publishedAt":"2026-12-24T09:00:00+09:00","category":{"zh":"安全與外交","en":"Security & diplomacy"},"title":{"zh":"俄羅斯兩艘驅逐艦航經與那國島南方海域 日本海上自衛隊監控","en":"Two Russian Destroyers Sail South of Yonaguni Island under Japanese Maritime Monitoring"},"summary":{"zh":"日本防衛省24日發布，俄羅斯海軍兩艘驅逐艦23日航經與那國島與西表島之間海域進入東海，海上自衛隊全程監控。","en":"Japan's Defense Ministry said on December 24 that two Russian Navy destroyers sailed between Yonaguni and Iriomote islands into the East China Sea on December 23, monitored throughout by the Maritime Self-Defense Force."},"content":{"zh":"日本防衛省統合幕僚監部24日發布，23日凌晨3時左右，日本海上自衛隊在與那國島南方約60公里海域，發現俄羅斯海軍一艘無畏3級與一艘無畏1級驅逐艦向東北航行，隨後兩艦穿越與那國島與西表島之間海域，進入東海。\n\n防衛省指出，這兩艘俄羅斯驅逐艦今年9月曾通過津輕海峽，並航經日本周邊海域，海上自衛隊持續以艦艇與飛機監控其活動。與那國島是日本最西端的島嶼，距離台灣東部海岸約110公里，周邊海域是西太平洋的重要航行水道。","en":"Japan's Joint Staff announced on December 24 that at around 3 a.m. on December 23, the Maritime Self-Defense Force spotted one Udaloy III-class and one Udaloy I-class Russian Navy destroyer sailing northeast in waters about 60 kilometers south of Yonaguni Island. The two vessels then passed between Yonaguni and Iriomote islands into the East China Sea.\n\nThe ministry noted that the same destroyers transited the Tsugaru Strait in September and sailed around Japan, and that Japanese vessels and aircraft continue to monitor their activities. Yonaguni is Japan's westernmost island, lying only about 110 kilometers from Taiwan's east coast, and its surrounding waters are an important shipping corridor in the western Pacific."},"source":{"id":"japan_mod","name":"日本防衛省","zh":"日本防衛省","en":"Japan Ministry of Defense","url":"https://www.mod.go.jp/js/pdf/2026/p20261224_02e.pdf","author":"日本防衛省","publishedAt":"2026-12-24T09:00:00+09:00","accessedAt":"2026-12-27T08:57:14+08:00","status":"verified","license":"來源：日本防衛省〈The activity of Russian Navy vessels in the waters surrounding Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","attribution":"來源：日本防衛省〈The activity of Russian Navy vessels in the waters surrounding Japan〉，日本政府標準利用規約第2.0版（與 CC BY 4.0 相容），經摘要改寫","licenseUrl":"https://www.mod.go.jp/en/notice.html"},"editorial":{"note":"編輯分析：依公開來源整理，供雙語閱讀參考。","verified":true},"isFallback":true,"fallbackFromEditionDate":"2026-12-27","fallbackReason":"本時段新來源不足，依缺主題優先、日期由近到遠使用歷史新聞補位"}],"taiwanImpact":{"security":"【間接影響】「中國運9情報收集機現身東海 日本航空自衛隊戰機緊急升空監控」與「俄羅斯兩艘驅逐艦航經與那國島南方海域 日本海上自衛隊監控」顯示日本周邊海空域活動頻繁，經由第一島鏈情勢傳導，台灣周邊航線與海空域監控需求同步上升。","energy":"本版國際新聞未涉及能源市場重大變化，對台灣能源進口價格與電價沒有直接影響。","finance":"本版國際新聞未出現金融市場重大事件，對台灣匯率、股市與貿易往來沒有直接傳導。","tech":"【間接影響】「每日天文圖選米勒星夜畫作 流星與天狼星點亮19世紀夜空」的公開解說資料，透過美國太空總署公開平臺傳導到全球天文教育社群，台灣學校與天文團體同樣取用。","conclusion":"本版國際新聞對台灣的影響以安全面最為直接：中國與俄羅斯軍機艦在日本周邊及台灣東部外海活動，牽動周邊海空域監控；其餘文化與科學新聞影響較小。"},"taiwanImpactEn":{"security":"[Indirect impact] The Chinese Y-9 flight over the East China Sea and the Russian destroyers south of Yonaguni show busy military activity around Japan, transmitting through first-island-chain conditions to raise monitoring needs along air and sea routes around Taiwan.","energy":"This edition's international stories involve no major energy-market changes and have no direct effect on Taiwan's energy import prices or electricity rates.","finance":"This edition's international stories include no major financial-market events and no direct transmission to Taiwan's currency, stock market or trade.","tech":"[Indirect impact] The Astronomy Picture of the Day feature and its explanation are shared through NASA's public platform to astronomy education communities worldwide, including schools and astronomy groups in Taiwan.","conclusion":"The clearest Taiwan impact in this edition is on security: Chinese and Russian military activity around Japan and east of Taiwan raises monitoring needs, while the cultural and science stories carry smaller effects."},"editionSize":"focused","degradedUsed":false,"degradedCount":0,"degradedNote":"","fallbackUsed":true,"fallbackCount":1,"fallbackNote":"本版部分新聞因新來源不足，已由昨天開始往更早日期，使用尚未補位過的歷史新聞透明補位。"}
+{
+ "editionDate": "2026-12-27",
+ "timezone": "Asia/Taipei",
+ "updateSchedule": [
+  "07:00",
+  "12:00",
+  "18:00"
+ ],
+ "updatedAt": "2026-12-27T12:42:57+08:00",
+ "date": "2026-12-27",
+ "hook": "本版重點：新一屆地方公職人員宣誓就職 3263人上任；財政部116年9項利民便民措施 基本生活費調高至22萬元；民國66年出生者明年元旦起可接種公費流感及新冠疫苗 約40萬人受惠。",
+ "newsList": [
+  {
+   "id": "2026-12-27-1",
+   "sourceIndex": 1,
+   "sourceId": "moi",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344121",
+   "zone": "taiwan",
+   "importance": 5,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "全台各縣市的新任首長與民意代表即日起主導地方預算、建設與公共服務，民眾的交通、托育、長照與地方工程等日常事務，將由新一屆團隊接手推動。",
+    "en": "New mayors, magistrates and councilors now oversee local budgets, construction and public services, so residents will see the new teams take charge of transport, childcare, long-term care and local works."
+   },
+   "publishedAt": "2026-12-25T15:17:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "新一屆地方公職人員宣誓就職 3263人上任 全台議會選出新議長",
+    "en": "New Local Officials Sworn In: 3,263 Take Office as Councils Elect New Speakers"
+   },
+   "summary": {
+    "zh": "全台新一屆民選地方公職人員25日宣誓就職，共3263人上任，22個縣市議會同日選出新任議長、副議長，新一屆地方自治團隊正式成形。",
+    "en": "Taiwan's newly elected local officials were sworn in on December 25, with 3,263 officeholders taking their posts and all 22 city and county councils electing new speakers and deputy speakers the same day."
+   },
+   "content": {
+    "zh": "今（25）日是新一屆民選地方公職人員宣誓就職日，內政部指出，依法辦理宣誓就職者包括直轄市長、縣市長、鄉鎮市長、直轄市議員、縣市議員及鄉鎮市民代表等，共計3263人。行政院與內政部共派出44人，分赴全國各地政府及議會執行監誓與監交工作，確保交接順利完成。\n\n內政部表示，全國22個直轄市、縣市議會也於今日選出新一屆議長及副議長，其中議長男性18人、女性4人，新任與連任各11人；副議長男性15人、女性7人，新任17人、連任5人。中央除祝賀新任人員，也感謝卸任者過去4年的付出，並期勉新團隊持續推動地方建設與公共服務。",
+    "en": "December 25 was inauguration day for Taiwan's newly elected local officials. The Ministry of the Interior said 3,263 officeholders were sworn in, including special municipality mayors, county magistrates and city mayors, township chiefs, councilors and township representatives. The Executive Yuan and the ministry dispatched 44 officials across the country to supervise the oaths and handovers.\n\nAll 22 city and county councils also elected new speakers and deputy speakers the same day. Among the speakers, 18 are men and 4 are women, with 11 newly elected and 11 re-elected; among deputy speakers, 15 are men and 7 are women, with 17 newly elected. The central government congratulated the incoming officials, thanked outgoing ones for four years of service, and urged the new teams to keep advancing local development and public services."
+   },
+   "source": {
+    "id": "moi",
+    "name": "內政部",
+    "zh": "內政部",
+    "en": "Ministry of the Interior",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344121",
+    "author": "內政部",
+    "publishedAt": "2026-12-25T15:17:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：內政部（2026）〈新一屆民選地方公職人員今宣誓就職 各地方議會完成議長、副議長選舉〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈新一屆民選地方公職人員今宣誓就職 各地方議會完成議長、副議長選舉〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-2",
+   "sourceIndex": 2,
+   "sourceId": "mof",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+   "zone": "taiwan",
+   "importance": 5,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "免稅額與扣除額調高直接減少全台申報戶的稅負，遺產與贈與稅免稅額提高也影響家庭資產傳承安排，是與每位納稅人切身相關的年度調整。",
+    "en": "Higher exemptions and deductions directly cut tax bills for filing households nationwide, while higher estate and gift tax exemptions affect family asset succession planning."
+   },
+   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "財政部116年9項利民便民措施上路 基本生活費調高至22萬元",
+    "en": "Finance Ministry Rolls Out Nine Public-Friendly Measures for 2027, Raising Basic Living Allowance to NT$220,000"
+   },
+   "summary": {
+    "zh": "財政部自116年1月1日起實施9項利民便民措施，包括基本生活費調高至22萬元、免稅額調高至10.1萬元、遺產稅免稅額調高至1492萬元，減輕民眾負擔。",
+    "en": "From January 1, 2027, the Ministry of Finance will implement nine public-friendly measures, including a higher basic living allowance of NT$220,000, a personal exemption of NT$101,000 and a higher estate-tax exemption."
+   },
+   "content": {
+    "zh": "財政部宣布，自116年1月1日起實施9項利民便民措施。與民眾最相關的是115年度每人基本生活所需費用調高為22萬元，以及綜合所得稅免稅額由9.7萬元調高至10.1萬元、標準扣除額單身由13.1萬元調高至13.6萬元，民眾於116年5月申報所得稅時適用。\n\n其他措施包括遺產稅免稅額由1333萬元調高至1492萬元、贈與稅免稅額由244萬元調高至273萬元；公司債、金融債券及債券指數股票型基金的證券交易稅停徵延長10年至125年底；我國與新加坡、吐瓦魯的所得稅協定新約也自116年起適用，避免跨境所得重複課稅。",
+    "en": "The Ministry of Finance announced nine public-friendly measures taking effect on January 1, 2027. Most relevant to households, the per-person basic living allowance for 2026 rises to NT$220,000, the personal income tax exemption increases from NT$97,000 to NT$101,000, and the standard deduction for single filers rises from NT$131,000 to NT$136,000, all applying when taxes are filed in May 2027.\n\nOther measures raise the estate tax exemption from NT$13.33 million to NT$14.92 million and the gift tax exemption from NT$2.44 million to NT$2.73 million, extend the securities transaction tax suspension for corporate bonds, financial bonds and bond ETFs by 10 years to the end of 2036, and bring new income tax agreements with Singapore and Tuvalu into force to prevent double taxation of cross-border income."
+   },
+   "source": {
+    "id": "mof",
+    "name": "財政部",
+    "zh": "財政部",
+    "en": "Ministry of Finance",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+    "author": "財政部",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-3",
+   "sourceIndex": 3,
+   "sourceId": "cdc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeid=9",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "約40萬名年近50歲的民眾新增公費接種資格，正值流感季與跨年出遊高峰，及早接種可降低重症風險，也減少家庭醫療支出。",
+    "en": "About 400,000 people approaching age 50 gain free vaccine eligibility during flu season and the year-end travel peak, lowering their risk of severe illness and family medical costs."
+   },
+   "publishedAt": "2026-12-22T08:00:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "民國66年出生者明年元旦起可打公費流感及新冠疫苗 約40萬人受惠",
+    "en": "People Born in 1977 Become Eligible for Free Flu and COVID Vaccines from January 1, Benefiting About 400,000"
+   },
+   "summary": {
+    "zh": "疾管署宣布，出生年份為民國66年的民眾，自明年1月1日起符合公費流感及新冠疫苗接種資格，估計約40萬人受惠；本季流感疫苗已接種650.9萬劑。",
+    "en": "The Taiwan Centers for Disease Control says people born in 1977 will qualify for publicly funded influenza and COVID-19 vaccines from January 1, 2027, benefiting an estimated 400,000 people."
+   },
+   "content": {
+    "zh": "疾病管制署12月22日表示，出生年份為民國66年的民眾，自明年1月1日起可符合公費流感及新冠疫苗接種對象，估計約40萬人受惠。本季公費流感疫苗自10月1日開打，截至12月21日全國累計接種650.9萬劑，新冠疫苗接種累計逾197.2萬人次。\n\n疾管署另宣布，12月29日起取消新冠確診者須間隔3個月才能接種疫苗的限制，改為急性症狀緩解後經醫師評估即可接種。國內流感疫情目前持平，第50週類流感門急診就診90489人次，疾管署提醒跨年與元旦假期將至，疫苗接種後約需14天才產生保護力，符合資格者應儘早接種。",
+    "en": "The Taiwan Centers for Disease Control announced on December 22 that people born in 1977 will become eligible for publicly funded influenza and COVID-19 vaccination from January 1, 2027, benefiting an estimated 400,000 people. Since the flu vaccination program began on October 1, 6.509 million flu doses had been administered nationwide as of December 21, alongside more than 1.972 million COVID-19 vaccinations.\n\nThe agency also said that from December 29, the rule requiring a three-month wait after a COVID-19 infection before vaccination will be lifted; people may be vaccinated once acute symptoms subside and a physician judges it appropriate. Influenza activity is currently flat, with 90,489 influenza-like outpatient and emergency visits in week 50. With the New Year holidays approaching and vaccines taking about 14 days to build protection, eligible people are urged to get vaccinated soon."
+   },
+   "source": {
+    "id": "cdc",
+    "name": "疾病管制署",
+    "zh": "疾病管制署",
+    "en": "Taiwan Centers for Disease Control",
+    "url": "https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeid=9",
+    "author": "疾病管制署",
+    "publishedAt": "2026-12-22T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：疾病管制署（2026）〈出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：疾病管制署（2026）〈出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-4",
+   "sourceIndex": 4,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "行動電源是民眾日常隨身用品，不合格產品有自燃風險；加強查核與標示把關有助降低使用風險，民眾選購時也應認明檢驗標識。",
+    "en": "Power banks are everyday carry items and substandard units carry fire risks; tighter inspections and labeling checks help reduce hazards, and consumers should look for certified marks when buying."
+   },
+   "publishedAt": "2026-12-23T21:50:33+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "行動電源查核20件有12件不合格 行政院要求加強把關",
+    "en": "12 of 20 Power Banks Failed Inspection as Executive Yuan Orders Tighter Checks"
+   },
+   "summary": {
+    "zh": "行政院消保會聽取行動電源查核報告，購樣20件中有12件不符規定，多來自中國並透過電商販售；會議並通過中古汽車買賣定型化契約修正草案。",
+    "en": "The Executive Yuan's Consumer Protection Committee reviewed an inspection of 20 power banks and found 12 non-compliant, most of them imported from China and sold online; it also approved draft amendments to standard contracts for used-car sales."
+   },
+   "content": {
+    "zh": "行政院副院長鄭麗君12月23日主持消費者保護會第102次會議，聽取市售行動電源品質檢測及標示查核報告。消保處今年6月購樣20件送驗，共有12件不符規定，其中額定電容量5件不合格、重要零組件比對4件不合格、標示查核11件不合格，已由主管機關依法查處並要求業者改善。\n\n鄭麗君表示，不符規定的行動電源大多來自中國，且透過電商平台販售，要求經濟部持續加強檢驗與宣導。會議同時聽取百貨公司及賣場美食街聯合查核報告，並通過經濟部研擬的中古汽車買賣定型化契約修正草案，從商品品質、消費場所安全到交易契約全面為消費者把關。",
+    "en": "Vice Premier Cheng Li-chiun chaired the 102nd meeting of the Consumer Protection Committee on December 23 and reviewed inspection results for power banks sold on the market. Of 20 samples purchased in June for testing, 12 failed to meet requirements: 5 failed rated-capacity tests, 4 failed key-component comparisons and 11 failed labeling checks. Regulators have taken legal action and ordered the sellers to make corrections.\n\nCheng noted that most non-compliant power banks came from China and were sold through e-commerce platforms, and asked the Ministry of Economic Affairs to keep strengthening inspections and outreach. The meeting also reviewed joint inspections of department-store and mall food courts and approved draft amendments to the standard contract for used-car sales, tightening oversight from product quality and venue safety to transaction terms."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
+    "author": "行政院",
+    "publishedAt": "2026-12-23T21:50:33+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-5",
+   "sourceIndex": 5,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "食農教育讓學童認識在地食材與飲食文化，也帶動地方農業與社區產業的連結，高雄鳳山的走讀模式可供其他縣市學校參考推動。",
+    "en": "Food-and-farming education connects students with local ingredients and food culture while linking schools to local farms and communities; the Fongshan walking-tour model can be adopted by schools in other counties."
+   },
+   "publishedAt": "2026-12-26T15:50:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "食農教育走進鳳山老城 從水圳市場到餐桌的在地課",
+    "en": "Food and Farming Education Walks Through Fongshan Old Town, from Canals and Markets to the Table"
+   },
+   "summary": {
+    "zh": "教育部國教署在高雄舉辦食農教育成果分享，結合論壇與鳳山老城飲食文化走讀，協助教師把地方農業、市場與飲食文化轉化為校園課程。",
+    "en": "The K-12 Education Administration held a food-and-farming education showcase in Kaohsiung, pairing a forum with a walking tour of Fongshan's food culture to help teachers turn local agriculture and markets into classroom lessons."
+   },
+   "content": {
+    "zh": "教育部國教署委請國立清華大學辦理食農教育示範學校與區域支持網絡計畫，26日在高雄市舉辦「食農同行」成果分享活動，結合食農教育論壇與鳳山老城飲食文化走讀，邀集教師與在地夥伴參與，把地方特色與生活經驗轉化為校園教學資源。\n\n活動由國立中山大學承辦，下午以鳳山老城為戶外教室，走訪縣口廊帶、臺鐵便當工廠、曹公圳與中華街商圈，從水圳與農業發展、便當製作到傳統商圈日常，認識食物背後的生產與文化脈絡。國教署表示，未來將持續串聯學校、社區與在地農業資源，讓食農教育從單次體驗走向持續性的課程學習。",
+    "en": "The K-12 Education Administration commissioned National Tsing Hua University to run a demonstration-school and regional support network program for food and farming education, and held a showcase in Kaohsiung on December 26. The event combined a forum with a walking tour of Fongshan old town's food culture, inviting teachers and local partners to turn regional features and everyday experience into teaching resources.\n\nHosted by National Sun Yat-sen University, the afternoon session used Fongshan old town as an outdoor classroom, visiting the county-gate corridor, the Taiwan Railways bento factory, the Caogong Canal and the Zhonghua Street shopping district to trace how water, farming, bento production and traditional markets shape the food on the table. The administration said it will keep linking schools, communities and local agriculture so the program grows from one-off experiences into sustained coursework."
+   },
+   "source": {
+    "id": "moe",
+    "name": "教育部",
+    "zh": "教育部",
+    "en": "Ministry of Education",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+    "author": "教育部",
+    "publishedAt": "2026-12-26T15:50:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-6",
+   "sourceIndex": 6,
+   "sourceId": "cbc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197418-f7705-1.html",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "發行局負責鈔券發行與回收、紀念幣發售等業務，人事交接不影響現行券幣政策與民眾兌換服務，央行運作維持正常。",
+    "en": "The Department of Issue oversees banknote issuance, recycling and commemorative coin sales; the handover does not affect currency policy or exchange services for the public."
+   },
+   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "中央銀行發行局長將換人 吳桂華明年1月16日接任",
+    "en": "Central Bank Names Wu Kuei-hua as New Director-General of Issue Department from January 16"
+   },
+   "summary": {
+    "zh": "中央銀行宣布，發行局局長鄧延達將於116年1月16日屆齡退休，由業務局副局長吳桂華調升接任，負責新臺幣發行與券幣業務。",
+    "en": "The central bank announced that Teng Yen-ta, director-general of the Department of Issue, will retire on January 16, 2027, and will be succeeded by Wu Kuei-hua, deputy director-general of the Department of Banking."
+   },
+   "content": {
+    "zh": "中央銀行12月24日發布重要人事異動：發行局局長鄧延達將於116年1月16日屆齡退休，所遺職務經理監事聯席會議核定，由業務局副局長吳桂華調升，自同日生效。發行局掌理新臺幣的發行、回籠與券幣管理，是央行與民眾日常現金使用最直接相關的單位。\n\n央行介紹，新任局長吳桂華現年57歲，畢業於政治大學銀行學系，取得中山大學財務管理學研究所碩士，86年進入央行服務，歷任業務局與外匯局多項職務，並曾借調亞洲開發銀行，115年7月起擔任業務局副局長，熟稔財務金融業務。",
+    "en": "The central bank announced a senior personnel change on December 24: Teng Yen-ta, director-general of the Department of Issue, will retire upon reaching the statutory age on January 16, 2027. The board of directors and supervisors approved the promotion of Wu Kuei-hua, deputy director-general of the Department of Banking, to succeed him from the same day. The Department of Issue manages the issuance, recycling and administration of New Taiwan dollar banknotes and coins, making it the central bank unit closest to the public's daily cash use.\n\nWu, 57, graduated from National Chengchi University's banking department and holds a master's degree in finance from National Sun Yat-sen University. He joined the central bank in 1997, served in the banking and foreign exchange departments, was seconded to the Asian Development Bank, and has been deputy director-general of banking since July 2026."
+   },
+   "source": {
+    "id": "cbc",
+    "name": "中央銀行",
+    "zh": "中央銀行",
+    "en": "Central Bank",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-197418-f7705-1.html",
+    "author": "中央銀行",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：中央銀行（2026）〈中央銀行重要人事異動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：中央銀行（2026）〈中央銀行重要人事異動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-7",
+   "sourceIndex": 7,
+   "sourceId": "cbc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197400-03e56-1.html",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "生肖套幣是央行每年固定發行的收藏品項，本套網路預購於12月29日截止，有意收藏的民眾需把握時間，錯過可等明年1月臨櫃購買。",
+    "en": "The annual zodiac set is a regular collectible issue; online pre-orders close on December 29, and collectors who miss out can buy at Bank of Taiwan branches from January 19."
+   },
+   "publishedAt": "2026-12-23T08:00:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "丁未羊年生肖紀念套幣開賣 網路預購至12月29日止",
+    "en": "Year of the Goat Zodiac Coin Set Goes on Sale, with Online Pre-orders Open Until December 29"
+   },
+   "summary": {
+    "zh": "中央銀行委請臺灣銀行發售第三輪生肖紀念套幣第十一套「丁未羊年」套幣，每套2450元、限量7萬套，網路預購至12月29日，臨櫃銷售明年1月19日起。",
+    "en": "The central bank is issuing the eleventh set in its third zodiac series, the Year of the Goat coin set, priced at NT$2,450 with 70,000 sets available; online pre-orders run to December 29 and counter sales start January 19."
+   },
+   "content": {
+    "zh": "中央銀行委請臺灣銀行公開發售第三輪生肖紀念套幣系列第十一套「丁未羊年生肖紀念套幣」，每套售價2450元，銷售數量7萬套，其中3.5萬套供網路預購、其餘併入臨櫃銷售。網路預購自12月23日上午10時起至12月29日止，每人最多申購5套，預購超額將抽籤，12月30日公告中籤名單。\n\n本套幣由面額100元銀幣與面額10元銅合金幣各一枚組成，銀幣含銀一英兩、正面局部鍍金呈現母羊攜子畫面，背面以臺東熱氣球嘉年華為主題；銅合金幣正面為飾有如意祥雲紋樣的羊，背面為部分上彩的康乃馨。未參加預購的民眾，可於明年1月19日起至臺灣銀行各分行臨櫃購買，每人每次限購2套。",
+    "en": "The central bank has commissioned the Bank of Taiwan to sell the eleventh set in its third zodiac series, the Dingwei Year of the Goat commemorative coin set. Each set costs NT$2,450 and 70,000 sets are available, half through online pre-orders and the rest through counter sales. Online pre-orders run from 10 a.m. on December 23 to December 29, with a limit of five sets per person; if orders exceed the allocation, a lottery will be held and winners announced on December 30.\n\nEach set pairs a NT$100 silver coin containing one troy ounce of silver, partly gilded and showing a ewe with her lamb, with the Taitung hot-air balloon festival on the reverse, and a NT$10 copper-alloy coin featuring a goat framed by ruyi cloud patterns and a partly colored carnation. Those who skip the pre-order can buy at Bank of Taiwan branches from January 19, limited to two sets per purchase."
+   },
+   "source": {
+    "id": "cbc",
+    "name": "中央銀行",
+    "zh": "中央銀行",
+    "en": "Central Bank",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-197400-03e56-1.html",
+    "author": "中央銀行",
+    "publishedAt": "2026-12-23T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：中央銀行（2026）〈發售「丁未羊年生肖紀念套幣」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：中央銀行（2026）〈發售「丁未羊年生肖紀念套幣」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-8",
+   "sourceIndex": 8,
+   "sourceId": "beehive",
+   "region": "NZ",
+   "continent": "Oceania",
+   "country": "New Zealand",
+   "url": "https://www.beehive.govt.nz/release/feedback-sought-southern-bluefin-tuna-limits",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "direct",
+    "relevant": true,
+    "zh": "台灣是南方黑鮪保育委員會成員，遠洋漁船在南太平洋捕撈南方黑鮪，國際配額依資源評估調整的作法經由配額分配機制直接傳導，紐西蘭增額顯示資源恢復趨勢，台灣漁業的配額談判與黑鮪出口市場可望受惠。",
+    "en": "Taiwan is a member of the Commission for the Conservation of Southern Bluefin Tuna and its distant-water fleet fishes the same stock; quota decisions transmit directly through the allocation mechanism, and New Zealand's increase signals a recovering stock that could benefit Taiwan's quota talks and tuna exports."
+   },
+   "publishedAt": "2026-12-17T05:01:46+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "紐西蘭南方黑鮪配額增加177公噸 開放公眾諮詢",
+    "en": "New Zealand Consults on Higher Southern Bluefin Tuna Catch after a 177-Tonne Quota Increase"
+   },
+   "summary": {
+    "zh": "南方黑鮪保育委員會核給紐西蘭新增177公噸配額，紐西蘭政府就新增配額如何在商業、休閒與原住民傳統漁撈間分配展開諮詢，意見徵集至明年1月26日。",
+    "en": "After the Commission for the Conservation of Southern Bluefin Tuna allocated New Zealand an extra 177 tonnes, Wellington is consulting on how to split the increase among commercial, recreational and customary fishing, with submissions open until January 26, 2027."
+   },
+   "content": {
+    "zh": "紐西蘭海洋與漁業部長瓊斯12月17日表示，南方黑鮪保育委員會依據最新科學評估，核給紐西蘭新增177公噸南方黑鮪配額，反映國際合作重建魚群資源的成果。2026年資源評估顯示，南方黑鮪族群量較2023年評估持續改善，支持提高配額。\n\n紐西蘭漁業局現就新增配額的分配方式徵求公眾意見，方案包括休閒漁撈增加20或40公噸、原住民傳統漁撈增加3公噸，其餘134至154公噸供商業捕撈，並規劃自2027年4月新漁季提前實施，諮詢至2027年1月26日截止。",
+    "en": "New Zealand's Oceans and Fisheries Minister Shane Jones said on December 17 that the Commission for the Conservation of Southern Bluefin Tuna has allocated New Zealand an additional 177 tonnes of southern bluefin tuna, reflecting the success of internationally coordinated efforts to rebuild the stock. A 2026 stock assessment found the species had continued to improve since the 2023 assessment, supporting the higher allocation.\n\nFisheries New Zealand is now consulting on how to implement the increase. The options would raise the recreational allowance by 20 or 40 tonnes and the customary allowance by 3 tonnes, leaving 134 to 154 tonnes for commercial fishing, with the extra catch available from the new season starting around April 2027 rather than waiting for the next fishing year. Submissions close on January 26, 2027."
+   },
+   "source": {
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "Beehive (New Zealand Government)",
+    "en": "Beehive (New Zealand Government)",
+    "url": "https://www.beehive.govt.nz/release/feedback-sought-southern-bluefin-tuna-limits",
+    "author": "beehive.govt.nz",
+    "publishedAt": "2026-12-17T05:01:46+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "Source: Beehive, New Zealand Government〈Feedback sought on southern bluefin tuna limits〉; summarised by TransBrief",
+    "attribution": "Source: Beehive, New Zealand Government〈Feedback sought on southern bluefin tuna limits〉; summarised by TransBrief",
+    "licenseUrl": "https://www.beehive.govt.nz/copyright"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-9",
+   "sourceIndex": 9,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Asia",
+   "country": "China",
+   "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "這種以婚育狀態篩選求職者的作法，經由兩岸勞動市場的比較與討論傳導到台灣，提醒台灣企業與求職者：以性別或婚育為由的招聘歧視在台灣同樣違法，勞動市場的性別平等仍需持續檢視。",
+    "en": "Screening jobseekers by marital or parental status reaches Taiwan through cross-strait labor-market comparison and debate, a reminder that hiring discrimination on such grounds is also illegal in Taiwan and that gender equality in its labor market needs continued scrutiny."
+   },
+   "publishedAt": "2026-12-22T16:19:18+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "中國企業招聘坦言優先錄用男性 鼓勵生育反讓女性求職更難",
+    "en": "Chinese Employers Admit Prioritizing Men in Hiring as Pro-Birth Policies Deepen Women's Job Barriers"
+   },
+   "summary": {
+    "zh": "全球之聲報導，中國公部門人資人員坦言招聘時優先錄用男性，因三孩政策下年輕女性被視為可能多次請產假的風險；研究顯示已婚育有二孩的女性面試回覆率下降10.4%。",
+    "en": "A human resources specialist at a Chinese public-sector organization admitted his team prioritized male candidates, viewing young women as a maternity-leave risk under the three-child policy; studies show married women with two children saw interview callbacks fall 10.4 percent."
+   },
+   "content": {
+    "zh": "全球之聲12月22日刊登的報導指出，中國一名公部門人資人員坦言，其團隊招聘時直接錄取所有進入面試的男性，僅從女性中挑選一人，理由是三孩政策鼓勵生育後，年輕女性可能多次懷孕、請產假並承擔育兒責任，被雇主視為未來5到10年的用人風險。\n\n報導引述多項研究指出，三孩政策實施後，已婚且育有2名子女的女性獲得面試通知的比率下降10.4%，即使未揭露婚育狀態的女性也下降6.6%。中國已於2025年推出每名子女每年3600元人民幣的全國育兒補貼，但女性勞動參與率仍由1990年代初期的73%以上降至2025年的60%以下，顯示補貼尚未改變雇主的用人計算。",
+    "en": "A Global Voices report published on December 22 recounts how a human resources specialist at a Chinese public-sector organization openly described a hiring round in which his team took all the men who reached the interview stage and picked just one woman. With China encouraging families to have up to three children, he reasoned, a young woman could mean repeated pregnancies, maternity leave and childcare duties that employers would have to absorb over five to ten years.\n\nThe report cites studies finding that after the three-child policy took effect, married women with two children were 10.4 percent less likely to receive interview callbacks, and even women who did not disclose their marital or parental status saw callbacks fall 6.6 percent. China introduced a nationwide childcare subsidy of 3,600 yuan per child per year in 2025, yet female labor force participation has fallen from over 73 percent in the early 1990s to under 60 percent in 2025, suggesting the subsidies have not changed employers' calculations."
+   },
+   "source": {
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+    "author": "Lina Ma",
+    "publishedAt": "2026-12-22T16:19:18+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "來源：Lina Ma／Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Lina Ma／Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-10",
+   "sourceIndex": 10,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "South America",
+   "country": "Brazil",
+   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "這套以訴訟拖延食品標示與廣告規範的策略，經由跨國企業的全球布局傳導到各國，台灣推動包裝標示與兒童食品廣告管理時可能面對相同手法，主管機關的法規設計與訴訟準備攸關政策能否如期上路。",
+    "en": "The litigation playbook travels through multinational food companies' global operations; as Taiwan advances front-of-package labeling and rules on food marketing to children, regulators' legal preparedness will decide whether such policies take effect on schedule."
+   },
+   "publishedAt": "2026-12-21T16:45:32+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "全球食品大廠以訴訟拖延健康政策 六國239件官司纏訟",
+    "en": "Global Food Giants Use Lawsuits to Delay Health Policies, with 239 Cases Across Six Countries"
+   },
+   "summary": {
+    "zh": "一項跨國調查發現，全球大型食品飲料業者在2010至2025年間於6國提出239件訴訟，挑戰食品標示、廣告限制與含糖飲料稅等政策，累計訴訟時間達595年。",
+    "en": "A cross-border investigation found that major food and beverage companies filed 239 lawsuits in six countries between 2010 and 2025 against labeling, advertising and sugary-drink tax policies, adding up to 595 years of litigation."
+   },
+   "content": {
+    "zh": "全球之聲轉載的跨國調查指出，全球大型食品與飲料製造商及其公會在2010至2025年間，於巴西、哥倫比亞、美國、印度、墨西哥與英國等6國提出239件法律挑戰，對象包括包裝正面營養標示、限制不健康食品對兒童廣告，以及含糖飲料稅等公共衛生政策，累計訴訟時間達595年。\n\n調查以巴西為典型案例：巴西衛生監管機關2010年通過要求高糖、高鈉、高脂食品廣告加註警語的規定，遭食品與廣告業者提告後，16年來從未生效。世界衛生組織秘書長譚德塞表示，業者不需打贏官司，只要拖延就能凍結政策；但各國政府若堅持立場，勝訴比率遠高於敗訴。",
+    "en": "A cross-border investigation republished by Global Voices found that the world's largest food and beverage manufacturers and their trade associations filed 239 legal challenges in Brazil, Colombia, the United States, India, Mexico and the United Kingdom between 2010 and 2025. The cases targeted front-of-package nutrition labeling, restrictions on marketing unhealthy products to children, and taxes on sugary drinks, adding up to 595 years of litigation.\n\nBrazil is the emblematic case: a 2010 rule by the national health surveillance agency requiring health warnings on advertisements for foods high in sugar, sodium and fat was challenged by industry groups and has never taken effect in 16 years. World Health Organization Director-General Tedros Adhanom Ghebreyesus said companies do not need to win to benefit, since delay alone can freeze a policy, though governments that hold firm win far more often than they lose."
+   },
+   "source": {
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+    "author": "O Joio e O Trigo",
+    "publishedAt": "2026-12-21T16:45:32+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "來源：O Joio e O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：O Joio e O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-11",
+   "sourceIndex": 11,
+   "sourceId": "noaa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "台灣四面環海，西部沿海低窪地區同樣面對大潮淹水問題，這套提前6個月的預報方法經由公開科學資料傳導，可供台灣氣象與水利單位發展本地潮汐洪水展望、強化沿海防災規劃參考。",
+    "en": "Surrounded by sea, Taiwan's low-lying western coast faces the same tidal flooding; a six-month outlook method shared through open scientific data can inform Taiwan's own tidal-flood forecasting and coastal disaster-prevention planning."
+   },
+   "publishedAt": "2026-12-22T02:36:45+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "美國推出實驗性高潮線洪水展望 最長可提前6個月預報",
+    "en": "NOAA Debuts Experimental High-Tide Flooding Outlook Forecasting up to Six Months Ahead"
+   },
+   "summary": {
+    "zh": "美國海洋暨大氣總署推出實驗性高潮線洪水展望工具，可提前最長6個月預測沿海高潮線洪水，協助社區預先規劃因應漲潮淹水。",
+    "en": "The U.S. National Oceanic and Atmospheric Administration has released an experimental high-tide flooding outlook that predicts coastal flooding up to six months ahead, helping communities plan for tidal inundation."
+   },
+   "content": {
+    "zh": "美國海洋暨大氣總署12月21日發布新的實驗性高潮線洪水展望，首度把沿海高潮線洪水的預測時間拉長到最長6個月，讓地方政府與沿海社區能提前掌握哪些時段可能出現漲潮淹水，預先安排道路、港埠與公共設施的因應措施。\n\n高潮線洪水又稱晴天型淹水，即使沒有暴風雨，單靠大潮與海平面上升就可能讓低窪沿海地區積水，近年在美國沿岸城市愈來愈常見，今年11月加州聖地牙哥知名海景餐廳就曾遭大浪與高潮衝擊。這類長期展望工具可協助社區把防洪準備從臨時應變提前到季節規劃。",
+    "en": "The U.S. National Oceanic and Atmospheric Administration released a new experimental high-tide flooding outlook on December 21, extending forecasts of coastal tidal flooding up to six months ahead for the first time. The tool lets local governments and coastal communities see in advance which periods are likely to bring inundation, so they can plan road, port and infrastructure responses.\n\nHigh-tide flooding, also called sunny-day flooding, can inundate low-lying coastal areas through king tides and sea-level rise alone, without any storm, and has become increasingly common in U.S. coastal cities; in November, a well-known oceanfront restaurant in San Diego, California, was battered by large waves and high tides. Long-range outlooks of this kind help communities move flood preparation from emergency response to seasonal planning."
+   },
+   "source": {
+    "id": "noaa",
+    "name": "NOAA",
+    "zh": "NOAA",
+    "en": "NOAA",
+    "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+    "author": "NOAA",
+    "publishedAt": "2026-12-22T02:36:45+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "Source: NOAA〈New, experimental high-tide flooding outlook predicts up to 6 months ahead〉; summarised by TransBrief, not endorsed by NOAA",
+    "attribution": "Source: NOAA〈New, experimental high-tide flooding outlook predicts up to 6 months ahead〉; summarised by TransBrief, not endorsed by NOAA",
+    "licenseUrl": "https://www.noaa.gov/noaa-collections/photo-library"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-12",
+   "sourceIndex": 12,
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為歐盟對成員國的內部復甦撥款，與台灣沒有直接傳導路徑，不涉及台灣的市場與產業。",
+    "en": "This disbursement is an internal EU transfer to member states under its recovery fund, with no direct transmission path to Taiwan and no direct bearing on Taiwan's markets or industries."
+   },
+   "publishedAt": "2026-12-23T17:53:25+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "歐盟執委會撥款逾380億歐元 支持六國復甦與改革計畫",
+    "en": "European Commission Disburses over 38 Billion Euros to Six Countries for Recovery Plans"
+   },
+   "summary": {
+    "zh": "歐盟執委會12月23日向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支持各國復甦與韌性計畫中的關鍵投資與改革。",
+    "en": "The European Commission on December 23 disbursed more than 38 billion euros to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms in their national recovery and resilience plans."
+   },
+   "content": {
+    "zh": "歐盟執委會12月23日宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭及波蘭等6個成員國撥款逾380億歐元，資金來自歐盟的疫後復甦基金架構，用於支持各國復甦與韌性計畫中列定的關鍵投資與改革項目。\n\n這批款項將用於各國的綠色轉型、數位建設與經濟改革等優先領域，是歐盟以大規模共同資金支持成員國疫後復甦、維持整體經濟韌性計畫的一部分。各國依其核定的國家計畫推進投資與改革，歐盟則分批撥付資金支持。",
+    "en": "The European Commission announced on December 23 that it has disbursed more than 38 billion euros to six member states — Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland — under the European Union's post-pandemic recovery fund framework, supporting key investments and reforms set out in their national recovery and resilience plans.\n\nThe money will fund priorities such as the green transition, digital infrastructure and economic reforms, as part of the EU's effort to back member states' post-pandemic recovery with large-scale common funding and to sustain the bloc's overall economic resilience. Countries implement investments and reforms under their approved national plans while the Commission releases funding in stages."
+   },
+   "source": {
+    "id": "eu_commission",
+    "name": "European Commission",
+    "zh": "歐盟執委會",
+    "en": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "author": "European Commission",
+    "publishedAt": "2026-12-23T17:53:25+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "attribution": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  }
+ ],
+ "stories": [
+  {
+   "id": "2026-12-27-1",
+   "sourceIndex": 1,
+   "sourceId": "moi",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344121",
+   "zone": "taiwan",
+   "importance": 5,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "全台各縣市的新任首長與民意代表即日起主導地方預算、建設與公共服務，民眾的交通、托育、長照與地方工程等日常事務，將由新一屆團隊接手推動。",
+    "en": "New mayors, magistrates and councilors now oversee local budgets, construction and public services, so residents will see the new teams take charge of transport, childcare, long-term care and local works."
+   },
+   "publishedAt": "2026-12-25T15:17:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "新一屆地方公職人員宣誓就職 3263人上任 全台議會選出新議長",
+    "en": "New Local Officials Sworn In: 3,263 Take Office as Councils Elect New Speakers"
+   },
+   "summary": {
+    "zh": "全台新一屆民選地方公職人員25日宣誓就職，共3263人上任，22個縣市議會同日選出新任議長、副議長，新一屆地方自治團隊正式成形。",
+    "en": "Taiwan's newly elected local officials were sworn in on December 25, with 3,263 officeholders taking their posts and all 22 city and county councils electing new speakers and deputy speakers the same day."
+   },
+   "content": {
+    "zh": "今（25）日是新一屆民選地方公職人員宣誓就職日，內政部指出，依法辦理宣誓就職者包括直轄市長、縣市長、鄉鎮市長、直轄市議員、縣市議員及鄉鎮市民代表等，共計3263人。行政院與內政部共派出44人，分赴全國各地政府及議會執行監誓與監交工作，確保交接順利完成。\n\n內政部表示，全國22個直轄市、縣市議會也於今日選出新一屆議長及副議長，其中議長男性18人、女性4人，新任與連任各11人；副議長男性15人、女性7人，新任17人、連任5人。中央除祝賀新任人員，也感謝卸任者過去4年的付出，並期勉新團隊持續推動地方建設與公共服務。",
+    "en": "December 25 was inauguration day for Taiwan's newly elected local officials. The Ministry of the Interior said 3,263 officeholders were sworn in, including special municipality mayors, county magistrates and city mayors, township chiefs, councilors and township representatives. The Executive Yuan and the ministry dispatched 44 officials across the country to supervise the oaths and handovers.\n\nAll 22 city and county councils also elected new speakers and deputy speakers the same day. Among the speakers, 18 are men and 4 are women, with 11 newly elected and 11 re-elected; among deputy speakers, 15 are men and 7 are women, with 17 newly elected. The central government congratulated the incoming officials, thanked outgoing ones for four years of service, and urged the new teams to keep advancing local development and public services."
+   },
+   "source": {
+    "id": "moi",
+    "name": "內政部",
+    "zh": "內政部",
+    "en": "Ministry of the Interior",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344121",
+    "author": "內政部",
+    "publishedAt": "2026-12-25T15:17:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：內政部（2026）〈新一屆民選地方公職人員今宣誓就職 各地方議會完成議長、副議長選舉〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈新一屆民選地方公職人員今宣誓就職 各地方議會完成議長、副議長選舉〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-2",
+   "sourceIndex": 2,
+   "sourceId": "mof",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+   "zone": "taiwan",
+   "importance": 5,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "免稅額與扣除額調高直接減少全台申報戶的稅負，遺產與贈與稅免稅額提高也影響家庭資產傳承安排，是與每位納稅人切身相關的年度調整。",
+    "en": "Higher exemptions and deductions directly cut tax bills for filing households nationwide, while higher estate and gift tax exemptions affect family asset succession planning."
+   },
+   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "財政部116年9項利民便民措施上路 基本生活費調高至22萬元",
+    "en": "Finance Ministry Rolls Out Nine Public-Friendly Measures for 2027, Raising Basic Living Allowance to NT$220,000"
+   },
+   "summary": {
+    "zh": "財政部自116年1月1日起實施9項利民便民措施，包括基本生活費調高至22萬元、免稅額調高至10.1萬元、遺產稅免稅額調高至1492萬元，減輕民眾負擔。",
+    "en": "From January 1, 2027, the Ministry of Finance will implement nine public-friendly measures, including a higher basic living allowance of NT$220,000, a personal exemption of NT$101,000 and a higher estate-tax exemption."
+   },
+   "content": {
+    "zh": "財政部宣布，自116年1月1日起實施9項利民便民措施。與民眾最相關的是115年度每人基本生活所需費用調高為22萬元，以及綜合所得稅免稅額由9.7萬元調高至10.1萬元、標準扣除額單身由13.1萬元調高至13.6萬元，民眾於116年5月申報所得稅時適用。\n\n其他措施包括遺產稅免稅額由1333萬元調高至1492萬元、贈與稅免稅額由244萬元調高至273萬元；公司債、金融債券及債券指數股票型基金的證券交易稅停徵延長10年至125年底；我國與新加坡、吐瓦魯的所得稅協定新約也自116年起適用，避免跨境所得重複課稅。",
+    "en": "The Ministry of Finance announced nine public-friendly measures taking effect on January 1, 2027. Most relevant to households, the per-person basic living allowance for 2026 rises to NT$220,000, the personal income tax exemption increases from NT$97,000 to NT$101,000, and the standard deduction for single filers rises from NT$131,000 to NT$136,000, all applying when taxes are filed in May 2027.\n\nOther measures raise the estate tax exemption from NT$13.33 million to NT$14.92 million and the gift tax exemption from NT$2.44 million to NT$2.73 million, extend the securities transaction tax suspension for corporate bonds, financial bonds and bond ETFs by 10 years to the end of 2036, and bring new income tax agreements with Singapore and Tuvalu into force to prevent double taxation of cross-border income."
+   },
+   "source": {
+    "id": "mof",
+    "name": "財政部",
+    "zh": "財政部",
+    "en": "Ministry of Finance",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+    "author": "財政部",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-3",
+   "sourceIndex": 3,
+   "sourceId": "cdc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeid=9",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "約40萬名年近50歲的民眾新增公費接種資格，正值流感季與跨年出遊高峰，及早接種可降低重症風險，也減少家庭醫療支出。",
+    "en": "About 400,000 people approaching age 50 gain free vaccine eligibility during flu season and the year-end travel peak, lowering their risk of severe illness and family medical costs."
+   },
+   "publishedAt": "2026-12-22T08:00:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "民國66年出生者明年元旦起可打公費流感及新冠疫苗 約40萬人受惠",
+    "en": "People Born in 1977 Become Eligible for Free Flu and COVID Vaccines from January 1, Benefiting About 400,000"
+   },
+   "summary": {
+    "zh": "疾管署宣布，出生年份為民國66年的民眾，自明年1月1日起符合公費流感及新冠疫苗接種資格，估計約40萬人受惠；本季流感疫苗已接種650.9萬劑。",
+    "en": "The Taiwan Centers for Disease Control says people born in 1977 will qualify for publicly funded influenza and COVID-19 vaccines from January 1, 2027, benefiting an estimated 400,000 people."
+   },
+   "content": {
+    "zh": "疾病管制署12月22日表示，出生年份為民國66年的民眾，自明年1月1日起可符合公費流感及新冠疫苗接種對象，估計約40萬人受惠。本季公費流感疫苗自10月1日開打，截至12月21日全國累計接種650.9萬劑，新冠疫苗接種累計逾197.2萬人次。\n\n疾管署另宣布，12月29日起取消新冠確診者須間隔3個月才能接種疫苗的限制，改為急性症狀緩解後經醫師評估即可接種。國內流感疫情目前持平，第50週類流感門急診就診90489人次，疾管署提醒跨年與元旦假期將至，疫苗接種後約需14天才產生保護力，符合資格者應儘早接種。",
+    "en": "The Taiwan Centers for Disease Control announced on December 22 that people born in 1977 will become eligible for publicly funded influenza and COVID-19 vaccination from January 1, 2027, benefiting an estimated 400,000 people. Since the flu vaccination program began on October 1, 6.509 million flu doses had been administered nationwide as of December 21, alongside more than 1.972 million COVID-19 vaccinations.\n\nThe agency also said that from December 29, the rule requiring a three-month wait after a COVID-19 infection before vaccination will be lifted; people may be vaccinated once acute symptoms subside and a physician judges it appropriate. Influenza activity is currently flat, with 90,489 influenza-like outpatient and emergency visits in week 50. With the New Year holidays approaching and vaccines taking about 14 days to build protection, eligible people are urged to get vaccinated soon."
+   },
+   "source": {
+    "id": "cdc",
+    "name": "疾病管制署",
+    "zh": "疾病管制署",
+    "en": "Taiwan Centers for Disease Control",
+    "url": "https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeid=9",
+    "author": "疾病管制署",
+    "publishedAt": "2026-12-22T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：疾病管制署（2026）〈出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：疾病管制署（2026）〈出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-4",
+   "sourceIndex": 4,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "行動電源是民眾日常隨身用品，不合格產品有自燃風險；加強查核與標示把關有助降低使用風險，民眾選購時也應認明檢驗標識。",
+    "en": "Power banks are everyday carry items and substandard units carry fire risks; tighter inspections and labeling checks help reduce hazards, and consumers should look for certified marks when buying."
+   },
+   "publishedAt": "2026-12-23T21:50:33+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "行動電源查核20件有12件不合格 行政院要求加強把關",
+    "en": "12 of 20 Power Banks Failed Inspection as Executive Yuan Orders Tighter Checks"
+   },
+   "summary": {
+    "zh": "行政院消保會聽取行動電源查核報告，購樣20件中有12件不符規定，多來自中國並透過電商販售；會議並通過中古汽車買賣定型化契約修正草案。",
+    "en": "The Executive Yuan's Consumer Protection Committee reviewed an inspection of 20 power banks and found 12 non-compliant, most of them imported from China and sold online; it also approved draft amendments to standard contracts for used-car sales."
+   },
+   "content": {
+    "zh": "行政院副院長鄭麗君12月23日主持消費者保護會第102次會議，聽取市售行動電源品質檢測及標示查核報告。消保處今年6月購樣20件送驗，共有12件不符規定，其中額定電容量5件不合格、重要零組件比對4件不合格、標示查核11件不合格，已由主管機關依法查處並要求業者改善。\n\n鄭麗君表示，不符規定的行動電源大多來自中國，且透過電商平台販售，要求經濟部持續加強檢驗與宣導。會議同時聽取百貨公司及賣場美食街聯合查核報告，並通過經濟部研擬的中古汽車買賣定型化契約修正草案，從商品品質、消費場所安全到交易契約全面為消費者把關。",
+    "en": "Vice Premier Cheng Li-chiun chaired the 102nd meeting of the Consumer Protection Committee on December 23 and reviewed inspection results for power banks sold on the market. Of 20 samples purchased in June for testing, 12 failed to meet requirements: 5 failed rated-capacity tests, 4 failed key-component comparisons and 11 failed labeling checks. Regulators have taken legal action and ordered the sellers to make corrections.\n\nCheng noted that most non-compliant power banks came from China and were sold through e-commerce platforms, and asked the Ministry of Economic Affairs to keep strengthening inspections and outreach. The meeting also reviewed joint inspections of department-store and mall food courts and approved draft amendments to the standard contract for used-car sales, tightening oversight from product quality and venue safety to transaction terms."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
+    "author": "行政院",
+    "publishedAt": "2026-12-23T21:50:33+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-5",
+   "sourceIndex": 5,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "食農教育讓學童認識在地食材與飲食文化，也帶動地方農業與社區產業的連結，高雄鳳山的走讀模式可供其他縣市學校參考推動。",
+    "en": "Food-and-farming education connects students with local ingredients and food culture while linking schools to local farms and communities; the Fongshan walking-tour model can be adopted by schools in other counties."
+   },
+   "publishedAt": "2026-12-26T15:50:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "食農教育走進鳳山老城 從水圳市場到餐桌的在地課",
+    "en": "Food and Farming Education Walks Through Fongshan Old Town, from Canals and Markets to the Table"
+   },
+   "summary": {
+    "zh": "教育部國教署在高雄舉辦食農教育成果分享，結合論壇與鳳山老城飲食文化走讀，協助教師把地方農業、市場與飲食文化轉化為校園課程。",
+    "en": "The K-12 Education Administration held a food-and-farming education showcase in Kaohsiung, pairing a forum with a walking tour of Fongshan's food culture to help teachers turn local agriculture and markets into classroom lessons."
+   },
+   "content": {
+    "zh": "教育部國教署委請國立清華大學辦理食農教育示範學校與區域支持網絡計畫，26日在高雄市舉辦「食農同行」成果分享活動，結合食農教育論壇與鳳山老城飲食文化走讀，邀集教師與在地夥伴參與，把地方特色與生活經驗轉化為校園教學資源。\n\n活動由國立中山大學承辦，下午以鳳山老城為戶外教室，走訪縣口廊帶、臺鐵便當工廠、曹公圳與中華街商圈，從水圳與農業發展、便當製作到傳統商圈日常，認識食物背後的生產與文化脈絡。國教署表示，未來將持續串聯學校、社區與在地農業資源，讓食農教育從單次體驗走向持續性的課程學習。",
+    "en": "The K-12 Education Administration commissioned National Tsing Hua University to run a demonstration-school and regional support network program for food and farming education, and held a showcase in Kaohsiung on December 26. The event combined a forum with a walking tour of Fongshan old town's food culture, inviting teachers and local partners to turn regional features and everyday experience into teaching resources.\n\nHosted by National Sun Yat-sen University, the afternoon session used Fongshan old town as an outdoor classroom, visiting the county-gate corridor, the Taiwan Railways bento factory, the Caogong Canal and the Zhonghua Street shopping district to trace how water, farming, bento production and traditional markets shape the food on the table. The administration said it will keep linking schools, communities and local agriculture so the program grows from one-off experiences into sustained coursework."
+   },
+   "source": {
+    "id": "moe",
+    "name": "教育部",
+    "zh": "教育部",
+    "en": "Ministry of Education",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+    "author": "教育部",
+    "publishedAt": "2026-12-26T15:50:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-6",
+   "sourceIndex": 6,
+   "sourceId": "cbc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197418-f7705-1.html",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "發行局負責鈔券發行與回收、紀念幣發售等業務，人事交接不影響現行券幣政策與民眾兌換服務，央行運作維持正常。",
+    "en": "The Department of Issue oversees banknote issuance, recycling and commemorative coin sales; the handover does not affect currency policy or exchange services for the public."
+   },
+   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "中央銀行發行局長將換人 吳桂華明年1月16日接任",
+    "en": "Central Bank Names Wu Kuei-hua as New Director-General of Issue Department from January 16"
+   },
+   "summary": {
+    "zh": "中央銀行宣布，發行局局長鄧延達將於116年1月16日屆齡退休，由業務局副局長吳桂華調升接任，負責新臺幣發行與券幣業務。",
+    "en": "The central bank announced that Teng Yen-ta, director-general of the Department of Issue, will retire on January 16, 2027, and will be succeeded by Wu Kuei-hua, deputy director-general of the Department of Banking."
+   },
+   "content": {
+    "zh": "中央銀行12月24日發布重要人事異動：發行局局長鄧延達將於116年1月16日屆齡退休，所遺職務經理監事聯席會議核定，由業務局副局長吳桂華調升，自同日生效。發行局掌理新臺幣的發行、回籠與券幣管理，是央行與民眾日常現金使用最直接相關的單位。\n\n央行介紹，新任局長吳桂華現年57歲，畢業於政治大學銀行學系，取得中山大學財務管理學研究所碩士，86年進入央行服務，歷任業務局與外匯局多項職務，並曾借調亞洲開發銀行，115年7月起擔任業務局副局長，熟稔財務金融業務。",
+    "en": "The central bank announced a senior personnel change on December 24: Teng Yen-ta, director-general of the Department of Issue, will retire upon reaching the statutory age on January 16, 2027. The board of directors and supervisors approved the promotion of Wu Kuei-hua, deputy director-general of the Department of Banking, to succeed him from the same day. The Department of Issue manages the issuance, recycling and administration of New Taiwan dollar banknotes and coins, making it the central bank unit closest to the public's daily cash use.\n\nWu, 57, graduated from National Chengchi University's banking department and holds a master's degree in finance from National Sun Yat-sen University. He joined the central bank in 1997, served in the banking and foreign exchange departments, was seconded to the Asian Development Bank, and has been deputy director-general of banking since July 2026."
+   },
+   "source": {
+    "id": "cbc",
+    "name": "中央銀行",
+    "zh": "中央銀行",
+    "en": "Central Bank",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-197418-f7705-1.html",
+    "author": "中央銀行",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：中央銀行（2026）〈中央銀行重要人事異動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：中央銀行（2026）〈中央銀行重要人事異動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-7",
+   "sourceIndex": 7,
+   "sourceId": "cbc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197400-03e56-1.html",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "生肖套幣是央行每年固定發行的收藏品項，本套網路預購於12月29日截止，有意收藏的民眾需把握時間，錯過可等明年1月臨櫃購買。",
+    "en": "The annual zodiac set is a regular collectible issue; online pre-orders close on December 29, and collectors who miss out can buy at Bank of Taiwan branches from January 19."
+   },
+   "publishedAt": "2026-12-23T08:00:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "丁未羊年生肖紀念套幣開賣 網路預購至12月29日止",
+    "en": "Year of the Goat Zodiac Coin Set Goes on Sale, with Online Pre-orders Open Until December 29"
+   },
+   "summary": {
+    "zh": "中央銀行委請臺灣銀行發售第三輪生肖紀念套幣第十一套「丁未羊年」套幣，每套2450元、限量7萬套，網路預購至12月29日，臨櫃銷售明年1月19日起。",
+    "en": "The central bank is issuing the eleventh set in its third zodiac series, the Year of the Goat coin set, priced at NT$2,450 with 70,000 sets available; online pre-orders run to December 29 and counter sales start January 19."
+   },
+   "content": {
+    "zh": "中央銀行委請臺灣銀行公開發售第三輪生肖紀念套幣系列第十一套「丁未羊年生肖紀念套幣」，每套售價2450元，銷售數量7萬套，其中3.5萬套供網路預購、其餘併入臨櫃銷售。網路預購自12月23日上午10時起至12月29日止，每人最多申購5套，預購超額將抽籤，12月30日公告中籤名單。\n\n本套幣由面額100元銀幣與面額10元銅合金幣各一枚組成，銀幣含銀一英兩、正面局部鍍金呈現母羊攜子畫面，背面以臺東熱氣球嘉年華為主題；銅合金幣正面為飾有如意祥雲紋樣的羊，背面為部分上彩的康乃馨。未參加預購的民眾，可於明年1月19日起至臺灣銀行各分行臨櫃購買，每人每次限購2套。",
+    "en": "The central bank has commissioned the Bank of Taiwan to sell the eleventh set in its third zodiac series, the Dingwei Year of the Goat commemorative coin set. Each set costs NT$2,450 and 70,000 sets are available, half through online pre-orders and the rest through counter sales. Online pre-orders run from 10 a.m. on December 23 to December 29, with a limit of five sets per person; if orders exceed the allocation, a lottery will be held and winners announced on December 30.\n\nEach set pairs a NT$100 silver coin containing one troy ounce of silver, partly gilded and showing a ewe with her lamb, with the Taitung hot-air balloon festival on the reverse, and a NT$10 copper-alloy coin featuring a goat framed by ruyi cloud patterns and a partly colored carnation. Those who skip the pre-order can buy at Bank of Taiwan branches from January 19, limited to two sets per purchase."
+   },
+   "source": {
+    "id": "cbc",
+    "name": "中央銀行",
+    "zh": "中央銀行",
+    "en": "Central Bank",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-197400-03e56-1.html",
+    "author": "中央銀行",
+    "publishedAt": "2026-12-23T08:00:00+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "資料來源：中央銀行（2026）〈發售「丁未羊年生肖紀念套幣」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：中央銀行（2026）〈發售「丁未羊年生肖紀念套幣」〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-8",
+   "sourceIndex": 8,
+   "sourceId": "beehive",
+   "region": "NZ",
+   "continent": "Oceania",
+   "country": "New Zealand",
+   "url": "https://www.beehive.govt.nz/release/feedback-sought-southern-bluefin-tuna-limits",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "direct",
+    "relevant": true,
+    "zh": "台灣是南方黑鮪保育委員會成員，遠洋漁船在南太平洋捕撈南方黑鮪，國際配額依資源評估調整的作法經由配額分配機制直接傳導，紐西蘭增額顯示資源恢復趨勢，台灣漁業的配額談判與黑鮪出口市場可望受惠。",
+    "en": "Taiwan is a member of the Commission for the Conservation of Southern Bluefin Tuna and its distant-water fleet fishes the same stock; quota decisions transmit directly through the allocation mechanism, and New Zealand's increase signals a recovering stock that could benefit Taiwan's quota talks and tuna exports."
+   },
+   "publishedAt": "2026-12-17T05:01:46+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "紐西蘭南方黑鮪配額增加177公噸 開放公眾諮詢",
+    "en": "New Zealand Consults on Higher Southern Bluefin Tuna Catch after a 177-Tonne Quota Increase"
+   },
+   "summary": {
+    "zh": "南方黑鮪保育委員會核給紐西蘭新增177公噸配額，紐西蘭政府就新增配額如何在商業、休閒與原住民傳統漁撈間分配展開諮詢，意見徵集至明年1月26日。",
+    "en": "After the Commission for the Conservation of Southern Bluefin Tuna allocated New Zealand an extra 177 tonnes, Wellington is consulting on how to split the increase among commercial, recreational and customary fishing, with submissions open until January 26, 2027."
+   },
+   "content": {
+    "zh": "紐西蘭海洋與漁業部長瓊斯12月17日表示，南方黑鮪保育委員會依據最新科學評估，核給紐西蘭新增177公噸南方黑鮪配額，反映國際合作重建魚群資源的成果。2026年資源評估顯示，南方黑鮪族群量較2023年評估持續改善，支持提高配額。\n\n紐西蘭漁業局現就新增配額的分配方式徵求公眾意見，方案包括休閒漁撈增加20或40公噸、原住民傳統漁撈增加3公噸，其餘134至154公噸供商業捕撈，並規劃自2027年4月新漁季提前實施，諮詢至2027年1月26日截止。",
+    "en": "New Zealand's Oceans and Fisheries Minister Shane Jones said on December 17 that the Commission for the Conservation of Southern Bluefin Tuna has allocated New Zealand an additional 177 tonnes of southern bluefin tuna, reflecting the success of internationally coordinated efforts to rebuild the stock. A 2026 stock assessment found the species had continued to improve since the 2023 assessment, supporting the higher allocation.\n\nFisheries New Zealand is now consulting on how to implement the increase. The options would raise the recreational allowance by 20 or 40 tonnes and the customary allowance by 3 tonnes, leaving 134 to 154 tonnes for commercial fishing, with the extra catch available from the new season starting around April 2027 rather than waiting for the next fishing year. Submissions close on January 26, 2027."
+   },
+   "source": {
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "Beehive (New Zealand Government)",
+    "en": "Beehive (New Zealand Government)",
+    "url": "https://www.beehive.govt.nz/release/feedback-sought-southern-bluefin-tuna-limits",
+    "author": "beehive.govt.nz",
+    "publishedAt": "2026-12-17T05:01:46+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "Source: Beehive, New Zealand Government〈Feedback sought on southern bluefin tuna limits〉; summarised by TransBrief",
+    "attribution": "Source: Beehive, New Zealand Government〈Feedback sought on southern bluefin tuna limits〉; summarised by TransBrief",
+    "licenseUrl": "https://www.beehive.govt.nz/copyright"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-9",
+   "sourceIndex": 9,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Asia",
+   "country": "China",
+   "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "這種以婚育狀態篩選求職者的作法，經由兩岸勞動市場的比較與討論傳導到台灣，提醒台灣企業與求職者：以性別或婚育為由的招聘歧視在台灣同樣違法，勞動市場的性別平等仍需持續檢視。",
+    "en": "Screening jobseekers by marital or parental status reaches Taiwan through cross-strait labor-market comparison and debate, a reminder that hiring discrimination on such grounds is also illegal in Taiwan and that gender equality in its labor market needs continued scrutiny."
+   },
+   "publishedAt": "2026-12-22T16:19:18+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "中國企業招聘坦言優先錄用男性 鼓勵生育反讓女性求職更難",
+    "en": "Chinese Employers Admit Prioritizing Men in Hiring as Pro-Birth Policies Deepen Women's Job Barriers"
+   },
+   "summary": {
+    "zh": "全球之聲報導，中國公部門人資人員坦言招聘時優先錄用男性，因三孩政策下年輕女性被視為可能多次請產假的風險；研究顯示已婚育有二孩的女性面試回覆率下降10.4%。",
+    "en": "A human resources specialist at a Chinese public-sector organization admitted his team prioritized male candidates, viewing young women as a maternity-leave risk under the three-child policy; studies show married women with two children saw interview callbacks fall 10.4 percent."
+   },
+   "content": {
+    "zh": "全球之聲12月22日刊登的報導指出，中國一名公部門人資人員坦言，其團隊招聘時直接錄取所有進入面試的男性，僅從女性中挑選一人，理由是三孩政策鼓勵生育後，年輕女性可能多次懷孕、請產假並承擔育兒責任，被雇主視為未來5到10年的用人風險。\n\n報導引述多項研究指出，三孩政策實施後，已婚且育有2名子女的女性獲得面試通知的比率下降10.4%，即使未揭露婚育狀態的女性也下降6.6%。中國已於2025年推出每名子女每年3600元人民幣的全國育兒補貼，但女性勞動參與率仍由1990年代初期的73%以上降至2025年的60%以下，顯示補貼尚未改變雇主的用人計算。",
+    "en": "A Global Voices report published on December 22 recounts how a human resources specialist at a Chinese public-sector organization openly described a hiring round in which his team took all the men who reached the interview stage and picked just one woman. With China encouraging families to have up to three children, he reasoned, a young woman could mean repeated pregnancies, maternity leave and childcare duties that employers would have to absorb over five to ten years.\n\nThe report cites studies finding that after the three-child policy took effect, married women with two children were 10.4 percent less likely to receive interview callbacks, and even women who did not disclose their marital or parental status saw callbacks fall 6.6 percent. China introduced a nationwide childcare subsidy of 3,600 yuan per child per year in 2025, yet female labor force participation has fallen from over 73 percent in the early 1990s to under 60 percent in 2025, suggesting the subsidies have not changed employers' calculations."
+   },
+   "source": {
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+    "author": "Lina Ma",
+    "publishedAt": "2026-12-22T16:19:18+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "來源：Lina Ma／Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Lina Ma／Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-10",
+   "sourceIndex": 10,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "South America",
+   "country": "Brazil",
+   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "這套以訴訟拖延食品標示與廣告規範的策略，經由跨國企業的全球布局傳導到各國，台灣推動包裝標示與兒童食品廣告管理時可能面對相同手法，主管機關的法規設計與訴訟準備攸關政策能否如期上路。",
+    "en": "The litigation playbook travels through multinational food companies' global operations; as Taiwan advances front-of-package labeling and rules on food marketing to children, regulators' legal preparedness will decide whether such policies take effect on schedule."
+   },
+   "publishedAt": "2026-12-21T16:45:32+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "全球食品大廠以訴訟拖延健康政策 六國239件官司纏訟",
+    "en": "Global Food Giants Use Lawsuits to Delay Health Policies, with 239 Cases Across Six Countries"
+   },
+   "summary": {
+    "zh": "一項跨國調查發現，全球大型食品飲料業者在2010至2025年間於6國提出239件訴訟，挑戰食品標示、廣告限制與含糖飲料稅等政策，累計訴訟時間達595年。",
+    "en": "A cross-border investigation found that major food and beverage companies filed 239 lawsuits in six countries between 2010 and 2025 against labeling, advertising and sugary-drink tax policies, adding up to 595 years of litigation."
+   },
+   "content": {
+    "zh": "全球之聲轉載的跨國調查指出，全球大型食品與飲料製造商及其公會在2010至2025年間，於巴西、哥倫比亞、美國、印度、墨西哥與英國等6國提出239件法律挑戰，對象包括包裝正面營養標示、限制不健康食品對兒童廣告，以及含糖飲料稅等公共衛生政策，累計訴訟時間達595年。\n\n調查以巴西為典型案例：巴西衛生監管機關2010年通過要求高糖、高鈉、高脂食品廣告加註警語的規定，遭食品與廣告業者提告後，16年來從未生效。世界衛生組織秘書長譚德塞表示，業者不需打贏官司，只要拖延就能凍結政策；但各國政府若堅持立場，勝訴比率遠高於敗訴。",
+    "en": "A cross-border investigation republished by Global Voices found that the world's largest food and beverage manufacturers and their trade associations filed 239 legal challenges in Brazil, Colombia, the United States, India, Mexico and the United Kingdom between 2010 and 2025. The cases targeted front-of-package nutrition labeling, restrictions on marketing unhealthy products to children, and taxes on sugary drinks, adding up to 595 years of litigation.\n\nBrazil is the emblematic case: a 2010 rule by the national health surveillance agency requiring health warnings on advertisements for foods high in sugar, sodium and fat was challenged by industry groups and has never taken effect in 16 years. World Health Organization Director-General Tedros Adhanom Ghebreyesus said companies do not need to win to benefit, since delay alone can freeze a policy, though governments that hold firm win far more often than they lose."
+   },
+   "source": {
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+    "author": "O Joio e O Trigo",
+    "publishedAt": "2026-12-21T16:45:32+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "來源：O Joio e O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：O Joio e O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-11",
+   "sourceIndex": 11,
+   "sourceId": "noaa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "台灣四面環海，西部沿海低窪地區同樣面對大潮淹水問題，這套提前6個月的預報方法經由公開科學資料傳導，可供台灣氣象與水利單位發展本地潮汐洪水展望、強化沿海防災規劃參考。",
+    "en": "Surrounded by sea, Taiwan's low-lying western coast faces the same tidal flooding; a six-month outlook method shared through open scientific data can inform Taiwan's own tidal-flood forecasting and coastal disaster-prevention planning."
+   },
+   "publishedAt": "2026-12-22T02:36:45+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "美國推出實驗性高潮線洪水展望 最長可提前6個月預報",
+    "en": "NOAA Debuts Experimental High-Tide Flooding Outlook Forecasting up to Six Months Ahead"
+   },
+   "summary": {
+    "zh": "美國海洋暨大氣總署推出實驗性高潮線洪水展望工具，可提前最長6個月預測沿海高潮線洪水，協助社區預先規劃因應漲潮淹水。",
+    "en": "The U.S. National Oceanic and Atmospheric Administration has released an experimental high-tide flooding outlook that predicts coastal flooding up to six months ahead, helping communities plan for tidal inundation."
+   },
+   "content": {
+    "zh": "美國海洋暨大氣總署12月21日發布新的實驗性高潮線洪水展望，首度把沿海高潮線洪水的預測時間拉長到最長6個月，讓地方政府與沿海社區能提前掌握哪些時段可能出現漲潮淹水，預先安排道路、港埠與公共設施的因應措施。\n\n高潮線洪水又稱晴天型淹水，即使沒有暴風雨，單靠大潮與海平面上升就可能讓低窪沿海地區積水，近年在美國沿岸城市愈來愈常見，今年11月加州聖地牙哥知名海景餐廳就曾遭大浪與高潮衝擊。這類長期展望工具可協助社區把防洪準備從臨時應變提前到季節規劃。",
+    "en": "The U.S. National Oceanic and Atmospheric Administration released a new experimental high-tide flooding outlook on December 21, extending forecasts of coastal tidal flooding up to six months ahead for the first time. The tool lets local governments and coastal communities see in advance which periods are likely to bring inundation, so they can plan road, port and infrastructure responses.\n\nHigh-tide flooding, also called sunny-day flooding, can inundate low-lying coastal areas through king tides and sea-level rise alone, without any storm, and has become increasingly common in U.S. coastal cities; in November, a well-known oceanfront restaurant in San Diego, California, was battered by large waves and high tides. Long-range outlooks of this kind help communities move flood preparation from emergency response to seasonal planning."
+   },
+   "source": {
+    "id": "noaa",
+    "name": "NOAA",
+    "zh": "NOAA",
+    "en": "NOAA",
+    "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+    "author": "NOAA",
+    "publishedAt": "2026-12-22T02:36:45+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "Source: NOAA〈New, experimental high-tide flooding outlook predicts up to 6 months ahead〉; summarised by TransBrief, not endorsed by NOAA",
+    "attribution": "Source: NOAA〈New, experimental high-tide flooding outlook predicts up to 6 months ahead〉; summarised by TransBrief, not endorsed by NOAA",
+    "licenseUrl": "https://www.noaa.gov/noaa-collections/photo-library"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-27-12",
+   "sourceIndex": 12,
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為歐盟對成員國的內部復甦撥款，與台灣沒有直接傳導路徑，不涉及台灣的市場與產業。",
+    "en": "This disbursement is an internal EU transfer to member states under its recovery fund, with no direct transmission path to Taiwan and no direct bearing on Taiwan's markets or industries."
+   },
+   "publishedAt": "2026-12-23T17:53:25+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "歐盟執委會撥款逾380億歐元 支持六國復甦與改革計畫",
+    "en": "European Commission Disburses over 38 Billion Euros to Six Countries for Recovery Plans"
+   },
+   "summary": {
+    "zh": "歐盟執委會12月23日向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支持各國復甦與韌性計畫中的關鍵投資與改革。",
+    "en": "The European Commission on December 23 disbursed more than 38 billion euros to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms in their national recovery and resilience plans."
+   },
+   "content": {
+    "zh": "歐盟執委會12月23日宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭及波蘭等6個成員國撥款逾380億歐元，資金來自歐盟的疫後復甦基金架構，用於支持各國復甦與韌性計畫中列定的關鍵投資與改革項目。\n\n這批款項將用於各國的綠色轉型、數位建設與經濟改革等優先領域，是歐盟以大規模共同資金支持成員國疫後復甦、維持整體經濟韌性計畫的一部分。各國依其核定的國家計畫推進投資與改革，歐盟則分批撥付資金支持。",
+    "en": "The European Commission announced on December 23 that it has disbursed more than 38 billion euros to six member states — Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland — under the European Union's post-pandemic recovery fund framework, supporting key investments and reforms set out in their national recovery and resilience plans.\n\nThe money will fund priorities such as the green transition, digital infrastructure and economic reforms, as part of the EU's effort to back member states' post-pandemic recovery with large-scale common funding and to sustain the bloc's overall economic resilience. Countries implement investments and reforms under their approved national plans while the Commission releases funding in stages."
+   },
+   "source": {
+    "id": "eu_commission",
+    "name": "European Commission",
+    "zh": "歐盟執委會",
+    "en": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "author": "European Commission",
+    "publishedAt": "2026-12-23T17:53:25+08:00",
+    "accessedAt": "2026-12-27T12:42:57+08:00",
+    "status": "verified",
+    "license": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "attribution": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  }
+ ],
+ "taiwanImpact": {
+  "security": "本版國際新聞未涉及台灣周邊的軍事或外交重大事件，對台灣周邊海空域安全沒有直接影響。",
+  "energy": "本版國際新聞未涉及能源市場重大變化，對台灣能源進口價格與電價沒有直接影響。",
+  "finance": "【直接影響】「紐西蘭南方黑鮪配額增加177公噸」經由南方黑鮪保育委員會的配額分配機制傳導，台灣遠洋漁業的捕撈配額與黑鮪出口安排連動；「歐盟執委會撥款逾380億歐元」屬歐盟內部復甦撥款，與台灣金融市場無直接傳導。",
+  "tech": "【間接影響】「美國推出實驗性高潮線洪水展望」的最長6個月預報方法，經由公開科學資料傳導，可供台灣氣象與水利單位發展本地潮汐洪水預報與沿海防災規劃參考。",
+  "conclusion": "本版國際新聞以社會、漁業與氣候議題為主：中國與巴西的經驗顯示，勞動市場性別平等與食品健康政策在各國都面臨制度挑戰，值得台灣在制定相關政策時借鏡；漁業配額與潮汐預報則與台灣的產業及防災直接相關。"
+ },
+ "taiwanImpactEn": {
+  "security": "This edition's international stories involve no major military or diplomatic event around Taiwan and have no direct impact on the security of Taiwan's surrounding sea and airspace.",
+  "energy": "This edition's international stories involve no major energy-market change and have no direct impact on Taiwan's energy import prices or electricity rates.",
+  "finance": "[Direct impact] New Zealand's additional 177-tonne southern bluefin tuna quota transmits through the CCSBT allocation mechanism, linking to Taiwan's distant-water fishing quotas and tuna exports; the European Commission's disbursement of over 38 billion euros is an internal EU transfer with no direct transmission to Taiwan's financial markets.",
+  "tech": "NOAA's experimental high-tide flooding outlook, with forecasts up to six months ahead, transmits through open scientific data and can inform Taiwan's own tidal-flood forecasting and coastal disaster-prevention planning.",
+  "conclusion": "This edition's international coverage centers on social, fisheries and climate issues: the Chinese and Brazilian cases show labor-market gender equality and food-health policy facing institutional challenges worldwide, offering lessons for Taiwan, while tuna quotas and tidal forecasting bear directly on Taiwan's industries and disaster preparedness."
+ },
+ "editionSize": "focused",
+ "degradedUsed": false,
+ "degradedCount": 0,
+ "degradedNote": "",
+ "fallbackUsed": false,
+ "fallbackCount": 0,
+ "fallbackNote": "本版 12 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。"
+}
