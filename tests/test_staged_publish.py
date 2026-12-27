@@ -627,5 +627,94 @@ class PushRaceTests(unittest.TestCase):
         self.assertNotIn("預排發布切換", log)
 
 
+class BackupRestoreTests(StagedPublishTests):
+    """全資料備份＋還原安全網（站主 2026-12-27 追加指示）。"""
+
+    def test_backup_snapshot_equals_pre_switch_formal(self):
+        self.assertEqual(self.prepare()[0], 0)
+        rc = sw.run_backup(self.root, DATE, SLOT)
+        self.assertEqual(rc, 0)
+        snap = self.root / "backups" / "2026-12-27-0700"
+        for name in prep.DATA_FILES:
+            self.assertTrue((snap / name).exists(), name)
+            self.assertEqual((snap / name).read_bytes(),
+                             (self.root / name).read_bytes(), name)
+        # 切換後：根目錄是新版、快照仍是切換前的正式版
+        self.assertEqual(sw.run_switch(self.root, DATE, SLOT), 0)
+        snap_news = json.loads((snap / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(snap_news["updatedAt"], FORMAL_UPDATED)
+        formal_now = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(formal_now["updatedAt"], PENDING_UPDATED)
+
+    def test_backup_skipped_when_nothing_to_switch(self):
+        # 沒有 pending 就不會切換 → 不建立備份、不產生雜訊 commit
+        rc = sw.run_backup(self.root, DATE, SLOT)
+        self.assertEqual(rc, 0)
+        self.assertFalse((self.root / "backups").exists())
+
+    def test_backup_same_slot_not_overwritten(self):
+        status1, dest = sw.make_backup(self.root, DATE, SLOT)
+        self.assertEqual(status1, "created")
+        # 根目錄之後被改動，同版次再備份也不覆蓋第一份（切換前狀態）
+        write_json(self.root / "news.json",
+                   make_payload(DATE, "2026-12-27T06:00:00+08:00"))
+        status2, _ = sw.make_backup(self.root, DATE, SLOT)
+        self.assertEqual(status2, "exists")
+        snap_news = json.loads((dest / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(snap_news["updatedAt"], FORMAL_UPDATED)
+
+    def test_backup_retention_pruning(self):
+        backups = self.root / "backups"
+        for day in range(10, 25):  # 15 份舊快照：2026-12-10 ~ 2026-12-24
+            d = backups / f"2026-12-{day}-0700"
+            d.mkdir(parents=True)
+            write_json(d / "news.json", self.formal)
+        self.assertEqual(self.prepare()[0], 0)
+        rc = sw.run_backup(self.root, DATE, SLOT)
+        self.assertEqual(rc, 0)
+        remaining = sorted(p.name for p in backups.iterdir() if p.is_dir())
+        self.assertEqual(len(remaining), 14)  # 15 舊 + 1 新 → 修剪到 14
+        self.assertIn("2026-12-27-0700", remaining)
+        self.assertNotIn("2026-12-10-0700", remaining)
+        self.assertNotIn("2026-12-11-0700", remaining)
+        self.assertIn("2026-12-12-0700", remaining)
+
+    def test_restore_returns_to_snapshot_and_snapshots_current(self):
+        self.assertEqual(self.prepare()[0], 0)
+        self.assertEqual(sw.run_backup(self.root, DATE, SLOT), 0)
+        self.assertEqual(sw.run_switch(self.root, DATE, SLOT), 0)
+        formal_now = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(formal_now["updatedAt"], PENDING_UPDATED)
+        # 還原回快照（切換前狀態）
+        moment = dt.datetime(2026, 12, 27, 9, 0, 0, tzinfo=TZ)
+        rc = sw.run_restore(self.root, "backups/2026-12-27-0700", now=moment)
+        self.assertEqual(rc, 0)
+        restored = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(restored["updatedAt"], FORMAL_UPDATED)
+        # 還原前現況（新版）已被拍成 pre-restore 快照，退路還在
+        pre = self.root / "backups" / "2026-12-27-pre-restore-090000"
+        self.assertTrue((pre / "news.json").exists())
+        pre_news = json.loads((pre / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(pre_news["updatedAt"], PENDING_UPDATED)
+
+    def test_restore_invalid_snapshot_refused(self):
+        snap = self.root / "backups" / "2026-12-27-0700"
+        snap.mkdir(parents=True)
+        bad = make_payload(DATE, FORMAL_UPDATED)
+        del bad["hook"]  # validate 必要欄位
+        write_json(snap / "news.json", bad)
+        rc = sw.run_restore(self.root, "backups/2026-12-27-0700")
+        self.assertEqual(rc, 1)
+        formal_now = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(formal_now["updatedAt"], FORMAL_UPDATED)
+        # 驗不過就直接拒絕：不拍 pre-restore 快照、不動根目錄
+        self.assertEqual([p.name for p in (self.root / "backups").iterdir()],
+                         ["2026-12-27-0700"])
+
+    def test_restore_outside_backups_refused(self):
+        rc = sw.run_restore(self.root, "pending")
+        self.assertEqual(rc, 1)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -38,6 +38,18 @@ push 前最後一刻對遠端內容再比一次。push 被拒就重跑 fetch-比
   備援切換與手動重觸發靠這條。
 - 資料損壞（manifest 損毀、雜湊不符、驗證不過、日期在未來）→
   exit 1，讓 workflow 的失敗通知開 Issue。
+
+全資料備份＋還原（最後防線，與基底雜湊的「預防」並存）：
+- `--backup` 模式：先跑同一套複驗，只有確定會真切換時，才把正式版
+  當下全部資料檔快照進 backups/<YYYY-MM-DD>-<slot如0700>/，並修剪
+  只留最近 14 份。workflow 以獨立 backup commit 先推上 main、再進行
+  切換 commit（歷史順序固定 backup → switch）。同版次快照已存在時
+  不覆蓋——第一份才是真正的切換前狀態。
+- `--restore <備份目錄>` 模式：先驗證快照的 news.json（不過就不
+  還原、報錯），再把「還原前的現況」拍一份 pre-restore 快照，才把
+  快照資料檔複製回根目錄（快照沒有的資料檔從根目錄刪除，回到快照
+  當時狀態），最後對還原結果再驗一次。本模式只動檔案、不做 git
+  操作，commit／push 由操作者接著處理。
 """
 from __future__ import annotations
 
@@ -339,6 +351,194 @@ def push_switch(root: Path, manifest: dict[str, Any], *,
     return "failed", f"推送連續 {attempts} 次被拒，切換 commit 未推送。"
 
 
+BACKUP_DIR_NAME = "backups"
+KEEP_BACKUPS = 14
+
+
+def backup_dir_name(date_str: str, slot: str) -> str:
+    return f"{date_str}-{slot.replace(':', '')}"
+
+
+def prune_backups(root: Path, keep: int = KEEP_BACKUPS) -> list[str]:
+    """backups/ 只留最近 keep 份（以目錄名排序＝時間序），刪更舊的。"""
+    backups_dir = Path(root) / BACKUP_DIR_NAME
+    if not backups_dir.is_dir():
+        return []
+    dirs = sorted((p for p in backups_dir.iterdir() if p.is_dir()),
+                  key=lambda p: p.name)
+    removed: list[str] = []
+    for path in dirs[:max(0, len(dirs) - keep)]:
+        shutil.rmtree(path)
+        removed.append(path.name)
+    return removed
+
+
+def make_backup(root: Path, date_str: str, slot: str, *,
+                keep: int = KEEP_BACKUPS,
+                dir_name: str | None = None) -> tuple[str, Path]:
+    """把根目錄當下全部資料檔快照進 backups/<dir_name>/。
+
+    回傳 (status, dest)：status 為 "created"、"exists"（同版次快照
+    已存在，不覆蓋——第一份才是切換前狀態）、"empty"（根目錄沒有
+    任何資料檔可備）。每次呼叫後順手修剪到最近 keep 份。
+    """
+    root = Path(root)
+    dest = root / BACKUP_DIR_NAME / (dir_name or backup_dir_name(date_str, slot))
+    if dest.is_dir() and any((dest / name).exists() for name in DATA_FILE_NAMES):
+        prune_backups(root, keep)
+        return "exists", dest
+    copied: list[str] = []
+    for name in DATA_FILE_NAMES:
+        source = root / name
+        if source.exists():
+            dest.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, dest / name)
+            copied.append(name)
+    if not copied:
+        return "empty", dest
+    prune_backups(root, keep)
+    return "created", dest
+
+
+def git_commit_backup(root: Path, date_str: str, slot: str) -> bool:
+    """把 backups/ 的新增／修剪提交到 git（不推送）。"""
+    root = Path(root)
+    subprocess.run(["git", "add", "--", BACKUP_DIR_NAME],
+                   cwd=str(root), check=True)
+    quiet = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=str(root))
+    if quiet.returncode == 0:
+        print("INFO: 備份沒有需要提交的變更。")
+        return False
+    message = f"chore: 預排發布切換前備份 {slot} 版（{date_str}）"
+    subprocess.run(["git", "commit", "-m", message], cwd=str(root), check=True)
+    print(f"INFO: 已提交備份 commit：{message}")
+    return True
+
+
+def push_plain_commit(root: Path, *, branch: str, base_sha: str,
+                      attempts: int = 2) -> tuple[str, str]:
+    """備份 commit 專用推送：它只動 backups/、不動資料檔，遠端就算
+    已推進也可安全 rebase；衝突或連續被拒才算失敗。"""
+    root = Path(root)
+    known_remote = base_sha
+    for _ in range(attempts):
+        fetch = _git(root, "fetch", "origin", branch)
+        if fetch.returncode != 0:
+            return "failed", f"git fetch 失敗：{fetch.stderr.strip()[:200]}"
+        remote = _git(root, "rev-parse", f"origin/{branch}")
+        if remote.returncode != 0:
+            return "failed", "無法取得遠端分支 SHA。"
+        remote_sha = remote.stdout.strip()
+        if remote_sha != known_remote:
+            rebase = _git(root, "rebase", f"origin/{branch}")
+            if rebase.returncode != 0:
+                _git(root, "rebase", "--abort")
+                return "failed", "備份 commit rebase 衝突，停止推送。"
+            known_remote = remote_sha
+        push = _git(root, "push", "origin", f"HEAD:{branch}")
+        if push.returncode == 0:
+            return "pushed", "備份 commit 已推送。"
+    return "failed", f"備份推送連續 {attempts} 次被拒。"
+
+
+def run_backup(root: Path, date_str: str, slot: str, *,
+               commit: bool = False, push: bool = False,
+               branch: str | None = None) -> int:
+    """切換前備份：複驗確定會真切換，才拍快照（＋commit／push）。
+
+    不會切換（skip）時不備份、回 0；複驗 reject 回 1；根目錄無資料
+    檔可備（安全網不存在）回 1——備份沒到位就不准切換。
+    """
+    root = Path(root)
+    action, message = evaluate(root, date_str, slot)
+    print(f"[{action}] {message}")
+    if action == "reject":
+        return 1
+    if action == "skip":
+        print("INFO: 本次不會切換，不建立備份。")
+        return 0
+    status, dest = make_backup(root, date_str, slot)
+    print(f"[backup:{status}] 快照位置：{dest}")
+    if status == "empty":
+        print("[reject] 根目錄沒有任何資料檔可備份，安全網不存在，停止。")
+        return 1
+    if commit:
+        base_sha = None
+        if push:
+            head = _git(root, "rev-parse", "HEAD")
+            if head.returncode != 0:
+                print("[reject] 無法記錄起始版本，拒絕推送備份。")
+                return 1
+            base_sha = head.stdout.strip()
+        committed = git_commit_backup(root, date_str, slot)
+        if push and committed:
+            branch_name = branch or os.environ.get("GITHUB_REF_NAME") or "main"
+            outcome, push_message = push_plain_commit(
+                root, branch=branch_name, base_sha=base_sha or "")
+            print(f"[{outcome}] {push_message}")
+            return 0 if outcome == "pushed" else 1
+    return 0
+
+
+def run_restore(root: Path, backup_ref: str, *,
+                now: dt.datetime | None = None) -> int:
+    """把 backups/<目錄> 的快照還原回根目錄（只動檔案，不做 git）。
+
+    順序：驗證快照→拍還原前現況快照→複製回根目錄→再驗一次。
+    """
+    root = Path(root)
+    candidate = Path(backup_ref)
+    if not candidate.is_absolute():
+        candidate = root / candidate
+    candidate = candidate.resolve()
+    backups_root = (root / BACKUP_DIR_NAME).resolve()
+    if candidate.parent != backups_root or not candidate.is_dir():
+        print(f"[reject] 還原來源必須是 backups/ 底下的快照目錄：{backup_ref}")
+        return 1
+    payload = load_json(candidate / "news.json")
+    if not isinstance(payload, dict):
+        print("[reject] 快照缺 news.json 或無法解析，不還原。")
+        return 1
+    import validate_news
+    errors = validate_news.validate(payload)
+    if errors:
+        print("[reject] 快照 news.json 未通過驗證，不還原："
+              + "；".join(errors[:5]))
+        return 1
+    moment = now or dt.datetime.now(TZ_TPE)
+    stamp = (f"{moment.strftime('%Y-%m-%d')}-pre-restore-"
+             f"{moment.strftime('%H%M%S')}")
+    status, dest = make_backup(root, moment.strftime("%Y-%m-%d"), "",
+                                dir_name=stamp)
+    if status == "empty":
+        print("[reject] 根目錄現況無法快照（沒有資料檔），不還原。")
+        return 1
+    print(f"[backup:{status}] 還原前現況快照：{dest}")
+    for name in DATA_FILE_NAMES:
+        source = candidate / name
+        target = root / name
+        if source.exists():
+            tmp_target = root / f".tmp_restore_{name}"
+            shutil.copy2(source, tmp_target)
+            os.replace(tmp_target, target)
+        else:
+            # 快照當時沒有這個檔：還原＝根目錄也不該有。
+            target.unlink(missing_ok=True)
+    restored = load_json(root / "news.json")
+    if not isinstance(restored, dict):
+        print("[reject] 還原後 news.json 無法解析（現況快照在 "
+              f"{dest}，可用它再還原回來）。")
+        return 1
+    errors = validate_news.validate(restored)
+    if errors:
+        print("[reject] 還原後 news.json 未通過驗證（現況快照在 "
+              f"{dest}）：" + "；".join(errors[:5]))
+        return 1
+    print(f"PASS: 已還原 {candidate.name} 到根目錄；"
+          f"還原前現況保存在 {dest}。")
+    return 0
+
+
 def run_switch(root: Path, date_str: str, slot: str, *,
                dry_run: bool = False, commit: bool = False,
                push: bool = False, branch: str | None = None) -> int:
@@ -392,6 +592,10 @@ def main(argv: list[str] | None = None) -> int:
                         help="提交後依競態程序推送到遠端（implies --commit）")
     parser.add_argument("--branch", default=None,
                         help="推送目標分支（預設 GITHUB_REF_NAME 或 main）")
+    parser.add_argument("--backup", action="store_true",
+                        help="切換前備份模式：複驗確定會切換才拍正式版快照")
+    parser.add_argument("--restore", default=None, metavar="BACKUP_DIR",
+                        help="還原模式：把指定快照目錄的資料檔複製回根目錄")
     args = parser.parse_args(argv)
 
     now = dt.datetime.now(TZ_TPE)
@@ -400,6 +604,12 @@ def main(argv: list[str] | None = None) -> int:
     if not slot:
         import edition_ops
         slot = edition_ops.slot_for_hour(now.hour)
+    if args.restore:
+        return run_restore(Path(args.root), args.restore)
+    if args.backup:
+        return run_backup(Path(args.root), date_str, slot,
+                          commit=args.commit or args.push,
+                          push=args.push, branch=args.branch)
     return run_switch(Path(args.root), date_str, slot,
                       dry_run=args.dry_run,
                       commit=args.commit or args.push,
