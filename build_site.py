@@ -676,7 +676,7 @@ def render_guides(data: dict) -> str:
 <p class="row-meta"><span class="region-tag">民生指南</span><span>{GUIDE_DATE_LABEL}</span></p>
 <h3><a href="guide-1.html">{esc(GUIDE_TITLE)}</a></h3>
 <p class="row-summary">{esc(GUIDE_SUMMARY)}</p>
-<a class="eg-read" href="guide-1.html"><span class="eg-read-text">閱讀全文</span><span class="eg-read-arrow" aria-hidden="true">↓</span></a>
+<a class="eg-read" href="guide-1.html"><span class="eg-read-text">閱讀全文</span></a>
 {lic}<p class="row-actions"><span class="source-name">{esc(GUIDE_SOURCE_NAME)}</span></p>
 </div></article>
 </section>
