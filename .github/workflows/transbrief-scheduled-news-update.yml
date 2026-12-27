@@ -72,8 +72,8 @@ jobs:
                       updated = updated.replace(tzinfo=taipei)
                   if updated >= cutoff:
                       skip = "true"
-                   print(f"本版已於 {updated.isoformat()} 更新 (抓取時刻 {cutoff.isoformat()})，補跑略過，避免重複。")
-                            else:
+                      print(f"本版已於 {updated.isoformat()} 更新 (抓取時刻 {cutoff.isoformat()})，補跑略過，避免重複。")
+                 else:
                       print(f"本版尚未更新 (上次 {updated.isoformat()}，抓取時刻 {cutoff.isoformat()})，執行補跑。")
               except Exception as exc:
                   print(f"無法讀取 news.json updatedAt ({exc})，照常執行補跑。")
