@@ -48,6 +48,11 @@ APPROVED_SOURCE_HOSTS = {
     # 2026-12-28 batch 2B: Treasury (public domain), Japan MOF
     # (PDL 1.0), ECB (yellow, facts only).
     "treasury.gov", "mof.go.jp", "ecb.europa.eu",
+    # 2026-12-28 batch 2C: EEA (CC BY), DfE/DCMS (OGL v3.0, gov.uk
+    # already listed), NSF (public domain text), Japan Sports Agency
+    # and Agency for Cultural Affairs (PDL 1.0), BPA (yellow).
+    "eea.europa.eu", "nsf.gov", "mext.go.jp", "bunka.go.jp",
+    "bundesregierung.de",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }
