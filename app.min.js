@@ -204,13 +204,37 @@
     el.addEventListener('click', async () => {
       const payload = { title: el.dataset.shareTitle || document.title, url: location.href };
       const original = el.textContent;
-      if (navigator.share) { try { await navigator.share(payload); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+      const feedback = (msg) => { el.textContent = msg; setTimeout(() => { el.textContent = original; }, 2500); };
+      // 系統分享的無聲失敗對策（2026-12-28 實機點測：民生指南三頁分享鈕皆
+      // 「按了沒反應」）：有些 App 內嵌瀏覽器（WebView）的 navigator.share
+      // 會在分享面板根本沒出現時立刻以 AbortError 拒絕，或永遠不回應，
+      // 舊寫法兩種情況都靜默返回。改為：canShare 先驗；300ms 內 AbortError
+      // 視為面板沒出現、1500ms 未回應視為掛住，皆改走複製＋文字回饋；
+      // 超過 300ms 的 AbortError 才是使用者真的取消面板，維持靜默。
+      let canShare = false;
+      if (navigator.share) {
+        try { canShare = !navigator.canShare || navigator.canShare(payload); }
+        catch { canShare = false; }
+      }
+      if (canShare) {
+        const started = Date.now();
+        const sharePromise = navigator.share(payload);
+        sharePromise.catch(() => {});
+        try {
+          await Promise.race([
+            sharePromise,
+            new Promise((_, reject) => setTimeout(() => reject(new Error('share-timeout')), 1500)),
+          ]);
+          return;
+        } catch (e) {
+          if (e && e.name === 'AbortError' && Date.now() - started > 300) return;
+        }
+      }
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(payload.url);
         else { const ta=document.createElement('textarea'); ta.value=payload.url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
-        el.textContent = '連結已複製';
-      } catch { el.textContent = '複製失敗，請複製網址'; }
-      setTimeout(() => { el.textContent = original; }, 2000);
+        feedback('連結已複製');
+      } catch { feedback('複製失敗，請複製網址'); }
     });
   });
 })();
