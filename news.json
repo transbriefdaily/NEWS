@@ -1,242 +1,30 @@
 {
- "editionDate": "2026-12-27",
+ "editionDate": "2026-12-28",
  "timezone": "Asia/Taipei",
  "updateSchedule": [
   "07:00",
   "12:00",
   "18:00"
  ],
- "updatedAt": "2026-12-27T23:58:14+08:00",
- "date": "2026-12-27",
- "hook": "本版重點：2027年勞動新制元旦上路 最低工資月薪調高至3萬900元 約220萬名勞工受惠；基隆港郵輪旅客今年突破100萬人次 建港140年來首度破百萬；歐盟執委會主席馮德萊恩：飛彈飛越芬蘭領土 是歐洲領空再一次遭侵犯。",
+ "updatedAt": "2026-12-28T06:45:03+08:00",
+ "date": "2026-12-28",
+ "hook": "本版重點：2027年元旦起9項利民便民措施上路，綜合所得稅免稅額調高至10萬1000元；英國發表聲明力挺芬蘭，譴責俄羅斯飛彈侵犯領空；新生兒從母姓比率達6.5%，再創新高。",
  "newsList": [
   {
-   "id": "2026-12-27-1",
-   "sourceIndex": 1,
-   "sourceId": "mol",
+   "id": "2026-12-28-1",
+   "sourceIndex": 20,
+   "sourceId": "mof",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "全台約220萬名領最低工資的勞工元旦起加薪，雇主須同步調整薪資與勞保投保級距；家有新生兒的受僱者可運用延長的產假與陪產假，失業勞工則能更快領到給付。",
-    "en": "About 2.2 million minimum-wage workers get a raise from January 1, and employers must adjust pay and labor-insurance brackets accordingly; new parents gain longer maternity and paternity leave, and unemployed workers can receive benefits sooner."
-   },
-   "publishedAt": "2026-12-23T23:30:39+08:00",
-   "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
-   },
-   "title": {
-    "zh": "2027年勞動新制元旦上路 最低工資月薪調高至3萬900元 約220萬名勞工受惠",
-    "en": "Taiwan's 2027 Labor Rules Start January 1: Minimum Wage Rises to NT$30,900, Covering 2.2 Million Workers"
-   },
-   "summary": {
-    "zh": "勞動部公布2027年勞動新制：最低工資連續11年調漲，月薪3萬900元、時薪205元；產假延長為14週、陪產檢及陪產假14日，育嬰留職停薪可請到子女8歲，失業給付等待期縮短為7日。",
-    "en": "Taiwan's Ministry of Labor has announced the labor rules taking effect in 2027: the minimum wage rises for an 11th straight year to NT$30,900 a month and NT$205 an hour, maternity leave extends to 14 weeks, and parental leave can be taken until a child turns eight."
-   },
-   "content": {
-    "zh": "勞動部公布2027年1月1日起上路的勞動新制。最低工資連續第11年調漲，每月最低工資調升為新臺幣3萬900元、每小時205元，約220萬名本國勞工受惠；外送員每筆訂單基本報酬保障也同步由45元調升為47.1元。\n\n育兒保障同步升級：產假由8週延長為14週，陪產檢及陪產假延長為14日，育嬰留職停薪的子女年齡放寬到8歲以下，新增假別的薪資由雇主給付後可向勞動部申請全額補助。此外，失業給付等待期由14日縮短為7日，提早就業獎助津貼提高為未領金額的60%，並擴大職場有害物監測與危險作業通報新制。",
-    "en": "The Ministry of Labor has announced the labor rules taking effect on January 1, 2027. The minimum wage rises for the 11th consecutive year, to NT$30,900 per month and NT$205 per hour, covering about 2.2 million Taiwanese workers; the guaranteed base pay per delivery order also rises from NT$45 to NT$47.1.\n\nFamily benefits expand at the same time: maternity leave grows from 8 to 14 weeks, paternity and prenatal-checkup leave reach 14 days, and parental leave can be taken until a child is under eight, with employers able to claim full reimbursement for the newly added leave. The waiting period for unemployment benefits shortens from 14 to 7 days, and the early reemployment allowance rises to 60 percent of unpaid benefits."
-   },
-   "source": {
-    "id": "mol",
-    "name": "勞動部",
-    "zh": "勞動部",
-    "en": "Ministry of Labor",
-    "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
-    "author": "勞動部",
-    "publishedAt": "2026-12-23T23:30:39+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-2",
-   "sourceIndex": 2,
-   "sourceId": "moi",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344118",
-   "zone": "taiwan",
-   "importance": 4,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "郵輪旅客登岸後在基隆與北台灣的餐飲、交通與購物消費直接受惠；近期要從基隆港搭郵輪出國或返台的民眾，通關時間縮短，行程安排更寬裕。",
-    "en": "Cruise visitors' spending flows directly to restaurants, transport and shops in Keelung and northern Taiwan; travelers sailing from or returning to Keelung will spend less time at immigration and have more time ashore."
-   },
-   "publishedAt": "2026-12-25T10:00:00+08:00",
-   "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
-   },
-   "title": {
-    "zh": "基隆港郵輪旅客今年突破100萬人次 建港140年來首度破百萬",
-    "en": "Keelung Port Cruise Passengers Top 1 Million in a Year for the First Time in 140 Years"
-   },
-   "summary": {
-    "zh": "移民署表示，基隆港國際郵輪旅客今年突破100萬人次，是建港140年來首度單年度破百萬；外籍郵輪旅客全面開放自動查驗通關，排隊時間縮短約40%，大型郵輪可在3小時內完成逾3,000名旅客入境查驗。",
-    "en": "Cruise passengers through Keelung Port passed 1 million this year, the first time in the port's 140-year history, the National Immigration Agency said; automated gates have cut queuing time by about 40 percent, and a large ship's 3,000-plus passengers can now clear immigration within three hours."
-   },
-   "content": {
-    "zh": "移民署表示，今（2026）年基隆港國際郵輪旅客突破100萬人次，創下建港140年來首度單年度郵輪旅客破百萬的紀錄，12月12日來自日本千葉縣的旅客成為今年第100萬名郵輪旅客，展現台灣郵輪觀光的成長動能。\n\n因應郵輪大型化與航班加密，移民署自今年6月起全面開放搭乘同一艘國際郵輪入出境的外籍旅客使用自動查驗通關系統，排隊等候時間縮短約40%，並簡化人工查驗的生物特徵辨識程序；透過彈性調度與限時查驗機制，不到3小時即可完成逾3,000名旅客的入境查驗，讓旅客把時間留給台灣的美食與美景。",
-    "en": "International cruise passengers through Keelung Port have topped 1 million this year, the first single-year total above that mark in the port's 140-year history, the National Immigration Agency said. A visitor from Chiba, Japan, became the millionth cruise passenger on December 12, marking the milestone.\n\nTo handle larger ships and denser schedules, the agency since June has let all foreign passengers arriving and departing on the same cruise ship use automated e-Gates, cutting queuing time by about 40 percent, and has streamlined manual biometric checks. With flexible staffing and time-boxed inspection, more than 3,000 passengers from one large ship can clear immigration in under three hours."
-   },
-   "source": {
-    "id": "moi",
-    "name": "內政部",
-    "zh": "內政部",
-    "en": "Ministry of the Interior",
-    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344118",
-    "author": "內政部",
-    "publishedAt": "2026-12-25T10:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：內政部（2026）〈基隆港郵輪旅客年度首破百萬 移民署智慧科技與跨機關協作打造國門新體驗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：內政部（2026）〈基隆港郵輪旅客年度首破百萬 移民署智慧科技與跨機關協作打造國門新體驗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-3",
-   "sourceIndex": 3,
-   "sourceId": "moi",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344110",
-   "zone": "taiwan",
-   "importance": 4,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "各縣市人行道改善工程持續施工，民眾步行與學童通學環境逐步改善；住家周邊若有道路施工，管線協調可減少同一路段重複開挖的次數與時間。",
-    "en": "Sidewalk upgrades continue across Taiwan, gradually improving walking routes for residents and schoolchildren; coordinated pipeline scheduling should also mean fewer repeated digs on the same streets near people's homes."
-   },
-   "publishedAt": "2026-12-24T11:59:00+08:00",
-   "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
-   },
-   "title": {
-    "zh": "內政部投入157億元推動行人安全 已核定875件人行道改善工程",
-    "en": "Interior Ministry Puts NT$15.76 Billion into Pedestrian Safety with 875 Approved Projects"
-   },
-   "summary": {
-    "zh": "內政部自2023年起推動永續提升人行安全計畫，累計核定875件工程、補助157.6億元，協助地方改善人行道與步行環境；24日並舉行考評頒獎，表揚行人安全、道路養護與管線管理的績優團隊。",
-    "en": "Since 2023 the Ministry of the Interior has approved 875 pedestrian-safety projects with NT$15.76 billion in subsidies to help local governments improve sidewalks and walking environments; it honored top-performing teams in pedestrian safety, road maintenance and utility-pipeline management on December 24."
-   },
-   "content": {
-    "zh": "內政部24日舉辦行人安全、道路養護及公共設施管線管理3項考評頒獎典禮。內政部表示，自2023年起推動「永續提升人行安全計畫」，截至今年12月中已累計核定875件工程，核定補助經費共157.6億元，協助地方政府改善道路設施與步行環境，讓行人安全成為道路規劃的優先考量。\n\n內政部舉例，新北市三重區大同公園周邊與基隆市中正路的人行道改善，都靠里長居中與住戶、商家溝通才順利推動；全國22縣市也已建置管線挖掘管理系統，協調各管線單位的施工時程，減少同一路段反覆開挖。內政部表示，將持續提供經費與法規支持，與地方共同改善市區道路及無障礙通行環境。",
-    "en": "The Ministry of the Interior held an awards ceremony on December 24 for pedestrian safety, road maintenance and utility-pipeline management. Under its sustainable pedestrian-safety program running since 2023, the ministry had approved 875 projects and NT$15.76 billion in subsidies by mid-December, helping local governments improve road facilities and walking environments.\n\nSidewalk projects near Datong Park in New Taipei's Sanchong District and on Keelung's Zhongzheng Road moved forward only after borough chiefs mediated with residents and shops, the ministry noted. All 22 cities and counties now run pipeline-excavation management systems that coordinate digging schedules to reduce repeated roadworks, and the ministry pledged continued funding and legal support for barrier-free streets."
-   },
-   "source": {
-    "id": "moi",
-    "name": "內政部",
-    "zh": "內政部",
-    "en": "Ministry of the Interior",
-    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344110",
-    "author": "內政部",
-    "publishedAt": "2026-12-24T11:59:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：內政部（2026）〈內政部投入157億推動行人安全 肯定第一線協調付出 表揚行人安全、道路養護及管線管理績優團隊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：內政部（2026）〈內政部投入157億推動行人安全 肯定第一線協調付出 表揚行人安全、道路養護及管線管理績優團隊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-4",
-   "sourceIndex": 4,
-   "sourceId": "cbc",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-197408-29f19-1.html",
-   "zone": "taiwan",
-   "importance": 3,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "貨幣供給與放款數據是央行利率決策的參考背景，與房貸、企業貸款的利率環境相關；外資動向同時牽動台幣匯率與台股資金面，投資人可留意後續月份數據。",
-    "en": "Money-supply and lending figures form the backdrop for the central bank's rate decisions and thus mortgage and business-loan costs; foreign fund flows also move the Taiwan dollar and liquidity in local stocks."
-   },
-   "publishedAt": "2026-12-23T08:00:00+08:00",
-   "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
-   },
-   "title": {
-    "zh": "11月廣義貨幣供給年增率降至6.10% 中央銀行：主因外資淨匯出",
-    "en": "Broad Money Growth Eased to 6.10 Percent in November on Foreign Fund Outflows, Central Bank Says"
-   },
-   "summary": {
-    "zh": "中央銀行公布今年11月金融情況：廣義貨幣供給年增率降至6.10%，主因是外資淨匯出；全體貨幣機構放款與投資年增率則上升為10.50%，主要來自對公營事業及政府債權增加。",
-    "en": "Taiwan's central bank reported that broad money (M2) grew 6.10 percent year on year in November, slowing mainly because foreign investors moved funds out, while lending and investment by monetary institutions rose 10.50 percent, led by claims on public enterprises and government."
-   },
-   "content": {
-    "zh": "中央銀行23日公布今年11月金融情況。日平均貨幣總計數方面，狹義貨幣年增率下降為4.69%，廣義貨幣年增率下降為6.10%，央行指出，廣義貨幣年增率下降主要係外資淨匯出；累計今年1至11月，狹義與廣義貨幣平均年增率分別為7.33%及6.67%。\n\n放款面則持續成長：11月底全體貨幣機構放款與投資年增率由上月底的10.26%上升為10.50%，主要係對公營事業及政府債權年增率上升；若加計人壽保險公司並調整催收款與轉銷呆帳，全體金融機構放款與投資年增率為8.64%，同樣高於上月底水準。",
-    "en": "The central bank released November's monetary data on December 23. Average narrow money (M1B) grew 4.69 percent year on year and broad money (M2) grew 6.10 percent, with the bank attributing M2's slowdown mainly to net outflows by foreign investors; for the first 11 months of the year, M1B and M2 averaged 7.33 and 6.67 percent growth.\n\nCredit kept expanding: lending and investment by monetary institutions rose 10.50 percent year on year at the end of November, up from 10.26 percent a month earlier, driven by claims on public enterprises and government. Including life insurers and adjustments for overdue loans and write-offs, growth across all financial institutions was 8.64 percent."
-   },
-   "source": {
-    "id": "cbc",
-    "name": "中央銀行",
-    "zh": "中央銀行",
-    "en": "Central Bank",
-    "url": "https://www.cbc.gov.tw/tw/cp-302-197408-29f19-1.html",
-    "author": "中央銀行",
-    "publishedAt": "2026-12-23T08:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：中央銀行（2026）〈115年11月金融情況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：中央銀行（2026）〈115年11月金融情況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-5",
-   "sourceIndex": 5,
-   "sourceId": "mof",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=e14e35feccad4e1089a986987ac8e854",
-   "zone": "taiwan",
-   "importance": 3,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "元旦連假有進出口貨物、國際郵包或園區出貨需求的廠商與民眾，可照常在高雄關辦理通關，不必等到連假結束；海空運旅客通關則按船班、航班時間正常辦理。",
-    "en": "Exporters, importers and park-based companies with shipments over the New Year holiday can clear goods at Kaohsiung as usual instead of waiting for the break to end; sea and air passenger clearance follows ship and flight schedules."
+    "zh": "2027年5月申報115年度綜合所得稅時，免稅額與扣除額全面調高，多數受薪家庭可少繳稅款；有資產傳承安排的家庭，遺產稅與贈與稅免稅額提高自2027年發生的案件適用，民眾可提前盤點全年所得與扣除額憑證。",
+    "en": "When 2026 income is filed in May 2027, higher exemptions and deductions will cut most salary earners' tax bills; families planning asset transfers also gain from higher estate and gift tax exemptions for cases arising in 2027."
    },
    "publishedAt": "2026-12-24T08:00:00+08:00",
    "category": {
@@ -244,29 +32,29 @@
     "en": "Finance & trade"
    },
    "title": {
-    "zh": "元旦連假高雄關通關不打烊 進出口貨物每日受理至下午4時30分",
-    "en": "Kaohsiung Customs Keeps Clearance Open Through the New Year Holiday"
+    "zh": "2027年元旦起9項利民便民措施上路 綜合所得稅免稅額調高至10萬1000元",
+    "en": "Nine Taxpayer-Friendly Measures Start January 1, 2027: Personal Exemption Rises to NT$101,000"
    },
    "summary": {
-    "zh": "財政部高雄關表示，元旦連假1月1日至3日照常派員辦理進出口貨物、旅客及郵包通關；進出口貨物每日上午8時30分至下午4時30分受理，假期內查驗視同正常辦公時間，免收特別驗貨費。",
-    "en": "Kaohsiung Customs will staff import and export cargo, passenger and postal clearance through the January 1-3 New Year holiday, the Ministry of Finance said; cargo clearance runs 8:30 a.m. to 4:30 p.m. daily, and inspections during the holiday count as regular hours with no special inspection fee."
+    "zh": "財政部宣布2027年1月1日起實施9項利民便民措施：每人基本生活費調高至22萬元、綜合所得稅免稅額調高至10萬1000元、遺產稅免稅額升至1492萬元，並延長債券證券交易稅停徵、避免跨境所得重複課稅，減輕民眾負擔。",
+    "en": "Taiwan's Ministry of Finance will roll out nine taxpayer-friendly measures on January 1, 2027, including a higher basic living expense allowance of NT$220,000, a personal exemption of NT$101,000 and an estate-tax exemption of NT$14.92 million."
    },
    "content": {
-    "zh": "財政部關務署高雄關表示，為配合廠商及民眾通關需要，2027年元旦連續假期1月1日至3日仍派員辦理進出口貨物、旅客及郵包通關業務；連假前一日（12月31日）的一般進出口通關案件，除特殊案件外均於當日處理完畢。\n\n連假期間進出口貨物通關每日上午8時30分至下午4時30分受理，無需事先申請，查驗視同正常辦公時間、免徵特別驗貨費；儀檢作業集中於74號碼頭第5貨櫃中心，郵包通關配合郵局時間於1月1日辦理，嘉南分關轄內科技與科學園區業者則須於連假前一日下午4時前書面通知需求。",
-    "en": "Kaohsiung Customs, under the Ministry of Finance's Customs Administration, said it will keep officers on duty through the January 1-3 New Year holiday for cargo, passenger and postal clearance, and that regular import and export cases filed on December 31 will be completed the same day except for special cases.\n\nDuring the holiday, cargo clearance is accepted daily from 8:30 a.m. to 4:30 p.m. without prior application, and inspections are treated as regular working hours with no special inspection fee. Container scanning is concentrated at the Fifth Container Center at Pier 74, postal clearance follows post-office hours on January 1, and companies in the technology and science parks under the Jianan branch must notify customs in writing by 4 p.m. on December 31."
+    "zh": "財政部公布自2027年1月1日起實施9項利民便民措施。與民眾最相關的是稅額調整：每人基本生活所需費用調高為22萬元，綜合所得稅免稅額由9萬7000元調高至10萬1000元，標準扣除額單身者調高至13萬6000元、有配偶者27萬2000元，薪資所得及身心障礙特別扣除額調高至22萬7000元，2027年5月報稅時適用。\n\n遺產稅免稅額由1333萬元調高至1492萬元、贈與稅免稅額由244萬元調高至273萬元；公司債、金融債券與債券基金的證券交易稅停徵延長10年，與新加坡、吐瓦魯的所得稅協定新約也自元旦起適用，避免跨境所得重複課稅。另有柴油車汰舊換新減徵貨物稅延長等項目，部分仍待立法院三讀通過。",
+    "en": "The Ministry of Finance says nine measures take effect on January 1, 2027. The changes closest to households are tax amounts: the per-person basic living expense rises to NT$220,000, the personal exemption to NT$101,000, the standard deduction to NT$136,000 for single filers and NT$272,000 for married couples, and the special deductions for salary income and disability to NT$227,000, applying when 2026 income is filed in May 2027.\n\nThe estate-tax exemption rises from NT$13.33 million to NT$14.92 million and the gift-tax exemption from NT$2.44 million to NT$2.73 million. The securities transaction tax suspension for corporate bonds, financial bonds and bond ETFs is extended by ten years, and new income-tax agreements with Singapore and Tuvalu take effect to prevent double taxation of cross-border income. A few items, such as the extended commodity-tax cut for replacing old large diesel vehicles, still await final legislative passage."
    },
    "source": {
     "id": "mof",
     "name": "財政部",
     "zh": "財政部",
-    "en": "Ministry of Finance",
-    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=e14e35feccad4e1089a986987ac8e854",
-    "author": "財政部",
+    "en": "財政部",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+    "author": "",
     "publishedAt": "2026-12-24T08:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
     "status": "verified",
-    "license": "資料來源：財政部（2026）〈116年元旦連續假期，高雄關通關服務不打烊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：財政部（2026）〈116年元旦連續假期，高雄關通關服務不打烊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -276,50 +64,421 @@
    "degraded": false
   },
   {
-   "id": "2026-12-27-6",
-   "sourceIndex": 6,
-   "sourceId": "eu_commission",
-   "region": "EU",
+   "id": "2026-12-28-2",
+   "sourceIndex": 16,
+   "sourceId": "moi",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "子女姓氏由父母約定已是常態，辦理出生登記時即可依民法約定從父姓或從母姓；從母姓比率逐年上升，反映家庭型態與性別觀念的變化，與每個新生兒家庭的登記選擇直接相關。",
+    "en": "Parents now routinely agree on a newborn's surname at birth registration, choosing either the father's or the mother's under the Civil Code; the steadily rising maternal share reflects changing family patterns and gender attitudes."
+   },
+   "publishedAt": "2026-12-26T08:30:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "新生兒從母姓比率再創新高 今年前11月達6.5% 臺東縣16.3%居首",
+    "en": "Share of Newborns Taking Mother's Surname Hits Record 6.5% in First 11 Months of 2026"
+   },
+   "summary": {
+    "zh": "內政部統計，今年1至11月出生嬰兒8萬5404人，從母姓者占6.5%，創歷年新高；從父姓比率自2021年的94.8%逐年降至93.4%。從母姓比率以臺東縣16.3%最高，花蓮縣14.4%、連江縣10.2%次之。",
+    "en": "The Ministry of the Interior says 6.5% of the 85,404 babies born in the first 11 months of 2026 took their mother's surname, a record high, while the share taking the father's surname fell to 93.4%. Taitung County led at 16.3%."
+   },
+   "content": {
+    "zh": "內政部統計處發布今年1至11月出生嬰兒從姓統計：出生嬰兒共8萬5404人，從父姓者占93.4%，從母姓者占6.5%，為歷年新高。從父姓比率自2021年的94.8%逐年下降，從母姓比率則由5.1%升至6.5%。以縣市觀察，從母姓比率以臺東縣16.3%居首，花蓮縣14.4%、連江縣10.2%分居二、三名。\n\n姓氏決定方式以父母雙方約定為主，共8萬3031人、占97.2%，其中約定從父姓占96.0%、從母姓占3.9%；由一方決定者2185人，其中從母姓比率高達99.1%。內政部說明，依民法與戶籍法規定，子女姓氏可由父母約定，也有一方決定、抽籤決定或依監護人之姓等情形。",
+    "en": "The Ministry of the Interior reports that of 85,404 babies born in the first 11 months of 2026, 93.4% took their father's surname and 6.5% their mother's, the highest share on record. The paternal share has fallen steadily from 94.8% in 2021 while the maternal share rose from 5.1% to 6.5%. By county, Taitung leads at 16.3%, followed by Hualien at 14.4% and Lienchiang at 10.2%.\n\nMost surnames, 83,031 cases or 97.2%, were decided by agreement between both parents; of those, 96.0% chose the father's surname and 3.9% the mother's. In the 2,185 cases decided by one parent, 99.1% chose the mother's surname. Under the Civil Code and Household Registration Act, a child's surname may be set by parental agreement, one parent's decision, a lottery, or the guardian's surname."
+   },
+   "source": {
+    "id": "moi",
+    "name": "內政部",
+    "zh": "內政部",
+    "en": "內政部",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+    "author": "2.16.886.101.20003.20001",
+    "publishedAt": "2026-12-26T08:30:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-3",
+   "sourceIndex": 14,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "家中有長輩的家庭可直接使用這套免費教材，協助長者學會辨識詐騙、保護個人資料；教材有臺灣台語版，對不習慣華語的長者更友善，可在教育部樂齡數位導航平臺免費觀看，也適合家人陪同共學。",
+    "en": "Families can use the free course to help older relatives recognise scams and protect personal data; the Taiwanese-language version suits seniors less comfortable in Mandarin, and the material is free on the ministry's senior digital platform."
+   },
+   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "教育部推樂齡數位教材 人工智慧講師與虛擬學伴陪長者學上網、防詐騙",
+    "en": "Education Ministry Launches Senior Digital Course with AI Lecturers and Virtual Study Companions"
+   },
+   "summary": {
+    "zh": "教育部推出「115年樂齡學習數位教材」，共10個單元，涵蓋數位工具操作、人工智慧生活應用、詐騙辨識與個資保護等主題，首度加入人工智慧數位講師與虛擬學伴「樂學小雲」「學伴阿圓」，並提供臺灣台語版，免費線上學習。",
+    "en": "The Ministry of Education has released a 10-unit digital course for senior learners covering everyday digital tools, AI applications, scam awareness and privacy protection, featuring AI lecturers and virtual companions, with a Taiwanese-language version, free online."
+   },
+   "content": {
+    "zh": "教育部為提升樂齡族群的數位科技知能，製作「115年樂齡學習數位教材」，內容涵蓋實用數位工具操作、人工智慧生活應用、網路互動與溝通、詐騙辨識、個人資料與隱私保護、數位創作及著作權觀念等10個單元主題，並同步提供臺灣台語版，讓民眾不受時間地點限制，免費透過線上學習增進科技運用能力。\n\n本次教材有別於傳統線上教學影片，加入樂齡專屬虛擬學習夥伴「樂學小雲」及「學伴阿圓」，與人工智慧數位講師等創新元素，搭配情境動畫等多元影音形式，降低樂齡民眾對數位科技的陌生感。民眾可搭配懶人包，依自身需求與步調自主選擇主題學習，教材可在教育部樂齡數位導航平臺免費觀看。",
+    "en": "The Ministry of Education has produced a 10-unit digital learning package for senior citizens covering practical digital tools, everyday AI applications, online communication, scam recognition, personal-data and privacy protection, digital creation and copyright basics. A Taiwanese-language version is included, and all units are free to watch online at any time.\n\nUnlike conventional lecture videos, the course adds two virtual learning companions designed for older learners and AI digital lecturers, presented through situational animations to make technology feel less intimidating. Learners can follow quick-start guides and pick topics at their own pace on the ministry's senior digital learning platform."
+   },
+   "source": {
+    "id": "moe",
+    "name": "教育部",
+    "zh": "教育部",
+    "en": "Ministry of Education",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
+    "author": "2.16.886.101.20003",
+    "publishedAt": "2026-12-27T07:30:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-4",
+   "sourceIndex": 19,
+   "sourceId": "cdc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "跨年聚會季將至，曾有性行為的民眾可趁優惠在家自行篩檢，兼顧隱私又便宜；疾管署建議曾有性行為者至少篩檢1次，有感染風險行為者每3至6個月篩檢1次，活動只到2027年1月5日。",
+    "en": "With year-end gatherings ahead, anyone who has had sex can test privately at home at a discount; the CDC advises at least one HIV test for all sexually active people and every three to six months for those at higher risk. The offer ends January 5, 2027."
+   },
+   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "跨年聚會前顧健康 疾管署推愛滋自我篩檢買一送一 245元得2組只到1月5日",
+    "en": "CDC Offers Buy-One-Get-One HIV Self-Test Kits for NT$245 Until January 5"
+   },
+   "summary": {
+    "zh": "疾病管制署推出愛滋自我篩檢期間限定活動：即日起至2027年1月5日，民眾在官方網站網路訂購、超商取貨，支付245元即可獲得2組自我篩檢試劑；今年至11月底國內新增愛滋感染通報815人，較去年同期略升0.6%。",
+    "en": "The Taiwan CDC is running a limited offer until January 5, 2027: ordering an HIV self-test kit online for convenience-store pickup at NT$245 brings a second kit free. Taiwan logged 815 new HIV cases in the first 11 months of 2026, up 0.6% year on year."
+   },
+   "content": {
+    "zh": "聖誕與元旦連假將至，疾病管制署自12月24日起至2027年1月5日推出愛滋自我篩檢試劑期間限定優惠：民眾在愛滋自我篩檢官方網站網路訂購、超商取貨，只需支付1組試劑費用及物流費合計245元，即可獲得2組試劑；完成篩檢後上網登錄結果，還可獲得免費試劑電子兌換券1張。\n\n疾管署監測資料顯示，今年截至11月底新增愛滋感染通報815人，較去年同期810人略升0.6%，感染者以44歲以下青壯年為主，主要感染源仍為不安全性行為。我國第一個95目標達成值為93%，推估仍有約2000多位民眾已感染但尚未診斷。自我篩檢操作簡單且兼顧隱私，初步篩檢陽性者可至愛滋指定醫療院所確認檢驗，並補助當次掛號費及部分負擔。",
+    "en": "Ahead of the Christmas and New Year holidays, the Taiwan Centers for Disease Control is offering a limited promotion from December 24 to January 5, 2027: order an HIV self-test kit on the official website for convenience-store pickup and pay NT$245 in total for the kit and delivery to receive two kits. Logging the result online earns another free-kit e-voucher to keep or give away.\n\nSurveillance data show 815 new HIV infections reported in the first 11 months of 2026, slightly up from 810 a year earlier, mostly among people under 45 and mainly through unsafe sex. Taiwan has reached 93% on the first of UNAIDS' 95-95-95 targets, meaning an estimated 2,000-plus people are infected but undiagnosed. Self-testing is simple and private; those with a preliminary positive result can get a confirmatory test at designated hospitals with registration fees subsidised."
+   },
+   "source": {
+    "id": "cdc",
+    "name": "疾病管制署",
+    "zh": "疾病管制署",
+    "en": "疾病管制署",
+    "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
+    "author": "",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-5",
+   "sourceIndex": 0,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "都市熱島與夏季高溫直接影響民眾生活與健康，這項計畫以種樹綠蔭替城市降溫，未來六年各縣市的公園、行道樹與綠地養護將有中央跨部會計畫支撐；專法完成立法後，都市林治理將有專責依據。",
+    "en": "Urban heat islands and summer heatwaves directly affect daily life and health. The plan uses tree canopy to cool cities, giving local parks, street trees and green-space care central cross-ministry backing for six years; the act would put urban-forest governance on a dedicated legal footing."
+   },
+   "publishedAt": "2026-12-25T13:48:52+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "行政院通過國土綠蔭氣候調適計畫草案 2027至2032年建都市綠蔭網絡並推專法",
+    "en": "Executive Yuan Approves Six-Year Urban Greening Climate Plan and Drafts a Dedicated Act"
+   },
+   "summary": {
+    "zh": "行政院國家都市林推動委員會通過「國土綠蔭氣候調適整體計畫」草案，2027至2032年以都市降溫、熱風險調適為目標建構綠蔭網絡，並提出「國土綠蔭推動法」草案架構，建立專業、專責、長期的都市林治理體系。",
+    "en": "The Executive Yuan's urban forestry committee has approved a draft six-year National Green Shade Climate Adaptation Plan for 2027–2032, aimed at cooling cities and cutting heat risk, alongside the framework of a dedicated Urban Greening Promotion Act."
+   },
+   "content": {
+    "zh": "行政院副院長鄭麗君主持「國家都市林推動委員會」第3次會議，聽取環境部報告後，通過「國土綠蔭氣候調適整體計畫（草案）」及「國土綠蔭推動法」草案架構。計畫為2027年至2032年六年期，以「建構都市降溫與熱風險調適之綠蔭網絡」「營造健康、安全及永續之宜居綠蔭環境」「健全跨域協作及全民參與之都市林治理體系」為三大目標。\n\n計畫透過智慧治理、植栽養護及城鄉地景、木質循環利用、森活參與四大策略，整合跨部會資源，明定各機關權責分工、執行期程與績效指標。賴清德總統今年4月在國家氣候變遷對策委員會揭示，將都市林營造提升為國家級調適計畫；專法草案後續將諮詢地方政府及委員意見，再報行政院審查。",
+    "en": "Vice Premier Cheng Li-chiun chaired the third meeting of the National Urban Forestry Promotion Committee, which approved the draft National Green Shade Climate Adaptation Plan and the framework of a dedicated promotion act. The six-year plan for 2027–2032 sets three goals: a green-shade network for urban cooling and heat-risk adaptation, healthy and sustainable liveable green environments, and a cross-domain urban-forest governance system with public participation.\n\nThe plan works through four strategies — smart governance, planting and landscape care, wood recycling, and public participation — with ministries' responsibilities, timelines and performance indicators spelled out. President Lai Ching-te elevated urban forestry to a national adaptation programme in April; the draft act will be sent to the Executive Yuan after consulting local governments and committee members."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+    "author": "epaper@ey.gov.tw (行政院)",
+    "publishedAt": "2026-12-25T13:48:52+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-6",
+   "sourceIndex": 14,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "家有幼兒的家長可參考試辦做法：讓孩子自主選書、固定親子共讀時間；參與計畫的幼兒園會把閱讀從校園延伸到家庭，協助孩子從小養成受益一生的自主閱讀習慣。",
+    "en": "Parents of preschoolers can borrow the pilot's approach — let children choose their own books and keep a regular shared-reading time; participating kindergartens extend reading from school into the home to build a lifelong habit."
+   },
+   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "教育部推幼兒園明日閱讀試辦 屏東、宜蘭讓繪本走進幼兒每一天",
+    "en": "Kindergarten Reading Pilot in Pingtung and Yilan Brings Picture Books into Daily Life"
+   },
+   "summary": {
+    "zh": "教育部國教署推動「幼兒園明日閱讀推廣試辦計畫」，以興趣、習慣、身教為核心，鼓勵幼兒自主選書、持續安靜閱讀與聊書；屏東長榮百合國小附幼結合部落文化布置戶外閱讀區，宜蘭礁溪國小附幼則以行動書車與每週借書把閱讀帶回家。",
+    "en": "The K-12 Education Administration's kindergarten reading pilot centres on interest, habit and modelling: children choose their own books for sustained quiet reading and book chats. Pilot kindergartens in Pingtung and Yilan add outdoor reading corners, a bookmobile and weekly take-home borrowing."
+   },
+   "content": {
+    "zh": "學前階段是啟發閱讀興趣與養成習慣的關鍵時期。教育部國教署委請國立中央大學推動「幼兒園明日閱讀推廣試辦計畫」，以「興趣、習慣、身教」為核心，鼓勵幼兒園透過身教式持續安靜閱讀及聊書活動，讓孩子在班級角落、戶外空間或家庭生活中隨時親近書本，由教師以身作則陪伴示範，引導幼兒依個人興趣自主選書。\n\n屏東縣長榮百合國小附設幼兒園運用原住民家庭常見的月桃蓆布置戶外閱讀區，並將閱讀融入在地文化與農耕課程，有幼兒翻閱繪本時驚喜發現書中記錄的正是自己的部落。宜蘭縣礁溪國小附設幼兒園安排大樹下閱讀與行動書車體驗，邀請家長每週入班擔任故事志工，並透過每週借書機制讓孩子把故事帶回家，親子共讀成為家庭日常。",
+    "en": "The preschool years are key to sparking reading interest and habits. The K-12 Education Administration commissioned National Central University to run the kindergarten Tomorrow Reading pilot, built on interest, habit and modelling: teachers read alongside children in sustained quiet reading and book-chat sessions, and children pick books by their own interests, in classroom corners, outdoor spaces or at home.\n\nThe kindergarten attached to Changrong Baihe Elementary School in Pingtung laid out an outdoor reading area with the shell-ginger mats common in Indigenous households and wove reading into local culture and farming lessons; one child was delighted to find their own community recorded in a picture book. In Yilan, Jiaoxi Elementary School's kindergarten runs reading under trees and a bookmobile, invites parents in weekly as story volunteers, and lends books home every week so shared reading becomes part of family life."
+   },
+   "source": {
+    "id": "moe",
+    "name": "教育部",
+    "zh": "教育部",
+    "en": "Ministry of Education",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
+    "author": "2.16.886.101.20003",
+    "publishedAt": "2026-12-27T07:30:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-7",
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
    "continent": "Europe",
-   "country": "European Union",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
    "zone": "international",
    "importance": 5,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "俄羅斯軍事活動逼近北約與歐盟邊境，經由歐洲安全態勢與北約集體防衛動向傳導，牽動美國全球兵力配置的優先順序，台灣周邊安全環境因此間接受影響。",
-    "en": "Russian military activity near NATO and EU borders transmits through Europe's security posture and alliance planning to the priority the United States gives its global deployments, indirectly bearing on the security environment around Taiwan."
+    "zh": "俄羅斯飛彈侵犯北約會員國領空，歐盟與英國相繼表態力挺芬蘭，經由北約集體防衛與歐洲安全態勢傳導，牽動美國全球兵力配置的優先順序，台灣周邊安全環境因此間接受影響，本站將持續追蹤後續發展。",
+    "en": "With the EU and now the UK publicly backing Finland after a Russian missile crossed NATO airspace, the episode feeds into NATO collective-defence planning and the priority the United States gives its global deployments, indirectly bearing on the security environment around Taiwan."
    },
-   "publishedAt": "2026-12-25T19:29:43+08:00",
+   "publishedAt": "2026-12-26T00:41:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "歐盟執委會主席馮德萊恩：飛彈飛越芬蘭領土 是歐洲領空再一次遭侵犯",
-    "en": "Von der Leyen: Missile over Finnish Territory Is Yet Another Violation of European Airspace"
+    "zh": "英國發表聲明力挺芬蘭 譴責俄羅斯飛彈侵犯領空、危及北約集體安全",
+    "en": "UK Backs Finland after Russian Missile Airspace Violation, Warns of Miscalculation Risk"
    },
    "summary": {
-    "zh": "歐盟執委會主席馮德萊恩25日發表聲明指出，聖誕節當天證實歐洲領空再一次遭到侵犯，一枚裝有爆裂物的飛彈飛越芬蘭領土，極可能來自俄羅斯；芬蘭是歐盟與北約會員國，事件再度升高歐洲對俄羅斯的警戒。",
-    "en": "European Commission President Ursula von der Leyen said on December 25 that Europe had received worrying confirmation of yet another violation of its airspace: a missile carrying explosives, very likely from Russia, flew over Finnish territory, raising Europe's alert level toward Moscow again."
+    "zh": "英國政府發表聲明，對12月23日芬蘭領空遭侵犯表達堅定支持：芬蘭當局評估事件極可能涉及一枚俄羅斯飛彈。英國讚揚芬蘭空軍的迅速果斷應對，強調北約盟國主權與領土完整必須受尊重，領空侵犯危險且不可接受。",
+    "en": "The UK government has issued a statement firmly backing Finland after the December 23 violation of its airspace, which Finnish authorities assessed very likely involved a Russian missile. London praised the Finnish Air Force's swift response and said NATO allies' sovereignty must be respected."
    },
    "content": {
-    "zh": "歐盟執委會主席馮德萊恩12月25日在布魯塞爾發表聲明表示，聖誕節當天，歐洲收到令人憂心的證實：歐洲領空再度遭到侵犯，這次是一枚裝有爆裂物的飛彈飛越芬蘭領土，而且極可能來自俄羅斯。聲明以歐盟執委會主席名義在事件當天發布，措辭直接點名這是「再一次」侵犯。\n\n芬蘭是歐盟與北大西洋公約組織的會員國。俄羅斯全面入侵烏克蘭以來，歐洲國家領空一再傳出遭俄羅斯軍機、無人機或飛彈侵犯的事件；這次飛彈飛越的又是北約東翼前線國家，使歐洲各國對空域安全的警戒再度升高，後續歐盟與北約如何回應備受關注。",
-    "en": "European Commission President Ursula von der Leyen said in a Brussels statement on December 25 that Europe had received worrying confirmation of yet another violation of European airspace, this time by a missile charged with explosives, very likely from Russia, flying over Finnish territory. The statement, issued in her name on the day of the incident, pointedly called it 'yet another' violation.\n\nFinland belongs to both the European Union and NATO. Since Russia's full-scale invasion of Ukraine, European airspace has repeatedly been violated by Russian aircraft, drones or missiles; with the latest missile crossing a frontline NATO state, vigilance across Europe has risen again, and attention now turns to how the EU and NATO respond."
+    "zh": "英國政府發表聲明，對芬蘭領空12月23日遭侵犯表達堅定支持。芬蘭當局評估，這起事件極可能涉及一枚俄羅斯飛彈；英國讚揚芬蘭空軍為保護芬蘭、其人民與盟國集體安全所做的迅速果斷應對，並表示正與芬蘭當局保持密切聯繫，協助進一步調查事件。繼歐盟執委會主席馮德萊恩日前發表聲明後，英國成為最新一個公開力挺芬蘭的歐洲大國。\n\n聲明強調，所有北大西洋公約組織盟國的主權與領土完整都必須受到尊重，領空侵犯既危險又不可接受，可能引發誤判並危及人命。英國重申對北約集體防衛的全面承諾，並指出俄羅斯侵略烏克蘭的戰爭持續威脅歐洲安全，英國將持續與夥伴合作支持烏克蘭，尋求公正持久的和平。",
+    "en": "The UK government has stated its firm solidarity with Finland following the violation of Finnish airspace on December 23, which Finnish authorities assessed was highly likely to have involved a Russian missile. London commended the Finnish Air Force's swift and decisive response and said it remains in close contact with Finnish authorities as they investigate. The statement follows a similar condemnation days earlier by European Commission President Ursula von der Leyen.\n\nThe statement stresses that the sovereignty and territorial integrity of all NATO allies must be respected, calling airspace violations dangerous and unacceptable because they risk miscalculation and endanger lives. The UK reaffirmed its full commitment to NATO collective defence and to supporting Ukraine toward a just and lasting peace, noting that Russia's war of aggression continues to threaten European security."
+   },
+   "source": {
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+    "author": "",
+    "publishedAt": "2026-12-26T00:41:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-8",
+   "sourceIndex": 7,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Europe",
+   "country": "Serbia",
+   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
+    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
+   },
+   "publishedAt": "2026-12-27T15:21:26+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "全球人工智慧競賽狂燒錢 塞爾維亞公民用平價人工智慧工具守護選舉與真相",
+    "en": "As Tech Giants Burn Billions on AI, Serbian Citizens Use Cheap AI Tools to Defend Elections"
+   },
+   "summary": {
+    "zh": "全球科技巨頭2026年人工智慧支出計畫高達7250億美元，年增77%。同一時間，塞爾維亞公民社會用平價人工智慧工具建檔3519份抗議證詞、監測25家新聞門戶的宣傳手法，7週選戰期間分析逾20萬則內容，成為學生運動勝選的助力之一。",
+    "en": "Global tech giants plan to spend USD 725 billion on AI in 2026, up 77% in a year. In Serbia, civil-society groups used accessible AI tools to archive 3,519 protest testimonies, track propaganda across 25 news portals and analyse over 200,000 items during a seven-week election campaign."
+   },
+   "content": {
+    "zh": "全球之聲報導，全球科技巨頭2026年規劃在人工智慧競賽支出7250億美元、年增77%，同一套技術也落入一般公民手中。塞爾維亞2025年3月貝爾格勒抗議期間，疑似聲波裝置引發恐慌，6個公民團體30小時內蒐集3519份證詞，以人工智慧分類、人工查核建成公開資料庫，成為向歐洲人權法院申訴的卷證。\n\n沙雷基金會進一步開發監測工具，自動擷取25家新聞門戶文本，以大型語言模型分析宣傳手法。7週選戰期間，團隊分析逾20萬則內容，發現匿名貼文平均2.5分鐘就變成小報頭條。2026年10月，學生運動的國會名單贏得選舉，總統武契奇承認敗選；報導也提醒，部分公民工具因個資問題遭下架，監督機制不可或缺。",
+    "en": "Global Voices reports that while the world's largest tech companies pour unprecedented money into the AI race — USD 725 billion planned for 2026 alone, 77% more than the year before — the same technology has fallen into ordinary citizens' hands. After a suspected sonic device panicked crowds at a huge Belgrade protest in March 2025, six civil-society groups collected 3,519 testimonies within 30 hours and, with AI-assisted categorisation and human verification, built a public archive that formed part of a filing to the European Court of Human Rights.\n\nSerbia's SHARE Foundation went further, building tools that scrape every text on 25 news portals and use large language models to map propaganda narratives, plus scripted profiles to study algorithmic feeds. Over a seven-week election campaign the team analysed more than 200,000 items and found an anonymous post became a tabloid headline in a median of two and a half minutes. In October 2026 the student movement's parliamentary list won the election and President Aleksandar Vučić conceded. The report also cautions that some civic tools were taken down over data-protection violations, making watchdogs more necessary, not less."
+   },
+   "source": {
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+    "author": "Guest Contributor",
+    "publishedAt": "2026-12-27T15:21:26+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-9",
+   "sourceIndex": 6,
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "歐盟是台灣重要的出口市場與投資來源，復甦資金支撐歐洲內需與各國投資計畫，經由台歐貿易與供應鏈傳導，與台灣機械、資通訊等產品對歐出口動能相關，值得出口業者留意後續撥付與計畫執行進度。",
+    "en": "The EU is a major export market and investment source for Taiwan. Recovery funds that support European demand and national investment programmes transmit through EU–Taiwan trade and supply chains, bearing on Taiwanese machinery and ICT exports to Europe."
+   },
+   "publishedAt": "2026-12-23T17:53:25+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "歐盟執委會撥款逾380億歐元 支援保加利亞、希臘等6國復甦計畫",
+    "en": "European Commission Disburses Over €38 Billion to Six Countries under NextGenerationEU"
+   },
+   "summary": {
+    "zh": "歐盟執委會宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國「復甦與韌性計畫」中的關鍵投資與改革。這筆款項屬於歐盟「下一代歐盟」復甦方案的一部分。",
+    "en": "The European Commission has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU, supporting key investments and reforms in their national recovery and resilience plans."
+   },
+   "content": {
+    "zh": "歐盟執委會12月23日在布魯塞爾宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國國家復甦與韌性計畫中列入的關鍵投資與改革。這筆撥款屬於歐盟疫後復甦方案「下一代歐盟」的一部分，各會員國以自訂的復甦與韌性計畫提出投資與改革項目，經審核後由執委會撥付資金。\n\n這次同時撥款給6個會員國，金額合計逾380億歐元，是該方案年底前的一波大額撥付。復甦與韌性計畫是「下一代歐盟」的核心機制，資金用於支撐各國推動已核定的投資與改革，執委會表示這筆款項將直接支援計畫內的重要項目。",
+    "en": "The European Commission announced in Brussels on December 23 that it has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland, supporting key investments and reforms set out in their national recovery and resilience plans. The payments form part of NextGenerationEU, the bloc's recovery programme under which member states draw funds against approved national plans.\n\nPaying six member states at once, totalling over €38 billion, marks one of the programme's large year-end disbursement rounds. The recovery and resilience plans are the core mechanism of NextGenerationEU, channelling funds into the investments and reforms each country has had approved."
    },
    "source": {
     "id": "eu_commission",
     "name": "European Commission",
     "zh": "歐盟執委會",
     "en": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-    "author": "European Commission",
-    "publishedAt": "2026-12-25T19:29:43+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "author": "",
+    "publishedAt": "2026-12-23T17:53:25+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
     "status": "verified",
-    "license": "來源：European Commission〈Statement by President von der Leyen on the violation of the Finnish airspace〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-    "attribution": "來源：European Commission〈Statement by President von der Leyen on the violation of the Finnish airspace〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "license": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "attribution": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
     "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
    },
    "editorial": {
@@ -329,263 +488,51 @@
    "degraded": false
   },
   {
-   "id": "2026-12-27-7",
+   "id": "2026-12-28-10",
    "sourceIndex": 7,
-   "sourceId": "state_dept",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "South America",
+   "country": "Brazil",
+   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "none",
     "relevant": false,
-    "zh": "本則為美國與巴西的雙邊外交安排，未涉及台灣或印太事務，對台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This is a bilateral U.S.-Brazil arrangement that does not involve Taiwan or the Indo-Pacific and has no direct transmission path to Taiwan; it is carried as an international record only."
+    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
+    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
    },
-   "publishedAt": "2026-12-23T06:54:40+08:00",
-   "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
-   },
-   "title": {
-    "zh": "美國國務卿魯比歐與巴西外長通話 兩國同意互發大使簽證並深化經貿合作",
-    "en": "Rubio and Brazil's Foreign Minister Agree to Restore Ambassador Visas and Deepen Trade Ties"
-   },
-   "summary": {
-    "zh": "美國國務院表示，國務卿魯比歐22日與巴西外交部長維艾拉通話，雙方同意巴西將為美國駐巴西大使人選核發同意與簽證，美國也將恢復巴西駐華盛頓大使的簽證，並合作深化經貿關係、打擊跨國犯罪。",
-    "en": "Secretary of State Marco Rubio spoke with Brazilian Foreign Minister Mauro Vieira on December 22, the State Department said; Brazil will grant agrement and a visa for the U.S. ambassador-designate, the United States will restore the visa of Brazil's ambassador to Washington, and the two sides will deepen commercial ties and cooperate against transnational crime."
-   },
-   "content": {
-    "zh": "美國國務院公布，國務卿魯比歐12月22日與巴西外交部長維艾拉通話。雙方同意，巴西將為美國駐巴西大使人選給予同意並核發簽證，美國也將恢復巴西駐華盛頓大使的簽證，兩國大使層級的外交往來回到正軌。\n\n雙方同時同意，今後將致力深化兩國經貿關係、合作打擊跨國犯罪，並處理其他外交簽證議題。美巴關係先前因簽證與大使人選問題出現摩擦，這次通話顯示兩國有意先化解大使與簽證爭議，再推進經貿與安全合作。",
-    "en": "Secretary of State Marco Rubio spoke with Brazilian Foreign Minister Mauro Vieira on December 22, according to a State Department readout. The two agreed that Brazil will grant agrement and issue a visa for the U.S. ambassador-designate, and that the United States will restore the visa of Brazil's ambassador to Washington, putting ambassador-level ties back on track.\n\nThey also agreed to work on building deeper commercial ties, cooperate against transnational criminals, and address other diplomatic visa issues. Relations had been strained over visa and ambassador disputes, and the call signals both sides intend to settle those issues first and then advance trade and security cooperation."
-   },
-   "source": {
-    "id": "state_dept",
-    "name": "U.S. Department of State",
-    "zh": "美國國務院",
-    "en": "U.S. Department of State",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
-    "author": "U.S. Department of State",
-    "publishedAt": "2026-12-23T06:54:40+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: U.S. Department of State〈Secretary Rubio's Call with Brazilian Foreign Minister Vieira〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-    "attribution": "Source: U.S. Department of State〈Secretary Rubio's Call with Brazilian Foreign Minister Vieira〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-    "licenseUrl": "https://www.state.gov/copyright-information"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-8",
-   "sourceIndex": 8,
-   "sourceId": "noaa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "聖誕與元旦假期是台美往返旅遊與返鄉高峰，美國國內航線與樞紐機場若因風雪延誤，經由轉機行程傳導，往返台灣與美國的旅客可能面臨班機延誤或改票，建議出發前確認航班狀態。",
-    "en": "The Christmas and New Year season is a peak period for Taiwan-U.S. travel; snow disruption on U.S. domestic routes and at hub airports can transmit through connecting itineraries, delaying travelers flying between Taiwan and the United States."
-   },
-   "publishedAt": "2026-12-22T00:11:08+08:00",
-   "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
-   },
-   "title": {
-    "zh": "美國聖誕週遭遇強烈冬季風暴 北極冷空氣南下 中部降大雪並有龍捲風威脅",
-    "en": "Strong Winter Storm Swept the U.S. at Christmas, Bringing Arctic Air, Snow and Tornado Threats"
-   },
-   "summary": {
-    "zh": "美國國家海洋暨大氣總署的聖誕週天氣展望指出，一場強烈冬季風暴橫掃美國中部，帶來大雪、強風與零下風寒，南部與俄亥俄河谷則有暴雨、洪水與龍捲風威脅，正值聖誕返鄉高峰，陸空交通大受影響。",
-    "en": "NOAA's Christmas-week outlook described a powerful winter storm sweeping the central United States with heavy snow, gusty winds and sub-zero wind chills, while the South and Ohio Valley faced heavy rain, flooding and tornado threats at the peak of holiday travel."
-   },
-   "content": {
-    "zh": "美國國家海洋暨大氣總署天氣預報中心發布的聖誕週展望指出，一場大型強烈冬季風暴本週橫掃美國中部，中央平原到五大湖區降下大雪，強風吹雪使能見度大降，北極冷空氣南下帶來零下風寒，連德州墨西哥灣沿岸都感受到寒意。\n\n同一系統在南部與俄亥俄河谷帶來暴雨與強烈雷雨，有突發洪水、強風甚至龍捲風的威脅，隨後雨帶移往中大西洋岸與東北部。由於正值聖誕節旅行高峰，該署提醒旅客無論搭機、搭火車或開車都應預留彈性並查詢最新警報；27日全美中部天氣轉趨平穩，東西兩岸仍有零星雨雪。",
-    "en": "A large and powerful winter storm barreled through the central United States during Christmas week, according to NOAA's Weather Prediction Center. Heavy snow stretched from the central Plains to the northern Great Lakes, with strong winds whipping up blowing snow and cutting visibility, while a surge of Arctic air sent wind chills below zero and chilly air reached as far south as the Texas Gulf Coast.\n\nThe same system brought heavy rain and severe thunderstorms to the South and the Ohio Valley, with risks of flash flooding, damaging winds and tornadoes, before the rain slid into the Mid-Atlantic and Northeast. With holiday travel at its peak, NOAA urged travelers to allow extra time and check the latest warnings; by Sunday the nation's midsection turned mostly tranquil, with passing rain and snow showers on both coasts."
-   },
-   "source": {
-    "id": "noaa",
-    "name": "NOAA",
-    "zh": "美國國家海洋暨大氣總署",
-    "en": "National Oceanic and Atmospheric Administration",
-    "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-    "author": "NOAA",
-    "publishedAt": "2026-12-22T00:11:08+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: NOAA〈Holiday week weather: Strong winter storm to bring arctic blast, travel troubles〉; summarised by TransBrief, not endorsed by NOAA",
-    "attribution": "Source: NOAA〈Holiday week weather: Strong winter storm to bring arctic blast, travel troubles〉; summarised by TransBrief, not endorsed by NOAA",
-    "licenseUrl": "https://www.noaa.gov/noaa-collections/photo-library"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-9",
-   "sourceIndex": 9,
-   "sourceId": "dol",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "美國就業數據經由聯邦準備理事會利率決策預期傳導，影響美元與台幣匯率及外資在台股的進出；初領失業金維持低檔，代表美國景氣韌性仍在，對台灣出口與金融市場屬中性偏穩的訊號。",
-    "en": "U.S. jobs data transmit through Federal Reserve rate expectations to the dollar, the Taiwan dollar and foreign flows into Taiwan stocks; claims staying low signal U.S. economic resilience, a neutral-to-steady backdrop for Taiwan's exports and financial markets."
-   },
-   "publishedAt": "2026-12-23T20:00:00+08:00",
-   "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
-   },
-   "title": {
-    "zh": "美國上週初領失業金人數持平為18萬1000人 勞動市場維持穩定",
-    "en": "U.S. Jobless Claims Held at 181,000 Last Week, Signaling a Steady Labor Market"
-   },
-   "summary": {
-    "zh": "美國勞工部公布，截至12月19日當週，經季節調整的初次請領失業金人數為18萬1,000人，與前一週未修正的水準相同；4週移動平均為18萬4,500人，較前一週減少2,500人，就業市場保持平穩。",
-    "en": "Initial claims for unemployment benefits in the United States were 181,000 in the week ending December 19, unchanged from the previous week's unrevised level, the Labor Department said; the four-week moving average fell 2,500 to 184,500."
-   },
-   "content": {
-    "zh": "美國勞工部公布最新失業保險週報：截至12月19日當週，經季節調整後的初次請領失業金人數初值為18萬1,000人，與前一週未修正的18萬1,000人持平；4週移動平均為18萬4,500人，較前一週未修正平均減少2,500人。\n\n初領失業金人數維持在低檔，顯示美國企業裁員幅度有限、勞動市場保持平穩。這項數據是美國聯邦準備理事會評估景氣與利率政策的參考指標之一，市場將持續觀察後續週報，判斷美國經濟是否維持軟著陸走勢。",
-    "en": "The U.S. Department of Labor reported that the advance figure for seasonally adjusted initial jobless claims was 181,000 in the week ending December 19, unchanged from the previous week's unrevised level of 181,000. The four-week moving average was 184,500, a decrease of 2,500 from the previous week's unrevised average.\n\nClaims holding at low levels suggest layoffs remain limited and the labor market is steady. The weekly report is one of the indicators the Federal Reserve watches when judging the economy and setting interest rates, and markets will keep tracking it for signs that the U.S. economy remains on a soft-landing path."
-   },
-   "source": {
-    "id": "dol",
-    "name": "U.S. Department of Labor",
-    "zh": "美國勞工部",
-    "en": "U.S. Department of Labor",
-    "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
-    "author": "U.S. Department of Labor",
-    "publishedAt": "2026-12-23T20:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-10",
-   "sourceIndex": 10,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "zone": "international",
-   "importance": 3,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "月球探測改採商業火箭與現成電子元件壓低成本，經由全球太空產業供應鏈傳導，帶動衛星與航太零組件需求，台灣正發展的太空產業與相關供應鏈廠商可望受惠於這波商業太空成長。",
-    "en": "Cheaper lunar exploration built on commercial rockets and off-the-shelf electronics transmits through the global space supply chain, lifting demand for satellite and aerospace components as Taiwan builds its own space industry and supplier base."
-   },
-   "publishedAt": "2026-12-24T01:00:09+08:00",
-   "category": {
-    "zh": "科技與供應鏈",
-    "en": "Tech & supply chains"
-   },
-   "title": {
-    "zh": "美國太空總署推進月球無人機計畫 3架無人機預計2028年底飛往月球南極",
-    "en": "NASA's MoonFall Drones Take Shape, with Three Aircraft to Fly to the Moon's South Pole by Late 2028"
-   },
-   "summary": {
-    "zh": "美國太空總署噴射推進實驗室正打造「月落」月球無人機，預計2028年底由藍源新葛倫火箭發射3架無人機前往月球南極，在一個月球日內跳躍飛行約5公里，搜尋冰層並為人類月球基地預做偵察。",
-    "en": "NASA's Jet Propulsion Laboratory is building the MoonFall lunar drones: three aircraft are to launch on Blue Origin's New Glenn rocket by the end of 2028, hop about 5 kilometers across the Moon's south polar region in a single lunar day, search for ice and scout sites for a human lunar base."
-   },
-   "content": {
-    "zh": "美國太空總署噴射推進實驗室正推進「月落」月球無人機計畫，構想來自火星直升機「獨創號」的成功飛行；約140名工程師已完成初步設計並開始打造硬體，第一架無人機預計約一年後完成並接受環境測試，計畫團隊形容進度如旋風般快速。\n\n依計畫，2028年底將有3架無人機（另有1架留在地球備用）由藍源公司的新葛倫火箭發射，經螢火蟲航太的運輸太空船送往月球，在南極上空約35公里處釋放後以火箭引擎自主降落；每架重約250公斤，將在一個月球日（約14個地球日）內最多跳躍4次、合計飛行約5公里，搜尋冰層並回傳地形影像。",
-    "en": "Inspired by the Ingenuity Mars Helicopter, NASA's Jet Propulsion Laboratory is moving ahead with MoonFall, a mission to send flying drones to the Moon's south polar region as part of the first phase of a human lunar base. About 140 engineers have refined the concept, built prototypes and begun hardware work; the first drone should be complete in about a year and ready for environmental testing.\n\nBy the end of 2028, three drones - with a fourth kept on Earth as a spare - are to launch from Cape Canaveral on Blue Origin's New Glenn rocket and ride a Firefly Aerospace spacecraft to the Moon, deploying about 35 kilometers above the surface. Each 250-kilogram drone will land autonomously on six small rocket engines, then make up to four hops totaling about 5 kilometers during one lunar day, hunting for subsurface ice and returning images of terrain rovers and astronauts cannot reach."
-   },
-   "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "National Aeronautics and Space Administration",
-    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-    "author": "NASA",
-    "publishedAt": "2026-12-24T01:00:09+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: NASA〈NASA's MoonFall Lunar Drones Taking Shape at JPL〉; summarised by TransBrief, not endorsed by NASA",
-    "attribution": "Source: NASA〈NASA's MoonFall Lunar Drones Taking Shape at JPL〉; summarised by TransBrief, not endorsed by NASA",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-11",
-   "sourceIndex": 11,
-   "sourceId": "dol",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.dol.gov/newsroom/releases/eta/eta20261222",
-   "zone": "international",
-   "importance": 2,
-   "impact": {
-    "kind": "none",
-    "relevant": false,
-    "zh": "本則為美國國內的職業訓練政策，未涉及台灣，對台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This is a domestic U.S. workforce-training policy that does not involve Taiwan and has no direct transmission path to Taiwan; it is carried as an international record only."
-   },
-   "publishedAt": "2026-12-22T20:00:00+08:00",
+   "publishedAt": "2026-12-21T16:45:32+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "美國勞工部啟動5個註冊學徒創新網絡 涵蓋造船、製造與醫療等產業",
-    "en": "U.S. Labor Department Launches Five Registered Apprenticeship Networks Covering Shipbuilding, Manufacturing and Health Care"
+    "zh": "全球食品巨頭興訟拖延健康政策 跨國調查揭239件訴訟、累計595年訴訟期",
+    "en": "Food Giants Sue to Delay Health Policies: Investigation Maps 239 Lawsuits Totalling 595 Years"
    },
    "summary": {
-    "zh": "美國勞工部宣布啟動5個以產業為基礎的註冊學徒創新網絡，涵蓋先進製造、農業、醫療、造船與運輸業，串聯雇主、培訓機構與地方勞動力單位，擴大各產業的學徒培訓規模。",
-    "en": "The U.S. Department of Labor has launched five industry-based Registered Apprenticeship innovation networks covering advanced manufacturing, agriculture, health care, shipbuilding and transportation, linking employers, training providers and workforce boards to expand apprenticeship programs."
+    "zh": "一項跨國調查清查2010年至2025年間6個國家共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年；逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團，巴西一項食品廣告警語規定遭興訟16年從未生效。",
+    "en": "A cross-border investigation mapped 239 legal challenges to public-health measures in six countries between 2010 and 2025, totalling 595 years of litigation. Over a third of identifiable corporate suits trace to nine groups including Coca-Cola, PepsiCo and Mondelez; a Brazilian food-advertising warning rule has been blocked for 16 years."
    },
    "content": {
-    "zh": "美國勞工部宣布，啟動5個以產業為基礎的「註冊學徒」創新網絡，領域包括先進製造、農業、醫療照護、造船與運輸。每個網絡將串聯雇主、學徒計畫主辦單位、培訓提供者、教育機構、地方勞動力委員會、產業協會、工會，以及聯邦與州政府機關等夥伴。\n\n註冊學徒是美國行之有年的在職培訓制度，學員邊工作邊受訓並領取薪資，結訓後取得全國認可的證照。勞工部希望透過這5個新網絡提高企業與勞工的參與度、擴大學徒計畫規模，回應製造與造船等產業長期缺工的人力需求。",
-    "en": "The U.S. Department of Labor announced the launch of five new industry-based Registered Apprenticeship innovation networks focused on advanced manufacturing, agriculture, health care, shipbuilding and transportation. Each network connects employers, program sponsors, training providers, educational institutions, workforce boards, industry associations, labor organizations and government agencies.\n\nRegistered Apprenticeships are a long-standing earn-while-you-learn training model in the United States, ending in a nationally recognized credential. Through the five new networks, the department aims to drive engagement and expand programs, answering persistent workforce shortages in industries such as manufacturing and shipbuilding."
+    "zh": "全球之聲轉載的跨國調查指出，全球大型食品飲料製造商與產業協會多年來透過訴訟，拖延或阻擋各國促進健康飲食的政策。調查清查2010年至2025年間巴西、哥倫比亞、美國、印度、墨西哥與英國共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年，標的包括包裝正面營養標示、限制向兒童行銷不健康食品與含糖飲料稅。\n\n逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團；業者未必需要勝訴，拖延本身就能凍結政策。巴西2010年通過的高糖、高鈉、高脂食品廣告警語規定，遭興訟後16年從未生效。世界衛生組織秘書長譚德塞表示，訴訟消耗各國法律與健康資源，但政府只要堅持政策，勝訴遠多於敗訴。",
+    "en": "A cross-border investigation republished by Global Voices finds that the world's largest food and beverage manufacturers and their trade associations have turned to the courts to delay, weaken or block policies promoting healthier eating. The investigation identified 239 legal challenges to public-health measures in Brazil, Colombia, the United States, India, Mexico and the United Kingdom between 2010 and 2025, adding up to 595 years of litigation, targeting front-of-package nutrition labels, limits on marketing unhealthy products to children, and taxes on sugary drinks and ultra-processed foods.\n\nMore than a third of the lawsuits filed by identifiable companies were tied to just nine corporate groups, including Coca-Cola, PepsiCo and Mondelez. The investigation found companies do not need to win: delay alone can freeze a policy. Brazil's 2010 rule requiring health warnings on advertisements for foods high in sugar, sodium and fat has never taken effect in 16 years of litigation. WHO Director-General Tedros Adhanom Ghebreyesus said the battles drain countries' legal and health resources, but when governments hold firm, they win far more often than they lose."
    },
    "source": {
-    "id": "dol",
-    "name": "U.S. Department of Labor",
-    "zh": "美國勞工部",
-    "en": "U.S. Department of Labor",
-    "url": "https://www.dol.gov/newsroom/releases/eta/eta20261222",
-    "author": "U.S. Department of Labor",
-    "publishedAt": "2026-12-22T20:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+    "author": "O Joio E O Trigo",
+    "publishedAt": "2026-12-21T16:45:32+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
     "status": "verified",
-    "license": "Source: U.S. Department of Labor〈US Department of Labor launches 5 new Registered Apprenticeship innovation networks to drive engagement, program expansion〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "attribution": "Source: U.S. Department of Labor〈US Department of Labor launches 5 new Registered Apprenticeship innovation networks to drive engagement, program expansion〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright"
+    "license": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -596,232 +543,20 @@
  ],
  "stories": [
   {
-   "id": "2026-12-27-1",
-   "sourceIndex": 1,
-   "sourceId": "mol",
+   "id": "2026-12-28-1",
+   "sourceIndex": 20,
+   "sourceId": "mof",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "全台約220萬名領最低工資的勞工元旦起加薪，雇主須同步調整薪資與勞保投保級距；家有新生兒的受僱者可運用延長的產假與陪產假，失業勞工則能更快領到給付。",
-    "en": "About 2.2 million minimum-wage workers get a raise from January 1, and employers must adjust pay and labor-insurance brackets accordingly; new parents gain longer maternity and paternity leave, and unemployed workers can receive benefits sooner."
-   },
-   "publishedAt": "2026-12-23T23:30:39+08:00",
-   "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
-   },
-   "title": {
-    "zh": "2027年勞動新制元旦上路 最低工資月薪調高至3萬900元 約220萬名勞工受惠",
-    "en": "Taiwan's 2027 Labor Rules Start January 1: Minimum Wage Rises to NT$30,900, Covering 2.2 Million Workers"
-   },
-   "summary": {
-    "zh": "勞動部公布2027年勞動新制：最低工資連續11年調漲，月薪3萬900元、時薪205元；產假延長為14週、陪產檢及陪產假14日，育嬰留職停薪可請到子女8歲，失業給付等待期縮短為7日。",
-    "en": "Taiwan's Ministry of Labor has announced the labor rules taking effect in 2027: the minimum wage rises for an 11th straight year to NT$30,900 a month and NT$205 an hour, maternity leave extends to 14 weeks, and parental leave can be taken until a child turns eight."
-   },
-   "content": {
-    "zh": "勞動部公布2027年1月1日起上路的勞動新制。最低工資連續第11年調漲，每月最低工資調升為新臺幣3萬900元、每小時205元，約220萬名本國勞工受惠；外送員每筆訂單基本報酬保障也同步由45元調升為47.1元。\n\n育兒保障同步升級：產假由8週延長為14週，陪產檢及陪產假延長為14日，育嬰留職停薪的子女年齡放寬到8歲以下，新增假別的薪資由雇主給付後可向勞動部申請全額補助。此外，失業給付等待期由14日縮短為7日，提早就業獎助津貼提高為未領金額的60%，並擴大職場有害物監測與危險作業通報新制。",
-    "en": "The Ministry of Labor has announced the labor rules taking effect on January 1, 2027. The minimum wage rises for the 11th consecutive year, to NT$30,900 per month and NT$205 per hour, covering about 2.2 million Taiwanese workers; the guaranteed base pay per delivery order also rises from NT$45 to NT$47.1.\n\nFamily benefits expand at the same time: maternity leave grows from 8 to 14 weeks, paternity and prenatal-checkup leave reach 14 days, and parental leave can be taken until a child is under eight, with employers able to claim full reimbursement for the newly added leave. The waiting period for unemployment benefits shortens from 14 to 7 days, and the early reemployment allowance rises to 60 percent of unpaid benefits."
-   },
-   "source": {
-    "id": "mol",
-    "name": "勞動部",
-    "zh": "勞動部",
-    "en": "Ministry of Labor",
-    "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
-    "author": "勞動部",
-    "publishedAt": "2026-12-23T23:30:39+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-2",
-   "sourceIndex": 2,
-   "sourceId": "moi",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344118",
-   "zone": "taiwan",
-   "importance": 4,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "郵輪旅客登岸後在基隆與北台灣的餐飲、交通與購物消費直接受惠；近期要從基隆港搭郵輪出國或返台的民眾，通關時間縮短，行程安排更寬裕。",
-    "en": "Cruise visitors' spending flows directly to restaurants, transport and shops in Keelung and northern Taiwan; travelers sailing from or returning to Keelung will spend less time at immigration and have more time ashore."
-   },
-   "publishedAt": "2026-12-25T10:00:00+08:00",
-   "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
-   },
-   "title": {
-    "zh": "基隆港郵輪旅客今年突破100萬人次 建港140年來首度破百萬",
-    "en": "Keelung Port Cruise Passengers Top 1 Million in a Year for the First Time in 140 Years"
-   },
-   "summary": {
-    "zh": "移民署表示，基隆港國際郵輪旅客今年突破100萬人次，是建港140年來首度單年度破百萬；外籍郵輪旅客全面開放自動查驗通關，排隊時間縮短約40%，大型郵輪可在3小時內完成逾3,000名旅客入境查驗。",
-    "en": "Cruise passengers through Keelung Port passed 1 million this year, the first time in the port's 140-year history, the National Immigration Agency said; automated gates have cut queuing time by about 40 percent, and a large ship's 3,000-plus passengers can now clear immigration within three hours."
-   },
-   "content": {
-    "zh": "移民署表示，今（2026）年基隆港國際郵輪旅客突破100萬人次，創下建港140年來首度單年度郵輪旅客破百萬的紀錄，12月12日來自日本千葉縣的旅客成為今年第100萬名郵輪旅客，展現台灣郵輪觀光的成長動能。\n\n因應郵輪大型化與航班加密，移民署自今年6月起全面開放搭乘同一艘國際郵輪入出境的外籍旅客使用自動查驗通關系統，排隊等候時間縮短約40%，並簡化人工查驗的生物特徵辨識程序；透過彈性調度與限時查驗機制，不到3小時即可完成逾3,000名旅客的入境查驗，讓旅客把時間留給台灣的美食與美景。",
-    "en": "International cruise passengers through Keelung Port have topped 1 million this year, the first single-year total above that mark in the port's 140-year history, the National Immigration Agency said. A visitor from Chiba, Japan, became the millionth cruise passenger on December 12, marking the milestone.\n\nTo handle larger ships and denser schedules, the agency since June has let all foreign passengers arriving and departing on the same cruise ship use automated e-Gates, cutting queuing time by about 40 percent, and has streamlined manual biometric checks. With flexible staffing and time-boxed inspection, more than 3,000 passengers from one large ship can clear immigration in under three hours."
-   },
-   "source": {
-    "id": "moi",
-    "name": "內政部",
-    "zh": "內政部",
-    "en": "Ministry of the Interior",
-    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344118",
-    "author": "內政部",
-    "publishedAt": "2026-12-25T10:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：內政部（2026）〈基隆港郵輪旅客年度首破百萬 移民署智慧科技與跨機關協作打造國門新體驗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：內政部（2026）〈基隆港郵輪旅客年度首破百萬 移民署智慧科技與跨機關協作打造國門新體驗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-3",
-   "sourceIndex": 3,
-   "sourceId": "moi",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344110",
-   "zone": "taiwan",
-   "importance": 4,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "各縣市人行道改善工程持續施工，民眾步行與學童通學環境逐步改善；住家周邊若有道路施工，管線協調可減少同一路段重複開挖的次數與時間。",
-    "en": "Sidewalk upgrades continue across Taiwan, gradually improving walking routes for residents and schoolchildren; coordinated pipeline scheduling should also mean fewer repeated digs on the same streets near people's homes."
-   },
-   "publishedAt": "2026-12-24T11:59:00+08:00",
-   "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
-   },
-   "title": {
-    "zh": "內政部投入157億元推動行人安全 已核定875件人行道改善工程",
-    "en": "Interior Ministry Puts NT$15.76 Billion into Pedestrian Safety with 875 Approved Projects"
-   },
-   "summary": {
-    "zh": "內政部自2023年起推動永續提升人行安全計畫，累計核定875件工程、補助157.6億元，協助地方改善人行道與步行環境；24日並舉行考評頒獎，表揚行人安全、道路養護與管線管理的績優團隊。",
-    "en": "Since 2023 the Ministry of the Interior has approved 875 pedestrian-safety projects with NT$15.76 billion in subsidies to help local governments improve sidewalks and walking environments; it honored top-performing teams in pedestrian safety, road maintenance and utility-pipeline management on December 24."
-   },
-   "content": {
-    "zh": "內政部24日舉辦行人安全、道路養護及公共設施管線管理3項考評頒獎典禮。內政部表示，自2023年起推動「永續提升人行安全計畫」，截至今年12月中已累計核定875件工程，核定補助經費共157.6億元，協助地方政府改善道路設施與步行環境，讓行人安全成為道路規劃的優先考量。\n\n內政部舉例，新北市三重區大同公園周邊與基隆市中正路的人行道改善，都靠里長居中與住戶、商家溝通才順利推動；全國22縣市也已建置管線挖掘管理系統，協調各管線單位的施工時程，減少同一路段反覆開挖。內政部表示，將持續提供經費與法規支持，與地方共同改善市區道路及無障礙通行環境。",
-    "en": "The Ministry of the Interior held an awards ceremony on December 24 for pedestrian safety, road maintenance and utility-pipeline management. Under its sustainable pedestrian-safety program running since 2023, the ministry had approved 875 projects and NT$15.76 billion in subsidies by mid-December, helping local governments improve road facilities and walking environments.\n\nSidewalk projects near Datong Park in New Taipei's Sanchong District and on Keelung's Zhongzheng Road moved forward only after borough chiefs mediated with residents and shops, the ministry noted. All 22 cities and counties now run pipeline-excavation management systems that coordinate digging schedules to reduce repeated roadworks, and the ministry pledged continued funding and legal support for barrier-free streets."
-   },
-   "source": {
-    "id": "moi",
-    "name": "內政部",
-    "zh": "內政部",
-    "en": "Ministry of the Interior",
-    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344110",
-    "author": "內政部",
-    "publishedAt": "2026-12-24T11:59:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：內政部（2026）〈內政部投入157億推動行人安全 肯定第一線協調付出 表揚行人安全、道路養護及管線管理績優團隊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：內政部（2026）〈內政部投入157億推動行人安全 肯定第一線協調付出 表揚行人安全、道路養護及管線管理績優團隊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-4",
-   "sourceIndex": 4,
-   "sourceId": "cbc",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-197408-29f19-1.html",
-   "zone": "taiwan",
-   "importance": 3,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "貨幣供給與放款數據是央行利率決策的參考背景，與房貸、企業貸款的利率環境相關；外資動向同時牽動台幣匯率與台股資金面，投資人可留意後續月份數據。",
-    "en": "Money-supply and lending figures form the backdrop for the central bank's rate decisions and thus mortgage and business-loan costs; foreign fund flows also move the Taiwan dollar and liquidity in local stocks."
-   },
-   "publishedAt": "2026-12-23T08:00:00+08:00",
-   "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
-   },
-   "title": {
-    "zh": "11月廣義貨幣供給年增率降至6.10% 中央銀行：主因外資淨匯出",
-    "en": "Broad Money Growth Eased to 6.10 Percent in November on Foreign Fund Outflows, Central Bank Says"
-   },
-   "summary": {
-    "zh": "中央銀行公布今年11月金融情況：廣義貨幣供給年增率降至6.10%，主因是外資淨匯出；全體貨幣機構放款與投資年增率則上升為10.50%，主要來自對公營事業及政府債權增加。",
-    "en": "Taiwan's central bank reported that broad money (M2) grew 6.10 percent year on year in November, slowing mainly because foreign investors moved funds out, while lending and investment by monetary institutions rose 10.50 percent, led by claims on public enterprises and government."
-   },
-   "content": {
-    "zh": "中央銀行23日公布今年11月金融情況。日平均貨幣總計數方面，狹義貨幣年增率下降為4.69%，廣義貨幣年增率下降為6.10%，央行指出，廣義貨幣年增率下降主要係外資淨匯出；累計今年1至11月，狹義與廣義貨幣平均年增率分別為7.33%及6.67%。\n\n放款面則持續成長：11月底全體貨幣機構放款與投資年增率由上月底的10.26%上升為10.50%，主要係對公營事業及政府債權年增率上升；若加計人壽保險公司並調整催收款與轉銷呆帳，全體金融機構放款與投資年增率為8.64%，同樣高於上月底水準。",
-    "en": "The central bank released November's monetary data on December 23. Average narrow money (M1B) grew 4.69 percent year on year and broad money (M2) grew 6.10 percent, with the bank attributing M2's slowdown mainly to net outflows by foreign investors; for the first 11 months of the year, M1B and M2 averaged 7.33 and 6.67 percent growth.\n\nCredit kept expanding: lending and investment by monetary institutions rose 10.50 percent year on year at the end of November, up from 10.26 percent a month earlier, driven by claims on public enterprises and government. Including life insurers and adjustments for overdue loans and write-offs, growth across all financial institutions was 8.64 percent."
-   },
-   "source": {
-    "id": "cbc",
-    "name": "中央銀行",
-    "zh": "中央銀行",
-    "en": "Central Bank",
-    "url": "https://www.cbc.gov.tw/tw/cp-302-197408-29f19-1.html",
-    "author": "中央銀行",
-    "publishedAt": "2026-12-23T08:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "資料來源：中央銀行（2026）〈115年11月金融情況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：中央銀行（2026）〈115年11月金融情況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-5",
-   "sourceIndex": 5,
-   "sourceId": "mof",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=e14e35feccad4e1089a986987ac8e854",
-   "zone": "taiwan",
-   "importance": 3,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "元旦連假有進出口貨物、國際郵包或園區出貨需求的廠商與民眾，可照常在高雄關辦理通關，不必等到連假結束；海空運旅客通關則按船班、航班時間正常辦理。",
-    "en": "Exporters, importers and park-based companies with shipments over the New Year holiday can clear goods at Kaohsiung as usual instead of waiting for the break to end; sea and air passenger clearance follows ship and flight schedules."
+    "zh": "2027年5月申報115年度綜合所得稅時，免稅額與扣除額全面調高，多數受薪家庭可少繳稅款；有資產傳承安排的家庭，遺產稅與贈與稅免稅額提高自2027年發生的案件適用，民眾可提前盤點全年所得與扣除額憑證。",
+    "en": "When 2026 income is filed in May 2027, higher exemptions and deductions will cut most salary earners' tax bills; families planning asset transfers also gain from higher estate and gift tax exemptions for cases arising in 2027."
    },
    "publishedAt": "2026-12-24T08:00:00+08:00",
    "category": {
@@ -829,29 +564,29 @@
     "en": "Finance & trade"
    },
    "title": {
-    "zh": "元旦連假高雄關通關不打烊 進出口貨物每日受理至下午4時30分",
-    "en": "Kaohsiung Customs Keeps Clearance Open Through the New Year Holiday"
+    "zh": "2027年元旦起9項利民便民措施上路 綜合所得稅免稅額調高至10萬1000元",
+    "en": "Nine Taxpayer-Friendly Measures Start January 1, 2027: Personal Exemption Rises to NT$101,000"
    },
    "summary": {
-    "zh": "財政部高雄關表示，元旦連假1月1日至3日照常派員辦理進出口貨物、旅客及郵包通關；進出口貨物每日上午8時30分至下午4時30分受理，假期內查驗視同正常辦公時間，免收特別驗貨費。",
-    "en": "Kaohsiung Customs will staff import and export cargo, passenger and postal clearance through the January 1-3 New Year holiday, the Ministry of Finance said; cargo clearance runs 8:30 a.m. to 4:30 p.m. daily, and inspections during the holiday count as regular hours with no special inspection fee."
+    "zh": "財政部宣布2027年1月1日起實施9項利民便民措施：每人基本生活費調高至22萬元、綜合所得稅免稅額調高至10萬1000元、遺產稅免稅額升至1492萬元，並延長債券證券交易稅停徵、避免跨境所得重複課稅，減輕民眾負擔。",
+    "en": "Taiwan's Ministry of Finance will roll out nine taxpayer-friendly measures on January 1, 2027, including a higher basic living expense allowance of NT$220,000, a personal exemption of NT$101,000 and an estate-tax exemption of NT$14.92 million."
    },
    "content": {
-    "zh": "財政部關務署高雄關表示，為配合廠商及民眾通關需要，2027年元旦連續假期1月1日至3日仍派員辦理進出口貨物、旅客及郵包通關業務；連假前一日（12月31日）的一般進出口通關案件，除特殊案件外均於當日處理完畢。\n\n連假期間進出口貨物通關每日上午8時30分至下午4時30分受理，無需事先申請，查驗視同正常辦公時間、免徵特別驗貨費；儀檢作業集中於74號碼頭第5貨櫃中心，郵包通關配合郵局時間於1月1日辦理，嘉南分關轄內科技與科學園區業者則須於連假前一日下午4時前書面通知需求。",
-    "en": "Kaohsiung Customs, under the Ministry of Finance's Customs Administration, said it will keep officers on duty through the January 1-3 New Year holiday for cargo, passenger and postal clearance, and that regular import and export cases filed on December 31 will be completed the same day except for special cases.\n\nDuring the holiday, cargo clearance is accepted daily from 8:30 a.m. to 4:30 p.m. without prior application, and inspections are treated as regular working hours with no special inspection fee. Container scanning is concentrated at the Fifth Container Center at Pier 74, postal clearance follows post-office hours on January 1, and companies in the technology and science parks under the Jianan branch must notify customs in writing by 4 p.m. on December 31."
+    "zh": "財政部公布自2027年1月1日起實施9項利民便民措施。與民眾最相關的是稅額調整：每人基本生活所需費用調高為22萬元，綜合所得稅免稅額由9萬7000元調高至10萬1000元，標準扣除額單身者調高至13萬6000元、有配偶者27萬2000元，薪資所得及身心障礙特別扣除額調高至22萬7000元，2027年5月報稅時適用。\n\n遺產稅免稅額由1333萬元調高至1492萬元、贈與稅免稅額由244萬元調高至273萬元；公司債、金融債券與債券基金的證券交易稅停徵延長10年，與新加坡、吐瓦魯的所得稅協定新約也自元旦起適用，避免跨境所得重複課稅。另有柴油車汰舊換新減徵貨物稅延長等項目，部分仍待立法院三讀通過。",
+    "en": "The Ministry of Finance says nine measures take effect on January 1, 2027. The changes closest to households are tax amounts: the per-person basic living expense rises to NT$220,000, the personal exemption to NT$101,000, the standard deduction to NT$136,000 for single filers and NT$272,000 for married couples, and the special deductions for salary income and disability to NT$227,000, applying when 2026 income is filed in May 2027.\n\nThe estate-tax exemption rises from NT$13.33 million to NT$14.92 million and the gift-tax exemption from NT$2.44 million to NT$2.73 million. The securities transaction tax suspension for corporate bonds, financial bonds and bond ETFs is extended by ten years, and new income-tax agreements with Singapore and Tuvalu take effect to prevent double taxation of cross-border income. A few items, such as the extended commodity-tax cut for replacing old large diesel vehicles, still await final legislative passage."
    },
    "source": {
     "id": "mof",
     "name": "財政部",
     "zh": "財政部",
-    "en": "Ministry of Finance",
-    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=e14e35feccad4e1089a986987ac8e854",
-    "author": "財政部",
+    "en": "財政部",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+    "author": "",
     "publishedAt": "2026-12-24T08:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
     "status": "verified",
-    "license": "資料來源：財政部（2026）〈116年元旦連續假期，高雄關通關服務不打烊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：財政部（2026）〈116年元旦連續假期，高雄關通關服務不打烊〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -861,50 +596,421 @@
    "degraded": false
   },
   {
-   "id": "2026-12-27-6",
-   "sourceIndex": 6,
-   "sourceId": "eu_commission",
-   "region": "EU",
+   "id": "2026-12-28-2",
+   "sourceIndex": 16,
+   "sourceId": "moi",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "子女姓氏由父母約定已是常態，辦理出生登記時即可依民法約定從父姓或從母姓；從母姓比率逐年上升，反映家庭型態與性別觀念的變化，與每個新生兒家庭的登記選擇直接相關。",
+    "en": "Parents now routinely agree on a newborn's surname at birth registration, choosing either the father's or the mother's under the Civil Code; the steadily rising maternal share reflects changing family patterns and gender attitudes."
+   },
+   "publishedAt": "2026-12-26T08:30:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "新生兒從母姓比率再創新高 今年前11月達6.5% 臺東縣16.3%居首",
+    "en": "Share of Newborns Taking Mother's Surname Hits Record 6.5% in First 11 Months of 2026"
+   },
+   "summary": {
+    "zh": "內政部統計，今年1至11月出生嬰兒8萬5404人，從母姓者占6.5%，創歷年新高；從父姓比率自2021年的94.8%逐年降至93.4%。從母姓比率以臺東縣16.3%最高，花蓮縣14.4%、連江縣10.2%次之。",
+    "en": "The Ministry of the Interior says 6.5% of the 85,404 babies born in the first 11 months of 2026 took their mother's surname, a record high, while the share taking the father's surname fell to 93.4%. Taitung County led at 16.3%."
+   },
+   "content": {
+    "zh": "內政部統計處發布今年1至11月出生嬰兒從姓統計：出生嬰兒共8萬5404人，從父姓者占93.4%，從母姓者占6.5%，為歷年新高。從父姓比率自2021年的94.8%逐年下降，從母姓比率則由5.1%升至6.5%。以縣市觀察，從母姓比率以臺東縣16.3%居首，花蓮縣14.4%、連江縣10.2%分居二、三名。\n\n姓氏決定方式以父母雙方約定為主，共8萬3031人、占97.2%，其中約定從父姓占96.0%、從母姓占3.9%；由一方決定者2185人，其中從母姓比率高達99.1%。內政部說明，依民法與戶籍法規定，子女姓氏可由父母約定，也有一方決定、抽籤決定或依監護人之姓等情形。",
+    "en": "The Ministry of the Interior reports that of 85,404 babies born in the first 11 months of 2026, 93.4% took their father's surname and 6.5% their mother's, the highest share on record. The paternal share has fallen steadily from 94.8% in 2021 while the maternal share rose from 5.1% to 6.5%. By county, Taitung leads at 16.3%, followed by Hualien at 14.4% and Lienchiang at 10.2%.\n\nMost surnames, 83,031 cases or 97.2%, were decided by agreement between both parents; of those, 96.0% chose the father's surname and 3.9% the mother's. In the 2,185 cases decided by one parent, 99.1% chose the mother's surname. Under the Civil Code and Household Registration Act, a child's surname may be set by parental agreement, one parent's decision, a lottery, or the guardian's surname."
+   },
+   "source": {
+    "id": "moi",
+    "name": "內政部",
+    "zh": "內政部",
+    "en": "內政部",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+    "author": "2.16.886.101.20003.20001",
+    "publishedAt": "2026-12-26T08:30:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-3",
+   "sourceIndex": 14,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "家中有長輩的家庭可直接使用這套免費教材，協助長者學會辨識詐騙、保護個人資料；教材有臺灣台語版，對不習慣華語的長者更友善，可在教育部樂齡數位導航平臺免費觀看，也適合家人陪同共學。",
+    "en": "Families can use the free course to help older relatives recognise scams and protect personal data; the Taiwanese-language version suits seniors less comfortable in Mandarin, and the material is free on the ministry's senior digital platform."
+   },
+   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "教育部推樂齡數位教材 人工智慧講師與虛擬學伴陪長者學上網、防詐騙",
+    "en": "Education Ministry Launches Senior Digital Course with AI Lecturers and Virtual Study Companions"
+   },
+   "summary": {
+    "zh": "教育部推出「115年樂齡學習數位教材」，共10個單元，涵蓋數位工具操作、人工智慧生活應用、詐騙辨識與個資保護等主題，首度加入人工智慧數位講師與虛擬學伴「樂學小雲」「學伴阿圓」，並提供臺灣台語版，免費線上學習。",
+    "en": "The Ministry of Education has released a 10-unit digital course for senior learners covering everyday digital tools, AI applications, scam awareness and privacy protection, featuring AI lecturers and virtual companions, with a Taiwanese-language version, free online."
+   },
+   "content": {
+    "zh": "教育部為提升樂齡族群的數位科技知能，製作「115年樂齡學習數位教材」，內容涵蓋實用數位工具操作、人工智慧生活應用、網路互動與溝通、詐騙辨識、個人資料與隱私保護、數位創作及著作權觀念等10個單元主題，並同步提供臺灣台語版，讓民眾不受時間地點限制，免費透過線上學習增進科技運用能力。\n\n本次教材有別於傳統線上教學影片，加入樂齡專屬虛擬學習夥伴「樂學小雲」及「學伴阿圓」，與人工智慧數位講師等創新元素，搭配情境動畫等多元影音形式，降低樂齡民眾對數位科技的陌生感。民眾可搭配懶人包，依自身需求與步調自主選擇主題學習，教材可在教育部樂齡數位導航平臺免費觀看。",
+    "en": "The Ministry of Education has produced a 10-unit digital learning package for senior citizens covering practical digital tools, everyday AI applications, online communication, scam recognition, personal-data and privacy protection, digital creation and copyright basics. A Taiwanese-language version is included, and all units are free to watch online at any time.\n\nUnlike conventional lecture videos, the course adds two virtual learning companions designed for older learners and AI digital lecturers, presented through situational animations to make technology feel less intimidating. Learners can follow quick-start guides and pick topics at their own pace on the ministry's senior digital learning platform."
+   },
+   "source": {
+    "id": "moe",
+    "name": "教育部",
+    "zh": "教育部",
+    "en": "Ministry of Education",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
+    "author": "2.16.886.101.20003",
+    "publishedAt": "2026-12-27T07:30:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-4",
+   "sourceIndex": 19,
+   "sourceId": "cdc",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "跨年聚會季將至，曾有性行為的民眾可趁優惠在家自行篩檢，兼顧隱私又便宜；疾管署建議曾有性行為者至少篩檢1次，有感染風險行為者每3至6個月篩檢1次，活動只到2027年1月5日。",
+    "en": "With year-end gatherings ahead, anyone who has had sex can test privately at home at a discount; the CDC advises at least one HIV test for all sexually active people and every three to six months for those at higher risk. The offer ends January 5, 2027."
+   },
+   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "跨年聚會前顧健康 疾管署推愛滋自我篩檢買一送一 245元得2組只到1月5日",
+    "en": "CDC Offers Buy-One-Get-One HIV Self-Test Kits for NT$245 Until January 5"
+   },
+   "summary": {
+    "zh": "疾病管制署推出愛滋自我篩檢期間限定活動：即日起至2027年1月5日，民眾在官方網站網路訂購、超商取貨，支付245元即可獲得2組自我篩檢試劑；今年至11月底國內新增愛滋感染通報815人，較去年同期略升0.6%。",
+    "en": "The Taiwan CDC is running a limited offer until January 5, 2027: ordering an HIV self-test kit online for convenience-store pickup at NT$245 brings a second kit free. Taiwan logged 815 new HIV cases in the first 11 months of 2026, up 0.6% year on year."
+   },
+   "content": {
+    "zh": "聖誕與元旦連假將至，疾病管制署自12月24日起至2027年1月5日推出愛滋自我篩檢試劑期間限定優惠：民眾在愛滋自我篩檢官方網站網路訂購、超商取貨，只需支付1組試劑費用及物流費合計245元，即可獲得2組試劑；完成篩檢後上網登錄結果，還可獲得免費試劑電子兌換券1張。\n\n疾管署監測資料顯示，今年截至11月底新增愛滋感染通報815人，較去年同期810人略升0.6%，感染者以44歲以下青壯年為主，主要感染源仍為不安全性行為。我國第一個95目標達成值為93%，推估仍有約2000多位民眾已感染但尚未診斷。自我篩檢操作簡單且兼顧隱私，初步篩檢陽性者可至愛滋指定醫療院所確認檢驗，並補助當次掛號費及部分負擔。",
+    "en": "Ahead of the Christmas and New Year holidays, the Taiwan Centers for Disease Control is offering a limited promotion from December 24 to January 5, 2027: order an HIV self-test kit on the official website for convenience-store pickup and pay NT$245 in total for the kit and delivery to receive two kits. Logging the result online earns another free-kit e-voucher to keep or give away.\n\nSurveillance data show 815 new HIV infections reported in the first 11 months of 2026, slightly up from 810 a year earlier, mostly among people under 45 and mainly through unsafe sex. Taiwan has reached 93% on the first of UNAIDS' 95-95-95 targets, meaning an estimated 2,000-plus people are infected but undiagnosed. Self-testing is simple and private; those with a preliminary positive result can get a confirmatory test at designated hospitals with registration fees subsidised."
+   },
+   "source": {
+    "id": "cdc",
+    "name": "疾病管制署",
+    "zh": "疾病管制署",
+    "en": "疾病管制署",
+    "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
+    "author": "",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-5",
+   "sourceIndex": 0,
+   "sourceId": "tw_ey",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "都市熱島與夏季高溫直接影響民眾生活與健康，這項計畫以種樹綠蔭替城市降溫，未來六年各縣市的公園、行道樹與綠地養護將有中央跨部會計畫支撐；專法完成立法後，都市林治理將有專責依據。",
+    "en": "Urban heat islands and summer heatwaves directly affect daily life and health. The plan uses tree canopy to cool cities, giving local parks, street trees and green-space care central cross-ministry backing for six years; the act would put urban-forest governance on a dedicated legal footing."
+   },
+   "publishedAt": "2026-12-25T13:48:52+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "行政院通過國土綠蔭氣候調適計畫草案 2027至2032年建都市綠蔭網絡並推專法",
+    "en": "Executive Yuan Approves Six-Year Urban Greening Climate Plan and Drafts a Dedicated Act"
+   },
+   "summary": {
+    "zh": "行政院國家都市林推動委員會通過「國土綠蔭氣候調適整體計畫」草案，2027至2032年以都市降溫、熱風險調適為目標建構綠蔭網絡，並提出「國土綠蔭推動法」草案架構，建立專業、專責、長期的都市林治理體系。",
+    "en": "The Executive Yuan's urban forestry committee has approved a draft six-year National Green Shade Climate Adaptation Plan for 2027–2032, aimed at cooling cities and cutting heat risk, alongside the framework of a dedicated Urban Greening Promotion Act."
+   },
+   "content": {
+    "zh": "行政院副院長鄭麗君主持「國家都市林推動委員會」第3次會議，聽取環境部報告後，通過「國土綠蔭氣候調適整體計畫（草案）」及「國土綠蔭推動法」草案架構。計畫為2027年至2032年六年期，以「建構都市降溫與熱風險調適之綠蔭網絡」「營造健康、安全及永續之宜居綠蔭環境」「健全跨域協作及全民參與之都市林治理體系」為三大目標。\n\n計畫透過智慧治理、植栽養護及城鄉地景、木質循環利用、森活參與四大策略，整合跨部會資源，明定各機關權責分工、執行期程與績效指標。賴清德總統今年4月在國家氣候變遷對策委員會揭示，將都市林營造提升為國家級調適計畫；專法草案後續將諮詢地方政府及委員意見，再報行政院審查。",
+    "en": "Vice Premier Cheng Li-chiun chaired the third meeting of the National Urban Forestry Promotion Committee, which approved the draft National Green Shade Climate Adaptation Plan and the framework of a dedicated promotion act. The six-year plan for 2027–2032 sets three goals: a green-shade network for urban cooling and heat-risk adaptation, healthy and sustainable liveable green environments, and a cross-domain urban-forest governance system with public participation.\n\nThe plan works through four strategies — smart governance, planting and landscape care, wood recycling, and public participation — with ministries' responsibilities, timelines and performance indicators spelled out. President Lai Ching-te elevated urban forestry to a national adaptation programme in April; the draft act will be sent to the Executive Yuan after consulting local governments and committee members."
+   },
+   "source": {
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+    "author": "epaper@ey.gov.tw (行政院)",
+    "publishedAt": "2026-12-25T13:48:52+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-6",
+   "sourceIndex": 14,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "家有幼兒的家長可參考試辦做法：讓孩子自主選書、固定親子共讀時間；參與計畫的幼兒園會把閱讀從校園延伸到家庭，協助孩子從小養成受益一生的自主閱讀習慣。",
+    "en": "Parents of preschoolers can borrow the pilot's approach — let children choose their own books and keep a regular shared-reading time; participating kindergartens extend reading from school into the home to build a lifelong habit."
+   },
+   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "教育部推幼兒園明日閱讀試辦 屏東、宜蘭讓繪本走進幼兒每一天",
+    "en": "Kindergarten Reading Pilot in Pingtung and Yilan Brings Picture Books into Daily Life"
+   },
+   "summary": {
+    "zh": "教育部國教署推動「幼兒園明日閱讀推廣試辦計畫」，以興趣、習慣、身教為核心，鼓勵幼兒自主選書、持續安靜閱讀與聊書；屏東長榮百合國小附幼結合部落文化布置戶外閱讀區，宜蘭礁溪國小附幼則以行動書車與每週借書把閱讀帶回家。",
+    "en": "The K-12 Education Administration's kindergarten reading pilot centres on interest, habit and modelling: children choose their own books for sustained quiet reading and book chats. Pilot kindergartens in Pingtung and Yilan add outdoor reading corners, a bookmobile and weekly take-home borrowing."
+   },
+   "content": {
+    "zh": "學前階段是啟發閱讀興趣與養成習慣的關鍵時期。教育部國教署委請國立中央大學推動「幼兒園明日閱讀推廣試辦計畫」，以「興趣、習慣、身教」為核心，鼓勵幼兒園透過身教式持續安靜閱讀及聊書活動，讓孩子在班級角落、戶外空間或家庭生活中隨時親近書本，由教師以身作則陪伴示範，引導幼兒依個人興趣自主選書。\n\n屏東縣長榮百合國小附設幼兒園運用原住民家庭常見的月桃蓆布置戶外閱讀區，並將閱讀融入在地文化與農耕課程，有幼兒翻閱繪本時驚喜發現書中記錄的正是自己的部落。宜蘭縣礁溪國小附設幼兒園安排大樹下閱讀與行動書車體驗，邀請家長每週入班擔任故事志工，並透過每週借書機制讓孩子把故事帶回家，親子共讀成為家庭日常。",
+    "en": "The preschool years are key to sparking reading interest and habits. The K-12 Education Administration commissioned National Central University to run the kindergarten Tomorrow Reading pilot, built on interest, habit and modelling: teachers read alongside children in sustained quiet reading and book-chat sessions, and children pick books by their own interests, in classroom corners, outdoor spaces or at home.\n\nThe kindergarten attached to Changrong Baihe Elementary School in Pingtung laid out an outdoor reading area with the shell-ginger mats common in Indigenous households and wove reading into local culture and farming lessons; one child was delighted to find their own community recorded in a picture book. In Yilan, Jiaoxi Elementary School's kindergarten runs reading under trees and a bookmobile, invites parents in weekly as story volunteers, and lends books home every week so shared reading becomes part of family life."
+   },
+   "source": {
+    "id": "moe",
+    "name": "教育部",
+    "zh": "教育部",
+    "en": "Ministry of Education",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
+    "author": "2.16.886.101.20003",
+    "publishedAt": "2026-12-27T07:30:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-7",
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
    "continent": "Europe",
-   "country": "European Union",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
    "zone": "international",
    "importance": 5,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "俄羅斯軍事活動逼近北約與歐盟邊境，經由歐洲安全態勢與北約集體防衛動向傳導，牽動美國全球兵力配置的優先順序，台灣周邊安全環境因此間接受影響。",
-    "en": "Russian military activity near NATO and EU borders transmits through Europe's security posture and alliance planning to the priority the United States gives its global deployments, indirectly bearing on the security environment around Taiwan."
+    "zh": "俄羅斯飛彈侵犯北約會員國領空，歐盟與英國相繼表態力挺芬蘭，經由北約集體防衛與歐洲安全態勢傳導，牽動美國全球兵力配置的優先順序，台灣周邊安全環境因此間接受影響，本站將持續追蹤後續發展。",
+    "en": "With the EU and now the UK publicly backing Finland after a Russian missile crossed NATO airspace, the episode feeds into NATO collective-defence planning and the priority the United States gives its global deployments, indirectly bearing on the security environment around Taiwan."
    },
-   "publishedAt": "2026-12-25T19:29:43+08:00",
+   "publishedAt": "2026-12-26T00:41:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "歐盟執委會主席馮德萊恩：飛彈飛越芬蘭領土 是歐洲領空再一次遭侵犯",
-    "en": "Von der Leyen: Missile over Finnish Territory Is Yet Another Violation of European Airspace"
+    "zh": "英國發表聲明力挺芬蘭 譴責俄羅斯飛彈侵犯領空、危及北約集體安全",
+    "en": "UK Backs Finland after Russian Missile Airspace Violation, Warns of Miscalculation Risk"
    },
    "summary": {
-    "zh": "歐盟執委會主席馮德萊恩25日發表聲明指出，聖誕節當天證實歐洲領空再一次遭到侵犯，一枚裝有爆裂物的飛彈飛越芬蘭領土，極可能來自俄羅斯；芬蘭是歐盟與北約會員國，事件再度升高歐洲對俄羅斯的警戒。",
-    "en": "European Commission President Ursula von der Leyen said on December 25 that Europe had received worrying confirmation of yet another violation of its airspace: a missile carrying explosives, very likely from Russia, flew over Finnish territory, raising Europe's alert level toward Moscow again."
+    "zh": "英國政府發表聲明，對12月23日芬蘭領空遭侵犯表達堅定支持：芬蘭當局評估事件極可能涉及一枚俄羅斯飛彈。英國讚揚芬蘭空軍的迅速果斷應對，強調北約盟國主權與領土完整必須受尊重，領空侵犯危險且不可接受。",
+    "en": "The UK government has issued a statement firmly backing Finland after the December 23 violation of its airspace, which Finnish authorities assessed very likely involved a Russian missile. London praised the Finnish Air Force's swift response and said NATO allies' sovereignty must be respected."
    },
    "content": {
-    "zh": "歐盟執委會主席馮德萊恩12月25日在布魯塞爾發表聲明表示，聖誕節當天，歐洲收到令人憂心的證實：歐洲領空再度遭到侵犯，這次是一枚裝有爆裂物的飛彈飛越芬蘭領土，而且極可能來自俄羅斯。聲明以歐盟執委會主席名義在事件當天發布，措辭直接點名這是「再一次」侵犯。\n\n芬蘭是歐盟與北大西洋公約組織的會員國。俄羅斯全面入侵烏克蘭以來，歐洲國家領空一再傳出遭俄羅斯軍機、無人機或飛彈侵犯的事件；這次飛彈飛越的又是北約東翼前線國家，使歐洲各國對空域安全的警戒再度升高，後續歐盟與北約如何回應備受關注。",
-    "en": "European Commission President Ursula von der Leyen said in a Brussels statement on December 25 that Europe had received worrying confirmation of yet another violation of European airspace, this time by a missile charged with explosives, very likely from Russia, flying over Finnish territory. The statement, issued in her name on the day of the incident, pointedly called it 'yet another' violation.\n\nFinland belongs to both the European Union and NATO. Since Russia's full-scale invasion of Ukraine, European airspace has repeatedly been violated by Russian aircraft, drones or missiles; with the latest missile crossing a frontline NATO state, vigilance across Europe has risen again, and attention now turns to how the EU and NATO respond."
+    "zh": "英國政府發表聲明，對芬蘭領空12月23日遭侵犯表達堅定支持。芬蘭當局評估，這起事件極可能涉及一枚俄羅斯飛彈；英國讚揚芬蘭空軍為保護芬蘭、其人民與盟國集體安全所做的迅速果斷應對，並表示正與芬蘭當局保持密切聯繫，協助進一步調查事件。繼歐盟執委會主席馮德萊恩日前發表聲明後，英國成為最新一個公開力挺芬蘭的歐洲大國。\n\n聲明強調，所有北大西洋公約組織盟國的主權與領土完整都必須受到尊重，領空侵犯既危險又不可接受，可能引發誤判並危及人命。英國重申對北約集體防衛的全面承諾，並指出俄羅斯侵略烏克蘭的戰爭持續威脅歐洲安全，英國將持續與夥伴合作支持烏克蘭，尋求公正持久的和平。",
+    "en": "The UK government has stated its firm solidarity with Finland following the violation of Finnish airspace on December 23, which Finnish authorities assessed was highly likely to have involved a Russian missile. London commended the Finnish Air Force's swift and decisive response and said it remains in close contact with Finnish authorities as they investigate. The statement follows a similar condemnation days earlier by European Commission President Ursula von der Leyen.\n\nThe statement stresses that the sovereignty and territorial integrity of all NATO allies must be respected, calling airspace violations dangerous and unacceptable because they risk miscalculation and endanger lives. The UK reaffirmed its full commitment to NATO collective defence and to supporting Ukraine toward a just and lasting peace, noting that Russia's war of aggression continues to threaten European security."
+   },
+   "source": {
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+    "author": "",
+    "publishedAt": "2026-12-26T00:41:00+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-8",
+   "sourceIndex": 7,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Europe",
+   "country": "Serbia",
+   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
+    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
+   },
+   "publishedAt": "2026-12-27T15:21:26+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Tech & supply chains"
+   },
+   "title": {
+    "zh": "全球人工智慧競賽狂燒錢 塞爾維亞公民用平價人工智慧工具守護選舉與真相",
+    "en": "As Tech Giants Burn Billions on AI, Serbian Citizens Use Cheap AI Tools to Defend Elections"
+   },
+   "summary": {
+    "zh": "全球科技巨頭2026年人工智慧支出計畫高達7250億美元，年增77%。同一時間，塞爾維亞公民社會用平價人工智慧工具建檔3519份抗議證詞、監測25家新聞門戶的宣傳手法，7週選戰期間分析逾20萬則內容，成為學生運動勝選的助力之一。",
+    "en": "Global tech giants plan to spend USD 725 billion on AI in 2026, up 77% in a year. In Serbia, civil-society groups used accessible AI tools to archive 3,519 protest testimonies, track propaganda across 25 news portals and analyse over 200,000 items during a seven-week election campaign."
+   },
+   "content": {
+    "zh": "全球之聲報導，全球科技巨頭2026年規劃在人工智慧競賽支出7250億美元、年增77%，同一套技術也落入一般公民手中。塞爾維亞2025年3月貝爾格勒抗議期間，疑似聲波裝置引發恐慌，6個公民團體30小時內蒐集3519份證詞，以人工智慧分類、人工查核建成公開資料庫，成為向歐洲人權法院申訴的卷證。\n\n沙雷基金會進一步開發監測工具，自動擷取25家新聞門戶文本，以大型語言模型分析宣傳手法。7週選戰期間，團隊分析逾20萬則內容，發現匿名貼文平均2.5分鐘就變成小報頭條。2026年10月，學生運動的國會名單贏得選舉，總統武契奇承認敗選；報導也提醒，部分公民工具因個資問題遭下架，監督機制不可或缺。",
+    "en": "Global Voices reports that while the world's largest tech companies pour unprecedented money into the AI race — USD 725 billion planned for 2026 alone, 77% more than the year before — the same technology has fallen into ordinary citizens' hands. After a suspected sonic device panicked crowds at a huge Belgrade protest in March 2025, six civil-society groups collected 3,519 testimonies within 30 hours and, with AI-assisted categorisation and human verification, built a public archive that formed part of a filing to the European Court of Human Rights.\n\nSerbia's SHARE Foundation went further, building tools that scrape every text on 25 news portals and use large language models to map propaganda narratives, plus scripted profiles to study algorithmic feeds. Over a seven-week election campaign the team analysed more than 200,000 items and found an anonymous post became a tabloid headline in a median of two and a half minutes. In October 2026 the student movement's parliamentary list won the election and President Aleksandar Vučić conceded. The report also cautions that some civic tools were taken down over data-protection violations, making watchdogs more necessary, not less."
+   },
+   "source": {
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+    "author": "Guest Contributor",
+    "publishedAt": "2026-12-27T15:21:26+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "status": "verified",
+    "license": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-28-9",
+   "sourceIndex": 6,
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "歐盟是台灣重要的出口市場與投資來源，復甦資金支撐歐洲內需與各國投資計畫，經由台歐貿易與供應鏈傳導，與台灣機械、資通訊等產品對歐出口動能相關，值得出口業者留意後續撥付與計畫執行進度。",
+    "en": "The EU is a major export market and investment source for Taiwan. Recovery funds that support European demand and national investment programmes transmit through EU–Taiwan trade and supply chains, bearing on Taiwanese machinery and ICT exports to Europe."
+   },
+   "publishedAt": "2026-12-23T17:53:25+08:00",
+   "category": {
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
+   },
+   "title": {
+    "zh": "歐盟執委會撥款逾380億歐元 支援保加利亞、希臘等6國復甦計畫",
+    "en": "European Commission Disburses Over €38 Billion to Six Countries under NextGenerationEU"
+   },
+   "summary": {
+    "zh": "歐盟執委會宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國「復甦與韌性計畫」中的關鍵投資與改革。這筆款項屬於歐盟「下一代歐盟」復甦方案的一部分。",
+    "en": "The European Commission has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU, supporting key investments and reforms in their national recovery and resilience plans."
+   },
+   "content": {
+    "zh": "歐盟執委會12月23日在布魯塞爾宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國國家復甦與韌性計畫中列入的關鍵投資與改革。這筆撥款屬於歐盟疫後復甦方案「下一代歐盟」的一部分，各會員國以自訂的復甦與韌性計畫提出投資與改革項目，經審核後由執委會撥付資金。\n\n這次同時撥款給6個會員國，金額合計逾380億歐元，是該方案年底前的一波大額撥付。復甦與韌性計畫是「下一代歐盟」的核心機制，資金用於支撐各國推動已核定的投資與改革，執委會表示這筆款項將直接支援計畫內的重要項目。",
+    "en": "The European Commission announced in Brussels on December 23 that it has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland, supporting key investments and reforms set out in their national recovery and resilience plans. The payments form part of NextGenerationEU, the bloc's recovery programme under which member states draw funds against approved national plans.\n\nPaying six member states at once, totalling over €38 billion, marks one of the programme's large year-end disbursement rounds. The recovery and resilience plans are the core mechanism of NextGenerationEU, channelling funds into the investments and reforms each country has had approved."
    },
    "source": {
     "id": "eu_commission",
     "name": "European Commission",
     "zh": "歐盟執委會",
     "en": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-    "author": "European Commission",
-    "publishedAt": "2026-12-25T19:29:43+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "author": "",
+    "publishedAt": "2026-12-23T17:53:25+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
     "status": "verified",
-    "license": "來源：European Commission〈Statement by President von der Leyen on the violation of the Finnish airspace〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-    "attribution": "來源：European Commission〈Statement by President von der Leyen on the violation of the Finnish airspace〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "license": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+    "attribution": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
     "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
    },
    "editorial": {
@@ -914,263 +1020,51 @@
    "degraded": false
   },
   {
-   "id": "2026-12-27-7",
+   "id": "2026-12-28-10",
    "sourceIndex": 7,
-   "sourceId": "state_dept",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "South America",
+   "country": "Brazil",
+   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "none",
     "relevant": false,
-    "zh": "本則為美國與巴西的雙邊外交安排，未涉及台灣或印太事務，對台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This is a bilateral U.S.-Brazil arrangement that does not involve Taiwan or the Indo-Pacific and has no direct transmission path to Taiwan; it is carried as an international record only."
+    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
+    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
    },
-   "publishedAt": "2026-12-23T06:54:40+08:00",
-   "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
-   },
-   "title": {
-    "zh": "美國國務卿魯比歐與巴西外長通話 兩國同意互發大使簽證並深化經貿合作",
-    "en": "Rubio and Brazil's Foreign Minister Agree to Restore Ambassador Visas and Deepen Trade Ties"
-   },
-   "summary": {
-    "zh": "美國國務院表示，國務卿魯比歐22日與巴西外交部長維艾拉通話，雙方同意巴西將為美國駐巴西大使人選核發同意與簽證，美國也將恢復巴西駐華盛頓大使的簽證，並合作深化經貿關係、打擊跨國犯罪。",
-    "en": "Secretary of State Marco Rubio spoke with Brazilian Foreign Minister Mauro Vieira on December 22, the State Department said; Brazil will grant agrement and a visa for the U.S. ambassador-designate, the United States will restore the visa of Brazil's ambassador to Washington, and the two sides will deepen commercial ties and cooperate against transnational crime."
-   },
-   "content": {
-    "zh": "美國國務院公布，國務卿魯比歐12月22日與巴西外交部長維艾拉通話。雙方同意，巴西將為美國駐巴西大使人選給予同意並核發簽證，美國也將恢復巴西駐華盛頓大使的簽證，兩國大使層級的外交往來回到正軌。\n\n雙方同時同意，今後將致力深化兩國經貿關係、合作打擊跨國犯罪，並處理其他外交簽證議題。美巴關係先前因簽證與大使人選問題出現摩擦，這次通話顯示兩國有意先化解大使與簽證爭議，再推進經貿與安全合作。",
-    "en": "Secretary of State Marco Rubio spoke with Brazilian Foreign Minister Mauro Vieira on December 22, according to a State Department readout. The two agreed that Brazil will grant agrement and issue a visa for the U.S. ambassador-designate, and that the United States will restore the visa of Brazil's ambassador to Washington, putting ambassador-level ties back on track.\n\nThey also agreed to work on building deeper commercial ties, cooperate against transnational criminals, and address other diplomatic visa issues. Relations had been strained over visa and ambassador disputes, and the call signals both sides intend to settle those issues first and then advance trade and security cooperation."
-   },
-   "source": {
-    "id": "state_dept",
-    "name": "U.S. Department of State",
-    "zh": "美國國務院",
-    "en": "U.S. Department of State",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
-    "author": "U.S. Department of State",
-    "publishedAt": "2026-12-23T06:54:40+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: U.S. Department of State〈Secretary Rubio's Call with Brazilian Foreign Minister Vieira〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-    "attribution": "Source: U.S. Department of State〈Secretary Rubio's Call with Brazilian Foreign Minister Vieira〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-    "licenseUrl": "https://www.state.gov/copyright-information"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-8",
-   "sourceIndex": 8,
-   "sourceId": "noaa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "聖誕與元旦假期是台美往返旅遊與返鄉高峰，美國國內航線與樞紐機場若因風雪延誤，經由轉機行程傳導，往返台灣與美國的旅客可能面臨班機延誤或改票，建議出發前確認航班狀態。",
-    "en": "The Christmas and New Year season is a peak period for Taiwan-U.S. travel; snow disruption on U.S. domestic routes and at hub airports can transmit through connecting itineraries, delaying travelers flying between Taiwan and the United States."
-   },
-   "publishedAt": "2026-12-22T00:11:08+08:00",
-   "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
-   },
-   "title": {
-    "zh": "美國聖誕週遭遇強烈冬季風暴 北極冷空氣南下 中部降大雪並有龍捲風威脅",
-    "en": "Strong Winter Storm Swept the U.S. at Christmas, Bringing Arctic Air, Snow and Tornado Threats"
-   },
-   "summary": {
-    "zh": "美國國家海洋暨大氣總署的聖誕週天氣展望指出，一場強烈冬季風暴橫掃美國中部，帶來大雪、強風與零下風寒，南部與俄亥俄河谷則有暴雨、洪水與龍捲風威脅，正值聖誕返鄉高峰，陸空交通大受影響。",
-    "en": "NOAA's Christmas-week outlook described a powerful winter storm sweeping the central United States with heavy snow, gusty winds and sub-zero wind chills, while the South and Ohio Valley faced heavy rain, flooding and tornado threats at the peak of holiday travel."
-   },
-   "content": {
-    "zh": "美國國家海洋暨大氣總署天氣預報中心發布的聖誕週展望指出，一場大型強烈冬季風暴本週橫掃美國中部，中央平原到五大湖區降下大雪，強風吹雪使能見度大降，北極冷空氣南下帶來零下風寒，連德州墨西哥灣沿岸都感受到寒意。\n\n同一系統在南部與俄亥俄河谷帶來暴雨與強烈雷雨，有突發洪水、強風甚至龍捲風的威脅，隨後雨帶移往中大西洋岸與東北部。由於正值聖誕節旅行高峰，該署提醒旅客無論搭機、搭火車或開車都應預留彈性並查詢最新警報；27日全美中部天氣轉趨平穩，東西兩岸仍有零星雨雪。",
-    "en": "A large and powerful winter storm barreled through the central United States during Christmas week, according to NOAA's Weather Prediction Center. Heavy snow stretched from the central Plains to the northern Great Lakes, with strong winds whipping up blowing snow and cutting visibility, while a surge of Arctic air sent wind chills below zero and chilly air reached as far south as the Texas Gulf Coast.\n\nThe same system brought heavy rain and severe thunderstorms to the South and the Ohio Valley, with risks of flash flooding, damaging winds and tornadoes, before the rain slid into the Mid-Atlantic and Northeast. With holiday travel at its peak, NOAA urged travelers to allow extra time and check the latest warnings; by Sunday the nation's midsection turned mostly tranquil, with passing rain and snow showers on both coasts."
-   },
-   "source": {
-    "id": "noaa",
-    "name": "NOAA",
-    "zh": "美國國家海洋暨大氣總署",
-    "en": "National Oceanic and Atmospheric Administration",
-    "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
-    "author": "NOAA",
-    "publishedAt": "2026-12-22T00:11:08+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: NOAA〈Holiday week weather: Strong winter storm to bring arctic blast, travel troubles〉; summarised by TransBrief, not endorsed by NOAA",
-    "attribution": "Source: NOAA〈Holiday week weather: Strong winter storm to bring arctic blast, travel troubles〉; summarised by TransBrief, not endorsed by NOAA",
-    "licenseUrl": "https://www.noaa.gov/noaa-collections/photo-library"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-9",
-   "sourceIndex": 9,
-   "sourceId": "dol",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "美國就業數據經由聯邦準備理事會利率決策預期傳導，影響美元與台幣匯率及外資在台股的進出；初領失業金維持低檔，代表美國景氣韌性仍在，對台灣出口與金融市場屬中性偏穩的訊號。",
-    "en": "U.S. jobs data transmit through Federal Reserve rate expectations to the dollar, the Taiwan dollar and foreign flows into Taiwan stocks; claims staying low signal U.S. economic resilience, a neutral-to-steady backdrop for Taiwan's exports and financial markets."
-   },
-   "publishedAt": "2026-12-23T20:00:00+08:00",
-   "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
-   },
-   "title": {
-    "zh": "美國上週初領失業金人數持平為18萬1000人 勞動市場維持穩定",
-    "en": "U.S. Jobless Claims Held at 181,000 Last Week, Signaling a Steady Labor Market"
-   },
-   "summary": {
-    "zh": "美國勞工部公布，截至12月19日當週，經季節調整的初次請領失業金人數為18萬1,000人，與前一週未修正的水準相同；4週移動平均為18萬4,500人，較前一週減少2,500人，就業市場保持平穩。",
-    "en": "Initial claims for unemployment benefits in the United States were 181,000 in the week ending December 19, unchanged from the previous week's unrevised level, the Labor Department said; the four-week moving average fell 2,500 to 184,500."
-   },
-   "content": {
-    "zh": "美國勞工部公布最新失業保險週報：截至12月19日當週，經季節調整後的初次請領失業金人數初值為18萬1,000人，與前一週未修正的18萬1,000人持平；4週移動平均為18萬4,500人，較前一週未修正平均減少2,500人。\n\n初領失業金人數維持在低檔，顯示美國企業裁員幅度有限、勞動市場保持平穩。這項數據是美國聯邦準備理事會評估景氣與利率政策的參考指標之一，市場將持續觀察後續週報，判斷美國經濟是否維持軟著陸走勢。",
-    "en": "The U.S. Department of Labor reported that the advance figure for seasonally adjusted initial jobless claims was 181,000 in the week ending December 19, unchanged from the previous week's unrevised level of 181,000. The four-week moving average was 184,500, a decrease of 2,500 from the previous week's unrevised average.\n\nClaims holding at low levels suggest layoffs remain limited and the labor market is steady. The weekly report is one of the indicators the Federal Reserve watches when judging the economy and setting interest rates, and markets will keep tracking it for signs that the U.S. economy remains on a soft-landing path."
-   },
-   "source": {
-    "id": "dol",
-    "name": "U.S. Department of Labor",
-    "zh": "美國勞工部",
-    "en": "U.S. Department of Labor",
-    "url": "https://www.dol.gov/newsroom/releases/eta/eta20261223",
-    "author": "U.S. Department of Labor",
-    "publishedAt": "2026-12-23T20:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-10",
-   "sourceIndex": 10,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "zone": "international",
-   "importance": 3,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "月球探測改採商業火箭與現成電子元件壓低成本，經由全球太空產業供應鏈傳導，帶動衛星與航太零組件需求，台灣正發展的太空產業與相關供應鏈廠商可望受惠於這波商業太空成長。",
-    "en": "Cheaper lunar exploration built on commercial rockets and off-the-shelf electronics transmits through the global space supply chain, lifting demand for satellite and aerospace components as Taiwan builds its own space industry and supplier base."
-   },
-   "publishedAt": "2026-12-24T01:00:09+08:00",
-   "category": {
-    "zh": "科技與供應鏈",
-    "en": "Tech & supply chains"
-   },
-   "title": {
-    "zh": "美國太空總署推進月球無人機計畫 3架無人機預計2028年底飛往月球南極",
-    "en": "NASA's MoonFall Drones Take Shape, with Three Aircraft to Fly to the Moon's South Pole by Late 2028"
-   },
-   "summary": {
-    "zh": "美國太空總署噴射推進實驗室正打造「月落」月球無人機，預計2028年底由藍源新葛倫火箭發射3架無人機前往月球南極，在一個月球日內跳躍飛行約5公里，搜尋冰層並為人類月球基地預做偵察。",
-    "en": "NASA's Jet Propulsion Laboratory is building the MoonFall lunar drones: three aircraft are to launch on Blue Origin's New Glenn rocket by the end of 2028, hop about 5 kilometers across the Moon's south polar region in a single lunar day, search for ice and scout sites for a human lunar base."
-   },
-   "content": {
-    "zh": "美國太空總署噴射推進實驗室正推進「月落」月球無人機計畫，構想來自火星直升機「獨創號」的成功飛行；約140名工程師已完成初步設計並開始打造硬體，第一架無人機預計約一年後完成並接受環境測試，計畫團隊形容進度如旋風般快速。\n\n依計畫，2028年底將有3架無人機（另有1架留在地球備用）由藍源公司的新葛倫火箭發射，經螢火蟲航太的運輸太空船送往月球，在南極上空約35公里處釋放後以火箭引擎自主降落；每架重約250公斤，將在一個月球日（約14個地球日）內最多跳躍4次、合計飛行約5公里，搜尋冰層並回傳地形影像。",
-    "en": "Inspired by the Ingenuity Mars Helicopter, NASA's Jet Propulsion Laboratory is moving ahead with MoonFall, a mission to send flying drones to the Moon's south polar region as part of the first phase of a human lunar base. About 140 engineers have refined the concept, built prototypes and begun hardware work; the first drone should be complete in about a year and ready for environmental testing.\n\nBy the end of 2028, three drones - with a fourth kept on Earth as a spare - are to launch from Cape Canaveral on Blue Origin's New Glenn rocket and ride a Firefly Aerospace spacecraft to the Moon, deploying about 35 kilometers above the surface. Each 250-kilogram drone will land autonomously on six small rocket engines, then make up to four hops totaling about 5 kilometers during one lunar day, hunting for subsurface ice and returning images of terrain rovers and astronauts cannot reach."
-   },
-   "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "National Aeronautics and Space Administration",
-    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-    "author": "NASA",
-    "publishedAt": "2026-12-24T01:00:09+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
-    "status": "verified",
-    "license": "Source: NASA〈NASA's MoonFall Lunar Drones Taking Shape at JPL〉; summarised by TransBrief, not endorsed by NASA",
-    "attribution": "Source: NASA〈NASA's MoonFall Lunar Drones Taking Shape at JPL〉; summarised by TransBrief, not endorsed by NASA",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-27-11",
-   "sourceIndex": 11,
-   "sourceId": "dol",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.dol.gov/newsroom/releases/eta/eta20261222",
-   "zone": "international",
-   "importance": 2,
-   "impact": {
-    "kind": "none",
-    "relevant": false,
-    "zh": "本則為美國國內的職業訓練政策，未涉及台灣，對台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This is a domestic U.S. workforce-training policy that does not involve Taiwan and has no direct transmission path to Taiwan; it is carried as an international record only."
-   },
-   "publishedAt": "2026-12-22T20:00:00+08:00",
+   "publishedAt": "2026-12-21T16:45:32+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "美國勞工部啟動5個註冊學徒創新網絡 涵蓋造船、製造與醫療等產業",
-    "en": "U.S. Labor Department Launches Five Registered Apprenticeship Networks Covering Shipbuilding, Manufacturing and Health Care"
+    "zh": "全球食品巨頭興訟拖延健康政策 跨國調查揭239件訴訟、累計595年訴訟期",
+    "en": "Food Giants Sue to Delay Health Policies: Investigation Maps 239 Lawsuits Totalling 595 Years"
    },
    "summary": {
-    "zh": "美國勞工部宣布啟動5個以產業為基礎的註冊學徒創新網絡，涵蓋先進製造、農業、醫療、造船與運輸業，串聯雇主、培訓機構與地方勞動力單位，擴大各產業的學徒培訓規模。",
-    "en": "The U.S. Department of Labor has launched five industry-based Registered Apprenticeship innovation networks covering advanced manufacturing, agriculture, health care, shipbuilding and transportation, linking employers, training providers and workforce boards to expand apprenticeship programs."
+    "zh": "一項跨國調查清查2010年至2025年間6個國家共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年；逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團，巴西一項食品廣告警語規定遭興訟16年從未生效。",
+    "en": "A cross-border investigation mapped 239 legal challenges to public-health measures in six countries between 2010 and 2025, totalling 595 years of litigation. Over a third of identifiable corporate suits trace to nine groups including Coca-Cola, PepsiCo and Mondelez; a Brazilian food-advertising warning rule has been blocked for 16 years."
    },
    "content": {
-    "zh": "美國勞工部宣布，啟動5個以產業為基礎的「註冊學徒」創新網絡，領域包括先進製造、農業、醫療照護、造船與運輸。每個網絡將串聯雇主、學徒計畫主辦單位、培訓提供者、教育機構、地方勞動力委員會、產業協會、工會，以及聯邦與州政府機關等夥伴。\n\n註冊學徒是美國行之有年的在職培訓制度，學員邊工作邊受訓並領取薪資，結訓後取得全國認可的證照。勞工部希望透過這5個新網絡提高企業與勞工的參與度、擴大學徒計畫規模，回應製造與造船等產業長期缺工的人力需求。",
-    "en": "The U.S. Department of Labor announced the launch of five new industry-based Registered Apprenticeship innovation networks focused on advanced manufacturing, agriculture, health care, shipbuilding and transportation. Each network connects employers, program sponsors, training providers, educational institutions, workforce boards, industry associations, labor organizations and government agencies.\n\nRegistered Apprenticeships are a long-standing earn-while-you-learn training model in the United States, ending in a nationally recognized credential. Through the five new networks, the department aims to drive engagement and expand programs, answering persistent workforce shortages in industries such as manufacturing and shipbuilding."
+    "zh": "全球之聲轉載的跨國調查指出，全球大型食品飲料製造商與產業協會多年來透過訴訟，拖延或阻擋各國促進健康飲食的政策。調查清查2010年至2025年間巴西、哥倫比亞、美國、印度、墨西哥與英國共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年，標的包括包裝正面營養標示、限制向兒童行銷不健康食品與含糖飲料稅。\n\n逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團；業者未必需要勝訴，拖延本身就能凍結政策。巴西2010年通過的高糖、高鈉、高脂食品廣告警語規定，遭興訟後16年從未生效。世界衛生組織秘書長譚德塞表示，訴訟消耗各國法律與健康資源，但政府只要堅持政策，勝訴遠多於敗訴。",
+    "en": "A cross-border investigation republished by Global Voices finds that the world's largest food and beverage manufacturers and their trade associations have turned to the courts to delay, weaken or block policies promoting healthier eating. The investigation identified 239 legal challenges to public-health measures in Brazil, Colombia, the United States, India, Mexico and the United Kingdom between 2010 and 2025, adding up to 595 years of litigation, targeting front-of-package nutrition labels, limits on marketing unhealthy products to children, and taxes on sugary drinks and ultra-processed foods.\n\nMore than a third of the lawsuits filed by identifiable companies were tied to just nine corporate groups, including Coca-Cola, PepsiCo and Mondelez. The investigation found companies do not need to win: delay alone can freeze a policy. Brazil's 2010 rule requiring health warnings on advertisements for foods high in sugar, sodium and fat has never taken effect in 16 years of litigation. WHO Director-General Tedros Adhanom Ghebreyesus said the battles drain countries' legal and health resources, but when governments hold firm, they win far more often than they lose."
    },
    "source": {
-    "id": "dol",
-    "name": "U.S. Department of Labor",
-    "zh": "美國勞工部",
-    "en": "U.S. Department of Labor",
-    "url": "https://www.dol.gov/newsroom/releases/eta/eta20261222",
-    "author": "U.S. Department of Labor",
-    "publishedAt": "2026-12-22T20:00:00+08:00",
-    "accessedAt": "2026-12-27T23:58:14+08:00",
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+    "author": "O Joio E O Trigo",
+    "publishedAt": "2026-12-21T16:45:32+08:00",
+    "accessedAt": "2026-12-28T06:45:03+08:00",
     "status": "verified",
-    "license": "Source: U.S. Department of Labor〈US Department of Labor launches 5 new Registered Apprenticeship innovation networks to drive engagement, program expansion〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "attribution": "Source: U.S. Department of Labor〈US Department of Labor launches 5 new Registered Apprenticeship innovation networks to drive engagement, program expansion〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-    "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright"
+    "license": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1180,18 +1074,18 @@
   }
  ],
  "taiwanImpact": {
-  "security": "【間接影響】馮德萊恩就飛彈飛越芬蘭領土發表聲明，顯示歐洲安全態勢持續緊繃，經由北約集體防衛與美國全球兵力配置傳導，間接牽動印太與台灣周邊安全環境；本版另一則美巴大使簽證安排屬雙邊事務，未涉及台灣。",
+  "security": "【間接影響】英國就俄羅斯飛彈侵犯芬蘭領空發表聲明力挺芬蘭，歐洲安全態勢持續緊繃，經由北約集體防衛與美國全球兵力配置傳導，間接牽動印太與台灣周邊安全環境；本版另一則美國對英國激進團體成員的簽證限制屬其入境管制，未涉及台灣。",
   "energy": "本版國際新聞未涉及能源市場重大變化，對台灣能源進口價格與電價沒有直接影響。",
-  "finance": "【間接影響】美國初領失業金人數維持18萬1000人的低檔，經由聯邦準備理事會利率預期傳導，影響美元與台幣匯率及外資在台股的進出；國內方面，中央銀行公布11月廣義貨幣年增率降至6.10%，主因外資淨匯出。",
-  "tech": "【間接影響】美國太空總署「月落」月球無人機改採商業火箭與現成電子元件壓低成本，經由全球太空產業供應鏈傳導，帶動衛星與航太零組件需求，與台灣太空產業的發展方向相關。",
-  "conclusion": "本版國際新聞以歐洲安全、美國經濟與太空動態為主，對台灣多屬間接影響：以美國就業數據對匯率與台股資金面的傳導最值得留意，歐洲安全態勢則牽動美國印太部署的優先順序。"
+  "finance": "【間接影響】歐盟執委會撥款逾380億歐元支援6國復甦與韌性計畫，支撐歐洲內需與投資，經由台歐貿易與供應鏈傳導，與台灣機械、資通訊產品對歐出口動能相關。",
+  "tech": "本版國際新聞中的人工智慧題材屬塞爾維亞公民社會的應用紀錄，未涉及台灣科技產業或供應鏈的直接變化。",
+  "conclusion": "本版國際新聞以歐洲安全、歐盟財政與人工智慧公民應用為主，對台灣多屬間接影響：以芬蘭領空事件後續的北約動向最值得留意，其次是歐盟復甦資金對歐洲需求的支撐。"
  },
  "taiwanImpactEn": {
-  "security": "[Indirect impact] Von der Leyen's statement on the missile over Finnish territory shows Europe's security posture remains tense; transmitted through NATO collective defense and U.S. global force allocation, it indirectly affects the Indo-Pacific and Taiwan's surroundings. The U.S.-Brazil visa arrangement is a bilateral matter that does not involve Taiwan.",
+  "security": "[Indirect impact] The UK statement backing Finland after the Russian missile airspace violation keeps Europe's security posture tense; transmitted through NATO collective defence and U.S. global deployment priorities, it indirectly bears on the security environment around Taiwan.",
   "energy": "This edition's international stories do not involve major energy-market changes and have no direct effect on Taiwan's energy import prices or electricity rates.",
-  "finance": "[Indirect impact] U.S. initial jobless claims held at a low 181,000, transmitting through Federal Reserve rate expectations to the dollar, the Taiwan dollar and foreign flows in local stocks. Domestically, the central bank reported M2 growth easing to 6.10 percent in November, mainly on foreign outflows.",
-  "tech": "[Indirect impact] NASA's MoonFall drones rely on commercial rockets and off-the-shelf electronics to cut costs, transmitting through the global space supply chain and lifting demand for aerospace components, in line with the direction of Taiwan's own space industry.",
-  "conclusion": "This edition's international coverage centers on European security, the U.S. economy and space developments, with mostly indirect effects on Taiwan: U.S. jobs data matter most for the exchange rate and stock-market flows, while Europe's security posture bears on U.S. Indo-Pacific priorities."
+  "finance": "[Indirect impact] The European Commission's disbursement of over €38 billion to six countries' recovery plans supports European demand and investment, transmitting through EU–Taiwan trade to Taiwanese machinery and ICT exports.",
+  "tech": "The international AI story in this edition records Serbian civil-society applications and does not involve direct changes to Taiwan's tech industry or supply chains.",
+  "conclusion": "This edition's international coverage centres on European security, EU finances and civic uses of AI, with mostly indirect effects on Taiwan: NATO's next moves after the Finland airspace incident matter most, followed by EU recovery funding's support for European demand."
  },
  "editionSize": "focused",
  "degradedUsed": false,
@@ -1199,5 +1093,5 @@
  "degradedNote": "",
  "fallbackUsed": false,
  "fallbackCount": 0,
- "fallbackNote": "本版為18:00版人工選稿：11則均為今晚即時抓取、逐條開啟驗證後首次刊登，未使用歷史版次補位；因週末期間各授權來源新稿不足，選稿含最近數日內尚未刊登的來源稿件。"
+ "fallbackNote": "本版為07:00版人工選稿：今晨預排準備程序因候選池不足未能產出，本版由Claude人工選稿頂上。10則均為即時抓取、逐條開啟驗證後首次刊登，未使用歷史版次補位；因週一清晨各授權來源48小時內新稿不足，其中4則為48小時內新稿，其餘6則選自12月21日至26日尚未刊登的合法來源稿件。"
 }
