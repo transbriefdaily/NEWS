@@ -214,11 +214,13 @@ class AlignCatalog20261227Test(unittest.TestCase):
         # 另案），總數 25 -> 32、國際 10 -> 17、台灣維持 15。
         # 同日第二批・批次 B（重打包版）：國際 +3 先行收錄於新手版，
         # 總數 32 -> 35、國際 17 -> 20、台灣維持 15。
+        # 同日第二批・批次 C（重打包版）：國際 +7 先行收錄於新手版，
+        # 總數 35 -> 42、國際 20 -> 27、台灣維持 15。
         ids = [s["id"] for s in un.SOURCE_CATALOG]
-        self.assertEqual(len(ids), 35)
+        self.assertEqual(len(ids), 42)
         taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
         self.assertEqual(len(taiwan), 15)
-        self.assertEqual(len(ids) - len(taiwan), 20)
+        self.assertEqual(len(ids) - len(taiwan), 27)
         self.assertIn("cwa", ids)
         self.assertIn("boca", ids)
         self.assertIn("jma", ids)

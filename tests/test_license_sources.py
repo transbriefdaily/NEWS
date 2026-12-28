@@ -77,10 +77,10 @@ class LicenseCleanupTest(unittest.TestCase):
         # 氣象廳（jma，Public Data License 1.0）收錄於新手版（驗證版
         # 同步不在該批，比照 cwa 先例），目錄改為 25 來源、綠 20／黃 5。
         tiers = {s["id"]: un.license_tier(s["id"]) for s in un.SOURCE_CATALOG}
-        self.assertEqual(len(tiers), 35)
+        self.assertEqual(len(tiers), 42)
         yellow = {sid for sid, t in tiers.items() if t == "yellow"}
-        self.assertEqual(yellow, {"moa", "mol", "nstc", "nasa", "beehive", "ecb"})
-        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 29)
+        self.assertEqual(yellow, {"moa", "mol", "nstc", "nasa", "beehive", "ecb", "bpa"})
+        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 35)
         self.assertEqual(tiers["cwa"], "green")
         self.assertEqual(tiers["boca"], "green")
         self.assertEqual(tiers["jma"], "green")
