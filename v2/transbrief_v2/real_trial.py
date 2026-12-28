@@ -14,15 +14,16 @@ from .edition_rules import flatten_history
 from .parallel_trial import REQUIRED_CHECKS, expected_slots, switch_rollback_drill
 
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
-# 2026-12-28 自新手版同步（PR #45，merge f4f3fe2）：與新手版
-# BUILTIN_GEMINI_MODELS 完全相同的 10 項與順序。2026-12-27 晚間探針
-# 實測：gemini-2.5-flash-lite 在本專案 ListModels 列得到、
-# generateContent 卻回 404（Google 限制 2.5 系列僅供舊用戶），故第一
-# 優先改為實測 HTTP 200 的 gemini-3.5-flash-lite；2.5 保留在名單最後
-# 作休眠後備（日後若開放存取可自動啟用），其餘相對順序不變。
-PREFERRED = ("gemini-3.5-flash-lite","gemini-3.8-flash","gemini-3.6-flash",
- "gemini-4-hydrogen","gemini-flash-lite-latest","gemini-3.1-flash-lite-preview",
- "gemini-3.1-flash-lite","gemini-flash-latest","gemini-3-flash-preview",
+# 2026-12-28 自新手版同步（PR #47，merge b6278cc）：與新手版
+# BUILTIN_GEMINI_MODELS 完全相同的 Lite-only 5 項與順序。先前同步的
+# PR #45 名單含高價模型（gemini-4-hydrogen、gemini-3.8-flash、
+# gemini-3.6-flash、gemini-3-flash-preview、gemini-flash-latest），
+# 2026-12-28 站主決策（帳單核對）全數剃除——試跑與正式站共用同一把
+# 付費金鑰，名單不同步就會從試跑這側燒到錢。2.5-flash-lite 在本專案
+# generateContent 回 404（Google 限制 2.5 系列僅供舊用戶），保留在
+# 名單最後作休眠後備；第一優先為實測 HTTP 200 的 gemini-3.5-flash-lite。
+PREFERRED = ("gemini-3.5-flash-lite","gemini-flash-lite-latest",
+ "gemini-3.1-flash-lite-preview","gemini-3.1-flash-lite",
  "gemini-2.5-flash-lite")
 
 _EDITION_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(0700|1200|1800)$")
@@ -84,7 +85,8 @@ def discover_models(api_key: str) -> list[str]:
         if name and not any(t in low for t in ("embedding","imagen","veo","tts","audio","image","omni","2.5")):
             supported.append(name)
     ordered=[m for m in PREFERRED if m in supported]
-    ordered += [m for m in supported if m not in ordered and "flash" in m.lower()]
+    # 後備只加 Lite（2026-12-28 同步 PR #47）：高價 Flash 不得經此路徑回輪替。
+    ordered += [m for m in supported if m not in ordered and "flash-lite" in m.lower()]
     return ordered or list(PREFERRED)
 
 def _cache_post(api_key: str):
