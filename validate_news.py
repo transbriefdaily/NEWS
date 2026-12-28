@@ -27,6 +27,10 @@ REQUIRED_BILINGUAL = ("category", "title", "summary", "content")
 # 2026-12-27: CWA （中央氣象署） added (green, OGDL v1) — base domain
 # covers www.cwa.gov.tw （警特報頁） and scweb.cwa.gov.tw （地震報告頁）;
 # the opendata API host is a fetch endpoint only, never a story link.
+# 2026-12-28: BOCA （外交部領事事務局， green, OGDL v1) and JMA
+# （日本氣象廳， green, Public Data License 1.0) added — for JMA the
+# data.jma.go.jp telegraph XML is the official story document itself
+# (no key in the URL), unlike the CWA API host.
 # Keep in sync
 # with ALLOWED_SOURCE_HOSTS / SOURCE_LICENSE_METADATA in update_news.py.
 APPROVED_SOURCE_HOSTS = {
@@ -35,6 +39,7 @@ APPROVED_SOURCE_HOSTS = {
     "mol.gov.tw", "mohw.gov.tw", "moe.gov.tw", "edu.tw",
     "motc.gov.tw", "moi.gov.tw", "fsc.gov.tw", "cbc.gov.tw",
     "cdc.gov.tw", "mof.gov.tw", "cwa.gov.tw", "mod.go.jp",
+    "boca.gov.tw", "data.jma.go.jp",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }
