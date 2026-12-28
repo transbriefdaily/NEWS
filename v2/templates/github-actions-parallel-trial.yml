@@ -1,0 +1,48 @@
+# TransBrief v2 平行試跑 workflow（手動 only，不部署、不改正式站）
+name: TransBrief v2 parallel trial (manual only)
+on:
+  workflow_dispatch:
+    inputs:
+      edition_id:
+        description: "試跑版次編號，例如 2026-12-27-0700"
+        required: true
+        type: string
+      mode:
+        description: "simulate/trial/sources/gemini/drill/prep/all"
+        required: true
+        type: choice
+        options: [simulate, trial, sources, gemini, drill, prep, all]
+        default: simulate
+permissions:
+  contents: read
+concurrency:
+  group: transbrief-v2-parallel-trial
+  cancel-in-progress: false
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Guard - never deploy from trial
+        run: echo "只產 artifact，不部署、不改正式新聞、不發布社群 edition=${{ inputs.edition_id }} mode=${{ inputs.mode }}"
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/rebuild-v2-data-core-20261225
+      - name: Offline contract tests
+        run: python3 -m unittest discover -s v2/tests -t v2
+      - name: Real trial steps
+        if: inputs.mode != 'simulate' && inputs.mode != 'trial'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: PYTHONPATH=v2 python3 -m transbrief_v2.real_trial --mode "${{ inputs.mode }}" --edition-id "${{ inputs.edition_id }}" --out trial-output
+      - name: Write trial record output
+        if: inputs.mode == 'simulate' || inputs.mode == 'trial'
+        run: PYTHONPATH=v2 python3 -m transbrief_v2.trial_output --edition-id "${{ inputs.edition_id }}" --mode "${{ inputs.mode }}" --out trial-output
+      - name: Upload trial record and drafts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trial-${{ inputs.edition_id }}-${{ inputs.mode }}
+          path: trial-output/
+          if-no-files-found: error
+          retention-days: 14

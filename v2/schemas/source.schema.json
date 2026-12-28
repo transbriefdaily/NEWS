@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TransBrief v2 Source",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "sourceId",
+    "name",
+    "zone",
+    "feedUrl",
+    "allowedHosts",
+    "license",
+    "enabled"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0"
+    },
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "name": {
+      "type": "object",
+      "required": [
+        "zh",
+        "en"
+      ],
+      "properties": {
+        "zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "zone": {
+      "enum": [
+        "taiwan",
+        "international"
+      ]
+    },
+    "feedUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "allowedHosts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "level",
+        "usage",
+        "url",
+        "attribution",
+        "verifiedAt"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "green",
+            "yellow",
+            "red",
+            "unknown"
+          ]
+        },
+        "usage": {
+          "enum": [
+            "summary",
+            "facts_only",
+            "forbidden"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expiresAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
