@@ -58,6 +58,9 @@ SOURCE_EN_NAMES = {
     "fda": "U.S. Food and Drug Administration",
     "cpsc": "U.S. Consumer Product Safety Commission",
     "fsa": "Food Standards Agency",
+    "treasury": "U.S. Department of the Treasury",
+    "mof_jp": "Ministry of Finance",
+    "ecb": "European Central Bank",
 }
 SOURCE_ZH_NAMES = {
     "tw_ey": "行政院", "moea": "經濟部", "nstc": "國家科學及技術委員會",
@@ -72,6 +75,8 @@ SOURCE_ZH_NAMES = {
     "caa_jp": "日本消費者廳", "ecdc": "歐洲疾病預防控制中心",
     "fda": "美國食品藥物管理局", "cpsc": "美國消費品安全委員會",
     "fsa": "英國食品標準局",
+    "treasury": "美國財政部", "mof_jp": "日本財務省",
+    "ecb": "歐洲中央銀行",
 }
 
 def zone_of_story(story: dict) -> str:
@@ -156,6 +161,9 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     "www.fda.gov", "fda.gov",
     "www.cpsc.gov", "cpsc.gov",
     "alerts.food.gov.uk",
+    "home.treasury.gov", "treasury.gov",
+    "www.mof.go.jp", "mof.go.jp",
+    "www.ecb.europa.eu", "ecb.europa.eu",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
     "globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org",
@@ -236,6 +244,9 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "fda", "name": "美國食品藥物管理局", "category": "science", "region": "US", "continent": "North America", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml"},
     {"id": "cpsc", "name": "美國消費品安全委員會", "category": "world", "region": "US", "continent": "North America", "url": "https://www.saferproducts.gov/RestWebServices/Recall", "fetch": "cpsc_api"},
     {"id": "fsa", "name": "英國食品標準局", "category": "science", "region": "GB", "continent": "Europe", "url": "https://data.food.gov.uk/food-alerts/id?_sort=-created&_limit=20", "fetch": "fsa_api"},
+    {"id": "treasury", "name": "美國財政部", "category": "economy", "region": "US", "continent": "North America", "url": "https://home.treasury.gov/news/press-releases", "fetch": "html_list", "list_style": "treasury"},
+    {"id": "mof_jp", "name": "日本財務省", "category": "economy", "region": "JP", "continent": "Asia", "url": "https://www.mof.go.jp/english/news.rss"},
+    {"id": "ecb", "name": "歐洲中央銀行", "category": "economy", "region": "EU", "continent": "Europe", "url": "https://www.ecb.europa.eu/rss/press.xml"},
 ]
 
 
@@ -243,11 +254,11 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
                "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa", "boca"],
-    "asia": ["japan_mod", "jma", "mlit", "mhlw", "caa_jp"],
+    "asia": ["japan_mod", "jma", "mlit", "mhlw", "caa_jp", "mof_jp"],
     "china": ["global_voices"],
-    "europe": ["govuk", "eu_commission", "ecdc", "fsa", "global_voices"],
+    "europe": ["govuk", "eu_commission", "ecdc", "fsa", "ecb", "global_voices"],
     "africa": ["global_voices"],
-    "north_america": ["state_dept", "noaa", "dol", "nasa", "fda", "cpsc"],
+    "north_america": ["state_dept", "noaa", "dol", "nasa", "fda", "cpsc", "treasury"],
     "south_america": ["global_voices"],
     "oceania": ["beehive", "global_voices"],
 }
@@ -302,6 +313,18 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
              "license_url": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy", "action": "publish"},
     "fsa": {"tier": "green", "license_name": "Open Government Licence v3.0（限文字與數據）",
             "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "action": "publish"},
+    # 2026-12-28 擴池第二批・批次 B（查證報告同日）：財經三源。
+    "treasury": {"tier": "green", "license_name": "Public domain（17 U.S.C. §105 聯邦雇員職務作品；第三方素材與徽章除外）",
+                 "license_url": "https://home.treasury.gov/subfooter/site-policies-and-notices", "action": "publish"},
+    "mof_jp": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+               "license_url": "https://www.mof.go.jp/english/notice.htm", "action": "publish"},
+    # ECB 黃燈：可用但條件多於標示出處——事實自寫、改作註記、收入
+    # 付費文件時須告知買方官網可免費取得、具名作者文件須事前書面
+    # 授權（本站不取具名文件）。故 action=facts_only。
+    "ecb": {"tier": "yellow", "license_name": "ECB Copyright（免費使用，須正確轉載並註明來源、改作須明示、付費文件另有告知義務）",
+            "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+            "action": "facts_only",
+            "note": "條件多於標示出處：事實自寫＋改作註記，具名作者文件不取用"},
     # 2026-12-25 複查降黃：網站開放宣告與 RSS 專頁非商業條款矛盾，
     # 強制自撰摘要；農業部宣告未明文採 OGDL，標示改網站資料開放宣告。
     "moa": {"tier": "yellow", "license_name": "農業部網站資料開放宣告",
@@ -423,6 +446,9 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     "fda": {"www.fda.gov", "fda.gov"},
     "cpsc": {"www.cpsc.gov", "cpsc.gov"},
     "fsa": {"alerts.food.gov.uk"},
+    "treasury": {"home.treasury.gov"},
+    "mof_jp": {"www.mof.go.jp", "mof.go.jp"},
+    "ecb": {"www.ecb.europa.eu", "ecb.europa.eu"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
     "noaa": {"www.noaa.gov", "noaa.gov"},
@@ -874,6 +900,21 @@ def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: 
         for date_text, href, title in pattern.findall(page_html):
             item = _html_list_item(source, _strip_html(title), href, date_text)
             if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "treasury":
+        # 美國財政部新聞稿列表（Drupal，屬性常無引號）：<time
+        # datetime=YYYY-MM-DDT...> 後接 <h3><a href=/news/press-
+        # releases/sbNNNN/>標題</a>；精選區與列表區可能重複同一則，
+        # 以網址去重。
+        pattern = re.compile(
+            r"<time datetime=\"?(\d{4}-\d{2}-\d{2})[^>]*>.*?<a href=\"?(/news/press-releases/[a-z0-9]+/?)(?:\"|\s|>)\"?[^>]*>([^<]+)</a>", re.S)
+        seen_urls: set[str] = set()
+        for date_text, href, title in pattern.findall(page_html):
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item and item["url"] not in seen_urls:
+                seen_urls.add(item["url"])
                 items.append(item)
             if len(items) >= max_items:
                 break
