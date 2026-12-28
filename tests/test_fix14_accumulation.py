@@ -63,6 +63,13 @@ def model_story(article, category=None, impact=None, **overrides):
         "continent": article["continentHint"],
         "country": "Taiwan" if zone == "taiwan" else "United States",
         "category": category or article["category"],
+        # 2026-12-28 起 Gemini 輸出必帶與台灣關係分數（fixture 比照
+        # 真實輸出：台灣區填 0 佔位、國際區依 impact kind 給分）。
+        "taiwanScore": (
+            0 if zone == "taiwan"
+            else {"none": 0, "indirect": 2, "direct": 3}.get(
+                (impact or {}).get("kind", "indirect"), 2)
+        ),
         "title": f"中文標題{article['sourceIndex']}",
         "summary": "中文摘要",
         "enTitle": f"Title {article['sourceIndex']}",
