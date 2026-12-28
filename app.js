@@ -205,19 +205,21 @@
       const payload = { title: el.dataset.shareTitle || document.title, url: location.href };
       const original = el.textContent;
       const feedback = (msg) => { el.textContent = msg; setTimeout(() => { el.textContent = original; }, 2500); };
-      // 系統分享的無聲失敗對策（2026-12-28 實機點測：民生指南三頁分享鈕皆
-      // 「按了沒反應」）：有些 App 內嵌瀏覽器（WebView）的 navigator.share
-      // 會在分享面板根本沒出現時立刻以 AbortError 拒絕，或永遠不回應，
-      // 舊寫法兩種情況都靜默返回。改為：canShare 先驗；300ms 內 AbortError
-      // 視為面板沒出現、1500ms 未回應視為掛住，皆改走複製＋文字回饋；
-      // 超過 300ms 的 AbortError 才是使用者真的取消面板，維持靜默。
+      // 系統分享的無聲失敗對策（2026-12-28 v3）：有些 App 內嵌瀏覽器
+      // （WebView）的 navigator.share 會在分享面板根本沒出現時以
+      // AbortError 拒絕、或永遠不回應。v1 曾以 300ms 時間門檻區分
+      // 「面板沒出現」與「使用者取消」，但同環境的拒絕延遲忽快忽慢
+      // （實測同日兩輪一快一慢），慢時被誤判為取消而靜默返回，按鈕
+      // 看似故障。v3 起不再猜：canShare 先驗，分享成功才返回；任何
+      // 失敗或 1500ms 逾時一律落到下方複製備援鏈＋文字回饋，按鈕
+      // 不會無反應。使用者真的取消面板時改為複製並如實顯示，代價
+      // 小於按鈕裝死。
       let canShare = false;
       if (navigator.share) {
         try { canShare = !navigator.canShare || navigator.canShare(payload); }
         catch { canShare = false; }
       }
       if (canShare) {
-        const started = Date.now();
         const sharePromise = navigator.share(payload);
         sharePromise.catch(() => {});
         try {
@@ -227,7 +229,7 @@
           ]);
           return;
         } catch (e) {
-          if (e && e.name === 'AbortError' && Date.now() - started > 300) return;
+          // 任何分享失敗都落到複製備援（見上方 v3 說明），不靜默返回。
         }
       }
       // 複製備援鏈（2026-12-28 復驗後補完）：Clipboard API「存在但被拒絕」
