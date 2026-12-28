@@ -1351,15 +1351,14 @@ BUILTIN_GEMINI_MODELS = (
     # ListModels 列得到、generateContent 卻回 404（Google 限制 2.5 系列僅供舊用戶），
     # 故第一優先改為實測 HTTP 200 的 gemini-3.5-flash-lite；2.5 保留在名單最後作後備
     # （日後若開放存取可自動啟用），其餘相對順序不變。
+    # 2026-12-28 站主決策（帳單核對）：只保留 Lite 級便宜模型。高價模型
+    # （gemini-4-hydrogen、gemini-3.8-flash、gemini-3.6-flash、gemini-3-flash-preview、
+    # gemini-flash-latest）自輪替移除——2026-12-27 帳單估值 US$64.22 中這幾支占九成，
+    # 預付金實際扣款也由它們主導；稿源不足時改走沒料階梯與人工頂版，不再用貴模型硬湊。
     "gemini-3.5-flash-lite",
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
-    "gemini-4-hydrogen",
     "gemini-flash-lite-latest",
     "gemini-3.1-flash-lite-preview",
     "gemini-3.1-flash-lite",
-    "gemini-flash-latest",
-    "gemini-3-flash-preview",
     "gemini-2.5-flash-lite",
 )
 
@@ -1436,8 +1435,9 @@ def discover_model_v1beta(api_key: str) -> str:
     # 只從本次 API 實際回傳的清單挑選，不呼叫猜測或過時 ID。
     preferred_order = BUILTIN_GEMINI_MODELS
     ordered = [name for name in preferred_order if name in supported]
-    # Backup: other flash models except known 404/429 omni and 2.5 series.
-    ordered.extend(name for name in supported if name not in ordered and "flash" in name.lower() and "omni" not in name.lower() and "2.5" not in name)
+    # Backup: other Lite models only (2026-12-28 站主決策：高價 Flash 不得經探索
+    # 後備路徑回到輪替）；except known 404/429 omni and 2.5 series.
+    ordered.extend(name for name in supported if name not in ordered and "flash-lite" in name.lower() and "omni" not in name.lower() and "2.5" not in name)
     if not ordered:
         raise RuntimeError("v1beta 沒有可用的 Gemini 文字生成模型")
     DISCOVERED_MODELS[:] = ordered
