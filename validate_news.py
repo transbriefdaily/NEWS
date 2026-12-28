@@ -45,6 +45,11 @@ APPROVED_SOURCE_HOSTS = {
     # story links are the alerts.food.gov.uk alert pages).
     "mlit.go.jp", "mhlw.go.jp", "caa.go.jp", "ecdc.europa.eu",
     "fda.gov", "cpsc.gov", "alerts.food.gov.uk",
+    # 2026-12-28 batch 2C: EEA (CC BY), DfE/DCMS (OGL v3.0, gov.uk
+    # already listed), NSF (public domain text), Japan Sports Agency
+    # and Agency for Cultural Affairs (PDL 1.0), BPA (yellow).
+    "eea.europa.eu", "nsf.gov", "mext.go.jp", "bunka.go.jp",
+    "bundesregierung.de",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }

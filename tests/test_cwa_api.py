@@ -183,11 +183,13 @@ class CwaCatalogTest(unittest.TestCase):
         # cpsc/fsa），總數 25 -> 32、國際 10 -> 17、台灣維持 15。
         # 同日第二批・批次 B（重打包版）：國際 +3（treasury/mof_jp/
         # ecb），總數 32 -> 35、國際 17 -> 20、台灣維持 15。
+        # 同日第二批・批次 C（重打包版）：國際 +7（eea/dfe/dcms/nsf/
+        # jp_sports/bunka/bpa），總數 35 -> 42、國際 20 -> 27、台灣維持 15。
         ids = [s["id"] for s in un.SOURCE_CATALOG]
-        self.assertEqual(len(ids), 35)
+        self.assertEqual(len(ids), 42)
         taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
         self.assertEqual(len(taiwan), 15)
-        self.assertEqual(len(ids) - len(taiwan), 20)
+        self.assertEqual(len(ids) - len(taiwan), 27)
 
     def test_public_hosts_whitelisted_api_host_not(self):
         for host in ("www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw"):

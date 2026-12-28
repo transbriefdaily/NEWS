@@ -61,6 +61,13 @@ SOURCE_EN_NAMES = {
     "treasury": "U.S. Department of the Treasury",
     "mof_jp": "Ministry of Finance",
     "ecb": "European Central Bank",
+    "eea": "European Environment Agency",
+    "dfe": "Department for Education",
+    "dcms": "Department for Culture, Media and Sport",
+    "nsf": "National Science Foundation",
+    "jp_sports": "Japan Sports Agency",
+    "bunka": "Agency for Cultural Affairs",
+    "bpa": "Federal Government of Germany",
 }
 SOURCE_ZH_NAMES = {
     "tw_ey": "行政院", "moea": "經濟部", "nstc": "國家科學及技術委員會",
@@ -77,6 +84,10 @@ SOURCE_ZH_NAMES = {
     "fsa": "英國食品標準局",
     "treasury": "美國財政部", "mof_jp": "日本財務省",
     "ecb": "歐洲中央銀行",
+    "eea": "歐洲環境署", "dfe": "英國教育部",
+    "dcms": "英國文化媒體體育部", "nsf": "美國國家科學基金會",
+    "jp_sports": "日本體育廳", "bunka": "日本文化廳",
+    "bpa": "德國聯邦政府",
 }
 
 def zone_of_story(story: dict) -> str:
@@ -164,6 +175,11 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     "home.treasury.gov", "treasury.gov",
     "www.mof.go.jp", "mof.go.jp",
     "www.ecb.europa.eu", "ecb.europa.eu",
+    "www.eea.europa.eu", "eea.europa.eu",
+    "www.nsf.gov", "nsf.gov",
+    "www.mext.go.jp", "mext.go.jp",
+    "www.bunka.go.jp", "bunka.go.jp",
+    "www.bundesregierung.de", "bundesregierung.de",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
     "globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org",
@@ -244,9 +260,23 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     {"id": "fda", "name": "美國食品藥物管理局", "category": "science", "region": "US", "continent": "North America", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml"},
     {"id": "cpsc", "name": "美國消費品安全委員會", "category": "world", "region": "US", "continent": "North America", "url": "https://www.saferproducts.gov/RestWebServices/Recall", "fetch": "cpsc_api"},
     {"id": "fsa", "name": "英國食品標準局", "category": "science", "region": "GB", "continent": "Europe", "url": "https://data.food.gov.uk/food-alerts/id?_sort=-created&_limit=20", "fetch": "fsa_api"},
+    # 國際擴充第二批・批次 B（2026-12-28 站主核准）：財經三源。美國
+    # 財政部查證報告所列 RSS 已 404，改用官方新聞稿列表頁（實測結構
+    # 驗證）；法國政府 info.gouv.fr 對資料中心抓取回 403，與 DOT／KMA
+    # 同列待議，不在本批。
     {"id": "treasury", "name": "美國財政部", "category": "economy", "region": "US", "continent": "North America", "url": "https://home.treasury.gov/news/press-releases", "fetch": "html_list", "list_style": "treasury"},
     {"id": "mof_jp", "name": "日本財務省", "category": "economy", "region": "JP", "continent": "Asia", "url": "https://www.mof.go.jp/english/news.rss"},
     {"id": "ecb", "name": "歐洲中央銀行", "category": "economy", "region": "EU", "continent": "Europe", "url": "https://www.ecb.europa.eu/rss/press.xml"},
+    # 國際擴充第二批・批次 C（2026-12-28 站主核准）：其餘七源。
+    # MEXT 本站列表無逐筆日期且會議噪音重、ILO 列表為 JS 渲染且無
+    # feed/API 路線，兩者延後（證據在批次報告），不在本批。
+    {"id": "eea", "name": "歐洲環境署", "category": "science", "region": "EU", "continent": "Europe", "url": "https://www.eea.europa.eu/en/newsroom/rss-feeds/eeas-press-releases-rss/rss.xml"},
+    {"id": "dfe", "name": "英國教育部", "category": "world", "region": "GB", "continent": "Europe", "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-education"},
+    {"id": "dcms", "name": "英國文化媒體體育部", "category": "world", "region": "GB", "continent": "Europe", "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-culture-media-and-sport", "title_keywords": ["sport", "football", "olympic", "paralympic", "athlete", "stadium", "tournament", "world cup", "rugby", "cricket", "tennis"]},
+    {"id": "nsf", "name": "美國國家科學基金會", "category": "science", "region": "US", "continent": "North America", "url": "https://www.nsf.gov/news", "fetch": "html_list", "list_style": "nsf"},
+    {"id": "jp_sports", "name": "日本體育廳", "category": "world", "region": "JP", "continent": "Asia", "url": "https://www.mext.go.jp/sports/b_menu/houdou/index.htm", "fetch": "html_list", "list_style": "jp_sports"},
+    {"id": "bunka", "name": "日本文化廳", "category": "world", "region": "JP", "continent": "Asia", "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/index.html", "fetch": "html_list", "list_style": "bunka"},
+    {"id": "bpa", "name": "德國聯邦政府", "category": "diplomacy", "region": "DE", "continent": "Europe", "url": "https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml"},
 ]
 
 
@@ -254,11 +284,11 @@ SOURCE_CATALOG: list[dict[str, str]] = [
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
                "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa", "boca"],
-    "asia": ["japan_mod", "jma", "mlit", "mhlw", "caa_jp", "mof_jp"],
+    "asia": ["japan_mod", "jma", "mlit", "mhlw", "caa_jp", "mof_jp", "jp_sports", "bunka"],
     "china": ["global_voices"],
-    "europe": ["govuk", "eu_commission", "ecdc", "fsa", "ecb", "global_voices"],
+    "europe": ["govuk", "eu_commission", "ecdc", "fsa", "ecb", "eea", "dfe", "dcms", "bpa", "global_voices"],
     "africa": ["global_voices"],
-    "north_america": ["state_dept", "noaa", "dol", "nasa", "fda", "cpsc", "treasury"],
+    "north_america": ["state_dept", "noaa", "dol", "nasa", "fda", "cpsc", "treasury", "nsf"],
     "south_america": ["global_voices"],
     "oceania": ["beehive", "global_voices"],
 }
@@ -325,6 +355,25 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
             "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
             "action": "facts_only",
             "note": "條件多於標示出處：事實自寫＋改作註記，具名作者文件不取用"},
+    # 2026-12-28 擴池第二批・批次 C（查證報告同日）：六綠一黃。
+    "eea": {"tier": "green", "license_name": "CC BY（EEA Legal notice；個別資料項另附條件者逐項看標示，第三方內容除外）",
+            "license_url": "https://www.eea.europa.eu/en/legal-notice", "action": "publish"},
+    "dfe": {"tier": "green", "license_name": "Open Government Licence v3.0",
+            "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "action": "publish"},
+    "dcms": {"tier": "green", "license_name": "Open Government Licence v3.0",
+             "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "action": "publish"},
+    "nsf": {"tier": "green", "license_name": "Public domain（NSF 網頁文字，聯邦雇員職務作品；圖片／圖表／logo 不在範圍）",
+            "license_url": "https://www.nsf.gov/policies/digital", "action": "publish"},
+    "jp_sports": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+                  "license_url": "https://www.mext.go.jp/sports/b_menu/about_link.htm", "action": "publish"},
+    "bunka": {"tier": "green", "license_name": "Public Data License 1.0（文部科學省利用規約適用 bunka.go.jp，與 CC BY 4.0 相容）",
+              "license_url": "https://www.mext.go.jp/b_menu/1351168.htm", "action": "publish"},
+    # BPA 黃燈：站上無一般開放授權——只用事實、內文自寫、短引文
+    # 標出處、圖片完全不取用。
+    "bpa": {"tier": "yellow", "license_name": "德國聯邦政府利用條件（無一般開放授權；文字只用事實、圖片須事前同意）",
+            "license_url": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+            "action": "facts_only",
+            "note": "只用事實、內文自寫，圖片完全不取用"},
     # 2026-12-25 複查降黃：網站開放宣告與 RSS 專頁非商業條款矛盾，
     # 強制自撰摘要；農業部宣告未明文採 OGDL，標示改網站資料開放宣告。
     "moa": {"tier": "yellow", "license_name": "農業部網站資料開放宣告",
@@ -449,6 +498,13 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     "treasury": {"home.treasury.gov"},
     "mof_jp": {"www.mof.go.jp", "mof.go.jp"},
     "ecb": {"www.ecb.europa.eu", "ecb.europa.eu"},
+    "eea": {"www.eea.europa.eu", "eea.europa.eu"},
+    "dfe": {"www.gov.uk", "gov.uk"},
+    "dcms": {"www.gov.uk", "gov.uk"},
+    "nsf": {"www.nsf.gov", "nsf.gov"},
+    "jp_sports": {"www.mext.go.jp", "mext.go.jp"},
+    "bunka": {"www.bunka.go.jp", "bunka.go.jp"},
+    "bpa": {"www.bundesregierung.de", "bundesregierung.de"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
     "noaa": {"www.noaa.gov", "noaa.gov"},
@@ -703,7 +759,12 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     rss1_items = root.findall(".//{http://purl.org/rss/1.0/}item")
     entries = rss_items if rss_items else (atom_entries if atom_entries else rss1_items)
 
-    for entry in entries[:max_items]:
+    # 關鍵字過濾源（如 DCMS 只收體育題）：掃描全部條目再挑滿額，
+    # 不先截斷——否則前幾筆非目標題材會把名額吃光。
+    keywords = [str(k).lower() for k in source.get("title_keywords") or []]
+    scan_entries = entries if keywords else entries[:max_items]
+
+    for entry in scan_entries:
         title = _strip_html(
             entry.findtext("title")
             or entry.findtext("{http://www.w3.org/2005/Atom}title")
@@ -738,6 +799,10 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
         )
         if not title:
             continue
+        if keywords:
+            haystack = f"{title} {desc}".lower()
+            if not any(keyword in haystack for keyword in keywords):
+                continue
         author = _strip_html(
             entry.findtext("{http://purl.org/dc/elements/1.1/}creator")
             or entry.findtext("author")
@@ -758,6 +823,8 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
                 "publishedAt": _parse_date(pub).isoformat(),
             }
         )
+        if len(items) >= max_items:
+            break
     return items
 
 
@@ -892,17 +959,6 @@ def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: 
                 items.append(item)
             if len(items) >= max_items:
                 break
-    elif style == "caa":
-        # 日本消費者廳報道發表年頁：<time datetime="YYYY-MM-DD"> 後接
-        # <a href="/notice/entry/<id>/" title="...">。
-        pattern = re.compile(
-            r"<time datetime=\"(\d{4}-\d{2}-\d{2})\"[^>]*>.*?<a href=\"(/notice/entry/\d+/)\" title=\"([^\"]*)\"", re.S)
-        for date_text, href, title in pattern.findall(page_html):
-            item = _html_list_item(source, _strip_html(title), href, date_text)
-            if item:
-                items.append(item)
-            if len(items) >= max_items:
-                break
     elif style == "treasury":
         # 美國財政部新聞稿列表（Drupal，屬性常無引號）：<time
         # datetime=YYYY-MM-DDT...> 後接 <h3><a href=/news/press-
@@ -915,6 +971,70 @@ def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: 
             item = _html_list_item(source, _strip_html(title), href, date_text)
             if item and item["url"] not in seen_urls:
                 seen_urls.add(item["url"])
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "nsf":
+        # NSF 新聞列表：teaser 區塊為「摘要 → 日期 div → 標題連結」，
+        # 以最近的前置日期配對連結；工具頁與 Podcast 標題排除。
+        _month_numbers = {
+            "January": 1, "February": 2, "March": 3, "April": 4,
+            "May": 5, "June": 6, "July": 7, "August": 8,
+            "September": 9, "October": 10, "November": 11, "December": 12,
+        }
+        date_marks = [
+            (m.start(), f"{m.group(3)}-{_month_numbers[m.group(1)]:02d}-{int(m.group(2)):02d}")
+            for m in re.finditer(
+                r"featured-news-teaser__date\">\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s*(\d{4})",
+                page_html)
+        ]
+        link_pattern = re.compile(r"<a href=\"(/news/[a-z0-9\-]+)\"[^>]*>(.*?)</a>", re.S)
+        for match in link_pattern.finditer(page_html):
+            href, raw_title = match.group(1), _strip_html(match.group(2))
+            if href.rstrip("/").endswith("media-toolkits"):
+                continue
+            if len(raw_title) < 15 or raw_title.lower().startswith("podcast"):
+                continue
+            prior = [d for pos, d in date_marks if pos < match.start()]
+            if not prior:
+                continue
+            item = _html_list_item(source, raw_title, href, prior[-1])
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "jp_sports":
+        # 日本體育廳報道發表：<dt>令和N年M月D日</dt><dd><a href>標題
+        # </a></dd>；令和年換算西元（令和1年=2019）。
+        pattern = re.compile(
+            r"<dt>令和(\d+)年(\d{1,2})月(\d{1,2})日</dt>\s*<dd><a href=\"(/sports/b_menu/houdou/[a-z0-9_]+\.html)\">([^<]+)</a>")
+        for reiwa, month, day, href, title in pattern.findall(page_html):
+            date_text = f"{2018 + int(reiwa):04d}-{int(month):02d}-{int(day):02d}"
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "bunka":
+        # 日本文化廳報道發表：<p class="news_list_date">YYYY年M月D日
+        # </p><p class="news_list_ttl"><a href>標題</a>。
+        pattern = re.compile(
+            r"<p class=\"news_list_date\">(\d{4})年(\d{1,2})月(\d{1,2})日</p>\s*<p class=\"news_list_ttl\"><a href=\"(/koho_hodo_oshirase/hodohappyo/\d+\.html)\">([^<]+)</a>")
+        for year, month, day, href, title in pattern.findall(page_html):
+            date_text = f"{int(year):04d}-{int(month):02d}-{int(day):02d}"
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "caa":
+        # 日本消費者廳報道發表年頁：<time datetime="YYYY-MM-DD"> 後接
+        # <a href="/notice/entry/<id>/" title="...">。
+        pattern = re.compile(
+            r"<time datetime=\"(\d{4}-\d{2}-\d{2})\"[^>]*>.*?<a href=\"(/notice/entry/\d+/)\" title=\"([^\"]*)\"", re.S)
+        for date_text, href, title in pattern.findall(page_html):
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item:
                 items.append(item)
             if len(items) >= max_items:
                 break
