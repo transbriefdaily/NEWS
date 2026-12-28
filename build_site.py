@@ -420,7 +420,7 @@ def render_story(data: dict, idx: int, item: dict) -> str:
     <button type="button" class="play-all-button play-all-en" data-play-track="{idx - 1}" data-play-end="{idx}" data-play-lang="en">▶ English</button>{YESTERDAY_LINK}
   </div>
   <div class="article-block">{speech_paragraphs(item["content"]["zh"])}</div>
-  <details class="english-fold" lang="en" open><summary>英文原文（本站取得內容）：{esc(item["title"]["en"])}</summary>
+  <details class="english-fold" lang="en"><summary>英文原文（本站取得內容）：{esc(item["title"]["en"])}</summary>
     <div class="article-block">{speech_paragraphs(item["content"]["en"])}</div>
     <p class="en-note">本站取得之英文內容如上；部分來源僅提供摘要或節錄，全文請點下方「閱讀原文」至原始來源閱讀。</p>
   </details>{impact_html(item)}
