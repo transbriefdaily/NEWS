@@ -2,13 +2,17 @@
 
 實機點測發現民生指南三頁的分享按鈕在 App 內嵌瀏覽器裡「按了沒反應」：
 navigator.share 在分享面板沒出現時立刻 AbortError、或永遠不回應，
-舊處理兩種情況都靜默返回。修法：canShare 先驗、即時 AbortError 與
-逾時改走複製連結＋按鈕文字回饋。這些斷言鎖住修法不被改回去。
+舊處理兩種情況都靜默返回。修法：canShare 先驗、分享失敗或逾時改走
+複製連結＋按鈕文字回饋。這些斷言鎖住修法不被改回去。
 
 同日復驗補充：新版上線後 App 內瀏覽器裡分享面板仍不出現、且
 clipboard.writeText 被拒——舊鏈條在「API 存在但被拒」時直接宣告失敗，
 沒落到傳統 textarea 複製法。備援鏈補完：writeText 被拒必須再試
 legacyCopy（execCommand），兩者皆敗才顯示失敗訊息。
+
+v3 補充：v1 用 300ms 門檻猜「面板沒出現 vs 使用者取消」，同環境
+拒絕延遲忽快忽慢、慢時被誤判取消而靜默——門檻刪除，任何分享失敗
+一律落到複製備援（test_no_time_based_cancel_heuristic 鎖住）。
 """
 import unittest
 from pathlib import Path
@@ -28,10 +32,13 @@ class ShareButtonFeedbackTests(unittest.TestCase):
     def test_canshare_guard_present(self):
         self.assertIn("navigator.canShare", self.js)
 
-    def test_instant_abort_falls_back(self):
-        # 300ms 內的 AbortError 視為面板沒出現，必須落到複製回饋路徑，
-        # 不得像舊版一樣任何 AbortError 都靜默返回。
-        self.assertIn("Date.now() - started > 300", self.js)
+    def test_no_time_based_cancel_heuristic(self):
+        # v3（2026-12-28）：300ms 時間門檻曾把慢到的 AbortError 誤判為
+        # 使用者取消而靜默返回（同環境實測忽快忽慢）——門檻整段刪除，
+        # 任何分享失敗都必須落到複製備援，不得再出現時間判斷。
+        self.assertNotIn("Date.now()", self.js)
+        self.assertNotIn("e.name === 'AbortError'", self.js)
+        self.assertIn("任何分享失敗都落到複製備援", self.js)
 
     def test_share_timeout_falls_back(self):
         self.assertIn("share-timeout", self.js)
