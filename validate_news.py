@@ -45,6 +45,9 @@ APPROVED_SOURCE_HOSTS = {
     # story links are the alerts.food.gov.uk alert pages).
     "mlit.go.jp", "mhlw.go.jp", "caa.go.jp", "ecdc.europa.eu",
     "fda.gov", "cpsc.gov", "alerts.food.gov.uk",
+    # 2026-12-28 batch 2B: Treasury (public domain), Japan MOF
+    # (PDL 1.0), ECB (yellow, facts only).
+    "treasury.gov", "mof.go.jp", "ecb.europa.eu",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }

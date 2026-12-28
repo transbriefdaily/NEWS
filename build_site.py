@@ -39,8 +39,9 @@ REGION_LABELS = {
     "cdc": "台灣", "mof": "台灣", "cwa": "台灣", "japan_mod": "日本",
     "boca": "台灣", "jma": "日本",
     "mlit": "日本", "mhlw": "日本", "caa_jp": "日本",
-    "ecdc": "歐洲", "fsa": "歐洲",
-    "fda": "北美洲", "cpsc": "北美洲",
+    "mof_jp": "日本",
+    "ecdc": "歐洲", "fsa": "歐洲", "ecb": "歐洲",
+    "fda": "北美洲", "cpsc": "北美洲", "treasury": "北美洲",
     "govuk": "歐洲", "eu_commission": "歐洲", "beehive": "大洋洲",
 }
 CONTINENT_LABELS = {
@@ -324,6 +325,9 @@ def license_note_html(source: dict) -> str:
             "fda": "https://www.fda.gov/about-fda/about-website/website-policies",
             "cpsc": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
             "fsa": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+            "treasury": "https://home.treasury.gov/subfooter/site-policies-and-notices",
+            "mof_jp": "https://www.mof.go.jp/english/notice.htm",
+            "ecb": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
             "mol": "https://data.gov.tw/license",
             "nstc": "https://data.gov.tw/license",
             "moa": "https://www.moa.gov.tw/ws.php?id=2446827",
