@@ -6,55 +6,55 @@
   "12:00",
   "18:00"
  ],
- "updatedAt": "2026-12-28T06:45:03+08:00",
+ "updatedAt": "2026-12-28T12:05:00+08:00",
  "date": "2026-12-28",
- "hook": "本版重點：2027年元旦起9項利民便民措施上路，綜合所得稅免稅額調高至10萬1000元；英國發表聲明力挺芬蘭，譴責俄羅斯飛彈侵犯領空；新生兒從母姓比率達6.5%，再創新高。",
+ "hook": "本版重點：健保2027年元旦擴大多項藥品給付，血液癌症、糖尿病與腎臟病患者受惠；假檢警設局監控5個月，退休公務員慘失逾2500萬元；英國近6萬2000戶獲防洪保護、屋頂太陽能裝置量創新高。",
  "newsList": [
   {
    "id": "2026-12-28-1",
-   "sourceIndex": 20,
-   "sourceId": "mof",
+   "sourceIndex": 13,
+   "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+   "url": "https://www.mohw.gov.tw/cp-16-88896-1.html",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "2027年5月申報115年度綜合所得稅時，免稅額與扣除額全面調高，多數受薪家庭可少繳稅款；有資產傳承安排的家庭，遺產稅與贈與稅免稅額提高自2027年發生的案件適用，民眾可提前盤點全年所得與扣除額憑證。",
-    "en": "When 2026 income is filed in May 2027, higher exemptions and deductions will cut most salary earners' tax bills; families planning asset transfers also gain from higher estate and gift tax exemptions for cases arising in 2027."
+    "zh": "2027年1月1日起多項癌症與慢性病藥品納入健保給付，血液癌症、糖尿病與多囊性腎病患者可及早使用新藥，預估每年數千名病人受惠；民眾就醫時可與醫師確認自己是否符合新的給付條件。",
+    "en": "From January 1, 2027, more cancer and chronic-disease drugs come under National Health Insurance coverage, giving patients with blood cancers, diabetes and polycystic kidney disease earlier access to newer treatments; patients can ask their doctors whether they meet the new criteria."
    },
-   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "publishedAt": "2026-12-28T11:43:00+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "2027年元旦起9項利民便民措施上路 綜合所得稅免稅額調高至10萬1000元",
-    "en": "Nine Taxpayer-Friendly Measures Start January 1, 2027: Personal Exemption Rises to NT$101,000"
+    "zh": "健保2027年元旦擴大多項藥品給付 血液癌症、糖尿病與腎臟病患者受惠",
+    "en": "National Health Insurance Expands Drug Coverage from January 1, 2027, for Blood Cancers, Diabetes and Kidney Disease"
    },
    "summary": {
-    "zh": "財政部宣布2027年1月1日起實施9項利民便民措施：每人基本生活費調高至22萬元、綜合所得稅免稅額調高至10萬1000元、遺產稅免稅額升至1492萬元，並延長債券證券交易稅停徵、避免跨境所得重複課稅，減輕民眾負擔。",
-    "en": "Taiwan's Ministry of Finance will roll out nine taxpayer-friendly measures on January 1, 2027, including a higher basic living expense allowance of NT$220,000, a personal exemption of NT$101,000 and an estate-tax exemption of NT$14.92 million."
+    "zh": "中央健康保險署宣布自2027年1月1日起再擴增給付多項藥品，涵蓋淋巴瘤、白血病等血液癌症，以及第二型糖尿病與腎臟病等慢性疾病。其中糖尿病藥品給付門檻放寬，糖化血色素高於8.0%即可適用，預估每年嘉惠約2600名病人，協助病人及早獲得適切治療。",
+    "en": "The National Health Insurance Administration will expand coverage for several drugs from January 1, 2027, spanning blood cancers such as lymphoma and leukaemia as well as type 2 diabetes and kidney disease. The eligibility threshold for a diabetes drug class is eased to an HbA1c above 8.0%, benefiting an estimated 2,600 patients a year."
    },
    "content": {
-    "zh": "財政部公布自2027年1月1日起實施9項利民便民措施。與民眾最相關的是稅額調整：每人基本生活所需費用調高為22萬元，綜合所得稅免稅額由9萬7000元調高至10萬1000元，標準扣除額單身者調高至13萬6000元、有配偶者27萬2000元，薪資所得及身心障礙特別扣除額調高至22萬7000元，2027年5月報稅時適用。\n\n遺產稅免稅額由1333萬元調高至1492萬元、贈與稅免稅額由244萬元調高至273萬元；公司債、金融債券與債券基金的證券交易稅停徵延長10年，與新加坡、吐瓦魯的所得稅協定新約也自元旦起適用，避免跨境所得重複課稅。另有柴油車汰舊換新減徵貨物稅延長等項目，部分仍待立法院三讀通過。",
-    "en": "The Ministry of Finance says nine measures take effect on January 1, 2027. The changes closest to households are tax amounts: the per-person basic living expense rises to NT$220,000, the personal exemption to NT$101,000, the standard deduction to NT$136,000 for single filers and NT$272,000 for married couples, and the special deductions for salary income and disability to NT$227,000, applying when 2026 income is filed in May 2027.\n\nThe estate-tax exemption rises from NT$13.33 million to NT$14.92 million and the gift-tax exemption from NT$2.44 million to NT$2.73 million. The securities transaction tax suspension for corporate bonds, financial bonds and bond ETFs is extended by ten years, and new income-tax agreements with Singapore and Tuvalu take effect to prevent double taxation of cross-border income. A few items, such as the extended commodity-tax cut for replacing old large diesel vehicles, still await final legislative passage."
+    "zh": "衛生福利部中央健康保險署宣布，為持續落實「健康台灣」政策，自2027年1月1日起再擴增給付多項藥品。在癌症治療方面，擴增給付含波洛妥珠單抗成分藥品的治療組合，用於先前未接受治療的瀰漫性大型B細胞淋巴瘤成人病人，相較傳統療法可降低疾病惡化風險，預估每年嘉惠約289名病人；另擴增給付含波納替尼成分藥品，用於治療失敗或無法耐受的慢性骨髓性白血病，以及併用化療的新診斷費城染色體陽性急性淋巴性白血病成人病人。\n\n慢性病照護方面，第二型糖尿病藥品昇糖素類似胜肽受體促效劑的給付條件放寬，糖化血色素門檻由高於8.5%降為高於8.0%，讓使用其他降血糖藥物仍控制不佳的病人及早接受治療，預估每年約2600名病人受惠，該類藥品兼具心血管保護效益。腎臟病方面，擴增給付含托伐普坦成分藥品，用於腎功能已出現快速惡化跡象的自體顯性多囊性腎臟病成人病人，可延緩腎功能惡化、延後進入末期腎病或透析的時間，預估每年嘉惠約358名病人。健保署表示，將持續依臨床實證審慎評估，兼顧病友用藥權益與健保財務永續。",
+    "en": "The National Health Insurance Administration says it will broaden reimbursement for several medicines from January 1, 2027, under the Healthy Taiwan policy. In cancer care, a polatuzumab vedotin combination joins coverage for previously untreated diffuse large B-cell lymphoma, lowering the risk of progression for an estimated 289 patients a year, while ponatinib is extended to chronic myeloid leukaemia after failure or intolerance of earlier drugs and, with chemotherapy, to newly diagnosed Philadelphia chromosome-positive acute lymphoblastic leukaemia.\n\nFor chronic diseases, the HbA1c threshold for GLP-1 receptor agonist coverage in type 2 diabetes is relaxed from above 8.5% to above 8.0%, so patients still poorly controlled on other medication can start earlier — about 2,600 people a year, with cardiovascular benefits as well. Tolvaptan is newly covered for adults with autosomal dominant polycystic kidney disease showing rapid progression, slowing renal decline and delaying dialysis for an estimated 358 patients a year. The administration says it will keep weighing clinical evidence, patient access and the insurance fund's sustainability."
    },
    "source": {
-    "id": "mof",
-    "name": "財政部",
-    "zh": "財政部",
-    "en": "財政部",
-    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
-    "author": "",
-    "publishedAt": "2026-12-24T08:00:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "mohw",
+    "name": "衛生福利部",
+    "zh": "衛生福利部",
+    "en": "Ministry of Health and Welfare",
+    "url": "https://www.mohw.gov.tw/cp-16-88896-1.html",
+    "author": "中央健康保險署",
+    "publishedAt": "2026-12-28T11:43:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈健保再擴大多項藥品給付 強化癌症及慢性病治療照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈健保再擴大多項藥品給付 強化癌症及慢性病治療照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -70,44 +70,44 @@
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344126",
    "zone": "taiwan",
-   "importance": 4,
+   "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "子女姓氏由父母約定已是常態，辦理出生登記時即可依民法約定從父姓或從母姓；從母姓比率逐年上升，反映家庭型態與性別觀念的變化，與每個新生兒家庭的登記選擇直接相關。",
-    "en": "Parents now routinely agree on a newborn's surname at birth registration, choosing either the father's or the mother's under the Civil Code; the steadily rising maternal share reflects changing family patterns and gender attitudes."
+    "zh": "假檢警詐騙不分職業背景，連熟悉公權力運作的退休公務員都受害逾2500萬元；民眾接到自稱檢警要求凍結帳戶、提供網銀密碼或定時打卡回報的電話，應立即掛斷並撥打165反詐騙專線查證，守住自身財產安全。",
+    "en": "Impersonation scams spare no profession — even a retired civil servant familiar with official procedures lost over NT$25 million. Anyone told by supposed police or prosecutors to freeze accounts, hand over banking passwords or check in on a schedule should hang up and call the 165 anti-fraud hotline."
    },
-   "publishedAt": "2026-12-26T08:30:00+08:00",
+   "publishedAt": "2026-12-28T09:51:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "新生兒從母姓比率再創新高 今年前11月達6.5% 臺東縣16.3%居首",
-    "en": "Share of Newborns Taking Mother's Surname Hits Record 6.5% in First 11 Months of 2026"
+    "zh": "假檢警設局監控5個月 退休公務員慘失逾2500萬元 警方籲守住財產安全",
+    "en": "Fake Police-Prosecutor Scam Monitors Retired Civil Servant for Five Months, Stealing over NT$25 Million"
    },
    "summary": {
-    "zh": "內政部統計，今年1至11月出生嬰兒8萬5404人，從母姓者占6.5%，創歷年新高；從父姓比率自2021年的94.8%逐年降至93.4%。從母姓比率以臺東縣16.3%最高，花蓮縣14.4%、連江縣10.2%次之。",
-    "en": "The Ministry of the Interior says 6.5% of the 85,404 babies born in the first 11 months of 2026 took their mother's surname, a record high, while the share taking the father's surname fell to 93.4%. Taitung County led at 16.3%."
+    "zh": "刑事警察局公布案例：中部一名年約60歲的退休女公務員，今年6月接獲假冒電信業者來電，一路被轉接至假冒的165專線、電信警察大隊長與主任檢察官，遭恐嚇涉及跨國洗錢案，5個多月間交出網銀密碼、設定約定轉帳，甚至被迫每日設7次鬧鐘向詐騙集團打卡報備行蹤，畢生積蓄遭掏空逾2500萬元。",
+    "en": "The Criminal Investigation Bureau reports that a retired civil servant in her sixties in central Taiwan received a call this June from a fake telecom operator and was passed along to a fake 165 hotline, a fake police captain and a fake chief prosecutor, who threatened her with a cross-border money-laundering case. Over five months she handed over banking passwords, set up designated transfers and was made to check in with the gang seven times a day by alarm clock, losing more than NT$25 million."
    },
    "content": {
-    "zh": "內政部統計處發布今年1至11月出生嬰兒從姓統計：出生嬰兒共8萬5404人，從父姓者占93.4%，從母姓者占6.5%，為歷年新高。從父姓比率自2021年的94.8%逐年下降，從母姓比率則由5.1%升至6.5%。以縣市觀察，從母姓比率以臺東縣16.3%居首，花蓮縣14.4%、連江縣10.2%分居二、三名。\n\n姓氏決定方式以父母雙方約定為主，共8萬3031人、占97.2%，其中約定從父姓占96.0%、從母姓占3.9%；由一方決定者2185人，其中從母姓比率高達99.1%。內政部說明，依民法與戶籍法規定，子女姓氏可由父母約定，也有一方決定、抽籤決定或依監護人之姓等情形。",
-    "en": "The Ministry of the Interior reports that of 85,404 babies born in the first 11 months of 2026, 93.4% took their father's surname and 6.5% their mother's, the highest share on record. The paternal share has fallen steadily from 94.8% in 2021 while the maternal share rose from 5.1% to 6.5%. By county, Taitung leads at 16.3%, followed by Hualien at 14.4% and Lienchiang at 10.2%.\n\nMost surnames, 83,031 cases or 97.2%, were decided by agreement between both parents; of those, 96.0% chose the father's surname and 3.9% the mother's. In the 2,185 cases decided by one parent, 99.1% chose the mother's surname. Under the Civil Code and Household Registration Act, a child's surname may be set by parental agreement, one parent's decision, a lottery, or the guardian's surname."
+    "zh": "內政部警政署刑事警察局指出，假冒檢警與司法機關的詐騙手法屢見不鮮：歹徒先假藉電信欠費、包裹異常或個資外洩起手，再層層轉接冒充警察或檢察官，以涉入洗錢或重大刑案、需配合調查與凍結資金施壓恐嚇，並要求保密，一步步瓦解被害人心理防線。本案被害人是年約60歲的林姓退休女公務員，不僅交出網銀密碼、臨櫃設定約定轉帳，還被誘騙調高信用卡額度、下載惡意程式以手機感應盜刷，甚至另辦手機、每日設7個鬧鐘向詐團打卡報備行蹤，長期高壓下出現幻聽，直到11月底才驚覺受騙。\n\n刑事警察局表示，警方11月中旬曾主動聯繫關懷，但被害人當時仍深信詐團說詞而未及時報案；具備行政經驗或曾任公職者，對公權力運作較有警覺，卻仍可能落入精緻劇本、多角色分工與高強度精神監控的陷阱，一般民眾更不能掉以輕心。警方重申，檢警絕不會透過電話轉接報案、要求通訊軟體視訊做筆錄、提供網銀密碼、設定約定轉帳、將信用卡貼近手機感應認證，或要求定時打卡回傳定位；接獲提及涉案、洗錢、凍結帳戶等字眼的來電，務必掛斷並撥打165專線查證。",
+    "en": "The Criminal Investigation Bureau says scams impersonating police and prosecutors are common: callers open with a pretext such as telecom arrears, a parcel problem or leaked personal data, then transfer the victim between fake officers and prosecutors who threaten money-laundering charges and asset freezes while demanding secrecy. The victim, a retired civil servant surnamed Lin, handed over her online-banking password, set up designated transfers at a bank counter, raised her credit-card limit, installed malware used for phone-tap card theft, and even bought a second phone to report her whereabouts to the gang seven times a day, developing auditory hallucinations under the pressure before realising in late November that her savings were gone.\n\nPolice had reached out in mid-November, but she still believed the gang and did not report the case. The bureau warns that administrative experience is no shield against elaborate scripts, multi-role acting and intense psychological control, and stresses that real police and prosecutors never take reports through transferred calls, demand video statements over messaging apps, ask for banking passwords, require designated transfers or scheduled check-ins. Anyone hearing claims about criminal cases, money laundering or frozen accounts should hang up and verify via the 165 hotline."
    },
    "source": {
     "id": "moi",
     "name": "內政部",
     "zh": "內政部",
     "en": "內政部",
-    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344126",
     "author": "2.16.886.101.20003.20001",
-    "publishedAt": "2026-12-26T08:30:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-28T09:51:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：內政部（2026）〈假檢警設局「每日7次鬧鐘打卡」監控5個月！公職背景也會中招 退休公務員慘失逾2,500萬元！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈假檢警設局「每日7次鬧鐘打卡」監控5個月！公職背景也會中招 退休公務員慘失逾2,500萬元！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -118,49 +118,49 @@
   },
   {
    "id": "2026-12-28-3",
-   "sourceIndex": 14,
-   "sourceId": "moe",
+   "sourceIndex": 16,
+   "sourceId": "moi",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "家中有長輩的家庭可直接使用這套免費教材，協助長者學會辨識詐騙、保護個人資料；教材有臺灣台語版，對不習慣華語的長者更友善，可在教育部樂齡數位導航平臺免費觀看，也適合家人陪同共學。",
-    "en": "Families can use the free course to help older relatives recognise scams and protect personal data; the Taiwanese-language version suits seniors less comfortable in Mandarin, and the material is free on the ministry's senior digital platform."
+    "zh": "2027年度租金補貼元旦起受理，租屋族可線上申請，符合條件的舊戶由系統直接帶入免重新申請；單身青年、新婚家庭、育有未成年子女家庭及弱勢族群另有加碼，租屋家庭可提前備妥租約與文件掌握自身權益。",
+    "en": "Applications for the 2027 rent subsidy open on January 1; eligible existing recipients are carried over automatically without reapplying, and single young people, newlyweds, families with minor children and disadvantaged groups receive top-ups, so renting households can prepare their leases and documents early."
    },
-   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "publishedAt": "2026-12-28T10:00:00+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Tech & supply chains"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "教育部推樂齡數位教材 人工智慧講師與虛擬學伴陪長者學上網、防詐騙",
-    "en": "Education Ministry Launches Senior Digital Course with AI Lecturers and Virtual Study Companions"
+    "zh": "2027年租金補貼元旦開放受理 社會弱勢與青年家庭加碼 舊戶免重新申請",
+    "en": "2027 Rent Subsidy Applications Open January 1, with Top-Ups for Young and Disadvantaged Households and No Reapplication for Eligible Existing Recipients"
    },
    "summary": {
-    "zh": "教育部推出「115年樂齡學習數位教材」，共10個單元，涵蓋數位工具操作、人工智慧生活應用、詐騙辨識與個資保護等主題，首度加入人工智慧數位講師與虛擬學伴「樂學小雲」「學伴阿圓」，並提供臺灣台語版，免費線上學習。",
-    "en": "The Ministry of Education has released a 10-unit digital course for senior learners covering everyday digital tools, AI applications, scam awareness and privacy protection, featuring AI lecturers and virtual companions, with a Taiwanese-language version, free online."
+    "zh": "內政部國土管理署宣布，2027年度擴大租金補貼專案計畫自2027年1月1日上午9時起至12月31日下午5時止開放受理，針對單身青年、新婚家庭、育有未成年子女家庭及經濟或社會弱勢族群提供加碼支持；符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請，減輕租屋族負擔。",
+    "en": "The National Land Management Agency says applications for the expanded 2027 rent subsidy programme run from 9 a.m. on January 1 to 5 p.m. on December 31, 2027, with extra support for single young people, newly married couples, families with minor children and economically or socially disadvantaged groups. Existing approved households that meet the carry-over conditions will be transferred automatically by the system and need not reapply."
    },
    "content": {
-    "zh": "教育部為提升樂齡族群的數位科技知能，製作「115年樂齡學習數位教材」，內容涵蓋實用數位工具操作、人工智慧生活應用、網路互動與溝通、詐騙辨識、個人資料與隱私保護、數位創作及著作權觀念等10個單元主題，並同步提供臺灣台語版，讓民眾不受時間地點限制，免費透過線上學習增進科技運用能力。\n\n本次教材有別於傳統線上教學影片，加入樂齡專屬虛擬學習夥伴「樂學小雲」及「學伴阿圓」，與人工智慧數位講師等創新元素，搭配情境動畫等多元影音形式，降低樂齡民眾對數位科技的陌生感。民眾可搭配懶人包，依自身需求與步調自主選擇主題學習，教材可在教育部樂齡數位導航平臺免費觀看。",
-    "en": "The Ministry of Education has produced a 10-unit digital learning package for senior citizens covering practical digital tools, everyday AI applications, online communication, scam recognition, personal-data and privacy protection, digital creation and copyright basics. A Taiwanese-language version is included, and all units are free to watch online at any time.\n\nUnlike conventional lecture videos, the course adds two virtual learning companions designed for older learners and AI digital lecturers, presented through situational animations to make technology feel less intimidating. Learners can follow quick-start guides and pick topics at their own pace on the ministry's senior digital learning platform."
+    "zh": "內政部國土管理署持續推動擴大租金補貼專案計畫，2027年度自2027年1月1日上午9時起開放受理至12月31日下午5時止。符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請；申請資格、應備文件及受理進度，可至300億元中央擴大租金補貼專區查詢，讓租屋家庭的補貼支持不中斷。新申請戶可於元旦起線上申請，或下載紙本申請書以掛號郵寄、臨櫃方式向租賃住宅所在地的地方政府提出。\n\n為提升租住空間大小及品質，新制新增每戶租屋面積至少應達2坪的申請規定，原已領取補貼者不受最小居住面積限制，但租約期滿重新簽約或搬家時就必須符合規範。國土署提醒，2026年已領取補貼但租約至今年底屆滿的民眾，若無搬遷且完成續約，應主動上傳2027年有效租賃契約文件，系統資料才能自動帶入生效；明年起一般民眾無論新舊戶均需承租合法房屋，建物須完成保存登記或有合法證明文件並具房屋稅籍，才能申請租金補貼，以強化租屋安全。",
+    "en": "The National Land Management Agency will accept applications for the 2027 expanded rent subsidy from January 1 to December 31, 2027. Existing recipients who qualify for carry-over are transferred automatically, and eligibility rules, required documents and application progress can be checked on the NT$30 billion central rent-subsidy portal. New applicants may apply online or submit paper forms by registered mail or in person to the local government where the rental home is located.\n\nA new rule requires each subsidised rental to be at least two ping (about 6.6 square metres); current recipients are exempt until they renew a lease or move, when the standard will apply. Recipients whose leases expire at the end of 2026 and who renew without moving must upload the new lease for the carry-over to take effect. From next year, all applicants must rent a legal dwelling with completed building registration or other legal proof and a housing-tax record, as the government tightens rental safety requirements."
    },
    "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-27T07:30:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "moi",
+    "name": "內政部",
+    "zh": "內政部",
+    "en": "內政部",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125",
+    "author": "2.16.886.101.20003.20001",
+    "publishedAt": "2026-12-28T10:00:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：內政部（2026）〈116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -171,49 +171,49 @@
   },
   {
    "id": "2026-12-28-4",
-   "sourceIndex": 19,
-   "sourceId": "cdc",
+   "sourceIndex": 9,
+   "sourceId": "moea",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "跨年聚會季將至，曾有性行為的民眾可趁優惠在家自行篩檢，兼顧隱私又便宜；疾管署建議曾有性行為者至少篩檢1次，有感染風險行為者每3至6個月篩檢1次，活動只到2027年1月5日。",
-    "en": "With year-end gatherings ahead, anyone who has had sex can test privately at home at a discount; the CDC advises at least one HIV test for all sexually active people and every three to six months for those at higher risk. The offer ends January 5, 2027."
+    "zh": "本週汽柴油價格不調整，開車族與運輸業者的加油成本維持不變：92無鉛汽油每公升31.2元、95無鉛汽油32.7元、超級柴油29.9元，跨年出遊與返鄉行程的油錢支出可先按現行價格估算。",
+    "en": "Fuel prices stay unchanged this week, holding driving and transport costs steady: 92 unleaded at NT$31.2 per litre, 95 unleaded at NT$32.7 and super diesel at NT$29.9, so New Year travel budgets can be planned at current prices."
    },
-   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "publishedAt": "2026-12-26T17:00:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "能源與物價",
+    "en": "Energy & prices"
    },
    "title": {
-    "zh": "跨年聚會前顧健康 疾管署推愛滋自我篩檢買一送一 245元得2組只到1月5日",
-    "en": "CDC Offers Buy-One-Get-One HIV Self-Test Kits for NT$245 Until January 5"
+    "zh": "中油吸收漲幅 本週汽柴油價格不調整 92無鉛汽油每公升31.2元",
+    "en": "CPC Absorbs the Increase: Gasoline and Diesel Prices Unchanged This Week, 92 Unleaded at NT$31.2 per Litre"
    },
    "summary": {
-    "zh": "疾病管制署推出愛滋自我篩檢期間限定活動：即日起至2027年1月5日，民眾在官方網站網路訂購、超商取貨，支付245元即可獲得2組自我篩檢試劑；今年至11月底國內新增愛滋感染通報815人，較去年同期略升0.6%。",
-    "en": "The Taiwan CDC is running a limited offer until January 5, 2027: ordering an HIV self-test kit online for convenience-store pickup at NT$245 brings a second kit free. Taiwan logged 815 new HIV cases in the first 11 months of 2026, up 0.6% year on year."
+    "zh": "台灣中油公司宣布，自12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整，主因中油吸收汽油每公升5.1元、柴油每公升4.8元的漲幅。調整後參考零售價為92無鉛汽油每公升31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元、超級柴油29.9元。",
+    "en": "CPC Corporation announces that gasoline and diesel prices will remain unchanged from midnight on December 28 to midnight on January 3, 2027, as the company absorbs an increase of NT$5.1 per litre on gasoline and NT$4.8 on diesel. Reference retail prices stay at NT$31.2 per litre for 92 unleaded, NT$32.7 for 95 unleaded, NT$34.7 for 98 unleaded and NT$29.9 for super diesel."
    },
    "content": {
-    "zh": "聖誕與元旦連假將至，疾病管制署自12月24日起至2027年1月5日推出愛滋自我篩檢試劑期間限定優惠：民眾在愛滋自我篩檢官方網站網路訂購、超商取貨，只需支付1組試劑費用及物流費合計245元，即可獲得2組試劑；完成篩檢後上網登錄結果，還可獲得免費試劑電子兌換券1張。\n\n疾管署監測資料顯示，今年截至11月底新增愛滋感染通報815人，較去年同期810人略升0.6%，感染者以44歲以下青壯年為主，主要感染源仍為不安全性行為。我國第一個95目標達成值為93%，推估仍有約2000多位民眾已感染但尚未診斷。自我篩檢操作簡單且兼顧隱私，初步篩檢陽性者可至愛滋指定醫療院所確認檢驗，並補助當次掛號費及部分負擔。",
-    "en": "Ahead of the Christmas and New Year holidays, the Taiwan Centers for Disease Control is offering a limited promotion from December 24 to January 5, 2027: order an HIV self-test kit on the official website for convenience-store pickup and pay NT$245 in total for the kit and delivery to receive two kits. Logging the result online earns another free-kit e-voucher to keep or give away.\n\nSurveillance data show 815 new HIV infections reported in the first 11 months of 2026, slightly up from 810 a year earlier, mostly among people under 45 and mainly through unsafe sex. Taiwan has reached 93% on the first of UNAIDS' 95-95-95 targets, meaning an estimated 2,000-plus people are infected but undiagnosed. Self-testing is simple and private; those with a preliminary positive result can get a confirmatory test at designated hospitals with registration fees subsidised."
+    "zh": "台灣中油公司12月26日宣布，自下週一12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整。中東地區能源設施、港口與船舶接連受攻擊，地緣政治風險上升、國際油價高檔震盪；為照顧民生與平穩物價，政府擴大貨物稅減徵，汽、柴油分別吸收每公升3.7元及2.1元，中油再加碼吸收1.4元及2.7元，合計汽油共吸收5.1元、柴油4.8元，零售價格凍漲一週。中油自2月28日至12月27日執行各項平穩措施，汽柴油合計擴大吸收約385.8億元，國內油價迄今已33度凍漲、6度緩漲。\n\n調整後的參考零售價格分別為：92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元，國內汽柴油零售價為亞洲鄰近國家最低價。適逢元旦連假出遊、返鄉車潮，油價維持不變有助於穩定民眾交通支出與運輸業者的營運成本。",
+    "en": "CPC Corporation announced on December 26 that gasoline and diesel prices will not change from midnight on December 28 through midnight on January 3, 2027. Under the floating-price mechanism the fuels were due to rise, but CPC will absorb NT$5.1 per litre on gasoline and NT$4.8 per litre on diesel, freezing pump prices for the week.\n\nReference retail prices remain NT$31.2 per litre for 92 unleaded, NT$32.7 for 95 unleaded, NT$34.7 for 98 unleaded and NT$29.9 for super diesel. With the Constitution Day and New Year holiday travel rush under way, unchanged prices help steady household transport spending and operators' fuel costs."
    },
    "source": {
-    "id": "cdc",
-    "name": "疾病管制署",
-    "zh": "疾病管制署",
-    "en": "疾病管制署",
-    "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
-    "author": "",
-    "publishedAt": "2026-12-24T08:00:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "Ministry of Economic Affairs",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
+    "author": "台灣中油公司",
+    "publishedAt": "2026-12-26T17:00:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -229,44 +229,44 @@
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
    "zone": "taiwan",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "都市熱島與夏季高溫直接影響民眾生活與健康，這項計畫以種樹綠蔭替城市降溫，未來六年各縣市的公園、行道樹與綠地養護將有中央跨部會計畫支撐；專法完成立法後，都市林治理將有專責依據。",
-    "en": "Urban heat islands and summer heatwaves directly affect daily life and health. The plan uses tree canopy to cool cities, giving local parks, street trees and green-space care central cross-ministry backing for six years; the act would put urban-forest governance on a dedicated legal footing."
+    "zh": "行動電源查核發現20件中有12件標示或零組件不符規定，消費者選購時應認明檢驗標識、避免來路不明的電商商品；百貨賣場美食街公安衛生查核與中古車買賣定型化契約修正，也直接關係民眾日常消費安全。",
+    "en": "Checks found 12 of 20 sampled power banks non-compliant on labelling or components, so shoppers should look for inspection marks and avoid dubious online listings; food-court safety inspections and revised standard contracts for used-car sales also bear directly on everyday consumer safety."
    },
-   "publishedAt": "2026-12-25T13:48:52+08:00",
+   "publishedAt": "2026-12-23T21:50:33+08:00",
    "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "行政院通過國土綠蔭氣候調適計畫草案 2027至2032年建都市綠蔭網絡並推專法",
-    "en": "Executive Yuan Approves Six-Year Urban Greening Climate Plan and Drafts a Dedicated Act"
+    "zh": "行政院消保會議加強行動電源查核 20件中12件不符規定 守護消費安全",
+    "en": "Executive Yuan Consumer Meeting Tightens Power Bank Checks: 12 of 20 Samples Non-Compliant"
    },
    "summary": {
-    "zh": "行政院國家都市林推動委員會通過「國土綠蔭氣候調適整體計畫」草案，2027至2032年以都市降溫、熱風險調適為目標建構綠蔭網絡，並提出「國土綠蔭推動法」草案架構，建立專業、專責、長期的都市林治理體系。",
-    "en": "The Executive Yuan's urban forestry committee has approved a draft six-year National Green Shade Climate Adaptation Plan for 2027–2032, aimed at cooling cities and cutting heat risk, alongside the framework of a dedicated Urban Greening Promotion Act."
+    "zh": "行政院副院長鄭麗君主持消費者保護會第102次會議，聽取市售行動電源品質檢測及標示查核、百貨公司及賣場美食街聯合查核等報告：消保處購樣20件行動電源檢測，共有12件不符合規定，其中安全項目全數符合，但額定電容量5件、重要零組件比對4件、標示查核11件不符規定，已依法查處並要求業者改善；會議並通過中古汽車買賣定型化契約修正草案。",
+    "en": "Vice Premier Cheng Li-chiun chaired the 102nd Consumer Protection Committee meeting, receiving reports on power-bank quality and labelling checks and on joint inspections of department-store and mall food courts. Of 20 power banks sampled, 12 were non-compliant: all passed safety items, but five failed rated-capacity checks, four had key components differing from registration and eleven failed labelling checks, and sellers have been sanctioned and told to correct them. The meeting also approved draft revisions to the standard contract for used-car sales."
    },
    "content": {
-    "zh": "行政院副院長鄭麗君主持「國家都市林推動委員會」第3次會議，聽取環境部報告後，通過「國土綠蔭氣候調適整體計畫（草案）」及「國土綠蔭推動法」草案架構。計畫為2027年至2032年六年期，以「建構都市降溫與熱風險調適之綠蔭網絡」「營造健康、安全及永續之宜居綠蔭環境」「健全跨域協作及全民參與之都市林治理體系」為三大目標。\n\n計畫透過智慧治理、植栽養護及城鄉地景、木質循環利用、森活參與四大策略，整合跨部會資源，明定各機關權責分工、執行期程與績效指標。賴清德總統今年4月在國家氣候變遷對策委員會揭示，將都市林營造提升為國家級調適計畫；專法草案後續將諮詢地方政府及委員意見，再報行政院審查。",
-    "en": "Vice Premier Cheng Li-chiun chaired the third meeting of the National Urban Forestry Promotion Committee, which approved the draft National Green Shade Climate Adaptation Plan and the framework of a dedicated promotion act. The six-year plan for 2027–2032 sets three goals: a green-shade network for urban cooling and heat-risk adaptation, healthy and sustainable liveable green environments, and a cross-domain urban-forest governance system with public participation.\n\nThe plan works through four strategies — smart governance, planting and landscape care, wood recycling, and public participation — with ministries' responsibilities, timelines and performance indicators spelled out. President Lai Ching-te elevated urban forestry to a national adaptation programme in April; the draft act will be sent to the Executive Yuan after consulting local governments and committee members."
+    "zh": "行政院副院長鄭麗君12月23日主持「行政院消費者保護會」第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。鄭副院長責成主管機關持續強化查核，落實商品品質、標示及消費場所安全管理，從源頭預防把關，確保民眾買得安心、用得放心。\n\n鑑於近年行動電源自燃案件頻傳，行政院消保處於2026年6月間購樣20件，由經濟部標準檢驗局檢測，發現共有12件不符合規定：品質檢測的安全項目全數符合規定，但額定電容量有5件不符合、重要零組件比對4件不符合、標示查核11件不符合，均已請主管機關依法查處並要求業者改善。消保處指出，不符規定商品大多來自中國、且透過電商平台販售，提醒民眾選購行動電源應認明商品檢驗標識，並留意標示完整性。",
+    "en": "Vice Premier Cheng Li-chiun chaired the Executive Yuan's Consumer Protection Committee on December 23, hearing reports on market power-bank testing and labelling checks and on joint safety and hygiene inspections of department-store and shopping-mall food courts, and approving the Ministry of Economic Affairs' draft revisions to the standard-form contract rules for used-car sales. She directed agencies to keep strengthening inspections of product quality, labelling and venue safety so consumers can buy and use products with confidence.\n\nAfter a series of power-bank fires, the Consumer Protection Committee sampled 20 products in June 2026 for testing by the Bureau of Standards, Metrology and Inspection. Twelve were non-compliant: all passed the safety items, but five failed rated-capacity verification, four had key components inconsistent with their registrations, and eleven failed labelling checks; authorities have sanctioned the cases and ordered corrections. Most non-compliant products came from China and were sold through e-commerce platforms, and consumers are advised to check for the commodity inspection mark and complete labelling when buying a power bank."
    },
    "source": {
     "id": "tw_ey",
     "name": "行政院",
     "zh": "行政院",
     "en": "Executive Yuan",
-    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
     "author": "epaper@ey.gov.tw (行政院)",
-    "publishedAt": "2026-12-25T13:48:52+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-23T21:50:33+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -277,50 +277,50 @@
   },
   {
    "id": "2026-12-28-6",
-   "sourceIndex": 14,
-   "sourceId": "moe",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
-   "zone": "taiwan",
-   "importance": 3,
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
+   "zone": "international",
+   "importance": 4,
    "impact": {
-    "kind": "local",
+    "kind": "indirect",
     "relevant": true,
-    "zh": "家有幼兒的家長可參考試辦做法：讓孩子自主選書、固定親子共讀時間；參與計畫的幼兒園會把閱讀從校園延伸到家庭，協助孩子從小養成受益一生的自主閱讀習慣。",
-    "en": "Parents of preschoolers can borrow the pilot's approach — let children choose their own books and keep a regular shared-reading time; participating kindergartens extend reading from school into the home to build a lifelong habit."
+    "zh": "英國以42億英鎊擴大防洪保護、屋頂太陽能裝置量創新高，經由綠能設備供應鏈與氣候調適經驗傳導，與台灣光電業者出口及台灣自身的防洪、能源轉型政策相互參照，值得留意其後續3年20萬戶防洪目標的執行。",
+    "en": "The UK's GBP 4.2 billion flood-protection expansion and record rooftop solar installations transmit through green-energy equipment supply chains and climate-adaptation practice, bearing on Taiwanese solar exporters and on Taiwan's own flood-defence and energy-transition planning."
    },
-   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "publishedAt": "2026-12-28T08:01:02+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
    },
    "title": {
-    "zh": "教育部推幼兒園明日閱讀試辦 屏東、宜蘭讓繪本走進幼兒每一天",
-    "en": "Kindergarten Reading Pilot in Pingtung and Yilan Brings Picture Books into Daily Life"
+    "zh": "英國2026年更綠更韌性 近6萬2000戶獲防洪保護 屋頂太陽能裝置量創新高",
+    "en": "A Greener, More Resilient Britain in 2026: Nearly 62,000 Properties Better Protected from Flooding and Record Rooftop Solar"
    },
    "summary": {
-    "zh": "教育部國教署推動「幼兒園明日閱讀推廣試辦計畫」，以興趣、習慣、身教為核心，鼓勵幼兒自主選書、持續安靜閱讀與聊書；屏東長榮百合國小附幼結合部落文化布置戶外閱讀區，宜蘭礁溪國小附幼則以行動書車與每週借書把閱讀帶回家。",
-    "en": "The K-12 Education Administration's kindergarten reading pilot centres on interest, habit and modelling: children choose their own books for sustained quiet reading and book chats. Pilot kindergartens in Pingtung and Yilan add outdoor reading corners, a bookmobile and weekly take-home borrowing."
+    "zh": "英國政府回顧2026年綠色政績：環境署提前超額達成防洪目標，全英格蘭近6萬2000戶住家與商家獲得更好的洪水防護，較原目標多出近1萬戶；政府並訂下2026年4月至2029年3月再改善20萬戶防洪保護的新目標，配套42億英鎊投資。同年屋頂太陽能裝置量創紀錄，預計全年達30萬件，並新增13處戲水水域，包括倫敦泰晤士河首處指定戲水點。",
+    "en": "The UK government reports that in 2026 the Environment Agency beat its two-year target, leaving almost 62,000 homes and businesses across England better protected from flooding, nearly 10,000 above goal. A new target will improve protection for 200,000 properties between April 2026 and March 2029, backed by GBP 4.2 billion. Rooftop solar had a record year, with 300,000 installations expected, and 13 new bathing waters were designated, including the first on the River Thames in London."
    },
    "content": {
-    "zh": "學前階段是啟發閱讀興趣與養成習慣的關鍵時期。教育部國教署委請國立中央大學推動「幼兒園明日閱讀推廣試辦計畫」，以「興趣、習慣、身教」為核心，鼓勵幼兒園透過身教式持續安靜閱讀及聊書活動，讓孩子在班級角落、戶外空間或家庭生活中隨時親近書本，由教師以身作則陪伴示範，引導幼兒依個人興趣自主選書。\n\n屏東縣長榮百合國小附設幼兒園運用原住民家庭常見的月桃蓆布置戶外閱讀區，並將閱讀融入在地文化與農耕課程，有幼兒翻閱繪本時驚喜發現書中記錄的正是自己的部落。宜蘭縣礁溪國小附設幼兒園安排大樹下閱讀與行動書車體驗，邀請家長每週入班擔任故事志工，並透過每週借書機制讓孩子把故事帶回家，親子共讀成為家庭日常。",
-    "en": "The preschool years are key to sparking reading interest and habits. The K-12 Education Administration commissioned National Central University to run the kindergarten Tomorrow Reading pilot, built on interest, habit and modelling: teachers read alongside children in sustained quiet reading and book-chat sessions, and children pick books by their own interests, in classroom corners, outdoor spaces or at home.\n\nThe kindergarten attached to Changrong Baihe Elementary School in Pingtung laid out an outdoor reading area with the shell-ginger mats common in Indigenous households and wove reading into local culture and farming lessons; one child was delighted to find their own community recorded in a picture book. In Yilan, Jiaoxi Elementary School's kindergarten runs reading under trees and a bookmobile, invites parents in weekly as story volunteers, and lends books home every week so shared reading becomes part of family life."
+    "zh": "英國政府12月28日發布2026年環境政績回顧。面對洪水與乾旱等極端天氣，環境署3月已超額完成兩年期目標，全英格蘭近6萬2000戶住家與商家獲得更好的洪水防護，較原目標多出近1萬戶；政府另訂新目標，2026年4月至2029年3月間再改善20萬戶的防洪保護，配套42億英鎊投資，預估可帶來279億英鎊的避免損失效益，並改善750公里河道。環境署本月也發布新的洪水與海岸侵蝕策略，正公開諮詢中。\n\n能源與自然方面，英國屋頂太陽能裝置量在2026年創下紀錄，預計全年達30萬件，從住家、超市到足球場都在自產潔淨電力、降低電費；政府新增指定13處戲水水域，全國總數超過460處，其中89%水質獲評為優良或良好，高於2025年的87%。英格蘭植樹面積達6386公頃，為2004年以來第二高；11月公布的樹木行動計畫獲逾10億英鎊支持，並將再造兩座國家森林。環境大臣表示，這只是起點，政府將持續推出保護城鎮與自然環境的長期計畫。",
+    "en": "The UK government published its 2026 environmental review on December 28. Facing floods and drought, the Environment Agency exceeded its two-year target in March, with almost 62,000 homes and businesses across England now better protected from flooding, nearly 10,000 above the original goal. A new target aims to improve protection for 200,000 properties between April 2026 and March 2029, backed by a GBP 4.2 billion package expected to deliver GBP 27.9 billion in avoided damage, create or enhance 2,400 hectares of habitat and improve 750 kilometres of riverways. The agency also published a new flood and coastal erosion strategy this month, now under consultation.\n\nOn energy and nature, Britain's rooftop solar rollout hit a record in 2026, with 300,000 installations expected by year-end across homes, supermarkets and football stadiums, cutting bills with homegrown clean power. Thirteen new bathing waters took the national total above 460, and 89% of classified waters were rated Excellent or Good, up from 87% in 2025. Tree planting in England reached 6,386 hectares, the second-highest level since 2004, and a Trees Action Plan launched in November carries over GBP 1 billion, including new publicly accessible woodland and two further national forests."
    },
    "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-27T07:30:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
+    "author": "",
+    "publishedAt": "2026-12-28T08:01:02+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
+    "license": "Source: GOV.UK〈A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -335,44 +335,44 @@
    "region": "GB",
    "continent": "Europe",
    "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+   "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
    "zone": "international",
-   "importance": 5,
+   "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "俄羅斯飛彈侵犯北約會員國領空，歐盟與英國相繼表態力挺芬蘭，經由北約集體防衛與歐洲安全態勢傳導，牽動美國全球兵力配置的優先順序，台灣周邊安全環境因此間接受影響，本站將持續追蹤後續發展。",
-    "en": "With the EU and now the UK publicly backing Finland after a Russian missile crossed NATO airspace, the episode feeds into NATO collective-defence planning and the priority the United States gives its global deployments, indirectly bearing on the security environment around Taiwan."
+    "zh": "英國與歐盟的新食品貿易協議廢除例行查驗與昂貴文書，經由歐洲食品貿易與檢疫規範傳導，台灣食品業者出口歐洲同樣面對檢疫證明與查驗成本，英國此番以駐外專員與出口輔導搶回市場的做法，與台灣食品出口歐洲的布局相關。",
+    "en": "The new UK-EU food deal scrapping routine checks and costly paperwork transmits through European food-trade and sanitary rules: Taiwanese food exporters shipping to Europe face the same certificate and inspection costs, so Britain's use of attachés and exporter support to win back the market bears on Taiwan's own European food-export plans."
    },
-   "publishedAt": "2026-12-26T00:41:00+08:00",
+   "publishedAt": "2026-12-24T08:01:01+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "英國發表聲明力挺芬蘭 譴責俄羅斯飛彈侵犯領空、危及北約集體安全",
-    "en": "UK Backs Finland after Russian Missile Airspace Violation, Warns of Miscalculation Risk"
+    "zh": "英國推食品出口新方案 借與歐盟新貿易協議搶回歐洲市場",
+    "en": "UK Launches Food Export Push to Win Back Europe under New Trade Deal"
    },
    "summary": {
-    "zh": "英國政府發表聲明，對12月23日芬蘭領空遭侵犯表達堅定支持：芬蘭當局評估事件極可能涉及一枚俄羅斯飛彈。英國讚揚芬蘭空軍的迅速果斷應對，強調北約盟國主權與領土完整必須受尊重，領空侵犯危險且不可接受。",
-    "en": "The UK government has issued a statement firmly backing Finland after the December 23 violation of its airspace, which Finnish authorities assessed very likely involved a Russian missile. London praised the Finnish Air Force's swift response and said NATO allies' sovereignty must be respected."
+    "zh": "英國政府12月24日公布食品出口支援方案，協助英國食品飲料業者重返歐洲市場。自2018年以來，英國對歐盟食品出口實質減少47億英鎊，許多業者已停止出口；新簽的英國與歐盟食品飲料協議將廢除例行查驗與昂貴文書，政府並增派出口顧問與駐歐專員、舉辦買家媒合活動，目標2035年食品飲料出口達350億英鎊。",
+    "en": "The UK government unveiled a food-exports support package on December 24 to help British producers sell into Europe again. Food exports to the EU have fallen by GBP 4.7 billion in real terms since 2018 and many firms have stopped exporting altogether; the new UK-EU food and drink deal will scrap routine checks and costly paperwork, while new export advisers and more attachés in Europe, plus buyer-matching events, support a goal of GBP 35 billion in food and drink exports by 2035."
    },
    "content": {
-    "zh": "英國政府發表聲明，對芬蘭領空12月23日遭侵犯表達堅定支持。芬蘭當局評估，這起事件極可能涉及一枚俄羅斯飛彈；英國讚揚芬蘭空軍為保護芬蘭、其人民與盟國集體安全所做的迅速果斷應對，並表示正與芬蘭當局保持密切聯繫，協助進一步調查事件。繼歐盟執委會主席馮德萊恩日前發表聲明後，英國成為最新一個公開力挺芬蘭的歐洲大國。\n\n聲明強調，所有北大西洋公約組織盟國的主權與領土完整都必須受到尊重，領空侵犯既危險又不可接受，可能引發誤判並危及人命。英國重申對北約集體防衛的全面承諾，並指出俄羅斯侵略烏克蘭的戰爭持續威脅歐洲安全，英國將持續與夥伴合作支持烏克蘭，尋求公正持久的和平。",
-    "en": "The UK government has stated its firm solidarity with Finland following the violation of Finnish airspace on December 23, which Finnish authorities assessed was highly likely to have involved a Russian missile. London commended the Finnish Air Force's swift and decisive response and said it remains in close contact with Finnish authorities as they investigate. The statement follows a similar condemnation days earlier by European Commission President Ursula von der Leyen.\n\nThe statement stresses that the sovereignty and territorial integrity of all NATO allies must be respected, calling airspace violations dangerous and unacceptable because they risk miscalculation and endanger lives. The UK reaffirmed its full commitment to NATO collective defence and to supporting Ukraine toward a just and lasting peace, noting that Russia's war of aggression continues to threaten European security."
+    "zh": "英國政府12月24日公布新的食品出口支援方案。環境、食品暨鄉村事務部指出，歐盟接收英國58%的農產食品出口、2025年價值149億英鎊，但自2018年以來對歐盟食品出口實質減少47億英鎊，脫歐後的例行查驗與文書成本讓許多業者乾脆停止出口。新簽訂的英國與歐盟食品飲料協議、即動植物檢疫協議，將廢除例行查驗與昂貴文書：2023年以來核發逾109萬張出口衛生證書，估計耗費業者8700萬至2億1700萬英鎊，新制下每張最高200英鎊的證書費用將取消，起司與鮭魚貨運也可省下抽樣查驗成本，估計到2040年每年可為經濟增加51億英鎊。\n\n支援方案包括在英格蘭增設3名出口顧問，與地方首長及在地食品業者合作推廣英國產品；駐歐專員由2名增至5名，協助業者處理邊境問題；並為新進與重返市場的出口業者舉辦實作工作坊與買家媒合活動，配合「在歐洲買英國貨」宣傳。食品飲料出口商協會表示，駐外農產食品專員是打開市場的無名英雄，樂見團隊擴編；全國農民聯盟也長期支持專員網絡協助農民與生產者進入海外市場。",
+    "en": "The UK government announced a new exports package for food producers on December 24. The EU takes 58% of UK agri-food exports, worth GBP 14.9 billion in 2025, but food exports to the bloc have fallen by GBP 4.7 billion in real terms since 2018, as post-Brexit routine checks and paperwork pushed many firms to stop exporting. The new UK-EU food and drink deal, an SPS agreement, will scrap those routine checks and costly paperwork: more than 1.09 million Export Health Certificates issued since 2023 cost businesses an estimated GBP 87 million to GBP 217 million, and the deal removes certificate costs of up to GBP 200 each plus sampling charges on cheese and salmon shipments, potentially adding GBP 5.1 billion a year to the economy by 2040.\n\nThe package adds three export advisers across England working with regional mayors and local businesses, expands Defra's attaché team in Europe from two to five, and offers hands-on workshops and Meet the Buyer events for new and returning exporters, alongside a Buy British in Europe campaign built on trade shows such as SIAL Paris and Seafood Expo Global in Barcelona. The Food & Drink Exporters Association called agri-food attachés the unsung heroes of British exporting, and the National Farmers' Union has long backed the attaché network for opening overseas markets."
    },
    "source": {
     "id": "govuk",
     "name": "GOV.UK",
     "zh": "英國政府",
     "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+    "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
     "author": "",
-    "publishedAt": "2026-12-26T00:41:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-24T08:01:01+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
+    "license": "Source: GOV.UK〈Christmas comes early for British food producers as government announces new export push to win back Europe〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈Christmas comes early for British food producers as government announces new export push to win back Europe〉, Open Government Licence v3.0; summarised by TransBrief",
     "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
    },
    "editorial": {
@@ -386,46 +386,46 @@
    "sourceIndex": 7,
    "sourceId": "global_voices",
    "region": "GLOBAL",
-   "continent": "Europe",
-   "country": "Serbia",
-   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "continent": "Asia",
+   "country": "China",
+   "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
    "zone": "international",
    "importance": 4,
    "impact": {
-    "kind": "none",
-    "relevant": false,
-    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "台灣同樣面對少子化與催生政策，雇主若把育兒成本視為女性員工的風險，經由勞動市場的用人成本與性別分工傳導，將加重女性的就業不安全感；中國的經驗顯示，唯有托育供給與雙親育嬰假等配套，才能避免催生政策反噬女性就業，值得台灣政策與企業參照。",
+    "en": "Taiwan faces the same low-birthrate pressures: if employers treat childcare costs as a risk attached to women workers, transmitted through labour-market hiring costs and the gendered division of care, women's job insecurity grows. China's experience — that childcare supply and parental leave for both parents are needed to stop pro-birth policies backfiring on women's employment — is directly relevant to Taiwanese policy and employers."
    },
-   "publishedAt": "2026-12-27T15:21:26+08:00",
+   "publishedAt": "2026-12-22T16:19:18+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Tech & supply chains"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "全球人工智慧競賽狂燒錢 塞爾維亞公民用平價人工智慧工具守護選舉與真相",
-    "en": "As Tech Giants Burn Billions on AI, Serbian Citizens Use Cheap AI Tools to Defend Elections"
+    "zh": "中國人資主管坦承錄取優先挑男性 催生政策下女性就業歧視引關注",
+    "en": "A Human Resources Specialist in China Admits Men Are Prioritized in Hiring, as Pro-Birth Policies Raise Fears of Discrimination against Women"
    },
    "summary": {
-    "zh": "全球科技巨頭2026年人工智慧支出計畫高達7250億美元，年增77%。同一時間，塞爾維亞公民社會用平價人工智慧工具建檔3519份抗議證詞、監測25家新聞門戶的宣傳手法，7週選戰期間分析逾20萬則內容，成為學生運動勝選的助力之一。",
-    "en": "Global tech giants plan to spend USD 725 billion on AI in 2026, up 77% in a year. In Serbia, civil-society groups used accessible AI tools to archive 3,519 protest testimonies, track propaganda across 25 news portals and analyse over 200,000 items during a seven-week election campaign."
+    "zh": "全球之聲報導，一名中國公部門人資人員坦承，團隊錄取時「把男性全挑出來，再從女性中選一人」，理由是三孩政策下年輕女性可能反覆懷孕、請育嬰假並承擔育兒責任，被視為用人風險。研究顯示，三孩政策後已婚育有兩名子女的女性獲得面試回覆的機率下降10.4%，中國女性勞動參與率已由1990年代初的73%以上降至2025年的不到60%。",
+    "en": "Global Voices reports a human-resources staffer at a Chinese public-sector organisation admitting his team 'just took all the men and picked one woman,' reasoning that under the three-child policy a young woman may face repeated pregnancies, maternity leave and childcare duties, making her a hiring risk. Studies find married women with two children became 10.4% less likely to receive interview callbacks after the policy, while China's female labour-force participation has fallen from over 73% in the early 1990s to under 60% in 2025."
    },
    "content": {
-    "zh": "全球之聲報導，全球科技巨頭2026年規劃在人工智慧競賽支出7250億美元、年增77%，同一套技術也落入一般公民手中。塞爾維亞2025年3月貝爾格勒抗議期間，疑似聲波裝置引發恐慌，6個公民團體30小時內蒐集3519份證詞，以人工智慧分類、人工查核建成公開資料庫，成為向歐洲人權法院申訴的卷證。\n\n沙雷基金會進一步開發監測工具，自動擷取25家新聞門戶文本，以大型語言模型分析宣傳手法。7週選戰期間，團隊分析逾20萬則內容，發現匿名貼文平均2.5分鐘就變成小報頭條。2026年10月，學生運動的國會名單贏得選舉，總統武契奇承認敗選；報導也提醒，部分公民工具因個資問題遭下架，監督機制不可或缺。",
-    "en": "Global Voices reports that while the world's largest tech companies pour unprecedented money into the AI race — USD 725 billion planned for 2026 alone, 77% more than the year before — the same technology has fallen into ordinary citizens' hands. After a suspected sonic device panicked crowds at a huge Belgrade protest in March 2025, six civil-society groups collected 3,519 testimonies within 30 hours and, with AI-assisted categorisation and human verification, built a public archive that formed part of a filing to the European Court of Human Rights.\n\nSerbia's SHARE Foundation went further, building tools that scrape every text on 25 news portals and use large language models to map propaganda narratives, plus scripted profiles to study algorithmic feeds. Over a seven-week election campaign the team analysed more than 200,000 items and found an anonymous post became a tabloid headline in a median of two and a half minutes. In October 2026 the student movement's parliamentary list won the election and President Aleksandar Vučić conceded. The report also cautions that some civic tools were taken down over data-protection violations, making watchdogs more necessary, not less."
+    "zh": "全球之聲刊登的第一人稱報導指出，作者任職於中國公部門機構、負責人資的家人，在一次招募中坦承：進入面試階段的女性比男性多，團隊卻「把男性全部挑出來，再從女性中選一人」。他的理由很務實：在鼓勵最多生三個孩子的政策下，雇用年輕女性意味著反覆懷孕、育嬰假與育兒責任，而女性仍承擔大部分日常照顧工作，可能影響出勤長達5到10年，同事還得吸收其工作量。作者指出，這種把女性視為風險的「理性計算」正是問題所在：國家越鼓勵生育，雇主越可能把育齡女性視為經濟風險，反而加重女性不敢生育的不安全感。\n\n中國2021年推出三孩政策應對人口老化與低生育率，2025年起全國發放每名子女每年3600元人民幣的育兒補貼，並擴大補貼托育服務，但生育成本由誰承擔的結構並未改變。學界研究發現，未生育的育齡女性獲得面試回覆顯著少於條件相當的男性與已為人母者；三孩政策後，已婚育有兩名子女的女性面試回覆率下降10.4%，連未揭露婚育狀態的女性也下降6.6%；另有研究發現雇主在晉升時審視女性的婚姻與生育意願，並更傾向給育齡女性短期聘僱。儘管中國2022年修訂婦女權益保障法，作者認為解方在於可負擔的3歲以下托育、落實反歧視執法，以及讓雙親都能請的育嬰假，避免照顧成本只落在女性與雇主身上。",
+    "en": "In a first-person report, Global Voices recounts how a family member working in human resources at a Chinese public-sector organisation described a hiring round in which more women than men reached interviews, yet the team 'just took all the men and picked one woman from the group.' His reasoning was practical: with families now encouraged to have up to three children, hiring a young woman can mean repeated pregnancies, maternity leave and childcare responsibilities — still shouldered mostly by women — affecting availability over five to ten years while colleagues absorb the workload. The author argues this 'rational' calculation is precisely the problem: the more the state encourages childbirth, the more employers may treat women of childbearing age as an economic risk, deepening the insecurity that makes women reluctant to have children.\n\nChina introduced its three-child policy in 2021 and, from 2025, a nationwide childcare subsidy of CNY 3,600 per child per year, alongside expanded subsidised childcare, yet who bears the cost of reproduction has not fundamentally changed. Research cited in the report finds childfree women of reproductive age received significantly fewer interview callbacks than comparable men and mothers; after the three-child policy, married women with two children were 10.4 percent less likely to be called back, and even women who disclosed nothing saw callbacks fall 6.6 percent. Other studies found employers probing women's marital and fertility intentions in promotion decisions and offering women of childbearing age shorter contracts. Despite the 2022 revision of China's women's rights law, the report concludes the answer lies in affordable childcare for under-threes, stronger anti-discrimination enforcement and paid parental leave for both parents, so the burden does not fall disproportionately on women."
    },
    "source": {
     "id": "global_voices",
     "name": "Global Voices",
     "zh": "全球之聲",
     "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
-    "author": "Guest Contributor",
-    "publishedAt": "2026-12-27T15:21:26+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+    "author": "",
+    "publishedAt": "2026-12-22T16:19:18+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
+    "license": "來源：Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
     "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
@@ -436,50 +436,50 @@
   },
   {
    "id": "2026-12-28-9",
-   "sourceIndex": 6,
-   "sourceId": "eu_commission",
-   "region": "EU",
-   "continent": "Europe",
-   "country": "European Union",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "sourceIndex": 7,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Africa",
+   "country": "Nigeria",
+   "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "歐盟是台灣重要的出口市場與投資來源，復甦資金支撐歐洲內需與各國投資計畫，經由台歐貿易與供應鏈傳導，與台灣機械、資通訊等產品對歐出口動能相關，值得出口業者留意後續撥付與計畫執行進度。",
-    "en": "The EU is a major export market and investment source for Taiwan. Recovery funds that support European demand and national investment programmes transmit through EU–Taiwan trade and supply chains, bearing on Taiwanese machinery and ICT exports to Europe."
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為奈及利亞伊博語數位保存的倡議紀錄，與台灣沒有直接傳導路徑，僅作國際文化動態紀錄。",
+    "en": "This story records digital language-preservation work for Igbo in Nigeria; it has no direct transmission path to Taiwan and is carried as an international culture record only."
    },
-   "publishedAt": "2026-12-23T17:53:25+08:00",
+   "publishedAt": "2026-12-26T16:23:49+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "文化與生活",
+    "en": "Culture & life"
    },
    "title": {
-    "zh": "歐盟執委會撥款逾380億歐元 支援保加利亞、希臘等6國復甦計畫",
-    "en": "European Commission Disburses Over €38 Billion to Six Countries under NextGenerationEU"
+    "zh": "為伊博語在數位世界爭一席之地 奈及利亞語言倡議者線上開課、建語料對抗消亡預言",
+    "en": "Fighting for Igbo's Place in the Digital World: A Nigerian Language Activist Teaches Online and Builds Language Data"
    },
    "summary": {
-    "zh": "歐盟執委會宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國「復甦與韌性計畫」中的關鍵投資與改革。這筆款項屬於歐盟「下一代歐盟」復甦方案的一部分。",
-    "en": "The European Commission has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU, supporting key investments and reforms in their national recovery and resilience plans."
+    "zh": "全球之聲「非洲語言數位倡議」系列訪問伊博語倡議者奧涅卡奇・奧布：他創辦伊博語教育平台，提供線上課程與方言內容，並投入自然語言處理、新詞創造與詞彙表建置等計畫，希望提升伊博語的識讀與使用；他坦言許多裝置仍不支援伊博語輸入與變音符號，是語言在數位空間發展的最大障礙之一。",
+    "en": "In Global Voices' African Languages Digital Activism series, Igbo advocate Onyekachi Ogbu describes founding an Igbo education platform with online classes and dialect content, and working on natural-language processing, neologisms and glossaries to raise Igbo literacy. He says many devices still lack Igbo language options and reject its diacritics — a major barrier to the language online."
    },
    "content": {
-    "zh": "歐盟執委會12月23日在布魯塞爾宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國國家復甦與韌性計畫中列入的關鍵投資與改革。這筆撥款屬於歐盟疫後復甦方案「下一代歐盟」的一部分，各會員國以自訂的復甦與韌性計畫提出投資與改革項目，經審核後由執委會撥付資金。\n\n這次同時撥款給6個會員國，金額合計逾380億歐元，是該方案年底前的一波大額撥付。復甦與韌性計畫是「下一代歐盟」的核心機制，資金用於支撐各國推動已核定的投資與改革，執委會表示這筆款項將直接支援計畫內的重要項目。",
-    "en": "The European Commission announced in Brussels on December 23 that it has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland, supporting key investments and reforms set out in their national recovery and resilience plans. The payments form part of NextGenerationEU, the bloc's recovery programme under which member states draw funds against approved national plans.\n\nPaying six member states at once, totalling over €38 billion, marks one of the programme's large year-end disbursement rounds. The recovery and resilience plans are the core mechanism of NextGenerationEU, channelling funds into the investments and reforms each country has had approved."
+    "zh": "全球之聲的「非洲語言數位倡議」系列訪問奈及利亞東南部的伊博語倡議者與數位創業者奧涅卡奇・奧布。他創辦伊博語教育、倡議與發展平台，提供線上課程、方言內容，並擔任奈及利亞語言資料與科學技術會議籌備委員會主席，同時主持媒體機構的語言教育部門。他投入的計畫包括自然語言處理、新詞創造、人工智慧訓練、翻譯與詞彙表建置，目標是提升伊博語識讀、擴大語言資源，讓這個語言在數位時代持續活下去。\n\n奧布指出，伊博語主要通行於奈及利亞東南部與各地伊博社群，但許多離鄉的伊博人逐漸改用英語或皮欽語，能自信使用伊博語的年輕人越來越少；他觀察到許多伊博人書寫能力不足，因而投入寫作教育推廣。他也坦言數位障礙重重：部分裝置的系統與輸入欄位沒有伊博語選項，名字裡的變音符號甚至會被系統標記為不允許。儘管聯合國教科文組織曾預言伊博語可能消亡，他仍樂觀表示，許多年輕人正積極推廣伊博語，他相信這個語言不會消失。",
+    "en": "Global Voices' Rising Voices series on African language digital activism interviews Onyekachi Ogbu, an Igbo language advocate and digital entrepreneur from southeastern Nigeria. He founded a platform dedicated to Igbo language education, advocacy and development, chairs the organising committee of the Nigerian Languages Data and Sci-Tech Conference, and heads education and media at a language media organisation. His projects span natural language processing, neologism, AI training, translation and glossary development, aiming to improve Igbo literacy, expand language resources and help the language thrive in an increasingly digital world.\n\nOgbu says Igbo is spoken mainly in Nigeria's southeast and in diaspora communities, but many speakers away from home suppress it in favour of English or Pidgin, leaving fewer young people confident in the language; noticing that many Igbo speakers struggle to write it proficiently, he promotes writing education. The digital barriers are numerous: some devices offer no Igbo language option, and diacritical letters in Igbo words are flagged as 'not allowed,' with even his own name underlined in red as he types. Despite a UNESCO prediction that Igbo might go extinct, he remains hopeful, pointing to the many young people actively promoting the language."
    },
    "source": {
-    "id": "eu_commission",
-    "name": "European Commission",
-    "zh": "歐盟執委會",
-    "en": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
     "author": "",
-    "publishedAt": "2026-12-23T17:53:25+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-26T16:23:49+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-    "attribution": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
+    "license": "來源：Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -489,50 +489,50 @@
   },
   {
    "id": "2026-12-28-10",
-   "sourceIndex": 7,
-   "sourceId": "global_voices",
-   "region": "GLOBAL",
-   "continent": "South America",
-   "country": "Brazil",
-   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+   "sourceIndex": 8,
+   "sourceId": "beehive",
+   "region": "NZ",
+   "continent": "Oceania",
+   "country": "New Zealand",
+   "url": "https://www.beehive.govt.nz/release/milestone-hawkes-bay-expressway-upgrade",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "none",
     "relevant": false,
-    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
+    "zh": "本則為紐西蘭地方快速道路工程進度，與台灣沒有直接傳導路徑，僅作國際建設動態紀錄。",
+    "en": "This story covers a New Zealand regional expressway project; it has no direct transmission path to Taiwan and is carried as an international infrastructure record only."
    },
-   "publishedAt": "2026-12-21T16:45:32+08:00",
+   "publishedAt": "2026-12-23T05:28:09+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "全球食品巨頭興訟拖延健康政策 跨國調查揭239件訴訟、累計595年訴訟期",
-    "en": "Food Giants Sue to Delay Health Policies: Investigation Maps 239 Lawsuits Totalling 595 Years"
+    "zh": "紐西蘭霍克斯灣快速道路升級邁里程碑 新交流道工程決標 成本較預估省約3成",
+    "en": "Milestone for New Zealand's Hawke's Bay Expressway Upgrade as Interchange Contract Is Awarded about 30% under Estimates"
    },
    "summary": {
-    "zh": "一項跨國調查清查2010年至2025年間6個國家共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年；逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團，巴西一項食品廣告警語規定遭興訟16年從未生效。",
-    "en": "A cross-border investigation mapped 239 legal challenges to public-health measures in six countries between 2010 and 2025, totalling 595 years of litigation. Over a third of identifiable corporate suits trace to nine groups including Coca-Cola, PepsiCo and Mondelez; a Brazilian food-advertising warning rule has been blocked for 16 years."
+    "zh": "紐西蘭政府宣布，霍克斯灣快速道路升級案邁入新里程碑：新交流道的建造合約已決標，實體工程金額約8000萬紐西蘭元，較原先預估低約3成，完工時間也可望提前4個月；該路段每日約有2萬9000輛車通行，是當地重要的聯外與韌性幹道，主體工程預計2027年初動工。",
+    "en": "New Zealand's government says the Hawke's Bay Expressway upgrade has reached a milestone: the construction contract for a new interchange has been awarded at about NZ$80 million for physical works, roughly 30% below initial estimates, with completion expected four months early. The expressway carries around 29,000 vehicles a day, and main construction is due to begin in early 2027."
    },
    "content": {
-    "zh": "全球之聲轉載的跨國調查指出，全球大型食品飲料製造商與產業協會多年來透過訴訟，拖延或阻擋各國促進健康飲食的政策。調查清查2010年至2025年間巴西、哥倫比亞、美國、印度、墨西哥與英國共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年，標的包括包裝正面營養標示、限制向兒童行銷不健康食品與含糖飲料稅。\n\n逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團；業者未必需要勝訴，拖延本身就能凍結政策。巴西2010年通過的高糖、高鈉、高脂食品廣告警語規定，遭興訟後16年從未生效。世界衛生組織秘書長譚德塞表示，訴訟消耗各國法律與健康資源，但政府只要堅持政策，勝訴遠多於敗訴。",
-    "en": "A cross-border investigation republished by Global Voices finds that the world's largest food and beverage manufacturers and their trade associations have turned to the courts to delay, weaken or block policies promoting healthier eating. The investigation identified 239 legal challenges to public-health measures in Brazil, Colombia, the United States, India, Mexico and the United Kingdom between 2010 and 2025, adding up to 595 years of litigation, targeting front-of-package nutrition labels, limits on marketing unhealthy products to children, and taxes on sugary drinks and ultra-processed foods.\n\nMore than a third of the lawsuits filed by identifiable companies were tied to just nine corporate groups, including Coca-Cola, PepsiCo and Mondelez. The investigation found companies do not need to win: delay alone can freeze a policy. Brazil's 2010 rule requiring health warnings on advertisements for foods high in sugar, sodium and fat has never taken effect in 16 years of litigation. WHO Director-General Tedros Adhanom Ghebreyesus said the battles drain countries' legal and health resources, but when governments hold firm, they win far more often than they lose."
+    "zh": "紐西蘭代理交通部長宣布，霍克斯灣快速道路升級案的最後主要階段已有進展：負責興建新交流道的建造合約已決標。該交流道將取代現有的圓環路口，新設計讓快速道路四線道從路口上方通過，下方設兩座相連圓環與南北向匝道，合約並包括約2公里的四線道拓寬工程，向南銜接既有兩線道路段。\n\n代理部長表示，紐西蘭交通局與業界合作壓低成本、加快進度：交流道實體工程金額約8000萬紐西蘭元，較原先預估低約3成，完工時間預計提前4個月，對納稅人與用路人都是好消息。霍克斯灣快速道路每日約有2萬9000輛車通行，是當地聯外與災害韌性的關鍵幹道；前期工程近月已展開，主體施工預計2027年初開始。本則依紐西蘭政府發布之事實，由本台自行改寫。",
+    "en": "New Zealand's Acting Transport Minister has confirmed that the contract to build the new interchange for the Hawke's Bay Expressway upgrade has been awarded, marking the final major stage of the nationally significant road project. The interchange replaces a roundabout junction: four expressway lanes will pass over the local roads on a new overbridge, with two connected roundabouts beneath and northbound and southbound ramps, and the contract includes about two kilometres of four-laning tying into the existing two-lane section to the south.\n\nThe minister said the transport agency worked with the sector to cut the project's cost by around 30 percent against initial estimates — about NZ$80 million for the interchange's physical works — and to bring completion forward by about four months. Carrying around 29,000 vehicles a day, the expressway is described as crucial for connectivity and resilience in the region. Early works have been under way for several months, and main construction is due to begin in early 2027. This summary was rewritten by TransBrief from the facts in the New Zealand Government release."
    },
    "source": {
-    "id": "global_voices",
-    "name": "Global Voices",
-    "zh": "全球之聲",
-    "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
-    "author": "O Joio E O Trigo",
-    "publishedAt": "2026-12-21T16:45:32+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "紐西蘭政府",
+    "en": "New Zealand Government",
+    "url": "https://www.beehive.govt.nz/release/milestone-hawkes-bay-expressway-upgrade",
+    "author": "",
+    "publishedAt": "2026-12-23T05:28:09+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
-    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    "license": "來源：Beehive (New Zealand Government)〈Milestone for Hawke's Bay Expressway upgrade〉，Crown copyright（免費重製含翻譯，準確＋註明來源）；本頁僅取事實經 TransBrief 自行改寫",
+    "attribution": "來源：Beehive (New Zealand Government)〈Milestone for Hawke's Bay Expressway upgrade〉，Crown copyright（免費重製含翻譯，準確＋註明來源）；本頁僅取事實經 TransBrief 自行改寫",
+    "licenseUrl": "https://www.beehive.govt.nz/copyright"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -544,49 +544,49 @@
  "stories": [
   {
    "id": "2026-12-28-1",
-   "sourceIndex": 20,
-   "sourceId": "mof",
+   "sourceIndex": 13,
+   "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
+   "url": "https://www.mohw.gov.tw/cp-16-88896-1.html",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "2027年5月申報115年度綜合所得稅時，免稅額與扣除額全面調高，多數受薪家庭可少繳稅款；有資產傳承安排的家庭，遺產稅與贈與稅免稅額提高自2027年發生的案件適用，民眾可提前盤點全年所得與扣除額憑證。",
-    "en": "When 2026 income is filed in May 2027, higher exemptions and deductions will cut most salary earners' tax bills; families planning asset transfers also gain from higher estate and gift tax exemptions for cases arising in 2027."
+    "zh": "2027年1月1日起多項癌症與慢性病藥品納入健保給付，血液癌症、糖尿病與多囊性腎病患者可及早使用新藥，預估每年數千名病人受惠；民眾就醫時可與醫師確認自己是否符合新的給付條件。",
+    "en": "From January 1, 2027, more cancer and chronic-disease drugs come under National Health Insurance coverage, giving patients with blood cancers, diabetes and polycystic kidney disease earlier access to newer treatments; patients can ask their doctors whether they meet the new criteria."
    },
-   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "publishedAt": "2026-12-28T11:43:00+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "2027年元旦起9項利民便民措施上路 綜合所得稅免稅額調高至10萬1000元",
-    "en": "Nine Taxpayer-Friendly Measures Start January 1, 2027: Personal Exemption Rises to NT$101,000"
+    "zh": "健保2027年元旦擴大多項藥品給付 血液癌症、糖尿病與腎臟病患者受惠",
+    "en": "National Health Insurance Expands Drug Coverage from January 1, 2027, for Blood Cancers, Diabetes and Kidney Disease"
    },
    "summary": {
-    "zh": "財政部宣布2027年1月1日起實施9項利民便民措施：每人基本生活費調高至22萬元、綜合所得稅免稅額調高至10萬1000元、遺產稅免稅額升至1492萬元，並延長債券證券交易稅停徵、避免跨境所得重複課稅，減輕民眾負擔。",
-    "en": "Taiwan's Ministry of Finance will roll out nine taxpayer-friendly measures on January 1, 2027, including a higher basic living expense allowance of NT$220,000, a personal exemption of NT$101,000 and an estate-tax exemption of NT$14.92 million."
+    "zh": "中央健康保險署宣布自2027年1月1日起再擴增給付多項藥品，涵蓋淋巴瘤、白血病等血液癌症，以及第二型糖尿病與腎臟病等慢性疾病。其中糖尿病藥品給付門檻放寬，糖化血色素高於8.0%即可適用，預估每年嘉惠約2600名病人，協助病人及早獲得適切治療。",
+    "en": "The National Health Insurance Administration will expand coverage for several drugs from January 1, 2027, spanning blood cancers such as lymphoma and leukaemia as well as type 2 diabetes and kidney disease. The eligibility threshold for a diabetes drug class is eased to an HbA1c above 8.0%, benefiting an estimated 2,600 patients a year."
    },
    "content": {
-    "zh": "財政部公布自2027年1月1日起實施9項利民便民措施。與民眾最相關的是稅額調整：每人基本生活所需費用調高為22萬元，綜合所得稅免稅額由9萬7000元調高至10萬1000元，標準扣除額單身者調高至13萬6000元、有配偶者27萬2000元，薪資所得及身心障礙特別扣除額調高至22萬7000元，2027年5月報稅時適用。\n\n遺產稅免稅額由1333萬元調高至1492萬元、贈與稅免稅額由244萬元調高至273萬元；公司債、金融債券與債券基金的證券交易稅停徵延長10年，與新加坡、吐瓦魯的所得稅協定新約也自元旦起適用，避免跨境所得重複課稅。另有柴油車汰舊換新減徵貨物稅延長等項目，部分仍待立法院三讀通過。",
-    "en": "The Ministry of Finance says nine measures take effect on January 1, 2027. The changes closest to households are tax amounts: the per-person basic living expense rises to NT$220,000, the personal exemption to NT$101,000, the standard deduction to NT$136,000 for single filers and NT$272,000 for married couples, and the special deductions for salary income and disability to NT$227,000, applying when 2026 income is filed in May 2027.\n\nThe estate-tax exemption rises from NT$13.33 million to NT$14.92 million and the gift-tax exemption from NT$2.44 million to NT$2.73 million. The securities transaction tax suspension for corporate bonds, financial bonds and bond ETFs is extended by ten years, and new income-tax agreements with Singapore and Tuvalu take effect to prevent double taxation of cross-border income. A few items, such as the extended commodity-tax cut for replacing old large diesel vehicles, still await final legislative passage."
+    "zh": "衛生福利部中央健康保險署宣布，為持續落實「健康台灣」政策，自2027年1月1日起再擴增給付多項藥品。在癌症治療方面，擴增給付含波洛妥珠單抗成分藥品的治療組合，用於先前未接受治療的瀰漫性大型B細胞淋巴瘤成人病人，相較傳統療法可降低疾病惡化風險，預估每年嘉惠約289名病人；另擴增給付含波納替尼成分藥品，用於治療失敗或無法耐受的慢性骨髓性白血病，以及併用化療的新診斷費城染色體陽性急性淋巴性白血病成人病人。\n\n慢性病照護方面，第二型糖尿病藥品昇糖素類似胜肽受體促效劑的給付條件放寬，糖化血色素門檻由高於8.5%降為高於8.0%，讓使用其他降血糖藥物仍控制不佳的病人及早接受治療，預估每年約2600名病人受惠，該類藥品兼具心血管保護效益。腎臟病方面，擴增給付含托伐普坦成分藥品，用於腎功能已出現快速惡化跡象的自體顯性多囊性腎臟病成人病人，可延緩腎功能惡化、延後進入末期腎病或透析的時間，預估每年嘉惠約358名病人。健保署表示，將持續依臨床實證審慎評估，兼顧病友用藥權益與健保財務永續。",
+    "en": "The National Health Insurance Administration says it will broaden reimbursement for several medicines from January 1, 2027, under the Healthy Taiwan policy. In cancer care, a polatuzumab vedotin combination joins coverage for previously untreated diffuse large B-cell lymphoma, lowering the risk of progression for an estimated 289 patients a year, while ponatinib is extended to chronic myeloid leukaemia after failure or intolerance of earlier drugs and, with chemotherapy, to newly diagnosed Philadelphia chromosome-positive acute lymphoblastic leukaemia.\n\nFor chronic diseases, the HbA1c threshold for GLP-1 receptor agonist coverage in type 2 diabetes is relaxed from above 8.5% to above 8.0%, so patients still poorly controlled on other medication can start earlier — about 2,600 people a year, with cardiovascular benefits as well. Tolvaptan is newly covered for adults with autosomal dominant polycystic kidney disease showing rapid progression, slowing renal decline and delaying dialysis for an estimated 358 patients a year. The administration says it will keep weighing clinical evidence, patient access and the insurance fund's sustainability."
    },
    "source": {
-    "id": "mof",
-    "name": "財政部",
-    "zh": "財政部",
-    "en": "財政部",
-    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=af3549916c974c6bbb54a6df42f6d1a4",
-    "author": "",
-    "publishedAt": "2026-12-24T08:00:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "mohw",
+    "name": "衛生福利部",
+    "zh": "衛生福利部",
+    "en": "Ministry of Health and Welfare",
+    "url": "https://www.mohw.gov.tw/cp-16-88896-1.html",
+    "author": "中央健康保險署",
+    "publishedAt": "2026-12-28T11:43:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：財政部（2026）〈財政部116年實施9項利民便民措施，減輕民眾負擔，提供更便利稅務服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈健保再擴大多項藥品給付 強化癌症及慢性病治療照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈健保再擴大多項藥品給付 強化癌症及慢性病治療照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -602,44 +602,44 @@
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344126",
    "zone": "taiwan",
-   "importance": 4,
+   "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "子女姓氏由父母約定已是常態，辦理出生登記時即可依民法約定從父姓或從母姓；從母姓比率逐年上升，反映家庭型態與性別觀念的變化，與每個新生兒家庭的登記選擇直接相關。",
-    "en": "Parents now routinely agree on a newborn's surname at birth registration, choosing either the father's or the mother's under the Civil Code; the steadily rising maternal share reflects changing family patterns and gender attitudes."
+    "zh": "假檢警詐騙不分職業背景，連熟悉公權力運作的退休公務員都受害逾2500萬元；民眾接到自稱檢警要求凍結帳戶、提供網銀密碼或定時打卡回報的電話，應立即掛斷並撥打165反詐騙專線查證，守住自身財產安全。",
+    "en": "Impersonation scams spare no profession — even a retired civil servant familiar with official procedures lost over NT$25 million. Anyone told by supposed police or prosecutors to freeze accounts, hand over banking passwords or check in on a schedule should hang up and call the 165 anti-fraud hotline."
    },
-   "publishedAt": "2026-12-26T08:30:00+08:00",
+   "publishedAt": "2026-12-28T09:51:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "新生兒從母姓比率再創新高 今年前11月達6.5% 臺東縣16.3%居首",
-    "en": "Share of Newborns Taking Mother's Surname Hits Record 6.5% in First 11 Months of 2026"
+    "zh": "假檢警設局監控5個月 退休公務員慘失逾2500萬元 警方籲守住財產安全",
+    "en": "Fake Police-Prosecutor Scam Monitors Retired Civil Servant for Five Months, Stealing over NT$25 Million"
    },
    "summary": {
-    "zh": "內政部統計，今年1至11月出生嬰兒8萬5404人，從母姓者占6.5%，創歷年新高；從父姓比率自2021年的94.8%逐年降至93.4%。從母姓比率以臺東縣16.3%最高，花蓮縣14.4%、連江縣10.2%次之。",
-    "en": "The Ministry of the Interior says 6.5% of the 85,404 babies born in the first 11 months of 2026 took their mother's surname, a record high, while the share taking the father's surname fell to 93.4%. Taitung County led at 16.3%."
+    "zh": "刑事警察局公布案例：中部一名年約60歲的退休女公務員，今年6月接獲假冒電信業者來電，一路被轉接至假冒的165專線、電信警察大隊長與主任檢察官，遭恐嚇涉及跨國洗錢案，5個多月間交出網銀密碼、設定約定轉帳，甚至被迫每日設7次鬧鐘向詐騙集團打卡報備行蹤，畢生積蓄遭掏空逾2500萬元。",
+    "en": "The Criminal Investigation Bureau reports that a retired civil servant in her sixties in central Taiwan received a call this June from a fake telecom operator and was passed along to a fake 165 hotline, a fake police captain and a fake chief prosecutor, who threatened her with a cross-border money-laundering case. Over five months she handed over banking passwords, set up designated transfers and was made to check in with the gang seven times a day by alarm clock, losing more than NT$25 million."
    },
    "content": {
-    "zh": "內政部統計處發布今年1至11月出生嬰兒從姓統計：出生嬰兒共8萬5404人，從父姓者占93.4%，從母姓者占6.5%，為歷年新高。從父姓比率自2021年的94.8%逐年下降，從母姓比率則由5.1%升至6.5%。以縣市觀察，從母姓比率以臺東縣16.3%居首，花蓮縣14.4%、連江縣10.2%分居二、三名。\n\n姓氏決定方式以父母雙方約定為主，共8萬3031人、占97.2%，其中約定從父姓占96.0%、從母姓占3.9%；由一方決定者2185人，其中從母姓比率高達99.1%。內政部說明，依民法與戶籍法規定，子女姓氏可由父母約定，也有一方決定、抽籤決定或依監護人之姓等情形。",
-    "en": "The Ministry of the Interior reports that of 85,404 babies born in the first 11 months of 2026, 93.4% took their father's surname and 6.5% their mother's, the highest share on record. The paternal share has fallen steadily from 94.8% in 2021 while the maternal share rose from 5.1% to 6.5%. By county, Taitung leads at 16.3%, followed by Hualien at 14.4% and Lienchiang at 10.2%.\n\nMost surnames, 83,031 cases or 97.2%, were decided by agreement between both parents; of those, 96.0% chose the father's surname and 3.9% the mother's. In the 2,185 cases decided by one parent, 99.1% chose the mother's surname. Under the Civil Code and Household Registration Act, a child's surname may be set by parental agreement, one parent's decision, a lottery, or the guardian's surname."
+    "zh": "內政部警政署刑事警察局指出，假冒檢警與司法機關的詐騙手法屢見不鮮：歹徒先假藉電信欠費、包裹異常或個資外洩起手，再層層轉接冒充警察或檢察官，以涉入洗錢或重大刑案、需配合調查與凍結資金施壓恐嚇，並要求保密，一步步瓦解被害人心理防線。本案被害人是年約60歲的林姓退休女公務員，不僅交出網銀密碼、臨櫃設定約定轉帳，還被誘騙調高信用卡額度、下載惡意程式以手機感應盜刷，甚至另辦手機、每日設7個鬧鐘向詐團打卡報備行蹤，長期高壓下出現幻聽，直到11月底才驚覺受騙。\n\n刑事警察局表示，警方11月中旬曾主動聯繫關懷，但被害人當時仍深信詐團說詞而未及時報案；具備行政經驗或曾任公職者，對公權力運作較有警覺，卻仍可能落入精緻劇本、多角色分工與高強度精神監控的陷阱，一般民眾更不能掉以輕心。警方重申，檢警絕不會透過電話轉接報案、要求通訊軟體視訊做筆錄、提供網銀密碼、設定約定轉帳、將信用卡貼近手機感應認證，或要求定時打卡回傳定位；接獲提及涉案、洗錢、凍結帳戶等字眼的來電，務必掛斷並撥打165專線查證。",
+    "en": "The Criminal Investigation Bureau says scams impersonating police and prosecutors are common: callers open with a pretext such as telecom arrears, a parcel problem or leaked personal data, then transfer the victim between fake officers and prosecutors who threaten money-laundering charges and asset freezes while demanding secrecy. The victim, a retired civil servant surnamed Lin, handed over her online-banking password, set up designated transfers at a bank counter, raised her credit-card limit, installed malware used for phone-tap card theft, and even bought a second phone to report her whereabouts to the gang seven times a day, developing auditory hallucinations under the pressure before realising in late November that her savings were gone.\n\nPolice had reached out in mid-November, but she still believed the gang and did not report the case. The bureau warns that administrative experience is no shield against elaborate scripts, multi-role acting and intense psychological control, and stresses that real police and prosecutors never take reports through transferred calls, demand video statements over messaging apps, ask for banking passwords, require designated transfers or scheduled check-ins. Anyone hearing claims about criminal cases, money laundering or frozen accounts should hang up and verify via the 165 hotline."
    },
    "source": {
     "id": "moi",
     "name": "內政部",
     "zh": "內政部",
     "en": "內政部",
-    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344123",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344126",
     "author": "2.16.886.101.20003.20001",
-    "publishedAt": "2026-12-26T08:30:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-28T09:51:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：內政部（2026）〈出生嬰兒從母姓比率再創新高 115年1至11月達6.5％〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：內政部（2026）〈假檢警設局「每日7次鬧鐘打卡」監控5個月！公職背景也會中招 退休公務員慘失逾2,500萬元！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈假檢警設局「每日7次鬧鐘打卡」監控5個月！公職背景也會中招 退休公務員慘失逾2,500萬元！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -650,49 +650,49 @@
   },
   {
    "id": "2026-12-28-3",
-   "sourceIndex": 14,
-   "sourceId": "moe",
+   "sourceIndex": 16,
+   "sourceId": "moi",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "家中有長輩的家庭可直接使用這套免費教材，協助長者學會辨識詐騙、保護個人資料；教材有臺灣台語版，對不習慣華語的長者更友善，可在教育部樂齡數位導航平臺免費觀看，也適合家人陪同共學。",
-    "en": "Families can use the free course to help older relatives recognise scams and protect personal data; the Taiwanese-language version suits seniors less comfortable in Mandarin, and the material is free on the ministry's senior digital platform."
+    "zh": "2027年度租金補貼元旦起受理，租屋族可線上申請，符合條件的舊戶由系統直接帶入免重新申請；單身青年、新婚家庭、育有未成年子女家庭及弱勢族群另有加碼，租屋家庭可提前備妥租約與文件掌握自身權益。",
+    "en": "Applications for the 2027 rent subsidy open on January 1; eligible existing recipients are carried over automatically without reapplying, and single young people, newlyweds, families with minor children and disadvantaged groups receive top-ups, so renting households can prepare their leases and documents early."
    },
-   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "publishedAt": "2026-12-28T10:00:00+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Tech & supply chains"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "教育部推樂齡數位教材 人工智慧講師與虛擬學伴陪長者學上網、防詐騙",
-    "en": "Education Ministry Launches Senior Digital Course with AI Lecturers and Virtual Study Companions"
+    "zh": "2027年租金補貼元旦開放受理 社會弱勢與青年家庭加碼 舊戶免重新申請",
+    "en": "2027 Rent Subsidy Applications Open January 1, with Top-Ups for Young and Disadvantaged Households and No Reapplication for Eligible Existing Recipients"
    },
    "summary": {
-    "zh": "教育部推出「115年樂齡學習數位教材」，共10個單元，涵蓋數位工具操作、人工智慧生活應用、詐騙辨識與個資保護等主題，首度加入人工智慧數位講師與虛擬學伴「樂學小雲」「學伴阿圓」，並提供臺灣台語版，免費線上學習。",
-    "en": "The Ministry of Education has released a 10-unit digital course for senior learners covering everyday digital tools, AI applications, scam awareness and privacy protection, featuring AI lecturers and virtual companions, with a Taiwanese-language version, free online."
+    "zh": "內政部國土管理署宣布，2027年度擴大租金補貼專案計畫自2027年1月1日上午9時起至12月31日下午5時止開放受理，針對單身青年、新婚家庭、育有未成年子女家庭及經濟或社會弱勢族群提供加碼支持；符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請，減輕租屋族負擔。",
+    "en": "The National Land Management Agency says applications for the expanded 2027 rent subsidy programme run from 9 a.m. on January 1 to 5 p.m. on December 31, 2027, with extra support for single young people, newly married couples, families with minor children and economically or socially disadvantaged groups. Existing approved households that meet the carry-over conditions will be transferred automatically by the system and need not reapply."
    },
    "content": {
-    "zh": "教育部為提升樂齡族群的數位科技知能，製作「115年樂齡學習數位教材」，內容涵蓋實用數位工具操作、人工智慧生活應用、網路互動與溝通、詐騙辨識、個人資料與隱私保護、數位創作及著作權觀念等10個單元主題，並同步提供臺灣台語版，讓民眾不受時間地點限制，免費透過線上學習增進科技運用能力。\n\n本次教材有別於傳統線上教學影片，加入樂齡專屬虛擬學習夥伴「樂學小雲」及「學伴阿圓」，與人工智慧數位講師等創新元素，搭配情境動畫等多元影音形式，降低樂齡民眾對數位科技的陌生感。民眾可搭配懶人包，依自身需求與步調自主選擇主題學習，教材可在教育部樂齡數位導航平臺免費觀看。",
-    "en": "The Ministry of Education has produced a 10-unit digital learning package for senior citizens covering practical digital tools, everyday AI applications, online communication, scam recognition, personal-data and privacy protection, digital creation and copyright basics. A Taiwanese-language version is included, and all units are free to watch online at any time.\n\nUnlike conventional lecture videos, the course adds two virtual learning companions designed for older learners and AI digital lecturers, presented through situational animations to make technology feel less intimidating. Learners can follow quick-start guides and pick topics at their own pace on the ministry's senior digital learning platform."
+    "zh": "內政部國土管理署持續推動擴大租金補貼專案計畫，2027年度自2027年1月1日上午9時起開放受理至12月31日下午5時止。符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請；申請資格、應備文件及受理進度，可至300億元中央擴大租金補貼專區查詢，讓租屋家庭的補貼支持不中斷。新申請戶可於元旦起線上申請，或下載紙本申請書以掛號郵寄、臨櫃方式向租賃住宅所在地的地方政府提出。\n\n為提升租住空間大小及品質，新制新增每戶租屋面積至少應達2坪的申請規定，原已領取補貼者不受最小居住面積限制，但租約期滿重新簽約或搬家時就必須符合規範。國土署提醒，2026年已領取補貼但租約至今年底屆滿的民眾，若無搬遷且完成續約，應主動上傳2027年有效租賃契約文件，系統資料才能自動帶入生效；明年起一般民眾無論新舊戶均需承租合法房屋，建物須完成保存登記或有合法證明文件並具房屋稅籍，才能申請租金補貼，以強化租屋安全。",
+    "en": "The National Land Management Agency will accept applications for the 2027 expanded rent subsidy from January 1 to December 31, 2027. Existing recipients who qualify for carry-over are transferred automatically, and eligibility rules, required documents and application progress can be checked on the NT$30 billion central rent-subsidy portal. New applicants may apply online or submit paper forms by registered mail or in person to the local government where the rental home is located.\n\nA new rule requires each subsidised rental to be at least two ping (about 6.6 square metres); current recipients are exempt until they renew a lease or move, when the standard will apply. Recipients whose leases expire at the end of 2026 and who renew without moving must upload the new lease for the carry-over to take effect. From next year, all applicants must rent a legal dwelling with completed building registration or other legal proof and a housing-tax record, as the government tightens rental safety requirements."
    },
    "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0359F0D2FD8BED26",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-27T07:30:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "moi",
+    "name": "內政部",
+    "zh": "內政部",
+    "en": "內政部",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125",
+    "author": "2.16.886.101.20003.20001",
+    "publishedAt": "2026-12-28T10:00:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈樂齡學習再升級！教育部推出創新數位學習教材 AI講師與虛擬學伴陪伴長者探索數位生活〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：內政部（2026）〈116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：內政部（2026）〈116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -703,49 +703,49 @@
   },
   {
    "id": "2026-12-28-4",
-   "sourceIndex": 19,
-   "sourceId": "cdc",
+   "sourceIndex": 9,
+   "sourceId": "moea",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "跨年聚會季將至，曾有性行為的民眾可趁優惠在家自行篩檢，兼顧隱私又便宜；疾管署建議曾有性行為者至少篩檢1次，有感染風險行為者每3至6個月篩檢1次，活動只到2027年1月5日。",
-    "en": "With year-end gatherings ahead, anyone who has had sex can test privately at home at a discount; the CDC advises at least one HIV test for all sexually active people and every three to six months for those at higher risk. The offer ends January 5, 2027."
+    "zh": "本週汽柴油價格不調整，開車族與運輸業者的加油成本維持不變：92無鉛汽油每公升31.2元、95無鉛汽油32.7元、超級柴油29.9元，跨年出遊與返鄉行程的油錢支出可先按現行價格估算。",
+    "en": "Fuel prices stay unchanged this week, holding driving and transport costs steady: 92 unleaded at NT$31.2 per litre, 95 unleaded at NT$32.7 and super diesel at NT$29.9, so New Year travel budgets can be planned at current prices."
    },
-   "publishedAt": "2026-12-24T08:00:00+08:00",
+   "publishedAt": "2026-12-26T17:00:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "能源與物價",
+    "en": "Energy & prices"
    },
    "title": {
-    "zh": "跨年聚會前顧健康 疾管署推愛滋自我篩檢買一送一 245元得2組只到1月5日",
-    "en": "CDC Offers Buy-One-Get-One HIV Self-Test Kits for NT$245 Until January 5"
+    "zh": "中油吸收漲幅 本週汽柴油價格不調整 92無鉛汽油每公升31.2元",
+    "en": "CPC Absorbs the Increase: Gasoline and Diesel Prices Unchanged This Week, 92 Unleaded at NT$31.2 per Litre"
    },
    "summary": {
-    "zh": "疾病管制署推出愛滋自我篩檢期間限定活動：即日起至2027年1月5日，民眾在官方網站網路訂購、超商取貨，支付245元即可獲得2組自我篩檢試劑；今年至11月底國內新增愛滋感染通報815人，較去年同期略升0.6%。",
-    "en": "The Taiwan CDC is running a limited offer until January 5, 2027: ordering an HIV self-test kit online for convenience-store pickup at NT$245 brings a second kit free. Taiwan logged 815 new HIV cases in the first 11 months of 2026, up 0.6% year on year."
+    "zh": "台灣中油公司宣布，自12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整，主因中油吸收汽油每公升5.1元、柴油每公升4.8元的漲幅。調整後參考零售價為92無鉛汽油每公升31.2元、95無鉛汽油32.7元、98無鉛汽油34.7元、超級柴油29.9元。",
+    "en": "CPC Corporation announces that gasoline and diesel prices will remain unchanged from midnight on December 28 to midnight on January 3, 2027, as the company absorbs an increase of NT$5.1 per litre on gasoline and NT$4.8 on diesel. Reference retail prices stay at NT$31.2 per litre for 92 unleaded, NT$32.7 for 95 unleaded, NT$34.7 for 98 unleaded and NT$29.9 for super diesel."
    },
    "content": {
-    "zh": "聖誕與元旦連假將至，疾病管制署自12月24日起至2027年1月5日推出愛滋自我篩檢試劑期間限定優惠：民眾在愛滋自我篩檢官方網站網路訂購、超商取貨，只需支付1組試劑費用及物流費合計245元，即可獲得2組試劑；完成篩檢後上網登錄結果，還可獲得免費試劑電子兌換券1張。\n\n疾管署監測資料顯示，今年截至11月底新增愛滋感染通報815人，較去年同期810人略升0.6%，感染者以44歲以下青壯年為主，主要感染源仍為不安全性行為。我國第一個95目標達成值為93%，推估仍有約2000多位民眾已感染但尚未診斷。自我篩檢操作簡單且兼顧隱私，初步篩檢陽性者可至愛滋指定醫療院所確認檢驗，並補助當次掛號費及部分負擔。",
-    "en": "Ahead of the Christmas and New Year holidays, the Taiwan Centers for Disease Control is offering a limited promotion from December 24 to January 5, 2027: order an HIV self-test kit on the official website for convenience-store pickup and pay NT$245 in total for the kit and delivery to receive two kits. Logging the result online earns another free-kit e-voucher to keep or give away.\n\nSurveillance data show 815 new HIV infections reported in the first 11 months of 2026, slightly up from 810 a year earlier, mostly among people under 45 and mainly through unsafe sex. Taiwan has reached 93% on the first of UNAIDS' 95-95-95 targets, meaning an estimated 2,000-plus people are infected but undiagnosed. Self-testing is simple and private; those with a preliminary positive result can get a confirmatory test at designated hospitals with registration fees subsidised."
+    "zh": "台灣中油公司12月26日宣布，自下週一12月28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格維持不調整。中東地區能源設施、港口與船舶接連受攻擊，地緣政治風險上升、國際油價高檔震盪；為照顧民生與平穩物價，政府擴大貨物稅減徵，汽、柴油分別吸收每公升3.7元及2.1元，中油再加碼吸收1.4元及2.7元，合計汽油共吸收5.1元、柴油4.8元，零售價格凍漲一週。中油自2月28日至12月27日執行各項平穩措施，汽柴油合計擴大吸收約385.8億元，國內油價迄今已33度凍漲、6度緩漲。\n\n調整後的參考零售價格分別為：92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元，國內汽柴油零售價為亞洲鄰近國家最低價。適逢元旦連假出遊、返鄉車潮，油價維持不變有助於穩定民眾交通支出與運輸業者的營運成本。",
+    "en": "CPC Corporation announced on December 26 that gasoline and diesel prices will not change from midnight on December 28 through midnight on January 3, 2027. Under the floating-price mechanism the fuels were due to rise, but CPC will absorb NT$5.1 per litre on gasoline and NT$4.8 per litre on diesel, freezing pump prices for the week.\n\nReference retail prices remain NT$31.2 per litre for 92 unleaded, NT$32.7 for 95 unleaded, NT$34.7 for 98 unleaded and NT$29.9 for super diesel. With the Constitution Day and New Year holiday travel rush under way, unchanged prices help steady household transport spending and operators' fuel costs."
    },
    "source": {
-    "id": "cdc",
-    "name": "疾病管制署",
-    "zh": "疾病管制署",
-    "en": "疾病管制署",
-    "url": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeid=9",
-    "author": "",
-    "publishedAt": "2026-12-24T08:00:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "Ministry of Economic Affairs",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
+    "author": "台灣中油公司",
+    "publishedAt": "2026-12-26T17:00:00+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：疾病管制署（2026）〈聖誕跨年健康不缺席！疾管署推出愛滋自我篩檢期間限定「買一送一」活動〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -761,44 +761,44 @@
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
    "zone": "taiwan",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "都市熱島與夏季高溫直接影響民眾生活與健康，這項計畫以種樹綠蔭替城市降溫，未來六年各縣市的公園、行道樹與綠地養護將有中央跨部會計畫支撐；專法完成立法後，都市林治理將有專責依據。",
-    "en": "Urban heat islands and summer heatwaves directly affect daily life and health. The plan uses tree canopy to cool cities, giving local parks, street trees and green-space care central cross-ministry backing for six years; the act would put urban-forest governance on a dedicated legal footing."
+    "zh": "行動電源查核發現20件中有12件標示或零組件不符規定，消費者選購時應認明檢驗標識、避免來路不明的電商商品；百貨賣場美食街公安衛生查核與中古車買賣定型化契約修正，也直接關係民眾日常消費安全。",
+    "en": "Checks found 12 of 20 sampled power banks non-compliant on labelling or components, so shoppers should look for inspection marks and avoid dubious online listings; food-court safety inspections and revised standard contracts for used-car sales also bear directly on everyday consumer safety."
    },
-   "publishedAt": "2026-12-25T13:48:52+08:00",
+   "publishedAt": "2026-12-23T21:50:33+08:00",
    "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "行政院通過國土綠蔭氣候調適計畫草案 2027至2032年建都市綠蔭網絡並推專法",
-    "en": "Executive Yuan Approves Six-Year Urban Greening Climate Plan and Drafts a Dedicated Act"
+    "zh": "行政院消保會議加強行動電源查核 20件中12件不符規定 守護消費安全",
+    "en": "Executive Yuan Consumer Meeting Tightens Power Bank Checks: 12 of 20 Samples Non-Compliant"
    },
    "summary": {
-    "zh": "行政院國家都市林推動委員會通過「國土綠蔭氣候調適整體計畫」草案，2027至2032年以都市降溫、熱風險調適為目標建構綠蔭網絡，並提出「國土綠蔭推動法」草案架構，建立專業、專責、長期的都市林治理體系。",
-    "en": "The Executive Yuan's urban forestry committee has approved a draft six-year National Green Shade Climate Adaptation Plan for 2027–2032, aimed at cooling cities and cutting heat risk, alongside the framework of a dedicated Urban Greening Promotion Act."
+    "zh": "行政院副院長鄭麗君主持消費者保護會第102次會議，聽取市售行動電源品質檢測及標示查核、百貨公司及賣場美食街聯合查核等報告：消保處購樣20件行動電源檢測，共有12件不符合規定，其中安全項目全數符合，但額定電容量5件、重要零組件比對4件、標示查核11件不符規定，已依法查處並要求業者改善；會議並通過中古汽車買賣定型化契約修正草案。",
+    "en": "Vice Premier Cheng Li-chiun chaired the 102nd Consumer Protection Committee meeting, receiving reports on power-bank quality and labelling checks and on joint inspections of department-store and mall food courts. Of 20 power banks sampled, 12 were non-compliant: all passed safety items, but five failed rated-capacity checks, four had key components differing from registration and eleven failed labelling checks, and sellers have been sanctioned and told to correct them. The meeting also approved draft revisions to the standard contract for used-car sales."
    },
    "content": {
-    "zh": "行政院副院長鄭麗君主持「國家都市林推動委員會」第3次會議，聽取環境部報告後，通過「國土綠蔭氣候調適整體計畫（草案）」及「國土綠蔭推動法」草案架構。計畫為2027年至2032年六年期，以「建構都市降溫與熱風險調適之綠蔭網絡」「營造健康、安全及永續之宜居綠蔭環境」「健全跨域協作及全民參與之都市林治理體系」為三大目標。\n\n計畫透過智慧治理、植栽養護及城鄉地景、木質循環利用、森活參與四大策略，整合跨部會資源，明定各機關權責分工、執行期程與績效指標。賴清德總統今年4月在國家氣候變遷對策委員會揭示，將都市林營造提升為國家級調適計畫；專法草案後續將諮詢地方政府及委員意見，再報行政院審查。",
-    "en": "Vice Premier Cheng Li-chiun chaired the third meeting of the National Urban Forestry Promotion Committee, which approved the draft National Green Shade Climate Adaptation Plan and the framework of a dedicated promotion act. The six-year plan for 2027–2032 sets three goals: a green-shade network for urban cooling and heat-risk adaptation, healthy and sustainable liveable green environments, and a cross-domain urban-forest governance system with public participation.\n\nThe plan works through four strategies — smart governance, planting and landscape care, wood recycling, and public participation — with ministries' responsibilities, timelines and performance indicators spelled out. President Lai Ching-te elevated urban forestry to a national adaptation programme in April; the draft act will be sent to the Executive Yuan after consulting local governments and committee members."
+    "zh": "行政院副院長鄭麗君12月23日主持「行政院消費者保護會」第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。鄭副院長責成主管機關持續強化查核，落實商品品質、標示及消費場所安全管理，從源頭預防把關，確保民眾買得安心、用得放心。\n\n鑑於近年行動電源自燃案件頻傳，行政院消保處於2026年6月間購樣20件，由經濟部標準檢驗局檢測，發現共有12件不符合規定：品質檢測的安全項目全數符合規定，但額定電容量有5件不符合、重要零組件比對4件不符合、標示查核11件不符合，均已請主管機關依法查處並要求業者改善。消保處指出，不符規定商品大多來自中國、且透過電商平台販售，提醒民眾選購行動電源應認明商品檢驗標識，並留意標示完整性。",
+    "en": "Vice Premier Cheng Li-chiun chaired the Executive Yuan's Consumer Protection Committee on December 23, hearing reports on market power-bank testing and labelling checks and on joint safety and hygiene inspections of department-store and shopping-mall food courts, and approving the Ministry of Economic Affairs' draft revisions to the standard-form contract rules for used-car sales. She directed agencies to keep strengthening inspections of product quality, labelling and venue safety so consumers can buy and use products with confidence.\n\nAfter a series of power-bank fires, the Consumer Protection Committee sampled 20 products in June 2026 for testing by the Bureau of Standards, Metrology and Inspection. Twelve were non-compliant: all passed the safety items, but five failed rated-capacity verification, four had key components inconsistent with their registrations, and eleven failed labelling checks; authorities have sanctioned the cases and ordered corrections. Most non-compliant products came from China and were sold through e-commerce platforms, and consumers are advised to check for the commodity inspection mark and complete labelling when buying a power bank."
    },
    "source": {
     "id": "tw_ey",
     "name": "行政院",
     "zh": "行政院",
     "en": "Executive Yuan",
-    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/db348069-f5fb-471c-a132-648e0f474bdf",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/34dba5b9-1490-4761-9b5b-30c41144122a",
     "author": "epaper@ey.gov.tw (行政院)",
-    "publishedAt": "2026-12-25T13:48:52+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-23T21:50:33+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：行政院（2026）〈鄭副院長主持國家都市林推動委員會議 通過「國土綠蔭氣候調適整體計畫(草案)」，並提出《國土綠蔭推動法》草案架構 ，建構「專業、專責、長期」的國家都市林治理體系〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈鄭副院長召開消保會議 責成主管機關加強行動電源查核、強化百貨公司或賣場美食街公共安全與衛生管理，並通過中古汽車買賣定型化契約規範修正規定，為消費者權益把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -809,50 +809,50 @@
   },
   {
    "id": "2026-12-28-6",
-   "sourceIndex": 14,
-   "sourceId": "moe",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
-   "zone": "taiwan",
-   "importance": 3,
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
+   "zone": "international",
+   "importance": 4,
    "impact": {
-    "kind": "local",
+    "kind": "indirect",
     "relevant": true,
-    "zh": "家有幼兒的家長可參考試辦做法：讓孩子自主選書、固定親子共讀時間；參與計畫的幼兒園會把閱讀從校園延伸到家庭，協助孩子從小養成受益一生的自主閱讀習慣。",
-    "en": "Parents of preschoolers can borrow the pilot's approach — let children choose their own books and keep a regular shared-reading time; participating kindergartens extend reading from school into the home to build a lifelong habit."
+    "zh": "英國以42億英鎊擴大防洪保護、屋頂太陽能裝置量創新高，經由綠能設備供應鏈與氣候調適經驗傳導，與台灣光電業者出口及台灣自身的防洪、能源轉型政策相互參照，值得留意其後續3年20萬戶防洪目標的執行。",
+    "en": "The UK's GBP 4.2 billion flood-protection expansion and record rooftop solar installations transmit through green-energy equipment supply chains and climate-adaptation practice, bearing on Taiwanese solar exporters and on Taiwan's own flood-defence and energy-transition planning."
    },
-   "publishedAt": "2026-12-27T07:30:00+08:00",
+   "publishedAt": "2026-12-28T08:01:02+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
    },
    "title": {
-    "zh": "教育部推幼兒園明日閱讀試辦 屏東、宜蘭讓繪本走進幼兒每一天",
-    "en": "Kindergarten Reading Pilot in Pingtung and Yilan Brings Picture Books into Daily Life"
+    "zh": "英國2026年更綠更韌性 近6萬2000戶獲防洪保護 屋頂太陽能裝置量創新高",
+    "en": "A Greener, More Resilient Britain in 2026: Nearly 62,000 Properties Better Protected from Flooding and Record Rooftop Solar"
    },
    "summary": {
-    "zh": "教育部國教署推動「幼兒園明日閱讀推廣試辦計畫」，以興趣、習慣、身教為核心，鼓勵幼兒自主選書、持續安靜閱讀與聊書；屏東長榮百合國小附幼結合部落文化布置戶外閱讀區，宜蘭礁溪國小附幼則以行動書車與每週借書把閱讀帶回家。",
-    "en": "The K-12 Education Administration's kindergarten reading pilot centres on interest, habit and modelling: children choose their own books for sustained quiet reading and book chats. Pilot kindergartens in Pingtung and Yilan add outdoor reading corners, a bookmobile and weekly take-home borrowing."
+    "zh": "英國政府回顧2026年綠色政績：環境署提前超額達成防洪目標，全英格蘭近6萬2000戶住家與商家獲得更好的洪水防護，較原目標多出近1萬戶；政府並訂下2026年4月至2029年3月再改善20萬戶防洪保護的新目標，配套42億英鎊投資。同年屋頂太陽能裝置量創紀錄，預計全年達30萬件，並新增13處戲水水域，包括倫敦泰晤士河首處指定戲水點。",
+    "en": "The UK government reports that in 2026 the Environment Agency beat its two-year target, leaving almost 62,000 homes and businesses across England better protected from flooding, nearly 10,000 above goal. A new target will improve protection for 200,000 properties between April 2026 and March 2029, backed by GBP 4.2 billion. Rooftop solar had a record year, with 300,000 installations expected, and 13 new bathing waters were designated, including the first on the River Thames in London."
    },
    "content": {
-    "zh": "學前階段是啟發閱讀興趣與養成習慣的關鍵時期。教育部國教署委請國立中央大學推動「幼兒園明日閱讀推廣試辦計畫」，以「興趣、習慣、身教」為核心，鼓勵幼兒園透過身教式持續安靜閱讀及聊書活動，讓孩子在班級角落、戶外空間或家庭生活中隨時親近書本，由教師以身作則陪伴示範，引導幼兒依個人興趣自主選書。\n\n屏東縣長榮百合國小附設幼兒園運用原住民家庭常見的月桃蓆布置戶外閱讀區，並將閱讀融入在地文化與農耕課程，有幼兒翻閱繪本時驚喜發現書中記錄的正是自己的部落。宜蘭縣礁溪國小附設幼兒園安排大樹下閱讀與行動書車體驗，邀請家長每週入班擔任故事志工，並透過每週借書機制讓孩子把故事帶回家，親子共讀成為家庭日常。",
-    "en": "The preschool years are key to sparking reading interest and habits. The K-12 Education Administration commissioned National Central University to run the kindergarten Tomorrow Reading pilot, built on interest, habit and modelling: teachers read alongside children in sustained quiet reading and book-chat sessions, and children pick books by their own interests, in classroom corners, outdoor spaces or at home.\n\nThe kindergarten attached to Changrong Baihe Elementary School in Pingtung laid out an outdoor reading area with the shell-ginger mats common in Indigenous households and wove reading into local culture and farming lessons; one child was delighted to find their own community recorded in a picture book. In Yilan, Jiaoxi Elementary School's kindergarten runs reading under trees and a bookmobile, invites parents in weekly as story volunteers, and lends books home every week so shared reading becomes part of family life."
+    "zh": "英國政府12月28日發布2026年環境政績回顧。面對洪水與乾旱等極端天氣，環境署3月已超額完成兩年期目標，全英格蘭近6萬2000戶住家與商家獲得更好的洪水防護，較原目標多出近1萬戶；政府另訂新目標，2026年4月至2029年3月間再改善20萬戶的防洪保護，配套42億英鎊投資，預估可帶來279億英鎊的避免損失效益，並改善750公里河道。環境署本月也發布新的洪水與海岸侵蝕策略，正公開諮詢中。\n\n能源與自然方面，英國屋頂太陽能裝置量在2026年創下紀錄，預計全年達30萬件，從住家、超市到足球場都在自產潔淨電力、降低電費；政府新增指定13處戲水水域，全國總數超過460處，其中89%水質獲評為優良或良好，高於2025年的87%。英格蘭植樹面積達6386公頃，為2004年以來第二高；11月公布的樹木行動計畫獲逾10億英鎊支持，並將再造兩座國家森林。環境大臣表示，這只是起點，政府將持續推出保護城鎮與自然環境的長期計畫。",
+    "en": "The UK government published its 2026 environmental review on December 28. Facing floods and drought, the Environment Agency exceeded its two-year target in March, with almost 62,000 homes and businesses across England now better protected from flooding, nearly 10,000 above the original goal. A new target aims to improve protection for 200,000 properties between April 2026 and March 2029, backed by a GBP 4.2 billion package expected to deliver GBP 27.9 billion in avoided damage, create or enhance 2,400 hectares of habitat and improve 750 kilometres of riverways. The agency also published a new flood and coastal erosion strategy this month, now under consultation.\n\nOn energy and nature, Britain's rooftop solar rollout hit a record in 2026, with 300,000 installations expected by year-end across homes, supermarkets and football stadiums, cutting bills with homegrown clean power. Thirteen new bathing waters took the national total above 460, and 89% of classified waters were rated Excellent or Good, up from 87% in 2025. Tree planting in England reached 6,386 hectares, the second-highest level since 2004, and a Trees Action Plan launched in November carries over GBP 1 billion, including new publicly accessible woodland and two further national forests."
    },
    "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=BDB9D1CF5271BF55",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-27T07:30:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
+    "author": "",
+    "publishedAt": "2026-12-28T08:01:02+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈深耕學前明日閱讀 讓書香成為幼兒生活日常〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
+    "license": "Source: GOV.UK〈A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -867,44 +867,44 @@
    "region": "GB",
    "continent": "Europe",
    "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+   "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
    "zone": "international",
-   "importance": 5,
+   "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "俄羅斯飛彈侵犯北約會員國領空，歐盟與英國相繼表態力挺芬蘭，經由北約集體防衛與歐洲安全態勢傳導，牽動美國全球兵力配置的優先順序，台灣周邊安全環境因此間接受影響，本站將持續追蹤後續發展。",
-    "en": "With the EU and now the UK publicly backing Finland after a Russian missile crossed NATO airspace, the episode feeds into NATO collective-defence planning and the priority the United States gives its global deployments, indirectly bearing on the security environment around Taiwan."
+    "zh": "英國與歐盟的新食品貿易協議廢除例行查驗與昂貴文書，經由歐洲食品貿易與檢疫規範傳導，台灣食品業者出口歐洲同樣面對檢疫證明與查驗成本，英國此番以駐外專員與出口輔導搶回市場的做法，與台灣食品出口歐洲的布局相關。",
+    "en": "The new UK-EU food deal scrapping routine checks and costly paperwork transmits through European food-trade and sanitary rules: Taiwanese food exporters shipping to Europe face the same certificate and inspection costs, so Britain's use of attachés and exporter support to win back the market bears on Taiwan's own European food-export plans."
    },
-   "publishedAt": "2026-12-26T00:41:00+08:00",
+   "publishedAt": "2026-12-24T08:01:01+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "英國發表聲明力挺芬蘭 譴責俄羅斯飛彈侵犯領空、危及北約集體安全",
-    "en": "UK Backs Finland after Russian Missile Airspace Violation, Warns of Miscalculation Risk"
+    "zh": "英國推食品出口新方案 借與歐盟新貿易協議搶回歐洲市場",
+    "en": "UK Launches Food Export Push to Win Back Europe under New Trade Deal"
    },
    "summary": {
-    "zh": "英國政府發表聲明，對12月23日芬蘭領空遭侵犯表達堅定支持：芬蘭當局評估事件極可能涉及一枚俄羅斯飛彈。英國讚揚芬蘭空軍的迅速果斷應對，強調北約盟國主權與領土完整必須受尊重，領空侵犯危險且不可接受。",
-    "en": "The UK government has issued a statement firmly backing Finland after the December 23 violation of its airspace, which Finnish authorities assessed very likely involved a Russian missile. London praised the Finnish Air Force's swift response and said NATO allies' sovereignty must be respected."
+    "zh": "英國政府12月24日公布食品出口支援方案，協助英國食品飲料業者重返歐洲市場。自2018年以來，英國對歐盟食品出口實質減少47億英鎊，許多業者已停止出口；新簽的英國與歐盟食品飲料協議將廢除例行查驗與昂貴文書，政府並增派出口顧問與駐歐專員、舉辦買家媒合活動，目標2035年食品飲料出口達350億英鎊。",
+    "en": "The UK government unveiled a food-exports support package on December 24 to help British producers sell into Europe again. Food exports to the EU have fallen by GBP 4.7 billion in real terms since 2018 and many firms have stopped exporting altogether; the new UK-EU food and drink deal will scrap routine checks and costly paperwork, while new export advisers and more attachés in Europe, plus buyer-matching events, support a goal of GBP 35 billion in food and drink exports by 2035."
    },
    "content": {
-    "zh": "英國政府發表聲明，對芬蘭領空12月23日遭侵犯表達堅定支持。芬蘭當局評估，這起事件極可能涉及一枚俄羅斯飛彈；英國讚揚芬蘭空軍為保護芬蘭、其人民與盟國集體安全所做的迅速果斷應對，並表示正與芬蘭當局保持密切聯繫，協助進一步調查事件。繼歐盟執委會主席馮德萊恩日前發表聲明後，英國成為最新一個公開力挺芬蘭的歐洲大國。\n\n聲明強調，所有北大西洋公約組織盟國的主權與領土完整都必須受到尊重，領空侵犯既危險又不可接受，可能引發誤判並危及人命。英國重申對北約集體防衛的全面承諾，並指出俄羅斯侵略烏克蘭的戰爭持續威脅歐洲安全，英國將持續與夥伴合作支持烏克蘭，尋求公正持久的和平。",
-    "en": "The UK government has stated its firm solidarity with Finland following the violation of Finnish airspace on December 23, which Finnish authorities assessed was highly likely to have involved a Russian missile. London commended the Finnish Air Force's swift and decisive response and said it remains in close contact with Finnish authorities as they investigate. The statement follows a similar condemnation days earlier by European Commission President Ursula von der Leyen.\n\nThe statement stresses that the sovereignty and territorial integrity of all NATO allies must be respected, calling airspace violations dangerous and unacceptable because they risk miscalculation and endanger lives. The UK reaffirmed its full commitment to NATO collective defence and to supporting Ukraine toward a just and lasting peace, noting that Russia's war of aggression continues to threaten European security."
+    "zh": "英國政府12月24日公布新的食品出口支援方案。環境、食品暨鄉村事務部指出，歐盟接收英國58%的農產食品出口、2025年價值149億英鎊，但自2018年以來對歐盟食品出口實質減少47億英鎊，脫歐後的例行查驗與文書成本讓許多業者乾脆停止出口。新簽訂的英國與歐盟食品飲料協議、即動植物檢疫協議，將廢除例行查驗與昂貴文書：2023年以來核發逾109萬張出口衛生證書，估計耗費業者8700萬至2億1700萬英鎊，新制下每張最高200英鎊的證書費用將取消，起司與鮭魚貨運也可省下抽樣查驗成本，估計到2040年每年可為經濟增加51億英鎊。\n\n支援方案包括在英格蘭增設3名出口顧問，與地方首長及在地食品業者合作推廣英國產品；駐歐專員由2名增至5名，協助業者處理邊境問題；並為新進與重返市場的出口業者舉辦實作工作坊與買家媒合活動，配合「在歐洲買英國貨」宣傳。食品飲料出口商協會表示，駐外農產食品專員是打開市場的無名英雄，樂見團隊擴編；全國農民聯盟也長期支持專員網絡協助農民與生產者進入海外市場。",
+    "en": "The UK government announced a new exports package for food producers on December 24. The EU takes 58% of UK agri-food exports, worth GBP 14.9 billion in 2025, but food exports to the bloc have fallen by GBP 4.7 billion in real terms since 2018, as post-Brexit routine checks and paperwork pushed many firms to stop exporting. The new UK-EU food and drink deal, an SPS agreement, will scrap those routine checks and costly paperwork: more than 1.09 million Export Health Certificates issued since 2023 cost businesses an estimated GBP 87 million to GBP 217 million, and the deal removes certificate costs of up to GBP 200 each plus sampling charges on cheese and salmon shipments, potentially adding GBP 5.1 billion a year to the economy by 2040.\n\nThe package adds three export advisers across England working with regional mayors and local businesses, expands Defra's attaché team in Europe from two to five, and offers hands-on workshops and Meet the Buyer events for new and returning exporters, alongside a Buy British in Europe campaign built on trade shows such as SIAL Paris and Seafood Expo Global in Barcelona. The Food & Drink Exporters Association called agri-food attachés the unsung heroes of British exporting, and the National Farmers' Union has long backed the attaché network for opening overseas markets."
    },
    "source": {
     "id": "govuk",
     "name": "GOV.UK",
     "zh": "英國政府",
     "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+    "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
     "author": "",
-    "publishedAt": "2026-12-26T00:41:00+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-24T08:01:01+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈UK statement in support of Finland〉, Open Government Licence v3.0; summarised by TransBrief",
+    "license": "Source: GOV.UK〈Christmas comes early for British food producers as government announces new export push to win back Europe〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈Christmas comes early for British food producers as government announces new export push to win back Europe〉, Open Government Licence v3.0; summarised by TransBrief",
     "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
    },
    "editorial": {
@@ -918,46 +918,46 @@
    "sourceIndex": 7,
    "sourceId": "global_voices",
    "region": "GLOBAL",
-   "continent": "Europe",
-   "country": "Serbia",
-   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "continent": "Asia",
+   "country": "China",
+   "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
    "zone": "international",
    "importance": 4,
    "impact": {
-    "kind": "none",
-    "relevant": false,
-    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "台灣同樣面對少子化與催生政策，雇主若把育兒成本視為女性員工的風險，經由勞動市場的用人成本與性別分工傳導，將加重女性的就業不安全感；中國的經驗顯示，唯有托育供給與雙親育嬰假等配套，才能避免催生政策反噬女性就業，值得台灣政策與企業參照。",
+    "en": "Taiwan faces the same low-birthrate pressures: if employers treat childcare costs as a risk attached to women workers, transmitted through labour-market hiring costs and the gendered division of care, women's job insecurity grows. China's experience — that childcare supply and parental leave for both parents are needed to stop pro-birth policies backfiring on women's employment — is directly relevant to Taiwanese policy and employers."
    },
-   "publishedAt": "2026-12-27T15:21:26+08:00",
+   "publishedAt": "2026-12-22T16:19:18+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Tech & supply chains"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "全球人工智慧競賽狂燒錢 塞爾維亞公民用平價人工智慧工具守護選舉與真相",
-    "en": "As Tech Giants Burn Billions on AI, Serbian Citizens Use Cheap AI Tools to Defend Elections"
+    "zh": "中國人資主管坦承錄取優先挑男性 催生政策下女性就業歧視引關注",
+    "en": "A Human Resources Specialist in China Admits Men Are Prioritized in Hiring, as Pro-Birth Policies Raise Fears of Discrimination against Women"
    },
    "summary": {
-    "zh": "全球科技巨頭2026年人工智慧支出計畫高達7250億美元，年增77%。同一時間，塞爾維亞公民社會用平價人工智慧工具建檔3519份抗議證詞、監測25家新聞門戶的宣傳手法，7週選戰期間分析逾20萬則內容，成為學生運動勝選的助力之一。",
-    "en": "Global tech giants plan to spend USD 725 billion on AI in 2026, up 77% in a year. In Serbia, civil-society groups used accessible AI tools to archive 3,519 protest testimonies, track propaganda across 25 news portals and analyse over 200,000 items during a seven-week election campaign."
+    "zh": "全球之聲報導，一名中國公部門人資人員坦承，團隊錄取時「把男性全挑出來，再從女性中選一人」，理由是三孩政策下年輕女性可能反覆懷孕、請育嬰假並承擔育兒責任，被視為用人風險。研究顯示，三孩政策後已婚育有兩名子女的女性獲得面試回覆的機率下降10.4%，中國女性勞動參與率已由1990年代初的73%以上降至2025年的不到60%。",
+    "en": "Global Voices reports a human-resources staffer at a Chinese public-sector organisation admitting his team 'just took all the men and picked one woman,' reasoning that under the three-child policy a young woman may face repeated pregnancies, maternity leave and childcare duties, making her a hiring risk. Studies find married women with two children became 10.4% less likely to receive interview callbacks after the policy, while China's female labour-force participation has fallen from over 73% in the early 1990s to under 60% in 2025."
    },
    "content": {
-    "zh": "全球之聲報導，全球科技巨頭2026年規劃在人工智慧競賽支出7250億美元、年增77%，同一套技術也落入一般公民手中。塞爾維亞2025年3月貝爾格勒抗議期間，疑似聲波裝置引發恐慌，6個公民團體30小時內蒐集3519份證詞，以人工智慧分類、人工查核建成公開資料庫，成為向歐洲人權法院申訴的卷證。\n\n沙雷基金會進一步開發監測工具，自動擷取25家新聞門戶文本，以大型語言模型分析宣傳手法。7週選戰期間，團隊分析逾20萬則內容，發現匿名貼文平均2.5分鐘就變成小報頭條。2026年10月，學生運動的國會名單贏得選舉，總統武契奇承認敗選；報導也提醒，部分公民工具因個資問題遭下架，監督機制不可或缺。",
-    "en": "Global Voices reports that while the world's largest tech companies pour unprecedented money into the AI race — USD 725 billion planned for 2026 alone, 77% more than the year before — the same technology has fallen into ordinary citizens' hands. After a suspected sonic device panicked crowds at a huge Belgrade protest in March 2025, six civil-society groups collected 3,519 testimonies within 30 hours and, with AI-assisted categorisation and human verification, built a public archive that formed part of a filing to the European Court of Human Rights.\n\nSerbia's SHARE Foundation went further, building tools that scrape every text on 25 news portals and use large language models to map propaganda narratives, plus scripted profiles to study algorithmic feeds. Over a seven-week election campaign the team analysed more than 200,000 items and found an anonymous post became a tabloid headline in a median of two and a half minutes. In October 2026 the student movement's parliamentary list won the election and President Aleksandar Vučić conceded. The report also cautions that some civic tools were taken down over data-protection violations, making watchdogs more necessary, not less."
+    "zh": "全球之聲刊登的第一人稱報導指出，作者任職於中國公部門機構、負責人資的家人，在一次招募中坦承：進入面試階段的女性比男性多，團隊卻「把男性全部挑出來，再從女性中選一人」。他的理由很務實：在鼓勵最多生三個孩子的政策下，雇用年輕女性意味著反覆懷孕、育嬰假與育兒責任，而女性仍承擔大部分日常照顧工作，可能影響出勤長達5到10年，同事還得吸收其工作量。作者指出，這種把女性視為風險的「理性計算」正是問題所在：國家越鼓勵生育，雇主越可能把育齡女性視為經濟風險，反而加重女性不敢生育的不安全感。\n\n中國2021年推出三孩政策應對人口老化與低生育率，2025年起全國發放每名子女每年3600元人民幣的育兒補貼，並擴大補貼托育服務，但生育成本由誰承擔的結構並未改變。學界研究發現，未生育的育齡女性獲得面試回覆顯著少於條件相當的男性與已為人母者；三孩政策後，已婚育有兩名子女的女性面試回覆率下降10.4%，連未揭露婚育狀態的女性也下降6.6%；另有研究發現雇主在晉升時審視女性的婚姻與生育意願，並更傾向給育齡女性短期聘僱。儘管中國2022年修訂婦女權益保障法，作者認為解方在於可負擔的3歲以下托育、落實反歧視執法，以及讓雙親都能請的育嬰假，避免照顧成本只落在女性與雇主身上。",
+    "en": "In a first-person report, Global Voices recounts how a family member working in human resources at a Chinese public-sector organisation described a hiring round in which more women than men reached interviews, yet the team 'just took all the men and picked one woman from the group.' His reasoning was practical: with families now encouraged to have up to three children, hiring a young woman can mean repeated pregnancies, maternity leave and childcare responsibilities — still shouldered mostly by women — affecting availability over five to ten years while colleagues absorb the workload. The author argues this 'rational' calculation is precisely the problem: the more the state encourages childbirth, the more employers may treat women of childbearing age as an economic risk, deepening the insecurity that makes women reluctant to have children.\n\nChina introduced its three-child policy in 2021 and, from 2025, a nationwide childcare subsidy of CNY 3,600 per child per year, alongside expanded subsidised childcare, yet who bears the cost of reproduction has not fundamentally changed. Research cited in the report finds childfree women of reproductive age received significantly fewer interview callbacks than comparable men and mothers; after the three-child policy, married women with two children were 10.4 percent less likely to be called back, and even women who disclosed nothing saw callbacks fall 6.6 percent. Other studies found employers probing women's marital and fertility intentions in promotion decisions and offering women of childbearing age shorter contracts. Despite the 2022 revision of China's women's rights law, the report concludes the answer lies in affordable childcare for under-threes, stronger anti-discrimination enforcement and paid parental leave for both parents, so the burden does not fall disproportionately on women."
    },
    "source": {
     "id": "global_voices",
     "name": "Global Voices",
     "zh": "全球之聲",
     "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
-    "author": "Guest Contributor",
-    "publishedAt": "2026-12-27T15:21:26+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+    "author": "",
+    "publishedAt": "2026-12-22T16:19:18+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：Guest Contributor／Global Voices〈AI race and a new alternative for democracy: A Serbian story〉，CC BY 3.0，經摘要改寫",
+    "license": "來源：Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈A human resource specialist in China admits men are prioritized in hiring decisions〉，CC BY 3.0，經摘要改寫",
     "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
@@ -968,50 +968,50 @@
   },
   {
    "id": "2026-12-28-9",
-   "sourceIndex": 6,
-   "sourceId": "eu_commission",
-   "region": "EU",
-   "continent": "Europe",
-   "country": "European Union",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "sourceIndex": 7,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Africa",
+   "country": "Nigeria",
+   "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "歐盟是台灣重要的出口市場與投資來源，復甦資金支撐歐洲內需與各國投資計畫，經由台歐貿易與供應鏈傳導，與台灣機械、資通訊等產品對歐出口動能相關，值得出口業者留意後續撥付與計畫執行進度。",
-    "en": "The EU is a major export market and investment source for Taiwan. Recovery funds that support European demand and national investment programmes transmit through EU–Taiwan trade and supply chains, bearing on Taiwanese machinery and ICT exports to Europe."
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為奈及利亞伊博語數位保存的倡議紀錄，與台灣沒有直接傳導路徑，僅作國際文化動態紀錄。",
+    "en": "This story records digital language-preservation work for Igbo in Nigeria; it has no direct transmission path to Taiwan and is carried as an international culture record only."
    },
-   "publishedAt": "2026-12-23T17:53:25+08:00",
+   "publishedAt": "2026-12-26T16:23:49+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "文化與生活",
+    "en": "Culture & life"
    },
    "title": {
-    "zh": "歐盟執委會撥款逾380億歐元 支援保加利亞、希臘等6國復甦計畫",
-    "en": "European Commission Disburses Over €38 Billion to Six Countries under NextGenerationEU"
+    "zh": "為伊博語在數位世界爭一席之地 奈及利亞語言倡議者線上開課、建語料對抗消亡預言",
+    "en": "Fighting for Igbo's Place in the Digital World: A Nigerian Language Activist Teaches Online and Builds Language Data"
    },
    "summary": {
-    "zh": "歐盟執委會宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國「復甦與韌性計畫」中的關鍵投資與改革。這筆款項屬於歐盟「下一代歐盟」復甦方案的一部分。",
-    "en": "The European Commission has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU, supporting key investments and reforms in their national recovery and resilience plans."
+    "zh": "全球之聲「非洲語言數位倡議」系列訪問伊博語倡議者奧涅卡奇・奧布：他創辦伊博語教育平台，提供線上課程與方言內容，並投入自然語言處理、新詞創造與詞彙表建置等計畫，希望提升伊博語的識讀與使用；他坦言許多裝置仍不支援伊博語輸入與變音符號，是語言在數位空間發展的最大障礙之一。",
+    "en": "In Global Voices' African Languages Digital Activism series, Igbo advocate Onyekachi Ogbu describes founding an Igbo education platform with online classes and dialect content, and working on natural-language processing, neologisms and glossaries to raise Igbo literacy. He says many devices still lack Igbo language options and reject its diacritics — a major barrier to the language online."
    },
    "content": {
-    "zh": "歐盟執委會12月23日在布魯塞爾宣布，已向保加利亞、克羅埃西亞、希臘、匈牙利、荷蘭與波蘭撥款逾380億歐元，支援各國國家復甦與韌性計畫中列入的關鍵投資與改革。這筆撥款屬於歐盟疫後復甦方案「下一代歐盟」的一部分，各會員國以自訂的復甦與韌性計畫提出投資與改革項目，經審核後由執委會撥付資金。\n\n這次同時撥款給6個會員國，金額合計逾380億歐元，是該方案年底前的一波大額撥付。復甦與韌性計畫是「下一代歐盟」的核心機制，資金用於支撐各國推動已核定的投資與改革，執委會表示這筆款項將直接支援計畫內的重要項目。",
-    "en": "The European Commission announced in Brussels on December 23 that it has disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland, supporting key investments and reforms set out in their national recovery and resilience plans. The payments form part of NextGenerationEU, the bloc's recovery programme under which member states draw funds against approved national plans.\n\nPaying six member states at once, totalling over €38 billion, marks one of the programme's large year-end disbursement rounds. The recovery and resilience plans are the core mechanism of NextGenerationEU, channelling funds into the investments and reforms each country has had approved."
+    "zh": "全球之聲的「非洲語言數位倡議」系列訪問奈及利亞東南部的伊博語倡議者與數位創業者奧涅卡奇・奧布。他創辦伊博語教育、倡議與發展平台，提供線上課程、方言內容，並擔任奈及利亞語言資料與科學技術會議籌備委員會主席，同時主持媒體機構的語言教育部門。他投入的計畫包括自然語言處理、新詞創造、人工智慧訓練、翻譯與詞彙表建置，目標是提升伊博語識讀、擴大語言資源，讓這個語言在數位時代持續活下去。\n\n奧布指出，伊博語主要通行於奈及利亞東南部與各地伊博社群，但許多離鄉的伊博人逐漸改用英語或皮欽語，能自信使用伊博語的年輕人越來越少；他觀察到許多伊博人書寫能力不足，因而投入寫作教育推廣。他也坦言數位障礙重重：部分裝置的系統與輸入欄位沒有伊博語選項，名字裡的變音符號甚至會被系統標記為不允許。儘管聯合國教科文組織曾預言伊博語可能消亡，他仍樂觀表示，許多年輕人正積極推廣伊博語，他相信這個語言不會消失。",
+    "en": "Global Voices' Rising Voices series on African language digital activism interviews Onyekachi Ogbu, an Igbo language advocate and digital entrepreneur from southeastern Nigeria. He founded a platform dedicated to Igbo language education, advocacy and development, chairs the organising committee of the Nigerian Languages Data and Sci-Tech Conference, and heads education and media at a language media organisation. His projects span natural language processing, neologism, AI training, translation and glossary development, aiming to improve Igbo literacy, expand language resources and help the language thrive in an increasingly digital world.\n\nOgbu says Igbo is spoken mainly in Nigeria's southeast and in diaspora communities, but many speakers away from home suppress it in favour of English or Pidgin, leaving fewer young people confident in the language; noticing that many Igbo speakers struggle to write it proficiently, he promotes writing education. The digital barriers are numerous: some devices offer no Igbo language option, and diacritical letters in Igbo words are flagged as 'not allowed,' with even his own name underlined in red as he types. Despite a UNESCO prediction that Igbo might go extinct, he remains hopeful, pointing to the many young people actively promoting the language."
    },
    "source": {
-    "id": "eu_commission",
-    "name": "European Commission",
-    "zh": "歐盟執委會",
-    "en": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "全球之聲",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
     "author": "",
-    "publishedAt": "2026-12-23T17:53:25+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "publishedAt": "2026-12-26T16:23:49+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-    "attribution": "來源：European Commission〈Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
+    "license": "來源：Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈Q&A: Meet Onyekachi Ogbu, Igbo language activist〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1021,50 +1021,50 @@
   },
   {
    "id": "2026-12-28-10",
-   "sourceIndex": 7,
-   "sourceId": "global_voices",
-   "region": "GLOBAL",
-   "continent": "South America",
-   "country": "Brazil",
-   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+   "sourceIndex": 8,
+   "sourceId": "beehive",
+   "region": "NZ",
+   "continent": "Oceania",
+   "country": "New Zealand",
+   "url": "https://www.beehive.govt.nz/release/milestone-hawkes-bay-expressway-upgrade",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "none",
     "relevant": false,
-    "zh": "本則為塞爾維亞公民社會運用人工智慧工具的紀錄，與台灣沒有直接傳導路徑，僅作國際動態紀錄。",
-    "en": "This story records how Serbian civil society used AI tools; it has no direct transmission path to Taiwan and is carried as an international record only."
+    "zh": "本則為紐西蘭地方快速道路工程進度，與台灣沒有直接傳導路徑，僅作國際建設動態紀錄。",
+    "en": "This story covers a New Zealand regional expressway project; it has no direct transmission path to Taiwan and is carried as an international infrastructure record only."
    },
-   "publishedAt": "2026-12-21T16:45:32+08:00",
+   "publishedAt": "2026-12-23T05:28:09+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "全球食品巨頭興訟拖延健康政策 跨國調查揭239件訴訟、累計595年訴訟期",
-    "en": "Food Giants Sue to Delay Health Policies: Investigation Maps 239 Lawsuits Totalling 595 Years"
+    "zh": "紐西蘭霍克斯灣快速道路升級邁里程碑 新交流道工程決標 成本較預估省約3成",
+    "en": "Milestone for New Zealand's Hawke's Bay Expressway Upgrade as Interchange Contract Is Awarded about 30% under Estimates"
    },
    "summary": {
-    "zh": "一項跨國調查清查2010年至2025年間6個國家共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年；逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團，巴西一項食品廣告警語規定遭興訟16年從未生效。",
-    "en": "A cross-border investigation mapped 239 legal challenges to public-health measures in six countries between 2010 and 2025, totalling 595 years of litigation. Over a third of identifiable corporate suits trace to nine groups including Coca-Cola, PepsiCo and Mondelez; a Brazilian food-advertising warning rule has been blocked for 16 years."
+    "zh": "紐西蘭政府宣布，霍克斯灣快速道路升級案邁入新里程碑：新交流道的建造合約已決標，實體工程金額約8000萬紐西蘭元，較原先預估低約3成，完工時間也可望提前4個月；該路段每日約有2萬9000輛車通行，是當地重要的聯外與韌性幹道，主體工程預計2027年初動工。",
+    "en": "New Zealand's government says the Hawke's Bay Expressway upgrade has reached a milestone: the construction contract for a new interchange has been awarded at about NZ$80 million for physical works, roughly 30% below initial estimates, with completion expected four months early. The expressway carries around 29,000 vehicles a day, and main construction is due to begin in early 2027."
    },
    "content": {
-    "zh": "全球之聲轉載的跨國調查指出，全球大型食品飲料製造商與產業協會多年來透過訴訟，拖延或阻擋各國促進健康飲食的政策。調查清查2010年至2025年間巴西、哥倫比亞、美國、印度、墨西哥與英國共239件針對公共健康措施的法律挑戰，合計訴訟期長達595年，標的包括包裝正面營養標示、限制向兒童行銷不健康食品與含糖飲料稅。\n\n逾三分之一可辨識的企業訴訟集中在可口可樂、百事可樂、億滋等9大集團；業者未必需要勝訴，拖延本身就能凍結政策。巴西2010年通過的高糖、高鈉、高脂食品廣告警語規定，遭興訟後16年從未生效。世界衛生組織秘書長譚德塞表示，訴訟消耗各國法律與健康資源，但政府只要堅持政策，勝訴遠多於敗訴。",
-    "en": "A cross-border investigation republished by Global Voices finds that the world's largest food and beverage manufacturers and their trade associations have turned to the courts to delay, weaken or block policies promoting healthier eating. The investigation identified 239 legal challenges to public-health measures in Brazil, Colombia, the United States, India, Mexico and the United Kingdom between 2010 and 2025, adding up to 595 years of litigation, targeting front-of-package nutrition labels, limits on marketing unhealthy products to children, and taxes on sugary drinks and ultra-processed foods.\n\nMore than a third of the lawsuits filed by identifiable companies were tied to just nine corporate groups, including Coca-Cola, PepsiCo and Mondelez. The investigation found companies do not need to win: delay alone can freeze a policy. Brazil's 2010 rule requiring health warnings on advertisements for foods high in sugar, sodium and fat has never taken effect in 16 years of litigation. WHO Director-General Tedros Adhanom Ghebreyesus said the battles drain countries' legal and health resources, but when governments hold firm, they win far more often than they lose."
+    "zh": "紐西蘭代理交通部長宣布，霍克斯灣快速道路升級案的最後主要階段已有進展：負責興建新交流道的建造合約已決標。該交流道將取代現有的圓環路口，新設計讓快速道路四線道從路口上方通過，下方設兩座相連圓環與南北向匝道，合約並包括約2公里的四線道拓寬工程，向南銜接既有兩線道路段。\n\n代理部長表示，紐西蘭交通局與業界合作壓低成本、加快進度：交流道實體工程金額約8000萬紐西蘭元，較原先預估低約3成，完工時間預計提前4個月，對納稅人與用路人都是好消息。霍克斯灣快速道路每日約有2萬9000輛車通行，是當地聯外與災害韌性的關鍵幹道；前期工程近月已展開，主體施工預計2027年初開始。本則依紐西蘭政府發布之事實，由本台自行改寫。",
+    "en": "New Zealand's Acting Transport Minister has confirmed that the contract to build the new interchange for the Hawke's Bay Expressway upgrade has been awarded, marking the final major stage of the nationally significant road project. The interchange replaces a roundabout junction: four expressway lanes will pass over the local roads on a new overbridge, with two connected roundabouts beneath and northbound and southbound ramps, and the contract includes about two kilometres of four-laning tying into the existing two-lane section to the south.\n\nThe minister said the transport agency worked with the sector to cut the project's cost by around 30 percent against initial estimates — about NZ$80 million for the interchange's physical works — and to bring completion forward by about four months. Carrying around 29,000 vehicles a day, the expressway is described as crucial for connectivity and resilience in the region. Early works have been under way for several months, and main construction is due to begin in early 2027. This summary was rewritten by TransBrief from the facts in the New Zealand Government release."
    },
    "source": {
-    "id": "global_voices",
-    "name": "Global Voices",
-    "zh": "全球之聲",
-    "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
-    "author": "O Joio E O Trigo",
-    "publishedAt": "2026-12-21T16:45:32+08:00",
-    "accessedAt": "2026-12-28T06:45:03+08:00",
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "紐西蘭政府",
+    "en": "New Zealand Government",
+    "url": "https://www.beehive.govt.nz/release/milestone-hawkes-bay-expressway-upgrade",
+    "author": "",
+    "publishedAt": "2026-12-23T05:28:09+08:00",
+    "accessedAt": "2026-12-28T12:05:00+08:00",
     "status": "verified",
-    "license": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：O Joio E O Trigo／Global Voices〈Ultra-processed food industry turns to the courts to delay public health policies in Brazil〉，CC BY 3.0，經摘要改寫",
-    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    "license": "來源：Beehive (New Zealand Government)〈Milestone for Hawke's Bay Expressway upgrade〉，Crown copyright（免費重製含翻譯，準確＋註明來源）；本頁僅取事實經 TransBrief 自行改寫",
+    "attribution": "來源：Beehive (New Zealand Government)〈Milestone for Hawke's Bay Expressway upgrade〉，Crown copyright（免費重製含翻譯，準確＋註明來源）；本頁僅取事實經 TransBrief 自行改寫",
+    "licenseUrl": "https://www.beehive.govt.nz/copyright"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1074,18 +1074,18 @@
   }
  ],
  "taiwanImpact": {
-  "security": "【間接影響】英國就俄羅斯飛彈侵犯芬蘭領空發表聲明力挺芬蘭，歐洲安全態勢持續緊繃，經由北約集體防衛與美國全球兵力配置傳導，間接牽動印太與台灣周邊安全環境；本版另一則美國對英國激進團體成員的簽證限制屬其入境管制，未涉及台灣。",
-  "energy": "本版國際新聞未涉及能源市場重大變化，對台灣能源進口價格與電價沒有直接影響。",
-  "finance": "【間接影響】歐盟執委會撥款逾380億歐元支援6國復甦與韌性計畫，支撐歐洲內需與投資，經由台歐貿易與供應鏈傳導，與台灣機械、資通訊產品對歐出口動能相關。",
-  "tech": "本版國際新聞中的人工智慧題材屬塞爾維亞公民社會的應用紀錄，未涉及台灣科技產業或供應鏈的直接變化。",
-  "conclusion": "本版國際新聞以歐洲安全、歐盟財政與人工智慧公民應用為主，對台灣多屬間接影響：以芬蘭領空事件後續的北約動向最值得留意，其次是歐盟復甦資金對歐洲需求的支撐。"
+  "security": "【間接影響】本版國際新聞未直接涉及台海安全，但中國職場性別歧視的討論顯示區域勞動與人口政策互動密切；國內方面，假檢警詐騙案顯示詐騙集團以高壓監控手法掏空民眾積蓄，財產安全防護仍是全民課題。",
+  "energy": "【直接影響】中油本週吸收汽油每公升5.1元、柴油4.8元漲幅，汽柴油價格凍漲一週，直接穩定民眾交通支出與運輸成本；英國屋頂太陽能裝置量創新高，則提供能源轉型的國際參照。",
+  "finance": "【間接影響】英國借與歐盟新貿易協議廢除食品出口例行查驗與文書成本，經由歐洲食品貿易規範傳導，與台灣食品業者出口歐洲面對的檢疫與證書成本相關；紐西蘭基礎建設以低於預估3成的成本決標，則是公共工程成本控制的國際案例。",
+  "tech": "本版國際新聞中的科技題材以伊博語的自然語言處理與語言資料建置為主，屬文化保存層面，未涉及台灣科技產業或供應鏈的直接變化。",
+  "conclusion": "本版國際新聞對台灣以間接影響為主：英國與歐盟的食品貿易新制牽動台灣食品出口歐洲的成本環境，英國防洪與屋頂太陽能經驗可供台灣氣候調適與能源轉型參照；中國職場歧視的討論，則提醒台灣催生政策必須搭配托育與雙親育嬰假，避免反噬女性就業。"
  },
  "taiwanImpactEn": {
-  "security": "[Indirect impact] The UK statement backing Finland after the Russian missile airspace violation keeps Europe's security posture tense; transmitted through NATO collective defence and U.S. global deployment priorities, it indirectly bears on the security environment around Taiwan.",
-  "energy": "This edition's international stories do not involve major energy-market changes and have no direct effect on Taiwan's energy import prices or electricity rates.",
-  "finance": "[Indirect impact] The European Commission's disbursement of over €38 billion to six countries' recovery plans supports European demand and investment, transmitting through EU–Taiwan trade to Taiwanese machinery and ICT exports.",
-  "tech": "The international AI story in this edition records Serbian civil-society applications and does not involve direct changes to Taiwan's tech industry or supply chains.",
-  "conclusion": "This edition's international coverage centres on European security, EU finances and civic uses of AI, with mostly indirect effects on Taiwan: NATO's next moves after the Finland airspace incident matter most, followed by EU recovery funding's support for European demand."
+  "security": "[Indirect impact] This edition's international stories do not directly concern Taiwan Strait security, but the debate over workplace gender discrimination in China shows how closely regional labour and population policies interact; at home, the fake police-prosecutor scam underlines that protecting savings from high-pressure fraud remains a nationwide task.",
+  "energy": "[Direct impact] CPC absorbs NT$5.1 per litre on gasoline and NT$4.8 on diesel this week, freezing pump prices and directly steadying transport costs; Britain's record rooftop solar rollout offers an international reference point for the energy transition.",
+  "finance": "[Indirect impact] Britain's new food deal with the EU, scrapping routine export checks and paperwork costs, transmits through European food-trade rules and bears on the sanitary and certificate costs Taiwanese food exporters face in Europe; New Zealand's infrastructure contract awarded 30% under estimates is an international case study in public-works cost control.",
+  "tech": "The technology angle in this edition's international stories is Igbo natural-language processing and language-data work, a matter of cultural preservation with no direct change for Taiwan's tech industry or supply chains.",
+  "conclusion": "This edition's international impact on Taiwan is mostly indirect: the UK-EU food-trade reset shapes the cost environment for Taiwanese food exports to Europe, Britain's flood and rooftop-solar experience informs climate adaptation and energy transition planning, and China's workplace-discrimination debate warns that pro-birth policies in Taiwan must come with childcare and parental leave for both parents to avoid backfiring on women's employment."
  },
  "editionSize": "focused",
  "degradedUsed": false,
@@ -1093,5 +1093,5 @@
  "degradedNote": "",
  "fallbackUsed": false,
  "fallbackCount": 0,
- "fallbackNote": "本版為07:00版人工選稿：今晨預排準備程序因候選池不足未能產出，本版由Claude人工選稿頂上。10則均為即時抓取、逐條開啟驗證後首次刊登，未使用歷史版次補位；因週一清晨各授權來源48小時內新稿不足，其中4則為48小時內新稿，其餘6則選自12月21日至26日尚未刊登的合法來源稿件。"
+ "fallbackNote": "本版為12:00版人工選稿：今日午間預排程序因候選池不足未能產出（國際區候選僅3則，未達每區最低4則），依三版必出原則由Claude人工選稿頂上。10則均為即時抓取、逐條開啟驗證後首次刊登，未使用歷史版次補位或常青庫存；其中6則為48小時內新稿，其餘4則選自12月22日至24日尚未刊登的合法授權來源稿件。"
 }
