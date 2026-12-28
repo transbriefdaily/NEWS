@@ -35,7 +35,7 @@ TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
 MAX_FALLBACK_STORIES = 6  # 補位工具函式上限（防護用）；2026-12-26 彈性門檻起，正式出刊路徑不再以歷史舊稿補位湊數，改以每區最低 ZONE_STORY_MIN 則判定
 TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe",
-                     "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa"}
+                     "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa", "boca"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 SOURCE_EN_NAMES = {
     "tw_ey": "Executive Yuan", "moea": "Ministry of Economic Affairs",
@@ -49,6 +49,8 @@ SOURCE_EN_NAMES = {
     "dol": "U.S. Department of Labor", "govuk": "United Kingdom Government",
     "global_voices": "Global Voices",
     "beehive": "New Zealand Government",
+    "boca": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+    "jma": "Japan Meteorological Agency",
 }
 SOURCE_ZH_NAMES = {
     "tw_ey": "行政院", "moea": "經濟部", "nstc": "國家科學及技術委員會",
@@ -58,6 +60,7 @@ SOURCE_ZH_NAMES = {
     "noaa": "美國國家海洋暨大氣總署", "dol": "美國勞工部",
     "govuk": "英國政府", "global_voices": "全球之聲",
     "beehive": "紐西蘭政府",
+    "boca": "外交部領事事務局", "jma": "日本氣象廳",
 }
 
 def zone_of_story(story: dict) -> str:
@@ -128,6 +131,11 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     # 原文連結白名單（API 網址含金鑰，外洩即出事）。
     "www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw",
     "www.mod.go.jp", "mod.go.jp",
+    # 2026-12-28 擴池第三批：領事局（boca.gov.tw）與日本氣象廳電文
+    # 主機（www.data.jma.go.jp；JMA 電文 XML 即官方原文文件、網址不含
+    # 任何金鑰，與 CWA API 主機的情形不同，得列入原文連結白名單）。
+    "www.boca.gov.tw", "boca.gov.tw",
+    "www.data.jma.go.jp", "data.jma.go.jp",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
     "globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org",
@@ -190,14 +198,22 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     # url 欄位是 API 基底網址（不含金鑰），只作抓取用，不是原文連結。
     {"id": "cwa", "name": "中央氣象署", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://opendata.cwa.gov.tw/api/v1/rest/datastore", "fetch": "cwa_api"},
     {"id": "japan_mod", "name": "日本防衛省", "category": "diplomacy", "region": "JP", "continent": "Asia", "url": "https://www.mod.go.jp/js/press/index-en.html", "fetch": "html_list", "list_style": "japan_mod"},
+    # Added 2026-12-28（擴池第三批，站主批准；授權查證報告
+    # 2026-12-28-國際來源擴充查證-外交部領事局與日本氣象廳.md）：
+    # 領事局補「台灣旅客」官方角度（各國天災／安全警示），OGDL 第 1 版
+    # 綠燈、標準 RSS；JMA 補日本天災第一手（大雪／颱風／地震／火山），
+    # Public Data License 1.0 綠燈，走專用 fetch=jma_feed（只走官方
+    # XML feed、只轉述不自發警報、日文由編輯端翻譯整理，條件見解析器）。
+    {"id": "boca", "name": "外交部領事事務局", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.boca.gov.tw/rss-56-1.xml"},
+    {"id": "jma", "name": "日本氣象廳", "category": "science", "region": "JP", "continent": "Asia", "url": "https://www.data.jma.go.jp/developer/xml/feed/extra_l.xml", "fetch": "jma_feed"},
 ]
 
 
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
-               "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa"],
-    "asia": ["japan_mod"],
+               "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa", "boca"],
+    "asia": ["japan_mod", "jma"],
     "china": ["global_voices"],
     "europe": ["govuk", "eu_commission", "global_voices"],
     "africa": ["global_voices"],
@@ -225,10 +241,21 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
     # 2026-12-27 收錄：氣象署開放資料平臺使用規範明文依政府資料開放
     # 授權條款第 1 版釋出（可商用、需顯名聲明），查證確認綠燈。
     "cwa": dict(_TW_LICENSE),
+    # 2026-12-28 擴池第三批：領事局同政府資料開放授權條款第 1 版
+    # （官網政府網站資料開放宣告），查證確認綠燈。
+    "boca": dict(_TW_LICENSE),
     # 日本政府標準利用規約第 2.0 版：明文可商用、可翻譯改作、須標示
     # 來源，與 CC BY 4.0 相容（2026-12-26 查證 mod.go.jp/en/notice.html）。
     "japan_mod": {"tier": "green", "license_name": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容）",
                   "license_url": "https://www.mod.go.jp/en/notice.html", "action": "publish"},
+    # 2026-12-28 擴池第三批：JMA 依 Public Data License 1.0（日本政府
+    # 標準利用規約，與 CC BY 4.0 相容）釋出，可商用、可翻譯改作、須標示
+    # 出處並註明經編輯整理（查證報告 2026-12-28）。使用條件（規約與
+    # 日本氣象業務法的界線，非授權打折）：警報只能轉述「日本氣象廳
+    # 發布」、不得以本站名義自發警報或預報；只走官方 XML feed、不爬
+    # JMA 網站；機關標誌不在授權範圍（本站不用來源 logo，無影響）。
+    "jma": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+            "license_url": "https://www.jma.go.jp/jma/en/copyright.html", "action": "publish"},
     # 2026-12-25 複查降黃：網站開放宣告與 RSS 專頁非商業條款矛盾，
     # 強制自撰摘要；農業部宣告未明文採 OGDL，標示改網站資料開放宣告。
     "moa": {"tier": "yellow", "license_name": "農業部網站資料開放宣告",
@@ -341,6 +368,8 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     # 不在此列：故事連結絕不可是 API 網址。
     "cwa": {"www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw"},
     "japan_mod": {"www.mod.go.jp", "mod.go.jp"},
+    "boca": {"www.boca.gov.tw", "boca.gov.tw"},
+    "jma": {"www.data.jma.go.jp", "data.jma.go.jp"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
     "noaa": {"www.noaa.gov", "noaa.gov"},
@@ -1083,11 +1112,164 @@ def fetch_cwa_api_articles(source: dict[str, str], max_items: int = 5) -> list[d
     return items
 
 
+# 日本氣象廳（JMA）防災情報 XML feed（fetch=jma_feed，2026-12-28 收錄）。
+# 授權：Public Data License 1.0（綠燈，見 SOURCE_LICENSE_METADATA["jma"]）。
+# 三個使用條件落進本解析器：①警報只能轉述——候選標題一律冠
+# 「日本氣象廳發布：」，本站不以自己名義發警報／預報（比照氣象署
+# 「中央氣象署發布Ｘ」作法）；②只走官方 XML feed（長期版：每小時
+# 更新、含數日資料，漏抓可回補），不爬 JMA 網站；③feed 僅日文，
+# 候選保留日文原文供編輯端翻譯，發布時依授權標示出處並註明經
+# 編輯整理。量體極大（長期版隨時 feed 單檔數千則），故先以重大
+# 事件關鍵字＋48 小時內＋同標題只留最新一則收斂，再交選稿流程。
+JMA_FEED_URLS = (
+    "https://www.data.jma.go.jp/developer/xml/feed/extra_l.xml",
+    "https://www.data.jma.go.jp/developer/xml/feed/eqvol_l.xml",
+)
+JMA_MAJOR_KEYWORDS = (
+    "特別警報", "大雪", "暴風雪", "なだれ", "雪崩", "台風", "颱風",
+    "地震", "震度", "緊急地震速報", "津波", "火山", "噴火",
+    "大雨", "洪水", "浸水", "線状降水帯", "竜巻", "高潮", "土砂災害",
+)
+# 例行火山灰預報（每日定時、非事件）不收。
+JMA_ROUTINE_TITLES = {"降灰予報（定時）"}
+JMA_RECENT_HOURS = 48
+_ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
+
+
+def _jma_datetime(text: str) -> dt.datetime | None:
+    raw = (text or "").strip()
+    if not raw:
+        return None
+    try:
+        parsed = dt.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=dt.timezone.utc)
+    return parsed.astimezone(TZ_TPE)
+
+
+def _jma_item(source: dict[str, str], title: str, url: str,
+              description: str, published: dt.datetime) -> dict[str, Any] | None:
+    """Build one JMA candidate with gates equivalent to _cwa_item's.
+
+    不走 _normalize_article_url：電文文件的路徑以 .xml 結尾，會被通用
+    「feed 網址」正規式誤擋——但電文是單則官方文件、不是 feed。改以
+    等效門檻把關：https、主機須符 SOURCE_ARTICLE_HOSTS（data.jma.go.jp）、
+    不得等於 feed 本身的網址。
+    """
+    raw = html.unescape((url or "").strip())
+    if raw.startswith("http://"):
+        raw = "https://" + raw[len("http://"):]
+    if not title or not raw.startswith("https://") or raw in JMA_FEED_URLS:
+        return None
+    if not source_host_matches(source["id"], raw):
+        return None
+    return {
+        "sourceId": source["id"],
+        "sourceName": source["name"],
+        "category": source["category"],
+        "region": source["region"],
+        "continentHint": source.get("continent", ""),
+        "title": title,
+        "url": raw,
+        "description": (description or "")[:600],
+        "author": "",
+        "publishedAt": published.isoformat(),
+    }
+
+
+def parse_jma_feed(source: dict[str, str], xml_text: str,
+                   max_items: int = 5,
+                   now: dt.datetime | None = None) -> list[dict[str, Any]]:
+    """Parse one JMA Atom feed into major-event candidates.
+
+    Entries are warning/telegraph items: <title> is the product name,
+    <content> carries the headline in 【…】 plus the body text, <link>
+    points at the official telegraph XML (the story URL).  Filtering:
+    routine ashfall forecasts out, older than JMA_RECENT_HOURS out,
+    no major-event keyword out, same headline keeps only the newest.
+    """
+    now = now or dt.datetime.now(TZ_TPE)
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        return []
+    by_headline: dict[str, dict[str, Any]] = {}
+    for entry in root.findall("a:entry", _ATOM_NS):
+        title = (entry.findtext("a:title", default="", namespaces=_ATOM_NS) or "").strip()
+        if not title or title in JMA_ROUTINE_TITLES:
+            continue
+        published = _jma_datetime(entry.findtext("a:updated", default="", namespaces=_ATOM_NS) or "")
+        if published is None or now - published > dt.timedelta(hours=JMA_RECENT_HOURS):
+            continue
+        content = _strip_html(entry.findtext("a:content", default="", namespaces=_ATOM_NS) or "")
+        if not any(keyword in title or keyword in content for keyword in JMA_MAJOR_KEYWORDS):
+            continue
+        link_el = entry.find("a:link", _ATOM_NS)
+        url = (link_el.get("href") if link_el is not None else "") or \
+            (entry.findtext("a:id", default="", namespaces=_ATOM_NS) or "")
+        headline_match = re.search(r"【([^】]+)】", content)
+        headline = headline_match.group(1).strip() if headline_match else title
+        # 條件①：只能轉述——標題冠上發布機關，本站不自發警報。
+        item = _jma_item(source, f"日本氣象廳發布：{headline}", url,
+                         content, published)
+        if item is None:
+            continue
+        previous = by_headline.get(headline)
+        if previous is None or item["publishedAt"] > previous["publishedAt"]:
+            by_headline[headline] = item
+    items = sorted(by_headline.values(),
+                   key=lambda entry: entry["publishedAt"], reverse=True)
+    return items[:max_items]
+
+
+def _fetch_jma_xml(url: str) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "application/atom+xml, application/xml, text/xml, */*",
+        },
+    )
+    for attempt in range(1, 3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw = resp.read()
+                if raw[:2] == b"\x1f\x8b" or "gzip" in (resp.headers.get("Content-Encoding") or ""):
+                    raw = gzip.decompress(raw)
+            return raw.decode("utf-8", errors="replace")
+        except Exception as exc:  # 單一 feed 失敗不拖垮另一個 feed
+            print(f"RETRY: 日本氣象廳 feed 第 {attempt}/2 次失敗（{exc}）：{url}")
+            time.sleep(2)
+    return ""
+
+
+def fetch_jma_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    for feed_url in JMA_FEED_URLS:
+        xml_text = _fetch_jma_xml(feed_url)
+        if not xml_text:
+            continue
+        for item in parse_jma_feed(source, xml_text, max_items=max_items):
+            if item["url"] not in seen_urls:
+                seen_urls.add(item["url"])
+                items.append(item)
+    items.sort(key=lambda entry: entry["publishedAt"], reverse=True)
+    items = items[:max_items]
+    if not items:
+        print(f"SKIP: {source['name']} 目前無符合門檻（重大關鍵字／{JMA_RECENT_HOURS} 小時內）的內容，自動改用下一個替補來源")
+    return items
+
+
 def fetch_source_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
     if source.get("fetch") == "html_list":
         return fetch_html_list_articles(source, max_items=max_items)
     if source.get("fetch") == "cwa_api":
         return fetch_cwa_api_articles(source, max_items=max_items)
+    if source.get("fetch") == "jma_feed":
+        return fetch_jma_feed_articles(source, max_items=max_items)
     return fetch_feed_articles(source, max_items=max_items)
 
 
