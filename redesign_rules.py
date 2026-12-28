@@ -86,6 +86,17 @@ def impact_is_valid(story):
 def importance(story):
     try: return max(1,min(5,int(story.get("importance") or 3)))
     except Exception: return 3
+def taiwan_relation_score(story):
+    """與台灣關係分數（0–3）：與 update_news.taiwan_relation_score
+    同一套定義的鏡像實作（本模組不 import update_news 以免循環，
+    改定義時兩邊要一起改）。taiwanScore 欄位優先；無欄位時由
+    impact.kind 推導 none→0、indirect→1、direct→2；欄位不合法
+    （非 int 或超出 0–3）回 -1；台灣區（local）回 None。"""
+    if story.get("taiwanScore") is not None:
+        v=story.get("taiwanScore")
+        return v if (isinstance(v,int) and not isinstance(v,bool) and 0<=v<=3) else -1
+    kind=str((story.get("impact") or {}).get("kind") or "").strip()
+    return {"none":0,"indirect":1,"direct":2}.get(kind)
 def impact_score(story):
     imp=story.get("impact") or {}
     kind=str(imp.get("kind") or "")
@@ -212,7 +223,11 @@ def publish_gate(stories, strict_impact_path=True):
         if "\ufffd" in str(s): errors.append(f"第{i}則亂碼")
         if not urls[i-1].startswith("https://"): errors.append(f"第{i}則原文網址無效")
     if strict_impact_path:
-        none_count=sum(1 for s in intl if str((s.get("impact") or {}).get("kind") or "")=="none" and not s.get("degraded"))
+        # 「無台灣影響則數」以與台灣關係分數計算（2026-12-28 定案，
+        # 與 update_news 的換選修法共用定義）：分數 0 才算無關係；
+        # 無分數欄位的舊稿／模板稿由 taiwan_relation_score 以
+        # impact.kind 推導。降級稿不計（同舊規則）。
+        none_count=sum(1 for s in intl if taiwan_relation_score(s)==0 and not s.get("degraded"))
         if none_count>2:
             errors.append(f"國際區無台灣影響 {none_count} 則超過上限2則，應改選與台灣有關新聞")
     errors.extend(zone_concentration_errors(stories))
