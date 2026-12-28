@@ -25,10 +25,12 @@ class CandidatePoolTests(unittest.TestCase):
         # 總數 15→21、台灣 7→12、國際 8→9、綠燈 10→16、黃燈不變。
         # 2026-12-26 擴池第二批：+1 財政部（台灣、綠燈），
         # 總數 21→22、台灣 12→13、綠燈 16→17、國際與黃燈不變。
-        self.assertEqual(len(SOURCES), 22)
-        self.assertEqual(sum(s["zone"] == "taiwan" for s in SOURCES.values()), 13)
+        # 2026-12-28 同步新手版 PR #40：+1 中央氣象署（台灣、綠燈），
+        # 總數 22→23、台灣 13→14、綠燈 17→18、國際與黃燈不變。
+        self.assertEqual(len(SOURCES), 23)
+        self.assertEqual(sum(s["zone"] == "taiwan" for s in SOURCES.values()), 14)
         self.assertEqual(sum(s["zone"] == "international" for s in SOURCES.values()), 9)
-        self.assertEqual(sum(s["license"]["level"] == "green" for s in SOURCES.values()), 17)
+        self.assertEqual(sum(s["license"]["level"] == "green" for s in SOURCES.values()), 18)
         self.assertEqual(sum(s["license"]["level"] == "yellow" for s in SOURCES.values()), 5)
 
     def test_wikinews_removed_eu_commission_added(self):

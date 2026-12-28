@@ -14,8 +14,16 @@ from .edition_rules import flatten_history
 from .parallel_trial import REQUIRED_CHECKS, expected_slots, switch_rollback_drill
 
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+# 2026-12-28 自新手版同步（PR #45，merge f4f3fe2）：與新手版
+# BUILTIN_GEMINI_MODELS 完全相同的 10 項與順序。2026-12-27 晚間探針
+# 實測：gemini-2.5-flash-lite 在本專案 ListModels 列得到、
+# generateContent 卻回 404（Google 限制 2.5 系列僅供舊用戶），故第一
+# 優先改為實測 HTTP 200 的 gemini-3.5-flash-lite；2.5 保留在名單最後
+# 作休眠後備（日後若開放存取可自動啟用），其餘相對順序不變。
 PREFERRED = ("gemini-3.5-flash-lite","gemini-3.8-flash","gemini-3.6-flash",
- "gemini-flash-lite-latest","gemini-3.1-flash-lite","gemini-flash-latest","gemini-3-flash-preview")
+ "gemini-4-hydrogen","gemini-flash-lite-latest","gemini-3.1-flash-lite-preview",
+ "gemini-3.1-flash-lite","gemini-flash-latest","gemini-3-flash-preview",
+ "gemini-2.5-flash-lite")
 
 _EDITION_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(0700|1200|1800)$")
 _DATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")

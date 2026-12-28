@@ -509,6 +509,31 @@
         "expiresAt": null
       },
       "enabled": true
+    },
+    {
+      "schemaVersion": "2.0",
+      "sourceId": "cwa",
+      "name": {
+        "zh": "中央氣象署",
+        "en": "Central Weather Administration"
+      },
+      "zone": "taiwan",
+      "feedUrl": "https://opendata.cwa.gov.tw/api/v1/rest/datastore",
+      "allowedHosts": [
+        "opendata.cwa.gov.tw",
+        "www.cwa.gov.tw",
+        "cwa.gov.tw",
+        "scweb.cwa.gov.tw"
+      ],
+      "license": {
+        "level": "green",
+        "usage": "summary",
+        "url": "https://data.gov.tw/license",
+        "attribution": "依政府資料開放授權條款－第1版利用，註明來源",
+        "verifiedAt": "2026-12-27T00:00:00+08:00",
+        "expiresAt": null
+      },
+      "enabled": true
     }
   ]
 }

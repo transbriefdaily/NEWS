@@ -255,8 +255,16 @@ def build_candidate_pool(
     fetch: Callable[[Mapping[str, Any]], bytes],
     *,
     now: datetime | None = None,
+    api_fetchers: Mapping[str, Callable] | None = None,
 ) -> dict[str, Any]:
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    if api_fetchers is None:
+        # 非 RSS 的 API 型來源（2026-12-28 同步新手版 PR #40）：來源登錄
+        # 表沒有 fetch 模式欄位，故以 sourceId 註冊表分流；註冊的抓取器
+        # 直接回傳 v2 候選（不經 parse_feed），其餘驗證／去重路徑相同。
+        # 延遲 import 避免與 cwa 模組（import 本模組的常數）循環依賴。
+        from .cwa import fetch_cwa_candidates
+        api_fetchers = {"cwa": fetch_cwa_candidates}
     pool: list[dict[str, Any]] = []
     health: list[dict[str, Any]] = []
     seen_keys: set[str] = set()
@@ -265,8 +273,12 @@ def build_candidate_pool(
         record = {"sourceId": source["sourceId"], "zone": source["zone"], "fetchedAt": now.isoformat(),
                   "status": "ok", "rawCount": 0, "acceptedCount": 0, "rejected": []}
         try:
-            raw = fetch(source)
-            candidates = parse_feed(raw, source, fetched_at=now)
+            api_fetcher = api_fetchers.get(source["sourceId"])
+            if api_fetcher is not None:
+                candidates = api_fetcher(source, now=now)
+            else:
+                raw = fetch(source)
+                candidates = parse_feed(raw, source, fetched_at=now)
             record["rawCount"] = len(candidates)
             for candidate in candidates:
                 errors = validate_candidate(candidate, sources, now=now)
