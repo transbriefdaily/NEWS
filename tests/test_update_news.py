@@ -118,19 +118,29 @@ class DiscoverFallbackTests(unittest.TestCase):
 class GeminiModelPriorityTests(unittest.TestCase):
     """2026-12-27 晚間探針實測修正：gemini-2.5-flash-lite 在本專案呼叫回 404（Google 限制
     2.5 僅供舊用戶），第一優先改為實測 HTTP 200 的 gemini-3.5-flash-lite；2.5 移到名單
-    最後作後備，其餘相對順序不變（Actions Run 52110846689）。"""
+    最後作後備（Actions Run 52110846689）。
+    2026-12-28 站主決策（帳單核對）：輪替只保留 Lite 級便宜模型，高價模型
+    （gemini-4-hydrogen、gemini-3.8-flash、gemini-3.6-flash、gemini-3-flash-preview、
+    gemini-flash-latest）全數移除，探索後備路徑也不得把它們加回來。"""
 
     ORIGINAL_BACKUPS = (
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-4-hydrogen",
         "gemini-flash-lite-latest",
         "gemini-3.1-flash-lite-preview",
         "gemini-3.1-flash-lite",
-        "gemini-flash-latest",
-        "gemini-3-flash-preview",
         "gemini-2.5-flash-lite",
     )
+
+    EXPENSIVE_MODELS = (
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-4-hydrogen",
+        "gemini-flash-latest",
+        "gemini-3-flash-preview",
+    )
+
+    def test_builtin_excludes_expensive_models(self):
+        for name in self.EXPENSIVE_MODELS:
+            self.assertNotIn(name, un.BUILTIN_GEMINI_MODELS)
 
     def test_builtin_first_is_35_flash_lite(self):
         self.assertEqual(un.BUILTIN_GEMINI_MODELS[0], "gemini-3.5-flash-lite")
@@ -154,7 +164,31 @@ class GeminiModelPriorityTests(unittest.TestCase):
                 model = un.discover_model_v1beta("fake-key")
         self.assertEqual(model, "gemini-3.5-flash-lite")
         self.assertEqual(un.DISCOVERED_MODELS[0], "gemini-3.5-flash-lite")
-        self.assertEqual(un.DISCOVERED_MODELS[1:], ["gemini-3.8-flash", "gemini-2.5-flash-lite"])
+        # gemini-3.8-flash 在 API 清單裡也不得進輪替（2026-12-28 Lite-only 決策）。
+        self.assertEqual(un.DISCOVERED_MODELS[1:], ["gemini-2.5-flash-lite"])
+
+    def test_discovery_backup_adds_only_lite_models(self):
+        payload = {"models": [
+            {"name": "models/gemini-3.5-flash-lite",
+             "supportedGenerationMethods": ["generateContent"]},
+            {"name": "models/gemini-3.8-flash",
+             "supportedGenerationMethods": ["generateContent"]},
+            {"name": "models/gemini-flash-latest",
+             "supportedGenerationMethods": ["generateContent"]},
+            {"name": "models/gemini-3.1-flash-lite",
+             "supportedGenerationMethods": ["generateContent"]},
+            {"name": "models/gemini-9.9-flash-lite",
+             "supportedGenerationMethods": ["generateContent"]},
+        ]}
+        with mock.patch.dict("os.environ", {}, clear=False):
+            import os
+            os.environ.pop("GEMINI_MODEL", None)
+            with mock.patch.object(un, "_request_json", return_value=payload):
+                un.discover_model_v1beta("fake-key")
+        for name in self.EXPENSIVE_MODELS:
+            self.assertNotIn(name, un.DISCOVERED_MODELS)
+        # 名單外的 Lite 模型仍可經後備路徑加入，維持新 Lite 上線時的可用性。
+        self.assertIn("gemini-9.9-flash-lite", un.DISCOVERED_MODELS)
 
 
 class CheckBuildTests(unittest.TestCase):
