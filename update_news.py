@@ -127,6 +127,17 @@ STOCKPILE_JSON_PATH = (
     (PUBLIC_DIR / "stockpile.json") if (PUBLIC_DIR / "stockpile.json").exists() else (ROOT_DIR / "stockpile.json")
 )
 
+# 預排發布「準備模式」（2026-12-27）：環境變數 TRANSBRIEF_DATA_DIR 指定時，
+# 三個資料檔改讀寫該目錄——成品先在暫存區產生並驗證，通過後才由
+# prepare_edition.py 收進 pending/ 待發區；正式版檔案完全不碰。
+# 一鍵停發仍看 repo 根目錄（safeguards.kill_switch_on(ROOT_DIR)），不受影響。
+_DATA_DIR_OVERRIDE = os.environ.get("TRANSBRIEF_DATA_DIR", "").strip()
+if _DATA_DIR_OVERRIDE:
+    _DATA_DIR = Path(_DATA_DIR_OVERRIDE)
+    NEWS_JSON_PATH = _DATA_DIR / "news.json"
+    ARCHIVE_JSON_PATH = _DATA_DIR / "news_archive.json"
+    STOCKPILE_JSON_PATH = _DATA_DIR / "stockpile.json"
+
 # 連結網域白名單：只控制原文連結可指向哪些網域，不代表授權狀態。
 # 授權分級見 SOURCE_LICENSE_METADATA；紅燈來源已於 2026-12-24 移除
 # （RNZ、BBC、ABC Australia、澳洲衛生部、巴西 gov.br）；
@@ -3688,7 +3699,10 @@ def main() -> int:
         _report = edition_ops.daily_trial_report(today_str, _records)
         news_payload["dailyTrialReport"] = _report
         atomic_write_json(NEWS_JSON_PATH, news_payload)
-        (ROOT_DIR / "trial_daily_report.md").write_text(_report, encoding="utf-8")
+        # 準備模式（TRANSBRIEF_DATA_DIR）不寫 repo 根目錄的試運日報：
+        # 成品尚未上線，日報依待發存檔另行處理，避免未上線先留紀錄。
+        if not _DATA_DIR_OVERRIDE:
+            (ROOT_DIR / "trial_daily_report.md").write_text(_report, encoding="utf-8")
     except Exception as exc:  # 日報失敗不擋出刊（穩定優先）
         print(f"WARN: 試運日報產生失敗（不影響出刊）：{exc}")
 
