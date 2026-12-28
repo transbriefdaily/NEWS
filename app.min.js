@@ -230,11 +230,32 @@
           if (e && e.name === 'AbortError' && Date.now() - started > 300) return;
         }
       }
-      try {
-        if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(payload.url);
-        else { const ta=document.createElement('textarea'); ta.value=payload.url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
-        feedback('連結已複製');
-      } catch { feedback('複製失敗，請複製網址'); }
+      // 複製備援鏈（2026-12-28 復驗後補完）：Clipboard API「存在但被拒絕」
+      // 時不可直接宣告失敗——本站 App 內瀏覽器實測 writeText 被拒，但點擊
+      // 手勢內的同步 execCommand('copy') 是另一條路。鏈條：writeText 成功
+      // →已複製；被拒→傳統 textarea 法；兩者皆敗→才顯示失敗訊息。
+      const legacyCopy = () => {
+        const ta = document.createElement('textarea');
+        ta.value = payload.url;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { ta.setSelectionRange(0, ta.value.length); } catch {}
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch { ok = false; }
+        ta.remove();
+        return ok;
+      };
+      let copied = false;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try { await navigator.clipboard.writeText(payload.url); copied = true; }
+        catch { copied = legacyCopy(); }
+      } else {
+        copied = legacyCopy();
+      }
+      feedback(copied ? '連結已複製' : '複製失敗，請複製網址');
     });
   });
 })();
