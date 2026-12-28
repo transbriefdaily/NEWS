@@ -210,11 +210,13 @@ class AlignCatalog20261227Test(unittest.TestCase):
         # 2026-12-28 擴池第三批：boca＋jma 先行收錄於新手版（驗證版
         # 同步不在該批，比照 cwa 先例），總數 23 -> 25、台灣 14 -> 15、
         # 國際 9 -> 10。
+        # 同日第二批・批次 A：國際 +7 先行收錄於新手版（驗證版同步
+        # 另案），總數 25 -> 32、國際 10 -> 17、台灣維持 15。
         ids = [s["id"] for s in un.SOURCE_CATALOG]
-        self.assertEqual(len(ids), 25)
+        self.assertEqual(len(ids), 32)
         taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
         self.assertEqual(len(taiwan), 15)
-        self.assertEqual(len(ids) - len(taiwan), 10)
+        self.assertEqual(len(ids) - len(taiwan), 17)
         self.assertIn("cwa", ids)
         self.assertIn("boca", ids)
         self.assertIn("jma", ids)

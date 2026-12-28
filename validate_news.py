@@ -40,6 +40,11 @@ APPROVED_SOURCE_HOSTS = {
     "motc.gov.tw", "moi.gov.tw", "fsc.gov.tw", "cbc.gov.tw",
     "cdc.gov.tw", "mof.gov.tw", "cwa.gov.tw", "mod.go.jp",
     "boca.gov.tw", "data.jma.go.jp",
+    # 2026-12-28 batch 2A (all green): MLIT/MHLW/CAA (PDL 1.0),
+    # ECDC (own copyright), FDA/CPSC (public domain), FSA (OGL v3.0;
+    # story links are the alerts.food.gov.uk alert pages).
+    "mlit.go.jp", "mhlw.go.jp", "caa.go.jp", "ecdc.europa.eu",
+    "fda.gov", "cpsc.gov", "alerts.food.gov.uk",
     "nasa.gov", "noaa.gov", "state.gov", "dol.gov",
     "beehive.govt.nz", "gov.uk", "globalvoices.org",
 }
