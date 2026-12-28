@@ -89,6 +89,76 @@ def discover_models(api_key: str) -> list[str]:
     ordered += [m for m in supported if m not in ordered and "flash-lite" in m.lower()]
     return ordered or list(PREFERRED)
 
+def _probe_list_models(api_key: str, version: str) -> list[str]:
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/{version}/models?pageSize=1000",
+        headers={"x-goog-api-key": api_key})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            payload = json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return []
+    names = []
+    for item in payload.get("models", []):
+        if "generateContent" not in item.get("supportedGenerationMethods", []):
+            continue
+        name = str(item.get("name", "")).removeprefix("models/").strip()
+        if name:
+            names.append(name)
+    return names
+
+def _probe_call(api_key: str, version: str, model: str) -> int:
+    """最小 generateContent 實測：回 HTTP 狀態碼，網路層失敗回 0。"""
+    url = (f"https://generativelanguage.googleapis.com/{version}"
+           f"/models/{model}:generateContent")
+    body = {"contents": [{"parts": [{"text": "OK"}]}],
+            "generationConfig": {"maxOutputTokens": 8}}
+    req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"),
+                                 headers={"x-goog-api-key": api_key,
+                                          "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception:
+        return 0
+
+def run_probe(out: Path) -> dict:
+    """模型可用狀態探針（2026-12-28 站主批准）：ListModels 列得到 ≠ 呼叫得到
+    （Google 官方論壇證實目錄不顯示專案層級資格），且可用狀態會隨 Google 的
+    退役／改版／資格調整變動——2026-12-27 晚間探針與 2026-12-28 中午實跑的
+    結果正好相反即為實例。逐支以最小呼叫實測 v1beta 與 v1 兩條路徑；
+    候選 = PREFERRED ＋ 兩版目錄裡額外的 flash-lite 模型。"""
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if not api_key:
+        summary = {"step": "probe", "passed": False, "error": "未設定 GEMINI_API_KEY"}
+        _write(out, "probe.json", summary)
+        return summary
+    listed: dict[str, list[str]] = {}
+    candidates = list(PREFERRED)
+    for version in ("v1beta", "v1"):
+        names = _probe_list_models(api_key, version)
+        listed[version] = names
+        for name in names:
+            if "flash-lite" in name.lower() and name not in candidates:
+                candidates.append(name)
+    results = []
+    for model in candidates:
+        row = {"model": model,
+               "v1beta": _probe_call(api_key, "v1beta", model),
+               "v1": _probe_call(api_key, "v1", model),
+               "listed_v1beta": model in listed.get("v1beta", []),
+               "listed_v1": model in listed.get("v1", [])}
+        results.append(row)
+        print(f"PROBE {model} v1beta={row['v1beta']} v1={row['v1']} "
+              f"listed_v1beta={row['listed_v1beta']} listed_v1={row['listed_v1']}")
+    working = [r["model"] for r in results if r["v1beta"] == 200 or r["v1"] == 200]
+    summary = {"step": "probe", "passed": bool(working),
+               "results": results, "working": working}
+    _write(out, "probe.json", summary)
+    return summary
+
 def _cache_post(api_key: str):
     """主動快取建立用的 post 注入函式：回 (status, payload)，不 raise
     HTTP 狀態（建立失敗要轉成退路原因，不是例外）。金鑰只在這裡以
@@ -256,7 +326,7 @@ def run_prep(out: Path, start: date) -> dict:
 
 def main(argv=None):
     p=argparse.ArgumentParser()
-    p.add_argument("--mode",choices=("sources","gemini","drill","prep","all"),required=True)
+    p.add_argument("--mode",choices=("sources","gemini","drill","prep","all","probe"),required=True)
     p.add_argument("--edition-id",default="trial")
     p.add_argument("--out",default="trial-output")
     p.add_argument("--sources",default="v2/data/sources.json")
@@ -269,6 +339,7 @@ def main(argv=None):
     if a.mode in ("gemini","all"): results.append(run_gemini(out,a.sources,a.edition_id,a.history))
     if a.mode in ("drill","all"): results.append(run_drill(out))
     if a.mode in ("prep","all"): results.append(run_prep(out,start))
+    if a.mode == "probe": results.append(run_probe(out))
     print(json.dumps(results,ensure_ascii=False,indent=2))
     return 0
 if __name__=="__main__":
