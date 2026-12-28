@@ -142,6 +142,43 @@ class Batch2CatalogTest(unittest.TestCase):
         self.assertIn("mof", RR_TAIWAN_IDS)
         self.assertIn("mof", un.SOURCE_FALLBACK_GROUPS["taiwan"])
 
+    # 2026-12-28 擴池第三批：外交部領事事務局（台灣區）＋日本氣象廳
+    # （國際區），查證報告 2026-12-28-國際來源擴充查證-外交部領事局
+    # 與日本氣象廳.md，兩者皆綠燈。
+    def test_boca_taiwan_ids_synced(self):
+        self.assertIn("boca", un.TAIWAN_SOURCE_IDS)
+        self.assertIn("boca", RR_TAIWAN_IDS)
+        self.assertIn("boca", un.SOURCE_FALLBACK_GROUPS["taiwan"])
+        src = _source("boca")
+        self.assertEqual(src["url"], "https://www.boca.gov.tw/rss-56-1.xml")
+        self.assertEqual(src["region"], "TW")
+
+    def test_boca_hosts_whitelisted(self):
+        self.assertIn("www.boca.gov.tw", un.ALLOWED_SOURCE_HOSTS)
+        self.assertIn("boca.gov.tw", un.ALLOWED_SOURCE_HOSTS)
+        self.assertTrue(
+            un.source_host_matches("boca", "https://www.boca.gov.tw/cp-56-1.html"))
+
+    def test_jma_is_international(self):
+        self.assertNotIn("jma", un.TAIWAN_SOURCE_IDS)
+        self.assertNotIn("jma", RR_TAIWAN_IDS)
+        self.assertIn("jma", un.SOURCE_FALLBACK_GROUPS["asia"])
+        src = _source("jma")
+        self.assertEqual(src["fetch"], "jma_feed")
+        self.assertEqual(src["region"], "JP")
+        meta = un.license_metadata("jma")
+        self.assertEqual(meta["tier"], "green")
+        self.assertEqual(meta["action"], "publish")
+        self.assertIn("Public Data License", meta["license_name"])
+
+    def test_jma_hosts_whitelisted(self):
+        self.assertIn("www.data.jma.go.jp", un.ALLOWED_SOURCE_HOSTS)
+        self.assertIn("data.jma.go.jp", un.ALLOWED_SOURCE_HOSTS)
+        self.assertTrue(un.source_host_matches(
+            "jma", "https://www.data.jma.go.jp/developer/xml/data/x.xml"))
+        self.assertFalse(un.source_host_matches(
+            "jma", "https://example.com/developer/xml/data/x.xml"))
+
     def test_mof_hosts_whitelisted(self):
         self.assertIn("www.mof.gov.tw", un.ALLOWED_SOURCE_HOSTS)
         self.assertIn("mof.gov.tw", un.ALLOWED_SOURCE_HOSTS)
@@ -170,12 +207,20 @@ class AlignCatalog20261227Test(unittest.TestCase):
     def test_catalog_total_and_zones_match_v2(self):
         # 2026-12-27 遷移：氣象署（cwa）先行收錄於初手版（驗證版同步
         # 不在該批），總數 22 -> 23、台灣 13 -> 14、國際維持 9。
+        # 2026-12-28 擴池第三批：boca＋jma 先行收錄於新手版（驗證版
+        # 同步不在該批，比照 cwa 先例），總數 23 -> 25、台灣 14 -> 15、
+        # 國際 9 -> 10。
+        # 同日第二批・批次 A：國際 +7 先行收錄於新手版（驗證版同步
+        # 另案），總數 25 -> 32、國際 10 -> 17、台灣維持 15。
+        # 批次 B：國際 +3，總數 32 -> 35、國際 17 -> 20。
         ids = [s["id"] for s in un.SOURCE_CATALOG]
-        self.assertEqual(len(ids), 23)
+        self.assertEqual(len(ids), 35)
         taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
-        self.assertEqual(len(taiwan), 14)
-        self.assertEqual(len(ids) - len(taiwan), 9)
+        self.assertEqual(len(taiwan), 15)
+        self.assertEqual(len(ids) - len(taiwan), 20)
         self.assertIn("cwa", ids)
+        self.assertIn("boca", ids)
+        self.assertIn("jma", ids)
 
     def test_wikinews_fully_removed(self):
         ids = {s["id"] for s in un.SOURCE_CATALOG}

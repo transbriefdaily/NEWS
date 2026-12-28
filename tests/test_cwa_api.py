@@ -177,11 +177,17 @@ class CwaCatalogTest(unittest.TestCase):
             {"sourceId": "cwa", "region": "TW"}), "taiwan")
 
     def test_catalog_totals(self):
+        # 2026-12-28 擴池第三批：boca（台灣）＋jma（國際）加入，
+        # 總數 23 -> 25、台灣 14 -> 15、國際 9 -> 10。
+        # 同日第二批・批次 A：國際 +7（mlit/mhlw/caa_jp/ecdc/fda/
+        # cpsc/fsa），總數 25 -> 32、國際 10 -> 17、台灣維持 15。
+        # 批次 B：國際 +3（treasury/mof_jp/ecb），總數 32 -> 35、
+        # 國際 17 -> 20。
         ids = [s["id"] for s in un.SOURCE_CATALOG]
-        self.assertEqual(len(ids), 23)
+        self.assertEqual(len(ids), 35)
         taiwan = [i for i in ids if i in un.TAIWAN_SOURCE_IDS]
-        self.assertEqual(len(taiwan), 14)
-        self.assertEqual(len(ids) - len(taiwan), 9)
+        self.assertEqual(len(taiwan), 15)
+        self.assertEqual(len(ids) - len(taiwan), 20)
 
     def test_public_hosts_whitelisted_api_host_not(self):
         for host in ("www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw"):

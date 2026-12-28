@@ -73,12 +73,17 @@ class LicenseCleanupTest(unittest.TestCase):
         # 2026-12-27 遷移：氣象署（cwa）先行收錄於初手版（綠燈，OGDL
         # 第 1 版；驗證版同步不在該批），目錄改為 23 來源、綠 18／黃 5；
         # 黃燈集合與其餘燈號仍與驗證版登錄一致。
+        # 2026-12-28 擴池第三批：領事局（boca，OGDL 第 1 版）與日本
+        # 氣象廳（jma，Public Data License 1.0）收錄於新手版（驗證版
+        # 同步不在該批，比照 cwa 先例），目錄改為 25 來源、綠 20／黃 5。
         tiers = {s["id"]: un.license_tier(s["id"]) for s in un.SOURCE_CATALOG}
-        self.assertEqual(len(tiers), 23)
+        self.assertEqual(len(tiers), 35)
         yellow = {sid for sid, t in tiers.items() if t == "yellow"}
-        self.assertEqual(yellow, {"moa", "mol", "nstc", "nasa", "beehive"})
-        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 18)
+        self.assertEqual(yellow, {"moa", "mol", "nstc", "nasa", "beehive", "ecb"})
+        self.assertEqual(sum(1 for t in tiers.values() if t == "green"), 29)
         self.assertEqual(tiers["cwa"], "green")
+        self.assertEqual(tiers["boca"], "green")
+        self.assertEqual(tiers["jma"], "green")
 
     def test_attribution_texts(self):
         tw, tw_url = un.source_license({

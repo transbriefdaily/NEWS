@@ -35,7 +35,7 @@ TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 DISCOVERED_MODELS: list[str] = []
 MAX_FALLBACK_STORIES = 6  # 補位工具函式上限（防護用）；2026-12-26 彈性門檻起，正式出刊路徑不再以歷史舊稿補位湊數，改以每區最低 ZONE_STORY_MIN 則判定
 TAIWAN_SOURCE_IDS = {"tw_ey", "moea", "nstc", "moa", "mol", "mohw", "moe",
-                     "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa"}
+                     "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa", "boca"}
 TAIWAN_CANDIDATE_RESERVE = 12  # 台灣候選保留配額，不被 42 則總上限截斷
 SOURCE_EN_NAMES = {
     "tw_ey": "Executive Yuan", "moea": "Ministry of Economic Affairs",
@@ -49,6 +49,18 @@ SOURCE_EN_NAMES = {
     "dol": "U.S. Department of Labor", "govuk": "United Kingdom Government",
     "global_voices": "Global Voices",
     "beehive": "New Zealand Government",
+    "boca": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+    "jma": "Japan Meteorological Agency",
+    "mlit": "Ministry of Land, Infrastructure, Transport and Tourism",
+    "mhlw": "Ministry of Health, Labour and Welfare",
+    "caa_jp": "Consumer Affairs Agency",
+    "ecdc": "European Centre for Disease Prevention and Control",
+    "fda": "U.S. Food and Drug Administration",
+    "cpsc": "U.S. Consumer Product Safety Commission",
+    "fsa": "Food Standards Agency",
+    "treasury": "U.S. Department of the Treasury",
+    "mof_jp": "Ministry of Finance",
+    "ecb": "European Central Bank",
 }
 SOURCE_ZH_NAMES = {
     "tw_ey": "行政院", "moea": "經濟部", "nstc": "國家科學及技術委員會",
@@ -58,6 +70,13 @@ SOURCE_ZH_NAMES = {
     "noaa": "美國國家海洋暨大氣總署", "dol": "美國勞工部",
     "govuk": "英國政府", "global_voices": "全球之聲",
     "beehive": "紐西蘭政府",
+    "boca": "外交部領事事務局", "jma": "日本氣象廳",
+    "mlit": "日本國土交通省", "mhlw": "日本厚生勞動省",
+    "caa_jp": "日本消費者廳", "ecdc": "歐洲疾病預防控制中心",
+    "fda": "美國食品藥物管理局", "cpsc": "美國消費品安全委員會",
+    "fsa": "英國食品標準局",
+    "treasury": "美國財政部", "mof_jp": "日本財務省",
+    "ecb": "歐洲中央銀行",
 }
 
 def zone_of_story(story: dict) -> str:
@@ -128,6 +147,23 @@ ALLOWED_SOURCE_HOSTS: set[str] = {
     # 原文連結白名單（API 網址含金鑰，外洩即出事）。
     "www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw",
     "www.mod.go.jp", "mod.go.jp",
+    # 2026-12-28 擴池第三批：領事局（boca.gov.tw）與日本氣象廳電文
+    # 主機（www.data.jma.go.jp；JMA 電文 XML 即官方原文文件、網址不含
+    # 任何金鑰，與 CWA API 主機的情形不同，得列入原文連結白名單）。
+    "www.boca.gov.tw", "boca.gov.tw",
+    "www.data.jma.go.jp", "data.jma.go.jp",
+    # 2026-12-28 擴池第二批・批次 A 七源的原文主機（FSA 警示頁在
+    # alerts.food.gov.uk；CPSC 召回內頁在 www.cpsc.gov）。
+    "www.mlit.go.jp", "mlit.go.jp",
+    "www.mhlw.go.jp", "mhlw.go.jp",
+    "www.caa.go.jp", "caa.go.jp",
+    "www.ecdc.europa.eu", "ecdc.europa.eu",
+    "www.fda.gov", "fda.gov",
+    "www.cpsc.gov", "cpsc.gov",
+    "alerts.food.gov.uk",
+    "home.treasury.gov", "treasury.gov",
+    "www.mof.go.jp", "mof.go.jp",
+    "www.ecb.europa.eu", "ecb.europa.eu",
     "www.dol.gov", "dol.gov",
     "www.gov.uk", "gov.uk",
     "globalvoices.org", "www.globalvoices.org", "zht.globalvoices.org",
@@ -190,18 +226,43 @@ SOURCE_CATALOG: list[dict[str, str]] = [
     # url 欄位是 API 基底網址（不含金鑰），只作抓取用，不是原文連結。
     {"id": "cwa", "name": "中央氣象署", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://opendata.cwa.gov.tw/api/v1/rest/datastore", "fetch": "cwa_api"},
     {"id": "japan_mod", "name": "日本防衛省", "category": "diplomacy", "region": "JP", "continent": "Asia", "url": "https://www.mod.go.jp/js/press/index-en.html", "fetch": "html_list", "list_style": "japan_mod"},
+    # Added 2026-12-28（擴池第三批，站主批准；授權查證報告
+    # 2026-12-28-國際來源擴充查證-外交部領事局與日本氣象廳.md）：
+    # 領事局補「台灣旅客」官方角度（各國天災／安全警示），OGDL 第 1 版
+    # 綠燈、標準 RSS；JMA 補日本天災第一手（大雪／颱風／地震／火山），
+    # Public Data License 1.0 綠燈，走專用 fetch=jma_feed（只走官方
+    # XML feed、只轉述不自發警報、日文由編輯端翻譯整理，條件見解析器）。
+    {"id": "boca", "name": "外交部領事事務局", "category": "taiwan", "region": "TW", "continent": "Asia", "url": "https://www.boca.gov.tw/rss-56-1.xml"},
+    {"id": "jma", "name": "日本氣象廳", "category": "science", "region": "JP", "continent": "Asia", "url": "https://www.data.jma.go.jp/developer/xml/feed/extra_l.xml", "fetch": "jma_feed"},
+    # 國際擴充第二批・批次 A（2026-12-28 站主核准，查證報告同日）：先補
+    # 交通／氣象／健康食安盲區。DOT 與 KMA 實測抓取路線受阻（Akamai 403／
+    # 列表頁需 JS），證據與後續路線寫在批次報告，不在本批硬上。
+    {"id": "mlit", "name": "日本國土交通省", "category": "world", "region": "JP", "continent": "Asia", "url": "https://www.mlit.go.jp/report/press/index.html", "fetch": "html_list", "list_style": "mlit"},
+    {"id": "mhlw", "name": "日本厚生勞動省", "category": "science", "region": "JP", "continent": "Asia", "url": "https://www.mhlw.go.jp/stf/news.rdf"},
+    {"id": "caa_jp", "name": "日本消費者廳", "category": "world", "region": "JP", "continent": "Asia", "url": "https://www.caa.go.jp/notice/release/", "fetch": "html_list", "list_style": "caa"},
+    {"id": "ecdc", "name": "歐洲疾病預防控制中心", "category": "science", "region": "EU", "continent": "Europe", "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed"},
+    {"id": "fda", "name": "美國食品藥物管理局", "category": "science", "region": "US", "continent": "North America", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml"},
+    {"id": "cpsc", "name": "美國消費品安全委員會", "category": "world", "region": "US", "continent": "North America", "url": "https://www.saferproducts.gov/RestWebServices/Recall", "fetch": "cpsc_api"},
+    {"id": "fsa", "name": "英國食品標準局", "category": "science", "region": "GB", "continent": "Europe", "url": "https://data.food.gov.uk/food-alerts/id?_sort=-created&_limit=20", "fetch": "fsa_api"},
+    # 國際擴充第二批・批次 B（2026-12-28 站主核准）：財經三源。美國
+    # 財政部查證報告所列 RSS 已 404，改用官方新聞稿列表頁（實測結構
+    # 驗證）；法國政府 info.gouv.fr 對資料中心抓取回 403，與 DOT／KMA
+    # 同列待議，不在本批。
+    {"id": "treasury", "name": "美國財政部", "category": "economy", "region": "US", "continent": "North America", "url": "https://home.treasury.gov/news/press-releases", "fetch": "html_list", "list_style": "treasury"},
+    {"id": "mof_jp", "name": "日本財務省", "category": "economy", "region": "JP", "continent": "Asia", "url": "https://www.mof.go.jp/english/news.rss"},
+    {"id": "ecb", "name": "歐洲中央銀行", "category": "economy", "region": "EU", "continent": "Europe", "url": "https://www.ecb.europa.eu/rss/press.xml"},
 ]
 
 
 # 每個編輯區塊都有替補順序；某來源 403、逾時或 XML 失敗，就繼續下一個。
 SOURCE_FALLBACK_GROUPS: dict[str, list[str]] = {
     "taiwan": ["tw_ey", "moea", "mol", "mohw", "moe", "nstc", "moa",
-               "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa"],
-    "asia": ["japan_mod"],
+               "motc", "moi", "fsc", "cbc", "cdc", "mof", "cwa", "boca"],
+    "asia": ["japan_mod", "jma", "mlit", "mhlw", "caa_jp", "mof_jp"],
     "china": ["global_voices"],
-    "europe": ["govuk", "eu_commission", "global_voices"],
+    "europe": ["govuk", "eu_commission", "ecdc", "fsa", "ecb", "global_voices"],
     "africa": ["global_voices"],
-    "north_america": ["state_dept", "noaa", "dol", "nasa"],
+    "north_america": ["state_dept", "noaa", "dol", "nasa", "fda", "cpsc", "treasury"],
     "south_america": ["global_voices"],
     "oceania": ["beehive", "global_voices"],
 }
@@ -225,10 +286,49 @@ SOURCE_LICENSE_METADATA: dict[str, dict[str, str]] = {
     # 2026-12-27 收錄：氣象署開放資料平臺使用規範明文依政府資料開放
     # 授權條款第 1 版釋出（可商用、需顯名聲明），查證確認綠燈。
     "cwa": dict(_TW_LICENSE),
+    # 2026-12-28 擴池第三批：領事局同政府資料開放授權條款第 1 版
+    # （官網政府網站資料開放宣告），查證確認綠燈。
+    "boca": dict(_TW_LICENSE),
     # 日本政府標準利用規約第 2.0 版：明文可商用、可翻譯改作、須標示
     # 來源，與 CC BY 4.0 相容（2026-12-26 查證 mod.go.jp/en/notice.html）。
     "japan_mod": {"tier": "green", "license_name": "日本政府標準利用規約第2.0版（與 CC BY 4.0 相容）",
                   "license_url": "https://www.mod.go.jp/en/notice.html", "action": "publish"},
+    # 2026-12-28 擴池第三批：JMA 依 Public Data License 1.0（日本政府
+    # 標準利用規約，與 CC BY 4.0 相容）釋出，可商用、可翻譯改作、須標示
+    # 出處並註明經編輯整理（查證報告 2026-12-28）。使用條件（規約與
+    # 日本氣象業務法的界線，非授權打折）：警報只能轉述「日本氣象廳
+    # 發布」、不得以本站名義自發警報或預報；只走官方 XML feed、不爬
+    # JMA 網站；機關標誌不在授權範圍（本站不用來源 logo，無影響）。
+    "jma": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+            "license_url": "https://www.jma.go.jp/jma/en/copyright.html", "action": "publish"},
+    # 2026-12-28 擴池第二批・批次 A（查證報告同日）：交通／健康食安
+    # 盲區七源，全綠燈（逐一對官方條款查證）。
+    "mlit": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+             "license_url": "https://www.mlit.go.jp/link.html", "action": "publish"},
+    "mhlw": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+             "license_url": "https://www.mhlw.go.jp/chosakuken/index.html", "action": "publish"},
+    "caa_jp": {"tier": "green", "license_name": "Public Data License 1.0（日本消費者廳利用規約，與 CC BY 4.0 相容；規約列明之第三方內容除外）",
+               "license_url": "https://www.caa.go.jp/terms_of_use/", "action": "publish"},
+    "ecdc": {"tier": "green", "license_name": "ECDC Copyright（自有版權內容可複製、改作、散布，須標示來源；第三方素材除外）",
+             "license_url": "https://www.ecdc.europa.eu/en/copyrightInformation", "action": "publish"},
+    "fda": {"tier": "green", "license_name": "Public domain（FDA 自製內容；公司代發公告只取事實、內文自寫）",
+            "license_url": "https://www.fda.gov/about-fda/about-website/website-policies", "action": "publish"},
+    "cpsc": {"tier": "green", "license_name": "Public information（CPSC 網頁文字與召回公告可自由複製散布，須標示來源）",
+             "license_url": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy", "action": "publish"},
+    "fsa": {"tier": "green", "license_name": "Open Government Licence v3.0（限文字與數據）",
+            "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "action": "publish"},
+    # 2026-12-28 擴池第二批・批次 B（查證報告同日）：財經三源。
+    "treasury": {"tier": "green", "license_name": "Public domain（17 U.S.C. §105 聯邦雇員職務作品；第三方素材與徽章除外）",
+                 "license_url": "https://home.treasury.gov/subfooter/site-policies-and-notices", "action": "publish"},
+    "mof_jp": {"tier": "green", "license_name": "Public Data License 1.0（日本政府標準利用規約，與 CC BY 4.0 相容）",
+               "license_url": "https://www.mof.go.jp/english/notice.htm", "action": "publish"},
+    # ECB 黃燈：可用但條件多於標示出處——事實自寫、改作註記、收入
+    # 付費文件時須告知買方官網可免費取得、具名作者文件須事前書面
+    # 授權（本站不取具名文件）。故 action=facts_only。
+    "ecb": {"tier": "yellow", "license_name": "ECB Copyright（免費使用，須正確轉載並註明來源、改作須明示、付費文件另有告知義務）",
+            "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+            "action": "facts_only",
+            "note": "條件多於標示出處：事實自寫＋改作註記，具名作者文件不取用"},
     # 2026-12-25 複查降黃：網站開放宣告與 RSS 專頁非商業條款矛盾，
     # 強制自撰摘要；農業部宣告未明文採 OGDL，標示改網站資料開放宣告。
     "moa": {"tier": "yellow", "license_name": "農業部網站資料開放宣告",
@@ -341,6 +441,18 @@ SOURCE_ARTICLE_HOSTS: dict[str, set[str]] = {
     # 不在此列：故事連結絕不可是 API 網址。
     "cwa": {"www.cwa.gov.tw", "cwa.gov.tw", "scweb.cwa.gov.tw"},
     "japan_mod": {"www.mod.go.jp", "mod.go.jp"},
+    "boca": {"www.boca.gov.tw", "boca.gov.tw"},
+    "jma": {"www.data.jma.go.jp", "data.jma.go.jp"},
+    "mlit": {"www.mlit.go.jp", "mlit.go.jp"},
+    "mhlw": {"www.mhlw.go.jp", "mhlw.go.jp"},
+    "caa_jp": {"www.caa.go.jp", "caa.go.jp"},
+    "ecdc": {"www.ecdc.europa.eu", "ecdc.europa.eu"},
+    "fda": {"www.fda.gov", "fda.gov"},
+    "cpsc": {"www.cpsc.gov", "cpsc.gov"},
+    "fsa": {"alerts.food.gov.uk"},
+    "treasury": {"home.treasury.gov"},
+    "mof_jp": {"www.mof.go.jp", "mof.go.jp"},
+    "ecb": {"www.ecb.europa.eu", "ecb.europa.eu"},
     "nasa": {"www.nasa.gov", "nasa.gov"},
     "state_dept": {"www.state.gov", "state.gov"},
     "noaa": {"www.noaa.gov", "noaa.gov"},
@@ -590,17 +702,22 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
     items: list[dict[str, Any]] = []
     rss_items = root.findall(".//item")
     atom_entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
-    entries = rss_items if rss_items else atom_entries
+    # RSS 1.0（RDF，如日本厚生勞動省 news.rdf）：item 與欄位都在
+    # purl.org/rss/1.0 命名空間下，日期走 dc:date。
+    rss1_items = root.findall(".//{http://purl.org/rss/1.0/}item")
+    entries = rss_items if rss_items else (atom_entries if atom_entries else rss1_items)
 
     for entry in entries[:max_items]:
         title = _strip_html(
             entry.findtext("title")
             or entry.findtext("{http://www.w3.org/2005/Atom}title")
+            or entry.findtext("{http://purl.org/rss/1.0/}title")
             or ""
         )
         link = (
             entry.findtext("link")
             or (entry.find("{http://www.w3.org/2005/Atom}link").attrib.get("href") if entry.find("{http://www.w3.org/2005/Atom}link") is not None else "")
+            or entry.findtext("{http://purl.org/rss/1.0/}link")
             or entry.findtext("guid")
             or ""
         ).strip()
@@ -613,12 +730,14 @@ def fetch_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict
             entry.findtext("description")
             or entry.findtext("summary")
             or entry.findtext("{http://www.w3.org/2005/Atom}summary")
+            or entry.findtext("{http://purl.org/rss/1.0/}description")
             or ""
         )
         pub = (
             entry.findtext("pubDate")
             or entry.findtext("updated")
             or entry.findtext("{http://www.w3.org/2005/Atom}updated")
+            or entry.findtext("{http://purl.org/dc/elements/1.1/}date")
             or ""
         )
         if not title:
@@ -765,6 +884,44 @@ def parse_html_list_articles(source: dict[str, str], page_html: str, max_items: 
                 items.append(item)
             if len(items) >= max_items:
                 break
+    elif style == "mlit":
+        # 日本國土交通省當月報道發表頁（fetch 層已跟隨 index 的
+        # meta-refresh 轉址）：每列為「YYYY年M月D日」＋文章連結＋標題。
+        pattern = re.compile(
+            r"(\d{4})年(\d{1,2})月(\d{1,2})日.{0,300}?href=\"([^\"]+)\"[^>]*>([^<]{4,120})<", re.S)
+        for year, month, day, href, title in pattern.findall(page_html):
+            date_text = f"{int(year):04d}-{int(month):02d}-{int(day):02d}"
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "treasury":
+        # 美國財政部新聞稿列表（Drupal，屬性常無引號）：<time
+        # datetime=YYYY-MM-DDT...> 後接 <h3><a href=/news/press-
+        # releases/sbNNNN/>標題</a>；精選區與列表區可能重複同一則，
+        # 以網址去重。
+        pattern = re.compile(
+            r"<time datetime=\"?(\d{4}-\d{2}-\d{2})[^>]*>.*?<a href=\"?(/news/press-releases/[a-z0-9]+/?)(?:\"|\s|>)\"?[^>]*>([^<]+)</a>", re.S)
+        seen_urls: set[str] = set()
+        for date_text, href, title in pattern.findall(page_html):
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item and item["url"] not in seen_urls:
+                seen_urls.add(item["url"])
+                items.append(item)
+            if len(items) >= max_items:
+                break
+    elif style == "caa":
+        # 日本消費者廳報道發表年頁：<time datetime="YYYY-MM-DD"> 後接
+        # <a href="/notice/entry/<id>/" title="...">。
+        pattern = re.compile(
+            r"<time datetime=\"(\d{4}-\d{2}-\d{2})\"[^>]*>.*?<a href=\"(/notice/entry/\d+/)\" title=\"([^\"]*)\"", re.S)
+        for date_text, href, title in pattern.findall(page_html):
+            item = _html_list_item(source, _strip_html(title), href, date_text)
+            if item:
+                items.append(item)
+            if len(items) >= max_items:
+                break
     return items
 
 
@@ -772,6 +929,16 @@ def fetch_html_list_articles(source: dict[str, str], max_items: int = 5) -> list
     page_html = _fetch_url_text(source)
     if not page_html:
         return []
+    if source.get("list_style") == "mlit":
+        # 國土交通省 index 頁只有 meta-refresh 轉址到當月列表頁，
+        # 跟隨轉址再抓一次（跨月自動正確，不寫死月份）。
+        refresh = re.search(r'http-equiv="refresh" content="0;URL=([^"]+)"', page_html)
+        if refresh:
+            month_source = dict(source)
+            month_source["url"] = urllib.parse.urljoin(source["url"], refresh.group(1))
+            month_html = _fetch_url_text(month_source)
+            if month_html:
+                page_html = month_html
     items = parse_html_list_articles(source, page_html, max_items=max_items)
     if not items:
         print(f"SKIP: {source['name']} 列表頁解析不到新聞（版面變更或被擋），自動改用下一個替補來源")
@@ -1083,11 +1250,285 @@ def fetch_cwa_api_articles(source: dict[str, str], max_items: int = 5) -> list[d
     return items
 
 
+# 日本氣象廳（JMA）防災情報 XML feed（fetch=jma_feed，2026-12-28 收錄）。
+# 授權：Public Data License 1.0（綠燈，見 SOURCE_LICENSE_METADATA["jma"]）。
+# 三個使用條件落進本解析器：①警報只能轉述——候選標題一律冠
+# 「日本氣象廳發布：」，本站不以自己名義發警報／預報（比照氣象署
+# 「中央氣象署發布Ｘ」作法）；②只走官方 XML feed（長期版：每小時
+# 更新、含數日資料，漏抓可回補），不爬 JMA 網站；③feed 僅日文，
+# 候選保留日文原文供編輯端翻譯，發布時依授權標示出處並註明經
+# 編輯整理。量體極大（長期版隨時 feed 單檔數千則），故先以重大
+# 事件關鍵字＋48 小時內＋同標題只留最新一則收斂，再交選稿流程。
+JMA_FEED_URLS = (
+    "https://www.data.jma.go.jp/developer/xml/feed/extra_l.xml",
+    "https://www.data.jma.go.jp/developer/xml/feed/eqvol_l.xml",
+)
+JMA_MAJOR_KEYWORDS = (
+    "特別警報", "大雪", "暴風雪", "なだれ", "雪崩", "台風", "颱風",
+    "地震", "震度", "緊急地震速報", "津波", "火山", "噴火",
+    "大雨", "洪水", "浸水", "線状降水帯", "竜巻", "高潮", "土砂災害",
+)
+# 例行火山灰預報（每日定時、非事件）不收。
+JMA_ROUTINE_TITLES = {"降灰予報（定時）"}
+JMA_RECENT_HOURS = 48
+_ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
+
+
+def _jma_datetime(text: str) -> dt.datetime | None:
+    raw = (text or "").strip()
+    if not raw:
+        return None
+    try:
+        parsed = dt.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=dt.timezone.utc)
+    return parsed.astimezone(TZ_TPE)
+
+
+def _jma_item(source: dict[str, str], title: str, url: str,
+              description: str, published: dt.datetime) -> dict[str, Any] | None:
+    """Build one JMA candidate with gates equivalent to _cwa_item's.
+
+    不走 _normalize_article_url：電文文件的路徑以 .xml 結尾，會被通用
+    「feed 網址」正規式誤擋——但電文是單則官方文件、不是 feed。改以
+    等效門檻把關：https、主機須符 SOURCE_ARTICLE_HOSTS（data.jma.go.jp）、
+    不得等於 feed 本身的網址。
+    """
+    raw = html.unescape((url or "").strip())
+    if raw.startswith("http://"):
+        raw = "https://" + raw[len("http://"):]
+    if not title or not raw.startswith("https://") or raw in JMA_FEED_URLS:
+        return None
+    if not source_host_matches(source["id"], raw):
+        return None
+    return {
+        "sourceId": source["id"],
+        "sourceName": source["name"],
+        "category": source["category"],
+        "region": source["region"],
+        "continentHint": source.get("continent", ""),
+        "title": title,
+        "url": raw,
+        "description": (description or "")[:600],
+        "author": "",
+        "publishedAt": published.isoformat(),
+    }
+
+
+def parse_jma_feed(source: dict[str, str], xml_text: str,
+                   max_items: int = 5,
+                   now: dt.datetime | None = None) -> list[dict[str, Any]]:
+    """Parse one JMA Atom feed into major-event candidates.
+
+    Entries are warning/telegraph items: <title> is the product name,
+    <content> carries the headline in 【…】 plus the body text, <link>
+    points at the official telegraph XML (the story URL).  Filtering:
+    routine ashfall forecasts out, older than JMA_RECENT_HOURS out,
+    no major-event keyword out, same headline keeps only the newest.
+    """
+    now = now or dt.datetime.now(TZ_TPE)
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        return []
+    by_headline: dict[str, dict[str, Any]] = {}
+    for entry in root.findall("a:entry", _ATOM_NS):
+        title = (entry.findtext("a:title", default="", namespaces=_ATOM_NS) or "").strip()
+        if not title or title in JMA_ROUTINE_TITLES:
+            continue
+        published = _jma_datetime(entry.findtext("a:updated", default="", namespaces=_ATOM_NS) or "")
+        if published is None or now - published > dt.timedelta(hours=JMA_RECENT_HOURS):
+            continue
+        content = _strip_html(entry.findtext("a:content", default="", namespaces=_ATOM_NS) or "")
+        if not any(keyword in title or keyword in content for keyword in JMA_MAJOR_KEYWORDS):
+            continue
+        link_el = entry.find("a:link", _ATOM_NS)
+        url = (link_el.get("href") if link_el is not None else "") or \
+            (entry.findtext("a:id", default="", namespaces=_ATOM_NS) or "")
+        headline_match = re.search(r"【([^】]+)】", content)
+        headline = headline_match.group(1).strip() if headline_match else title
+        # 條件①：只能轉述——標題冠上發布機關，本站不自發警報。
+        item = _jma_item(source, f"日本氣象廳發布：{headline}", url,
+                         content, published)
+        if item is None:
+            continue
+        previous = by_headline.get(headline)
+        if previous is None or item["publishedAt"] > previous["publishedAt"]:
+            by_headline[headline] = item
+    items = sorted(by_headline.values(),
+                   key=lambda entry: entry["publishedAt"], reverse=True)
+    return items[:max_items]
+
+
+def _fetch_jma_xml(url: str) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "application/atom+xml, application/xml, text/xml, */*",
+        },
+    )
+    for attempt in range(1, 3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw = resp.read()
+                if raw[:2] == b"\x1f\x8b" or "gzip" in (resp.headers.get("Content-Encoding") or ""):
+                    raw = gzip.decompress(raw)
+            return raw.decode("utf-8", errors="replace")
+        except Exception as exc:  # 單一 feed 失敗不拖垮另一個 feed
+            print(f"RETRY: 日本氣象廳 feed 第 {attempt}/2 次失敗（{exc}）：{url}")
+            time.sleep(2)
+    return ""
+
+
+def fetch_jma_feed_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    for feed_url in JMA_FEED_URLS:
+        xml_text = _fetch_jma_xml(feed_url)
+        if not xml_text:
+            continue
+        for item in parse_jma_feed(source, xml_text, max_items=max_items):
+            if item["url"] not in seen_urls:
+                seen_urls.add(item["url"])
+                items.append(item)
+    items.sort(key=lambda entry: entry["publishedAt"], reverse=True)
+    items = items[:max_items]
+    if not items:
+        print(f"SKIP: {source['name']} 目前無符合門檻（重大關鍵字／{JMA_RECENT_HOURS} 小時內）的內容，自動改用下一個替補來源")
+    return items
+
+
+# --- CPSC 召回 API 與 FSA 警示 API（2026-12-28 擴池第二批・批次 A） ---
+# 兩者皆為免金鑰 JSON API。CPSC 全量回應達數十 MB，必須帶日期窗口
+# （滾動 14 天）；故事連結用 API 回傳的 cpsc.gov 召回內頁，不用 API
+# 網址。FSA 列表端點在 data.food.gov.uk（只作後台抓取），故事連結
+# 用每筆的 alertURL（alerts.food.gov.uk 警示頁）。
+CPSC_RECALL_WINDOW_DAYS = 14
+
+
+def _api_item(source: dict[str, str], title: str, url: str,
+              description: str, published: str) -> dict[str, Any] | None:
+    safe_url = _normalize_article_url(url)
+    if not title or not safe_url or not source_host_matches(source["id"], safe_url):
+        return None
+    return {
+        "sourceId": source["id"],
+        "sourceName": source["name"],
+        "category": source["category"],
+        "region": source["region"],
+        "continentHint": source.get("continent", ""),
+        "title": title,
+        "url": safe_url,
+        "description": description[:600],
+        "author": "",
+        "publishedAt": _parse_date(published).isoformat(),
+    }
+
+
+def fetch_cpsc_api_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    end = dt.datetime.now(dt.timezone.utc)
+    start = end - dt.timedelta(days=CPSC_RECALL_WINDOW_DAYS)
+    query = urllib.parse.urlencode({
+        "format": "json",
+        "RecallDateStart": start.strftime("%Y-%m-%d"),
+        "RecallDateEnd": end.strftime("%Y-%m-%d"),
+    })
+    req = urllib.request.Request(
+        f"{source['url']}?{query}",
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        rows = _request_json(req, timeout=30)
+    except Exception as exc:
+        print(f"SKIP: {source['name']} API 抓取失敗（{type(exc).__name__}），自動改用下一個替補來源")
+        return []
+    if not isinstance(rows, list):
+        print(f"SKIP: {source['name']} API 回傳格式不符（非陣列），自動改用下一個替補來源")
+        return []
+    rows.sort(key=lambda row: str(row.get("RecallDate") or ""), reverse=True)
+    items: list[dict[str, Any]] = []
+    for row in rows:
+        item = _api_item(
+            source,
+            _strip_html(str(row.get("Title") or "")),
+            str(row.get("URL") or ""),
+            _strip_html(str(row.get("Description") or "")),
+            str(row.get("RecallDate") or ""),
+        )
+        if item:
+            items.append(item)
+        if len(items) >= max_items:
+            break
+    if not items:
+        print(f"SKIP: {source['name']} 近 {CPSC_RECALL_WINDOW_DAYS} 天無召回資料，自動改用下一個替補來源")
+    return items
+
+
+def fetch_fsa_api_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
+    req = urllib.request.Request(
+        source["url"],
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; TransBrief/1.0; +https://transbriefdaily.github.io/NEWS/)",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        data = _request_json(req, timeout=30)
+    except Exception as exc:
+        print(f"SKIP: {source['name']} API 抓取失敗（{type(exc).__name__}），自動改用下一個替補來源")
+        return []
+    rows = data.get("items") if isinstance(data, dict) else None
+    if not isinstance(rows, list):
+        print(f"SKIP: {source['name']} API 回傳格式不符（無 items），自動改用下一個替補來源")
+        return []
+    items: list[dict[str, Any]] = []
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        desc_parts: list[str] = []
+        problems = row.get("problem") or []
+        if problems and isinstance(problems[0], dict):
+            risk = problems[0].get("riskStatement")
+            if risk:
+                desc_parts.append(str(risk))
+        products = row.get("productDetails") or []
+        names = [str(p.get("productName")) for p in products
+                 if isinstance(p, dict) and p.get("productName")]
+        if names:
+            desc_parts.append("Products: " + ", ".join(names[:3]))
+        item = _api_item(
+            source,
+            _strip_html(str(row.get("shortTitle") or row.get("title") or "")),
+            str(row.get("alertURL") or ""),
+            _strip_html(" ".join(desc_parts)),
+            str(row.get("created") or ""),
+        )
+        if item:
+            items.append(item)
+        if len(items) >= max_items:
+            break
+    if not items:
+        print(f"SKIP: {source['name']} API 無可用警示，自動改用下一個替補來源")
+    return items
+
+
 def fetch_source_articles(source: dict[str, str], max_items: int = 5) -> list[dict[str, Any]]:
     if source.get("fetch") == "html_list":
         return fetch_html_list_articles(source, max_items=max_items)
     if source.get("fetch") == "cwa_api":
         return fetch_cwa_api_articles(source, max_items=max_items)
+    if source.get("fetch") == "jma_feed":
+        return fetch_jma_feed_articles(source, max_items=max_items)
+    if source.get("fetch") == "cpsc_api":
+        return fetch_cpsc_api_articles(source, max_items=max_items)
+    if source.get("fetch") == "fsa_api":
+        return fetch_fsa_api_articles(source, max_items=max_items)
     return fetch_feed_articles(source, max_items=max_items)
 
 
