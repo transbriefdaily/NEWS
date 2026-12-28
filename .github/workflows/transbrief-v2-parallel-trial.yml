@@ -34,6 +34,7 @@ jobs:
         if: inputs.mode != 'simulate' && inputs.mode != 'trial'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
         run: PYTHONPATH=v2 python3 -m transbrief_v2.real_trial --mode "${{ inputs.mode }}" --edition-id "${{ inputs.edition_id }}" --out trial-output
       - name: Write trial record output
         if: inputs.mode == 'simulate' || inputs.mode == 'trial'
