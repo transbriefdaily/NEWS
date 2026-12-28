@@ -306,11 +306,24 @@ def run_prepare(root: Path, date_str: str, slot: str, *,
         base_hashes[name] = sha256_file(target) if target.exists() else None
 
     staging = Path(tempfile.mkdtemp(prefix="transbrief_prepare_"))
+    # 內部暫存區（holding/holding.json，2026-12-28 新增）：不是
+    # 待發成品、不進 pending／不參與切換，只是出刊程式的跨版
+    # 內部狀態。準備前先複製進暫存區供管線讀寫，結束後若暫存區
+    # 內的版本有變更才寫回根目錄（雜湊比對，避免蓋掉管線直接
+    # 寫在根目錄的新版）；正式版次的資料檔完全不經此路徑。
+    holding_rel = Path("holding") / "holding.json"
+    holding_in_hash = None
     try:
         for name in INPUT_FILES:
             source = root / name
             if source.exists():
                 shutil.copy2(source, staging / name)
+
+        holding_src = root / holding_rel
+        if holding_src.exists():
+            (staging / "holding").mkdir(parents=True, exist_ok=True)
+            shutil.copy2(holding_src, staging / holding_rel)
+            holding_in_hash = sha256_file(staging / holding_rel)
 
         rc = (runner or default_runner)(root, staging)
         if rc != 0:
@@ -380,6 +393,17 @@ def run_prepare(root: Path, date_str: str, slot: str, *,
               f"降級 {manifest['degradedCount']} 則），等待切換。")
         return 0
     finally:
+        # 暫存區狀態寫回（不論本輪成功或失敗都要保留：稿件被擋下
+        # 正是最需要留住暫存的時刻）。暫存區版本沒變就不寫回。
+        try:
+            staged_holding = staging / holding_rel
+            if staged_holding.exists() and (
+                    holding_in_hash is None
+                    or sha256_file(staged_holding) != holding_in_hash):
+                (root / "holding").mkdir(parents=True, exist_ok=True)
+                shutil.copy2(staged_holding, root / holding_rel)
+        except Exception as exc:  # 暫存寫回失敗不影響準備結果
+            print(f"WARN: 內部暫存區寫回失敗（不影響待發成品）：{exc}")
         shutil.rmtree(staging, ignore_errors=True)
 
 

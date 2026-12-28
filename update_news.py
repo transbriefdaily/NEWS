@@ -127,6 +127,26 @@ STOCKPILE_JSON_PATH = (
     (PUBLIC_DIR / "stockpile.json") if (PUBLIC_DIR / "stockpile.json").exists() else (ROOT_DIR / "stockpile.json")
 )
 
+# 內部暫存區（2026-12-28 站主拍板）：被編輯驗證擋下的稿子不再憑空
+# 消失，存進 holding/holding.json（網站建置不讀、讀者看不到），之後
+# 版次的換選與人工組版可撈回（撈回仍須過完整驗證才准刊）。
+# 保留上限：只留最近 HOLDING_RETENTION_DAYS 天、總量最多
+# HOLDING_MAX_ENTRIES 則，舊的先淘汰；已刊過的稿子不進暫存。
+HOLDING_DIR = ROOT_DIR / "holding"
+HOLDING_JSON_PATH = HOLDING_DIR / "holding.json"
+HOLDING_MAX_ENTRIES = 60
+HOLDING_RETENTION_DAYS = 3
+
+# 國際區「與台灣關係 0 分」則數上限：validate_editorial_set 用 3
+# （站主定案維持 3）；redesign_rules.publish_gate 另有上限 2，
+# 換選修法以較嚴的 2 為換選目標，換完兩道門檻都要能過才算成功。
+MAX_NO_TAIWAN_RELATION = 3
+PUBLISH_GATE_MAX_NO_RELATION = 2
+
+
+class ImpactCountError(RuntimeError):
+    """國際區與台灣關係 0 分則數超過上限（換選修法的觸發點）。"""
+
 # 連結網域白名單：只控制原文連結可指向哪些網域，不代表授權狀態。
 # 授權分級見 SOURCE_LICENSE_METADATA；紅燈來源已於 2026-12-24 移除
 # （RNZ、BBC、ABC Australia、澳洲衛生部、巴西 gov.br）；
@@ -2131,6 +2151,32 @@ def impact_has_concrete_path(zh: str, en: str) -> bool:
     return bool(_IMPACT_PATH_RE.search(text) and _IMPACT_MECHANISM_RE.search(text))
 
 
+def _valid_taiwan_score(value: object) -> bool:
+    """與台灣關係分數合法值：0–3 的 int（bool 不算）。"""
+    return isinstance(value, int) and not isinstance(value, bool) and 0 <= value <= 3
+
+
+def taiwan_relation_score(story: dict[str, Any]) -> int | None:
+    """與台灣關係分數（0–3），「無台灣影響則數」的統一計算定義。
+
+    優先用寫稿時同一次 Gemini 輸出帶的 ``taiwanScore`` 欄位：
+    0＝與台灣無關、1＝間接（同產業／同區域背景）、2＝明顯（影響台灣
+    市場／政策／供應鏈）、3＝直接（點名台灣或直接衝擊台灣民生）。
+    沒有此欄位的稿子（降級模板／常備庫存／歷史補位等非 Gemini 稿）
+    由 impact.kind 推導：none→0、indirect→1、direct→2。
+    台灣區稿子不適用（kind=local）回傳 None；分數欄位存在但不合法
+    （非 int 或超出 0–3）回傳 -1，讓驗證逐則擋下。
+    redesign_rules.taiwan_relation_score 是同一套定義的鏡像實作
+    （該模組不 import 本模組以免循環），改定義時兩邊要一起改。
+    """
+    if isinstance(story, dict) and story.get("taiwanScore") is not None:
+        value = story.get("taiwanScore")
+        return value if _valid_taiwan_score(value) else -1
+    impact = story.get("impact") if isinstance(story, dict) else None
+    kind = str((impact or {}).get("kind") or "").strip() if isinstance(impact, dict) else ""
+    return {"none": 0, "indirect": 1, "direct": 2}.get(kind)
+
+
 def _impact_is_valid(impact: object, zone: str) -> bool:
     """Return whether an impact object is complete and zone-consistent."""
     if not isinstance(impact, dict):
@@ -2171,6 +2217,18 @@ def _normalized_model_story(
         return None
     if not _impact_is_valid(item.get("impact"), zone):
         return None
+    # 與台灣關係分數（2026-12-28 站主定案）：國際稿寫稿當下必須由同
+    # 一次 Gemini 輸出帶 taiwanScore（0–3），且須與 impact 一致
+    # （kind=none ⇔ 0 分；direct/indirect ⇔ 1–3 分）。缺失、超出
+    # 0–3 或自相矛盾都是「這一則」不合格——逐則擋下，不整版擋。
+    # 台灣區不使用此欄位，一律正規化為 None（貫徹全管線同一規則）。
+    if zone == "international":
+        score = item.get("taiwanScore")
+        if not _valid_taiwan_score(score):
+            return None
+        impact_kind = str(item["impact"]["kind"]).strip()
+        if (impact_kind == "none") != (score == 0):
+            return None
     for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
         if not str(item.get(field) or "").strip():
             return None
@@ -2184,6 +2242,9 @@ def _normalized_model_story(
     normalized["sourceId"] = derived_source_id
     normalized["zone"] = zone
     normalized["category"] = _story_slot(src, item)
+    normalized["taiwanScore"] = (
+        item.get("taiwanScore") if zone == "international" else None
+    )
     normalized["impact"] = {
         "kind": str(item["impact"]["kind"]).strip(),
         "zh": str(item["impact"]["zh"]).strip(),
@@ -2250,6 +2311,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             "sourceId": {"type": "STRING"},
             "zone": {"type": "STRING"},
             "importance": {"type": "INTEGER"},
+            "taiwanScore": {"type": "INTEGER"},
             "impact": impact_schema,
             "continent": {"type": "STRING"},
             "country": {"type": "STRING"},
@@ -2303,6 +2365,11 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             if zone == "taiwan"
             else "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；寫不出具體路徑就用 kind=none、relevant=false，zh/en 說明為何沒有具體傳導路徑，寧可隱藏不硬湊。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
         )
+        score_rule = (
+            "taiwanScore 每則填 0（台灣區不使用此欄位，系統會忽略，不要省略）。"
+            if zone == "taiwan"
+            else "每則必須給 taiwanScore「與台灣關係分數」：0＝與台灣無關、1＝間接（同產業或同區域背景）、2＝明顯（影響台灣市場、政策或供應鏈）、3＝直接（直接點名台灣或直接衝擊台灣民生）。分數必須與 impact 一致：kind=none 只能給 0，kind=indirect 給 1 或 2，kind=direct 給 2 或 3；分數缺失、超出 0–3 或與 impact 矛盾，該則會被系統逐則退稿。"
+        )
         prompt = {
             "date": today,
             "zone": zone,
@@ -2320,8 +2387,9 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 "年份、日期數字、版本號、金額、百分比一律用阿拉伯數字（如2027年、1.0版、47%），禁止寫成中文數字（二○二七年、一。零版、百分之四十七）。"
                 "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題與hook盡量全中文，英文縮寫展開為中文名稱。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
                 + impact_rule
+                + score_rule
                 + "hook要具體點出本區最重要的兩三件事。taiwanImpact與taiwanImpactEn仍須提供五個欄位，只能根據本次回傳新聞推論；security/energy/finance/tech每段開頭標【直接影響】、【間接影響】或【無直接關聯】，英文對應[Direct impact]/[Indirect impact]/[No direct link]，並寫明原因與傳導路徑，無具體影響就標無直接關聯，不要寫套話。"
-                "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,zone,importance,impact{kind,zh,en,relevant},continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], taiwanImpact{security,energy,finance,tech,conclusion}, taiwanImpactEn{security,energy,finance,tech,conclusion}。不足7則也要回傳已找到的，不要捏造。"
+                "回傳純JSON（不要加說明文字）：hook, stories[{sourceIndex,sourceId,zone,importance,taiwanScore,impact{kind,zh,en,relevant},continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}], taiwanImpact{security,energy,finance,tech,conclusion}, taiwanImpactEn{security,energy,finance,tech,conclusion}。不足7則也要回傳已找到的，不要捏造。"
             ),
         }
         generation_config: dict[str, Any] = {
@@ -2349,6 +2417,18 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         }
         collected: list[dict[str, Any]] = []
         collected_indices: set[int] = set()
+        # 已寫好但未選入的稿子（超過每區目標、或被來源／分類上限擋下）
+        # 不再直接丟棄：留作本版「換選修法」的備選池（同一次回應就
+        # 產生的內容，不新增任何 Gemini 呼叫），上限同每區目標則數。
+        spares: list[dict[str, Any]] = []
+        spare_indices: set[int] = set()
+
+        def offer_spare(normalized: dict[str, Any], source_index: int) -> None:
+            if source_index in spare_indices or len(spares) >= ZONE_STORY_TARGET:
+                return
+            spares.append(normalized)
+            spare_indices.add(source_index)
+
         zone_source_counts: dict[str, int] = {}
         zone_category_counts: dict[str, int] = {}
         metadata: dict[str, Any] = {}
@@ -2357,7 +2437,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
 
         if not zone_articles:
             print(f"WARN: {zone_label}沒有候選新聞，保留另一區成果並交由補位判斷", flush=True)
-            return {"stories": [], "hook": "", "taiwanImpact": {}, "taiwanImpactEn": {}}
+            return {"stories": [], "spares": [], "hook": "", "taiwanImpact": {}, "taiwanImpactEn": {}}
 
         for attempt in range(GEMINI_ATTEMPTS_PER_ZONE):
             if len(collected) >= ZONE_STORY_TARGET:
@@ -2407,30 +2487,28 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
 
                 added_this_round = 0
                 for item in returned_stories:
-                    if len(collected) >= ZONE_STORY_TARGET:
-                        break
                     if not isinstance(item, dict):
                         continue
                     source_index = item.get("sourceIndex")
                     if isinstance(source_index, bool) or not isinstance(source_index, int):
                         continue
                     src = source_map.get(source_index)
-                    if not src or source_index in collected_indices:
+                    if not src or source_index in collected_indices or source_index in spare_indices:
                         continue
                     normalized = _normalized_model_story(item, src, zone)
                     if normalized is None:
                         continue
                     sid = normalized["sourceId"]
                     category = normalized["category"]
-                    if zone_source_counts.get(sid, 0) >= MAX_SOURCE_PER_ZONE:
-                        continue
-                    if state["global_source_counts"].get(sid, 0) >= MAX_SOURCE_PER_EDITION:
-                        continue
-                    if sid == "nasa" and state["global_source_counts"].get(sid, 0) >= 1:
-                        continue
-                    if zone_category_counts.get(category, 0) >= MAX_CATEGORY_PER_ZONE:
-                        continue
-                    if state["global_category_counts"].get(category, 0) >= MAX_CATEGORY_PER_EDITION:
+                    if (len(collected) >= ZONE_STORY_TARGET
+                            or zone_source_counts.get(sid, 0) >= MAX_SOURCE_PER_ZONE
+                            or state["global_source_counts"].get(sid, 0) >= MAX_SOURCE_PER_EDITION
+                            or (sid == "nasa" and state["global_source_counts"].get(sid, 0) >= 1)
+                            or zone_category_counts.get(category, 0) >= MAX_CATEGORY_PER_ZONE
+                            or state["global_category_counts"].get(category, 0) >= MAX_CATEGORY_PER_EDITION):
+                        # 已寫好但未選入（目標已滿或上限擋下）：留作
+                        # 本版換選備選，不直接丟棄。
+                        offer_spare(normalized, source_index)
                         continue
 
                     collected.append(normalized)
@@ -2539,6 +2617,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             )
         return {
             "stories": collected,
+            "spares": spares,
             "hook": metadata.get("hook", ""),
             "taiwanImpact": metadata.get("taiwanImpact", {}),
             "taiwanImpactEn": metadata.get("taiwanImpactEn", {}),
@@ -2552,10 +2631,12 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     international_result = collect_zone("international", overall_deadline)
 
     stories = taiwan_result["stories"] + international_result["stories"]
+    spares = taiwan_result.get("spares", []) + international_result.get("spares", [])
     print(
         "INFO: Gemini 分區累積完成："
         f"台灣 {len(taiwan_result['stories'])}/7、"
         f"國際 {len(international_result['stories'])}/7；"
+        f"已寫好未選入備選 {len(spares)} 則（換選修法用）；"
         f"嘗試摘要 {' '.join(state['attempt_log']) or '無失敗紀錄'}；"
         f"耗盡={sorted(state['exhausted_models'])} "
         f"不存在={sorted(state['dead_models'])}",
@@ -2563,6 +2644,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     )
     return {
         "stories": stories,
+        "spares": spares,
         "hook": taiwan_result.get("hook") or international_result.get("hook") or "",
         "taiwanImpact": {
             **(taiwan_result.get("taiwanImpact") or {}),
@@ -2650,6 +2732,8 @@ def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool =
             )
         if not _impact_is_valid(story.get("impact"), zone):
             raise RuntimeError(f"第{index}則 impact 缺失或與{zone}區不一致")
+        if zone == "international" and taiwan_relation_score(story) == -1:
+            raise RuntimeError(f"第{index}則與台灣關係分數不合法（須為 0–3 整數）")
     for item in stories:
         sid0 = str(item.get("sourceId", "")).strip()
         host0 = (urllib.parse.urlparse(str(item.get("url") or "")).hostname or "").lower()
@@ -2681,10 +2765,13 @@ def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool =
             raise RuntimeError("地理驗證失敗：伊朗新聞必須歸入 Asia，不可標成 Europe")
         if re.search(r"古巴|cuba", text) and continent != "North America":
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
-    none_n = sum(1 for s in stories if zone_of_story(s) == "international"
-                 and str((s.get("impact") or {}).get("kind") or "") == "none")
-    if none_n > 3 and not allow_degraded:
-        raise RuntimeError(f"國際區無台灣影響欄位 {none_n} 則過多（上限3），換選有傳導路徑的新聞，不硬湊模板")
+    # 「無台灣影響則數」以與台灣關係分數計算（2026-12-28 定案）：
+    # 分數 0 的國際稿才算無關係；無分數欄位的非 Gemini 稿（降級
+    # 模板／庫存／歷史）由 taiwan_relation_score 以 impact.kind 推導。
+    zero_n = sum(1 for s in stories if zone_of_story(s) == "international"
+                 and taiwan_relation_score(s) == 0)
+    if zero_n > MAX_NO_TAIWAN_RELATION and not allow_degraded:
+        raise ImpactCountError(f"國際區無台灣影響（與台灣關係 0 分）{zero_n} 則過多（上限{MAX_NO_TAIWAN_RELATION}），換選有傳導路徑的新聞，不硬湊模板")
     if len(category_counts) < 5:
         raise RuntimeError(f"主題太集中：14 則至少要涵蓋 5 個主題（{category_counts}）")
     # 單一來源／單一分類不得占滿一區（2026-12-26 站主規則）：每區每來源
@@ -3184,61 +3271,19 @@ def _stockpile_injection(entries: list[dict[str, Any]],
     return extra_candidates, extra_items
 
 
-def main() -> int:
-    import safeguards
-    if safeguards.kill_switch_on(ROOT_DIR):
-        print("STOP: 一鍵停發啟動，保留上一版，不出刊。")
-        return 0
-    _started = time.monotonic()
-    GEMINI_STATS.update({"calls": 0, "429": 0, "503": 0})
-    DEDUP_STATS.update({"blocked": 0, "event_updates": 0})
-    now = dt.datetime.now(TZ_TPE)
-    today_str = now.strftime("%Y-%m-%d")
-    articles = collect_diverse_articles()
-    if len(articles) < ZONE_STORY_MIN * 2:
-        print(
-            f"INFO: 可用白名單來源只有 {len(articles)} 則，"
-            f"低於每區最低 {ZONE_STORY_MIN} 則的總量門檻；"
-            "僅以現有候選走降級模板，仍須通過每區最低則數門檻才出刊。"
-        )
-        generated = {}
-        stories = []
-    else:
-        try:
-            generated = call_model(articles, today_str)
-        except Exception as exc:
-            print(f"WARN: Gemini 本時段未能完成 14 則新聞：{exc}")
-            generated = {}
-            stories = []
-        else:
-            stories = generated.get("stories", [])
-            if not isinstance(stories, list):
-                print("WARN: AI 回傳 stories 格式錯誤，改用歷史新聞補位")
-                stories = []
-    degraded_items: list[dict[str, Any]] = []
-    if len(stories) < 14 and articles:
-        # 降級模板：Gemini 當機/限流/不足時不等他，用來源資料照
-        # 標準格式填滿 14 則準時出刊，標示降級版。
-        degraded_items = template_fill_items(articles, stories)
-        stories = list(stories) + degraded_items
-        print(
-            f"WARN: Gemini 不足 14 則，降級模板以來源資料補 {len(degraded_items)} 則候選，"
-            "照標準格式出刊並標示降級版。"
-        )
 
-    # 常備庫存（連假/缺稿模式）：新稿不足時自動觸發，不靠人事先設定。
-    # 先把合格庫存稿注入候選尾端（新稿優先），出刊前再修剪到
-    # 「只補到每區最低則數」；本版沒用到的庫存稿不標記用過。
-    stock_entries = _load_stockpile()
-    _history = _load_history_stories(editions=6)
-    _next_index = max((int(a.get("sourceIndex") or 0) for a in articles),
-                      default=-1) + 1
-    _stock_candidates, _stock_items = _stockpile_injection(
-        stock_entries, _history, today_str, _next_index)
-    enrich_articles = list(articles) + _stock_candidates
-    if _stock_items:
-        stories = list(stories) + _stock_items
+def enrich_stories(
+    stories: list[dict[str, Any]],
+    enrich_articles: list[dict[str, Any]],
+    today_str: str,
+    now: dt.datetime,
+) -> tuple[list[dict[str, Any]], set[int]]:
+    """把候選稿件（Gemini 稿＋降級模板＋庫存稿）轉成發布格式。
 
+    回傳 (enriched_stories, used_indices)。原為 main() 內嵌邏輯，
+    2026-12-28 抽出供「換選修法」重跑同一套轉換（行為逐字不變：
+    濃縮迴圈的三個 pass_mode 現行未實際分流，原樣保留）。
+    """
     source_map = {a["sourceIndex"]: a for a in enrich_articles}
     enriched_stories: list[dict[str, Any]] = []
     used_indices: set[int] = set()
@@ -3362,6 +3407,15 @@ def main() -> int:
                         "en": str(item["impact"]["en"]).strip(),
                         "relevant": item["impact"]["relevant"],
                     },
+                    # 與台灣關係分數一路帶進 news.json／archive：國際
+                    # Gemini 稿帶寫稿時的分數；台灣區與非 Gemini 稿
+                    # （降級模板／庫存）一律 None（版面不顯示此欄位）。
+                    "taiwanScore": (
+                        item.get("taiwanScore")
+                        if story_zone == "international"
+                        and _valid_taiwan_score(item.get("taiwanScore"))
+                        else None
+                    ),
                     "publishedAt": published_at,
                     "category": {"zh": TOPIC_LABELS[cat][0], "en": TOPIC_LABELS[cat][1]},
                     "title": {"zh": zh_title, "en": en_title},
@@ -3410,6 +3464,269 @@ def main() -> int:
         seen_source_names.add(name)
         deduped_stories.append(story)
     enriched_stories = deduped_stories
+    return enriched_stories, used_indices
+
+
+def _published_story_keys() -> set[tuple[str, str]]:
+    """已刊過的 (sourceId, url) 集合：現行 news.json＋archive 全部版次。
+
+    暫存區去重用：刊過的稿子不再進暫存、暫存撈回時也跳過已刊的。
+    """
+    keys: set[tuple[str, str]] = set()
+    for path in (NEWS_JSON_PATH, ARCHIVE_JSON_PATH):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        payloads = data if isinstance(data, list) else [data]
+        for payload in payloads:
+            if not isinstance(payload, dict):
+                continue
+            for story in payload.get("newsList") or payload.get("stories") or []:
+                if not isinstance(story, dict):
+                    continue
+                source = story.get("source") if isinstance(story.get("source"), dict) else {}
+                sid = str(story.get("sourceId") or source.get("id") or "").strip()
+                url = str(story.get("url") or source.get("url") or "").strip()
+                if sid and url:
+                    keys.add((sid, url))
+    return keys
+
+
+def _story_key(story: dict[str, Any]) -> tuple[str, str]:
+    return (
+        str(story.get("sourceId") or "").strip(),
+        str(story.get("url") or "").strip(),
+    )
+
+
+def load_holding() -> list[dict[str, Any]]:
+    """讀取內部暫存區（holding/holding.json）；不存在或壞檔回傳 []。"""
+    try:
+        data = json.loads(HOLDING_JSON_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    return data if isinstance(data, list) else []
+
+
+def save_to_holding(
+    stories: list[dict[str, Any]],
+    *,
+    reason: str,
+    today_str: str,
+    slot: str,
+    now: dt.datetime,
+) -> int:
+    """把被驗證擋下的發布格式稿件存進內部暫存區，連同被擋原因。
+
+    每則存 {savedAt, editionDate, slot, reason, story}。去重：已刊過
+    （news.json／archive 有同 sourceId+url）的不進、暫存內已有的不
+    重複進。保留上限：只留最近 HOLDING_RETENTION_DAYS 天、總量最多
+    HOLDING_MAX_ENTRIES 則（舊的先淘汰）。回傳實際新增則數。
+    暫存是保命機制，不能反過來擋出刊流程：任何失敗只印 WARN。
+    """
+    try:
+        entries = load_holding()
+        published = _published_story_keys()
+        known = {
+            _story_key(entry["story"])
+            for entry in entries
+            if isinstance(entry, dict) and isinstance(entry.get("story"), dict)
+        }
+        added = 0
+        for story in stories:
+            if not isinstance(story, dict):
+                continue
+            key = _story_key(story)
+            if not key[0] or not key[1] or key in published or key in known:
+                continue
+            entries.append({
+                "savedAt": now.isoformat(timespec="seconds"),
+                "editionDate": today_str,
+                "slot": slot,
+                "reason": str(reason),
+                "story": story,
+            })
+            known.add(key)
+            added += 1
+        cutoff = (now.date() - dt.timedelta(days=HOLDING_RETENTION_DAYS)).isoformat()
+        entries = [
+            entry for entry in entries
+            if isinstance(entry, dict) and str(entry.get("editionDate") or "") >= cutoff
+        ]
+        if len(entries) > HOLDING_MAX_ENTRIES:
+            entries = entries[-HOLDING_MAX_ENTRIES:]
+        atomic_write_json(HOLDING_JSON_PATH, entries)
+        if added:
+            print(
+                f"INFO: 內部暫存區：新增 {added} 則被擋稿件"
+                f"（原因：{reason}），目前共 {len(entries)} 則",
+                flush=True,
+            )
+        return added
+    except Exception as exc:  # 暫存寫入失敗不擋出刊流程（穩定優先）
+        print(f"WARN: 內部暫存區寫入失敗（不影響出刊流程）：{exc}", flush=True)
+        return 0
+
+
+def load_holding_candidates(today_str: str) -> list[dict[str, Any]]:
+    """撈回候選：保留期內、未刊過的暫存稿（發布格式）。
+
+    供之後版次的換選與人工組版使用；撈回不刪除，真正刊出後由
+    consume_holding 移除。撈回的稿子仍須過完整驗證才准刊。
+    """
+    try:
+        current = dt.date.fromisoformat(today_str)
+    except ValueError:
+        return []
+    cutoff = (current - dt.timedelta(days=HOLDING_RETENTION_DAYS)).isoformat()
+    published = _published_story_keys()
+    candidates: list[dict[str, Any]] = []
+    for entry in load_holding():
+        if not isinstance(entry, dict):
+            continue
+        if str(entry.get("editionDate") or "") < cutoff:
+            continue
+        story = entry.get("story")
+        if not isinstance(story, dict):
+            continue
+        if _story_key(story) in published:
+            continue
+        candidates.append(story)
+    return candidates
+
+
+def consume_holding(stories: list[dict[str, Any]]) -> None:
+    """稿件正式刊出後從暫存區移除，避免日後被重複撈回。"""
+    keys = {_story_key(story) for story in stories if isinstance(story, dict)}
+    keys.discard(("", ""))
+    if not keys:
+        return
+    try:
+        entries = load_holding()
+        kept = [
+            entry for entry in entries
+            if not (isinstance(entry, dict)
+                    and isinstance(entry.get("story"), dict)
+                    and _story_key(entry["story"]) in keys)
+        ]
+        if len(kept) != len(entries):
+            atomic_write_json(HOLDING_JSON_PATH, kept)
+            print(f"INFO: 內部暫存區：移除 {len(entries) - len(kept)} 則已刊稿件", flush=True)
+    except Exception as exc:  # 同 save_to_holding：不擋出刊
+        print(f"WARN: 內部暫存區移除已刊稿失敗（不影響出刊）：{exc}", flush=True)
+
+
+def reselect_for_impact(
+    enriched_stories: list[dict[str, Any]],
+    spare_enriched: list[dict[str, Any]],
+    *,
+    today_str: str,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]] | None:
+    """換選修法（純函數：不呼叫 Gemini、不寫檔）。
+
+    國際區與台灣關係 0 分則數超過發布門檻上限
+    （PUBLISH_GATE_MAX_NO_RELATION）時，把重要度最低的 0 分國際稿
+    逐一換成備選池裡分數 ≥1 的國際稿（同版 spares 與暫存區撈回稿
+    都在 spare_enriched 裡，呼叫端決定順序）。換完重編 story id。
+    回傳 (新稿件清單, 換出, 換入)；備選不足或無需換選回傳 None。
+    換完的清單仍須由呼叫端跑完整驗證（validate_editorial_set＋
+    publish_gate）通過才准刊，本函式不自稱驗證通過。
+    """
+    zero_intl = [
+        story for story in enriched_stories
+        if zone_of_story(story) == "international"
+        and taiwan_relation_score(story) == 0
+    ]
+    excess = len(zero_intl) - PUBLISH_GATE_MAX_NO_RELATION
+    if excess <= 0:
+        return None
+    pool = [
+        story for story in spare_enriched
+        if zone_of_story(story) == "international"
+        and (taiwan_relation_score(story) or 0) >= 1
+    ]
+    if len(pool) < excess:
+        return None
+    pool.sort(key=lambda s: (-(taiwan_relation_score(s) or 0),
+                             -int(s.get("importance") or 3)))
+    swap_in = pool[:excess]
+    swap_out = sorted(
+        zero_intl, key=lambda s: int(s.get("importance") or 3))[:excess]
+    swap_out_ids = {id(story) for story in swap_out}
+    replacements = iter(copy.deepcopy(swap_in))
+    new_stories: list[dict[str, Any]] = []
+    for story in enriched_stories:
+        if id(story) in swap_out_ids:
+            new_stories.append(next(replacements))
+        else:
+            new_stories.append(story)
+    for index, story in enumerate(new_stories, 1):
+        story["id"] = f"{today_str}-{index}"
+    return new_stories, swap_out, swap_in
+
+def main() -> int:
+    import safeguards
+    if safeguards.kill_switch_on(ROOT_DIR):
+        print("STOP: 一鍵停發啟動，保留上一版，不出刊。")
+        return 0
+    _started = time.monotonic()
+    GEMINI_STATS.update({"calls": 0, "429": 0, "503": 0})
+    DEDUP_STATS.update({"blocked": 0, "event_updates": 0})
+    now = dt.datetime.now(TZ_TPE)
+    today_str = now.strftime("%Y-%m-%d")
+    articles = collect_diverse_articles()
+    if len(articles) < ZONE_STORY_MIN * 2:
+        print(
+            f"INFO: 可用白名單來源只有 {len(articles)} 則，"
+            f"低於每區最低 {ZONE_STORY_MIN} 則的總量門檻；"
+            "僅以現有候選走降級模板，仍須通過每區最低則數門檻才出刊。"
+        )
+        generated = {}
+        stories = []
+    else:
+        try:
+            generated = call_model(articles, today_str)
+        except Exception as exc:
+            print(f"WARN: Gemini 本時段未能完成 14 則新聞：{exc}")
+            generated = {}
+            stories = []
+        else:
+            stories = generated.get("stories", [])
+            if not isinstance(stories, list):
+                print("WARN: AI 回傳 stories 格式錯誤，改用歷史新聞補位")
+                stories = []
+    # 已寫好但未選入的備選稿（換選修法用）：與選入稿同批產生，
+    # 不新增 Gemini 呼叫。Gemini 全滅時 generated 為 {} → 備選為空。
+    spare_items: list[dict[str, Any]] = []
+    if isinstance(generated, dict) and isinstance(generated.get("spares"), list):
+        spare_items = [s for s in generated["spares"] if isinstance(s, dict)]
+    degraded_items: list[dict[str, Any]] = []
+    if len(stories) < 14 and articles:
+        # 降級模板：Gemini 當機/限流/不足時不等他，用來源資料照
+        # 標準格式填滿 14 則準時出刊，標示降級版。
+        degraded_items = template_fill_items(articles, stories)
+        stories = list(stories) + degraded_items
+        print(
+            f"WARN: Gemini 不足 14 則，降級模板以來源資料補 {len(degraded_items)} 則候選，"
+            "照標準格式出刊並標示降級版。"
+        )
+
+    # 常備庫存（連假/缺稿模式）：新稿不足時自動觸發，不靠人事先設定。
+    # 先把合格庫存稿注入候選尾端（新稿優先），出刊前再修剪到
+    # 「只補到每區最低則數」；本版沒用到的庫存稿不標記用過。
+    stock_entries = _load_stockpile()
+    _history = _load_history_stories(editions=6)
+    _next_index = max((int(a.get("sourceIndex") or 0) for a in articles),
+                      default=-1) + 1
+    _stock_candidates, _stock_items = _stockpile_injection(
+        stock_entries, _history, today_str, _next_index)
+    enrich_articles = list(articles) + _stock_candidates
+    if _stock_items:
+        stories = list(stories) + _stock_items
+
+    enriched_stories, used_indices = enrich_stories(
+        stories, enrich_articles, today_str, now)
 
     # 常備庫存修剪：庫存稿只補到每區最低則數。新稿已達最低則數的
     # 區，庫存稿全數退回（不出刊、不標記用過）；不足的區依序保留
@@ -3443,6 +3760,13 @@ def main() -> int:
             f"未達每區最低 {ZONE_STORY_MIN} 則；本時段保留上一版，"
             "不拿舊稿補位灌水，等待下個時段重新嘗試。"
         )
+        save_to_holding(
+            enriched_stories,
+            reason=(f"分區則數不足（台灣 {_tw_total}／國際 {_intl_total}，"
+                    f"每區最低 {ZONE_STORY_MIN}），保留上一版"),
+            today_str=today_str,
+            slot=edition_ops.slot_for_hour(now.hour), now=now)
+        print("INFO: 本版路徑：分區則數不足 → 被擋稿件已存內部暫存區 → 保留上一版（沒料階梯：下一時段重新嘗試）")
         return 1
     if len(enriched_stories) < 14:
         print(
@@ -3450,22 +3774,95 @@ def main() -> int:
             "（完整版目標 7+7），以實際新稿出刊，不補位湊數。"
         )
 
+    allow_degraded = any(s.get('degraded') for s in enriched_stories)
+    reselect_record: dict[str, Any] | None = None
+    validation_error: str | None = None
+    impact_blocked = False
     try:
-        validate_editorial_set(enriched_stories, allow_degraded=any(s.get('degraded') for s in enriched_stories))
+        validate_editorial_set(enriched_stories, allow_degraded=allow_degraded)
     except RuntimeError as exc:
+        validation_error = str(exc)
+        impact_blocked = isinstance(exc, ImpactCountError) and not allow_degraded
         print(f"WARN: 新抓取新聞未通過完整編輯驗證：{exc}")
-        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
-        return 1
-
-    try:
-        from redesign_rules import publish_gate
-        gate_errors = publish_gate(enriched_stories)
-    except Exception as exc:  # pragma: no cover
-        gate_errors = [f"發布門檻檢查失敗：{exc}"]
-    if gate_errors:
-        print(f"WARN: 未通過發布門檻：{gate_errors}")
-        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
-        return 1
+    gate_errors: list[str] = []
+    if validation_error is None:
+        try:
+            from redesign_rules import publish_gate
+            gate_errors = publish_gate(enriched_stories)
+        except Exception as exc:  # pragma: no cover
+            gate_errors = [f"發布門檻檢查失敗：{exc}"]
+        if gate_errors:
+            validation_error = "；".join(gate_errors)
+            impact_blocked = (not allow_degraded) and any(
+                "無台灣影響" in error for error in gate_errors)
+            print(f"WARN: 未通過發布門檻：{gate_errors}")
+    if validation_error is not None:
+        # 換選修法（2026-12-28 站主定案）：擋版原因是國際區 0 分過多
+        # 時，先從本輪已寫好的備選稿與暫存區撈回稿裡，換選有台灣
+        # 關係的稿子重驗——絕不為此多呼叫 Gemini（站主明令否決補問
+        # Gemini）。換選後仍過不了 → 被擋稿件進內部暫存區，照沒料
+        # 階梯保留上一版，並留下明確路徑紀錄，不再默默消失。
+        rescued = False
+        if impact_blocked:
+            spare_enriched, _spare_used_indices = (
+                enrich_stories(spare_items, enrich_articles, today_str, now)
+                if spare_items else ([], set()))
+            current_keys = {_story_key(s) for s in enriched_stories}
+            holding_pool = [
+                story for story in load_holding_candidates(today_str)
+                if _story_key(story) not in current_keys
+            ]
+            result = reselect_for_impact(
+                enriched_stories, spare_enriched + holding_pool,
+                today_str=today_str)
+            if result is not None:
+                candidate_set, swapped_out, swapped_in = result
+                candidate_set, candidate_stock_ids = stockpile.trim_stock_stories(
+                    candidate_set, zone_of_story, ZONE_STORY_MIN,
+                    MAX_PER_ZONE_SOURCE, MAX_PER_ZONE_CATEGORY)
+                try:
+                    validate_editorial_set(candidate_set, allow_degraded=False)
+                    from redesign_rules import publish_gate as _rescue_gate
+                    _rescue_errors = _rescue_gate(candidate_set)
+                    if _rescue_errors:
+                        raise RuntimeError("；".join(_rescue_errors))
+                    if sum(1 for s in candidate_set
+                           if s.get("sourceId") == "nasa") > 1:
+                        raise RuntimeError("NASA 超過每版最多一則")
+                except RuntimeError as exc:
+                    print(f"INFO: 換選後仍未通過完整驗證：{exc}")
+                else:
+                    enriched_stories = candidate_set
+                    _stock_used_ids = candidate_stock_ids
+                    stock_used_stories = [
+                        s for s in enriched_stories if s.get("fromStockpile")]
+                    _tw_total = sum(1 for s in enriched_stories
+                                    if zone_of_story(s) == "taiwan")
+                    _intl_total = len(enriched_stories) - _tw_total
+                    reselect_record = {
+                        "swappedOut": [str(s.get("sourceId") or "") for s in swapped_out],
+                        "swappedIn": [str(s.get("sourceId") or "") for s in swapped_in],
+                    }
+                    save_to_holding(
+                        swapped_out,
+                        reason=f"換選落選：國際區 0 分過多（原擋版原因：{validation_error}）",
+                        today_str=today_str,
+                        slot=edition_ops.slot_for_hour(now.hour), now=now)
+                    print(
+                        f"INFO: 換選成功：換出 {len(swapped_out)} 則 0 分國際稿、"
+                        f"換入 {len(swapped_in)} 則有台灣關係稿"
+                        "（未新增 Gemini 呼叫），本版照常出刊")
+                    print("INFO: 本版路徑：驗證擋下（0 分過多）→ 換選 → 完整驗證通過 → 出刊")
+                    rescued = True
+        if not rescued:
+            save_to_holding(
+                enriched_stories,
+                reason=f"編輯驗證擋下：{validation_error}",
+                today_str=today_str,
+                slot=edition_ops.slot_for_hour(now.hour), now=now)
+            print("INFO: 本版路徑：驗證擋下 → 換選不可行或仍未過 → 被擋稿件已存內部暫存區 → 保留上一版（沒料階梯：下一時段重新嘗試／人工頂上）")
+            print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+            return 1
 
     nasa_count = sum(
         1 for item in enriched_stories
@@ -3473,6 +3870,11 @@ def main() -> int:
     )
     if nasa_count > 1:
         print("WARN: 本次新聞超過 NASA 每版最多一則的限制")
+        save_to_holding(
+            enriched_stories,
+            reason="NASA 超過每版最多一則上限，保留上一版",
+            today_str=today_str,
+            slot=edition_ops.slot_for_hour(now.hour), now=now)
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
         return 1
 
@@ -3657,6 +4059,10 @@ def main() -> int:
         "scheduleSlots": __import__("safeguards").SCHEDULE_SLOTS,
         "fallbackUsed": bool(fallback_stories),
         "fallbackCount": len(fallback_stories),
+        "editionPath": "reselected" if reselect_record else "normal",
+        "reselectionUsed": bool(reselect_record),
+        "reselectionSwappedOut": (reselect_record or {}).get("swappedOut", []),
+        "reselectionSwappedIn": (reselect_record or {}).get("swappedIn", []),
         "editionSize": (
             "full" if _tw_total == ZONE_STORY_TARGET and _intl_total == ZONE_STORY_TARGET
             else "focused"
@@ -3681,6 +4087,8 @@ def main() -> int:
             archive_payload = []
     archive_payload.insert(0, news_payload)
     atomic_write_json(ARCHIVE_JSON_PATH, archive_payload[:60])
+    # 本版若有稿子是從內部暫存區撈回的，刊出後從暫存區移除。
+    consume_holding(enriched_stories)
     # 每天試運日報：由存檔內每版記錄彙整，同日三版逐步補齊。
     try:
         _records = [e["editionRecord"] for e in archive_payload
