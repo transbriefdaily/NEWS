@@ -358,10 +358,56 @@ class ReselectionTests(unittest.TestCase):
         gate_errors = redesign_rules.publish_gate(new_stories)
         self.assertFalse(any("超過上限2則" in e for e in gate_errors), gate_errors)
 
-    def test_reselect_insufficient_spares_returns_none(self):
+    def test_reselect_partial_swap_and_shrink(self):
+        # 0 分 5 則（excess 3）、備選只有 1 則可用：換 1 則＋純移出 2 則，
+        # 國際區 7 → 5 則、0 分降到 2 則，仍達每區最低 4 則 → 救援成立。
         stories = edition(intl_specs=((0, "none"),) * 5 + ((2, "indirect"),) * 2)
         spares = [published_story(200, "international", score=3, kind="direct")]
-        self.assertIsNone(un.reselect_for_impact(stories, spares, today_str=TODAY))
+        result = un.reselect_for_impact(stories, spares, today_str=TODAY)
+        self.assertIsNotNone(result)
+        new_stories, swapped_out, swapped_in = result
+        self.assertEqual(len(swapped_in), 1)
+        self.assertEqual(len(swapped_out), 3)
+        intl = [s for s in new_stories if un.zone_of_story(s) == "international"]
+        self.assertEqual(len(intl), 5)
+        zero_n = sum(1 for s in intl if un.taiwan_relation_score(s) == 0)
+        self.assertEqual(zero_n, 2)
+        un.validate_editorial_set(new_stories)
+        gate_errors = redesign_rules.publish_gate(new_stories)
+        self.assertFalse(any("超過上限2則" in e for e in gate_errors), gate_errors)
+
+    def test_reselect_pure_drop_without_spares(self):
+        # 2026-12-29 早版實況：0 分 4 則、備選可用 0 則 → 純移出 2 則，
+        # 國際區剩 5 則、0 分 2 則即可出刊，不必整版保留上一版。
+        stories = edition(intl_specs=((0, "none"),) * 4 + ((2, "indirect"),) * 3)
+        result = un.reselect_for_impact(stories, [], today_str=TODAY)
+        self.assertIsNotNone(result)
+        new_stories, swapped_out, swapped_in = result
+        self.assertEqual(swapped_in, [])
+        self.assertEqual(len(swapped_out), 2)
+        intl = [s for s in new_stories if un.zone_of_story(s) == "international"]
+        self.assertEqual(len(intl), 5)
+        zero_n = sum(1 for s in intl if un.taiwan_relation_score(s) == 0)
+        self.assertEqual(zero_n, 2)
+        un.validate_editorial_set(new_stories)
+
+    def test_reselect_shrink_below_floor_returns_none(self):
+        # 0 分 6 則（excess 4）、無備選：移出 4 則後國際區只剩 3 則，
+        # 低於每區最低 4 則 → 放棄救援、回傳 None 交沒料階梯處理。
+        stories = edition(intl_specs=((0, "none"),) * 6 + ((2, "indirect"),) * 1)
+        self.assertIsNone(un.reselect_for_impact(stories, [], today_str=TODAY))
+
+    def test_reselect_shrink_to_exact_floor(self):
+        # 0 分 5 則、無備選：移出 3 則後國際區剛好 4 則 → 救援成立。
+        stories = edition(intl_specs=((0, "none"),) * 5 + ((2, "indirect"),) * 2)
+        result = un.reselect_for_impact(stories, [], today_str=TODAY)
+        self.assertIsNotNone(result)
+        new_stories, swapped_out, swapped_in = result
+        intl = [s for s in new_stories if un.zone_of_story(s) == "international"]
+        self.assertEqual(len(intl), 4)
+        zero_n = sum(1 for s in intl if un.taiwan_relation_score(s) == 0)
+        self.assertEqual(zero_n, 2)
+        un.validate_editorial_set(new_stories)
 
     def test_reselect_not_needed_returns_none(self):
         stories = edition(intl_specs=((0, "none"),) * 2 + ((2, "indirect"),) * 3)
@@ -369,12 +415,20 @@ class ReselectionTests(unittest.TestCase):
         self.assertIsNone(un.reselect_for_impact(stories, spares, today_str=TODAY))
 
     def test_reselect_ignores_zero_score_and_taiwan_spares(self):
+        # 備選池過濾不變：0 分國際稿與台灣稿都不算可用備選；可用 0 則時
+        # 改走純移出（國際 7 → 5 則），換入必須是空的。
         stories = edition(intl_specs=((0, "none"),) * 4 + ((2, "indirect"),) * 3)
         spares = [
             published_story(200, "international", score=0, kind="none"),
             published_story(201, "taiwan"),
         ]
-        self.assertIsNone(un.reselect_for_impact(stories, spares, today_str=TODAY))
+        result = un.reselect_for_impact(stories, spares, today_str=TODAY)
+        self.assertIsNotNone(result)
+        new_stories, swapped_out, swapped_in = result
+        self.assertEqual(swapped_in, [])
+        self.assertEqual(len(swapped_out), 2)
+        intl = [s for s in new_stories if un.zone_of_story(s) == "international"]
+        self.assertEqual(len(intl), 5)
 
 
 # ---------------------------------------------------------------- 暫存區

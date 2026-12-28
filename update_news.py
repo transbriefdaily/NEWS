@@ -3639,10 +3639,14 @@ def reselect_for_impact(
     國際區與台灣關係 0 分則數超過發布門檻上限
     （PUBLISH_GATE_MAX_NO_RELATION）時，把重要度最低的 0 分國際稿
     逐一換成備選池裡分數 ≥1 的國際稿（同版 spares 與暫存區撈回稿
-    都在 spare_enriched 裡，呼叫端決定順序）。換完重編 story id。
-    回傳 (新稿件清單, 換出, 換入)；備選不足或無需換選回傳 None。
-    換完的清單仍須由呼叫端跑完整驗證（validate_editorial_set＋
-    publish_gate）通過才准刊，本函式不自稱驗證通過。
+    都在 spare_enriched 裡，呼叫端決定順序）。備選不足時改走
+    「部分換選＋縮減則數」：能換幾則換幾則，其餘超額 0 分稿直接
+    移出本版；移出後國際區仍須 ≥ ZONE_STORY_MIN，否則放棄救援。
+    換完重編 story id。回傳 (新稿件清單, 換出, 換入)；換出含被換掉
+    與被移出的 0 分稿（呼叫端存回暫存區）。無需換選、或縮減後仍
+    低於每區最低則數時回傳 None。換完的清單仍須由呼叫端跑完整
+    驗證（validate_editorial_set＋publish_gate）通過才准刊，本
+    函式不自稱驗證通過。
     """
     zero_intl = [
         story for story in enriched_stories
@@ -3657,21 +3661,33 @@ def reselect_for_impact(
         if zone_of_story(story) == "international"
         and (taiwan_relation_score(story) or 0) >= 1
     ]
-    if len(pool) < excess:
-        return None
     pool.sort(key=lambda s: (-(taiwan_relation_score(s) or 0),
                              -int(s.get("importance") or 3)))
     swap_in = pool[:excess]
+    drop_n = excess - len(swap_in)
+    intl_total = sum(1 for s in enriched_stories
+                     if zone_of_story(s) == "international")
+    print(
+        f"INFO: 換選診斷：國際區 0 分 {len(zero_intl)} 則、需處理 {excess} 則、"
+        f"備選可用 {len(pool)} 則、換入 {len(swap_in)} 則、純移出 {drop_n} 則、"
+        f"國際區 {intl_total} → {intl_total - drop_n} 則")
+    if intl_total - drop_n < ZONE_STORY_MIN:
+        print(
+            f"INFO: 換選放棄：移出後國際區僅 {intl_total - drop_n} 則，"
+            f"低於每區最低 {ZONE_STORY_MIN} 則")
+        return None
     swap_out = sorted(
         zero_intl, key=lambda s: int(s.get("importance") or 3))[:excess]
-    swap_out_ids = {id(story) for story in swap_out}
-    replacements = iter(copy.deepcopy(swap_in))
+    replacements = {
+        id(old): new
+        for old, new in zip(swap_out, copy.deepcopy(swap_in))
+    }
+    removed_ids = {id(story) for story in swap_out[len(swap_in):]}
     new_stories: list[dict[str, Any]] = []
     for story in enriched_stories:
-        if id(story) in swap_out_ids:
-            new_stories.append(next(replacements))
-        else:
-            new_stories.append(story)
+        if id(story) in removed_ids:
+            continue
+        new_stories.append(replacements.get(id(story), story))
     for index, story in enumerate(new_stories, 1):
         story["id"] = f"{today_str}-{index}"
     return new_stories, swap_out, swap_in
@@ -3860,8 +3876,9 @@ def main() -> int:
                         today_str=today_str,
                         slot=edition_ops.slot_for_hour(now.hour), now=now)
                     print(
-                        f"INFO: 換選成功：換出 {len(swapped_out)} 則 0 分國際稿、"
-                        f"換入 {len(swapped_in)} 則有台灣關係稿"
+                        f"INFO: 換選成功：換出 {len(swapped_out)} 則 0 分國際稿"
+                        f"（換入 {len(swapped_in)} 則有台灣關係稿、"
+                        f"純移出 {len(swapped_out) - len(swapped_in)} 則）"
                         "（未新增 Gemini 呼叫），本版照常出刊")
                     print("INFO: 本版路徑：驗證擋下（0 分過多）→ 換選 → 完整驗證通過 → 出刊")
                     rescued = True
