@@ -6,55 +6,55 @@
   "12:00",
   "18:00"
  ],
- "updatedAt": "2026-12-29T12:00:00+08:00",
+ "updatedAt": "2026-12-29T18:00:00+08:00",
  "date": "2026-12-29",
- "hook": "本版重點：歐盟回應美國空襲古巴，呼籲最大克制與迅速降溫；最新癌症登記報告出爐，新發癌症13萬9113人、發生率近3年首度下降；醫院病歷跨層級互通邁向國家級數位健康基礎建設；日本跨年恐迎一週大雪，赴日旅客留意交通。",
+ "hook": "本版重點：台灣今年經濟成長率預估13.28%創48年新高；中油每公升吸收5.1元，跨年週汽柴油價格凍漲；國內M痘累計99例創3年同期新高，Ib型成主流；中國運9情報機現蹤東海，日本戰機緊急升空監控。",
  "newsList": [
   {
    "id": "2026-12-29-1",
    "sourceIndex": 1,
-   "sourceId": "mohw",
+   "sourceId": "tw_ey",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/0b8aa93c-6099-40d4-9f8c-9b050b5a02ca",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "癌症連續多年居國人死因首位，新發癌症人數與發生率變化直接關係台灣民眾的篩檢與就醫安排；6項公費癌篩的資格與利用，影響每位符合資格民眾的早期發現機會。",
-    "en": "Cancer has long been Taiwan's leading cause of death, so changes in new cases and incidence directly affect screening and care decisions; eligibility for the six publicly funded cancer screenings shapes every eligible resident's chance of early detection."
+    "zh": "經濟成長率創48年新高，直接關係企業訂單、就業與薪資展望；政府「增福利、減負擔」的後續措施，也影響每位民眾可支配所得與明年景氣感受。",
+    "en": "A 48-year-high growth rate feeds directly into business orders, jobs and wage prospects in Taiwan, and the government's welfare and burden-relief measures will shape household disposable income and sentiment next year."
    },
-   "publishedAt": "2026-12-29T10:17:00+08:00",
+   "publishedAt": "2026-12-29T13:32:36+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "最新癌症登記報告出爐 新發癌症13萬9113人 發生率近3年首度下降",
-    "en": "Latest Cancer Registry Report: 139,113 New Cases as Incidence Falls for the First Time in Three Years"
+    "zh": "卓榮泰：今年經濟成長率13.28%創48年新高 明年預估6.51%",
+    "en": "Taiwan's 2026 GDP Growth Forecast of 13.28% Is a 48-Year High, Premier Says"
    },
    "summary": {
-    "zh": "衛生福利部國民健康署12月29日公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人，但全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降；新發人數以肺癌、大腸癌及女性乳癌居前3位，國民健康署提醒善用6項公費癌症篩檢、早期發現早期治療。",
-    "en": "Taiwan's Health Promotion Administration released the 2024 cancer registry report on December 29: 139,113 new cancer cases, 1,062 more than in 2023, while the age-standardised incidence rate fell 1.2% to 327.4 per 100,000 — the first decline in three years. Lung, colorectal and female breast cancers topped the list, and the agency urged the public to use the six publicly funded screening programmes for early detection."
+    "zh": "行政院長卓榮泰29日出席行政院長與商業領袖座談會表示，台灣今年第3季經濟成長率達14.39%，全年預估13.28%，創48年來新高；明年預估成長6.51%，仍高於全球平均約3%。政府將持續落實「增福利、減負擔」，讓全民共享經濟紅利。",
+    "en": "Premier Cho Jung-tai told a business leaders' forum on December 29 that Taiwan's economy grew 14.39% in the third quarter and is forecast to expand 13.28% for the full year, the fastest pace in 48 years. Growth is projected at 6.51% next year, still more than double the expected global average of about 3%, and the government pledges to keep sharing the gains through welfare increases and lighter burdens."
    },
    "content": {
-    "zh": "衛生福利部國民健康署公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人；全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降。全癌症發生年齡中位數為65歲，發生較早的癌別包括口腔癌60歲、女性乳癌58歲、子宮體癌57歲及甲狀腺癌50歲。\n\n十大癌症新發生人數依序為肺癌、大腸癌、女性乳癌、攝護腺癌、肝癌、口腔癌、甲狀腺癌、皮膚癌、胃癌等。國民健康署提醒，癌症初期多無明顯症狀，政府提供6項公費癌症篩檢，符合資格者應定期篩檢，早期發現、早期治療，存活率較高。",
-    "en": "The Health Promotion Administration's 2024 registry recorded 139,113 new cancer cases, up 1,062 from 2023, while the standardised incidence rate eased to 327.4 per 100,000, down 3.9 or 1.2% — the first decline in three years. The median age at diagnosis was 65, with oral cancer (60), female breast cancer (58), uterine cancer (57) and thyroid cancer (50) striking earlier.\n\nLung, colorectal and female breast cancers led the top-ten list, followed by prostate, liver, oral, thyroid, skin and stomach cancers. The agency stressed that early cancer often has no obvious symptoms and urged everyone eligible for the six publicly funded screening programmes to get checked regularly, since early detection raises survival rates."
+    "zh": "行政院長卓榮泰29日出席「2026行政院長與商業領袖座談會」指出，今年第3季經濟成長率達14.39%，全年預估為13.28%，是48年來經濟表現最好的一年；上一次達到相近水準是1978年的13.56%，但當時國家實力與基期不同，如今的成長更為強勁。明年經濟成長率預估6.51%，雖較今年減半，仍可望超越全球平均約3%的水準一倍以上。\n\n卓榮泰表示，政府將持續推動中小微企業升級、「臺灣智慧國家行動方案」及「六大區域產業及生活圈」等關鍵建設，強化全球布局，並落實「增福利、減負擔」政策，讓百工百業、勞工與全體國人共享經濟紅利。他也提醒，當前世界局勢詭譎多變，俄烏戰爭、中東戰爭與美國、古巴衝突仍在發展，政府會透過公協會共同協力，讓政策力道充分發揮。",
+    "en": "Premier Cho Jung-tai said at the 2026 Premier and Business Leaders Forum on December 29 that Taiwan's third-quarter growth of 14.39% puts the full-year forecast at 13.28%, the strongest performance in 48 years. The last comparable figure was 13.56% in 1978, on a much smaller economic base. Growth next year is forecast at 6.51% — about half this year's pace but still more than twice the projected global average of roughly 3%.\n\nCho said the government will keep upgrading small and medium enterprises, push the Taiwan Smart Nation action plan and the six regional industry and living-circle projects, and deepen global deployment, while delivering on its pledge to raise welfare and reduce burdens so workers and businesses across all sectors share the dividend. He cautioned that the world situation remains volatile, with the Russia-Ukraine war, Middle East conflicts and US-Cuba tensions all in play."
    },
    "source": {
-    "id": "mohw",
-    "name": "衛生福利部",
-    "zh": "衛生福利部",
-    "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
-    "author": "國民健康署",
-    "publishedAt": "2026-12-29T10:17:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/0b8aa93c-6099-40d4-9f8c-9b050b5a02ca",
+    "author": "行政院",
+    "publishedAt": "2026-12-29T13:32:36+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈出席行政院長與商業領袖座談會 卓揆：115年經濟成長率創48年新高〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈出席行政院長與商業領袖座談會 卓揆：115年經濟成長率創48年新高〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -66,48 +66,48 @@
   {
    "id": "2026-12-29-2",
    "sourceIndex": 2,
-   "sourceId": "mohw",
+   "sourceId": "tw_ey",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/ec29accf-3284-4316-b337-99bf7bca77f5",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "病歷跨院互通讓台灣民眾轉院、跨層級就醫時不必重複檢查與攜帶紙本病歷，直接影響就醫連續性與醫療品質，是全民健保數位基礎建設的關鍵一步。",
-    "en": "Interoperable medical records spare Taiwanese patients repeat tests and paper files when moving between hospitals, directly affecting continuity and quality of care — a key step in the digital foundations of the national health system."
+    "zh": "農藥殘留把關直接關係每個家庭餐桌上的蔬果安全；年節餐敘旺季的衛生監督，也影響外食族與尾牙聚餐的食安風險。",
+    "en": "Pesticide-residue controls bear directly on the safety of produce on every household table, and tighter hygiene supervision matters for diners during the year-end banquet season."
    },
-   "publishedAt": "2026-12-29T09:30:00+08:00",
+   "publishedAt": "2026-12-29T16:59:30+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "醫院病歷跨層級跨體系互通 衛福部發表快速醫療互通資源中台成果",
-    "en": "Hospital Records Now Flow Across Tiers and Systems as Health Ministry Unveils FHIR Interoperability Platform"
+    "zh": "食安會報聚焦農藥殘留 卓榮泰要求源頭管理與市售監測雙軌把關",
+    "en": "Premier Orders Tighter Pesticide-Residue Controls From Farm to Market"
    },
    "summary": {
-    "zh": "衛生福利部12月29日舉辦跨院病歷互通發表會，宣布以快速醫療互通資源（FHIR）國際標準建立的中台架構，已從3家醫學中心先行驗證，擴大到區域醫院與地區醫院等不同層級與體系；透過衛福部首創的「FHIR Box」整合資料轉換、儲存與交換，醫院無須全面更換既有資訊系統，即可依共同標準交換病歷，邁向國家級數位健康基礎建設。",
-    "en": "The Ministry of Health and Welfare showcased cross-hospital record interoperability on December 29. Built on the international FHIR standard, its platform has expanded from a three-medical-centre pilot to regional and district hospitals across different systems. Its 'FHIR Box' bundles data conversion, storage and exchange so hospitals can share records to a common standard without replacing their existing systems."
+    "zh": "行政院長卓榮泰29日主持食品安全會報，要求農業部與衛生福利部整合農產品農藥殘留檢驗情資，做好上市前把關，逐步降低高風險品項的不合格率。年關將近，也要求加強尾牙與年節餐敘的食材供應與餐飲衛生監督，讓國人安心過年。",
+    "en": "Chairing the Executive Yuan's food safety meeting on December 29, Premier Cho Jung-tai directed the agriculture and health ministries to integrate pesticide-residue testing intelligence, tighten pre-market checks and progressively cut failure rates for high-risk produce. With year-end banquets approaching, agencies were also told to step up supervision of ingredient suppliers and restaurants."
    },
    "content": {
-    "zh": "衛生福利部舉辦跨院病歷互通發表會，指出臺灣推動電子病歷互通，已從去年的3家醫學中心先行驗證，擴及跨層級、跨體系醫院，透過共同的資料標準與技術架構，讓不同醫院的病歷資料能正確轉換、交換與運用，民眾跨院就醫時醫療資訊接得上、服務更連續。衛福部首創「FHIR Box」概念，整合資料轉換、儲存與交換功能。\n\n衛福部次長莊人祥表示，今年進一步納入區域醫院層級的衛福部臺北醫院、地區醫院層級的員榮醫院驗證，確認不同規模與資訊架構的醫院，都能在共同標準下交換病歷。醫院無須全面更換原有資訊系統，即可逐步提升互通能力，讓互通從示範驗證走向國家級數位健康基礎建設。",
-    "en": "Taiwan's health ministry said its FHIR-based platform has grown from last year's three-medical-centre pilot to hospitals of different tiers and systems, letting records be converted, exchanged and used accurately under shared standards so care stays continuous when patients move between hospitals. Its 'FHIR Box' integrates conversion, storage and exchange, linking health-data, health-rules and health-application spaces.\n\nDeputy Minister Jhuang Ren-Hsiang said this year's validation adds Taipei Hospital at regional level and Yuan Rong Hospital at district level, confirming that hospitals of different sizes and IT architectures can exchange records under the standard — without replacing their existing systems — as interoperability moves from pilot toward national digital-health infrastructure."
+    "zh": "行政院食品安全會報115年第4次會議29日召開，農業部報告「農產品農藥殘留之管理與精進」。卓榮泰指出，今年國內發生多起食安事件，從大型油脂廠、連鎖餐飲到校園營養午餐，影響層面廣泛；他要求農業部與衛福部強化跨部會檢驗情資的整合、共享與分析應用，做好農產品上市前安全把關，並滾動調整管理措施，逐步降低高風險品項農藥殘留不合格率。\n\n卓榮泰強調「食安無從打折」，隨著氣候變遷，農作物病蟲害防治面臨更多挑戰，部分連續採收作物農藥殘留不合格風險隨之增加，必須兼顧農業生產需求與國人飲食安全。年關將近，尾牙、年節餐敘旺季來臨，他也要求相關部會持續加強食材供應與餐飲業者的衛生監督，守護國人飲食安全。",
+    "en": "At the fourth food safety meeting of 2026 on December 29, the Ministry of Agriculture reported on pesticide-residue management. Premier Cho Jung-tai noted that this year's food safety incidents — spanning a major cooking-oil maker, restaurant chains and school lunches — had wide impact. He ordered the agriculture and health ministries to integrate and share residue-testing intelligence across agencies, strengthen pre-market screening, and roll out adjusted measures to bring down failure rates for high-risk produce.\n\nCho stressed that food safety admits no discount. Climate change is making pest control harder and raising residue risks for continuously harvested crops, so farm production needs and public health must be balanced. With Lunar New Year banquets nearing, he also directed agencies to keep up hygiene supervision of ingredient suppliers and caterers."
    },
    "source": {
-    "id": "mohw",
-    "name": "衛生福利部",
-    "zh": "衛生福利部",
-    "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
-    "author": "",
-    "publishedAt": "2026-12-29T09:30:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/ec29accf-3284-4316-b337-99bf7bca77f5",
+    "author": "行政院",
+    "publishedAt": "2026-12-29T16:59:30+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -119,48 +119,48 @@
   {
    "id": "2026-12-29-3",
    "sourceIndex": 3,
-   "sourceId": "mol",
+   "sourceId": "moea",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "友善照顧職場標章與配套修法，直接關係台灣勞工能否兼顧育兒與照顧長輩：產假、陪產檢假與托育補助的變化，影響雙薪家庭與中小企業的人力安排。",
-    "en": "The family-care workplace label and accompanying reforms directly affect whether Taiwanese workers can balance jobs with caring for children and elderly parents; changes to maternity leave, paternity leave and childcare subsidies shape both dual-income families and small-business staffing."
+    "zh": "油價直接牽動開車族、機車族與運輸物流成本，凍漲一週讓跨年出遊與年節貨運的油錢支出維持穩定，也間接影響物價。",
+    "en": "Pump prices feed straight into costs for drivers, riders and logistics; a week-long freeze keeps fuel spending steady for New Year travel and holiday freight, with knock-on effects for consumer prices."
    },
-   "publishedAt": "2026-12-29T00:31:04+08:00",
+   "publishedAt": "2026-12-26T14:00:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "能源與物價",
+    "en": "Energy & prices"
    },
    "title": {
-    "zh": "友善家庭照顧職場標章2027年1月啟動 產假延長與托育補助同步加碼",
-    "en": "Family-Friendly Workplace Label Launches in January 2027 with Longer Maternity Leave and Bigger Childcare Subsidies"
+    "zh": "中油每公升吸收5.1元 12月28日至1月3日汽柴油價格維持不調整",
+    "en": "Fuel Prices Frozen from December 28 to January 3 as CPC Absorbs NT$5.1 Per Liter"
    },
    "summary": {
-    "zh": "勞動部宣布全國性「友善家庭照顧職場標章」將於2027年1月正式啟動，透過認證與獎勵鼓勵企業提供優於法令的家庭支持制度；配套方面，2027年起將修法延長產假至14週、婚假與陪產檢假增至14日，並補助育兒減工時不扣薪，企業托育升級方案則把托兒設施營運補助加碼至150萬元，協助勞工兼顧工作與家庭照顧。",
-    "en": "The Ministry of Labor announced that a national 'family-friendly caregiving workplace' label will formally launch in January 2027, using certification and incentives to encourage employers to go beyond statutory family-support measures. From 2027, maternity leave will be extended to 14 weeks, wedding and paternity-related leave raised to 14 days, reduced-hours childcare will be subsidised without pay cuts, and operating subsidies for workplace childcare facilities will rise to NT$1.5 million."
+    "zh": "台灣中油宣布，12月28日凌晨零時起至明年1月3日，汽、柴油價格維持不調整：92無鉛每公升31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元。中油與政府合計每公升吸收汽油5.1元、柴油4.8元，維持亞鄰最低價。",
+    "en": "CPC Corporation announced that gasoline and diesel prices will stay unchanged from December 28 through January 3: NT$31.2 per liter for 92 unleaded, NT$32.7 for 95, NT$34.7 for 98 and NT$29.9 for super diesel. CPC and the government together absorb NT$5.1 per liter on gasoline and NT$4.8 on diesel, keeping Taiwan's pump prices the lowest among neighbouring Asian countries."
    },
    "content": {
-    "zh": "勞動部舉辦「友善家庭照顧職場標章啟動記者會」，由政務次長黃玲娜與全國商業總會、企業及婦女團體代表共同宣示，政府跨部會攜手企業推動友善家庭照顧職場，透過標章認證及獎勵措施，引導企業完善家庭支持制度。勞動部表示，勞工同時肩負育兒與照顧長輩責任，不應被迫在工作與家庭間二選一；今年推動的彈性育嬰留停，男性申請占近半數，顯示制度彈性有助翻轉性別分工。\n\n勞動部並預告2027年起的多項配套：修法延長產假至14週、婚假與陪產檢假增至14日、補助育兒減工時不扣薪及職代與替代人力；「企業托育升級方案」則加碼托兒設施營運補助至150萬元，並擴大專業人力補助，作為支持企業與勞工家庭照顧需求的後盾。",
-    "en": "At the launch press conference, Deputy Minister Huang Ling-Na joined business and women's-group representatives to present the label, which will certify and reward employers whose family-support measures exceed legal requirements. The ministry noted that men now account for nearly half of applicants under this year's flexible parental-leave scheme, suggesting flexibility can shift the gender division of care work.\n\nFrom 2027, supporting measures include extending maternity leave to 14 weeks by law, raising wedding and paternity-related leave to 14 days, subsidising reduced working hours for childcare without pay cuts, and funding substitute staff. A workplace childcare upgrade scheme raises facility operating subsidies to NT$1.5 million and expands professional-staff support."
+    "zh": "台灣中油表示，中東地區接連發生能源設施、港口與船舶受攻擊事件，地緣政治風險上升，國際油價高檔震盪。為照顧民生與平穩物價，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，中油再加碼吸收1.4元及2.7元，合計汽油每公升吸收5.1元、柴油4.8元，12月28日至明年1月3日國內汽、柴油價格維持不調整。\n\n中油統計，今年2月28日至12月27日執行各項平穩措施，汽、柴油合計擴大吸收約385.8億元，國內油價迄今已33度凍漲、6度緩漲，零售價格為亞鄰國家最低。中油將持續掌握國際政經情勢與油品市場供需，配合政府穩定物價政策滾動檢討。",
+    "en": "CPC said attacks on energy facilities, ports and vessels in the Middle East have raised geopolitical risk and kept international oil prices volatile at high levels. To protect livelihoods and stabilise prices, the government's commodity-tax relief absorbs NT$3.7 per liter on gasoline and NT$2.1 on diesel, with CPC absorbing a further NT$1.4 and NT$2.7 respectively — NT$5.1 and NT$4.8 in total — so domestic prices remain unchanged from December 28 to January 3.\n\nFrom February 28 to December 27 this year, CPC's stabilisation measures absorbed about NT$38.58 billion in total, with pump prices frozen 33 times and only partially raised 6 times, remaining the lowest among Asian neighbours. CPC says it will keep reviewing prices in line with the government's price-stability policy."
    },
    "source": {
-    "id": "mol",
-    "name": "勞動部",
-    "zh": "勞動部",
-    "en": "Ministry of Labor",
-    "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
-    "author": "",
-    "publishedAt": "2026-12-29T00:31:04+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "Ministry of Economic Affairs",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
+    "author": "台灣中油公司",
+    "publishedAt": "2026-12-26T14:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
-    "attribution": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
+    "license": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -172,48 +172,48 @@
   {
    "id": "2026-12-29-4",
    "sourceIndex": 4,
-   "sourceId": "tw_ey",
+   "sourceId": "moea",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124962",
    "zone": "taiwan",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "原住民族政策牽動台灣部落的土地、碳匯收益、運動人才培育與文化資產保存，跨部會推動成果直接影響原住民族群的權益與在地經濟。",
-    "en": "Indigenous policy shapes land use, carbon-sink income, sports-talent development and cultural-heritage preservation in Taiwan's Indigenous communities, so cross-ministry progress directly affects their rights and local economies."
+    "zh": "矽光子是人工智慧資料中心的關鍵傳輸技術，市占率目標關係台灣半導體與光通訊業者的訂單、投資與就業，是台灣供應鏈下一波成長動能。",
+    "en": "Silicon photonics is a key transmission technology for AI data centres; the market-share goal bears on orders, investment and jobs across Taiwan's semiconductor and optical-communications supply chains."
    },
-   "publishedAt": "2026-12-28T19:22:03+08:00",
+   "publishedAt": "2026-12-28T14:00:00+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
    },
    "title": {
-    "zh": "原住民族基本法推動會聚焦竹林碳匯 運動人才與文化資產三面向",
-    "en": "Indigenous Peoples Basic Law Council Focuses on Bamboo Carbon Sinks, Sports Talent and Cultural Heritage"
+    "zh": "經濟部攜手20家台廠攻矽光子 目標2031年全球市占率衝上50%",
+    "en": "Taiwan Targets 50% of the Global Silicon Photonics Market by 2031"
    },
    "summary": {
-    "zh": "行政院副院長鄭麗君12月28日主持行政院原住民族基本法推動會第18次委員會議，聽取農業部部落參與竹林經營及自然碳匯、原住民族委員會運動人才育成方案、文化部文化資產保護機制等3項報告；鄭麗君表示，三案呼應原住民族發展的產業、人才與文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值並傳承族群文化。",
-    "en": "Vice Premier Cheng Li-chiun chaired the 18th meeting of the Executive Yuan's Indigenous Peoples Basic Law promotion council on December 28, hearing reports on tribal bamboo-forest management and natural carbon sinks, an Indigenous sports-talent programme, and cultural-heritage protection. She said the three tracks — industry, talent and culture — should connect traditional forest stewardship with Taiwan's net-zero transition while creating local economic value."
+    "zh": "經濟部28日宣布攜手20家台廠佈建矽光子關鍵技術，目標把台灣矽光子全球市占率從30%提升到2031年的50%。今年矽光子光電模組傳輸速率已倍增至3.2兆位元，工研院並建置國內首座矽光子高速光傳輸驗測實驗室，驗測時間從3週縮短為1週。",
+    "en": "The Ministry of Economic Affairs said on December 28 it is working with 20 Taiwanese firms on silicon photonics, aiming to lift Taiwan's global market share from 30% to 50% by 2031. Local silicon-photonics modules doubled in speed to 3.2 terabits per second this year, and ITRI has built Taiwan's first high-speed optical transmission testing laboratory, cutting testing time from three weeks to one."
    },
    "content": {
-    "zh": "行政院副院長鄭麗君主持「行政院原住民族基本法推動會」第18次委員會議，聽取農業部「部落參與竹林經營及自然碳匯推動成果」、原住民族委員會「原住民族運動人才育成方案」及文化部「原住民族文化資產保護機制推動情形」等3項報告案。鄭麗君表示，三項報告呼應原住民族發展的產業、人才及文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值。\n\n鄭麗君指出，推動會是落實《原住民族基本法》最重要的院級跨部會平臺，前次會議已確立由推動會接續總統府原住民族歷史正義與轉型正義委員會的工作。她也期盼讓原住民族孩子的運動天賦被看見、培育成優秀運動人才，並讓族群記憶與文化永續傳承。",
-    "en": "Vice Premier Cheng Li-chiun chaired the council's 18th meeting, which reviewed the agriculture ministry's work on tribal participation in bamboo-forest management and natural carbon sinks, the Council of Indigenous Peoples' sports-talent cultivation plan, and the culture ministry's heritage-protection mechanism. She said the three reports map to the industry, talent and culture pillars of Indigenous development, and that cross-ministry cooperation should link traditional forest stewardship to the net-zero transition and local income.\n\nCheng noted the council is the Executive Yuan's top cross-ministry platform for implementing the Indigenous Peoples Basic Law, and that it has taken over the work of the Presidential Office's Indigenous historical-justice and transitional-justice committee. She expressed hope that Indigenous children's athletic talent will be spotted and nurtured, and that community memory and culture will be passed on."
+    "zh": "經濟部產業技術司28日舉辦矽光子前瞻技術研發成果記者會，攜手20家台廠搶進國際供應鏈，目標推動台灣矽光子產業全球市占率從30%成長至2031年的50%。今年研發的矽光子光電模組傳輸速率由去年的1.6兆位元倍增至3.2兆位元；工研院投資2億元建置國內首座符合國際標準的矽光子高速光傳輸驗測實驗室，可涵蓋90%驗測項目，檢驗時間從平均3週縮短至1週，驗測成本降低逾20%。\n\n產業技術司指出，全球光傳輸市場規模今年約新台幣8600億元，2031年將突破1.7兆元。台灣將運用晶圓製造與封測優勢，力拼2029年完成12.8兆位元光電模組，並布局2030年晶粒間光互連技術；聯發科技、上詮、波若威、穩懋半導體等業者的共同封裝光學與光纖連接成果，也在記者會中同步展示。",
+    "en": "The Department of Industrial Technology unveiled the results on December 28, joining 20 Taiwanese companies in a push into international supply chains with a target of raising Taiwan's share of the global silicon photonics market from 30% to 50% by 2031. This year's locally developed optical modules doubled in speed from 1.6 to 3.2 terabits per second. ITRI invested NT$200 million in Taiwan's first standards-compliant silicon-photonics testing laboratory, covering 90% of test items and cutting turnaround from three weeks to one, at over 20% lower cost.\n\nThe global optical transmission market is estimated at about NT$860 billion this year and is expected to exceed NT$1.7 trillion by 2031. Building on Taiwan's wafer fabrication and packaging strengths, the programme targets a 12.8-terabit module by 2029 and chip-to-chip optical interconnects by 2030; MediaTek, FOCI, Browave and WIN Semiconductors showcased co-packaged optics and fibre-connector results."
    },
    "source": {
-    "id": "tw_ey",
-    "name": "行政院",
-    "zh": "行政院",
-    "en": "Executive Yuan",
-    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
-    "author": "行政院",
-    "publishedAt": "2026-12-28T19:22:03+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "Ministry of Economic Affairs",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124962",
+    "author": "經濟部產業技術司",
+    "publishedAt": "2026-12-28T14:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：經濟部（2026）〈經濟部攜手20大廠佈建矽光子關鍵技術 搶攻國際供應鏈〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：經濟部（2026）〈經濟部攜手20大廠佈建矽光子關鍵技術 搶攻國際供應鏈〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -225,48 +225,48 @@
   {
    "id": "2026-12-29-5",
    "sourceIndex": 5,
-   "sourceId": "cbc",
+   "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "中央銀行12月升息後調整準備金乙戶利率，反映銀行存款利率水準，牽動台灣金融機構資金成本與後續存放款利率訂價，與民眾存款利息和貸款成本的走向相關。",
-    "en": "After December's rate hike, the central bank's adjustment of reserve-account interest mirrors banks' deposit rates and feeds into funding costs and future deposit and loan pricing — relevant to savers' interest and borrowers' costs in Taiwan."
+    "zh": "M痘疫情升溫直接關係風險族群的健康與疫苗接種安排；公費接種資格與院所資訊，影響全台民眾能否及時完成2劑保護。",
+    "en": "The rising mpox trend directly affects at-risk groups' health and vaccination plans; eligibility rules and clinic availability shape whether people across Taiwan can complete two-dose protection in time."
    },
-   "publishedAt": "2026-12-28T08:00:00+08:00",
+   "publishedAt": "2026-12-29T11:00:00+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "中央銀行調整準備金乙戶利率 活期來源年息0.867% 定期來源1.583%",
-    "en": "Central Bank Adjusts Reserve Account Rates: 0.867% for Demand-Deposit Portion, 1.583% for Time-Deposit Portion"
+    "zh": "國內M痘今年累計99例創3年同期新高 Ib型病毒株已成主流",
+    "en": "Taiwan's Mpox Cases Reach 99, a Three-Year High, as Clade Ib Becomes Dominant"
    },
    "summary": {
-    "zh": "中央銀行12月28日宣布，自即日起調整金融機構存放央行的準備金乙戶存款利率：源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。央行表示，12月17日理事會決議各項政策利率自12月18日起調升0.125個百分點，銀行業已因應調整存款牌告利率，本次調整是為反映銀行存款利率的調升。",
-    "en": "The central bank announced on December 28 that interest on banks' reserve (B) accounts held at the central bank is adjusted effective immediately: the portion sourced from demand deposits rises to 0.867% per annum and that from time deposits to 1.583%. The move follows the board's December 17 decision to raise policy rates by 0.125 percentage points from December 18, after which banks adjusted their posted deposit rates."
+    "zh": "疾病管制署29日表示，國內今年截至12月28日累計99例M痘確定病例，高於2024年與2025年同期，創3年同期新高；其中Ib型病毒株已成主流，占今年5月以來病例的88%。完成2劑疫苗保護力約9成，疾管署呼籲風險族群儘速接種。",
+    "en": "The Taiwan Centers for Disease Control said on December 29 that 99 confirmed mpox cases have been recorded this year as of December 28 — more than in the same periods of 2024 and 2025 and a three-year high. The clade Ib strain has become dominant, accounting for 88% of cases since May. Two vaccine doses provide about 90% protection, and at-risk groups are urged to get vaccinated."
    },
    "content": {
-    "zh": "中央銀行發布新聞稿指出，本年12月17日理事會決議，各項政策利率自12月18日起分別調升0.125個百分點，銀行業已因應調整其存款牌告利率。為反映銀行存款利率之調升，自12月28日起，金融機構存放央行準備金乙戶存款（應提準備額的55%）的利率，源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。\n\n央行並說明，源自外資新臺幣活期存款的準備金乙戶金額，仍依2010年12月30日的公告，全部不給付利息。本次調整屬升息後的配套利率校準，讓金融機構存放央行的準備金報酬與市場存款利率連動。",
-    "en": "In its press release, the central bank said its board resolved on December 17 to raise policy rates by 0.125 percentage points effective December 18, and banks have since adjusted their posted deposit rates. To reflect that increase, interest on reserve (B) accounts — 55% of required reserves — is set from December 28 at 0.867% per annum for the portion sourced from demand deposits and 1.583% for the portion sourced from time deposits.\n\nThe bank added that the portion sourced from foreign investors' New Taiwan dollar demand deposits will continue to earn no interest, under a 2010 announcement. The adjustment is a routine post-hike calibration aligning what banks earn on reserves with market deposit rates."
+    "zh": "疾管署指出，今年99例M痘確定病例包括85例本土與14例境外移入，高於2024年同期的93例與2025年的64例，且自9月起病例數呈上升趨勢。自今年5月5日出現首例境外移入Ib型個案以來，已累計75例Ib型病例，今年5月起確診病例88%為Ib型，顯示Ib型已取代第二分支成為國內主要流行病毒株。疫調顯示，Ib型個案以20至50歲男性為主，多有不安全性行為，7成6未完整接種2劑疫苗。\n\n疾管署強調，完成2劑M痘疫苗接種保護力約9成，僅接種1劑約4成至8成；全國328家合作醫療院所提供公費接種，截至11月底逾11萬人接種至少1劑，但仍有近3成未完成第2劑。自明年1月1日起，符合資格者至合作院所接種不限時段，可採皮下或皮內注射。歲末社交活動多，疾管署提醒民眾落實自我防護，出現皮疹、水泡、發燒或淋巴結腫大等症狀應戴口罩儘速就醫。",
+    "en": "The CDC said the 99 cases comprise 85 local infections and 14 imported ones, up from 93 in 2024 and 64 in 2025 over the same period, with numbers rising since September. Since the first imported clade Ib case on May 5, 75 Ib infections have been recorded, and 88% of cases since May are Ib, making it the dominant strain. Most Ib patients are men aged 20 to 50 with histories of unsafe sex, and 76% had not completed two vaccine doses.\n\nTwo doses are about 90% effective, versus roughly 40–80% for one dose. A total of 328 contracted clinics offer free vaccination; over 110,000 people had received at least one dose by the end of November, but nearly 30% have yet to complete the second. From January 1, eligible people can be vaccinated at any session by subcutaneous or intradermal injection. With year-end social activity peaking, the CDC urges precautions and prompt care for symptoms such as rashes, blisters, fever or swollen lymph nodes."
    },
    "source": {
-    "id": "cbc",
-    "name": "中央銀行",
-    "zh": "中央銀行",
-    "en": "Central Bank of the Republic of China (Taiwan)",
-    "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
-    "author": "",
-    "publishedAt": "2026-12-28T08:00:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "mohw",
+    "name": "衛生福利部",
+    "zh": "衛生福利部",
+    "en": "Ministry of Health and Welfare",
+    "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
+    "author": "疾病管制署",
+    "publishedAt": "2026-12-29T11:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -278,48 +278,48 @@
   {
    "id": "2026-12-29-6",
    "sourceIndex": 6,
-   "sourceId": "boca",
+   "sourceId": "motc",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
    "zone": "taiwan",
-   "importance": 4,
+   "importance": 3,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "海外國人換發護照的線上管道暫停，直接影響旅居海外的台灣民眾辦證安排；領務局提供的駐外館處臨櫃與返國辦理等替代方式，是海外國人近期必須知道的資訊。",
-    "en": "With the online passport-renewal channel suspended, Taiwanese nationals living abroad must use overseas missions or apply after returning home — practical information that directly affects their travel-document plans."
+    "zh": "官方觀光資料成為人工智慧優先來源，關係外國旅客如何認識台灣、國內旅遊業者的曝光機會，也影響民眾使用官方旅服工具規劃行程的便利程度。",
+    "en": "Making official tourism data the first source AI tools draw on shapes how foreign visitors discover Taiwan, the visibility of local tourism businesses, and how easily residents can plan trips with official tools."
    },
-   "publishedAt": "2026-12-29T09:43:00+08:00",
+   "publishedAt": "2026-12-29T09:00:00+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "文化與生活",
+    "en": "Culture & life"
    },
    "title": {
-    "zh": "海外線上申換護照暫停 數位發展部平臺調整海外連線機制",
-    "en": "Online Passport Renewal from Abroad Suspended as MyData Platform Adjusts Overseas Access"
+    "zh": "觀光署智慧旅服生態系奪政府服務獎 AI客服使用量突破300萬次",
+    "en": "Tourism Administration's AI Travel Ecosystem Wins Government Service Award"
    },
    "summary": {
-    "zh": "外交部領事事務局12月29日表示，配合數位發展部MyData平臺進行海外連線機制調整、現階段暫停國外網際網路連線使用，居住海外的國人暫時無法透過該平臺下載個人護照資料及完成身分驗證，因此無法使用外交部「有條件式線上申換護照」服務；海外國人如須換發護照，可就近向駐外館處臨櫃申辦，或持有效護照返國後向領務局辦理，系統恢復後將另行公告。",
-    "en": "The Bureau of Consular Affairs said on December 29 that, as the Ministry of Digital Affairs' MyData platform adjusts its overseas connection mechanism and suspends access from foreign IP addresses, nationals living abroad temporarily cannot download passport data or complete identity verification on the platform, and thus cannot use the conditional online passport-renewal service. They may instead apply in person at overseas missions or renew after returning to Taiwan."
+    "zh": "交通部觀光署以「智慧旅服生態系」榮獲第9屆政府服務獎：整合跨部會官方觀光資料庫，讓全球主流人工智慧工具優先取用正確的第一手台灣旅遊資訊；「台灣行動旅服」人工智慧客服24小時多語服務，使用量已突破300萬次，海外旅客占比甚至高於國內。",
+    "en": "The Tourism Administration's Smart Travel Service Ecosystem has won the 9th Government Service Award. By integrating an official cross-agency tourism database, the project lets major AI tools draw on accurate first-hand Taiwan travel information; its AI travel assistant serves users around the clock in multiple languages and has logged over 3 million uses, with overseas travellers — notably from Japan — outnumbering domestic users."
    },
    "content": {
-    "zh": "外交部領事事務局說明，MyData平臺系統刻正進行海外連線機制調整作業，現階段暫停國外IP連線使用，居住海外之國人無法透過該平臺下載個人護照資料，以及辦理身分驗證及授權帶入個人戶籍與護照資料，所以無法使用外交部「有條件式線上申換護照」服務。領務局表示，系統調整期間，居住海外的國人如須換發護照，可就近向我國駐外館處臨櫃申辦。\n\n領務局並指出，海外國人也可持尚有效期的護照或入國證明書以國人身分返國，再持國民身分證等應備文件向領務局或外交部各辦事處遞件辦理。領務局將持續與數位發展部聯繫，系統恢復海外連線後即公告周知。",
-    "en": "The Bureau of Consular Affairs explained that the MyData platform is adjusting its overseas connection mechanism and currently blocks access from foreign IP addresses, so nationals abroad cannot download their passport data, verify identity, or authorise the import of household and passport records — prerequisites for the conditional online passport-renewal service. During the adjustment, they can apply in person at Taiwan's overseas missions.\n\nAlternatively, nationals may return to Taiwan on a still-valid passport or an entry permit and apply at the bureau or foreign-ministry offices with their national ID card and other required documents. The bureau said it is coordinating with the digital ministry and will announce once overseas access is restored."
+    "zh": "觀光署指出，過去各單位旅遊網站各自獨立，在人工智慧搜尋時代容易被邊緣化。為此，觀光署整合各縣市、文化部、農業部林業及自然保育署、國家公園署、客家委員會等跨部會與國家風景區觀光資源，彙整由政府把關的旅遊資料，供全球主流人工智慧工具優先取用，確保旅客取得正確的第一手資訊，專案因此榮獲國家發展委員會第9屆政府服務獎。\n\n在民眾應用方面，免下載的「台灣行動旅服」網路應用程式內建智慧導遊「探索台灣小幫手」人工智慧客服，採用官方觀光資料庫，避免一般人工智慧常見的錯誤資訊，提供24小時多語對話與客製化行程建議，並整合台鐵、高鐵與客運訂票，上線至今使用量逾300萬次。觀光署未來將於風景區導入人工智慧多語導覽，並推進與Google地圖的資訊介接，做到景點資訊一次更新、全數同步。",
+    "en": "The Tourism Administration said fragmented agency websites risked being sidelined in the AI search era. It therefore integrated tourism resources from local governments, the Ministry of Culture, the Forestry and Nature Conservation Agency, the National Park Service and the Hakka Affairs Council into a government-verified database that leading AI tools can access first, ensuring travellers get accurate first-hand information — work recognised with the National Development Council's 9th Government Service Award.\n\nFor travellers, the no-download Taiwan Mobile Travel web app features the 'Explore Taiwan Assistant', an AI guide drawing on the official database to avoid common AI errors, offering 24-hour multilingual chat, personalised itineraries and integrated rail, high-speed rail and bus booking. Usage has passed 3 million sessions. The administration plans AI multilingual guides at scenic areas and data integration with Google Maps so attraction information updates once and syncs everywhere."
    },
    "source": {
-    "id": "boca",
-    "name": "外交部領事事務局",
-    "zh": "外交部領事事務局",
-    "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
-    "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
-    "author": "",
-    "publishedAt": "2026-12-29T09:43:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "motc",
+    "name": "交通部",
+    "zh": "交通部",
+    "en": "Ministry of Transportation and Communications",
+    "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
+    "author": "交通部觀光署",
+    "publishedAt": "2026-12-29T09:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -331,49 +331,49 @@
   {
    "id": "2026-12-29-7",
    "sourceIndex": 7,
-   "sourceId": "eu_commission",
-   "region": "EU",
-   "continent": "Europe",
-   "country": "European Union",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+   "sourceId": "japan_mod",
+   "region": "JP",
+   "continent": "Asia",
+   "country": "日本",
+   "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
    "zone": "international",
-   "importance": 5,
+   "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美國對古巴的軍事打擊已牽動全球風險情緒與台灣股匯市波動，歐盟呼籲克制與降溫的後續發展，透過地緣政治風險與國際能源、航運市場傳導，影響台灣的出口訂單與物價環境；主要經濟體對軍事行動的國際法立場，也是台灣社會研判台海情勢時的重要參照。",
-    "en": "US strikes on Cuba have already moved global risk sentiment and Taiwan's markets; whether the EU's call for restraint cools the crisis will transmit through geopolitical risk, energy and shipping markets to Taiwan's exports and prices, and major economies' positions on the international-law questions are a reference point in Taiwan's own security debate."
+    "zh": "解放軍情報機在東海與日本西南諸島周邊的活動空域，與台灣東部及防空識別區周邊空情高度重疊；日本公布的升空監控紀錄，是台灣研判共軍空中活動節奏的公開參照，直接關係國軍空防監控的日常壓力。",
+    "en": "PLA intelligence flights over the East China Sea and around Japan's southwestern islands overlap the airspace adjoining Taiwan's eastern approaches and air defence identification zone. Japan's published scramble records are a public reference for gauging PLA air activity tempo, directly relevant to the daily monitoring burden on Taiwan's air defences."
    },
-   "publishedAt": "2026-12-28T23:10:48+08:00",
+   "publishedAt": "2026-12-28T13:00:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "歐盟回應美國空襲古巴 呼籲最大克制與迅速降溫",
-    "en": "EU Responds to US Strikes on Cuba, Calling for Maximum Restraint and Rapid De-escalation"
+    "zh": "中國運9情報收集機現蹤東海 日本航空自衛隊戰機緊急升空監控",
+    "en": "Japanese Fighters Scramble as Chinese Y-9 Intelligence Aircraft Flies Over the East China Sea"
    },
    "summary": {
-    "zh": "歐洲聯盟執行委員會主席馮德萊恩12月28日在布魯塞爾發表聲明表示，歐盟正密切關注美國對古巴發動軍事打擊後的情勢，呼籲各方保持最大克制、迅速降溫，並尊重國際法。這是繼美國總統川普宣稱美軍摧毀哈瓦那港軍事設施後，歐洲方面層級最高的公開回應，也顯示美古衝突正牽動跨大西洋盟友的立場協調。",
-    "en": "European Commission President Ursula von der Leyen said in a Brussels statement on December 28 that the EU is actively monitoring the situation in Cuba after the US military strikes, calling for maximum restraint, rapid de-escalation and respect for international law. It is the most senior European response since President Trump claimed US forces destroyed military facilities at Havana's port, signalling transatlantic coordination over the crisis."
+    "zh": "日本防衛省統合幕僚監部28日公布，12月25日下午在東海上空發現1架中國運9情報收集機活動，航空自衛隊戰鬥機緊急升空監控。這是日本定期公布的中國軍機周邊活動紀錄之一，反映解放軍在東海的情報活動持續。",
+    "en": "Japan's Joint Staff announced on December 28 that a Chinese Y-9 intelligence-gathering aircraft was spotted over the East China Sea on the afternoon of December 25, and Air Self-Defense Force fighters scrambled to monitor it. The disclosure is part of Japan's regular reporting on Chinese military air activity around its periphery."
    },
    "content": {
-    "zh": "歐洲聯盟執行委員會12月28日發布主席馮德萊恩的聲明指出，美國對古巴發動軍事打擊後，歐盟正積極監測當地情勢發展，並呼籲最大程度的克制、迅速降溫，以及對國際法的尊重。聲明未直接譴責美方行動，但以降溫與國際法為基調，反映歐洲盟友對加勒比海軍事衝突擴大的憂慮。\n\n這起事件源於美國總統川普宣稱美軍精準打擊並摧毀哈瓦那港的軍事設施，消息一度衝擊全球市場風險情緒。歐盟的回應使美古對峙成為跨大西洋共同面對的外交課題，後續各方是否接受降溫呼籲，將影響能源與航運市場的風險定價。",
-    "en": "In a December 28 statement, Commission President Ursula von der Leyen said the EU is actively monitoring the situation in Cuba after the US military strikes and called for maximum restraint, rapid de-escalation and respect for international law. The statement did not directly condemn the US action, but its emphasis on de-escalation and international law reflects European allies' concern that the Caribbean conflict could widen.\n\nThe crisis began when President Trump claimed US forces had carried out precision strikes destroying military facilities at Havana's port, a shock that briefly rattled global markets. The EU response makes the standoff a shared transatlantic diplomatic problem, and whether the parties heed the call will shape risk pricing in energy and shipping markets."
+    "zh": "日本防衛省統合幕僚監部12月28日發布「中國軍機活動」概要指出，12月25日下午，航空自衛隊在東海上空確認1架中國運9情報收集機活動，航空自衛隊戰鬥機緊急升空因應與監控。運9情報收集機是解放軍的電子情報平台，可蒐集雷達與通訊訊號，經常出現在東海與日本西南諸島周邊空域。\n\n日本定期公布外國軍機接近紀錄，包括中國軍機在東海、日本海與宮古海峽一帶的活動，並以戰鬥機緊急升空次數作為周邊空情指標。這類公布讓外界得以追蹤解放軍空中情報活動的頻率與航線變化，也是區域國家研判空域態勢的公開參照。",
+    "en": "Japan's Joint Staff said in its December 28 summary of Chinese military activities that on the afternoon of December 25, a single Chinese Y-9 intelligence-gathering aircraft was confirmed operating over the East China Sea, and Japan Air Self-Defense Force fighters conducted scrambles to monitor it. The Y-9 is a PLA electronic-intelligence platform used to collect radar and communications signals, frequently seen over the East China Sea and around Japan's southwestern islands.\n\nJapan regularly publishes records of foreign military aircraft approaching its airspace, including Chinese activity over the East China Sea, the Sea of Japan and the Miyako Strait, using scramble counts as an indicator of the surrounding air situation. These disclosures let observers track the tempo and routing of PLA aerial intelligence activity and serve as a public reference for regional air-domain awareness."
    },
    "source": {
-    "id": "eu_commission",
-    "name": "European Commission",
-    "zh": "歐洲聯盟執行委員會",
-    "en": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-    "author": "",
-    "publishedAt": "2026-12-28T23:10:48+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "japan_mod",
+    "name": "日本防衛省",
+    "zh": "日本防衛省",
+    "en": "Japan Ministry of Defense",
+    "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
+    "author": "統合幕僚監部",
+    "publishedAt": "2026-12-28T13:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
-    "attribution": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
-    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
+    "license": "Source: Japan Ministry of Defense, Joint Staff〈Chinese aircraft activity around Japan〉, terms per the Ministry of Defense website notice; summarized by TransBrief",
+    "attribution": "Source: Japan Ministry of Defense, Joint Staff〈Chinese aircraft activity around Japan〉, terms per the Ministry of Defense website notice; summarized by TransBrief",
+    "licenseUrl": "https://www.mod.go.jp/en/notice.html"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -384,49 +384,49 @@
   {
    "id": "2026-12-29-8",
    "sourceIndex": 8,
-   "sourceId": "state_dept",
+   "sourceId": "noaa",
    "region": "US",
    "continent": "North America",
    "country": "United States",
-   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+   "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美國推動的生物研究安全規範若成為國際標準，將透過全球科研治理與生技供應鏈傳導，影響台灣生技產業與學術實驗室的安全管理要求；美英國防工業整合深化，也牽動印太安全合作架構下台灣國防產業的合作環境。",
-    "en": "If US-driven biological-research safety rules become international norms, they will transmit through global research governance and biotech supply chains to the compliance expected of Taiwan's biotech firms and laboratories; deeper US-UK defence-industrial integration also shapes the cooperation environment for Taiwan's defence industry within Indo-Pacific security frameworks."
+    "zh": "台灣西部沿海低窪地區同樣面臨大潮與颱風暴潮的複合淹水風險；美國把淹水預測提前到6個月的作法，是交通部中央氣象署與經濟部水利署發展長期淹水預警與防災排程時可直接參照的模式。",
+    "en": "Taiwan's low-lying western coast faces the same compound risk of king tides and typhoon storm surge. A six-month probabilistic flood outlook is a direct reference model for the Central Weather Administration and the Water Resources Agency as they develop longer-lead flood warnings and preparedness scheduling."
    },
-   "publishedAt": "2026-12-24T00:33:24+08:00",
+   "publishedAt": "2026-12-21T23:00:00+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
    },
    "title": {
-    "zh": "美國國務院赴日內瓦推生物安全 並深化美英國防工業合作",
-    "en": "US State Department Advances Biological Security in Geneva and Deepens Defence-Industrial Cooperation with the UK"
+    "zh": "美國海洋暨大氣總署推出新預測工具 高潮淹水可提前6個月預警",
+    "en": "NOAA’s New Outlook Predicts High-Tide Flooding Up to Six Months Ahead"
    },
    "summary": {
-    "zh": "美國國務院12月23日表示，主管軍備管制與國際安全的次卿迪南諾於12月12日至19日訪問日內瓦與倫敦，推動第14292號行政命令所定的生物研究安全與保全政策，並深化美英在反恐、國防整合與國防工業上的合作。此行顯示美國正把生物安全納入軍備管制議程，並同步鞏固與英國的國防產業鏈結。",
-    "en": "The US State Department said on December 23 that Under Secretary for Arms Control and International Security Thomas G. DiNanno travelled to Geneva and London from December 12 to 19 to advance Executive Order 14292 on improving the safety and security of biological research, and to deepen US-UK cooperation on counterterrorism, defence integration and the defence industry — folding biosecurity into the arms-control agenda."
+    "zh": "美國國家海洋暨大氣總署推出實驗性高潮淹水展望工具，可提前1至6個月預測全美122個潮位站的每日淹水機率與每月淹水天數。過去25年美國沿岸高潮淹水頻率平均增加逾2倍，新工具讓沿海社區有更多時間準備。",
+    "en": "NOAA has released an experimental high-tide flooding outlook that predicts daily flood probabilities and monthly flood-day totals one to six months ahead for 122 tide-gauge locations. High-tide flooding along US coasts has more than tripled on average over the past 25 years, and the tool is designed to give coastal communities far more time to prepare."
    },
    "content": {
-    "zh": "美國國務院發言人辦公室發布說明指出，主管軍備管制與國際安全的次卿迪南諾12月12日至19日前往日內瓦與倫敦。在日內瓦，他推動川普總統第14292號行政命令「提升生物研究安全與保全」的政策目標，將高風險生物研究的安全管理納入國際軍備管制與安全議程。\n\n在倫敦行程中，迪南諾與英方深化反恐、國防整合與國防工業合作。國務院表示，此行同時服務兩條軸線：一是防範生物技術被誤用或武器化的國際規範，二是強化美英兩國國防產業的協同，兩者都是美國當前安全政策的重點方向。",
-    "en": "According to the State Department, Under Secretary Thomas G. DiNanno visited Geneva and London from December 12 to 19. In Geneva he advanced Executive Order 14292, 'Improving the Safety and Security of Biological Research', bringing the management of high-risk biological research into the international arms-control and security agenda.\n\nIn London, DiNanno worked to deepen US-UK cooperation on counterterrorism, defence integration and defence-industrial collaboration. The department framed the trip around two tracks: international norms against the misuse or weaponisation of biotechnology, and tighter coordination between the two countries' defence industries."
+    "zh": "美國國家海洋暨大氣總署（NOAA）12月21日發布新的實驗性高潮淹水展望，由NOAA研究部門的物理科學實驗室與國家海洋局作業海洋產品與服務中心共同開發。它延伸2015年推出的年度展望與2023年的月度展望，首次把預測期拉長到提前1至6個月，涵蓋全美122個擁有至少10年資料的潮位站，逐站給出每日淹水機率與每月預估淹水天數；以聖地牙哥為例，模型預測當地2026年12月至少有7天高潮淹水。\n\nNOAA指出，受海平面上升驅動，美國沿岸高潮淹水頻率在過去25年平均增加逾2倍。新模型結合季節性海平面訊號、潮汐週期、聖嬰與南方振盪現象、沿岸海平面年週期與暴潮等5個因子，目前開發已完成、正邁向正式作業化，並持續蒐集使用者回饋。",
+    "en": "NOAA announced the new experimental high-tide flooding outlook on December 21, developed by NOAA Research's Physical Sciences Laboratory together with the National Ocean Service's Center for Operational Oceanographic Products and Services. It extends the annual outlook launched in 2015 and the monthly outlook from 2023, pushing the lead time to one to six months for 122 tide-gauge sites with at least a decade of data, providing daily flood probabilities and monthly flood-day totals — for example, at least seven days of high-tide flooding predicted for San Diego in December 2026.\n\nNOAA says high-tide flooding frequency along US coasts has more than tripled on average over the last 25 years, driven mainly by sea-level rise. The model combines five components — seasonal sea-level signals, tidal cycles, ENSO, the annual cycle of coastal sea level and storm surge — and, with development complete, is nearing transition to operations while user feedback is gathered."
    },
    "source": {
-    "id": "state_dept",
-    "name": "U.S. Department of State",
-    "zh": "美國國務院",
-    "en": "U.S. Department of State",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
-    "author": "Office of the Spokesman",
-    "publishedAt": "2026-12-24T00:33:24+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "noaa",
+    "name": "NOAA",
+    "zh": "NOAA",
+    "en": "NOAA",
+    "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+    "author": "NOAA",
+    "publishedAt": "2026-12-21T23:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.state.gov/copyright-information"
+    "license": "Source: NOAA〈New, experimental NOAA high tide flooding outlook to advance coastal preparedness〉, U.S. federal government work in the public domain; summarized by TransBrief",
+    "attribution": "Source: NOAA〈New, experimental NOAA high tide flooding outlook to advance coastal preparedness〉, U.S. federal government work in the public domain; summarized by TransBrief",
+    "licenseUrl": "https://www.noaa.gov"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -437,49 +437,49 @@
   {
    "id": "2026-12-29-9",
    "sourceIndex": 9,
-   "sourceId": "treasury",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "英國",
+   "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美元穩定幣是台灣投資人與業者廣泛持有的數位資產，美國聯邦與州級監管框架的成形，透過全球數位資產市場與跨境支付傳導，影響台灣業者的合規成本與產品設計；金融監督管理委員會研議中的虛擬資產與穩定幣監理，也常以美國制度為重要參照。",
-    "en": "US-dollar stablecoins are widely held by Taiwanese investors and firms, so the maturing US federal-state framework transmits through global digital-asset markets and cross-border payments to local compliance costs and product design; Taiwan's financial regulator also treats the US regime as a key reference for its own virtual-asset and stablecoin rules."
+    "zh": "台灣民眾同樣透過社群媒體與境外網站購買減肥藥與GLP-1類產品，假藥與超量成分的風險會隨包裹與代購管道入台；衛生福利部食品藥物管理署的查緝與用藥宣導，正是對應這條傳導路徑。",
+    "en": "Consumers in Taiwan likewise buy weight-loss and GLP-1 products through social media and overseas websites, and counterfeit or overdosed products enter through parcel and proxy-purchase channels. The Taiwan Food and Drug Administration's seizures and medication-safety campaigns address exactly this pathway."
    },
-   "publishedAt": "2026-12-23T08:00:00+08:00",
+   "publishedAt": "2026-12-29T16:00:00+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "美國財政部發布穩定幣法案最終規則 州級監管銜接聯邦框架",
-    "en": "US Treasury Issues Final Stablecoin Rule Linking State Regimes to the Federal Framework"
+    "zh": "英國藥品監管單位警告 網購減肥藥恐含假藥與超量成分",
+    "en": "UK Regulator Warns Online Weight-Loss 'Quick Fixes' Can Be Dangerous"
    },
    "summary": {
-    "zh": "美國財政部12月23日發布《GENIUS法案》最終規則，訂定判斷各州穩定幣監管制度是否與聯邦框架「實質相似」的原則；依該法，流通規模在100億美元以下的支付穩定幣發行商，可選擇接受州級監管，前提是該州制度經認證與聯邦框架實質相似。既有持州執照的發行商可獲得最長12個月的過渡期安全港，在認證程序進行期間不中斷營運。",
-    "en": "The US Treasury issued a final rule under the GENIUS Act on December 23, setting principles for judging whether state stablecoin regimes are 'substantially similar' to the federal framework. Issuers with up to US$10 billion outstanding may choose state-level regulation if their state regime is certified as substantially similar, and existing state-licensed issuers receive a transitional safe harbor of up to twelve months while certification proceeds."
+    "zh": "英國藥品與醫療產品監管署29日警告，網路與社群媒體販售的減肥產品可能含假藥、污染成分或未標示的強效成分，副作用包括心臟問題與血糖危險過低。包括GLP-1類藥品在內，減肥藥屬處方藥，只能經醫師評估後由合法藥局供應。",
+    "en": "The UK Medicines and Healthcare products Regulatory Agency warned on December 29 that weight-loss products bought from unregulated online sellers may be fake, contaminated or contain unlisted powerful ingredients, with side effects including heart problems and dangerously low blood sugar. Weight-management medicines, including all GLP-1 products, are prescription-only and must follow an individual clinical assessment."
    },
    "content": {
-    "zh": "美國財政部發布新聞稿表示，這項最終規則推進《GENIUS法案》讓穩定幣發行商可在聯邦或州級監管路徑間選擇的目標，並確保既有業者平順銜接。規則建立了判斷州級制度是否與聯邦框架「實質相似」的廣泛原則；各州須依原則自我檢視後，向穩定幣認證審查委員會提交認證申請。\n\n依《GENIUS法案》，已發行流通總額在100億美元以下的支付穩定幣發行商，得選擇州級監管路徑。財政部並給予既有持州執照發行商最長12個月的過渡安全港，讓業者在認證程序完成前持續營運、不致中斷；財政部將另行宣布委員會開始受理認證的時間。",
-    "en": "The Treasury said the final rule advances the GENIUS Act's goal of letting stablecoin issuers pursue either a federal or a state regulatory pathway while ensuring a smooth transition for existing businesses. It establishes broad principles for determining whether a state regime is substantially similar to the federal framework; states review their regimes against the principles and then submit a certification to the Stablecoin Certification Review Committee.\n\nUnder the Act, payment-stablecoin issuers with consolidated outstanding issuance of up to US$10 billion may opt for state regulation. Existing state-licensed issuers may keep operating for up to twelve months while certification moves forward. Treasury said it will announce when the committee begins accepting certifications."
+    "zh": "英國藥品與醫療產品監管署（MHRA）29日表示，新年將近，許多人考慮減重，但向未受監管的網路賣家購買減肥產品風險極高：藥品可能造假、在非無菌環境製造受污染、劑量錯誤，或含包裝未標示的強效成分，副作用可包括心臟問題、心理影響與血糖危險過低。署方強調，GLP-1類藥品是強效處方藥，只能在醫療專業人員個別評估後，由註冊藥局供應。\n\n曾有英國實境節目名人公開自身經歷：她在網路上購買自以為是速效減肥針劑，注射後才發現劑量是安全劑量的8倍，出現嘔吐、視力模糊並失去意識，一度以為自己會喪命。MHRA呼籲民眾切勿在沒有處方的情況下購買處方藥，只向註冊藥局購藥，避開社群媒體上主打「速效」「奇蹟效果」或異常低價的產品，並透過黃卡機制通報可疑網站。",
+    "en": "The MHRA said on December 29 that as New Year health resolutions loom, buying weight-loss products from unregulated online sellers carries serious risks: medicines may be counterfeit, contaminated from non-sterile production, incorrectly dosed, or laced with powerful ingredients not listed on the packaging, causing side effects such as heart problems, psychological effects and dangerously low blood sugar. GLP-1 medicines are powerful prescription-only drugs that should be supplied solely by registered pharmacies or healthcare professionals after an individual assessment.\n\nA British reality-TV personality has described injecting what she believed was an easy-fix product bought online, only to receive eight times the safe dose of semaglutide; she suffered vomiting and blurred vision and lost consciousness, believing she would die. The agency advises the public never to buy prescription-only medicines without a prescription, to use registered pharmacies only, to avoid social-media products promising quick fixes, miracle results or suspiciously low prices, and to report dubious sellers through its Yellow Card scheme."
    },
    "source": {
-    "id": "treasury",
-    "name": "U.S. Department of the Treasury",
-    "zh": "美國財政部",
-    "en": "U.S. Department of the Treasury",
-    "url": "https://home.treasury.gov/news/press-releases/sb0721/",
-    "author": "",
-    "publishedAt": "2026-12-23T08:00:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+    "author": "Medicines and Healthcare products Regulatory Agency",
+    "publishedAt": "2026-12-29T16:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices"
+    "license": "Source: GOV.UK〈Don't let weight-loss quick fixes be a fast track to dangerous side-effects〉, Open Government Licence v3.0; summarized and rewritten by TransBrief",
+    "attribution": "Source: GOV.UK〈Don't let weight-loss quick fixes be a fast track to dangerous side-effects〉, Open Government Licence v3.0; summarized and rewritten by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -490,49 +490,49 @@
   {
    "id": "2026-12-29-10",
    "sourceIndex": 10,
-   "sourceId": "beehive",
-   "region": "NZ",
-   "continent": "Oceania",
-   "country": "New Zealand",
-   "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美國的貿易救濟與關稅工具正擴及盟友的農產品，透過對美貿易的不確定性傳導，提醒台灣對美出口業者——包括農產與食品加工——即使進口量不大也可能成為課稅對象，須提前評估關稅風險與市場分散。",
-    "en": "US trade-remedy and tariff tools are reaching even allies' farm goods; the uncertainty transmits to Taiwan's exporters to the US — including food and agricultural processors — showing that even small import volumes can be targeted, and that tariff risk and market diversification need early assessment."
+    "zh": "歐盟復甦基金投入潔淨能源、數位基礎建設與醫療的支出，是台灣電子零組件、綠能設備與機械出口歐洲的重要需求來源；基金收官後的歐洲財政與投資節奏，會透過訂單傳導影響台灣出口表現。",
+    "en": "Recovery-fund spending on clean energy, digital infrastructure and healthcare is a significant source of European demand for Taiwan's electronic components, green-energy equipment and machinery exports; the post-fund pace of European public investment will transmit to Taiwan through orders."
    },
-   "publishedAt": "2026-12-24T08:11:16+08:00",
+   "publishedAt": "2026-12-28T19:00:00+08:00",
    "category": {
     "zh": "金融與貿易",
     "en": "Finance & trade"
    },
    "title": {
-    "zh": "美國擬對紐西蘭羊肉加徵關稅 紐方稱失望並強調未傷害美產業",
-    "en": "US Tariff Recommendation on New Zealand Lamb Disappoints Wellington, Which Says Its Exports Do No Harm"
+    "zh": "歐盟撥付逾330億歐元復甦基金尾款 義大利全額領畢",
+    "en": "EU Disburses Over €33 Billion in Final Recovery Fund Payments"
    },
    "summary": {
-    "zh": "紐西蘭貿易暨投資部長麥克萊就美國國際貿易委員會建議對紐西蘭羊肉課徵關稅發表聲明，表示失望。紐西蘭2025年出口約3萬公噸羊肉到美國，其中約三分之二不受影響，其餘將在現行12.5%關稅之上再面臨約9.5%的加徵；麥克萊強調，紐西蘭羊肉並未傷害美國產業，反而協助培養了美國餐廳市場對高品質羊肉的需求。",
-    "en": "New Zealand Trade and Investment Minister Todd McClay said he was disappointed by the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb. New Zealand exported about 30,000 tonnes of lamb to the US in 2025; around two-thirds would be unaffected, while the rest would face an increase of about 9.5% on top of the existing 12.5% tariff. McClay argued New Zealand lamb is not harming the US industry and has helped grow restaurant demand for quality lamb."
+    "zh": "歐盟執委會28日撥付復甦與韌性基金逾330億歐元尾款：義大利領取284億歐元後已全額領畢，羅馬尼亞42億歐元、斯洛伐克10.1億歐元。整個基金總額5730億歐元已撥付逾99%，為疫情後復甦計畫畫下句點。",
+    "en": "The European Commission on December 28 disbursed more than €33 billion in final Recovery and Resilience Facility payments: Italy received €28.4 billion, completing 100% of its allocation, alongside €4.2 billion for Romania and €1.01 billion for Slovakia. Over 99% of the €573 billion facility has now been paid out, closing the landmark post-pandemic recovery chapter."
    },
    "content": {
-    "zh": "紐西蘭貿易暨投資部長麥克萊發表聲明，對美國國際貿易委員會建議對紐西蘭羊肉課徵關稅表示失望。依紐方說法，紐西蘭2025年出口約3萬公噸羊肉至美國，以此數量估算，約三分之二的出口量不會受到影響，其餘部分將面臨約9.5%的關稅加徵，疊加在羊肉現行12.5%的關稅之上。\n\n麥克萊表示，紐西蘭羊肉並未傷害美國產業；相反地，紐西蘭的出口協助培養了美國餐廳消費者對高品質羊肉的需求與市場。紐方後續如何與美方交涉，將是觀察美國貿易救濟措施如何對待小型盟友供應國的案例。",
-    "en": "Trade and Investment Minister Todd McClay said the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb was disappointing. On 2025 volumes of about 30,000 tonnes exported to the US, roughly two-thirds would not be affected; the remainder would face a tariff increase of around 9.5%, on top of the 12.5% tariff lamb already faces.\n\nMcClay said New Zealand lamb is not harming the US industry; instead, New Zealand exports have helped grow consumer demand for high-quality lamb in US restaurants and supermarkets. How Wellington engages Washington next will be a closely watched case of how US trade remedies treat small allied suppliers."
+    "zh": "歐盟執委會28日宣布，依復甦與韌性基金（RRF）撥付逾330億歐元尾款給義大利、羅馬尼亞與斯洛伐克。義大利取得284億歐元的第10次也是最後一次撥款後，已領完全部核定額度，所有里程碑與目標均達成；羅馬尼亞取得42億歐元，累計達其額度近89%；斯洛伐克取得10.1億歐元，累計逾97%。部分款項因里程碑未完全達成暫遭保留，兩國可在兩個月內提出說明，剩餘撥款最遲於2027年第1季處理。\n\n復甦與韌性基金是「次世代歐盟」計畫核心，2020年因應疫情推出，動員總額5730億歐元的補助與貸款，用於潔淨能源、數位基礎建設、技能、醫療、永續交通與社會包容等改革與投資，執委會迄今已撥付5676億歐元、逾99%。執委會主席范德賴恩表示，這項復甦計畫的成果超出預期。",
+    "en": "The Commission said on December 28 it had disbursed over €33 billion in final Recovery and Resilience Facility payments to Italy, Romania and Slovakia. Italy's €28.4 billion tenth and final payment completes 100% of its allocation with all milestones and targets fulfilled; Romania's €4.2 billion takes it to nearly 89% of its allocation, and Slovakia's €1.01 billion to over 97%. Some amounts were withheld where milestones were not fully met; the two countries have two months to submit observations, and remaining payments may still be made in the first quarter of 2027.\n\nThe facility is the centrepiece of NextGenerationEU, launched in 2020 in response to the pandemic, mobilising €573 billion in grants and loans for reforms and investment in clean energy, digital infrastructure, skills, healthcare, sustainable transport and social inclusion. The Commission has now disbursed €567.6 billion — more than 99% of the envelope. President Ursula von der Leyen said the recovery plan has delivered beyond expectations."
    },
    "source": {
-    "id": "beehive",
-    "name": "Beehive (New Zealand Government)",
-    "zh": "紐西蘭政府",
-    "en": "New Zealand Government (Beehive)",
-    "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
-    "author": "beehive.govt.nz",
-    "publishedAt": "2026-12-24T08:11:16+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "eu_commission",
+    "name": "European Commission",
+    "zh": "歐盟執委會",
+    "en": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+    "author": "European Commission",
+    "publishedAt": "2026-12-28T19:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
-    "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
-    "licenseUrl": "https://www.beehive.govt.nz/copyright"
+    "license": "Source: European Commission〈Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia〉, © European Union, reuse authorised provided the source is acknowledged; summarized by TransBrief",
+    "attribution": "Source: European Commission〈Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia〉, © European Union, reuse authorised provided the source is acknowledged; summarized by TransBrief",
+    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -543,49 +543,49 @@
   {
    "id": "2026-12-29-11",
    "sourceIndex": 11,
-   "sourceId": "mlit",
-   "region": "JP",
-   "continent": "Asia",
-   "country": "Japan",
-   "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+   "sourceId": "global_voices",
+   "region": "NG",
+   "continent": "Africa",
+   "country": "奈及利亞",
+   "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "元旦連假是台灣民眾赴日旅遊的高峰，日本跨年大雪可能造成航班、鐵路與高速公路中斷，透過旅遊交通與航空貨運傳導，直接影響赴日台灣旅客的行程安排與日本航線物流，旅客需預留彈性並留意最新交通資訊。",
-    "en": "The New Year holiday is peak season for Taiwanese travel to Japan; heavy snow there could disrupt flights, railways and expressways, transmitting through travel and air-cargo channels to Taiwanese visitors' itineraries and Japan-route logistics, so travellers should build in flexibility and watch transport updates."
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為國際公民社會觀察，與台灣無直接傳導路徑，依站規不顯示影響欄。",
+    "en": "This story is an international civic-society observation with no direct transmission path to Taiwan; no impact panel is shown, per site rules."
    },
-   "publishedAt": "2026-12-28T08:00:00+08:00",
+   "publishedAt": "2026-12-29T10:00:00+08:00",
    "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "日本跨年恐迎一週大雪 國土交通省警告交通中斷風險",
-    "en": "Japan Braces for a Week of Heavy Snow over New Year as Transport Ministry Warns of Disruption"
+    "zh": "奈及利亞公民空間連續8年遭評「受壓制」 年輕世代轉向線上動員",
+    "en": "Nigeria's Civic Space Rated 'Repressed' for an Eighth Year as Youth Organize Online"
    },
    "summary": {
-    "zh": "日本國土交通省12月28日發表大雪因應說明指出，12月31日至1月1日低氣壓將快速發展並通過日本東方海面，之後約一週日本附近維持強烈冬季氣壓配置，北日本到西日本的日本海側將斷續降下大雪、積雪顯著增加，全國也可能出現惡劣天氣與大浪；降雪地區可能發生交通障礙與公共運輸延誤、停駛，正值新年返鄉與回程移動高峰，呼籲民眾留意最新氣象與交通資訊、避免非必要外出。",
-    "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism warned on December 28 that a rapidly developing low-pressure system will pass east of Japan from December 31 to January 1, followed by about a week of strong winter pressure patterns. Heavy snow is expected intermittently on the Sea of Japan side from northern to western Japan with substantial accumulation, alongside rough weather and high seas nationwide — raising risks of road closures and public-transport delays or suspensions during the New Year travel rush."
+    "zh": "國際公民社會監測報告將奈及利亞公民空間評為「受壓制」，得分40分（滿分100），連續8年未改善。2027年大選將近，年輕世代轉向社群平台動員，卻同時面對網路犯罪法起訴與監控風險；全球已有77.2%人口生活在受壓制或封閉的公民空間。",
+    "en": "The CIVICUS Monitor has again rated Nigeria's civic space 'Repressed', with a score of 40 out of 100 — the eighth consecutive year in that category. Ahead of the 2027 general elections, young Nigerians are organizing on social platforms while facing prosecution under cybercrime laws and surveillance risks; globally, 77.2% of people now live in repressed or closed civic spaces."
    },
    "content": {
-    "zh": "日本國土交通省12月28日發表「大雪に対する国土交通省発表」指出，低氣壓預計於12月31日至1月1日快速發展，通過本州南岸至日本東方海面，之後日本附近將維持約一週的強烈冬季型氣壓配置，強烈寒氣持續流入。元旦之後約一週，北日本到西日本的日本海側為中心，將斷續降雪並形成大雪，積雪量可能相當可觀；受低氣壓與冬季氣壓配置影響，全國也可能出現惡劣天氣與海上大浪。\n\n國土交通省提醒，預報降雪地區可能因雪造成交通障礙，公共運輸也可能延誤或停駛，新年期間自返鄉地回程的人流移動恐受影響，呼籲民眾留意最新氣象與交通資訊、避免非必要外出；必須開車時應裝妥雪胎與雪鏈，大雪時高速公路與平行國道可能同時封閉，需配合廣域繞道。",
-    "en": "In its December 28 announcement, the transport ministry said a low-pressure system is expected to develop rapidly from December 31 to January 1 as it moves from south of Honshu into the sea east of Japan, after which a strong winter pressure pattern will bring intense cold air for about a week. From the New Year onward, intermittent heavy snow is forecast mainly along the Sea of Japan side from northern to western Japan, with considerable accumulation, plus stormy weather and high seas nationwide.\n\nThe ministry warned of snow-related road disruption and possible delays or suspensions of public transport during the New Year return rush, urging people to follow the latest weather and transport information and to avoid non-essential outings. Drivers who must travel should fit winter tyres and carry chains, and expressways and parallel national roads may close simultaneously, requiring wide detours."
+    "zh": "根據最新發布的CIVICUS監測報告《人民力量受攻擊2026》，奈及利亞公民空間維持「受壓制」評級，得分40分（滿分100），自2019年被降級後連續8年停留在這一類別。報告涵蓋194個國家與地區、3888件公民自由侵害紀錄，是該平台9年來最黯淡的一次評估：12國遭降級、沒有任何國家改善，全球77.2%人口生活在受壓制或封閉的公民空間。\n\n奈及利亞將迎來2027年大選，年輕世代與公民團體越來越以社群平台作為動員主場，因為走上街頭面對的是子彈、逮捕與起訴。但線上空間同樣不安全：記者與評論者曾依《網路犯罪法》被逮捕起訴，違規最高可罰700萬奈拉或3年徒刑，監控工具也被指用於鎖定抗議者。人權律師指出，法律定義過於寬泛造成的寒蟬效應，使民眾自我審查；公民團體則呼籲限縮網路犯罪法、為監控建立獨立監督，並把在地侵害紀錄國際化，提高壓制的聲譽成本。",
+    "en": "According to the newly released CIVICUS Monitor report People Power Under Attack 2026, Nigeria retains its 'Repressed' civic-space rating with a score of 40 out of 100, remaining in that category for eight consecutive years since its 2019 downgrade. Covering 3,888 documented civic-freedom violations across 194 countries and territories, the report paints the bleakest picture in the platform's nine-year history: twelve countries were downgraded, none improved, and 77.2% of the world's population now lives in repressed or closed civic spaces.\n\nAs Nigeria approaches its 2027 general elections, youth networks and civic groups increasingly treat platforms such as X and WhatsApp as their primary arena, because street protest risks bullets, arrests and prosecutions. Online space is hardly safe either: journalists and commentators have been arrested under the Cybercrimes Act, which carries fines of up to 7 million naira or three years in prison, and surveillance tools have allegedly been used to identify protesters. Human-rights lawyers warn that broadly framed laws chill speech into self-censorship, while civic groups call for narrower cybercrime legislation, independent oversight of surveillance, and internationalising documentation of abuses to raise the reputational cost of repression."
    },
    "source": {
-    "id": "mlit",
-    "name": "日本國土交通省",
-    "zh": "日本國土交通省",
-    "en": "Ministry of Land, Infrastructure, Transport and Tourism, Japan",
-    "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
-    "author": "",
-    "publishedAt": "2026-12-28T08:00:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "Global Voices",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
+    "author": "Global Voices",
+    "publishedAt": "2026-12-29T10:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
-    "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
-    "licenseUrl": "https://www.mlit.go.jp/link.html"
+    "license": "來源：Global Voices〈In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -598,48 +598,48 @@
   {
    "id": "2026-12-29-1",
    "sourceIndex": 1,
-   "sourceId": "mohw",
+   "sourceId": "tw_ey",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/0b8aa93c-6099-40d4-9f8c-9b050b5a02ca",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "癌症連續多年居國人死因首位，新發癌症人數與發生率變化直接關係台灣民眾的篩檢與就醫安排；6項公費癌篩的資格與利用，影響每位符合資格民眾的早期發現機會。",
-    "en": "Cancer has long been Taiwan's leading cause of death, so changes in new cases and incidence directly affect screening and care decisions; eligibility for the six publicly funded cancer screenings shapes every eligible resident's chance of early detection."
+    "zh": "經濟成長率創48年新高，直接關係企業訂單、就業與薪資展望；政府「增福利、減負擔」的後續措施，也影響每位民眾可支配所得與明年景氣感受。",
+    "en": "A 48-year-high growth rate feeds directly into business orders, jobs and wage prospects in Taiwan, and the government's welfare and burden-relief measures will shape household disposable income and sentiment next year."
    },
-   "publishedAt": "2026-12-29T10:17:00+08:00",
+   "publishedAt": "2026-12-29T13:32:36+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "最新癌症登記報告出爐 新發癌症13萬9113人 發生率近3年首度下降",
-    "en": "Latest Cancer Registry Report: 139,113 New Cases as Incidence Falls for the First Time in Three Years"
+    "zh": "卓榮泰：今年經濟成長率13.28%創48年新高 明年預估6.51%",
+    "en": "Taiwan's 2026 GDP Growth Forecast of 13.28% Is a 48-Year High, Premier Says"
    },
    "summary": {
-    "zh": "衛生福利部國民健康署12月29日公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人，但全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降；新發人數以肺癌、大腸癌及女性乳癌居前3位，國民健康署提醒善用6項公費癌症篩檢、早期發現早期治療。",
-    "en": "Taiwan's Health Promotion Administration released the 2024 cancer registry report on December 29: 139,113 new cancer cases, 1,062 more than in 2023, while the age-standardised incidence rate fell 1.2% to 327.4 per 100,000 — the first decline in three years. Lung, colorectal and female breast cancers topped the list, and the agency urged the public to use the six publicly funded screening programmes for early detection."
+    "zh": "行政院長卓榮泰29日出席行政院長與商業領袖座談會表示，台灣今年第3季經濟成長率達14.39%，全年預估13.28%，創48年來新高；明年預估成長6.51%，仍高於全球平均約3%。政府將持續落實「增福利、減負擔」，讓全民共享經濟紅利。",
+    "en": "Premier Cho Jung-tai told a business leaders' forum on December 29 that Taiwan's economy grew 14.39% in the third quarter and is forecast to expand 13.28% for the full year, the fastest pace in 48 years. Growth is projected at 6.51% next year, still more than double the expected global average of about 3%, and the government pledges to keep sharing the gains through welfare increases and lighter burdens."
    },
    "content": {
-    "zh": "衛生福利部國民健康署公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人；全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降。全癌症發生年齡中位數為65歲，發生較早的癌別包括口腔癌60歲、女性乳癌58歲、子宮體癌57歲及甲狀腺癌50歲。\n\n十大癌症新發生人數依序為肺癌、大腸癌、女性乳癌、攝護腺癌、肝癌、口腔癌、甲狀腺癌、皮膚癌、胃癌等。國民健康署提醒，癌症初期多無明顯症狀，政府提供6項公費癌症篩檢，符合資格者應定期篩檢，早期發現、早期治療，存活率較高。",
-    "en": "The Health Promotion Administration's 2024 registry recorded 139,113 new cancer cases, up 1,062 from 2023, while the standardised incidence rate eased to 327.4 per 100,000, down 3.9 or 1.2% — the first decline in three years. The median age at diagnosis was 65, with oral cancer (60), female breast cancer (58), uterine cancer (57) and thyroid cancer (50) striking earlier.\n\nLung, colorectal and female breast cancers led the top-ten list, followed by prostate, liver, oral, thyroid, skin and stomach cancers. The agency stressed that early cancer often has no obvious symptoms and urged everyone eligible for the six publicly funded screening programmes to get checked regularly, since early detection raises survival rates."
+    "zh": "行政院長卓榮泰29日出席「2026行政院長與商業領袖座談會」指出，今年第3季經濟成長率達14.39%，全年預估為13.28%，是48年來經濟表現最好的一年；上一次達到相近水準是1978年的13.56%，但當時國家實力與基期不同，如今的成長更為強勁。明年經濟成長率預估6.51%，雖較今年減半，仍可望超越全球平均約3%的水準一倍以上。\n\n卓榮泰表示，政府將持續推動中小微企業升級、「臺灣智慧國家行動方案」及「六大區域產業及生活圈」等關鍵建設，強化全球布局，並落實「增福利、減負擔」政策，讓百工百業、勞工與全體國人共享經濟紅利。他也提醒，當前世界局勢詭譎多變，俄烏戰爭、中東戰爭與美國、古巴衝突仍在發展，政府會透過公協會共同協力，讓政策力道充分發揮。",
+    "en": "Premier Cho Jung-tai said at the 2026 Premier and Business Leaders Forum on December 29 that Taiwan's third-quarter growth of 14.39% puts the full-year forecast at 13.28%, the strongest performance in 48 years. The last comparable figure was 13.56% in 1978, on a much smaller economic base. Growth next year is forecast at 6.51% — about half this year's pace but still more than twice the projected global average of roughly 3%.\n\nCho said the government will keep upgrading small and medium enterprises, push the Taiwan Smart Nation action plan and the six regional industry and living-circle projects, and deepen global deployment, while delivering on its pledge to raise welfare and reduce burdens so workers and businesses across all sectors share the dividend. He cautioned that the world situation remains volatile, with the Russia-Ukraine war, Middle East conflicts and US-Cuba tensions all in play."
    },
    "source": {
-    "id": "mohw",
-    "name": "衛生福利部",
-    "zh": "衛生福利部",
-    "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
-    "author": "國民健康署",
-    "publishedAt": "2026-12-29T10:17:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/0b8aa93c-6099-40d4-9f8c-9b050b5a02ca",
+    "author": "行政院",
+    "publishedAt": "2026-12-29T13:32:36+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈出席行政院長與商業領袖座談會 卓揆：115年經濟成長率創48年新高〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈出席行政院長與商業領袖座談會 卓揆：115年經濟成長率創48年新高〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -651,48 +651,48 @@
   {
    "id": "2026-12-29-2",
    "sourceIndex": 2,
-   "sourceId": "mohw",
+   "sourceId": "tw_ey",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/ec29accf-3284-4316-b337-99bf7bca77f5",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "病歷跨院互通讓台灣民眾轉院、跨層級就醫時不必重複檢查與攜帶紙本病歷，直接影響就醫連續性與醫療品質，是全民健保數位基礎建設的關鍵一步。",
-    "en": "Interoperable medical records spare Taiwanese patients repeat tests and paper files when moving between hospitals, directly affecting continuity and quality of care — a key step in the digital foundations of the national health system."
+    "zh": "農藥殘留把關直接關係每個家庭餐桌上的蔬果安全；年節餐敘旺季的衛生監督，也影響外食族與尾牙聚餐的食安風險。",
+    "en": "Pesticide-residue controls bear directly on the safety of produce on every household table, and tighter hygiene supervision matters for diners during the year-end banquet season."
    },
-   "publishedAt": "2026-12-29T09:30:00+08:00",
+   "publishedAt": "2026-12-29T16:59:30+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "醫院病歷跨層級跨體系互通 衛福部發表快速醫療互通資源中台成果",
-    "en": "Hospital Records Now Flow Across Tiers and Systems as Health Ministry Unveils FHIR Interoperability Platform"
+    "zh": "食安會報聚焦農藥殘留 卓榮泰要求源頭管理與市售監測雙軌把關",
+    "en": "Premier Orders Tighter Pesticide-Residue Controls From Farm to Market"
    },
    "summary": {
-    "zh": "衛生福利部12月29日舉辦跨院病歷互通發表會，宣布以快速醫療互通資源（FHIR）國際標準建立的中台架構，已從3家醫學中心先行驗證，擴大到區域醫院與地區醫院等不同層級與體系；透過衛福部首創的「FHIR Box」整合資料轉換、儲存與交換，醫院無須全面更換既有資訊系統，即可依共同標準交換病歷，邁向國家級數位健康基礎建設。",
-    "en": "The Ministry of Health and Welfare showcased cross-hospital record interoperability on December 29. Built on the international FHIR standard, its platform has expanded from a three-medical-centre pilot to regional and district hospitals across different systems. Its 'FHIR Box' bundles data conversion, storage and exchange so hospitals can share records to a common standard without replacing their existing systems."
+    "zh": "行政院長卓榮泰29日主持食品安全會報，要求農業部與衛生福利部整合農產品農藥殘留檢驗情資，做好上市前把關，逐步降低高風險品項的不合格率。年關將近，也要求加強尾牙與年節餐敘的食材供應與餐飲衛生監督，讓國人安心過年。",
+    "en": "Chairing the Executive Yuan's food safety meeting on December 29, Premier Cho Jung-tai directed the agriculture and health ministries to integrate pesticide-residue testing intelligence, tighten pre-market checks and progressively cut failure rates for high-risk produce. With year-end banquets approaching, agencies were also told to step up supervision of ingredient suppliers and restaurants."
    },
    "content": {
-    "zh": "衛生福利部舉辦跨院病歷互通發表會，指出臺灣推動電子病歷互通，已從去年的3家醫學中心先行驗證，擴及跨層級、跨體系醫院，透過共同的資料標準與技術架構，讓不同醫院的病歷資料能正確轉換、交換與運用，民眾跨院就醫時醫療資訊接得上、服務更連續。衛福部首創「FHIR Box」概念，整合資料轉換、儲存與交換功能。\n\n衛福部次長莊人祥表示，今年進一步納入區域醫院層級的衛福部臺北醫院、地區醫院層級的員榮醫院驗證，確認不同規模與資訊架構的醫院，都能在共同標準下交換病歷。醫院無須全面更換原有資訊系統，即可逐步提升互通能力，讓互通從示範驗證走向國家級數位健康基礎建設。",
-    "en": "Taiwan's health ministry said its FHIR-based platform has grown from last year's three-medical-centre pilot to hospitals of different tiers and systems, letting records be converted, exchanged and used accurately under shared standards so care stays continuous when patients move between hospitals. Its 'FHIR Box' integrates conversion, storage and exchange, linking health-data, health-rules and health-application spaces.\n\nDeputy Minister Jhuang Ren-Hsiang said this year's validation adds Taipei Hospital at regional level and Yuan Rong Hospital at district level, confirming that hospitals of different sizes and IT architectures can exchange records under the standard — without replacing their existing systems — as interoperability moves from pilot toward national digital-health infrastructure."
+    "zh": "行政院食品安全會報115年第4次會議29日召開，農業部報告「農產品農藥殘留之管理與精進」。卓榮泰指出，今年國內發生多起食安事件，從大型油脂廠、連鎖餐飲到校園營養午餐，影響層面廣泛；他要求農業部與衛福部強化跨部會檢驗情資的整合、共享與分析應用，做好農產品上市前安全把關，並滾動調整管理措施，逐步降低高風險品項農藥殘留不合格率。\n\n卓榮泰強調「食安無從打折」，隨著氣候變遷，農作物病蟲害防治面臨更多挑戰，部分連續採收作物農藥殘留不合格風險隨之增加，必須兼顧農業生產需求與國人飲食安全。年關將近，尾牙、年節餐敘旺季來臨，他也要求相關部會持續加強食材供應與餐飲業者的衛生監督，守護國人飲食安全。",
+    "en": "At the fourth food safety meeting of 2026 on December 29, the Ministry of Agriculture reported on pesticide-residue management. Premier Cho Jung-tai noted that this year's food safety incidents — spanning a major cooking-oil maker, restaurant chains and school lunches — had wide impact. He ordered the agriculture and health ministries to integrate and share residue-testing intelligence across agencies, strengthen pre-market screening, and roll out adjusted measures to bring down failure rates for high-risk produce.\n\nCho stressed that food safety admits no discount. Climate change is making pest control harder and raising residue risks for continuously harvested crops, so farm production needs and public health must be balanced. With Lunar New Year banquets nearing, he also directed agencies to keep up hygiene supervision of ingredient suppliers and caterers."
    },
    "source": {
-    "id": "mohw",
-    "name": "衛生福利部",
-    "zh": "衛生福利部",
-    "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
-    "author": "",
-    "publishedAt": "2026-12-29T09:30:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/ec29accf-3284-4316-b337-99bf7bca77f5",
+    "author": "行政院",
+    "publishedAt": "2026-12-29T16:59:30+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -704,48 +704,48 @@
   {
    "id": "2026-12-29-3",
    "sourceIndex": 3,
-   "sourceId": "mol",
+   "sourceId": "moea",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "友善照顧職場標章與配套修法，直接關係台灣勞工能否兼顧育兒與照顧長輩：產假、陪產檢假與托育補助的變化，影響雙薪家庭與中小企業的人力安排。",
-    "en": "The family-care workplace label and accompanying reforms directly affect whether Taiwanese workers can balance jobs with caring for children and elderly parents; changes to maternity leave, paternity leave and childcare subsidies shape both dual-income families and small-business staffing."
+    "zh": "油價直接牽動開車族、機車族與運輸物流成本，凍漲一週讓跨年出遊與年節貨運的油錢支出維持穩定，也間接影響物價。",
+    "en": "Pump prices feed straight into costs for drivers, riders and logistics; a week-long freeze keeps fuel spending steady for New Year travel and holiday freight, with knock-on effects for consumer prices."
    },
-   "publishedAt": "2026-12-29T00:31:04+08:00",
+   "publishedAt": "2026-12-26T14:00:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "能源與物價",
+    "en": "Energy & prices"
    },
    "title": {
-    "zh": "友善家庭照顧職場標章2027年1月啟動 產假延長與托育補助同步加碼",
-    "en": "Family-Friendly Workplace Label Launches in January 2027 with Longer Maternity Leave and Bigger Childcare Subsidies"
+    "zh": "中油每公升吸收5.1元 12月28日至1月3日汽柴油價格維持不調整",
+    "en": "Fuel Prices Frozen from December 28 to January 3 as CPC Absorbs NT$5.1 Per Liter"
    },
    "summary": {
-    "zh": "勞動部宣布全國性「友善家庭照顧職場標章」將於2027年1月正式啟動，透過認證與獎勵鼓勵企業提供優於法令的家庭支持制度；配套方面，2027年起將修法延長產假至14週、婚假與陪產檢假增至14日，並補助育兒減工時不扣薪，企業托育升級方案則把托兒設施營運補助加碼至150萬元，協助勞工兼顧工作與家庭照顧。",
-    "en": "The Ministry of Labor announced that a national 'family-friendly caregiving workplace' label will formally launch in January 2027, using certification and incentives to encourage employers to go beyond statutory family-support measures. From 2027, maternity leave will be extended to 14 weeks, wedding and paternity-related leave raised to 14 days, reduced-hours childcare will be subsidised without pay cuts, and operating subsidies for workplace childcare facilities will rise to NT$1.5 million."
+    "zh": "台灣中油宣布，12月28日凌晨零時起至明年1月3日，汽、柴油價格維持不調整：92無鉛每公升31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元。中油與政府合計每公升吸收汽油5.1元、柴油4.8元，維持亞鄰最低價。",
+    "en": "CPC Corporation announced that gasoline and diesel prices will stay unchanged from December 28 through January 3: NT$31.2 per liter for 92 unleaded, NT$32.7 for 95, NT$34.7 for 98 and NT$29.9 for super diesel. CPC and the government together absorb NT$5.1 per liter on gasoline and NT$4.8 on diesel, keeping Taiwan's pump prices the lowest among neighbouring Asian countries."
    },
    "content": {
-    "zh": "勞動部舉辦「友善家庭照顧職場標章啟動記者會」，由政務次長黃玲娜與全國商業總會、企業及婦女團體代表共同宣示，政府跨部會攜手企業推動友善家庭照顧職場，透過標章認證及獎勵措施，引導企業完善家庭支持制度。勞動部表示，勞工同時肩負育兒與照顧長輩責任，不應被迫在工作與家庭間二選一；今年推動的彈性育嬰留停，男性申請占近半數，顯示制度彈性有助翻轉性別分工。\n\n勞動部並預告2027年起的多項配套：修法延長產假至14週、婚假與陪產檢假增至14日、補助育兒減工時不扣薪及職代與替代人力；「企業托育升級方案」則加碼托兒設施營運補助至150萬元，並擴大專業人力補助，作為支持企業與勞工家庭照顧需求的後盾。",
-    "en": "At the launch press conference, Deputy Minister Huang Ling-Na joined business and women's-group representatives to present the label, which will certify and reward employers whose family-support measures exceed legal requirements. The ministry noted that men now account for nearly half of applicants under this year's flexible parental-leave scheme, suggesting flexibility can shift the gender division of care work.\n\nFrom 2027, supporting measures include extending maternity leave to 14 weeks by law, raising wedding and paternity-related leave to 14 days, subsidising reduced working hours for childcare without pay cuts, and funding substitute staff. A workplace childcare upgrade scheme raises facility operating subsidies to NT$1.5 million and expands professional-staff support."
+    "zh": "台灣中油表示，中東地區接連發生能源設施、港口與船舶受攻擊事件，地緣政治風險上升，國際油價高檔震盪。為照顧民生與平穩物價，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，中油再加碼吸收1.4元及2.7元，合計汽油每公升吸收5.1元、柴油4.8元，12月28日至明年1月3日國內汽、柴油價格維持不調整。\n\n中油統計，今年2月28日至12月27日執行各項平穩措施，汽、柴油合計擴大吸收約385.8億元，國內油價迄今已33度凍漲、6度緩漲，零售價格為亞鄰國家最低。中油將持續掌握國際政經情勢與油品市場供需，配合政府穩定物價政策滾動檢討。",
+    "en": "CPC said attacks on energy facilities, ports and vessels in the Middle East have raised geopolitical risk and kept international oil prices volatile at high levels. To protect livelihoods and stabilise prices, the government's commodity-tax relief absorbs NT$3.7 per liter on gasoline and NT$2.1 on diesel, with CPC absorbing a further NT$1.4 and NT$2.7 respectively — NT$5.1 and NT$4.8 in total — so domestic prices remain unchanged from December 28 to January 3.\n\nFrom February 28 to December 27 this year, CPC's stabilisation measures absorbed about NT$38.58 billion in total, with pump prices frozen 33 times and only partially raised 6 times, remaining the lowest among Asian neighbours. CPC says it will keep reviewing prices in line with the government's price-stability policy."
    },
    "source": {
-    "id": "mol",
-    "name": "勞動部",
-    "zh": "勞動部",
-    "en": "Ministry of Labor",
-    "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
-    "author": "",
-    "publishedAt": "2026-12-29T00:31:04+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "Ministry of Economic Affairs",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958",
+    "author": "台灣中油公司",
+    "publishedAt": "2026-12-26T14:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
-    "attribution": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
+    "license": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：經濟部（2026）〈中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -757,48 +757,48 @@
   {
    "id": "2026-12-29-4",
    "sourceIndex": 4,
-   "sourceId": "tw_ey",
+   "sourceId": "moea",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124962",
    "zone": "taiwan",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "原住民族政策牽動台灣部落的土地、碳匯收益、運動人才培育與文化資產保存，跨部會推動成果直接影響原住民族群的權益與在地經濟。",
-    "en": "Indigenous policy shapes land use, carbon-sink income, sports-talent development and cultural-heritage preservation in Taiwan's Indigenous communities, so cross-ministry progress directly affects their rights and local economies."
+    "zh": "矽光子是人工智慧資料中心的關鍵傳輸技術，市占率目標關係台灣半導體與光通訊業者的訂單、投資與就業，是台灣供應鏈下一波成長動能。",
+    "en": "Silicon photonics is a key transmission technology for AI data centres; the market-share goal bears on orders, investment and jobs across Taiwan's semiconductor and optical-communications supply chains."
    },
-   "publishedAt": "2026-12-28T19:22:03+08:00",
+   "publishedAt": "2026-12-28T14:00:00+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
    },
    "title": {
-    "zh": "原住民族基本法推動會聚焦竹林碳匯 運動人才與文化資產三面向",
-    "en": "Indigenous Peoples Basic Law Council Focuses on Bamboo Carbon Sinks, Sports Talent and Cultural Heritage"
+    "zh": "經濟部攜手20家台廠攻矽光子 目標2031年全球市占率衝上50%",
+    "en": "Taiwan Targets 50% of the Global Silicon Photonics Market by 2031"
    },
    "summary": {
-    "zh": "行政院副院長鄭麗君12月28日主持行政院原住民族基本法推動會第18次委員會議，聽取農業部部落參與竹林經營及自然碳匯、原住民族委員會運動人才育成方案、文化部文化資產保護機制等3項報告；鄭麗君表示，三案呼應原住民族發展的產業、人才與文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值並傳承族群文化。",
-    "en": "Vice Premier Cheng Li-chiun chaired the 18th meeting of the Executive Yuan's Indigenous Peoples Basic Law promotion council on December 28, hearing reports on tribal bamboo-forest management and natural carbon sinks, an Indigenous sports-talent programme, and cultural-heritage protection. She said the three tracks — industry, talent and culture — should connect traditional forest stewardship with Taiwan's net-zero transition while creating local economic value."
+    "zh": "經濟部28日宣布攜手20家台廠佈建矽光子關鍵技術，目標把台灣矽光子全球市占率從30%提升到2031年的50%。今年矽光子光電模組傳輸速率已倍增至3.2兆位元，工研院並建置國內首座矽光子高速光傳輸驗測實驗室，驗測時間從3週縮短為1週。",
+    "en": "The Ministry of Economic Affairs said on December 28 it is working with 20 Taiwanese firms on silicon photonics, aiming to lift Taiwan's global market share from 30% to 50% by 2031. Local silicon-photonics modules doubled in speed to 3.2 terabits per second this year, and ITRI has built Taiwan's first high-speed optical transmission testing laboratory, cutting testing time from three weeks to one."
    },
    "content": {
-    "zh": "行政院副院長鄭麗君主持「行政院原住民族基本法推動會」第18次委員會議，聽取農業部「部落參與竹林經營及自然碳匯推動成果」、原住民族委員會「原住民族運動人才育成方案」及文化部「原住民族文化資產保護機制推動情形」等3項報告案。鄭麗君表示，三項報告呼應原住民族發展的產業、人才及文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值。\n\n鄭麗君指出，推動會是落實《原住民族基本法》最重要的院級跨部會平臺，前次會議已確立由推動會接續總統府原住民族歷史正義與轉型正義委員會的工作。她也期盼讓原住民族孩子的運動天賦被看見、培育成優秀運動人才，並讓族群記憶與文化永續傳承。",
-    "en": "Vice Premier Cheng Li-chiun chaired the council's 18th meeting, which reviewed the agriculture ministry's work on tribal participation in bamboo-forest management and natural carbon sinks, the Council of Indigenous Peoples' sports-talent cultivation plan, and the culture ministry's heritage-protection mechanism. She said the three reports map to the industry, talent and culture pillars of Indigenous development, and that cross-ministry cooperation should link traditional forest stewardship to the net-zero transition and local income.\n\nCheng noted the council is the Executive Yuan's top cross-ministry platform for implementing the Indigenous Peoples Basic Law, and that it has taken over the work of the Presidential Office's Indigenous historical-justice and transitional-justice committee. She expressed hope that Indigenous children's athletic talent will be spotted and nurtured, and that community memory and culture will be passed on."
+    "zh": "經濟部產業技術司28日舉辦矽光子前瞻技術研發成果記者會，攜手20家台廠搶進國際供應鏈，目標推動台灣矽光子產業全球市占率從30%成長至2031年的50%。今年研發的矽光子光電模組傳輸速率由去年的1.6兆位元倍增至3.2兆位元；工研院投資2億元建置國內首座符合國際標準的矽光子高速光傳輸驗測實驗室，可涵蓋90%驗測項目，檢驗時間從平均3週縮短至1週，驗測成本降低逾20%。\n\n產業技術司指出，全球光傳輸市場規模今年約新台幣8600億元，2031年將突破1.7兆元。台灣將運用晶圓製造與封測優勢，力拼2029年完成12.8兆位元光電模組，並布局2030年晶粒間光互連技術；聯發科技、上詮、波若威、穩懋半導體等業者的共同封裝光學與光纖連接成果，也在記者會中同步展示。",
+    "en": "The Department of Industrial Technology unveiled the results on December 28, joining 20 Taiwanese companies in a push into international supply chains with a target of raising Taiwan's share of the global silicon photonics market from 30% to 50% by 2031. This year's locally developed optical modules doubled in speed from 1.6 to 3.2 terabits per second. ITRI invested NT$200 million in Taiwan's first standards-compliant silicon-photonics testing laboratory, covering 90% of test items and cutting turnaround from three weeks to one, at over 20% lower cost.\n\nThe global optical transmission market is estimated at about NT$860 billion this year and is expected to exceed NT$1.7 trillion by 2031. Building on Taiwan's wafer fabrication and packaging strengths, the programme targets a 12.8-terabit module by 2029 and chip-to-chip optical interconnects by 2030; MediaTek, FOCI, Browave and WIN Semiconductors showcased co-packaged optics and fibre-connector results."
    },
    "source": {
-    "id": "tw_ey",
-    "name": "行政院",
-    "zh": "行政院",
-    "en": "Executive Yuan",
-    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
-    "author": "行政院",
-    "publishedAt": "2026-12-28T19:22:03+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "moea",
+    "name": "經濟部",
+    "zh": "經濟部",
+    "en": "Ministry of Economic Affairs",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124962",
+    "author": "經濟部產業技術司",
+    "publishedAt": "2026-12-28T14:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：經濟部（2026）〈經濟部攜手20大廠佈建矽光子關鍵技術 搶攻國際供應鏈〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：經濟部（2026）〈經濟部攜手20大廠佈建矽光子關鍵技術 搶攻國際供應鏈〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -810,48 +810,48 @@
   {
    "id": "2026-12-29-5",
    "sourceIndex": 5,
-   "sourceId": "cbc",
+   "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "中央銀行12月升息後調整準備金乙戶利率，反映銀行存款利率水準，牽動台灣金融機構資金成本與後續存放款利率訂價，與民眾存款利息和貸款成本的走向相關。",
-    "en": "After December's rate hike, the central bank's adjustment of reserve-account interest mirrors banks' deposit rates and feeds into funding costs and future deposit and loan pricing — relevant to savers' interest and borrowers' costs in Taiwan."
+    "zh": "M痘疫情升溫直接關係風險族群的健康與疫苗接種安排；公費接種資格與院所資訊，影響全台民眾能否及時完成2劑保護。",
+    "en": "The rising mpox trend directly affects at-risk groups' health and vaccination plans; eligibility rules and clinic availability shape whether people across Taiwan can complete two-dose protection in time."
    },
-   "publishedAt": "2026-12-28T08:00:00+08:00",
+   "publishedAt": "2026-12-29T11:00:00+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "中央銀行調整準備金乙戶利率 活期來源年息0.867% 定期來源1.583%",
-    "en": "Central Bank Adjusts Reserve Account Rates: 0.867% for Demand-Deposit Portion, 1.583% for Time-Deposit Portion"
+    "zh": "國內M痘今年累計99例創3年同期新高 Ib型病毒株已成主流",
+    "en": "Taiwan's Mpox Cases Reach 99, a Three-Year High, as Clade Ib Becomes Dominant"
    },
    "summary": {
-    "zh": "中央銀行12月28日宣布，自即日起調整金融機構存放央行的準備金乙戶存款利率：源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。央行表示，12月17日理事會決議各項政策利率自12月18日起調升0.125個百分點，銀行業已因應調整存款牌告利率，本次調整是為反映銀行存款利率的調升。",
-    "en": "The central bank announced on December 28 that interest on banks' reserve (B) accounts held at the central bank is adjusted effective immediately: the portion sourced from demand deposits rises to 0.867% per annum and that from time deposits to 1.583%. The move follows the board's December 17 decision to raise policy rates by 0.125 percentage points from December 18, after which banks adjusted their posted deposit rates."
+    "zh": "疾病管制署29日表示，國內今年截至12月28日累計99例M痘確定病例，高於2024年與2025年同期，創3年同期新高；其中Ib型病毒株已成主流，占今年5月以來病例的88%。完成2劑疫苗保護力約9成，疾管署呼籲風險族群儘速接種。",
+    "en": "The Taiwan Centers for Disease Control said on December 29 that 99 confirmed mpox cases have been recorded this year as of December 28 — more than in the same periods of 2024 and 2025 and a three-year high. The clade Ib strain has become dominant, accounting for 88% of cases since May. Two vaccine doses provide about 90% protection, and at-risk groups are urged to get vaccinated."
    },
    "content": {
-    "zh": "中央銀行發布新聞稿指出，本年12月17日理事會決議，各項政策利率自12月18日起分別調升0.125個百分點，銀行業已因應調整其存款牌告利率。為反映銀行存款利率之調升，自12月28日起，金融機構存放央行準備金乙戶存款（應提準備額的55%）的利率，源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。\n\n央行並說明，源自外資新臺幣活期存款的準備金乙戶金額，仍依2010年12月30日的公告，全部不給付利息。本次調整屬升息後的配套利率校準，讓金融機構存放央行的準備金報酬與市場存款利率連動。",
-    "en": "In its press release, the central bank said its board resolved on December 17 to raise policy rates by 0.125 percentage points effective December 18, and banks have since adjusted their posted deposit rates. To reflect that increase, interest on reserve (B) accounts — 55% of required reserves — is set from December 28 at 0.867% per annum for the portion sourced from demand deposits and 1.583% for the portion sourced from time deposits.\n\nThe bank added that the portion sourced from foreign investors' New Taiwan dollar demand deposits will continue to earn no interest, under a 2010 announcement. The adjustment is a routine post-hike calibration aligning what banks earn on reserves with market deposit rates."
+    "zh": "疾管署指出，今年99例M痘確定病例包括85例本土與14例境外移入，高於2024年同期的93例與2025年的64例，且自9月起病例數呈上升趨勢。自今年5月5日出現首例境外移入Ib型個案以來，已累計75例Ib型病例，今年5月起確診病例88%為Ib型，顯示Ib型已取代第二分支成為國內主要流行病毒株。疫調顯示，Ib型個案以20至50歲男性為主，多有不安全性行為，7成6未完整接種2劑疫苗。\n\n疾管署強調，完成2劑M痘疫苗接種保護力約9成，僅接種1劑約4成至8成；全國328家合作醫療院所提供公費接種，截至11月底逾11萬人接種至少1劑，但仍有近3成未完成第2劑。自明年1月1日起，符合資格者至合作院所接種不限時段，可採皮下或皮內注射。歲末社交活動多，疾管署提醒民眾落實自我防護，出現皮疹、水泡、發燒或淋巴結腫大等症狀應戴口罩儘速就醫。",
+    "en": "The CDC said the 99 cases comprise 85 local infections and 14 imported ones, up from 93 in 2024 and 64 in 2025 over the same period, with numbers rising since September. Since the first imported clade Ib case on May 5, 75 Ib infections have been recorded, and 88% of cases since May are Ib, making it the dominant strain. Most Ib patients are men aged 20 to 50 with histories of unsafe sex, and 76% had not completed two vaccine doses.\n\nTwo doses are about 90% effective, versus roughly 40–80% for one dose. A total of 328 contracted clinics offer free vaccination; over 110,000 people had received at least one dose by the end of November, but nearly 30% have yet to complete the second. From January 1, eligible people can be vaccinated at any session by subcutaneous or intradermal injection. With year-end social activity peaking, the CDC urges precautions and prompt care for symptoms such as rashes, blisters, fever or swollen lymph nodes."
    },
    "source": {
-    "id": "cbc",
-    "name": "中央銀行",
-    "zh": "中央銀行",
-    "en": "Central Bank of the Republic of China (Taiwan)",
-    "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
-    "author": "",
-    "publishedAt": "2026-12-28T08:00:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "mohw",
+    "name": "衛生福利部",
+    "zh": "衛生福利部",
+    "en": "Ministry of Health and Welfare",
+    "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
+    "author": "疾病管制署",
+    "publishedAt": "2026-12-29T11:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -863,48 +863,48 @@
   {
    "id": "2026-12-29-6",
    "sourceIndex": 6,
-   "sourceId": "boca",
+   "sourceId": "motc",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
    "zone": "taiwan",
-   "importance": 4,
+   "importance": 3,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "海外國人換發護照的線上管道暫停，直接影響旅居海外的台灣民眾辦證安排；領務局提供的駐外館處臨櫃與返國辦理等替代方式，是海外國人近期必須知道的資訊。",
-    "en": "With the online passport-renewal channel suspended, Taiwanese nationals living abroad must use overseas missions or apply after returning home — practical information that directly affects their travel-document plans."
+    "zh": "官方觀光資料成為人工智慧優先來源，關係外國旅客如何認識台灣、國內旅遊業者的曝光機會，也影響民眾使用官方旅服工具規劃行程的便利程度。",
+    "en": "Making official tourism data the first source AI tools draw on shapes how foreign visitors discover Taiwan, the visibility of local tourism businesses, and how easily residents can plan trips with official tools."
    },
-   "publishedAt": "2026-12-29T09:43:00+08:00",
+   "publishedAt": "2026-12-29T09:00:00+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "文化與生活",
+    "en": "Culture & life"
    },
    "title": {
-    "zh": "海外線上申換護照暫停 數位發展部平臺調整海外連線機制",
-    "en": "Online Passport Renewal from Abroad Suspended as MyData Platform Adjusts Overseas Access"
+    "zh": "觀光署智慧旅服生態系奪政府服務獎 AI客服使用量突破300萬次",
+    "en": "Tourism Administration's AI Travel Ecosystem Wins Government Service Award"
    },
    "summary": {
-    "zh": "外交部領事事務局12月29日表示，配合數位發展部MyData平臺進行海外連線機制調整、現階段暫停國外網際網路連線使用，居住海外的國人暫時無法透過該平臺下載個人護照資料及完成身分驗證，因此無法使用外交部「有條件式線上申換護照」服務；海外國人如須換發護照，可就近向駐外館處臨櫃申辦，或持有效護照返國後向領務局辦理，系統恢復後將另行公告。",
-    "en": "The Bureau of Consular Affairs said on December 29 that, as the Ministry of Digital Affairs' MyData platform adjusts its overseas connection mechanism and suspends access from foreign IP addresses, nationals living abroad temporarily cannot download passport data or complete identity verification on the platform, and thus cannot use the conditional online passport-renewal service. They may instead apply in person at overseas missions or renew after returning to Taiwan."
+    "zh": "交通部觀光署以「智慧旅服生態系」榮獲第9屆政府服務獎：整合跨部會官方觀光資料庫，讓全球主流人工智慧工具優先取用正確的第一手台灣旅遊資訊；「台灣行動旅服」人工智慧客服24小時多語服務，使用量已突破300萬次，海外旅客占比甚至高於國內。",
+    "en": "The Tourism Administration's Smart Travel Service Ecosystem has won the 9th Government Service Award. By integrating an official cross-agency tourism database, the project lets major AI tools draw on accurate first-hand Taiwan travel information; its AI travel assistant serves users around the clock in multiple languages and has logged over 3 million uses, with overseas travellers — notably from Japan — outnumbering domestic users."
    },
    "content": {
-    "zh": "外交部領事事務局說明，MyData平臺系統刻正進行海外連線機制調整作業，現階段暫停國外IP連線使用，居住海外之國人無法透過該平臺下載個人護照資料，以及辦理身分驗證及授權帶入個人戶籍與護照資料，所以無法使用外交部「有條件式線上申換護照」服務。領務局表示，系統調整期間，居住海外的國人如須換發護照，可就近向我國駐外館處臨櫃申辦。\n\n領務局並指出，海外國人也可持尚有效期的護照或入國證明書以國人身分返國，再持國民身分證等應備文件向領務局或外交部各辦事處遞件辦理。領務局將持續與數位發展部聯繫，系統恢復海外連線後即公告周知。",
-    "en": "The Bureau of Consular Affairs explained that the MyData platform is adjusting its overseas connection mechanism and currently blocks access from foreign IP addresses, so nationals abroad cannot download their passport data, verify identity, or authorise the import of household and passport records — prerequisites for the conditional online passport-renewal service. During the adjustment, they can apply in person at Taiwan's overseas missions.\n\nAlternatively, nationals may return to Taiwan on a still-valid passport or an entry permit and apply at the bureau or foreign-ministry offices with their national ID card and other required documents. The bureau said it is coordinating with the digital ministry and will announce once overseas access is restored."
+    "zh": "觀光署指出，過去各單位旅遊網站各自獨立，在人工智慧搜尋時代容易被邊緣化。為此，觀光署整合各縣市、文化部、農業部林業及自然保育署、國家公園署、客家委員會等跨部會與國家風景區觀光資源，彙整由政府把關的旅遊資料，供全球主流人工智慧工具優先取用，確保旅客取得正確的第一手資訊，專案因此榮獲國家發展委員會第9屆政府服務獎。\n\n在民眾應用方面，免下載的「台灣行動旅服」網路應用程式內建智慧導遊「探索台灣小幫手」人工智慧客服，採用官方觀光資料庫，避免一般人工智慧常見的錯誤資訊，提供24小時多語對話與客製化行程建議，並整合台鐵、高鐵與客運訂票，上線至今使用量逾300萬次。觀光署未來將於風景區導入人工智慧多語導覽，並推進與Google地圖的資訊介接，做到景點資訊一次更新、全數同步。",
+    "en": "The Tourism Administration said fragmented agency websites risked being sidelined in the AI search era. It therefore integrated tourism resources from local governments, the Ministry of Culture, the Forestry and Nature Conservation Agency, the National Park Service and the Hakka Affairs Council into a government-verified database that leading AI tools can access first, ensuring travellers get accurate first-hand information — work recognised with the National Development Council's 9th Government Service Award.\n\nFor travellers, the no-download Taiwan Mobile Travel web app features the 'Explore Taiwan Assistant', an AI guide drawing on the official database to avoid common AI errors, offering 24-hour multilingual chat, personalised itineraries and integrated rail, high-speed rail and bus booking. Usage has passed 3 million sessions. The administration plans AI multilingual guides at scenic areas and data integration with Google Maps so attraction information updates once and syncs everywhere."
    },
    "source": {
-    "id": "boca",
-    "name": "外交部領事事務局",
-    "zh": "外交部領事事務局",
-    "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
-    "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
-    "author": "",
-    "publishedAt": "2026-12-29T09:43:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "motc",
+    "name": "交通部",
+    "zh": "交通部",
+    "en": "Ministry of Transportation and Communications",
+    "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
+    "author": "交通部觀光署",
+    "publishedAt": "2026-12-29T09:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -916,49 +916,49 @@
   {
    "id": "2026-12-29-7",
    "sourceIndex": 7,
-   "sourceId": "eu_commission",
-   "region": "EU",
-   "continent": "Europe",
-   "country": "European Union",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+   "sourceId": "japan_mod",
+   "region": "JP",
+   "continent": "Asia",
+   "country": "日本",
+   "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
    "zone": "international",
-   "importance": 5,
+   "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美國對古巴的軍事打擊已牽動全球風險情緒與台灣股匯市波動，歐盟呼籲克制與降溫的後續發展，透過地緣政治風險與國際能源、航運市場傳導，影響台灣的出口訂單與物價環境；主要經濟體對軍事行動的國際法立場，也是台灣社會研判台海情勢時的重要參照。",
-    "en": "US strikes on Cuba have already moved global risk sentiment and Taiwan's markets; whether the EU's call for restraint cools the crisis will transmit through geopolitical risk, energy and shipping markets to Taiwan's exports and prices, and major economies' positions on the international-law questions are a reference point in Taiwan's own security debate."
+    "zh": "解放軍情報機在東海與日本西南諸島周邊的活動空域，與台灣東部及防空識別區周邊空情高度重疊；日本公布的升空監控紀錄，是台灣研判共軍空中活動節奏的公開參照，直接關係國軍空防監控的日常壓力。",
+    "en": "PLA intelligence flights over the East China Sea and around Japan's southwestern islands overlap the airspace adjoining Taiwan's eastern approaches and air defence identification zone. Japan's published scramble records are a public reference for gauging PLA air activity tempo, directly relevant to the daily monitoring burden on Taiwan's air defences."
    },
-   "publishedAt": "2026-12-28T23:10:48+08:00",
+   "publishedAt": "2026-12-28T13:00:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "歐盟回應美國空襲古巴 呼籲最大克制與迅速降溫",
-    "en": "EU Responds to US Strikes on Cuba, Calling for Maximum Restraint and Rapid De-escalation"
+    "zh": "中國運9情報收集機現蹤東海 日本航空自衛隊戰機緊急升空監控",
+    "en": "Japanese Fighters Scramble as Chinese Y-9 Intelligence Aircraft Flies Over the East China Sea"
    },
    "summary": {
-    "zh": "歐洲聯盟執行委員會主席馮德萊恩12月28日在布魯塞爾發表聲明表示，歐盟正密切關注美國對古巴發動軍事打擊後的情勢，呼籲各方保持最大克制、迅速降溫，並尊重國際法。這是繼美國總統川普宣稱美軍摧毀哈瓦那港軍事設施後，歐洲方面層級最高的公開回應，也顯示美古衝突正牽動跨大西洋盟友的立場協調。",
-    "en": "European Commission President Ursula von der Leyen said in a Brussels statement on December 28 that the EU is actively monitoring the situation in Cuba after the US military strikes, calling for maximum restraint, rapid de-escalation and respect for international law. It is the most senior European response since President Trump claimed US forces destroyed military facilities at Havana's port, signalling transatlantic coordination over the crisis."
+    "zh": "日本防衛省統合幕僚監部28日公布，12月25日下午在東海上空發現1架中國運9情報收集機活動，航空自衛隊戰鬥機緊急升空監控。這是日本定期公布的中國軍機周邊活動紀錄之一，反映解放軍在東海的情報活動持續。",
+    "en": "Japan's Joint Staff announced on December 28 that a Chinese Y-9 intelligence-gathering aircraft was spotted over the East China Sea on the afternoon of December 25, and Air Self-Defense Force fighters scrambled to monitor it. The disclosure is part of Japan's regular reporting on Chinese military air activity around its periphery."
    },
    "content": {
-    "zh": "歐洲聯盟執行委員會12月28日發布主席馮德萊恩的聲明指出，美國對古巴發動軍事打擊後，歐盟正積極監測當地情勢發展，並呼籲最大程度的克制、迅速降溫，以及對國際法的尊重。聲明未直接譴責美方行動，但以降溫與國際法為基調，反映歐洲盟友對加勒比海軍事衝突擴大的憂慮。\n\n這起事件源於美國總統川普宣稱美軍精準打擊並摧毀哈瓦那港的軍事設施，消息一度衝擊全球市場風險情緒。歐盟的回應使美古對峙成為跨大西洋共同面對的外交課題，後續各方是否接受降溫呼籲，將影響能源與航運市場的風險定價。",
-    "en": "In a December 28 statement, Commission President Ursula von der Leyen said the EU is actively monitoring the situation in Cuba after the US military strikes and called for maximum restraint, rapid de-escalation and respect for international law. The statement did not directly condemn the US action, but its emphasis on de-escalation and international law reflects European allies' concern that the Caribbean conflict could widen.\n\nThe crisis began when President Trump claimed US forces had carried out precision strikes destroying military facilities at Havana's port, a shock that briefly rattled global markets. The EU response makes the standoff a shared transatlantic diplomatic problem, and whether the parties heed the call will shape risk pricing in energy and shipping markets."
+    "zh": "日本防衛省統合幕僚監部12月28日發布「中國軍機活動」概要指出，12月25日下午，航空自衛隊在東海上空確認1架中國運9情報收集機活動，航空自衛隊戰鬥機緊急升空因應與監控。運9情報收集機是解放軍的電子情報平台，可蒐集雷達與通訊訊號，經常出現在東海與日本西南諸島周邊空域。\n\n日本定期公布外國軍機接近紀錄，包括中國軍機在東海、日本海與宮古海峽一帶的活動，並以戰鬥機緊急升空次數作為周邊空情指標。這類公布讓外界得以追蹤解放軍空中情報活動的頻率與航線變化，也是區域國家研判空域態勢的公開參照。",
+    "en": "Japan's Joint Staff said in its December 28 summary of Chinese military activities that on the afternoon of December 25, a single Chinese Y-9 intelligence-gathering aircraft was confirmed operating over the East China Sea, and Japan Air Self-Defense Force fighters conducted scrambles to monitor it. The Y-9 is a PLA electronic-intelligence platform used to collect radar and communications signals, frequently seen over the East China Sea and around Japan's southwestern islands.\n\nJapan regularly publishes records of foreign military aircraft approaching its airspace, including Chinese activity over the East China Sea, the Sea of Japan and the Miyako Strait, using scramble counts as an indicator of the surrounding air situation. These disclosures let observers track the tempo and routing of PLA aerial intelligence activity and serve as a public reference for regional air-domain awareness."
    },
    "source": {
-    "id": "eu_commission",
-    "name": "European Commission",
-    "zh": "歐洲聯盟執行委員會",
-    "en": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-    "author": "",
-    "publishedAt": "2026-12-28T23:10:48+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "japan_mod",
+    "name": "日本防衛省",
+    "zh": "日本防衛省",
+    "en": "Japan Ministry of Defense",
+    "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
+    "author": "統合幕僚監部",
+    "publishedAt": "2026-12-28T13:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
-    "attribution": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
-    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
+    "license": "Source: Japan Ministry of Defense, Joint Staff〈Chinese aircraft activity around Japan〉, terms per the Ministry of Defense website notice; summarized by TransBrief",
+    "attribution": "Source: Japan Ministry of Defense, Joint Staff〈Chinese aircraft activity around Japan〉, terms per the Ministry of Defense website notice; summarized by TransBrief",
+    "licenseUrl": "https://www.mod.go.jp/en/notice.html"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -969,49 +969,49 @@
   {
    "id": "2026-12-29-8",
    "sourceIndex": 8,
-   "sourceId": "state_dept",
+   "sourceId": "noaa",
    "region": "US",
    "continent": "North America",
    "country": "United States",
-   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+   "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美國推動的生物研究安全規範若成為國際標準，將透過全球科研治理與生技供應鏈傳導，影響台灣生技產業與學術實驗室的安全管理要求；美英國防工業整合深化，也牽動印太安全合作架構下台灣國防產業的合作環境。",
-    "en": "If US-driven biological-research safety rules become international norms, they will transmit through global research governance and biotech supply chains to the compliance expected of Taiwan's biotech firms and laboratories; deeper US-UK defence-industrial integration also shapes the cooperation environment for Taiwan's defence industry within Indo-Pacific security frameworks."
+    "zh": "台灣西部沿海低窪地區同樣面臨大潮與颱風暴潮的複合淹水風險；美國把淹水預測提前到6個月的作法，是交通部中央氣象署與經濟部水利署發展長期淹水預警與防災排程時可直接參照的模式。",
+    "en": "Taiwan's low-lying western coast faces the same compound risk of king tides and typhoon storm surge. A six-month probabilistic flood outlook is a direct reference model for the Central Weather Administration and the Water Resources Agency as they develop longer-lead flood warnings and preparedness scheduling."
    },
-   "publishedAt": "2026-12-24T00:33:24+08:00",
+   "publishedAt": "2026-12-21T23:00:00+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
    },
    "title": {
-    "zh": "美國國務院赴日內瓦推生物安全 並深化美英國防工業合作",
-    "en": "US State Department Advances Biological Security in Geneva and Deepens Defence-Industrial Cooperation with the UK"
+    "zh": "美國海洋暨大氣總署推出新預測工具 高潮淹水可提前6個月預警",
+    "en": "NOAA’s New Outlook Predicts High-Tide Flooding Up to Six Months Ahead"
    },
    "summary": {
-    "zh": "美國國務院12月23日表示，主管軍備管制與國際安全的次卿迪南諾於12月12日至19日訪問日內瓦與倫敦，推動第14292號行政命令所定的生物研究安全與保全政策，並深化美英在反恐、國防整合與國防工業上的合作。此行顯示美國正把生物安全納入軍備管制議程，並同步鞏固與英國的國防產業鏈結。",
-    "en": "The US State Department said on December 23 that Under Secretary for Arms Control and International Security Thomas G. DiNanno travelled to Geneva and London from December 12 to 19 to advance Executive Order 14292 on improving the safety and security of biological research, and to deepen US-UK cooperation on counterterrorism, defence integration and the defence industry — folding biosecurity into the arms-control agenda."
+    "zh": "美國國家海洋暨大氣總署推出實驗性高潮淹水展望工具，可提前1至6個月預測全美122個潮位站的每日淹水機率與每月淹水天數。過去25年美國沿岸高潮淹水頻率平均增加逾2倍，新工具讓沿海社區有更多時間準備。",
+    "en": "NOAA has released an experimental high-tide flooding outlook that predicts daily flood probabilities and monthly flood-day totals one to six months ahead for 122 tide-gauge locations. High-tide flooding along US coasts has more than tripled on average over the past 25 years, and the tool is designed to give coastal communities far more time to prepare."
    },
    "content": {
-    "zh": "美國國務院發言人辦公室發布說明指出，主管軍備管制與國際安全的次卿迪南諾12月12日至19日前往日內瓦與倫敦。在日內瓦，他推動川普總統第14292號行政命令「提升生物研究安全與保全」的政策目標，將高風險生物研究的安全管理納入國際軍備管制與安全議程。\n\n在倫敦行程中，迪南諾與英方深化反恐、國防整合與國防工業合作。國務院表示，此行同時服務兩條軸線：一是防範生物技術被誤用或武器化的國際規範，二是強化美英兩國國防產業的協同，兩者都是美國當前安全政策的重點方向。",
-    "en": "According to the State Department, Under Secretary Thomas G. DiNanno visited Geneva and London from December 12 to 19. In Geneva he advanced Executive Order 14292, 'Improving the Safety and Security of Biological Research', bringing the management of high-risk biological research into the international arms-control and security agenda.\n\nIn London, DiNanno worked to deepen US-UK cooperation on counterterrorism, defence integration and defence-industrial collaboration. The department framed the trip around two tracks: international norms against the misuse or weaponisation of biotechnology, and tighter coordination between the two countries' defence industries."
+    "zh": "美國國家海洋暨大氣總署（NOAA）12月21日發布新的實驗性高潮淹水展望，由NOAA研究部門的物理科學實驗室與國家海洋局作業海洋產品與服務中心共同開發。它延伸2015年推出的年度展望與2023年的月度展望，首次把預測期拉長到提前1至6個月，涵蓋全美122個擁有至少10年資料的潮位站，逐站給出每日淹水機率與每月預估淹水天數；以聖地牙哥為例，模型預測當地2026年12月至少有7天高潮淹水。\n\nNOAA指出，受海平面上升驅動，美國沿岸高潮淹水頻率在過去25年平均增加逾2倍。新模型結合季節性海平面訊號、潮汐週期、聖嬰與南方振盪現象、沿岸海平面年週期與暴潮等5個因子，目前開發已完成、正邁向正式作業化，並持續蒐集使用者回饋。",
+    "en": "NOAA announced the new experimental high-tide flooding outlook on December 21, developed by NOAA Research's Physical Sciences Laboratory together with the National Ocean Service's Center for Operational Oceanographic Products and Services. It extends the annual outlook launched in 2015 and the monthly outlook from 2023, pushing the lead time to one to six months for 122 tide-gauge sites with at least a decade of data, providing daily flood probabilities and monthly flood-day totals — for example, at least seven days of high-tide flooding predicted for San Diego in December 2026.\n\nNOAA says high-tide flooding frequency along US coasts has more than tripled on average over the last 25 years, driven mainly by sea-level rise. The model combines five components — seasonal sea-level signals, tidal cycles, ENSO, the annual cycle of coastal sea level and storm surge — and, with development complete, is nearing transition to operations while user feedback is gathered."
    },
    "source": {
-    "id": "state_dept",
-    "name": "U.S. Department of State",
-    "zh": "美國國務院",
-    "en": "U.S. Department of State",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
-    "author": "Office of the Spokesman",
-    "publishedAt": "2026-12-24T00:33:24+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "noaa",
+    "name": "NOAA",
+    "zh": "NOAA",
+    "en": "NOAA",
+    "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+    "author": "NOAA",
+    "publishedAt": "2026-12-21T23:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.state.gov/copyright-information"
+    "license": "Source: NOAA〈New, experimental NOAA high tide flooding outlook to advance coastal preparedness〉, U.S. federal government work in the public domain; summarized by TransBrief",
+    "attribution": "Source: NOAA〈New, experimental NOAA high tide flooding outlook to advance coastal preparedness〉, U.S. federal government work in the public domain; summarized by TransBrief",
+    "licenseUrl": "https://www.noaa.gov"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1022,49 +1022,49 @@
   {
    "id": "2026-12-29-9",
    "sourceIndex": 9,
-   "sourceId": "treasury",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "英國",
+   "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美元穩定幣是台灣投資人與業者廣泛持有的數位資產，美國聯邦與州級監管框架的成形，透過全球數位資產市場與跨境支付傳導，影響台灣業者的合規成本與產品設計；金融監督管理委員會研議中的虛擬資產與穩定幣監理，也常以美國制度為重要參照。",
-    "en": "US-dollar stablecoins are widely held by Taiwanese investors and firms, so the maturing US federal-state framework transmits through global digital-asset markets and cross-border payments to local compliance costs and product design; Taiwan's financial regulator also treats the US regime as a key reference for its own virtual-asset and stablecoin rules."
+    "zh": "台灣民眾同樣透過社群媒體與境外網站購買減肥藥與GLP-1類產品，假藥與超量成分的風險會隨包裹與代購管道入台；衛生福利部食品藥物管理署的查緝與用藥宣導，正是對應這條傳導路徑。",
+    "en": "Consumers in Taiwan likewise buy weight-loss and GLP-1 products through social media and overseas websites, and counterfeit or overdosed products enter through parcel and proxy-purchase channels. The Taiwan Food and Drug Administration's seizures and medication-safety campaigns address exactly this pathway."
    },
-   "publishedAt": "2026-12-23T08:00:00+08:00",
+   "publishedAt": "2026-12-29T16:00:00+08:00",
    "category": {
-    "zh": "金融與貿易",
-    "en": "Finance & trade"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "美國財政部發布穩定幣法案最終規則 州級監管銜接聯邦框架",
-    "en": "US Treasury Issues Final Stablecoin Rule Linking State Regimes to the Federal Framework"
+    "zh": "英國藥品監管單位警告 網購減肥藥恐含假藥與超量成分",
+    "en": "UK Regulator Warns Online Weight-Loss 'Quick Fixes' Can Be Dangerous"
    },
    "summary": {
-    "zh": "美國財政部12月23日發布《GENIUS法案》最終規則，訂定判斷各州穩定幣監管制度是否與聯邦框架「實質相似」的原則；依該法，流通規模在100億美元以下的支付穩定幣發行商，可選擇接受州級監管，前提是該州制度經認證與聯邦框架實質相似。既有持州執照的發行商可獲得最長12個月的過渡期安全港，在認證程序進行期間不中斷營運。",
-    "en": "The US Treasury issued a final rule under the GENIUS Act on December 23, setting principles for judging whether state stablecoin regimes are 'substantially similar' to the federal framework. Issuers with up to US$10 billion outstanding may choose state-level regulation if their state regime is certified as substantially similar, and existing state-licensed issuers receive a transitional safe harbor of up to twelve months while certification proceeds."
+    "zh": "英國藥品與醫療產品監管署29日警告，網路與社群媒體販售的減肥產品可能含假藥、污染成分或未標示的強效成分，副作用包括心臟問題與血糖危險過低。包括GLP-1類藥品在內，減肥藥屬處方藥，只能經醫師評估後由合法藥局供應。",
+    "en": "The UK Medicines and Healthcare products Regulatory Agency warned on December 29 that weight-loss products bought from unregulated online sellers may be fake, contaminated or contain unlisted powerful ingredients, with side effects including heart problems and dangerously low blood sugar. Weight-management medicines, including all GLP-1 products, are prescription-only and must follow an individual clinical assessment."
    },
    "content": {
-    "zh": "美國財政部發布新聞稿表示，這項最終規則推進《GENIUS法案》讓穩定幣發行商可在聯邦或州級監管路徑間選擇的目標，並確保既有業者平順銜接。規則建立了判斷州級制度是否與聯邦框架「實質相似」的廣泛原則；各州須依原則自我檢視後，向穩定幣認證審查委員會提交認證申請。\n\n依《GENIUS法案》，已發行流通總額在100億美元以下的支付穩定幣發行商，得選擇州級監管路徑。財政部並給予既有持州執照發行商最長12個月的過渡安全港，讓業者在認證程序完成前持續營運、不致中斷；財政部將另行宣布委員會開始受理認證的時間。",
-    "en": "The Treasury said the final rule advances the GENIUS Act's goal of letting stablecoin issuers pursue either a federal or a state regulatory pathway while ensuring a smooth transition for existing businesses. It establishes broad principles for determining whether a state regime is substantially similar to the federal framework; states review their regimes against the principles and then submit a certification to the Stablecoin Certification Review Committee.\n\nUnder the Act, payment-stablecoin issuers with consolidated outstanding issuance of up to US$10 billion may opt for state regulation. Existing state-licensed issuers may keep operating for up to twelve months while certification moves forward. Treasury said it will announce when the committee begins accepting certifications."
+    "zh": "英國藥品與醫療產品監管署（MHRA）29日表示，新年將近，許多人考慮減重，但向未受監管的網路賣家購買減肥產品風險極高：藥品可能造假、在非無菌環境製造受污染、劑量錯誤，或含包裝未標示的強效成分，副作用可包括心臟問題、心理影響與血糖危險過低。署方強調，GLP-1類藥品是強效處方藥，只能在醫療專業人員個別評估後，由註冊藥局供應。\n\n曾有英國實境節目名人公開自身經歷：她在網路上購買自以為是速效減肥針劑，注射後才發現劑量是安全劑量的8倍，出現嘔吐、視力模糊並失去意識，一度以為自己會喪命。MHRA呼籲民眾切勿在沒有處方的情況下購買處方藥，只向註冊藥局購藥，避開社群媒體上主打「速效」「奇蹟效果」或異常低價的產品，並透過黃卡機制通報可疑網站。",
+    "en": "The MHRA said on December 29 that as New Year health resolutions loom, buying weight-loss products from unregulated online sellers carries serious risks: medicines may be counterfeit, contaminated from non-sterile production, incorrectly dosed, or laced with powerful ingredients not listed on the packaging, causing side effects such as heart problems, psychological effects and dangerously low blood sugar. GLP-1 medicines are powerful prescription-only drugs that should be supplied solely by registered pharmacies or healthcare professionals after an individual assessment.\n\nA British reality-TV personality has described injecting what she believed was an easy-fix product bought online, only to receive eight times the safe dose of semaglutide; she suffered vomiting and blurred vision and lost consciousness, believing she would die. The agency advises the public never to buy prescription-only medicines without a prescription, to use registered pharmacies only, to avoid social-media products promising quick fixes, miracle results or suspiciously low prices, and to report dubious sellers through its Yellow Card scheme."
    },
    "source": {
-    "id": "treasury",
-    "name": "U.S. Department of the Treasury",
-    "zh": "美國財政部",
-    "en": "U.S. Department of the Treasury",
-    "url": "https://home.treasury.gov/news/press-releases/sb0721/",
-    "author": "",
-    "publishedAt": "2026-12-23T08:00:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+    "author": "Medicines and Healthcare products Regulatory Agency",
+    "publishedAt": "2026-12-29T16:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices"
+    "license": "Source: GOV.UK〈Don't let weight-loss quick fixes be a fast track to dangerous side-effects〉, Open Government Licence v3.0; summarized and rewritten by TransBrief",
+    "attribution": "Source: GOV.UK〈Don't let weight-loss quick fixes be a fast track to dangerous side-effects〉, Open Government Licence v3.0; summarized and rewritten by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1075,49 +1075,49 @@
   {
    "id": "2026-12-29-10",
    "sourceIndex": 10,
-   "sourceId": "beehive",
-   "region": "NZ",
-   "continent": "Oceania",
-   "country": "New Zealand",
-   "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "美國的貿易救濟與關稅工具正擴及盟友的農產品，透過對美貿易的不確定性傳導，提醒台灣對美出口業者——包括農產與食品加工——即使進口量不大也可能成為課稅對象，須提前評估關稅風險與市場分散。",
-    "en": "US trade-remedy and tariff tools are reaching even allies' farm goods; the uncertainty transmits to Taiwan's exporters to the US — including food and agricultural processors — showing that even small import volumes can be targeted, and that tariff risk and market diversification need early assessment."
+    "zh": "歐盟復甦基金投入潔淨能源、數位基礎建設與醫療的支出，是台灣電子零組件、綠能設備與機械出口歐洲的重要需求來源；基金收官後的歐洲財政與投資節奏，會透過訂單傳導影響台灣出口表現。",
+    "en": "Recovery-fund spending on clean energy, digital infrastructure and healthcare is a significant source of European demand for Taiwan's electronic components, green-energy equipment and machinery exports; the post-fund pace of European public investment will transmit to Taiwan through orders."
    },
-   "publishedAt": "2026-12-24T08:11:16+08:00",
+   "publishedAt": "2026-12-28T19:00:00+08:00",
    "category": {
     "zh": "金融與貿易",
     "en": "Finance & trade"
    },
    "title": {
-    "zh": "美國擬對紐西蘭羊肉加徵關稅 紐方稱失望並強調未傷害美產業",
-    "en": "US Tariff Recommendation on New Zealand Lamb Disappoints Wellington, Which Says Its Exports Do No Harm"
+    "zh": "歐盟撥付逾330億歐元復甦基金尾款 義大利全額領畢",
+    "en": "EU Disburses Over €33 Billion in Final Recovery Fund Payments"
    },
    "summary": {
-    "zh": "紐西蘭貿易暨投資部長麥克萊就美國國際貿易委員會建議對紐西蘭羊肉課徵關稅發表聲明，表示失望。紐西蘭2025年出口約3萬公噸羊肉到美國，其中約三分之二不受影響，其餘將在現行12.5%關稅之上再面臨約9.5%的加徵；麥克萊強調，紐西蘭羊肉並未傷害美國產業，反而協助培養了美國餐廳市場對高品質羊肉的需求。",
-    "en": "New Zealand Trade and Investment Minister Todd McClay said he was disappointed by the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb. New Zealand exported about 30,000 tonnes of lamb to the US in 2025; around two-thirds would be unaffected, while the rest would face an increase of about 9.5% on top of the existing 12.5% tariff. McClay argued New Zealand lamb is not harming the US industry and has helped grow restaurant demand for quality lamb."
+    "zh": "歐盟執委會28日撥付復甦與韌性基金逾330億歐元尾款：義大利領取284億歐元後已全額領畢，羅馬尼亞42億歐元、斯洛伐克10.1億歐元。整個基金總額5730億歐元已撥付逾99%，為疫情後復甦計畫畫下句點。",
+    "en": "The European Commission on December 28 disbursed more than €33 billion in final Recovery and Resilience Facility payments: Italy received €28.4 billion, completing 100% of its allocation, alongside €4.2 billion for Romania and €1.01 billion for Slovakia. Over 99% of the €573 billion facility has now been paid out, closing the landmark post-pandemic recovery chapter."
    },
    "content": {
-    "zh": "紐西蘭貿易暨投資部長麥克萊發表聲明，對美國國際貿易委員會建議對紐西蘭羊肉課徵關稅表示失望。依紐方說法，紐西蘭2025年出口約3萬公噸羊肉至美國，以此數量估算，約三分之二的出口量不會受到影響，其餘部分將面臨約9.5%的關稅加徵，疊加在羊肉現行12.5%的關稅之上。\n\n麥克萊表示，紐西蘭羊肉並未傷害美國產業；相反地，紐西蘭的出口協助培養了美國餐廳消費者對高品質羊肉的需求與市場。紐方後續如何與美方交涉，將是觀察美國貿易救濟措施如何對待小型盟友供應國的案例。",
-    "en": "Trade and Investment Minister Todd McClay said the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb was disappointing. On 2025 volumes of about 30,000 tonnes exported to the US, roughly two-thirds would not be affected; the remainder would face a tariff increase of around 9.5%, on top of the 12.5% tariff lamb already faces.\n\nMcClay said New Zealand lamb is not harming the US industry; instead, New Zealand exports have helped grow consumer demand for high-quality lamb in US restaurants and supermarkets. How Wellington engages Washington next will be a closely watched case of how US trade remedies treat small allied suppliers."
+    "zh": "歐盟執委會28日宣布，依復甦與韌性基金（RRF）撥付逾330億歐元尾款給義大利、羅馬尼亞與斯洛伐克。義大利取得284億歐元的第10次也是最後一次撥款後，已領完全部核定額度，所有里程碑與目標均達成；羅馬尼亞取得42億歐元，累計達其額度近89%；斯洛伐克取得10.1億歐元，累計逾97%。部分款項因里程碑未完全達成暫遭保留，兩國可在兩個月內提出說明，剩餘撥款最遲於2027年第1季處理。\n\n復甦與韌性基金是「次世代歐盟」計畫核心，2020年因應疫情推出，動員總額5730億歐元的補助與貸款，用於潔淨能源、數位基礎建設、技能、醫療、永續交通與社會包容等改革與投資，執委會迄今已撥付5676億歐元、逾99%。執委會主席范德賴恩表示，這項復甦計畫的成果超出預期。",
+    "en": "The Commission said on December 28 it had disbursed over €33 billion in final Recovery and Resilience Facility payments to Italy, Romania and Slovakia. Italy's €28.4 billion tenth and final payment completes 100% of its allocation with all milestones and targets fulfilled; Romania's €4.2 billion takes it to nearly 89% of its allocation, and Slovakia's €1.01 billion to over 97%. Some amounts were withheld where milestones were not fully met; the two countries have two months to submit observations, and remaining payments may still be made in the first quarter of 2027.\n\nThe facility is the centrepiece of NextGenerationEU, launched in 2020 in response to the pandemic, mobilising €573 billion in grants and loans for reforms and investment in clean energy, digital infrastructure, skills, healthcare, sustainable transport and social inclusion. The Commission has now disbursed €567.6 billion — more than 99% of the envelope. President Ursula von der Leyen said the recovery plan has delivered beyond expectations."
    },
    "source": {
-    "id": "beehive",
-    "name": "Beehive (New Zealand Government)",
-    "zh": "紐西蘭政府",
-    "en": "New Zealand Government (Beehive)",
-    "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
-    "author": "beehive.govt.nz",
-    "publishedAt": "2026-12-24T08:11:16+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "eu_commission",
+    "name": "European Commission",
+    "zh": "歐盟執委會",
+    "en": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+    "author": "European Commission",
+    "publishedAt": "2026-12-28T19:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
-    "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
-    "licenseUrl": "https://www.beehive.govt.nz/copyright"
+    "license": "Source: European Commission〈Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia〉, © European Union, reuse authorised provided the source is acknowledged; summarized by TransBrief",
+    "attribution": "Source: European Commission〈Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia〉, © European Union, reuse authorised provided the source is acknowledged; summarized by TransBrief",
+    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1128,49 +1128,49 @@
   {
    "id": "2026-12-29-11",
    "sourceIndex": 11,
-   "sourceId": "mlit",
-   "region": "JP",
-   "continent": "Asia",
-   "country": "Japan",
-   "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+   "sourceId": "global_voices",
+   "region": "NG",
+   "continent": "Africa",
+   "country": "奈及利亞",
+   "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "元旦連假是台灣民眾赴日旅遊的高峰，日本跨年大雪可能造成航班、鐵路與高速公路中斷，透過旅遊交通與航空貨運傳導，直接影響赴日台灣旅客的行程安排與日本航線物流，旅客需預留彈性並留意最新交通資訊。",
-    "en": "The New Year holiday is peak season for Taiwanese travel to Japan; heavy snow there could disrupt flights, railways and expressways, transmitting through travel and air-cargo channels to Taiwanese visitors' itineraries and Japan-route logistics, so travellers should build in flexibility and watch transport updates."
+    "kind": "none",
+    "relevant": false,
+    "zh": "本則為國際公民社會觀察，與台灣無直接傳導路徑，依站規不顯示影響欄。",
+    "en": "This story is an international civic-society observation with no direct transmission path to Taiwan; no impact panel is shown, per site rules."
    },
-   "publishedAt": "2026-12-28T08:00:00+08:00",
+   "publishedAt": "2026-12-29T10:00:00+08:00",
    "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "日本跨年恐迎一週大雪 國土交通省警告交通中斷風險",
-    "en": "Japan Braces for a Week of Heavy Snow over New Year as Transport Ministry Warns of Disruption"
+    "zh": "奈及利亞公民空間連續8年遭評「受壓制」 年輕世代轉向線上動員",
+    "en": "Nigeria's Civic Space Rated 'Repressed' for an Eighth Year as Youth Organize Online"
    },
    "summary": {
-    "zh": "日本國土交通省12月28日發表大雪因應說明指出，12月31日至1月1日低氣壓將快速發展並通過日本東方海面，之後約一週日本附近維持強烈冬季氣壓配置，北日本到西日本的日本海側將斷續降下大雪、積雪顯著增加，全國也可能出現惡劣天氣與大浪；降雪地區可能發生交通障礙與公共運輸延誤、停駛，正值新年返鄉與回程移動高峰，呼籲民眾留意最新氣象與交通資訊、避免非必要外出。",
-    "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism warned on December 28 that a rapidly developing low-pressure system will pass east of Japan from December 31 to January 1, followed by about a week of strong winter pressure patterns. Heavy snow is expected intermittently on the Sea of Japan side from northern to western Japan with substantial accumulation, alongside rough weather and high seas nationwide — raising risks of road closures and public-transport delays or suspensions during the New Year travel rush."
+    "zh": "國際公民社會監測報告將奈及利亞公民空間評為「受壓制」，得分40分（滿分100），連續8年未改善。2027年大選將近，年輕世代轉向社群平台動員，卻同時面對網路犯罪法起訴與監控風險；全球已有77.2%人口生活在受壓制或封閉的公民空間。",
+    "en": "The CIVICUS Monitor has again rated Nigeria's civic space 'Repressed', with a score of 40 out of 100 — the eighth consecutive year in that category. Ahead of the 2027 general elections, young Nigerians are organizing on social platforms while facing prosecution under cybercrime laws and surveillance risks; globally, 77.2% of people now live in repressed or closed civic spaces."
    },
    "content": {
-    "zh": "日本國土交通省12月28日發表「大雪に対する国土交通省発表」指出，低氣壓預計於12月31日至1月1日快速發展，通過本州南岸至日本東方海面，之後日本附近將維持約一週的強烈冬季型氣壓配置，強烈寒氣持續流入。元旦之後約一週，北日本到西日本的日本海側為中心，將斷續降雪並形成大雪，積雪量可能相當可觀；受低氣壓與冬季氣壓配置影響，全國也可能出現惡劣天氣與海上大浪。\n\n國土交通省提醒，預報降雪地區可能因雪造成交通障礙，公共運輸也可能延誤或停駛，新年期間自返鄉地回程的人流移動恐受影響，呼籲民眾留意最新氣象與交通資訊、避免非必要外出；必須開車時應裝妥雪胎與雪鏈，大雪時高速公路與平行國道可能同時封閉，需配合廣域繞道。",
-    "en": "In its December 28 announcement, the transport ministry said a low-pressure system is expected to develop rapidly from December 31 to January 1 as it moves from south of Honshu into the sea east of Japan, after which a strong winter pressure pattern will bring intense cold air for about a week. From the New Year onward, intermittent heavy snow is forecast mainly along the Sea of Japan side from northern to western Japan, with considerable accumulation, plus stormy weather and high seas nationwide.\n\nThe ministry warned of snow-related road disruption and possible delays or suspensions of public transport during the New Year return rush, urging people to follow the latest weather and transport information and to avoid non-essential outings. Drivers who must travel should fit winter tyres and carry chains, and expressways and parallel national roads may close simultaneously, requiring wide detours."
+    "zh": "根據最新發布的CIVICUS監測報告《人民力量受攻擊2026》，奈及利亞公民空間維持「受壓制」評級，得分40分（滿分100），自2019年被降級後連續8年停留在這一類別。報告涵蓋194個國家與地區、3888件公民自由侵害紀錄，是該平台9年來最黯淡的一次評估：12國遭降級、沒有任何國家改善，全球77.2%人口生活在受壓制或封閉的公民空間。\n\n奈及利亞將迎來2027年大選，年輕世代與公民團體越來越以社群平台作為動員主場，因為走上街頭面對的是子彈、逮捕與起訴。但線上空間同樣不安全：記者與評論者曾依《網路犯罪法》被逮捕起訴，違規最高可罰700萬奈拉或3年徒刑，監控工具也被指用於鎖定抗議者。人權律師指出，法律定義過於寬泛造成的寒蟬效應，使民眾自我審查；公民團體則呼籲限縮網路犯罪法、為監控建立獨立監督，並把在地侵害紀錄國際化，提高壓制的聲譽成本。",
+    "en": "According to the newly released CIVICUS Monitor report People Power Under Attack 2026, Nigeria retains its 'Repressed' civic-space rating with a score of 40 out of 100, remaining in that category for eight consecutive years since its 2019 downgrade. Covering 3,888 documented civic-freedom violations across 194 countries and territories, the report paints the bleakest picture in the platform's nine-year history: twelve countries were downgraded, none improved, and 77.2% of the world's population now lives in repressed or closed civic spaces.\n\nAs Nigeria approaches its 2027 general elections, youth networks and civic groups increasingly treat platforms such as X and WhatsApp as their primary arena, because street protest risks bullets, arrests and prosecutions. Online space is hardly safe either: journalists and commentators have been arrested under the Cybercrimes Act, which carries fines of up to 7 million naira or three years in prison, and surveillance tools have allegedly been used to identify protesters. Human-rights lawyers warn that broadly framed laws chill speech into self-censorship, while civic groups call for narrower cybercrime legislation, independent oversight of surveillance, and internationalising documentation of abuses to raise the reputational cost of repression."
    },
    "source": {
-    "id": "mlit",
-    "name": "日本國土交通省",
-    "zh": "日本國土交通省",
-    "en": "Ministry of Land, Infrastructure, Transport and Tourism, Japan",
-    "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
-    "author": "",
-    "publishedAt": "2026-12-28T08:00:00+08:00",
-    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "id": "global_voices",
+    "name": "Global Voices",
+    "zh": "Global Voices",
+    "en": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
+    "author": "Global Voices",
+    "publishedAt": "2026-12-29T10:00:00+08:00",
+    "accessedAt": "2026-12-29T18:00:00+08:00",
     "status": "verified",
-    "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
-    "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
-    "licenseUrl": "https://www.mlit.go.jp/link.html"
+    "license": "來源：Global Voices〈In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections〉，CC BY 3.0，經摘要改寫",
+    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1180,18 +1180,18 @@
   }
  ],
  "taiwanImpact": {
-  "security": "【間接影響】歐盟就美國空襲古巴呼籲最大克制與降溫，透過地緣風險與國際法立場傳導，牽動台灣社會對台海情勢的參照與市場風險情緒；美國推動生物安全規範並深化美英國防工業合作，也透過印太安全合作架構影響台灣的國防產業環境。",
-  "energy": "本版未刊登新的國內能源價格調整；國際方面，美古對峙若擴大，可能經由國際油價與航運風險傳導至台灣能源成本，後續降溫進展值得觀察，本版先以歐盟回應為主要參照。",
-  "finance": "中央銀行調整準備金乙戶利率（活期來源年息0.867%、定期來源1.583%），反映12月升息後的市場利率水準；國際方面，美國穩定幣最終規則與對紐西蘭羊肉的關稅建議，分別透過數位資產監管與對美貿易不確定性傳導，影響台灣金融監理參照與出口業者的關稅風險評估。",
-  "tech": "衛福部以快速醫療互通資源（FHIR）標準推動病歷跨層級、跨體系互通，從醫學中心擴及區域與地區醫院，是台灣數位健康基礎建設的直接進展；國際生物安全規範的收緊，也將透過科研治理傳導至台灣生技實驗室的管理要求。",
-  "conclusion": "本版國際新聞全數附有具體台灣影響路徑：歐盟古巴聲明對照地緣風險與市場情緒，美國生物安全與穩定幣規則連結台灣的生技規範與金融監理，紐西蘭羊肉關稅提醒對美出口風險，日本跨年大雪則直接關係赴日旅客的交通安排。"
+  "security": "【間接影響】中國運9情報收集機在東海活動、日本戰機緊急升空監控，與台灣東部及防空識別區周邊空情高度重疊，日本公布的紀錄是研判共軍空中活動節奏的公開參照。",
+  "energy": "【直接影響】中油與政府合計每公升吸收汽油5.1元、柴油4.8元，12月28日至1月3日國內油價凍漲，維持亞鄰最低價，直接穩定跨年出遊與年節物流成本。",
+  "finance": "【直接影響】今年經濟成長率預估13.28%創48年新高，明年預估6.51%；歐盟復甦基金逾330億歐元尾款投入綠能與數位建設，透過訂單傳導牽動台灣出口與供應鏈。",
+  "tech": "【直接影響】經濟部攜手20家台廠攻矽光子，目標2031年全球市占率由30%衝上50%；觀光署官方資料成為人工智慧優先來源，關係台灣旅遊業的國際曝光。",
+  "conclusion": "本版以民生與經濟為主軸：成長創高、油價凍漲、食安與M痘防疫同步把關，國際面則聚焦東海空情、歐盟復甦基金收官與全球公民空間變化對台灣的參照意義。"
  },
  "taiwanImpactEn": {
-  "security": "[Indirect impact] The EU's call for restraint over the US strikes on Cuba transmits through geopolitical risk and international-law positioning to Taiwan's security debate and market sentiment; US biosecurity norms and deeper US-UK defence-industrial ties also shape Taiwan's defence-industry environment within Indo-Pacific frameworks.",
-  "energy": "No new domestic energy price changes appear in this edition. Internationally, a wider US-Cuba confrontation could transmit through oil prices and shipping risk to Taiwan's energy costs; this edition uses the EU response as the main reference point.",
-  "finance": "The central bank adjusted reserve-account interest (0.867% on the demand-deposit portion, 1.583% on the time-deposit portion) after December's hike. Abroad, the US stablecoin final rule and the proposed lamb tariffs transmit through digital-asset regulation and US-trade uncertainty to Taiwan's regulatory references and exporters' tariff-risk assessments.",
-  "tech": "The health ministry's FHIR-based record interoperability, expanding from medical centres to regional and district hospitals, is direct progress in Taiwan's digital-health infrastructure; tightening international biosecurity norms will also transmit through research governance to Taiwanese biotech laboratories.",
-  "conclusion": "Every international story in this edition carries a concrete Taiwan-impact path: the EU Cuba statement maps to geopolitical risk and market sentiment, US biosecurity and stablecoin rules link to Taiwan's biotech norms and financial regulation, the New Zealand lamb tariffs flag US-export risk, and Japan's New Year snow directly affects Taiwanese travellers' transport plans."
+  "security": "[Indirect impact] A Chinese Y-9 intelligence aircraft over the East China Sea, monitored by Japanese fighter scrambles, overlaps the airspace adjoining Taiwan's eastern approaches; Japan's published records are a public reference for PLA air activity tempo.",
+  "energy": "[Direct impact] CPC and the government absorb NT$5.1 per liter on gasoline and NT$4.8 on diesel, freezing pump prices from December 28 to January 3 at the lowest levels among Asian neighbours, stabilising New Year travel and logistics costs.",
+  "finance": "[Direct impact] Taiwan's growth is forecast at 13.28% this year, a 48-year high, and 6.51% next year; the EU's final €33 billion-plus recovery payments for clean energy and digital projects transmit to Taiwan through export orders.",
+  "tech": "[Direct impact] Taiwan targets 50% of the global silicon photonics market by 2031 with 20 local firms; official tourism data becoming AI tools' first source shapes Taiwan's international visibility.",
+  "conclusion": "This edition centres on livelihoods and the economy — record growth, frozen fuel prices, food-safety and mpox vigilance — with international coverage on East China Sea air activity, the EU recovery fund's close, and global civic-space trends."
  },
  "editionSize": "focused",
  "degradedUsed": false,
@@ -1199,5 +1199,5 @@
  "degradedNote": "",
  "fallbackUsed": false,
  "fallbackCount": 0,
- "fallbackNote": "本版為12:00版人工選稿：今日午間排程漏觸發，手動觸發的第113次執行又因 Gemini 模型 404 導致翻譯全滅、未能出刊，依三版必出原則由 Muse 人工選稿頂上。11 則均為即時抓取、逐條開啟驗證後首次刊登，國際區 5 則全數附具體台灣影響路徑；其中 7 則為 24 小時內新稿（衛福部 2 則、領務局、勞動部、行政院、歐盟執委會、日本國土交通省），其餘 4 則為 12 月 23 至 24 日尚未刊登的合法授權來源稿件（美國國務院、美國財政部、紐西蘭政府、中央銀行 12 月 28 日稿）。未使用歷史版次補位或常青庫存。"
+ "fallbackNote": "本版為18:00版人工選稿：18:00排程執行（run 117）因候選不足僅產出7則，且最後1則國際稿英文標題經3個候選反覆重產仍未通過發布門檻而失敗；由 Muse 依池子快照人工選稿組版，內容比照正式版雙語與查證標準。"
 }
