@@ -27,6 +27,8 @@ from typing import Any
 import edition_ops
 import stockpile
 from redesign_rules import (MAX_PER_ZONE_CATEGORY, MAX_PER_ZONE_SOURCE,
+                            impact_has_concrete_path as
+                            shared_impact_has_concrete_path,
                             normalize_zh_numbers, zone_concentration_errors)
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
@@ -148,6 +150,14 @@ HOLDING_DIR = ROOT_DIR / "holding"
 HOLDING_JSON_PATH = HOLDING_DIR / "holding.json"
 HOLDING_MAX_ENTRIES = 60
 HOLDING_RETENTION_DAYS = 3
+# 暫存原因類別（2026-12-29 早驗 v2 修訂）：composition_overflow＝配比
+# 擠掉、稿本身合格，可直接撈回；evidence_hollow＝證據／路徑問題，
+# 撈回仍會被同一套驗證擋下，禁止直接撈回（load_holding_candidates
+# 排除），只能等新素材或由定點補稿的新稿取代。舊條目無 reasonClass
+# 欄位時視為可撈回（向後相容）。
+HOLDING_CLASS_COMPOSITION = "composition_overflow"
+HOLDING_CLASS_EVIDENCE = "evidence_hollow"
+EARLY_EVIDENCE_REASON = "early_evidence_hollow"
 
 # 國際區「與台灣關係 0 分」則數上限：validate_editorial_set 用 3
 # （站主定案維持 3）；redesign_rules.publish_gate 另有上限 2，
@@ -3521,6 +3531,30 @@ def load_holding() -> list[dict[str, Any]]:
     return data if isinstance(data, list) else []
 
 
+_EVIDENCE_REASON_MARKERS = (
+    "無具體傳導路徑", "模板推論", "impact 缺失", "證據空話",
+    EARLY_EVIDENCE_REASON,
+)
+_COMPOSITION_REASON_MARKERS = (
+    "0 分", "則數", "個洲", "主題", "集中", "NASA", "連結", "授權",
+)
+
+
+def _holding_reason_class(reason: str) -> str:
+    """依被擋原因文字判定暫存原因類別（save_to_holding 未明示時用）。
+
+    只有「純證據／路徑問題」才判 evidence_hollow；同時出現配比類
+    訊號、或兩類都分不出時，一律 composition_overflow——保守不誤殺
+    可回收的好稿（整批存入時批內通常混有合格稿，只有早驗逐則剔除
+    的稿能精確標成 evidence_hollow，且該路徑會明示 reason_class）。
+    """
+    text = str(reason or "")
+    if (any(m in text for m in _EVIDENCE_REASON_MARKERS)
+            and not any(m in text for m in _COMPOSITION_REASON_MARKERS)):
+        return HOLDING_CLASS_EVIDENCE
+    return HOLDING_CLASS_COMPOSITION
+
+
 def save_to_holding(
     stories: list[dict[str, Any]],
     *,
@@ -3528,15 +3562,20 @@ def save_to_holding(
     today_str: str,
     slot: str,
     now: dt.datetime,
+    reason_class: str | None = None,
 ) -> int:
     """把被驗證擋下的發布格式稿件存進內部暫存區，連同被擋原因。
 
-    每則存 {savedAt, editionDate, slot, reason, story}。去重：已刊過
-    （news.json／archive 有同 sourceId+url）的不進、暫存內已有的不
-    重複進。保留上限：只留最近 HOLDING_RETENTION_DAYS 天、總量最多
-    HOLDING_MAX_ENTRIES 則（舊的先淘汰）。回傳實際新增則數。
+    每則存 {savedAt, editionDate, slot, reason, reasonClass, story}。
+    reasonClass 未明示時由 _holding_reason_class 依 reason 文字判定。
+    去重：已刊過（news.json／archive 有同 sourceId+url）的不進、
+    暫存內已有的不重複進。保留上限：只留最近
+    HOLDING_RETENTION_DAYS 天、總量最多 HOLDING_MAX_ENTRIES 則
+    （舊的先淘汰）。回傳實際新增則數。
     暫存是保命機制，不能反過來擋出刊流程：任何失敗只印 WARN。
     """
+    if reason_class is None:
+        reason_class = _holding_reason_class(reason)
     try:
         entries = load_holding()
         published = _published_story_keys()
@@ -3557,6 +3596,7 @@ def save_to_holding(
                 "editionDate": today_str,
                 "slot": slot,
                 "reason": str(reason),
+                "reasonClass": reason_class,
                 "story": story,
             })
             known.add(key)
@@ -3586,6 +3626,8 @@ def load_holding_candidates(today_str: str) -> list[dict[str, Any]]:
 
     供之後版次的換選與人工組版使用；撈回不刪除，真正刊出後由
     consume_holding 移除。撈回的稿子仍須過完整驗證才准刊。
+    reasonClass == evidence_hollow 的條目禁止直接撈回（撈回仍會被
+    同一套驗證擋下、只會空轉）；無此欄位的舊條目視為可撈回。
     """
     try:
         current = dt.date.fromisoformat(today_str)
@@ -3596,6 +3638,8 @@ def load_holding_candidates(today_str: str) -> list[dict[str, Any]]:
     candidates: list[dict[str, Any]] = []
     for entry in load_holding():
         if not isinstance(entry, dict):
+            continue
+        if entry.get("reasonClass") == HOLDING_CLASS_EVIDENCE:
             continue
         if str(entry.get("editionDate") or "") < cutoff:
             continue
@@ -4021,6 +4065,227 @@ def supplement_international(
     )
     return normalized_stories
 
+
+EARLY_SKIPPED_CHECKS = (
+    "歷史去重對帳（選稿／enrich 階段處理，早驗不重跑）",
+    "enrich 後全量複核（終驗以同一套驗證全量重跑）",
+    "發布前建置檢查（build_site／check_build）",
+)
+
+
+def early_composition_check(
+    enriched_stories: list[dict[str, Any]],
+    spare_enriched: list[dict[str, Any]],
+    *,
+    today_str: str,
+) -> dict[str, Any]:
+    """寫稿後早驗（2026-12-29 站主核准案 A＋v2 修訂；零新增 Gemini 呼叫）。
+
+    在主稿 enrich 完成、終驗之前先跑兩種檢查，全部沿用終驗同一套
+    邏輯與同一組門檻（早驗不得嚴於終驗，v2 約束）：
+
+    1. 逐則證據檢查：國際主稿逐則跑 redesign_rules 的
+       impact_has_concrete_path（與 publish_gate 共用同一份實作）；
+       路徑空話者剔除（回傳 held，呼叫端存進暫存區：原因碼
+       early_evidence_hollow、類別 evidence_hollow），不進版面。
+    2. 整批配比檢查：對剔除後的稿組跑本尊驗證 trio——
+       validate_editorial_set＋publish_gate＋NASA 每版最多一則。
+       0 分上限以 publish_gate 的 2 為準（不是編輯驗證的 3）：
+       validate 單獨放行的 3 則 0 分，會被 publish_gate 在此擋下
+       判定組不起來。組不起來回傳 composition_errors，呼叫端在
+       早驗點就啟動既有救援鏈。
+
+    檢查分工（v2 分工表）：本階段只跑資料已齊的檢查——分數、路徑
+    具體性、洲別、類別、來源計數；未跑的檢查列在 skipped_checks，
+    由呼叫端寫進日誌，不默默略過；缺欄位不當不合格（本函式只讀
+    enrich 後的發布格式欄位，缺 impact 的稿在 enrich 階段已被
+    _impact_is_valid 擋下，不會進到這裡）。
+
+    本函式不寫檔、不呼叫 Gemini、不修改輸入；處置（存暫存、啟動
+    救援、採用稿組）由 main() 依回傳值執行。today_str 目前僅供
+    簽名與呼叫端語意一致（檢查本身不依日期分支）。
+    """
+    from redesign_rules import publish_gate
+
+    kept: list[dict[str, Any]] = []
+    held: list[dict[str, Any]] = []
+    checked = 0
+    for story in enriched_stories:
+        if (zone_of_story(story) == "international"
+                and not story.get("degraded")):
+            checked += 1
+            if not shared_impact_has_concrete_path(story):
+                held.append(story)
+                continue
+        kept.append(story)
+    composition_errors: list[str] = []
+    try:
+        validate_editorial_set(kept, allow_degraded=False)
+    except RuntimeError as exc:
+        composition_errors.append(str(exc))
+    try:
+        composition_errors.extend(publish_gate(kept))
+    except Exception as exc:  # pragma: no cover
+        composition_errors.append(f"發布門檻檢查失敗：{exc}")
+    if sum(1 for s in kept if s.get("sourceId") == "nasa") > 1:
+        composition_errors.append("NASA 超過每版最多一則")
+    return {
+        "kept": kept,
+        "held": held,
+        "checked": checked,
+        "evidence_failed": len(held),
+        "composition_errors": composition_errors,
+        "spares_available": sum(
+            1 for s in spare_enriched
+            if zone_of_story(s) == "international"
+            and (taiwan_relation_score(s) or 0) >= 1),
+        "skipped_checks": list(EARLY_SKIPPED_CHECKS),
+    }
+
+
+def _attempt_rescue(
+    current_stories: list[dict[str, Any]],
+    spare_enriched: list[dict[str, Any]],
+    holding_pool: list[dict[str, Any]],
+    *,
+    articles: list[dict[str, Any]],
+    enrich_articles: list[dict[str, Any]],
+    used_indices: set[int],
+    spare_used_indices: set[int],
+    today_str: str,
+    now: dt.datetime,
+    validation_error: str,
+    supplement_attempted: bool,
+    path_label: str,
+) -> tuple[dict[str, Any] | None, bool, list[dict[str, Any]]]:
+    """既有救援鏈（換選 → 定點補稿 → 再換選），早驗與終驗共用。
+
+    2026-12-29 早驗案 A 起自 main() 終驗擋下分支抽出，邏輯與印字
+    逐字不變（僅 path_label 依觸發點不同）。supplement_attempted
+    由呼叫端持有、經回傳值更新：早驗與終驗共用同一旗標，保證
+    整版定點補稿最多一次。回傳 (outcome, supplement_attempted,
+    spare_pool)：outcome 成功時為 {stories, stock_used_ids,
+    reselect_record}、失敗為 None；spare_pool 為（含補稿新增稿的）
+    完整備選池，供呼叫端算備稿餘裕。
+    """
+    spare_pool = spare_enriched + holding_pool
+    result = reselect_for_impact(
+        current_stories, spare_pool, today_str=today_str)
+    if result is None and not supplement_attempted:
+        # 定點補稿（2026-12-29 站主核准修法 2(a)）：換選無解
+        # （備選池＋暫存撈回都湊不出有台灣關聯的稿）時，用未用
+        # 過的國際候選向 Gemini 定點補一輪新稿，補進備選池重
+        # 跑一次換選。每版最多補一次；補的是「從未用候選選新
+        # 稿」，不是叫 Gemini 補寫既有稿的欄位。
+        supplement_attempted = True
+        zero_now = sum(
+            1 for s in current_stories
+            if zone_of_story(s) == "international"
+            and taiwan_relation_score(s) == 0)
+        want = min(zero_now - PUBLISH_GATE_MAX_NO_RELATION + 1, 3)
+        used_idx = set(used_indices) | set(spare_used_indices) | {
+            s["sourceIndex"] for s in holding_pool
+            if isinstance(s.get("sourceIndex"), int)}
+        unused_intl = [
+            a for a in articles
+            if _derived_zone(a) == "international"
+            and isinstance(a.get("sourceIndex"), int)
+            and a["sourceIndex"] not in used_idx
+        ]
+        covered_continents: set[str] = set()
+        for s in current_stories + spare_enriched + holding_pool:
+            if (zone_of_story(s) == "taiwan"
+                    or (taiwan_relation_score(s) or 0) >= 1):
+                _continent = str(s.get("continent") or "").strip()
+                if _continent:
+                    covered_continents.add(_continent)
+        target_continents: list[str] = []
+        supplement_candidates = unused_intl
+        skip_reason = ""
+        if want < 1:
+            skip_reason = "0 分未超標，不需補稿"
+        elif not unused_intl:
+            skip_reason = "未用過的國際候選為空"
+        elif len(covered_continents) < 3:
+            unused_continents = {
+                str(a.get("continentHint") or "").strip()
+                for a in unused_intl}
+            target_continents = [
+                c for c in ("Asia", "Europe", "Africa",
+                            "North America", "South America",
+                            "Oceania")
+                if c not in covered_continents
+                and c in unused_continents]
+            if not target_continents:
+                skip_reason = "缺洲別在未用候選中一則都沒有"
+            else:
+                supplement_candidates = [
+                    a for a in unused_intl
+                    if str(a.get("continentHint") or "").strip()
+                    in target_continents]
+        if skip_reason:
+            print(f"INFO: 定點補稿略過：{skip_reason}", flush=True)
+        else:
+            new_items = supplement_international(
+                supplement_candidates, today_str=today_str,
+                want=want, target_continents=target_continents)
+            kept_ge1 = sum(
+                1 for s in new_items
+                if (taiwan_relation_score(s) or 0) >= 1)
+            if new_items:
+                extra_enriched, _extra_used_indices = enrich_stories(
+                    new_items, enrich_articles, today_str, now)
+                if extra_enriched:
+                    spare_enriched = spare_enriched + extra_enriched
+                    spare_pool = spare_enriched + holding_pool
+                    result = reselect_for_impact(
+                        current_stories, spare_pool, today_str=today_str)
+            print(
+                f"INFO: 定點補稿：未用候選 {len(unused_intl)} 則、"
+                f"鎖定洲別 {'、'.join(target_continents) if target_continents else '不限洲別'}、"
+                f"送補 {len(supplement_candidates)} 則、"
+                f"補稿回傳 {len(new_items)} 則（分數 ≥1 共 {kept_ge1} 則）、"
+                f"重跑換選{'救回' if result is not None else '仍擋下'}",
+                flush=True)
+    if result is not None:
+        candidate_set, swapped_out, swapped_in = result
+        candidate_set, candidate_stock_ids = stockpile.trim_stock_stories(
+            candidate_set, zone_of_story, ZONE_STORY_MIN,
+            MAX_PER_ZONE_SOURCE, MAX_PER_ZONE_CATEGORY)
+        try:
+            validate_editorial_set(candidate_set, allow_degraded=False)
+            from redesign_rules import publish_gate as _rescue_gate
+            _rescue_errors = _rescue_gate(candidate_set)
+            if _rescue_errors:
+                raise RuntimeError("；".join(_rescue_errors))
+            if sum(1 for s in candidate_set
+                   if s.get("sourceId") == "nasa") > 1:
+                raise RuntimeError("NASA 超過每版最多一則")
+        except RuntimeError as exc:
+            print(f"INFO: 換選後仍未通過完整驗證：{exc}")
+        else:
+            save_to_holding(
+                swapped_out,
+                reason=f"換選落選：國際區 0 分過多（原擋版原因：{validation_error}）",
+                today_str=today_str,
+                slot=edition_ops.slot_for_hour(now.hour), now=now)
+            print(
+                f"INFO: 換選成功：換出 {len(swapped_out)} 則 0 分國際稿"
+                f"（換入 {len(swapped_in)} 則有台灣關係稿、"
+                f"純移出 {len(swapped_out) - len(swapped_in)} 則）"
+                "（未新增 Gemini 呼叫），本版照常出刊")
+            print(f"INFO: 本版路徑：{path_label} → 換選 → 完整驗證通過 → 出刊")
+            return ({
+                "stories": candidate_set,
+                "stock_used_ids": candidate_stock_ids,
+                "reselect_record": {
+                    "swappedOut": [str(s.get("sourceId") or "") for s in swapped_out],
+                    "swappedIn": [str(s.get("sourceId") or "") for s in swapped_in],
+                },
+            }, supplement_attempted, spare_pool)
+    return None, supplement_attempted, spare_pool
+
+
 def main() -> int:
     import safeguards
     if safeguards.kill_switch_on(ROOT_DIR):
@@ -4132,6 +4397,92 @@ def main() -> int:
 
     allow_degraded = any(s.get('degraded') for s in enriched_stories)
     reselect_record: dict[str, Any] | None = None
+    # 備選稿與暫存撈回池提前備好，早驗與終驗救援共用同一份（原本只
+    # 在終驗救援分支裡現算；enrich_stories 為純函式、撈回為唯讀，
+    # 提前計算結果相同，且保證兩處看到同一組備選、同一旗標）。
+    spare_enriched, _spare_used_indices = (
+        enrich_stories(spare_items, enrich_articles, today_str, now)
+        if spare_items else ([], set()))
+    _main_keys = {_story_key(s) for s in enriched_stories}
+    holding_pool = [
+        story for story in load_holding_candidates(today_str)
+        if _story_key(story) not in _main_keys
+    ]
+    spare_pool = spare_enriched + holding_pool
+    supplement_attempted = False
+    early_rescue_attempted = False
+    if allow_degraded:
+        # 降級版沿用既有降級路徑，早驗不介入（一樣印統計行，
+        # 讓日誌三版格式一致、查得到有沒有跑）。
+        print(
+            "INFO: 早驗統計：降級版略過早驗（沿用既有降級路徑）；"
+            "檢查 0 則、證據不合格 0 則（原因碼：無）、配比未驗、"
+            "救援未啟動；未跑檢查：逐則證據檢查、整批配比檢查"
+            "（降級版不適用）",
+            flush=True)
+    else:
+        _early_started = time.monotonic()
+        early = early_composition_check(
+            enriched_stories, spare_enriched, today_str=today_str)
+        if early["held"]:
+            save_to_holding(
+                early["held"], reason=EARLY_EVIDENCE_REASON,
+                reason_class=HOLDING_CLASS_EVIDENCE,
+                today_str=today_str,
+                slot=edition_ops.slot_for_hour(now.hour), now=now)
+        _early_rescue_note = "未啟動"
+        _composition_label = (
+            "組得起來" if not early["composition_errors"] else "組不起來")
+        if early["composition_errors"]:
+            # 配比組不起來：在早驗點就啟動既有救援鏈（與終驗共用
+            # supplement_attempted 旗標，整版補稿仍最多一次）。
+            early_rescue_attempted = True
+            _outcome, supplement_attempted, spare_pool = _attempt_rescue(
+                early["kept"], spare_enriched, holding_pool,
+                articles=articles, enrich_articles=enrich_articles,
+                used_indices=used_indices,
+                spare_used_indices=_spare_used_indices,
+                today_str=today_str, now=now,
+                validation_error="；".join(early["composition_errors"]),
+                supplement_attempted=supplement_attempted,
+                path_label="早驗配比未過")
+            if _outcome is not None:
+                enriched_stories = _outcome["stories"]
+                _stock_used_ids = _outcome["stock_used_ids"]
+                stock_used_stories = [
+                    s for s in enriched_stories if s.get("fromStockpile")]
+                _tw_total = sum(1 for s in enriched_stories
+                                if zone_of_story(s) == "taiwan")
+                _intl_total = len(enriched_stories) - _tw_total
+                reselect_record = _outcome["reselect_record"]
+                _composition_label = "組不起來（救援後組得起來）"
+                _early_rescue_note = "提早啟動、救回"
+            else:
+                # 早驗救援已試過且未救回：稿組原樣進終驗（終驗若再
+                # 擋下，不重跑救援——同一組稿、同備選池、同旗標，
+                # 重跑結果必然相同），照既有路徑進暫存、保留上一版。
+                _early_rescue_note = "提早啟動、未救回（終驗不重跑救援）"
+        elif early["held"]:
+            # 只剔除證據空話稿、配比仍組得起來：直接採用剔除後
+            # 的稿組（空話稿已進暫存區，類別 evidence_hollow）。
+            enriched_stories = early["kept"]
+            stock_used_stories = [
+                s for s in enriched_stories if s.get("fromStockpile")]
+            _stock_used_ids = [
+                str(s.get("stockId") or "") for s in stock_used_stories]
+            _tw_total = sum(1 for s in enriched_stories
+                            if zone_of_story(s) == "taiwan")
+            _intl_total = len(enriched_stories) - _tw_total
+        print(
+            f"INFO: 早驗統計：檢查 {early['checked']} 則、"
+            f"證據不合格 {early['evidence_failed']} 則"
+            f"（原因碼：{EARLY_EVIDENCE_REASON}）、"
+            f"配比{_composition_label}、"
+            f"救援{_early_rescue_note}、"
+            f"備選可用 {early['spares_available']} 則、"
+            f"耗時 {time.monotonic() - _early_started:.1f} 秒；"
+            f"未跑檢查：{'、'.join(early['skipped_checks'])}",
+            flush=True)
     validation_error: str | None = None
     impact_blocked = False
     try:
@@ -4159,136 +4510,29 @@ def main() -> int:
         # Gemini）。換選後仍過不了 → 被擋稿件進內部暫存區，照沒料
         # 階梯保留上一版，並留下明確路徑紀錄，不再默默消失。
         rescued = False
-        if impact_blocked:
-            spare_enriched, _spare_used_indices = (
-                enrich_stories(spare_items, enrich_articles, today_str, now)
-                if spare_items else ([], set()))
-            current_keys = {_story_key(s) for s in enriched_stories}
-            holding_pool = [
-                story for story in load_holding_candidates(today_str)
-                if _story_key(story) not in current_keys
-            ]
-            supplement_attempted = False
-            result = reselect_for_impact(
-                enriched_stories, spare_enriched + holding_pool,
-                today_str=today_str)
-            if result is None and not supplement_attempted:
-                # 定點補稿（2026-12-29 站主核准修法 2(a)）：換選無解
-                # （備選池＋暫存撈回都湊不出有台灣關聯的稿）時，用未用
-                # 過的國際候選向 Gemini 定點補一輪新稿，補進備選池重
-                # 跑一次換選。每版最多補一次；補的是「從未用候選選新
-                # 稿」，不是叫 Gemini 補寫既有稿的欄位。
-                supplement_attempted = True
-                zero_now = sum(
-                    1 for s in enriched_stories
-                    if zone_of_story(s) == "international"
-                    and taiwan_relation_score(s) == 0)
-                want = min(zero_now - PUBLISH_GATE_MAX_NO_RELATION + 1, 3)
-                used_idx = set(used_indices) | set(_spare_used_indices) | {
-                    s["sourceIndex"] for s in holding_pool
-                    if isinstance(s.get("sourceIndex"), int)}
-                unused_intl = [
-                    a for a in articles
-                    if _derived_zone(a) == "international"
-                    and isinstance(a.get("sourceIndex"), int)
-                    and a["sourceIndex"] not in used_idx
-                ]
-                covered_continents: set[str] = set()
-                for s in enriched_stories + spare_enriched + holding_pool:
-                    if (zone_of_story(s) == "taiwan"
-                            or (taiwan_relation_score(s) or 0) >= 1):
-                        _continent = str(s.get("continent") or "").strip()
-                        if _continent:
-                            covered_continents.add(_continent)
-                target_continents: list[str] = []
-                supplement_candidates = unused_intl
-                skip_reason = ""
-                if want < 1:
-                    skip_reason = "0 分未超標，不需補稿"
-                elif not unused_intl:
-                    skip_reason = "未用過的國際候選為空"
-                elif len(covered_continents) < 3:
-                    unused_continents = {
-                        str(a.get("continentHint") or "").strip()
-                        for a in unused_intl}
-                    target_continents = [
-                        c for c in ("Asia", "Europe", "Africa",
-                                    "North America", "South America",
-                                    "Oceania")
-                        if c not in covered_continents
-                        and c in unused_continents]
-                    if not target_continents:
-                        skip_reason = "缺洲別在未用候選中一則都沒有"
-                    else:
-                        supplement_candidates = [
-                            a for a in unused_intl
-                            if str(a.get("continentHint") or "").strip()
-                            in target_continents]
-                if skip_reason:
-                    print(f"INFO: 定點補稿略過：{skip_reason}", flush=True)
-                else:
-                    new_items = supplement_international(
-                        supplement_candidates, today_str=today_str,
-                        want=want, target_continents=target_continents)
-                    kept_ge1 = sum(
-                        1 for s in new_items
-                        if (taiwan_relation_score(s) or 0) >= 1)
-                    if new_items:
-                        extra_enriched, _extra_used_indices = enrich_stories(
-                            new_items, enrich_articles, today_str, now)
-                        if extra_enriched:
-                            spare_enriched = spare_enriched + extra_enriched
-                            result = reselect_for_impact(
-                                enriched_stories,
-                                spare_enriched + holding_pool,
-                                today_str=today_str)
-                    print(
-                        f"INFO: 定點補稿：未用候選 {len(unused_intl)} 則、"
-                        f"鎖定洲別 {'、'.join(target_continents) if target_continents else '不限洲別'}、"
-                        f"送補 {len(supplement_candidates)} 則、"
-                        f"補稿回傳 {len(new_items)} 則（分數 ≥1 共 {kept_ge1} 則）、"
-                        f"重跑換選{'救回' if result is not None else '仍擋下'}",
-                        flush=True)
-            if result is not None:
-                candidate_set, swapped_out, swapped_in = result
-                candidate_set, candidate_stock_ids = stockpile.trim_stock_stories(
-                    candidate_set, zone_of_story, ZONE_STORY_MIN,
-                    MAX_PER_ZONE_SOURCE, MAX_PER_ZONE_CATEGORY)
-                try:
-                    validate_editorial_set(candidate_set, allow_degraded=False)
-                    from redesign_rules import publish_gate as _rescue_gate
-                    _rescue_errors = _rescue_gate(candidate_set)
-                    if _rescue_errors:
-                        raise RuntimeError("；".join(_rescue_errors))
-                    if sum(1 for s in candidate_set
-                           if s.get("sourceId") == "nasa") > 1:
-                        raise RuntimeError("NASA 超過每版最多一則")
-                except RuntimeError as exc:
-                    print(f"INFO: 換選後仍未通過完整驗證：{exc}")
-                else:
-                    enriched_stories = candidate_set
-                    _stock_used_ids = candidate_stock_ids
-                    stock_used_stories = [
-                        s for s in enriched_stories if s.get("fromStockpile")]
-                    _tw_total = sum(1 for s in enriched_stories
-                                    if zone_of_story(s) == "taiwan")
-                    _intl_total = len(enriched_stories) - _tw_total
-                    reselect_record = {
-                        "swappedOut": [str(s.get("sourceId") or "") for s in swapped_out],
-                        "swappedIn": [str(s.get("sourceId") or "") for s in swapped_in],
-                    }
-                    save_to_holding(
-                        swapped_out,
-                        reason=f"換選落選：國際區 0 分過多（原擋版原因：{validation_error}）",
-                        today_str=today_str,
-                        slot=edition_ops.slot_for_hour(now.hour), now=now)
-                    print(
-                        f"INFO: 換選成功：換出 {len(swapped_out)} 則 0 分國際稿"
-                        f"（換入 {len(swapped_in)} 則有台灣關係稿、"
-                        f"純移出 {len(swapped_out) - len(swapped_in)} 則）"
-                        "（未新增 Gemini 呼叫），本版照常出刊")
-                    print("INFO: 本版路徑：驗證擋下（0 分過多）→ 換選 → 完整驗證通過 → 出刊")
-                    rescued = True
+        if impact_blocked and not early_rescue_attempted:
+            # 早驗已在同一組稿、同備選池上跑過救援且未救回時，這裡
+            # 不重跑（結果必然相同，且定點補稿旗標已用掉）；早驗
+            # 未跑（降級版）或未觸發救援時，照舊在此啟動救援鏈。
+            _outcome, supplement_attempted, spare_pool = _attempt_rescue(
+                enriched_stories, spare_enriched, holding_pool,
+                articles=articles, enrich_articles=enrich_articles,
+                used_indices=used_indices,
+                spare_used_indices=_spare_used_indices,
+                today_str=today_str, now=now,
+                validation_error=validation_error,
+                supplement_attempted=supplement_attempted,
+                path_label="驗證擋下（0 分過多）")
+            if _outcome is not None:
+                enriched_stories = _outcome["stories"]
+                _stock_used_ids = _outcome["stock_used_ids"]
+                stock_used_stories = [
+                    s for s in enriched_stories if s.get("fromStockpile")]
+                _tw_total = sum(1 for s in enriched_stories
+                                if zone_of_story(s) == "taiwan")
+                _intl_total = len(enriched_stories) - _tw_total
+                reselect_record = _outcome["reselect_record"]
+                rescued = True
         if not rescued:
             save_to_holding(
                 enriched_stories,
@@ -4298,6 +4542,16 @@ def main() -> int:
             print("INFO: 本版路徑：驗證擋下 → 換選不可行或仍未過 → 被擋稿件已存內部暫存區 → 保留上一版（沒料階梯：下一時段重新嘗試／人工頂上）")
             print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
             return 1
+
+    # 備稿餘裕警示（2026-12-29 早驗 v2 量測，只記錄、不擋版）：
+    # 最終組版完成時備選池已無可用備稿——剛好湊滿，任一則出事
+    # 就沒稿可換，留一行紀錄供日後評估是否要提前備稿。
+    _final_keys = {_story_key(s) for s in enriched_stories}
+    if not any(_story_key(s) not in _final_keys for s in spare_pool):
+        print(
+            "INFO: 備稿餘裕警示：本版備選餘裕 0 則（剛好湊滿，"
+            "任一則出事即無稿可換；僅記錄，不擋版）",
+            flush=True)
 
     nasa_count = sum(
         1 for item in enriched_stories
