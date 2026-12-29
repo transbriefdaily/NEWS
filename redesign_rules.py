@@ -131,7 +131,14 @@ _VAGUE_IMPACT=re.compile(r"將影響全球|可能影響全球|影響全球.{0,6}
 _IMPACT_MECHANISM=re.compile(r"透過|經由|傳導|供應鏈|進口|出口|訂單|價格|油價|電價|匯率|市場|航線|航班|旅客|防疫|疫苗|糧食|飼料|晶片|半導體|能源|關稅|貿易|投資|through|via|supply chain|import|export|price|market|trade|tariff|energy|flight|touris|food|feed|chip|semiconductor",re.I)
 def impact_has_concrete_path(story):
     """Direct/indirect impact needs Taiwan + a named transmission channel;
-    template inference is hidden instead of displayed."""
+    template inference is hidden instead of displayed.
+
+    這是「影響路徑具體性」的單一共用實作：publish_gate（終驗）與
+    update_news 的寫稿後早驗（early_composition_check）共用同一份
+    判斷與同一組門檻，早驗不得嚴於終驗。本模組不 import
+    update_news 以免循環，故共用函式放這裡；update_news 另有一支
+    同名但吃 (zh, en) 字串的 impact_has_concrete_path，屬於
+    _impact_is_valid 的結構驗證鏈，簽名與用途不同，不要混用。"""
     imp=story.get("impact") or {}
     if str(imp.get("kind") or "") not in ("direct","indirect"): return True
     text=f"{imp.get('zh') or ''} {imp.get('en') or ''}"
