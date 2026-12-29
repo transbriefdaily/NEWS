@@ -8,6 +8,7 @@ import copy
 import email.utils
 import gzip
 import html
+import itertools
 import json
 import unicodedata
 import os
@@ -3637,60 +3638,157 @@ def reselect_for_impact(
     """換選修法（純函數：不呼叫 Gemini、不寫檔）。
 
     國際區與台灣關係 0 分則數超過發布門檻上限
-    （PUBLISH_GATE_MAX_NO_RELATION）時，把重要度最低的 0 分國際稿
-    逐一換成備選池裡分數 ≥1 的國際稿（同版 spares 與暫存區撈回稿
-    都在 spare_enriched 裡，呼叫端決定順序）。備選不足時改走
-    「部分換選＋縮減則數」：能換幾則換幾則，其餘超額 0 分稿直接
-    移出本版；移出後國際區仍須 ≥ ZONE_STORY_MIN，否則放棄救援。
-    換完重編 story id。回傳 (新稿件清單, 換出, 換入)；換出含被換掉
-    與被移出的 0 分稿（呼叫端存回暫存區）。無需換選、或縮減後仍
-    低於每區最低則數時回傳 None。換完的清單仍須由呼叫端跑完整
-    驗證（validate_editorial_set＋publish_gate）通過才准刊，本
-    函式不自稱驗證通過。
+    （PUBLISH_GATE_MAX_NO_RELATION）時，從備選池（分數 ≥1 的國際稿，
+    同版 spares 與暫存區撈回稿都在 spare_enriched 裡，呼叫端決定
+    順序）換選／移出超額的 0 分稿。
+
+    2026-12-29 改版（run #113 教訓）：舊版只照重要度由低到高挑一組
+    處理組、只驗移出後則數，移完的組合可能撞其他門檻（實例：移出
+    最低重要度 3 則後剩餘只涵蓋 2 個洲，被「至少 3 個洲」擋下，整版
+    保留上一版）。新版全列舉候選組合（處理組 × 換入組合），依決定性
+    排序逐組在深拷貝上跑完整預檢（validate_editorial_set＋
+    publish_gate＋NASA 每版最多一則），第一組全過者勝出；全滅回傳
+    None（呼叫端走暫存區＋保留上一版）。排序鍵：(a) 純移出少者優先
+    (b) 換入稿分數總和高者優先 (c) 處理組重要度總和低者優先
+    (d) 換入稿重要度總和高者優先 (e) 稿件在原清單的索引組合裁決
+    平手（不用 id()）。原始輸入絕不修改：重編 story id 只發生在
+    拷貝上；回傳的新清單是拷貝，換出／換入回傳原始物件。
+    預檢上限 5000 組（決定性順序）。
     """
-    zero_intl = [
-        story for story in enriched_stories
+    from redesign_rules import publish_gate
+
+    def _importance(story: dict[str, Any]) -> int:
+        return int(story.get("importance") or 3)
+
+    def _score(story: dict[str, Any]) -> int:
+        return taiwan_relation_score(story) or 0
+
+    # 0 分國際稿：連同在原清單的索引一起記下，組合列舉與平手裁決
+    # 都用索引，不用 id()。
+    zero_entries = [
+        (index, story) for index, story in enumerate(enriched_stories)
         if zone_of_story(story) == "international"
         and taiwan_relation_score(story) == 0
     ]
-    excess = len(zero_intl) - PUBLISH_GATE_MAX_NO_RELATION
+    excess = len(zero_entries) - PUBLISH_GATE_MAX_NO_RELATION
     if excess <= 0:
         return None
-    pool = [
-        story for story in spare_enriched
-        if zone_of_story(story) == "international"
-        and (taiwan_relation_score(story) or 0) >= 1
+    # 備選池：分數 ≥1 的國際稿，照 (−分數, −重要度) 排序只取前 6 則；
+    # 同時記下在 spare_enriched 的原始索引供平手裁決。
+    pool_entries = [
+        (index, story) for index, story in enumerate(spare_enriched)
+        if zone_of_story(story) == "international" and _score(story) >= 1
     ]
-    pool.sort(key=lambda s: (-(taiwan_relation_score(s) or 0),
-                             -int(s.get("importance") or 3)))
-    swap_in = pool[:excess]
-    drop_n = excess - len(swap_in)
+    pool_entries.sort(key=lambda entry: (-_score(entry[1]),
+                                         -_importance(entry[1])))
+    pool_entries = pool_entries[:6]
+    pool = [story for _, story in pool_entries]
+
     intl_total = sum(1 for s in enriched_stories
                      if zone_of_story(s) == "international")
+    plan_swap = min(excess, len(pool))
+    plan_drop = excess - plan_swap
     print(
-        f"INFO: 換選診斷：國際區 0 分 {len(zero_intl)} 則、需處理 {excess} 則、"
-        f"備選可用 {len(pool)} 則、換入 {len(swap_in)} 則、純移出 {drop_n} 則、"
-        f"國際區 {intl_total} → {intl_total - drop_n} 則")
-    if intl_total - drop_n < ZONE_STORY_MIN:
+        f"INFO: 換選診斷：國際區 0 分 {len(zero_entries)} 則、需處理 {excess} 則、"
+        f"備選可用 {len(pool)} 則、換入 {plan_swap} 則、純移出 {plan_drop} 則、"
+        f"國際區 {intl_total} → {intl_total - plan_drop} 則")
+    if intl_total - plan_drop < ZONE_STORY_MIN:
         print(
-            f"INFO: 換選放棄：移出後國際區僅 {intl_total - drop_n} 則，"
+            f"INFO: 換選放棄：移出後國際區僅 {intl_total - plan_drop} 則，"
             f"低於每區最低 {ZONE_STORY_MIN} 則")
         return None
-    swap_out = sorted(
-        zero_intl, key=lambda s: int(s.get("importance") or 3))[:excess]
-    replacements = {
-        id(old): new
-        for old, new in zip(swap_out, copy.deepcopy(swap_in))
-    }
-    removed_ids = {id(story) for story in swap_out[len(swap_in):]}
-    new_stories: list[dict[str, Any]] = []
-    for story in enriched_stories:
-        if id(story) in removed_ids:
+
+    # 全列舉候選組合：處理組（zero_entries 任選 excess 則）× 換入數
+    # swap_k（0..min(excess, len(pool))）× pool 任選 swap_k 則。
+    # 國際區移出後則數 < ZONE_STORY_MIN 的組合直接跳過不預檢。
+    zero_pos_by_index = {index: pos for pos, (index, _) in enumerate(zero_entries)}
+    plan: list[tuple[tuple, tuple[int, ...], tuple[int, ...]]] = []
+    for handled in itertools.combinations(range(len(zero_entries)), excess):
+        # 處理組內照重要度由低到高（同重要度以原清單索引）排序，
+        # 前 swap_k 則與換入稿依序配對替換，其餘純移出。
+        handled_by_importance = tuple(sorted(
+            handled,
+            key=lambda pos: (_importance(zero_entries[pos][1]),
+                             zero_entries[pos][0])))
+        handled_importance_sum = sum(
+            _importance(zero_entries[pos][1]) for pos in handled)
+        handled_key = tuple(zero_entries[pos][0] for pos in handled)
+        for swap_k in range(min(excess, len(pool_entries)) + 1):
+            drops = excess - swap_k
+            if intl_total - drops < ZONE_STORY_MIN:
+                continue
+            for swap_pos in itertools.combinations(
+                    range(len(pool_entries)), swap_k):
+                sort_key = (
+                    drops,
+                    -sum(_score(pool_entries[pos][1]) for pos in swap_pos),
+                    handled_importance_sum,
+                    -sum(_importance(pool_entries[pos][1]) for pos in swap_pos),
+                    handled_key,
+                    tuple(pool_entries[pos][0] for pos in swap_pos),
+                )
+                plan.append((sort_key, handled_by_importance, swap_pos))
+    plan.sort(key=lambda item: item[0])
+
+    precheck_limit = 5000
+    tried = 0
+    capped = False
+    fail_reasons: dict[str, int] = {}
+    for _key, handled_by_importance, swap_pos in plan:
+        if tried >= precheck_limit:
+            capped = True
+            break
+        tried += 1
+        paired = {
+            handled_by_importance[i]: pool_entries[swap_pos[i]][1]
+            for i in range(len(swap_pos))
+        }
+        handled_set = set(handled_by_importance)
+        candidate: list[dict[str, Any]] = []
+        for index, story in enumerate(enriched_stories):
+            pos = zero_pos_by_index.get(index)
+            if pos is not None and pos in handled_set:
+                if pos in paired:
+                    candidate.append(copy.deepcopy(paired[pos]))
+                continue
+            candidate.append(copy.deepcopy(story))
+        for new_index, story in enumerate(candidate, 1):
+            story["id"] = f"{today_str}-{new_index}"
+        try:
+            validate_editorial_set(candidate, allow_degraded=False)
+        except RuntimeError as exc:
+            reason = str(exc)
+            fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
             continue
-        new_stories.append(replacements.get(id(story), story))
-    for index, story in enumerate(new_stories, 1):
-        story["id"] = f"{today_str}-{index}"
-    return new_stories, swap_out, swap_in
+        gate_errors = publish_gate(candidate)
+        if gate_errors:
+            reason = str(gate_errors[0])
+            fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
+            continue
+        if sum(1 for s in candidate if s.get("sourceId") == "nasa") > 1:
+            reason = "NASA 超過每版最多一則"
+            fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
+            continue
+        swapped_out = [zero_entries[pos][1] for pos in handled_by_importance]
+        swapped_in = [pool_entries[pos][1] for pos in swap_pos]
+        print(
+            f"INFO: 換選搜尋：共試 {tried} 組，勝出組合換入 {len(swapped_in)} 則、"
+            f"純移出 {len(swapped_out) - len(swapped_in)} 則")
+        return candidate, swapped_out, swapped_in
+
+    reason_stats = "、".join(
+        f"{reason}×{count}"
+        for reason, count in sorted(
+            fail_reasons.items(), key=lambda item: (-item[1], item[0])))
+    if capped:
+        print(
+            f"INFO: 換選搜尋：達預檢上限 {precheck_limit} 組"
+            f"（共 {len(plan)} 組，未試完），無組合通過預檢（{reason_stats}）")
+    else:
+        print(
+            f"INFO: 換選搜尋：共試 {tried} 組，全部試完仍無組合通過預檢"
+            f"（{reason_stats}）")
+    return None
 
 def main() -> int:
     import safeguards

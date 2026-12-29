@@ -9,8 +9,10 @@
 
 全部離線：Gemini 以 mock urlopen 模擬，不連網、不呼叫真 API。
 """
+import contextlib
 import copy
 import datetime as dt
+import io
 import json
 import os
 import sys
@@ -561,6 +563,198 @@ class EnrichFlowThroughTests(unittest.TestCase):
         enriched, _ = self.enrich([template_item], [article])
         self.assertEqual(len(enriched), 1)
         self.assertIsNone(enriched[0]["taiwanScore"])
+
+
+# ------------------------------------------------------- 換選 v2：全列舉＋預檢
+def make_story(*, sid, url, region, zone, continent, category_zh, score,
+               kind, importance, tag):
+    """發布格式稿件，欄位全可指定（洲別／分類／來源／分數／重要度）。"""
+    if kind == "none":
+        impact = {"kind": "none", "relevant": False,
+                  "zh": "與台灣無直接傳導路徑", "en": "No direct path to Taiwan"}
+    elif kind == "local":
+        impact = {"kind": "local", "relevant": True,
+                  "zh": "在地影響完整說明", "en": "Complete local impact"}
+    else:
+        impact = {"kind": kind, "relevant": True,
+                  "zh": "透過供應鏈傳導到台灣市場",
+                  "en": "Transmitted to Taiwan through supply chains and markets"}
+    return {
+        "id": f"{TODAY}-{tag}",
+        "sourceId": sid, "region": region, "zone": zone, "url": url,
+        "continent": continent, "country": "",
+        "category": {"zh": category_zh, "en": "Category"},
+        "title": {"zh": f"標題{tag}", "en": f"Title {tag}"},
+        "summary": {"zh": "摘要", "en": "Summary"},
+        "content": {"zh": "內容", "en": "Body"},
+        "impact": impact,
+        "importance": importance,
+        "taiwanScore": score,
+    }
+
+
+INTL_URL_BASES = {
+    "govuk": "https://www.gov.uk/government/news/",
+    "nasa": "https://www.nasa.gov/news/",
+    "state_dept": "https://www.state.gov/press/",
+    "beehive": "https://www.beehive.govt.nz/releases/",
+    "noaa": "https://www.noaa.gov/news/",
+    "dol": "https://www.dol.gov/news/",
+    "global_voices": "https://globalvoices.org/2026/12/26/",
+}
+
+
+def intl_story(num, *, sid, continent, category_zh, score, kind, importance):
+    return make_story(
+        sid=sid, url=f"{INTL_URL_BASES[sid]}x{num}", region="US",
+        zone="international", continent=continent, category_zh=category_zh,
+        score=score, kind=kind, importance=importance, tag=f"國{num}")
+
+
+def case_a_edition():
+    """run #113 型態：國際 5 則 0 分、備選池空。照重要度移出最低 3 則
+    （state_dept/dol/beehive）會只剩亞洲＋歐洲 2 洲被擋；改移
+    dol/beehive/noaa、保住唯一的北美稿（state_dept）才湊滿 3 洲。"""
+    stories = [published_story(i, "taiwan") for i in range(7)]
+    stories += [
+        intl_story(1, sid="govuk", continent="Asia",
+                   category_zh="安全與外交", score=2, kind="indirect", importance=3),
+        intl_story(2, sid="nasa", continent="Europe",
+                   category_zh="能源與物價", score=2, kind="indirect", importance=3),
+        intl_story(3, sid="state_dept", continent="North America",
+                   category_zh="金融與貿易", score=0, kind="none", importance=1),
+        intl_story(4, sid="dol", continent="Asia",
+                   category_zh="科技與供應鏈", score=0, kind="none", importance=2),
+        intl_story(5, sid="beehive", continent="Europe",
+                   category_zh="氣候與災害", score=0, kind="none", importance=3),
+        intl_story(6, sid="noaa", continent="Asia",
+                   category_zh="健康與社會", score=0, kind="none", importance=4),
+        intl_story(7, sid="global_voices", continent="Europe",
+                   category_zh="文化與生活", score=0, kind="none", importance=5),
+    ]
+    return stories
+
+
+def run_reselect(stories, spares):
+    """呼叫換選並擷取 stdout（驗搜尋摘要用）。"""
+    buffer = io.StringIO()
+    with contextlib.redirect_stdout(buffer):
+        result = un.reselect_for_impact(stories, spares, today_str=TODAY)
+    return result, buffer.getvalue()
+
+
+class ReselectionSearchTests(unittest.TestCase):
+    def test_case_a_drop_choice_keeps_three_continents(self):
+        stories = case_a_edition()
+        # 原版只因 0 分過多被擋（洲別本來有 3 洲）。
+        with self.assertRaises(un.ImpactCountError):
+            un.validate_editorial_set(stories)
+        result, out = run_reselect(stories, [])
+        self.assertIsNotNone(result)
+        new_stories, swapped_out, swapped_in = result
+        self.assertEqual(swapped_in, [])
+        # 勝出組合：移 dol／beehive／noaa（重要度次序），保住北美稿。
+        self.assertEqual([s["sourceId"] for s in swapped_out],
+                         ["dol", "beehive", "noaa"])
+        self.assertIn("state_dept",
+                      [s["sourceId"] for s in new_stories])
+        # 前 5 組（含照重要度貪婪移法）都撞洲別門檻，第 6 組才過。
+        self.assertIn("共試 6 組", out)
+        intl = [s for s in new_stories
+                if un.zone_of_story(s) == "international"]
+        self.assertEqual(len(intl), 4)
+        zero_n = sum(1 for s in intl if un.taiwan_relation_score(s) == 0)
+        self.assertEqual(zero_n, 2)
+        un.validate_editorial_set(new_stories)
+        self.assertEqual(redesign_rules.publish_gate(new_stories), [])
+
+    def test_case_b_no_combination_keeps_three_continents(self):
+        # 唯一的歐洲稿（noaa）與已達上限的來源同名：保住它來源變 3 則
+        # 被擋；移掉它又只剩 2 個洲。任何移法都過不了 → None，
+        # 且輸入清單（含 id）與備選完全未被改動。
+        stories = [published_story(i, "taiwan") for i in range(7)]
+        stories += [
+            intl_story(1, sid="noaa", continent="Asia",
+                       category_zh="安全與外交", score=2, kind="indirect", importance=3),
+            intl_story(2, sid="noaa", continent="Asia",
+                       category_zh="能源與物價", score=2, kind="indirect", importance=3),
+            intl_story(3, sid="noaa", continent="Europe",
+                       category_zh="金融與貿易", score=0, kind="none", importance=1),
+            intl_story(4, sid="state_dept", continent="North America",
+                       category_zh="科技與供應鏈", score=0, kind="none", importance=2),
+            intl_story(5, sid="dol", continent="Asia",
+                       category_zh="氣候與災害", score=0, kind="none", importance=3),
+            intl_story(6, sid="beehive", continent="Asia",
+                       category_zh="健康與社會", score=0, kind="none", importance=4),
+            intl_story(7, sid="govuk", continent="Asia",
+                       category_zh="文化與生活", score=0, kind="none", importance=5),
+        ]
+        spares = []
+        stories_before = copy.deepcopy(stories)
+        spares_before = copy.deepcopy(spares)
+        result, out = run_reselect(stories, spares)
+        self.assertIsNone(result)
+        self.assertIn("全部試完", out)
+        self.assertEqual(stories, stories_before)
+        self.assertEqual([s["id"] for s in stories],
+                         [s["id"] for s in stories_before])
+        self.assertEqual(spares, spares_before)
+
+    def test_case_c_swap_two_drop_one_beats_full_swap(self):
+        # 備選 3 則：全換（換 3）必帶入第 3 則備選（noaa），與國際區
+        # 既有 2 則 noaa 撞來源上限；換 2 移 1（避開 noaa 備選）才過。
+        stories = [published_story(i, "taiwan") for i in range(7)]
+        stories += [
+            intl_story(1, sid="noaa", continent="North America",
+                       category_zh="安全與外交", score=2, kind="indirect", importance=3),
+            intl_story(2, sid="noaa", continent="North America",
+                       category_zh="能源與物價", score=2, kind="indirect", importance=3),
+            intl_story(3, sid="dol", continent="North America",
+                       category_zh="金融與貿易", score=0, kind="none", importance=3),
+            intl_story(4, sid="beehive", continent="Oceania",
+                       category_zh="科技與供應鏈", score=0, kind="none", importance=3),
+            intl_story(5, sid="global_voices", continent="Global",
+                       category_zh="氣候與災害", score=0, kind="none", importance=3),
+            intl_story(6, sid="nasa", continent="North America",
+                       category_zh="健康與社會", score=0, kind="none", importance=3),
+            intl_story(7, sid="state_dept", continent="North America",
+                       category_zh="文化與生活", score=0, kind="none", importance=3),
+        ]
+        spares = [
+            intl_story(11, sid="govuk", continent="Europe",
+                       category_zh="金融與貿易", score=3, kind="direct", importance=4),
+            intl_story(12, sid="beehive", continent="Oceania",
+                       category_zh="科技與供應鏈", score=2, kind="indirect", importance=4),
+            intl_story(13, sid="noaa", continent="North America",
+                       category_zh="氣候與災害", score=1, kind="indirect", importance=4),
+        ]
+        result, out = run_reselect(stories, spares)
+        self.assertIsNotNone(result)
+        new_stories, swapped_out, swapped_in = result
+        self.assertEqual(len(swapped_in), 2)
+        self.assertEqual(len(swapped_out), 3)
+        self.assertEqual([s["sourceId"] for s in swapped_in],
+                         ["govuk", "beehive"])
+        # 全換的 10 組先全滅，第 11 組（換 2 移 1）勝出。
+        self.assertIn("共試 11 組", out)
+        intl = [s for s in new_stories
+                if un.zone_of_story(s) == "international"]
+        self.assertEqual(len(intl), 6)
+        zero_n = sum(1 for s in intl if un.taiwan_relation_score(s) == 0)
+        self.assertEqual(zero_n, 2)
+        un.validate_editorial_set(new_stories)
+        self.assertEqual(redesign_rules.publish_gate(new_stories), [])
+
+    def test_case_d_deterministic(self):
+        first, _ = run_reselect(case_a_edition(), [])
+        second, _ = run_reselect(case_a_edition(), [])
+        self.assertIsNotNone(first)
+        self.assertIsNotNone(second)
+        self.assertEqual(first[0], second[0])
+        self.assertEqual([s["sourceId"] for s in first[1]],
+                         [s["sourceId"] for s in second[1]])
+        self.assertEqual([s["sourceId"] for s in first[2]],
+                         [s["sourceId"] for s in second[2]])
 
 
 if __name__ == "__main__":
