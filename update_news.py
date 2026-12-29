@@ -4285,6 +4285,468 @@ def early_composition_check(
     }
 
 
+# ------------------------------------------------------------------
+# 英文欄位修補（2026-12-29 站主核准定版修法）
+#
+# 缺陷（2026-12-29 18:00 版 run #117 實證）：enrich 對英文標題的
+# fallback 不對稱——enTitle 缺失時用來源標題補，但「有值卻是中文」
+# 時原樣穿過（enSummary／enContent 都有中文偵測後備援，enTitle
+# 沒有）；寫稿正規化只查非空、不查語言；publish_gate 只查
+# content.en 混中文，不查 title.en／summary.en 的語言。一格壞
+# 欄位沒有任何修補路徑，只能靠重寫整則碰運氣或整版陪葬。
+#
+# 修法（集思廣益：Claude＋Gemini 兩輪查證後定版，站主核准）：
+# 放在救援鏈之後、終驗之前，對最終組版逐則跑與門檻同一套判準
+# 的語言檢查；缺陷欄位用「每版最多一次」的批次呼叫定向修補
+# （以已定稿中文欄位為錨，只回傳被點名的英文字段，不新增事實）；
+# 修不好才走確定性備援（來源原文英文標題，僅限標題欄）；再不行
+# 只捨棄該則，其餘照常組版終驗。門檻不放寬、寫稿重試不加次數。
+# 組版已低於每區下限時整段短路（修補救不了則數，不白花呼叫）；
+# 缺陷超過 3 則視為系統性異常，不呼叫、只走確定性路徑並在
+# 日誌留警示。站主先前否決的是「叫 Gemini 重寫既有稿的 impact
+# 欄位」；本修補只把已定稿的中文欄位譯寫成英文，性質不同，
+# 經站主 2026-12-29 明確核准（含批次呼叫版）。
+# ------------------------------------------------------------------
+
+EN_REPAIR_SYSTEMIC_LIMIT = 3
+_EN_REPAIR_FIELDS = (
+    ("title", "enTitle"),
+    ("summary", "enSummary"),
+    ("content", "enContent"),
+)
+
+
+def _english_field_defect(value: object) -> str | None:
+    """英文欄位缺陷判準（與 publish_gate／enrich 既有檢查同一套）。
+
+    回傳原因碼：empty（空白）、chinese（整段中文，_is_zh_text）、
+    mixed（含中文字元；publish_gate 對 content.en 的判準）、
+    no_english（沒有 ≥2 字母的英文單字；publish_gate 對中文標題
+    混英文用的同一詞彙門檻）；合格回傳 None。
+    """
+    text = str(value or "")
+    if not text.strip():
+        return "empty"
+    if _is_zh_text(text):
+        return "chinese"
+    if re.search(r"[\u4e00-\u9fff]", text):
+        return "mixed"
+    if not re.search(r"[A-Za-z]{2,}", text):
+        return "no_english"
+    return None
+
+
+def _numeral_tokens(text: str) -> list[tuple[float, bool]]:
+    """抽阿拉伯數字（附中文單位／英文量級詞的換算標記）。
+
+    回傳 (數值, 是否經單位換算或百分比)。中文欄位依站規用阿拉伯
+    數字；「45.8萬」這類寫法的數值是 45.8，英文譯寫必須寫成
+    458,000 等值數字，故比對前先換算；英文的 thousand／million／
+    billion／trillion 後綴同理。
+    """
+    text = str(text or "")
+    tokens: list[tuple[float, bool]] = []
+    for match in re.finditer(r"\d[\d,]*(?:\.\d+)?", text):
+        raw = match.group(0).replace(",", "")
+        try:
+            value = float(raw)
+        except ValueError:
+            continue
+        tail = text[match.end():match.end() + 10]
+        scaled = False
+        first = tail[:1]
+        if first == "萬":
+            value *= 10_000
+            scaled = True
+        elif first == "億":
+            value *= 100_000_000
+            scaled = True
+        elif first == "兆":
+            value *= 1_000_000_000_000
+            scaled = True
+        elif first in ("%", "％"):
+            scaled = True
+        else:
+            word = re.match(r"\s*(thousand|million|billion|trillion)\b",
+                            tail, re.I)
+            if word:
+                value *= {
+                    "thousand": 1_000,
+                    "million": 1_000_000,
+                    "billion": 1_000_000_000,
+                    "trillion": 1_000_000_000_000,
+                }[word.group(1).lower()]
+                scaled = True
+        tokens.append((value, scaled))
+    return tokens
+
+
+def _numerals_match(zh_text: str, en_text: str) -> bool:
+    """修補後英文字段的數字必須與中文原文對得上（防譯寫竄改數字）。
+
+    只核對「夠大或帶單位」的數字（≥100、萬／億／兆換算、百分比）：
+    小數字英文常拼字（three）或轉成序數／季度寫法，硬核對會誤殺；
+    大數字與百分比在英文寫作幾乎必用阿拉伯數字，對不上就是譯寫
+    出了問題。換算值容許 1% 誤差（約數寫法），原值須完全相等。
+    """
+    en_values = [v for v, _s in _numeral_tokens(en_text)]
+    for value, scaled in _numeral_tokens(zh_text):
+        if not scaled and value < 100:
+            continue
+        if scaled:
+            if any(abs(ev - value) <= max(1.0, value * 0.01)
+                   for ev in en_values):
+                continue
+            return False
+        if not any(ev == value for ev in en_values):
+            return False
+    return True
+
+
+def _source_title_fallback(
+    raw_title: object, source_en_name: object,
+) -> str | None:
+    """來源原文英文標題備援（僅標題欄）：去掉結尾網站名後綴後，
+    仍須通過同一套英文欄位判準才採用；不合格回傳 None。"""
+    title = str(raw_title or "").strip()
+    if not title:
+        return None
+    name = str(source_en_name or "").strip().lower()
+    for sep in (" | ", " - ", " – ", " — "):
+        if sep in title:
+            head, _sep, tail = title.rpartition(sep)
+            tail_clean = tail.strip().lower()
+            if tail_clean and name and (tail_clean in name or name in tail_clean):
+                title = head.strip()
+            break
+    if title and _english_field_defect(title) is None:
+        return title
+    return None
+
+
+def _call_english_field_repair(
+    defective: list[dict[str, Any]], today_str: str,
+) -> tuple[dict[str, dict[str, str]], int]:
+    """批次定向修補：一次呼叫修全部缺陷欄位（每版最多呼叫一次）。
+
+    defective 每項：{id, fields:[模型欄位名], zhTitle, zhSummary,
+    zhContent}。回傳 ({id: {欄位名: 修補值}}, 實際 HTTP 嘗試次數)。
+    任何失敗（無金鑰、模型全滅、JSON 壞）只印 WARN、回傳空 dict，
+    絕不丟例外擋版（呼叫端走確定性備援／捨棄）。呼叫計入
+    GEMINI_STATS，與定點補稿同一套模型輪替與計數方式。
+    """
+    if not defective:
+        return {}, 0
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        print("WARN: 英文欄位修補略過：未設定 GEMINI_API_KEY", flush=True)
+        return {}, 0
+    try:
+        first_model = discover_model_v1beta(api_key)
+    except Exception as exc:
+        print(f"WARN: 英文欄位修補略過：模型探索失敗：{exc}", flush=True)
+        return {}, 0
+    models = list(dict.fromkeys([first_model] + DISCOVERED_MODELS))
+    repair_properties = {
+        "id": {"type": "STRING"},
+        "enTitle": {"type": "STRING"},
+        "enSummary": {"type": "STRING"},
+        "enContent": {"type": "STRING"},
+    }
+    response_schema = {
+        "type": "OBJECT",
+        "properties": {
+            "repairs": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": repair_properties,
+                    "required": ["id"],
+                },
+            },
+        },
+        "required": ["repairs"],
+    }
+    prompt = {
+        "date": today_str,
+        "task": "english_field_repair",
+        "items": defective,
+        "instructions": (
+            "這是英文字段定向修補：輸入每則新聞已定稿的中文標題（zhTitle）、"
+            "中文摘要（zhSummary）、中文內文（zhContent）與需要修補的英文字段"
+            "清單（fields）。只根據中文原文，把被點名的英文字段譯寫成正確英文"
+            "（enTitle＝英文標題、enSummary＝英文摘要、enContent＝英文內文），"
+            "事實與數字只能來自中文原文，不得新增中文原文沒有的事實、數字或"
+            "說法；數字一律用阿拉伯數字，金額、百分比、年份與中文原文逐一對應"
+            "（中文寫「45.8萬」時英文寫完整數字 458,000）。只回傳被點名的欄位，"
+            "不要回傳未被點名的欄位，不要更動任何中文欄位。enContent 寫 90 到 "
+            "140 個英文單字。回傳純 JSON（不要加說明文字）："
+            "repairs[{id, enTitle?, enSummary?, enContent?}]，id 原樣複製輸入的 id。"
+        ),
+    }
+
+    def build_body(schema_enabled: bool) -> bytes:
+        generation_config: dict[str, Any] = {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 8192,
+            "temperature": 0.2,
+        }
+        if schema_enabled:
+            generation_config["responseSchema"] = response_schema
+        return json.dumps(
+            {
+                "contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}],
+                "generationConfig": generation_config,
+            },
+            ensure_ascii=False,
+        ).encode("utf-8")
+
+    api_version = "v1beta"
+    schema_enabled = True
+    pointer = 0
+    attempts = 0
+    parsed_repairs: list[Any] | None = None
+    last_detail = ""
+    while attempts < 3 and pointer < len(models):
+        current_model = models[pointer]
+        endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
+        request = urllib.request.Request(
+            endpoint,
+            data=build_body(schema_enabled),
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "x-goog-api-key": api_key,
+            },
+        )
+        attempts += 1
+        try:
+            GEMINI_STATS["calls"] += 1
+            with urllib.request.urlopen(request, timeout=45) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = extract_json_object(response_text)
+            repairs_value = parsed.get("repairs")
+            if not isinstance(repairs_value, list):
+                raise ValueError("repairs 不是清單")
+            parsed_repairs = repairs_value
+            print(
+                f"INFO: 英文欄位修補：模型 {current_model} 第 {attempts} 次嘗試"
+                f"回傳 {len(repairs_value)} 則修補",
+                flush=True,
+            )
+            break
+        except urllib.error.HTTPError as exc:
+            try:
+                last_detail = _read_http_error_detail(exc)
+            except Exception:
+                last_detail = repr(exc)
+            if exc.code in (429, 503):
+                GEMINI_STATS[str(exc.code)] += 1
+            if exc.code == 400 and schema_enabled:
+                # 比照定點補稿：模型不支援結構化輸出時，關閉
+                # responseSchema 重試同一個模型（計入嘗試次數）。
+                schema_enabled = False
+                print(
+                    f"WARN: 英文欄位修補：模型 {current_model} 不支援結構化輸出"
+                    "（HTTP 400），關閉 responseSchema 後重試同模型",
+                    flush=True,
+                )
+                continue
+            print(
+                f"WARN: 英文欄位修補：模型 {current_model} 失敗"
+                f"（HTTP {exc.code}/{classify_http_error(exc.code)}），換下一個模型",
+                flush=True,
+            )
+            pointer += 1
+            continue
+        except Exception as exc:
+            if isinstance(exc, (KeyboardInterrupt, SystemExit)):
+                raise
+            last_detail = repr(exc)
+            print(
+                f"WARN: 英文欄位修補：模型 {current_model} 回應無法使用"
+                f"（第 {attempts} 次嘗試）：{exc}，換下一個模型",
+                flush=True,
+            )
+            pointer += 1
+            continue
+    if parsed_repairs is None:
+        print(
+            f"WARN: 英文欄位修補失敗：{attempts} 次嘗試皆未取得可用回應"
+            f"（最後狀態：{last_detail}），走確定性備援／捨棄",
+            flush=True,
+        )
+        return {}, attempts
+    repairs: dict[str, dict[str, str]] = {}
+    for entry in parsed_repairs:
+        if not isinstance(entry, dict):
+            continue
+        rid = str(entry.get("id") or "").strip()
+        if not rid:
+            continue
+        fields = {
+            key: str(entry[key])
+            for key in ("enTitle", "enSummary", "enContent")
+            if isinstance(entry.get(key), str) and entry[key].strip()
+        }
+        if fields:
+            repairs[rid] = fields
+    return repairs, attempts
+
+
+def repair_english_fields(
+    stories: list[dict[str, Any]],
+    source_titles: dict[int, str],
+    *,
+    today_str: str,
+    allow_model_call: bool = True,
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """英文欄位修補主函式（救援鏈之後、終驗之前；設計註解見上方）。
+
+    source_titles：sourceIndex → 來源原文標題（標題備援用）。
+    allow_model_call=False 時只走確定性路徑（終驗救援換入備選稿的
+    二次修補用：同一版的批次呼叫額度已在第一次修補用掉，不再加
+    呼叫）。回傳 (稿組, stats)；輸入不被修改（有變更時回傳深拷貝）。
+    stats：checked/defective/repaired/fallback/dropped/model_calls/
+    systemic/skipped。統計行格式與早驗統計同家族，但行首標記獨立
+    （欄位修補統計）——「早驗統計每版恰一行」是既有日誌彙整不變量。
+    """
+    stats: dict[str, Any] = {
+        "checked": len(stories), "defective": 0, "repaired": 0,
+        "fallback": 0, "dropped": 0, "model_calls": 0,
+        "systemic": False, "skipped": "",
+    }
+    # 組版可行性短路：任一區已低於下限，修補救不了則數（捨棄只會
+    # 更少），整段跳過、不呼叫、不動稿，原樣交回既有路徑處理。
+    tw_n = sum(1 for s in stories if zone_of_story(s) == "taiwan")
+    intl_n = len(stories) - tw_n
+    if tw_n < ZONE_STORY_MIN or intl_n < ZONE_STORY_MIN:
+        stats["skipped"] = "below_floor"
+        print(
+            f"INFO: 欄位修補統計：組版已低於每區下限"
+            f"（台灣 {tw_n}／國際 {intl_n}），修補短路跳過",
+            flush=True)
+        return stories, stats
+    # 逐則逐欄掃描（只看發布清單；備選稿不在這裡處理——備選被換入
+    # 後由呼叫端以 allow_model_call=False 再跑一次確定性修補）。
+    defects: dict[str, dict[str, str]] = {}
+    for story in stories:
+        sid_key = str(story.get("id") or "")
+        if not sid_key:
+            continue
+        found: dict[str, str] = {}
+        for field_key, _model_key in _EN_REPAIR_FIELDS:
+            section = story.get(field_key)
+            value = section.get("en") if isinstance(section, dict) else ""
+            reason = _english_field_defect(value)
+            if reason is not None:
+                found[field_key] = reason
+        if found:
+            defects[sid_key] = found
+    stats["defective"] = len(defects)
+    if not defects:
+        print(
+            f"INFO: 欄位修補統計：檢查 {len(stories)} 則、"
+            "缺陷 0 則、未呼叫",
+            flush=True)
+        return stories, stats
+    detail_bits: list[str] = []
+    for story in stories:
+        sid_key = str(story.get("id") or "")
+        if sid_key not in defects:
+            continue
+        for field_key, reason in defects[sid_key].items():
+            bit = f"{sid_key}/{field_key}:{reason}"
+            if field_key == "title":
+                bit += f"（{str((story.get('title') or {}).get('en') or '')[:40]}）"
+            detail_bits.append(bit)
+    systemic = len(defects) > EN_REPAIR_SYSTEMIC_LIMIT
+    stats["systemic"] = systemic
+    repairs: dict[str, dict[str, str]] = {}
+    if systemic:
+        print(
+            f"WARN: 英文欄位缺陷 {len(defects)} 則超過系統性異常門檻 "
+            f"{EN_REPAIR_SYSTEMIC_LIMIT} 則：不呼叫 Gemini，只走確定性"
+            "備援／捨棄（缺陷明細：" + "、".join(detail_bits) + "）",
+            flush=True)
+    elif allow_model_call:
+        by_id = {str(s.get("id") or ""): s for s in stories}
+        call_items: list[dict[str, Any]] = []
+        for sid_key, found in defects.items():
+            story = by_id[sid_key]
+            call_items.append({
+                "id": sid_key,
+                "fields": [
+                    model_key for field_key, model_key in _EN_REPAIR_FIELDS
+                    if field_key in found
+                ],
+                "zhTitle": str((story.get("title") or {}).get("zh") or ""),
+                "zhSummary": str((story.get("summary") or {}).get("zh") or ""),
+                "zhContent": str((story.get("content") or {}).get("zh") or ""),
+            })
+        repairs, stats["model_calls"] = _call_english_field_repair(
+            call_items, today_str)
+    work = copy.deepcopy(stories)
+    kept: list[dict[str, Any]] = []
+    for story in work:
+        sid_key = str(story.get("id") or "")
+        found = defects.get(sid_key)
+        if not found:
+            kept.append(story)
+            continue
+        changed = False
+        used_fallback = False
+        for field_key, model_key in _EN_REPAIR_FIELDS:
+            if field_key not in found:
+                continue
+            section = story.get(field_key)
+            if not isinstance(section, dict):
+                continue
+            candidate = repairs.get(sid_key, {}).get(model_key)
+            zh_anchor = str(section.get("zh") or "")
+            if (candidate
+                    and _english_field_defect(candidate) is None
+                    and _numerals_match(zh_anchor, candidate)):
+                section["en"] = candidate.strip()
+                changed = True
+                continue
+            if field_key == "title":
+                source = story.get("source")
+                en_name = source.get("en") if isinstance(source, dict) else ""
+                fb = _source_title_fallback(
+                    source_titles.get(story.get("sourceIndex")), en_name)
+                if fb is not None:
+                    section["en"] = fb
+                    changed = True
+                    used_fallback = True
+        still_bad = any(
+            _english_field_defect(
+                (story.get(fk) or {}).get("en")
+                if isinstance(story.get(fk), dict) else "")
+            is not None
+            for fk in found
+        )
+        if still_bad:
+            stats["dropped"] += 1
+            print(
+                f"WARN: 英文欄位修補：{sid_key} 修補後仍不合格，捨棄該則"
+                f"（缺陷：{found}）",
+                flush=True)
+            continue
+        if used_fallback:
+            stats["fallback"] += 1
+        elif changed:
+            stats["repaired"] += 1
+        kept.append(story)
+    print(
+        f"INFO: 欄位修補統計：檢查 {stats['checked']} 則、"
+        f"缺陷 {stats['defective']} 則（{'、'.join(detail_bits)}）、"
+        f"批次修補 {stats['repaired']} 則、來源備援 {stats['fallback']} 則、"
+        f"捨棄 {stats['dropped']} 則、呼叫 {stats['model_calls']} 次",
+        flush=True)
+    return kept, stats
+
+
 def _attempt_rescue(
     current_stories: list[dict[str, Any]],
     spare_enriched: list[dict[str, Any]],
@@ -4638,6 +5100,23 @@ def main() -> int:
             f"耗時 {time.monotonic() - _early_started:.1f} 秒；"
             f"未跑檢查：{'、'.join(early['skipped_checks'])}",
             flush=True)
+    # 英文欄位修補（2026-12-29 站主核准定版修法）：早驗救援鏈之後、
+    # 終驗之前，對最終組版做欄位級修補，終驗只對修補後的稿組斷言。
+    # 降級版不走這裡：模板稿在 enrich 已做語言分離，且降級代表
+    # Gemini 不可用，不該再呼叫。來源原文標題表先建好，終驗救援
+    # 換入備選稿的確定性修補共用同一份。
+    _source_titles = {
+        int(a["sourceIndex"]): str(a.get("title") or "")
+        for a in enrich_articles
+        if isinstance(a.get("sourceIndex"), int)
+    }
+    if not allow_degraded:
+        enriched_stories, _en_repair_stats = repair_english_fields(
+            enriched_stories, _source_titles, today_str=today_str)
+        if _en_repair_stats["dropped"]:
+            _tw_total = sum(1 for s in enriched_stories
+                            if zone_of_story(s) == "taiwan")
+            _intl_total = len(enriched_stories) - _tw_total
     validation_error: str | None = None
     impact_blocked = False
     try:
@@ -4687,7 +5166,33 @@ def main() -> int:
                                 if zone_of_story(s) == "taiwan")
                 _intl_total = len(enriched_stories) - _tw_total
                 reselect_record = _outcome["reselect_record"]
-                rescued = True
+                # 換入的備選稿可能帶英文欄位缺陷：本版批次修補額度
+                # 已用完，只走確定性修補（來源標題備援／捨棄）；捨棄
+                # 後組不起來就視同救援未成立，照原路徑進暫存保留上一版。
+                enriched_stories, _rescue_repair = repair_english_fields(
+                    enriched_stories, _source_titles, today_str=today_str,
+                    allow_model_call=False)
+                if _rescue_repair["dropped"]:
+                    _repair_ok = True
+                    try:
+                        validate_editorial_set(
+                            enriched_stories, allow_degraded=False)
+                        from redesign_rules import publish_gate as _repair_gate
+                        _repair_errors = _repair_gate(enriched_stories)
+                        if _repair_errors:
+                            raise RuntimeError("；".join(_repair_errors))
+                    except RuntimeError as exc:
+                        _repair_ok = False
+                        print(
+                            f"INFO: 救援稿修補捨棄後未通過重驗：{exc}",
+                            flush=True)
+                    if _repair_ok:
+                        _tw_total = sum(1 for s in enriched_stories
+                                        if zone_of_story(s) == "taiwan")
+                        _intl_total = len(enriched_stories) - _tw_total
+                        rescued = True
+                else:
+                    rescued = True
         if not rescued:
             save_to_holding(
                 enriched_stories,
