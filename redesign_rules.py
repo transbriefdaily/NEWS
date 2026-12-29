@@ -200,6 +200,17 @@ def zone_concentration_errors(stories):
             if count>MAX_PER_ZONE_CATEGORY:
                 errors.append(f"{label}分類集中度過高：{cat} 共 {count} 則，每區單一分類最多 {MAX_PER_ZONE_CATEGORY} 則")
     return errors
+def zh_title_latin_run(text):
+    """中文標題裡第一段 ≥2 字母的拉丁字串（無則回傳 None）。
+
+    publish_gate「中文標題混英文未翻譯/縮寫未展開」的唯一判定出處。
+    寫稿層攔截（update_news._normalized_model_story）共用本函式，
+    兩邊不得各自複製 regex：2026-12-30 第 3 項疑點定版——過去修補
+    模組借用同一門檻卻方向相反、且從不檢查中文標題，單則標題缺陷
+    因此無任何修補出口、拖垮整版（run #9）。判定收斂到這裡。
+    """
+    m=re.search(r"[A-Za-z]{2,}", str(text or ""))
+    return m.group(0) if m else None
 def publish_gate(stories, strict_impact_path=True):
     errors=[]
     tw,intl=split_zones(stories)
@@ -223,7 +234,7 @@ def publish_gate(stories, strict_impact_path=True):
             errors.append(f"第{i}則為紅燈授權來源，不得發布：{_sid or _host}")
         cat=str((s.get("category") or {}).get("zh") or "")
         if cat not in CATEGORIES: errors.append(f"第{i}則分類不在七類：{cat}")
-        if strict_impact_path and re.search(r"[A-Za-z]{2,}", str((s.get("title") or {}).get("zh") or "")):
+        if strict_impact_path and zh_title_latin_run((s.get("title") or {}).get("zh")):
             errors.append(f"第{i}則中文標題混英文未翻譯/縮寫未展開")
         en=str((s.get("content") or {}).get("en") or "")
         if re.search(r"[\u4e00-\u9fff]",en): errors.append(f"第{i}則英文混中文")

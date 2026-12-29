@@ -2396,6 +2396,20 @@ def _normalized_model_story(
     for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
         if not str(item.get(field) or "").strip():
             return None
+    # 中文標題混英文字串（2026-12-30 站主核准 B 案）：與 publish_gate
+    # 共用 redesign_rules.zh_title_latin_run 同一條規則，寫稿出生就
+    # 逐則擋下，不讓缺陷稿進組版、到終驗才拖垮整版（2026-12-30
+    # run #9 第 10 則事故）。逐則擋下、不整版擋：缺額由寫稿層既有
+    # 備選／補位機制處理。留一行含違規字串的紀錄，避免靜默丟稿。
+    from redesign_rules import zh_title_latin_run
+
+    _latin_run = zh_title_latin_run(item.get("title"))
+    if _latin_run is not None:
+        print(
+            f"INFO: 寫稿攔截：來源 {derived_source_id} 中文標題混英文字串"
+            f"「{_latin_run}」，本則不採用",
+            flush=True)
+        return None
     importance = item.get("importance")
     if isinstance(importance, bool) or not isinstance(importance, int):
         return None
@@ -4890,6 +4904,66 @@ def _attempt_rescue(
     return None, supplement_attempted, spare_pool
 
 
+def _gate_story_indices(errors: list[str]) -> list[int]:
+    """從 publish_gate 錯誤清單抽出「第N則」逐則錯誤點名的索引（0 起）。
+
+    全版性錯誤（則數、0 分超額、來源／類別集中度）不點名單一稿件，
+    不在此列：那種錯誤剔除單則未必能解，照原路徑處理。
+    """
+    indices: list[int] = []
+    for error in errors:
+        match = re.match(r"第(\d+)則", str(error))
+        if match:
+            idx = int(match.group(1)) - 1
+            if idx not in indices:
+                indices.append(idx)
+    return indices
+
+
+def _try_drop_defective(
+    stories: list[dict[str, Any]], gate_errors: list[str],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str]] | None:
+    """剔除降量（2026-12-30 站主核准 E 案）：救援鏈全失敗後的最後
+    安全網。把 publish_gate 逐則點名的缺陷稿剔除，重跑完整終驗
+    （validate_editorial_set＋publish_gate，門檻一條不放寬），全過
+    才回傳 (保留稿, 剔除稿, 剔除原因清單)；仍有任何錯誤回傳 None，
+    呼叫端照原路徑存暫存、保留上一版。
+
+    最多 3 輪：每輪至少剔一則、稿數嚴格遞減，不會無限迴圈（剔除
+    後錯誤編號位移，新一輪以新錯誤清單重新點名）。零 Gemini 呼叫、
+    不改入選稿內容。2026-12-30 run #9 事故定版修法：單則中文標題
+    缺陷沒有任何修補／換選出口、拖垮整版——本函式就是那個出口，
+    但只負責「拿掉」，不負責「修好」。
+    """
+    current = list(stories)
+    dropped: list[dict[str, Any]] = []
+    reasons: list[str] = []
+    errors = list(gate_errors)
+    for _round in range(3):
+        indices = [i for i in _gate_story_indices(errors)
+                   if 0 <= i < len(current)]
+        if not indices:
+            return None
+        reasons.extend(
+            error for error in errors
+            if any(str(error).startswith(f"第{i + 1}則") for i in indices))
+        dropped.extend(current[i] for i in indices)
+        drop_set = set(indices)
+        current = [s for j, s in enumerate(current) if j not in drop_set]
+        if not current:
+            return None
+        try:
+            validate_editorial_set(current, allow_degraded=False)
+        except RuntimeError:
+            return None
+        from redesign_rules import publish_gate as _gate_check
+
+        errors = _gate_check(current)
+        if not errors:
+            return current, dropped, reasons
+    return None
+
+
 def main() -> int:
     import safeguards
     if safeguards.kill_switch_on(ROOT_DIR):
@@ -5193,6 +5267,38 @@ def main() -> int:
                         rescued = True
                 else:
                     rescued = True
+        if not rescued and not allow_degraded and gate_errors:
+            # 剔除降量（2026-12-30 站主核准 E 案）：救援未成立時的
+            # 最後安全網——publish_gate 逐則點名的缺陷稿剔除後重跑
+            # 完整終驗，全過才出刊；門檻一條不放寬、零 Gemini 呼叫。
+            # 降級版不走（模板稿已做語言分離，路徑維持原樣）。
+            _drop_result = _try_drop_defective(enriched_stories, gate_errors)
+            if _drop_result is not None:
+                enriched_stories, _dropped_stories, _drop_reasons = (
+                    _drop_result)
+                save_to_holding(
+                    _dropped_stories,
+                    reason="剔除降量：" + "；".join(_drop_reasons),
+                    today_str=today_str,
+                    slot=edition_ops.slot_for_hour(now.hour), now=now)
+                stock_used_stories = [
+                    s for s in enriched_stories if s.get("fromStockpile")]
+                _stock_used_ids = [
+                    str(s.get("stockId") or "") for s in stock_used_stories]
+                _tw_total = sum(1 for s in enriched_stories
+                                if zone_of_story(s) == "taiwan")
+                _intl_total = len(enriched_stories) - _tw_total
+                print(
+                    f"INFO: 剔除降量統計：剔除 {len(_dropped_stories)} 則"
+                    f"（{'；'.join(_drop_reasons)}）、降量後 "
+                    f"{len(enriched_stories)} 則（台灣 {_tw_total}／"
+                    f"國際 {_intl_total}）重驗全過，照常出刊",
+                    flush=True)
+                rescued = True
+            else:
+                print(
+                    "INFO: 剔除降量統計：剔除後重驗仍未通過，"
+                    "照原路徑保留上一版", flush=True)
         if not rescued:
             save_to_holding(
                 enriched_stories,
