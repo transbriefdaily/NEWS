@@ -1856,6 +1856,148 @@ def collect_diverse_articles() -> list[dict[str, Any]]:
     return finish()
 
 
+# ------------------------------------------------------------------
+# 共用池子寫稿層（第 2 層第一步，2026-12-29 站主核准）：僅 12:00 版
+# 先試池子快照供稿（pool_consume），成功就取代 collect_diverse_
+# articles 的現行抓料，後續選稿／寫稿／驗證流程完全不變；失敗、
+# 無合格快照或池子路徑出任何例外，一律印一行原因並完整退回現行
+# 抓料。07:00／18:00 版不讀快照、不碰帳本（_pool_noon_supply 對
+# 非 12:00 版直接回 None）。TRANSBRIEF_POOL_NOON=off 可關閉池子
+# 路徑（預設開）。帳本 claim 在選定稿件時、mark_published 在發布
+# 成功後，兩者失敗都只 WARN，不擋版——三版必出優先。
+
+def _pool_edition_id(today_str: str, now: dt.datetime) -> str:
+    """帳本用 edition_id：沿用池子層時段命名（YYYY-MM-DD-1200，
+    時段判定與全站相同，走 edition_ops.slot_for_hour）。"""
+    slot = edition_ops.slot_for_hour(now.hour).replace(":", "")
+    return f"{today_str}-{slot}"
+
+
+def _pool_noon_supply(
+    now: dt.datetime, today_str: str,
+) -> list[dict[str, Any]] | None:
+    """12:00 版試用池子快照供稿；回候選清單或 None（走現行抓料）。
+
+    只接管直接出刊路徑：預排準備模式（TRANSBRIEF_DATA_DIR 指定時，
+    _DATA_DIR_OVERRIDE 非空）有自己的暫存／切換語意，本步不碰，
+    直接回 None 走現行抓料（不讀快照、不印字）。
+    """
+    if edition_ops.slot_for_hour(now.hour) != "12:00":
+        return None
+    if _DATA_DIR_OVERRIDE:
+        return None
+    if os.environ.get("TRANSBRIEF_POOL_NOON", "").strip().lower() == "off":
+        print("INFO: 池子寫稿層：TRANSBRIEF_POOL_NOON=off，本版略過池子快照，走現行抓料", flush=True)
+        return None
+    try:
+        import pool_consume
+        snapshot, reason = pool_consume.pick_snapshot(now)
+        if snapshot is None:
+            print(f"INFO: 池子寫稿層：池子快照不採用：{reason}，改用現行抓料", flush=True)
+            return None
+        candidates, filtered, reason = pool_consume.to_candidates(snapshot)
+        if candidates is None:
+            print(f"INFO: 池子寫稿層：池子快照不採用：{reason}，改用現行抓料", flush=True)
+            return None
+        if len(candidates) < ZONE_STORY_MIN * 2:
+            print(
+                f"INFO: 池子寫稿層：池子快照不採用：帳本過濾後候選僅 "
+                f"{len(candidates)} 則，不足每區最低 {ZONE_STORY_MIN} 則"
+                "的總量門檻，改用現行抓料", flush=True)
+            return None
+        print(
+            f"INFO: 池子寫稿層：採用快照 slot={snapshot.get('slot')} "
+            f"generated_at={snapshot.get('generated_at')}，"
+            f"候選 {len(candidates)} 則，帳本濾掉 {filtered} 則",
+            flush=True)
+        return candidates
+    except Exception as exc:  # 池子路徑例外不得讓版次失敗
+        print(
+            f"INFO: 池子寫稿層：池子快照不採用：池子路徑例外 "
+            f"{type(exc).__name__}: {exc}，改用現行抓料", flush=True)
+        return None
+
+
+def _pool_fingerprint_map(
+    articles: list[dict[str, Any]],
+) -> dict[tuple[int, str, str], str]:
+    """池子供稿候選的身分對照表 {(sourceIndex, sourceId, 正規化
+    url): fingerprint}；現行抓料的候選沒有 fingerprint → 空表。
+    發布標記時以 (sourceIndex, sourceId, url) 三項對照，避免暫存
+    撈回稿的舊 sourceIndex 與池子候選撞號誤標。"""
+    mapping: dict[tuple[int, str, str], str] = {}
+    for article in articles:
+        fingerprint = str(article.get("fingerprint") or "").strip()
+        idx = article.get("sourceIndex")
+        if not fingerprint or not isinstance(idx, int):
+            continue
+        key = (idx, str(article.get("sourceId") or ""),
+               _normalize_article_url(str(article.get("url") or "")))
+        mapping[key] = fingerprint
+    return mapping
+
+
+def _pool_claim_selected(
+    articles: list[dict[str, Any]], used_indices: set[int],
+    fp_map: dict[tuple[int, str, str], str],
+    today_str: str, now: dt.datetime,
+) -> None:
+    """選定稿件時向帳本領稿（2 小時租約）；失敗只 WARN，不擋版。"""
+    try:
+        import pool_ledger
+        edition_id = _pool_edition_id(today_str, now)
+        by_index = {int(a["sourceIndex"]): a for a in articles
+                    if isinstance(a.get("sourceIndex"), int)}
+        claimed = 0
+        for idx in sorted(used_indices):
+            article = by_index.get(idx)
+            if not article:
+                continue
+            key = (idx, str(article.get("sourceId") or ""),
+                   _normalize_article_url(str(article.get("url") or "")))
+            fingerprint = fp_map.get(key)
+            if not fingerprint:
+                continue
+            if pool_ledger.claim(
+                    fingerprint, edition_id,
+                    title=str(article.get("title") or ""),
+                    url=str(article.get("url") or "")):
+                claimed += 1
+            else:
+                print(f"WARN: 池子帳本領稿未成功（{fingerprint}），本版照常出刊", flush=True)
+        print(f"INFO: 池子寫稿層：選定稿件已向帳本領稿 {claimed} 則", flush=True)
+    except Exception as exc:
+        print(f"WARN: 池子帳本領稿失敗（不影響出刊）：{exc}", flush=True)
+
+
+def _pool_mark_published(
+    fp_map: dict[tuple[int, str, str], str],
+    stories: list[dict[str, Any]],
+    today_str: str, now: dt.datetime,
+) -> None:
+    """發布成功後，把本版實際刊出的池子稿標 published；失敗只
+    WARN，不擋版。以 (sourceIndex, sourceId, url) 對照，只標本版
+    真正刊出的池子稿（含換選換入者）。"""
+    if not fp_map:
+        return
+    try:
+        import pool_ledger
+        edition_id = _pool_edition_id(today_str, now)
+        marked = 0
+        for story in stories:
+            idx = story.get("sourceIndex")
+            if not isinstance(idx, int):
+                continue
+            key = (idx, str(story.get("sourceId") or ""),
+                   _normalize_article_url(str(story.get("url") or "")))
+            fingerprint = fp_map.get(key)
+            if fingerprint and pool_ledger.mark_published(fingerprint, edition_id):
+                marked += 1
+        print(f"INFO: 池子寫稿層：發布後帳本標記已發布 {marked} 則", flush=True)
+    except Exception as exc:
+        print(f"WARN: 池子帳本發布標記失敗（不影響出刊）：{exc}", flush=True)
+
+
 def clean_zh_text(value: object) -> str:
     text = str(value or "").strip()
     # validate_news.py rejects Cyrillic/Hebrew/Arabic script in zh fields;
@@ -4296,7 +4438,14 @@ def main() -> int:
     DEDUP_STATS.update({"blocked": 0, "event_updates": 0})
     now = dt.datetime.now(TZ_TPE)
     today_str = now.strftime("%Y-%m-%d")
-    articles = collect_diverse_articles()
+    # 池子寫稿層（第 2 層第一步）：僅 12:00 版先試快照供稿，
+    # 其餘版次與失敗時 _pool_noon_supply 回 None，走現行抓料。
+    _pool_articles = _pool_noon_supply(now, today_str)
+    if _pool_articles is not None:
+        articles = _pool_articles
+    else:
+        articles = collect_diverse_articles()
+    _pool_fp_map = _pool_fingerprint_map(articles)
     if len(articles) < ZONE_STORY_MIN * 2:
         print(
             f"INFO: 可用白名單來源只有 {len(articles)} 則，"
@@ -4348,6 +4497,12 @@ def main() -> int:
 
     enriched_stories, used_indices = enrich_stories(
         stories, enrich_articles, today_str, now)
+
+    # 池子供稿：選定稿件時向帳本領稿（租約）；現行抓料時 fp_map
+    # 為空表，不執行。帳本失敗不擋版（helper 內部處理）。
+    if _pool_fp_map:
+        _pool_claim_selected(articles, used_indices, _pool_fp_map,
+                             today_str, now)
 
     # 常備庫存修剪：庫存稿只補到每區最低則數。新稿已達最低則數的
     # 區，庫存稿全數退回（不出刊、不標記用過）；不足的區依序保留
@@ -4791,6 +4946,12 @@ def main() -> int:
             (ROOT_DIR / "trial_daily_report.md").write_text(_report, encoding="utf-8")
     except Exception as exc:  # 日報失敗不擋出刊（穩定優先）
         print(f"WARN: 試運日報產生失敗（不影響出刊）：{exc}")
+
+    # 池子供稿：發布已落盤，本版實際刊出的池子稿在帳本標
+    # published；現行抓料時 fp_map 為空表，不執行。
+    if _pool_fp_map:
+        _pool_mark_published(_pool_fp_map, enriched_stories,
+                             today_str, now)
 
     print(f"PASS: 已更新 {NEWS_JSON_PATH}（{len(enriched_stories)} 則，時間 {news_payload['updatedAt']}）")
     return 0
