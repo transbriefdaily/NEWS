@@ -6,55 +6,55 @@
   "12:00",
   "18:00"
  ],
- "updatedAt": "2026-12-29T07:00:00+08:00",
+ "updatedAt": "2026-12-29T12:00:00+08:00",
  "date": "2026-12-29",
- "hook": "本版重點：阿提米絲協定簽署國達79國，太空合作邁向月球基地實踐；冷氣團南下氣溫驟降，衛福部提護心4招守護心血管健康；疾管署澄清中國北方就醫人潮與流感有關、非中東呼吸症候群疫情。",
+ "hook": "本版重點：歐盟回應美國空襲古巴，呼籲最大克制與迅速降溫；最新癌症登記報告出爐，新發癌症13萬9113人、發生率近3年首度下降；醫院病歷跨層級互通邁向國家級數位健康基礎建設；日本跨年恐迎一週大雪，赴日旅客留意交通。",
  "newsList": [
   {
    "id": "2026-12-29-1",
-   "sourceIndex": 13,
+   "sourceIndex": 1,
    "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "冷氣團挾帶水氣南下，中部以北氣溫可能下探11度、局部低於10度，心臟疾病與腦血管疾病每年奪走台灣約3萬5000名民眾性命；氣溫驟降直接影響台灣三高族群、長輩與心血管疾病患者的健康風險，保暖與辨識救命警訊是每位民眾的日常防護。",
-    "en": "A cold air mass with moisture is moving south, with temperatures in central and northern Taiwan possibly dropping to 11 degrees Celsius and below 10 in places; heart and cerebrovascular diseases claim about 35,000 lives in Taiwan each year, and sudden cold directly raises the health risk for people with hypertension, high blood sugar or high cholesterol, older adults and cardiovascular patients."
+    "zh": "癌症連續多年居國人死因首位，新發癌症人數與發生率變化直接關係台灣民眾的篩檢與就醫安排；6項公費癌篩的資格與利用，影響每位符合資格民眾的早期發現機會。",
+    "en": "Cancer has long been Taiwan's leading cause of death, so changes in new cases and incidence directly affect screening and care decisions; eligibility for the six publicly funded cancer screenings shapes every eligible resident's chance of early detection."
    },
-   "publishedAt": "2026-12-25T10:30:00+08:00",
+   "publishedAt": "2026-12-29T10:17:00+08:00",
    "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "寒流冷氣團南下氣溫驟降 衛福部提護心4招守護心血管健康",
-    "en": "Cold Surge Brings a Sharp Temperature Drop as a Cold Air Mass Moves South; Health Ministry Offers Four Heart-Protection Tips for Cardiovascular Health"
+    "zh": "最新癌症登記報告出爐 新發癌症13萬9113人 發生率近3年首度下降",
+    "en": "Latest Cancer Registry Report: 139,113 New Cases as Incidence Falls for the First Time in Three Years"
    },
    "summary": {
-    "zh": "衛生福利部國民健康署依據114年國人死因統計指出，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人性命；適逢連假冷氣團挾帶水氣南下，北部、東半部轉濕冷，國民健康署提出抗寒「護心4招」，提醒三高族群、心血管疾病患者及長輩提高警覺。",
-    "en": "Citing 2025 cause-of-death statistics, the Health Promotion Administration notes that heart disease and cerebrovascular disease rank second and fourth among Taiwan's top ten causes of death, claiming about 35,000 lives a year. With a cold air mass bringing moisture south over the holiday weekend and the north and east turning wet and cold, the agency offers four heart-protection tips and urges people with the 'three highs', cardiovascular patients and older adults to stay alert."
+    "zh": "衛生福利部國民健康署12月29日公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人，但全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降；新發人數以肺癌、大腸癌及女性乳癌居前3位，國民健康署提醒善用6項公費癌症篩檢、早期發現早期治療。",
+    "en": "Taiwan's Health Promotion Administration released the 2024 cancer registry report on December 29: 139,113 new cancer cases, 1,062 more than in 2023, while the age-standardised incidence rate fell 1.2% to 327.4 per 100,000 — the first decline in three years. Lung, colorectal and female breast cancers topped the list, and the agency urged the public to use the six publicly funded screening programmes for early detection."
    },
    "content": {
-    "zh": "衛生福利部表示，依據114年國人死因統計，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人的性命，尤其氣溫驟降時，容易增加心血管疾病發作風險。國民健康署提醒三高（高血壓、高血糖、高血脂）族群、心血管疾病患者及長輩務必提高警覺。依據中央氣象署天氣預報，12月25日起適逢3天連假，冷氣團挾帶水氣南下，北部、東半部轉濕冷，週末中部以北氣溫可能下探11度、局部地區甚至可能低於10度；冷暖交替與氣溫驟降易造成血管收縮、血壓升高，增加急性心肌梗塞及腦中風的發生風險。\n\n國民健康署提供抗寒「護心4招」，協助民眾降低低溫對心血管健康的影響：從日常保暖穿搭、沐浴防溫差、定期健檢及健檢數據上傳追蹤，到辨識救命警訊，及早做好預防。民眾若出現胸悶、胸痛、呼吸困難或臉部表情不對稱、單側肢體無力等警訊，應儘速就醫，把握黃金治療時間。",
-    "en": "The ministry says heart disease and cerebrovascular disease ranked second and fourth among the top ten causes of death in 2025, claiming about 35,000 lives a year, and that sudden temperature drops raise the risk of cardiovascular episodes. The Health Promotion Administration urges people with high blood pressure, high blood sugar or high cholesterol, cardiovascular patients and older adults to be especially careful. According to the Central Weather Administration forecast, a cold air mass carrying moisture moved south from December 25 over a three-day holiday, turning the north and east wet and cold, with temperatures in central and northern areas possibly falling to 11 degrees Celsius and below 10 in places; sharp temperature swings constrict blood vessels and raise blood pressure, increasing the risk of acute myocardial infarction and stroke.\n\nThe agency's four heart-protection tips cover everyday warm clothing, avoiding temperature shocks when bathing, regular health checks with uploaded results for follow-up, and recognising life-saving warning signs early. Anyone experiencing chest tightness or pain, breathing difficulty, facial asymmetry or one-sided limb weakness should seek medical care immediately to catch the golden treatment window."
+    "zh": "衛生福利部國民健康署公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人；全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降。全癌症發生年齡中位數為65歲，發生較早的癌別包括口腔癌60歲、女性乳癌58歲、子宮體癌57歲及甲狀腺癌50歲。\n\n十大癌症新發生人數依序為肺癌、大腸癌、女性乳癌、攝護腺癌、肝癌、口腔癌、甲狀腺癌、皮膚癌、胃癌等。國民健康署提醒，癌症初期多無明顯症狀，政府提供6項公費癌症篩檢，符合資格者應定期篩檢，早期發現、早期治療，存活率較高。",
+    "en": "The Health Promotion Administration's 2024 registry recorded 139,113 new cancer cases, up 1,062 from 2023, while the standardised incidence rate eased to 327.4 per 100,000, down 3.9 or 1.2% — the first decline in three years. The median age at diagnosis was 65, with oral cancer (60), female breast cancer (58), uterine cancer (57) and thyroid cancer (50) striking earlier.\n\nLung, colorectal and female breast cancers led the top-ten list, followed by prostate, liver, oral, thyroid, skin and stomach cancers. The agency stressed that early cancer often has no obvious symptoms and urged everyone eligible for the six publicly funded screening programmes to get checked regularly, since early detection raises survival rates."
    },
    "source": {
     "id": "mohw",
     "name": "衛生福利部",
     "zh": "衛生福利部",
     "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+    "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
     "author": "國民健康署",
-    "publishedAt": "2026-12-25T10:30:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "publishedAt": "2026-12-29T10:17:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -65,49 +65,49 @@
   },
   {
    "id": "2026-12-29-2",
-   "sourceIndex": 13,
+   "sourceIndex": 2,
    "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
    "zone": "taiwan",
-   "importance": 5,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "疾管署評估中國新疆中東呼吸症候群疫情對台灣整體風險為低，但已將新疆旅遊疫情建議提升至第一級注意，並強化邊境檢疫與醫療院所感染管制；冬季流感等呼吸道疾病正在流行，台灣民眾出國旅遊與日常防疫都直接受影響。",
-    "en": "The Taiwan Centers for Disease Control assesses the overall risk to Taiwan from the MERS cases in Xinjiang, China, as low, but has raised its travel notice for Xinjiang to Level 1 Watch and stepped up border quarantine and hospital infection control; with influenza and other respiratory diseases circulating in winter, the guidance directly affects Taiwanese travellers and everyday disease prevention."
+    "zh": "病歷跨院互通讓台灣民眾轉院、跨層級就醫時不必重複檢查與攜帶紙本病歷，直接影響就醫連續性與醫療品質，是全民健保數位基礎建設的關鍵一步。",
+    "en": "Interoperable medical records spare Taiwanese patients repeat tests and paper files when moving between hospitals, directly affecting continuity and quality of care — a key step in the digital foundations of the national health system."
    },
-   "publishedAt": "2026-12-24T13:52:00+08:00",
+   "publishedAt": "2026-12-29T09:30:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
    },
    "title": {
-    "zh": "中國北方就醫人潮與流感疫情有關 疾管署澄清非中東呼吸症候群疫情 守護民眾健康",
-    "en": "Northern China's Hospital Crowds Are Linked to Influenza, Not a MERS Outbreak, the Taiwan CDC Clarifies to Protect Public Health"
+    "zh": "醫院病歷跨層級跨體系互通 衛福部發表快速醫療互通資源中台成果",
+    "en": "Hospital Records Now Flow Across Tiers and Systems as Health Ministry Unveils FHIR Interoperability Platform"
    },
    "summary": {
-    "zh": "疾病管制署12月24日表示，近日媒體及社群流傳中國北方多地醫院就醫人潮增加、引發對中東呼吸症候群冠狀病毒感染症（MERS）疫情的疑慮，依國際疫情監測資料，中國已進入冬季呼吸道傳染病流行季，主要流行病原體為流感病毒，尚無證據顯示與MERS疫情有關；中國新疆3例MERS確定病例感染源仍待調查，我國迄今無確診病例。",
-    "en": "The Taiwan Centers for Disease Control said on December 24 that reports of growing hospital crowds in northern China, which had fuelled fears of a Middle East respiratory syndrome (MERS) outbreak, reflect China's winter respiratory-disease season, dominated by influenza, with no evidence linking the crowds to MERS. Three confirmed MERS cases in Xinjiang are still under investigation for their source, and Taiwan has recorded no cases."
+    "zh": "衛生福利部12月29日舉辦跨院病歷互通發表會，宣布以快速醫療互通資源（FHIR）國際標準建立的中台架構，已從3家醫學中心先行驗證，擴大到區域醫院與地區醫院等不同層級與體系；透過衛福部首創的「FHIR Box」整合資料轉換、儲存與交換，醫院無須全面更換既有資訊系統，即可依共同標準交換病歷，邁向國家級數位健康基礎建設。",
+    "en": "The Ministry of Health and Welfare showcased cross-hospital record interoperability on December 29. Built on the international FHIR standard, its platform has expanded from a three-medical-centre pilot to regional and district hospitals across different systems. Its 'FHIR Box' bundles data conversion, storage and exchange so hospitals can share records to a common standard without replacing their existing systems."
    },
    "content": {
-    "zh": "疾病管制署表示，依據中國疾控中心第50週（12月7日至13日）監測資料，中國呼吸道疫情現處高峰，檢出以流感病毒最多（41.6%），其中約八成為A型H1N1，其次為人類間質肺炎病毒、鼻病毒、副流感病毒與呼吸道細胞融合病毒等；中國北方省份流感陽性率為41.9%，南方為33.7%，南北疫情仍在上升。有關中國MERS疫情，目前公布之確定病例仍為新疆維吾爾自治區烏魯木齊市3例（其中1例死亡），共匡列367名接觸者，尚未發現續發病例；疾管署指出，MERS病毒基礎再生數約為0.2至0.8，人際傳播能力有限，世界衛生組織評估全球公共衛生風險為中度，目前不建議採取國際交通限制。\n\n疾管署說明，我國迄今尚無MERS本土或境外移入確診病例，評估此次疫情對我國整體風險為低，但已將中國新疆之國際旅遊疫情建議提升至第一級「注意」，並持續強化邊境檢疫、疑似病例監測、實驗室檢驗及醫療院所感染管制。國內第50週類流感及新冠門急診就診分別為9萬489人次及1167人次，疫情處相對低點呈持平趨勢。疾管署提醒，民眾出入人潮擁擠場所建議佩戴口罩，符合公費流感及新冠疫苗接種資格者請儘速接種；前往新疆或中東等地區應避免接觸駱駝，返國後14天內如出現發燒、咳嗽等症狀，請佩戴口罩儘速就醫並主動告知旅遊史。",
-    "en": "The agency says China's respiratory outbreak is at its peak, with influenza the most detected pathogen at 41.6 percent — about 80 percent of it influenza A H1N1 — followed by human metapneumovirus, rhinovirus, parainfluenza and respiratory syncytial virus; flu positivity stood at 41.9 percent in northern provinces and 33.7 percent in the south and was still rising. The confirmed MERS cases remain three in Urumqi, Xinjiang, including one death, with 367 contacts traced and no secondary cases found so far. With a basic reproduction number of roughly 0.2 to 0.8, MERS spreads between people only in a limited way; the World Health Organization rates the global public-health risk as moderate and does not currently recommend international travel restrictions.\n\nTaiwan has recorded no local or imported MERS cases, and the agency rates the overall risk to Taiwan as low, but it has raised the travel notice for Xinjiang to Level 1 'Watch' and continues to strengthen border quarantine, case surveillance, laboratory testing and hospital infection control. Domestically, influenza-like illness and COVID-19 outpatient and emergency visits in week 50 were 90,489 and 1,167 respectively, holding at a relatively low, flat level. The agency advises masks in crowded places, prompt flu and COVID-19 vaccination for those eligible for public funding, avoiding contact with camels when travelling to Xinjiang or the Middle East, and seeking care promptly with a travel history declared if fever or cough develops within 14 days of returning."
+    "zh": "衛生福利部舉辦跨院病歷互通發表會，指出臺灣推動電子病歷互通，已從去年的3家醫學中心先行驗證，擴及跨層級、跨體系醫院，透過共同的資料標準與技術架構，讓不同醫院的病歷資料能正確轉換、交換與運用，民眾跨院就醫時醫療資訊接得上、服務更連續。衛福部首創「FHIR Box」概念，整合資料轉換、儲存與交換功能。\n\n衛福部次長莊人祥表示，今年進一步納入區域醫院層級的衛福部臺北醫院、地區醫院層級的員榮醫院驗證，確認不同規模與資訊架構的醫院，都能在共同標準下交換病歷。醫院無須全面更換原有資訊系統，即可逐步提升互通能力，讓互通從示範驗證走向國家級數位健康基礎建設。",
+    "en": "Taiwan's health ministry said its FHIR-based platform has grown from last year's three-medical-centre pilot to hospitals of different tiers and systems, letting records be converted, exchanged and used accurately under shared standards so care stays continuous when patients move between hospitals. Its 'FHIR Box' integrates conversion, storage and exchange, linking health-data, health-rules and health-application spaces.\n\nDeputy Minister Jhuang Ren-Hsiang said this year's validation adds Taipei Hospital at regional level and Yuan Rong Hospital at district level, confirming that hospitals of different sizes and IT architectures can exchange records under the standard — without replacing their existing systems — as interoperability moves from pilot toward national digital-health infrastructure."
    },
    "source": {
     "id": "mohw",
     "name": "衛生福利部",
     "zh": "衛生福利部",
     "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
-    "author": "疾病管制署",
-    "publishedAt": "2026-12-24T13:52:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
+    "author": "",
+    "publishedAt": "2026-12-29T09:30:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -118,50 +118,50 @@
   },
   {
    "id": "2026-12-29-3",
-   "sourceIndex": 15,
-   "sourceId": "moa",
+   "sourceIndex": 3,
+   "sourceId": "mol",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+   "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "2027年1月1日起全國全面禁止廚餘養豬且無展延規劃，直接影響台灣養豬業者的飼料成本與轉型進度、廚餘去化管道與非洲豬瘟防疫；循環原料飼料工廠陸續設置，也牽動台灣飼料供應與消費者餐桌上的豬肉安全。",
-    "en": "The nationwide ban on feeding food waste to pigs from January 1, 2027, with no extension planned, directly affects Taiwanese pig farmers' feed costs and transition progress, food-waste disposal channels and African swine fever prevention; new recycled-ingredient feed plants also bear on Taiwan's feed supply and the safety of pork on consumers' tables."
+    "zh": "友善照顧職場標章與配套修法，直接關係台灣勞工能否兼顧育兒與照顧長輩：產假、陪產檢假與托育補助的變化，影響雙薪家庭與中小企業的人力安排。",
+    "en": "The family-care workplace label and accompanying reforms directly affect whether Taiwanese workers can balance jobs with caring for children and elderly parents; changes to maternity leave, paternity leave and childcare subsidies shape both dual-income families and small-business staffing."
    },
-   "publishedAt": "2026-12-24T00:00:00+08:00",
+   "publishedAt": "2026-12-29T00:31:04+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "養豬轉型進入最後階段 2027年起全面禁止廚餘養豬 農業防疫與糧食安全再升級",
-    "en": "Pig Farming Transition Enters Its Final Stage: Food-Waste Feeding to Be Fully Banned from 2027, Upgrading Farm Disease Prevention and Food Security"
+    "zh": "友善家庭照顧職場標章2027年1月啟動 產假延長與托育補助同步加碼",
+    "en": "Family-Friendly Workplace Label Launches in January 2027 with Longer Maternity Leave and Bigger Childcare Subsidies"
    },
    "summary": {
-    "zh": "農業部12月24日於行政院院會報告廚餘養豬轉型進度：為降低非洲豬瘟傳播風險，自2027年1月1日起全國全面禁止廚餘養豬，並無展延規劃；第一階段轉型補助已全數撥款至養豬戶，240場已裝設監控設備的養豬場持續申請第二階段補助，循環原料飼料工廠預計自2026年底至2027年間陸續完成設置。",
-    "en": "The Ministry of Agriculture reported to the Executive Yuan on December 24 that, to cut the risk of African swine fever, feeding food waste to pigs will be banned nationwide from January 1, 2027, with no extension planned. First-stage transition subsidies have been fully disbursed, 240 farms fitted with monitoring equipment are applying for second-stage support, and recycled-ingredient feed plants are expected to be completed from late 2026 into 2027."
+    "zh": "勞動部宣布全國性「友善家庭照顧職場標章」將於2027年1月正式啟動，透過認證與獎勵鼓勵企業提供優於法令的家庭支持制度；配套方面，2027年起將修法延長產假至14週、婚假與陪產檢假增至14日，並補助育兒減工時不扣薪，企業托育升級方案則把托兒設施營運補助加碼至150萬元，協助勞工兼顧工作與家庭照顧。",
+    "en": "The Ministry of Labor announced that a national 'family-friendly caregiving workplace' label will formally launch in January 2027, using certification and incentives to encourage employers to go beyond statutory family-support measures. From 2027, maternity leave will be extended to 14 weeks, wedding and paternity-related leave raised to 14 days, reduced-hours childcare will be subsidised without pay cuts, and operating subsidies for workplace childcare facilities will rise to NT$1.5 million."
    },
    "content": {
-    "zh": "農業部表示，為降低非洲豬瘟疫病傳播風險，政府已明定自2027年1月1日起全國全面禁止廚餘養豬，後續將持續透過轉型補助、輔導措施及跨部會合作，加速協助養豬業者轉用飼料，並同步推動循環原料飼料產業發展，兼顧動物防疫、產業轉型及資源循環利用。在轉型輔導方面，2026年辦理第一階段轉型補助，協助養豬場逐步轉用飼料，目前已全數撥款至養豬戶；另針對已裝設廚餘蒸煮溫度及影像即時監控設備、且符合相關規定的240場養豬場，持續加強輔導申請第二階段轉型補助，並督導地方政府加強稽查及輔導，確保政策如期落實。\n\n在循環原料飼料方面，農業部已完成相關配套法規及管理規範修訂，並輔導業者設置循環原料飼料工廠，目前已有多家業者規劃設置，預計自2026年底至2027年間陸續完成，可提供符合規定之循環原料飼料。農業部也從育種改良、飼料配方研發、品牌行銷等多面向提升黑豬產業競爭力。農業部強調，全面禁止廚餘養豬為既定政策，並無展延規劃，後續將防杜違規使用廚餘餵飼豬隻，朝「配合飼料為主、循環原料飼料為輔」的方向，推動國內養豬產業安全、穩健轉型。",
-    "en": "To reduce the risk of African swine fever, the government has set a nationwide ban on food-waste pig feeding from January 1, 2027, and will keep using subsidies, coaching and cross-agency cooperation to move farmers onto feed while building a recycled-ingredient feed industry that balances disease prevention, industrial transition and resource recycling. First-stage subsidies in 2026 have been fully paid out to pig farmers, and 240 farms that have installed cooking-temperature and live-image monitoring equipment are being coached to apply for second-stage support, with local governments stepping up inspection and guidance so the policy lands on schedule.\n\nSupporting rules and management standards for turning recycled ingredients into feed have been revised, and several companies are planning feed plants expected to come online from late 2026 into 2027, supplying compliant, traceable recycled-ingredient feed. The ministry is also lifting the black-pig sector's competitiveness through breeding, feed-formula research and brand marketing. It stresses the ban is settled policy with no extension planned, and that enforcement will stop illegal food-waste feeding as the industry shifts toward compound feed first and recycled-ingredient feed second, for a safe and steady transition."
+    "zh": "勞動部舉辦「友善家庭照顧職場標章啟動記者會」，由政務次長黃玲娜與全國商業總會、企業及婦女團體代表共同宣示，政府跨部會攜手企業推動友善家庭照顧職場，透過標章認證及獎勵措施，引導企業完善家庭支持制度。勞動部表示，勞工同時肩負育兒與照顧長輩責任，不應被迫在工作與家庭間二選一；今年推動的彈性育嬰留停，男性申請占近半數，顯示制度彈性有助翻轉性別分工。\n\n勞動部並預告2027年起的多項配套：修法延長產假至14週、婚假與陪產檢假增至14日、補助育兒減工時不扣薪及職代與替代人力；「企業托育升級方案」則加碼托兒設施營運補助至150萬元，並擴大專業人力補助，作為支持企業與勞工家庭照顧需求的後盾。",
+    "en": "At the launch press conference, Deputy Minister Huang Ling-Na joined business and women's-group representatives to present the label, which will certify and reward employers whose family-support measures exceed legal requirements. The ministry noted that men now account for nearly half of applicants under this year's flexible parental-leave scheme, suggesting flexibility can shift the gender division of care work.\n\nFrom 2027, supporting measures include extending maternity leave to 14 weeks by law, raising wedding and paternity-related leave to 14 days, subsidising reduced working hours for childcare without pay cuts, and funding substitute staff. A workplace childcare upgrade scheme raises facility operating subsidies to NT$1.5 million and expands professional-staff support."
    },
    "source": {
-    "id": "moa",
-    "name": "農業部",
-    "zh": "農業部",
-    "en": "Ministry of Agriculture",
-    "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
-    "author": "畜牧司",
-    "publishedAt": "2026-12-24T00:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "mol",
+    "name": "勞動部",
+    "zh": "勞動部",
+    "en": "Ministry of Labor",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+    "author": "",
+    "publishedAt": "2026-12-29T00:31:04+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
-    "attribution": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
-    "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827"
+    "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
+    "attribution": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
+    "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -171,49 +171,49 @@
   },
   {
    "id": "2026-12-29-4",
-   "sourceIndex": 16,
-   "sourceId": "nstc",
+   "sourceIndex": 4,
+   "sourceId": "tw_ey",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
    "zone": "taiwan",
    "importance": 3,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "國科會與加拿大自然科學暨工程研究委員會共同補助5件雙邊研究計畫，直接影響台灣研究團隊的國際合作機會與科技研發資源；補助經費核定後將復文申請單位，參與學者可藉跨國合作提升台灣在國際學術網絡中的能見度。",
-    "en": "The National Science and Technology Council and Canada's Natural Sciences and Engineering Research Council will jointly fund five bilateral research projects, directly affecting Taiwanese research teams' international collaboration opportunities and science and technology resources; grant amounts will be confirmed to applicant institutions, raising Taiwan's visibility in international academic networks."
+    "zh": "原住民族政策牽動台灣部落的土地、碳匯收益、運動人才培育與文化資產保存，跨部會推動成果直接影響原住民族群的權益與在地經濟。",
+    "en": "Indigenous policy shapes land use, carbon-sink income, sports-talent development and cultural-heritage preservation in Taiwan's Indigenous communities, so cross-ministry progress directly affects their rights and local economies."
    },
-   "publishedAt": "2026-12-22T15:00:00+08:00",
+   "publishedAt": "2026-12-28T19:22:03+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
+    "zh": "文化與生活",
+    "en": "Culture & life"
    },
    "title": {
-    "zh": "臺加科技雙邊協議國際研究計畫核定 共同補助5件計畫 深化跨國科技合作",
-    "en": "Taiwan-Canada Technology Bilateral Agreement Approves Five Joint International Research Projects, Deepening Cross-Border Technology Cooperation"
+    "zh": "原住民族基本法推動會聚焦竹林碳匯 運動人才與文化資產三面向",
+    "en": "Indigenous Peoples Basic Law Council Focuses on Bamboo Carbon Sinks, Sports Talent and Cultural Heritage"
    },
    "summary": {
-    "zh": "國家科學及技術委員會公告，本年度與加拿大自然科學暨工程研究委員會（NSERC）依雙邊協議共同補助5件國際合作研究計畫，核定補助名單已公布；補助經費將另行核定後，復文至各申請單位。",
-    "en": "The National Science and Technology Council announced that it and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five international collaborative research projects this year under their bilateral agreement, with the approved list now published; funding amounts will be confirmed separately to each applicant institution."
+    "zh": "行政院副院長鄭麗君12月28日主持行政院原住民族基本法推動會第18次委員會議，聽取農業部部落參與竹林經營及自然碳匯、原住民族委員會運動人才育成方案、文化部文化資產保護機制等3項報告；鄭麗君表示，三案呼應原住民族發展的產業、人才與文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值並傳承族群文化。",
+    "en": "Vice Premier Cheng Li-chiun chaired the 18th meeting of the Executive Yuan's Indigenous Peoples Basic Law promotion council on December 28, hearing reports on tribal bamboo-forest management and natural carbon sinks, an Indigenous sports-talent programme, and cultural-heritage protection. She said the three tracks — industry, talent and culture — should connect traditional forest stewardship with Taiwan's net-zero transition while creating local economic value."
    },
    "content": {
-    "zh": "國家科學及技術委員會科教發展及國際合作處公告「臺加（NSTC-NSERC）雙邊協議國際研究計畫核定補助名單」：本年度國科會與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件計畫，核定補助名單如公告附檔；補助經費另行核定後，將復文至申請單位。臺加雙邊協議是國科會推動雙邊與多邊國際科技合作的一環，透過與夥伴國研究資助機構共同出資，讓兩國研究團隊就共同議題展開合作研究。\n\n國科會長期透過雙邊協議擴充加值、國際合作加值等機制，支持國內學者與各國團隊合作，並補助國內專家學者與研究生出席國際學術會議、國內舉辦國際學術研討會等交流活動。此次臺加共同補助名單核定後，獲補助團隊可依核定經費展開跨國研究，成果有助於台灣研究能量與國際學術網絡的連結。",
-    "en": "The council's Department of International Cooperation and Science Education published the approved list for the Taiwan-Canada (NSTC-NSERC) bilateral-agreement international research projects: this year the two councils will jointly fund five projects, with the list attached to the announcement, and funding amounts to be confirmed in writing to applicant institutions once decided. The bilateral agreement is part of the council's wider bilateral and multilateral science and technology cooperation, in which funding agencies in both countries co-finance joint research by their teams.\n\nThe council has long supported Taiwanese scholars' international collaboration through bilateral add-on and international-cooperation mechanisms, alongside grants for attending conferences abroad and hosting international symposia at home. With the joint Taiwan-Canada list approved, the funded teams can begin cross-border research once budgets are confirmed, linking Taiwan's research capacity more closely to international academic networks."
+    "zh": "行政院副院長鄭麗君主持「行政院原住民族基本法推動會」第18次委員會議，聽取農業部「部落參與竹林經營及自然碳匯推動成果」、原住民族委員會「原住民族運動人才育成方案」及文化部「原住民族文化資產保護機制推動情形」等3項報告案。鄭麗君表示，三項報告呼應原住民族發展的產業、人才及文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值。\n\n鄭麗君指出，推動會是落實《原住民族基本法》最重要的院級跨部會平臺，前次會議已確立由推動會接續總統府原住民族歷史正義與轉型正義委員會的工作。她也期盼讓原住民族孩子的運動天賦被看見、培育成優秀運動人才，並讓族群記憶與文化永續傳承。",
+    "en": "Vice Premier Cheng Li-chiun chaired the council's 18th meeting, which reviewed the agriculture ministry's work on tribal participation in bamboo-forest management and natural carbon sinks, the Council of Indigenous Peoples' sports-talent cultivation plan, and the culture ministry's heritage-protection mechanism. She said the three reports map to the industry, talent and culture pillars of Indigenous development, and that cross-ministry cooperation should link traditional forest stewardship to the net-zero transition and local income.\n\nCheng noted the council is the Executive Yuan's top cross-ministry platform for implementing the Indigenous Peoples Basic Law, and that it has taken over the work of the Presidential Office's Indigenous historical-justice and transitional-justice committee. She expressed hope that Indigenous children's athletic talent will be spotted and nurtured, and that community memory and culture will be passed on."
    },
    "source": {
-    "id": "nstc",
-    "name": "國家科學及技術委員會",
-    "zh": "國家科學及技術委員會",
-    "en": "National Science and Technology Council",
-    "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
-    "author": "科教發展及國際合作處",
-    "publishedAt": "2026-12-22T15:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
+    "author": "行政院",
+    "publishedAt": "2026-12-28T19:22:03+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -224,49 +224,49 @@
   },
   {
    "id": "2026-12-29-5",
-   "sourceIndex": 14,
-   "sourceId": "moe",
+   "sourceIndex": 5,
+   "sourceId": "cbc",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
    "zone": "taiwan",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "食農教育示範學校與區域支持網絡串聯全台學校、地方農業與社區，直接影響台灣學生認識食物來源、珍惜食物與健康飲食的習慣；鳳山老城飲食文化走讀等做法，也讓家庭餐桌與在地文化連結，延伸到台灣民眾的日常生活。",
-    "en": "The food-and-agriculture education demonstration schools and regional support networks link schools, local farming and communities across Taiwan, directly shaping how Taiwanese students understand where food comes from, value food and eat healthily; walks through Fengshan's old-town food culture also connect family tables with local culture in everyday life."
+    "zh": "中央銀行12月升息後調整準備金乙戶利率，反映銀行存款利率水準，牽動台灣金融機構資金成本與後續存放款利率訂價，與民眾存款利息和貸款成本的走向相關。",
+    "en": "After December's rate hike, the central bank's adjustment of reserve-account interest mirrors banks' deposit rates and feeds into funding costs and future deposit and loan pricing — relevant to savers' interest and borrowers' costs in Taiwan."
    },
-   "publishedAt": "2026-12-26T15:50:00+08:00",
+   "publishedAt": "2026-12-28T08:00:00+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "從地方農業到飲食文化 教育部國教署攜手在地夥伴深化食農教育與生活學習",
-    "en": "From Local Agriculture to Food Culture: The K-12 Education Administration Deepens Food and Farming Education and Everyday Life Learning with Local Partners"
+    "zh": "中央銀行調整準備金乙戶利率 活期來源年息0.867% 定期來源1.583%",
+    "en": "Central Bank Adjusts Reserve Account Rates: 0.867% for Demand-Deposit Portion, 1.583% for Time-Deposit Portion"
    },
    "summary": {
-    "zh": "教育部國教署委請國立清華大學辦理食農教育示範學校與區域支持網絡計畫，12月26日由國立中山大學在高雄辦理「食農同行」成果分享活動，結合食農教育論壇與鳳山老城飲食文化走讀；國教署表示，推動食農教育是培養學生健康飲食、珍惜食物、認同在地文化及關懷環境的素養。",
-    "en": "The K-12 Education Administration commissioned National Tsing Hua University to run its food-and-agriculture education demonstration-school and regional support network programme; on December 26 National Sun Yat-sen University hosted a sharing event in Kaohsiung combining a forum with a food-culture walk through Fengshan's old town. The administration says the goal is to build students' healthy eating, food appreciation, local cultural identity and environmental care."
+    "zh": "中央銀行12月28日宣布，自即日起調整金融機構存放央行的準備金乙戶存款利率：源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。央行表示，12月17日理事會決議各項政策利率自12月18日起調升0.125個百分點，銀行業已因應調整存款牌告利率，本次調整是為反映銀行存款利率的調升。",
+    "en": "The central bank announced on December 28 that interest on banks' reserve (B) accounts held at the central bank is adjusted effective immediately: the portion sourced from demand deposits rises to 0.867% per annum and that from time deposits to 1.583%. The move follows the board's December 17 decision to raise policy rates by 0.125 percentage points from December 18, after which banks adjusted their posted deposit rates."
    },
    "content": {
-    "zh": "教育部國教署表示，一條水圳、一份便當、一座傳統市場，都是貼近生活的食農教育教材。國教署委請國立清華大學辦理「115-116年食農教育示範學校與區域支持網絡計畫」，以學校為核心，串聯地方農業、社區及民間團體等資源，協助學校發展具在地特色的食農教育課程。國立中山大學12月26日在高雄市辦理「食農同行－從地方農業到飲食文化」成果分享活動，上午於大東文化藝術中心舉行食農教育小論壇，分享高雄地區食農教育支持網絡的推動經驗與課程設計。\n\n下午活動以鳳山老城為戶外教室，走訪鳳山縣口廊帶、臺鐵便當工廠、曹公圳及中華街商圈，從水圳與地方農業發展、便當製作與飲食文化，到傳統商圈與居民日常生活，認識食物背後的生產、環境及文化脈絡；論壇也分享「回家好好吃飯合作專案」成果，從日常餐桌連結家庭、社區與地方產業。國教署表示，未來將持續透過示範學校及區域支持網絡，串聯學校、社區大學、在地農業及民間團體資源，讓食農教育從單次體驗走向持續性課程，從校園延伸至家庭與社區。",
-    "en": "A canal, a boxed meal and a traditional market are all food-and-agriculture teaching materials close to daily life, the administration says. Its 2026-2027 demonstration-school and regional support network programme, run by National Tsing Hua University, puts schools at the centre and links local agriculture, communities and civic groups so schools can build distinctive local courses. National Sun Yat-sen University's December 26 sharing event in Kaohsiung opened with a forum at the Dadong Arts Center on support-network experience and course design in the Kaohsiung area.\n\nIn the afternoon, Fengshan's old town became an outdoor classroom, with visits to the Fengshan county-gate corridor, a Taiwan Railways boxed-meal factory, the Caogong Canal and the Zhonghua Street shopping district, tracing food's production, environmental and cultural context from canals and farming to boxed meals and traditional markets. A 'going home to eat well' project also shared how family tables can link households, communities and local industries. The administration says it will keep using demonstration schools and regional networks to connect schools, community colleges, local agriculture and civic groups, moving food-and-agriculture education from one-off experiences toward sustained courses that extend from campus into families and communities."
+    "zh": "中央銀行發布新聞稿指出，本年12月17日理事會決議，各項政策利率自12月18日起分別調升0.125個百分點，銀行業已因應調整其存款牌告利率。為反映銀行存款利率之調升，自12月28日起，金融機構存放央行準備金乙戶存款（應提準備額的55%）的利率，源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。\n\n央行並說明，源自外資新臺幣活期存款的準備金乙戶金額，仍依2010年12月30日的公告，全部不給付利息。本次調整屬升息後的配套利率校準，讓金融機構存放央行的準備金報酬與市場存款利率連動。",
+    "en": "In its press release, the central bank said its board resolved on December 17 to raise policy rates by 0.125 percentage points effective December 18, and banks have since adjusted their posted deposit rates. To reflect that increase, interest on reserve (B) accounts — 55% of required reserves — is set from December 28 at 0.867% per annum for the portion sourced from demand deposits and 1.583% for the portion sourced from time deposits.\n\nThe bank added that the portion sourced from foreign investors' New Taiwan dollar demand deposits will continue to earn no interest, under a 2010 announcement. The adjustment is a routine post-hike calibration aligning what banks earn on reserves with market deposit rates."
    },
    "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-26T15:50:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "cbc",
+    "name": "中央銀行",
+    "zh": "中央銀行",
+    "en": "Central Bank of the Republic of China (Taiwan)",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
+    "author": "",
+    "publishedAt": "2026-12-28T08:00:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -278,49 +278,49 @@
   {
    "id": "2026-12-29-6",
    "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "zone": "international",
-   "importance": 5,
+   "sourceId": "boca",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
+   "zone": "taiwan",
+   "importance": 4,
    "impact": {
-    "kind": "indirect",
+    "kind": "local",
     "relevant": true,
-    "zh": "阿提米絲協定已有79國簽署、約占全球40%的國家，協定的資料共享、互通性與軌道碎片減量規範透過太空外交與科技供應鏈傳導，牽動台灣太空產業參與國際月球合作的機會與規範環境；簽署國開放的科學酬載與立方衛星搭載機會，也顯示台灣所處的國際太空合作市場持續擴大。",
-    "en": "With 79 signatories covering about 40 percent of the world's nations, the Artemis Accords' norms on data sharing, interoperability and debris mitigation transmit through space diplomacy and the technology supply chain, bearing on Taiwan's space industry opportunities and regulatory environment in international lunar cooperation; the payload and CubeSat opportunities opened to signatories also show the international space-cooperation market around Taiwan keeps expanding."
+    "zh": "海外國人換發護照的線上管道暫停，直接影響旅居海外的台灣民眾辦證安排；領務局提供的駐外館處臨櫃與返國辦理等替代方式，是海外國人近期必須知道的資訊。",
+    "en": "With the online passport-renewal channel suspended, Taiwanese nationals living abroad must use overseas missions or apply after returning home — practical information that directly affects their travel-document plans."
    },
-   "publishedAt": "2026-12-29T04:58:00+08:00",
+   "publishedAt": "2026-12-29T09:43:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "阿提米絲協定簽署國達79國 太空外交邁向月球基地實踐 安全合作加速成形",
-    "en": "Artemis Accords Reach 79 Signatory Nations as Space Diplomacy Moves toward a Moon Base and Security Cooperation Takes Shape"
+    "zh": "海外線上申換護照暫停 數位發展部平臺調整海外連線機制",
+    "en": "Online Passport Renewal from Abroad Suspended as MyData Platform Adjusts Overseas Access"
    },
    "summary": {
-    "zh": "美國國家航空暨太空總署12月28日表示，2027年到來時，全球40%的國家將透過阿提米絲協定與該署合作，推動透明、和平、負責任且安全的太空探索；2026年共有20國簽署、創單年紀錄，年底總數達79國，哈薩克為最新簽署國，簽署國也已開始在月球基地計畫中實踐資料共享、互通性與碎片減量等10項原則。",
-    "en": "NASA said on December 28 that it will head into 2027 with 40 percent of the world's nations working with it through the Artemis Accords to advance transparent, peaceful, responsible and safe space exploration. A record 20 nations signed in 2026, bringing the total to 79 by year-end with Kazakhstan's signing in December, and partners have begun putting the ten principles — data sharing, interoperability and debris mitigation among them — into practice on the Moon Base programme."
+    "zh": "外交部領事事務局12月29日表示，配合數位發展部MyData平臺進行海外連線機制調整、現階段暫停國外網際網路連線使用，居住海外的國人暫時無法透過該平臺下載個人護照資料及完成身分驗證，因此無法使用外交部「有條件式線上申換護照」服務；海外國人如須換發護照，可就近向駐外館處臨櫃申辦，或持有效護照返國後向領務局辦理，系統恢復後將另行公告。",
+    "en": "The Bureau of Consular Affairs said on December 29 that, as the Ministry of Digital Affairs' MyData platform adjusts its overseas connection mechanism and suspends access from foreign IP addresses, nationals living abroad temporarily cannot download passport data or complete identity verification on the platform, and thus cannot use the conditional online passport-renewal service. They may instead apply in person at overseas missions or renew after returning to Taiwan."
    },
    "content": {
-    "zh": "美國國家航空暨太空總署指出，隨著哈薩克於12月簽署，2026年共有20個國家簽署阿提米絲協定、創下單年紀錄，簽署國總數達到79國，相當於全球40%的國家，也約占1967年外太空條約締約國的三分之二。2026年3月，美國國家航空暨太空總署在「點火」活動公布月球基地計畫，邀請所有簽署國參與，並開放各夥伴提出科學與技術示範酬載、搭載於2027年起的月球登陸器，以及在未來阿提米絲任務中發射立方衛星；阿根廷、德國、沙烏地阿拉伯與韓國的4顆立方衛星已隨阿提米絲2號升空。\n\n在實務合作上，2026年5月，美國國家航空暨太空總署、美國國務院與30國代表在秘魯利馬舉行第4屆阿提米絲協定工作坊，討論不干擾、互通性、科學資料共享與軌道碎片減量，並進行桌上演練；其後並舉辦開放科學線上工作坊系列與太空飛行生物研究設計訓練。副署長馬特・安德森表示，協定正從原則走向實踐，夥伴正把共同承諾轉化為互通性、資料共享、碎片減量與技術標準等實際能力，以安全有效地共同運作。",
-    "en": "With Kazakhstan signing in December, a record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 — about 40 percent of the world's nations and roughly two-thirds of the parties to the 1967 Outer Space Treaty. In March 2026 NASA announced its Moon Base plans at its Ignition event and invited all signatories to take part, opening opportunities to propose science and technology demonstration payloads for lunar landers from 2027 and to fly CubeSats on future Artemis missions; four CubeSats from Argentina, Germany, Saudi Arabia and South Korea have already flown aboard Artemis II.\n\nOn the practical side, NASA, the U.S. Department of State and representatives of 30 countries met in Lima, Peru, in May for the fourth Artemis Accords workshop, discussing non-interference, interoperability, scientific data sharing and orbital debris mitigation, with a tabletop exercise; an open-science virtual workshop series and training on designing biological investigations for spaceflight followed. Deputy Administrator Matt Anderson said the accords are moving from principles into practice, turning shared commitments into real capability through interoperability, data sharing, debris mitigation and technical standards for operating together safely."
+    "zh": "外交部領事事務局說明，MyData平臺系統刻正進行海外連線機制調整作業，現階段暫停國外IP連線使用，居住海外之國人無法透過該平臺下載個人護照資料，以及辦理身分驗證及授權帶入個人戶籍與護照資料，所以無法使用外交部「有條件式線上申換護照」服務。領務局表示，系統調整期間，居住海外的國人如須換發護照，可就近向我國駐外館處臨櫃申辦。\n\n領務局並指出，海外國人也可持尚有效期的護照或入國證明書以國人身分返國，再持國民身分證等應備文件向領務局或外交部各辦事處遞件辦理。領務局將持續與數位發展部聯繫，系統恢復海外連線後即公告周知。",
+    "en": "The Bureau of Consular Affairs explained that the MyData platform is adjusting its overseas connection mechanism and currently blocks access from foreign IP addresses, so nationals abroad cannot download their passport data, verify identity, or authorise the import of household and passport records — prerequisites for the conditional online passport-renewal service. During the adjustment, they can apply in person at Taiwan's overseas missions.\n\nAlternatively, nationals may return to Taiwan on a still-valid passport or an entry permit and apply at the bureau or foreign-ministry offices with their national ID card and other required documents. The bureau said it is coordinating with the digital ministry and will announce once overseas access is restored."
    },
    "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-    "author": "Elizabeth Shaw",
-    "publishedAt": "2026-12-29T04:58:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "boca",
+    "name": "外交部領事事務局",
+    "zh": "外交部領事事務局",
+    "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+    "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
+    "author": "",
+    "publishedAt": "2026-12-29T09:43:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    "license": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -330,50 +330,50 @@
   },
   {
    "id": "2026-12-29-7",
-   "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "sourceIndex": 7,
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
    "zone": "international",
-   "importance": 4,
+   "importance": 5,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "商業衛星資料評估框架透過衛星遙測資料與太空科技供應鏈傳導，台灣的水利、農業與防災單位同樣採購與運用商業衛星影像監測河川、農地與災害；一套公開、標準化的資料品質評估方法，有助台灣使用者判斷商業衛星資料的可信度與採購規格。",
-    "en": "The commercial satellite data assessment framework transmits through satellite remote-sensing data flows and the space technology supply chain; Taiwan's water, agriculture and disaster agencies likewise buy and use commercial satellite imagery to monitor rivers, farmland and hazards, and a public, standardised quality-assessment method helps Taiwanese users judge commercial data's credibility and procurement specifications."
+    "zh": "美國對古巴的軍事打擊已牽動全球風險情緒與台灣股匯市波動，歐盟呼籲克制與降溫的後續發展，透過地緣政治風險與國際能源、航運市場傳導，影響台灣的出口訂單與物價環境；主要經濟體對軍事行動的國際法立場，也是台灣社會研判台海情勢時的重要參照。",
+    "en": "US strikes on Cuba have already moved global risk sentiment and Taiwan's markets; whether the EU's call for restraint cools the crisis will transmit through geopolitical risk, energy and shipping markets to Taiwan's exports and prices, and major economies' positions on the international-law questions are a reference point in Taiwan's own security debate."
    },
-   "publishedAt": "2026-12-28T23:25:00+08:00",
+   "publishedAt": "2026-12-28T23:10:48+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "美國太空總署建立商業衛星資料評估框架 科技把關讓商業影像成可信科學資源",
-    "en": "NASA Builds a Commercial Satellite Data Assessment Framework, Using Technology Checks to Turn Commercial Imagery into a Trusted Scientific Resource"
+    "zh": "歐盟回應美國空襲古巴 呼籲最大克制與迅速降溫",
+    "en": "EU Responds to US Strikes on Cuba, Calling for Maximum Restraint and Rapid De-escalation"
    },
    "summary": {
-    "zh": "美國國家航空暨太空總署說明其商業衛星資料取得計畫（CSDA）如何評估商業衛星資料：商業影像具更高空間解析度、更多光譜波段與更頻繁、可調度的觀測能力，該計畫以研究人員主導的標準化流程，獨立評估資料品質、可用性、可及性與科學效用，並已與夥伴建立光學與合成孔徑雷達資料的聯合評估框架與準則。",
-    "en": "NASA explains how its Commercial Satellite Data Acquisition (CSDA) Program evaluates commercial satellite data: commercial imagery offers higher spatial resolution, more spectral bands and more frequent, taskable observations, and the programme uses a standardised, researcher-led process to assess data quality, usability, accessibility and scientific utility independently, with joint assessment guidelines already produced for optical and synthetic aperture radar data."
+    "zh": "歐洲聯盟執行委員會主席馮德萊恩12月28日在布魯塞爾發表聲明表示，歐盟正密切關注美國對古巴發動軍事打擊後的情勢，呼籲各方保持最大克制、迅速降溫，並尊重國際法。這是繼美國總統川普宣稱美軍摧毀哈瓦那港軍事設施後，歐洲方面層級最高的公開回應，也顯示美古衝突正牽動跨大西洋盟友的立場協調。",
+    "en": "European Commission President Ursula von der Leyen said in a Brussels statement on December 28 that the EU is actively monitoring the situation in Cuba after the US military strikes, calling for maximum restraint, rapid de-escalation and respect for international law. It is the most senior European response since President Trump claimed US forces destroyed military facilities at Havana's port, signalling transatlantic coordination over the crisis."
    },
    "content": {
-    "zh": "美國國家航空暨太空總署表示，該署的地球觀測衛星提供全球首創、開放且經驗證的資料，是地球系統科學與應用任務的骨幹；同時，商業衛星資料能以更高空間解析度、獨特的光譜波段組合、更頻繁的觀測、可調度的拍攝與近即時取得等能力，補強監測、預測與應變地球動態系統的能量。為探索商業資料的潛力，該署設立商業衛星資料取得計畫（CSDA），提供經嚴格評估的商業資料授權使用。\n\n在評估方法上，該計畫與夥伴共同建立「聯合地球觀測任務品質評估框架」，已產出光學與合成孔徑雷達資料的評估準則，檢視資料產品文件、輻射與幾何精度及穩定性等項目，確保各評估團隊作法一致。美國國家航空暨太空總署強調，透明是計畫核心：透過標準化、由研究人員主導的獨立評估，商業資料得以轉化為可信的科學資源，加速科學發現、擴大商業能力的使用，並強化機構與研究社群之間的合作。",
-    "en": "NASA says its fleet of Earth-observing satellites delivers global, first-of-its-kind observations with open, validated data that form the backbone of its Earth system science and applications, while commercial satellite data can augment that capacity with higher spatial resolution, unique spectral band combinations, more frequent and taskable observations and flexible, near-real-time access. To explore that potential, the agency established the Commercial Satellite Data Acquisition (CSDA) Program, which provides licensed access to rigorously assessed commercial data.\n\nIts assessment work is built with partners through the Joint Earth Observation Mission Quality Assessment Framework, which has produced guidelines for optical and synthetic aperture radar data, examining provider documentation and radiometric and geometric accuracy and stability so evaluations stay consistent across teams. NASA stresses that transparency is fundamental: through a standardised, researcher-led evaluation process, CSDA provides independent assessments of quality, usability, accessibility and scientific utility, transforming commercial observations into a trusted scientific resource, accelerating discovery and strengthening collaboration across agencies and research communities."
+    "zh": "歐洲聯盟執行委員會12月28日發布主席馮德萊恩的聲明指出，美國對古巴發動軍事打擊後，歐盟正積極監測當地情勢發展，並呼籲最大程度的克制、迅速降溫，以及對國際法的尊重。聲明未直接譴責美方行動，但以降溫與國際法為基調，反映歐洲盟友對加勒比海軍事衝突擴大的憂慮。\n\n這起事件源於美國總統川普宣稱美軍精準打擊並摧毀哈瓦那港的軍事設施，消息一度衝擊全球市場風險情緒。歐盟的回應使美古對峙成為跨大西洋共同面對的外交課題，後續各方是否接受降溫呼籲，將影響能源與航運市場的風險定價。",
+    "en": "In a December 28 statement, Commission President Ursula von der Leyen said the EU is actively monitoring the situation in Cuba after the US military strikes and called for maximum restraint, rapid de-escalation and respect for international law. The statement did not directly condemn the US action, but its emphasis on de-escalation and international law reflects European allies' concern that the Caribbean conflict could widen.\n\nThe crisis began when President Trump claimed US forces had carried out precision strikes destroying military facilities at Havana's port, a shock that briefly rattled global markets. The EU response makes the standoff a shared transatlantic diplomatic problem, and whether the parties heed the call will shape risk pricing in energy and shipping markets."
    },
    "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-    "author": "NASA",
-    "publishedAt": "2026-12-28T23:25:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "eu_commission",
+    "name": "European Commission",
+    "zh": "歐洲聯盟執行委員會",
+    "en": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+    "author": "",
+    "publishedAt": "2026-12-28T23:10:48+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    "license": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
+    "attribution": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
+    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -383,50 +383,50 @@
   },
   {
    "id": "2026-12-29-8",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "sourceIndex": 8,
+   "sourceId": "state_dept",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "無人機威脅是各國軍事基地共同課題，英國以限制空域與法律授權強化基地安全，透過國防安全政策與反無人機科技市場傳導，可供台灣檢視軍事設施周邊空域管制與無人機管理規範；台灣同樣面臨無人機騷擾與安全風險，英國作法是具體的政策對照。",
-    "en": "Hostile drones are a shared concern for military bases worldwide; Britain's use of restricted airspace and legal powers transmits through defence security policy and the counter-drone technology market, offering Taiwan a reference for reviewing airspace controls around military sites and drone management rules, as Taiwan faces similar drone harassment and security risks."
+    "zh": "美國推動的生物研究安全規範若成為國際標準，將透過全球科研治理與生技供應鏈傳導，影響台灣生技產業與學術實驗室的安全管理要求；美英國防工業整合深化，也牽動印太安全合作架構下台灣國防產業的合作環境。",
+    "en": "If US-driven biological-research safety rules become international norms, they will transmit through global research governance and biotech supply chains to the compliance expected of Taiwan's biotech firms and laboratories; deeper US-UK defence-industrial integration also shapes the cooperation environment for Taiwan's defence industry within Indo-Pacific security frameworks."
    },
-   "publishedAt": "2026-12-24T18:59:00+08:00",
+   "publishedAt": "2026-12-24T00:33:24+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "英國155處國防設施設反無人機禁區 未經許可闖入屬違法 安全防護全面升級",
-    "en": "UK Creates Anti-Drone Zones over 155 Defence Sites, Making Unauthorised Entry an Offence as Security Protection Is Upgraded"
+    "zh": "美國國務院赴日內瓦推生物安全 並深化美英國防工業合作",
+    "en": "US State Department Advances Biological Security in Geneva and Deepens Defence-Industrial Cooperation with the UK"
    },
    "summary": {
-    "zh": "英國國防部12月24日宣布，全英155處國防設施即日起新設限制空域「反無人機禁區」：無人機未經許可進入將觸犯國家安全法，基地人員可立即採取行動、必要時以武力摧毀無人機；加上2月已設禁區的44處設施，英國最敏感的國防據點全數納入保護，2027年將進一步擴大。",
-    "en": "The UK Ministry of Defence announced on December 24 that restricted-airspace 'anti-drone zones' take effect over 155 defence sites: drones entering without permission will commit an offence under the National Security Act, and personnel may act immediately, including destroying a drone by force if necessary. Together with 44 sites covered in February, all of the UK's most sensitive defence sites are now protected, with further expansion planned in 2027."
+    "zh": "美國國務院12月23日表示，主管軍備管制與國際安全的次卿迪南諾於12月12日至19日訪問日內瓦與倫敦，推動第14292號行政命令所定的生物研究安全與保全政策，並深化美英在反恐、國防整合與國防工業上的合作。此行顯示美國正把生物安全納入軍備管制議程，並同步鞏固與英國的國防產業鏈結。",
+    "en": "The US State Department said on December 23 that Under Secretary for Arms Control and International Security Thomas G. DiNanno travelled to Geneva and London from December 12 to 19 to advance Executive Order 14292 on improving the safety and security of biological research, and to deepen US-UK cooperation on counterterrorism, defence integration and the defence industry — folding biosecurity into the arms-control agenda."
    },
    "content": {
-    "zh": "英國國防部表示，新設的「反無人機禁區」12月24日生效，涵蓋155處國防部與產業設施；任何無人機未經許可進入禁區，將構成國家安全法下的罪行，基地人員獲授權可立即採取行動，必要時包括以武力摧毀無人機。加上今年2月已對44處設施實施的限制空域，英國最敏感的國防據點如今全數設有禁區，政府並已規劃2027年將措施進一步擴展至更多國防設施。新權力來自12月生效的武裝部隊法相關規定，專門反無人機單位如皇家空軍團，長期以快速哨兵系統等先進能力守護敏感據點。\n\n武裝部隊大臣表示，流氓與潛在敵意無人機對全英國防設施安全的威脅日益增加，新措施讓守護基地的人員有明確的法律依據與快速處置的權力。國防部也特別在平安夜給予耶誕老人豁免，允許其自由穿越新的限制空域、不受反制措施影響，為嚴肅的安全政策添上一筆節慶幽默。",
-    "en": "The Ministry of Defence says the new anti-drone zones, effective December 24, cover 155 Ministry of Defence and industry sites; any drone entering without permission commits an offence under the National Security Act, and personnel are permitted to take immediate action, including destroying the drone with force if necessary. Combined with restricted airspace introduced over 44 sites in February, all of Defence's most sensitive sites now have zones, with planning under way to expand the measures across the defence estate in 2027. The powers follow new provisions in the Armed Forces Act that became law in December, while specialist counter-drone units such as the RAF Regiment have long defended sensitive sites with systems such as Rapid Sentry.\n\nThe Minister for the Armed Forces said rogue and potentially hostile drones pose an increasing threat to defence sites across the UK, and that the measures give personnel defending bases clarity and the power to act rapidly. As the measures took effect on Christmas Eve, the ministry also granted Father Christmas a special exemption to transit the new restricted airspace without facing countermeasures — a festive touch to a serious security policy."
+    "zh": "美國國務院發言人辦公室發布說明指出，主管軍備管制與國際安全的次卿迪南諾12月12日至19日前往日內瓦與倫敦。在日內瓦，他推動川普總統第14292號行政命令「提升生物研究安全與保全」的政策目標，將高風險生物研究的安全管理納入國際軍備管制與安全議程。\n\n在倫敦行程中，迪南諾與英方深化反恐、國防整合與國防工業合作。國務院表示，此行同時服務兩條軸線：一是防範生物技術被誤用或武器化的國際規範，二是強化美英兩國國防產業的協同，兩者都是美國當前安全政策的重點方向。",
+    "en": "According to the State Department, Under Secretary Thomas G. DiNanno visited Geneva and London from December 12 to 19. In Geneva he advanced Executive Order 14292, 'Improving the Safety and Security of Biological Research', bringing the management of high-risk biological research into the international arms-control and security agenda.\n\nIn London, DiNanno worked to deepen US-UK cooperation on counterterrorism, defence integration and defence-industrial collaboration. The department framed the trip around two tracks: international norms against the misuse or weaponisation of biotechnology, and tighter coordination between the two countries' defence industries."
    },
    "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
-    "author": "",
-    "publishedAt": "2026-12-24T18:59:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "state_dept",
+    "name": "U.S. Department of State",
+    "zh": "美國國務院",
+    "en": "U.S. Department of State",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+    "author": "Office of the Spokesman",
+    "publishedAt": "2026-12-24T00:33:24+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://www.state.gov/copyright-information"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -436,50 +436,50 @@
   },
   {
    "id": "2026-12-29-9",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "sourceIndex": 9,
+   "sourceId": "treasury",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://home.treasury.gov/news/press-releases/sb0721/",
    "zone": "international",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "英國流感活動降至中度、呼吸道融合病毒仍處高檔，透過國際疫情監測與旅遊流動傳導，提醒計畫赴英的台灣旅客與留學生注意呼吸道疾病風險；台灣同處冬季呼吸道傳染病流行季，英國的週報監測與分齡住院觀察，也可對照台灣疾管署的疫情判讀與疫苗接種提醒。",
-    "en": "With UK flu activity easing to moderate levels while respiratory syncytial virus remains high, the data transmits through international disease surveillance and travel flows, reminding Taiwanese tourists and students heading to Britain of respiratory disease risks; Taiwan is in its own winter respiratory season, and the UK weekly surveillance offers a comparison for Taiwan's own disease monitoring and vaccination reminders."
+    "zh": "美元穩定幣是台灣投資人與業者廣泛持有的數位資產，美國聯邦與州級監管框架的成形，透過全球數位資產市場與跨境支付傳導，影響台灣業者的合規成本與產品設計；金融監督管理委員會研議中的虛擬資產與穩定幣監理，也常以美國制度為重要參照。",
+    "en": "US-dollar stablecoins are widely held by Taiwanese investors and firms, so the maturing US federal-state framework transmits through global digital-asset markets and cross-border payments to local compliance costs and product design; Taiwan's financial regulator also treats the US regime as a key reference for its own virtual-asset and stablecoin rules."
    },
-   "publishedAt": "2026-12-24T22:00:00+08:00",
+   "publishedAt": "2026-12-23T08:00:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "英國冬季病毒監測 流感降至中度流行 呼吸道疾病仍多 健康防護不可鬆懈",
-    "en": "UK Winter Virus Surveillance: Flu Eases to Moderate Levels while Respiratory Disease Stays Common, and Health Protection Remains Essential"
+    "zh": "美國財政部發布穩定幣法案最終規則 州級監管銜接聯邦框架",
+    "en": "US Treasury Issues Final Stablecoin Rule Linking State Regimes to the Federal Framework"
    },
    "summary": {
-    "zh": "英國健康安全署12月24日更新的冬季病毒週報顯示，第51週（12月14日至20日）流感活動下降、處於中度流行，新冠病毒活動下降、處於低度流行，呼吸道融合病毒活動上升、處於高檔，仍是兒童病房住院的常見原因；該署提醒，假期聚會與室內活動增加，呼吸道感染傳播機會也隨之上升。",
-    "en": "The UK Health Security Agency's weekly winter virus bulletin, updated on December 24, shows that in week 51 (December 14 to 20) influenza activity decreased and circulated at moderate levels, COVID-19 activity decreased to low levels, and respiratory syncytial virus activity increased to high levels, remaining a very common cause of children's ward admissions. The agency warns that holiday gatherings and more time indoors raise the chances of respiratory infections spreading."
+    "zh": "美國財政部12月23日發布《GENIUS法案》最終規則，訂定判斷各州穩定幣監管制度是否與聯邦框架「實質相似」的原則；依該法，流通規模在100億美元以下的支付穩定幣發行商，可選擇接受州級監管，前提是該州制度經認證與聯邦框架實質相似。既有持州執照的發行商可獲得最長12個月的過渡期安全港，在認證程序進行期間不中斷營運。",
+    "en": "The US Treasury issued a final rule under the GENIUS Act on December 23, setting principles for judging whether state stablecoin regimes are 'substantially similar' to the federal framework. Issuers with up to US$10 billion outstanding may choose state-level regulation if their state regime is certified as substantially similar, and existing state-licensed issuers receive a transitional safe harbor of up to twelve months while certification proceeds."
    },
    "content": {
-    "zh": "英國健康安全署的週報彙整流感、新冠病毒、呼吸道融合病毒與其他病毒的最新監測資料與公共衛生建議，並同步公布流感、新冠與呼吸道融合病毒監測報告，以及諾羅病毒與輪狀病毒監測報告。該署顧問流行病學家表示，最新監測顯示流感活動在過去一週持續下降、目前處於中度流行，新冠病毒活動也下降並維持低度，但呼吸道融合病毒仍是兒童病房住院非常常見的原因。\n\n該署提醒，邁入新年之際，無法預測流感在冬季剩餘月份將如何流行、哪一型病毒株會占主導；假期期間不同世代家人相聚、在室內停留的時間變長，都讓呼吸道感染更容易傳播。民眾若出現呼吸道症狀，應注意手部與呼吸道衛生、保持室內通風，並在人多擁擠處考慮佩戴口罩，以保護自己與高風險親友。",
-    "en": "The bulletin brings together the latest surveillance data and public-health advice for flu, COVID-19, respiratory syncytial virus and other viruses, alongside the weekly flu, COVID-19 and RSV surveillance report and the national norovirus and rotavirus reports. A consultant epidemiologist at the agency said flu activity has continued to decrease over the past week and is now circulating at moderate levels, COVID-19 activity has also decreased and remains low, but RSV remains very common as a cause of children's ward admissions.\n\nHeading into the New Year, the agency cautions that it cannot predict how flu will circulate or which strains will dominate over the rest of the winter, and that the holiday period brings more opportunities for respiratory infections to spread as different generations come together and spend more time indoors. People with respiratory symptoms are advised to practise hand and respiratory hygiene, keep indoor spaces ventilated and consider wearing a mask in crowded places to protect themselves and higher-risk family members."
+    "zh": "美國財政部發布新聞稿表示，這項最終規則推進《GENIUS法案》讓穩定幣發行商可在聯邦或州級監管路徑間選擇的目標，並確保既有業者平順銜接。規則建立了判斷州級制度是否與聯邦框架「實質相似」的廣泛原則；各州須依原則自我檢視後，向穩定幣認證審查委員會提交認證申請。\n\n依《GENIUS法案》，已發行流通總額在100億美元以下的支付穩定幣發行商，得選擇州級監管路徑。財政部並給予既有持州執照發行商最長12個月的過渡安全港，讓業者在認證程序完成前持續營運、不致中斷；財政部將另行宣布委員會開始受理認證的時間。",
+    "en": "The Treasury said the final rule advances the GENIUS Act's goal of letting stablecoin issuers pursue either a federal or a state regulatory pathway while ensuring a smooth transition for existing businesses. It establishes broad principles for determining whether a state regime is substantially similar to the federal framework; states review their regimes against the principles and then submit a certification to the Stablecoin Certification Review Committee.\n\nUnder the Act, payment-stablecoin issuers with consolidated outstanding issuance of up to US$10 billion may opt for state regulation. Existing state-licensed issuers may keep operating for up to twelve months while certification moves forward. Treasury said it will announce when the committee begins accepting certifications."
    },
    "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+    "id": "treasury",
+    "name": "U.S. Department of the Treasury",
+    "zh": "美國財政部",
+    "en": "U.S. Department of the Treasury",
+    "url": "https://home.treasury.gov/news/press-releases/sb0721/",
     "author": "",
-    "publishedAt": "2026-12-24T22:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "publishedAt": "2026-12-23T08:00:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    "license": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -489,50 +489,103 @@
   },
   {
    "id": "2026-12-29-10",
-   "sourceIndex": 7,
-   "sourceId": "global_voices",
-   "region": "GLOBAL",
-   "continent": "Asia",
-   "country": "India",
-   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "sourceIndex": 10,
+   "sourceId": "beehive",
+   "region": "NZ",
+   "continent": "Oceania",
+   "country": "New Zealand",
+   "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "印度索拉族以森林竹材手工製作傳統樂器、讓文化在日常生活中延續，透過原住民族文化保存的國際經驗傳導，與台灣原住民族的樂器、語言與文化傳承議題相通；台灣旅客與文化工作者赴印度交流時，這類社區文化資產也是認識當地社會的窗口。",
-    "en": "The Sora people's hand-made bamboo instrument, kept alive in everyday life, transmits through international experience in Indigenous cultural preservation, resonating with Taiwan's own Indigenous instrument, language and heritage work; for Taiwanese travellers and cultural workers engaging with India, such community heritage is also a window into local society."
+    "zh": "美國的貿易救濟與關稅工具正擴及盟友的農產品，透過對美貿易的不確定性傳導，提醒台灣對美出口業者——包括農產與食品加工——即使進口量不大也可能成為課稅對象，須提前評估關稅風險與市場分散。",
+    "en": "US trade-remedy and tariff tools are reaching even allies' farm goods; the uncertainty transmits to Taiwan's exporters to the US — including food and agricultural processors — showing that even small import volumes can be targeted, and that tariff risk and market diversification need early assessment."
    },
-   "publishedAt": "2026-12-25T08:00:00+08:00",
+   "publishedAt": "2026-12-24T08:11:16+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "印度索拉族竹笛承載社區文化 竹製樂器在日常生活中唱出森林的聲音",
-    "en": "India's Sora Bamboo Flute Carries Community Culture, as a Bamboo Instrument Sings the Forest's Voice in Daily Life"
+    "zh": "美國擬對紐西蘭羊肉加徵關稅 紐方稱失望並強調未傷害美產業",
+    "en": "US Tariff Recommendation on New Zealand Lamb Disappoints Wellington, Which Says Its Exports Do No Harm"
    },
    "summary": {
-    "zh": "全球之聲12月25日報導，印度東部奧里薩邦南部索拉族的傳統竹製管樂器「Tirudui ped」，以挖空的竹身、莎勒葉與植物樹脂手工製成，一側有5個以上音孔；它體型小、易攜帶，融入農民晨間散步、工作與返家路途的日常，而非只在節慶時取出，文化倡議者形容它像森林與村落彼此對話的「聲音」。",
-    "en": "Global Voices reported on December 25 on the Tirudui ped, a traditional bamboo wind instrument of the Sora people of southern Odisha in eastern India. Made from hollowed bamboo joined with sal leaves and plant resin, with five or more holes on one side, the small, portable instrument is woven into farmers' morning walks, work and journeys home rather than kept only for festivals; a cultural activist describes its sound as a 'voice', as if the forest and the village were talking to one another."
+    "zh": "紐西蘭貿易暨投資部長麥克萊就美國國際貿易委員會建議對紐西蘭羊肉課徵關稅發表聲明，表示失望。紐西蘭2025年出口約3萬公噸羊肉到美國，其中約三分之二不受影響，其餘將在現行12.5%關稅之上再面臨約9.5%的加徵；麥克萊強調，紐西蘭羊肉並未傷害美國產業，反而協助培養了美國餐廳市場對高品質羊肉的需求。",
+    "en": "New Zealand Trade and Investment Minister Todd McClay said he was disappointed by the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb. New Zealand exported about 30,000 tonnes of lamb to the US in 2025; around two-thirds would be unaffected, while the rest would face an increase of about 9.5% on top of the existing 12.5% tariff. McClay argued New Zealand lamb is not harming the US industry and has helped grow restaurant demand for quality lamb."
    },
    "content": {
-    "zh": "全球之聲報導指出，Tirudui ped是印度東部奧里薩邦南部拉亞加達與加賈帕蒂地區索拉族原住民族的傳統樂器，常被誤認為一根簡單的竹棍，也容易與另一種竹與黃銅製成的Tarate、以及號角與黃銅製成的Sura Campet混淆；三者都是管樂器，但Tirudui ped以挖空的竹子製成，一側有5個以上的孔、另一側有1個孔，演奏者送氣入孔發出不同音高，音色絲滑柔和，彷彿反映竹材生長地的特質。製材同樣來自森林：莎勒葉用於接合竹節，也可使用植物樹脂。\n\n索拉族文化倡議者帕努埃爾・加曼戈表示，樂器由森林製成，音樂便承載森林的記憶；Tirudui ped不像鼓或小號那樣試圖壓過周圍聲響，而是漂浮在空氣中，如同森林、空地與村落彼此對話。這件樂器小巧易攜，因此融入日常生活：晨間散步、上工與返家途中都能吹奏，而不是被收起來只等節慶。報導認為，這類由社區材料製成、又回饋社區的簡單物件，正是文化在日常習慣中延續的方式。",
-    "en": "Global Voices reports that the Tirudui ped belongs to the Sora, an Indigenous people living mainly in the Rayagada and Gajapati districts of southern Odisha in eastern India. It can be mistaken for a simple bamboo stick, and listeners often confuse it with the Tarate, made of bamboo and brass, or the Sura Campet, made of horn and brass; all three are wind instruments, but the Tirudui ped is hollowed bamboo with five or more holes on one side and one on the other, producing a silky, mellow sound that seems to reflect the place where the bamboo grew. Its materials come from the forest: sal leaves join the bamboo sections, and plant resin can also be used.\n\nSora cultural activist Panuel Gamango explains that when an instrument is made from the forest, its music carries the memory of the forest; unlike a drum or trumpet, the Tirudui ped does not seek to dominate its surroundings but drifts through the air as if the forest, the open spaces and the village were talking with one another. Small and easy to carry, it is integrated into daily life — morning walks, work and the journey home — rather than stored away for festivals alone. The report presents it as an object whose materials and sounds are sourced from, and given back to, the local community: culture carried in a community's habits."
+    "zh": "紐西蘭貿易暨投資部長麥克萊發表聲明，對美國國際貿易委員會建議對紐西蘭羊肉課徵關稅表示失望。依紐方說法，紐西蘭2025年出口約3萬公噸羊肉至美國，以此數量估算，約三分之二的出口量不會受到影響，其餘部分將面臨約9.5%的關稅加徵，疊加在羊肉現行12.5%的關稅之上。\n\n麥克萊表示，紐西蘭羊肉並未傷害美國產業；相反地，紐西蘭的出口協助培養了美國餐廳消費者對高品質羊肉的需求與市場。紐方後續如何與美方交涉，將是觀察美國貿易救濟措施如何對待小型盟友供應國的案例。",
+    "en": "Trade and Investment Minister Todd McClay said the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb was disappointing. On 2025 volumes of about 30,000 tonnes exported to the US, roughly two-thirds would not be affected; the remainder would face a tariff increase of around 9.5%, on top of the 12.5% tariff lamb already faces.\n\nMcClay said New Zealand lamb is not harming the US industry; instead, New Zealand exports have helped grow consumer demand for high-quality lamb in US restaurants and supermarkets. How Wellington engages Washington next will be a closely watched case of how US trade remedies treat small allied suppliers."
    },
    "source": {
-    "id": "global_voices",
-    "name": "Global Voices",
-    "zh": "全球之聲",
-    "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
-    "author": "Abhishek Kumar Dash",
-    "publishedAt": "2026-12-25T08:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "紐西蘭政府",
+    "en": "New Zealand Government (Beehive)",
+    "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+    "author": "beehive.govt.nz",
+    "publishedAt": "2026-12-24T08:11:16+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
-    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
+    "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
+    "licenseUrl": "https://www.beehive.govt.nz/copyright"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-11",
+   "sourceIndex": 11,
+   "sourceId": "mlit",
+   "region": "JP",
+   "continent": "Asia",
+   "country": "Japan",
+   "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "元旦連假是台灣民眾赴日旅遊的高峰，日本跨年大雪可能造成航班、鐵路與高速公路中斷，透過旅遊交通與航空貨運傳導，直接影響赴日台灣旅客的行程安排與日本航線物流，旅客需預留彈性並留意最新交通資訊。",
+    "en": "The New Year holiday is peak season for Taiwanese travel to Japan; heavy snow there could disrupt flights, railways and expressways, transmitting through travel and air-cargo channels to Taiwanese visitors' itineraries and Japan-route logistics, so travellers should build in flexibility and watch transport updates."
+   },
+   "publishedAt": "2026-12-28T08:00:00+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "日本跨年恐迎一週大雪 國土交通省警告交通中斷風險",
+    "en": "Japan Braces for a Week of Heavy Snow over New Year as Transport Ministry Warns of Disruption"
+   },
+   "summary": {
+    "zh": "日本國土交通省12月28日發表大雪因應說明指出，12月31日至1月1日低氣壓將快速發展並通過日本東方海面，之後約一週日本附近維持強烈冬季氣壓配置，北日本到西日本的日本海側將斷續降下大雪、積雪顯著增加，全國也可能出現惡劣天氣與大浪；降雪地區可能發生交通障礙與公共運輸延誤、停駛，正值新年返鄉與回程移動高峰，呼籲民眾留意最新氣象與交通資訊、避免非必要外出。",
+    "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism warned on December 28 that a rapidly developing low-pressure system will pass east of Japan from December 31 to January 1, followed by about a week of strong winter pressure patterns. Heavy snow is expected intermittently on the Sea of Japan side from northern to western Japan with substantial accumulation, alongside rough weather and high seas nationwide — raising risks of road closures and public-transport delays or suspensions during the New Year travel rush."
+   },
+   "content": {
+    "zh": "日本國土交通省12月28日發表「大雪に対する国土交通省発表」指出，低氣壓預計於12月31日至1月1日快速發展，通過本州南岸至日本東方海面，之後日本附近將維持約一週的強烈冬季型氣壓配置，強烈寒氣持續流入。元旦之後約一週，北日本到西日本的日本海側為中心，將斷續降雪並形成大雪，積雪量可能相當可觀；受低氣壓與冬季氣壓配置影響，全國也可能出現惡劣天氣與海上大浪。\n\n國土交通省提醒，預報降雪地區可能因雪造成交通障礙，公共運輸也可能延誤或停駛，新年期間自返鄉地回程的人流移動恐受影響，呼籲民眾留意最新氣象與交通資訊、避免非必要外出；必須開車時應裝妥雪胎與雪鏈，大雪時高速公路與平行國道可能同時封閉，需配合廣域繞道。",
+    "en": "In its December 28 announcement, the transport ministry said a low-pressure system is expected to develop rapidly from December 31 to January 1 as it moves from south of Honshu into the sea east of Japan, after which a strong winter pressure pattern will bring intense cold air for about a week. From the New Year onward, intermittent heavy snow is forecast mainly along the Sea of Japan side from northern to western Japan, with considerable accumulation, plus stormy weather and high seas nationwide.\n\nThe ministry warned of snow-related road disruption and possible delays or suspensions of public transport during the New Year return rush, urging people to follow the latest weather and transport information and to avoid non-essential outings. Drivers who must travel should fit winter tyres and carry chains, and expressways and parallel national roads may close simultaneously, requiring wide detours."
+   },
+   "source": {
+    "id": "mlit",
+    "name": "日本國土交通省",
+    "zh": "日本國土交通省",
+    "en": "Ministry of Land, Infrastructure, Transport and Tourism, Japan",
+    "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+    "author": "",
+    "publishedAt": "2026-12-28T08:00:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "status": "verified",
+    "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
+    "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
+    "licenseUrl": "https://www.mlit.go.jp/link.html"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -544,49 +597,49 @@
  "stories": [
   {
    "id": "2026-12-29-1",
-   "sourceIndex": 13,
+   "sourceIndex": 1,
    "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "冷氣團挾帶水氣南下，中部以北氣溫可能下探11度、局部低於10度，心臟疾病與腦血管疾病每年奪走台灣約3萬5000名民眾性命；氣溫驟降直接影響台灣三高族群、長輩與心血管疾病患者的健康風險，保暖與辨識救命警訊是每位民眾的日常防護。",
-    "en": "A cold air mass with moisture is moving south, with temperatures in central and northern Taiwan possibly dropping to 11 degrees Celsius and below 10 in places; heart and cerebrovascular diseases claim about 35,000 lives in Taiwan each year, and sudden cold directly raises the health risk for people with hypertension, high blood sugar or high cholesterol, older adults and cardiovascular patients."
+    "zh": "癌症連續多年居國人死因首位，新發癌症人數與發生率變化直接關係台灣民眾的篩檢與就醫安排；6項公費癌篩的資格與利用，影響每位符合資格民眾的早期發現機會。",
+    "en": "Cancer has long been Taiwan's leading cause of death, so changes in new cases and incidence directly affect screening and care decisions; eligibility for the six publicly funded cancer screenings shapes every eligible resident's chance of early detection."
    },
-   "publishedAt": "2026-12-25T10:30:00+08:00",
+   "publishedAt": "2026-12-29T10:17:00+08:00",
    "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
+    "zh": "健康與社會",
+    "en": "Health & society"
    },
    "title": {
-    "zh": "寒流冷氣團南下氣溫驟降 衛福部提護心4招守護心血管健康",
-    "en": "Cold Surge Brings a Sharp Temperature Drop as a Cold Air Mass Moves South; Health Ministry Offers Four Heart-Protection Tips for Cardiovascular Health"
+    "zh": "最新癌症登記報告出爐 新發癌症13萬9113人 發生率近3年首度下降",
+    "en": "Latest Cancer Registry Report: 139,113 New Cases as Incidence Falls for the First Time in Three Years"
    },
    "summary": {
-    "zh": "衛生福利部國民健康署依據114年國人死因統計指出，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人性命；適逢連假冷氣團挾帶水氣南下，北部、東半部轉濕冷，國民健康署提出抗寒「護心4招」，提醒三高族群、心血管疾病患者及長輩提高警覺。",
-    "en": "Citing 2025 cause-of-death statistics, the Health Promotion Administration notes that heart disease and cerebrovascular disease rank second and fourth among Taiwan's top ten causes of death, claiming about 35,000 lives a year. With a cold air mass bringing moisture south over the holiday weekend and the north and east turning wet and cold, the agency offers four heart-protection tips and urges people with the 'three highs', cardiovascular patients and older adults to stay alert."
+    "zh": "衛生福利部國民健康署12月29日公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人，但全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降；新發人數以肺癌、大腸癌及女性乳癌居前3位，國民健康署提醒善用6項公費癌症篩檢、早期發現早期治療。",
+    "en": "Taiwan's Health Promotion Administration released the 2024 cancer registry report on December 29: 139,113 new cancer cases, 1,062 more than in 2023, while the age-standardised incidence rate fell 1.2% to 327.4 per 100,000 — the first decline in three years. Lung, colorectal and female breast cancers topped the list, and the agency urged the public to use the six publicly funded screening programmes for early detection."
    },
    "content": {
-    "zh": "衛生福利部表示，依據114年國人死因統計，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人的性命，尤其氣溫驟降時，容易增加心血管疾病發作風險。國民健康署提醒三高（高血壓、高血糖、高血脂）族群、心血管疾病患者及長輩務必提高警覺。依據中央氣象署天氣預報，12月25日起適逢3天連假，冷氣團挾帶水氣南下，北部、東半部轉濕冷，週末中部以北氣溫可能下探11度、局部地區甚至可能低於10度；冷暖交替與氣溫驟降易造成血管收縮、血壓升高，增加急性心肌梗塞及腦中風的發生風險。\n\n國民健康署提供抗寒「護心4招」，協助民眾降低低溫對心血管健康的影響：從日常保暖穿搭、沐浴防溫差、定期健檢及健檢數據上傳追蹤，到辨識救命警訊，及早做好預防。民眾若出現胸悶、胸痛、呼吸困難或臉部表情不對稱、單側肢體無力等警訊，應儘速就醫，把握黃金治療時間。",
-    "en": "The ministry says heart disease and cerebrovascular disease ranked second and fourth among the top ten causes of death in 2025, claiming about 35,000 lives a year, and that sudden temperature drops raise the risk of cardiovascular episodes. The Health Promotion Administration urges people with high blood pressure, high blood sugar or high cholesterol, cardiovascular patients and older adults to be especially careful. According to the Central Weather Administration forecast, a cold air mass carrying moisture moved south from December 25 over a three-day holiday, turning the north and east wet and cold, with temperatures in central and northern areas possibly falling to 11 degrees Celsius and below 10 in places; sharp temperature swings constrict blood vessels and raise blood pressure, increasing the risk of acute myocardial infarction and stroke.\n\nThe agency's four heart-protection tips cover everyday warm clothing, avoiding temperature shocks when bathing, regular health checks with uploaded results for follow-up, and recognising life-saving warning signs early. Anyone experiencing chest tightness or pain, breathing difficulty, facial asymmetry or one-sided limb weakness should seek medical care immediately to catch the golden treatment window."
+    "zh": "衛生福利部國民健康署公布113年癌症登記報告，新發生癌症人數為13萬9113人，較112年增加1062人；全癌症標準化發生率為每10萬人口327.4人，較112年減少3.9人、下降1.2%，是近3年首度下降。全癌症發生年齡中位數為65歲，發生較早的癌別包括口腔癌60歲、女性乳癌58歲、子宮體癌57歲及甲狀腺癌50歲。\n\n十大癌症新發生人數依序為肺癌、大腸癌、女性乳癌、攝護腺癌、肝癌、口腔癌、甲狀腺癌、皮膚癌、胃癌等。國民健康署提醒，癌症初期多無明顯症狀，政府提供6項公費癌症篩檢，符合資格者應定期篩檢，早期發現、早期治療，存活率較高。",
+    "en": "The Health Promotion Administration's 2024 registry recorded 139,113 new cancer cases, up 1,062 from 2023, while the standardised incidence rate eased to 327.4 per 100,000, down 3.9 or 1.2% — the first decline in three years. The median age at diagnosis was 65, with oral cancer (60), female breast cancer (58), uterine cancer (57) and thyroid cancer (50) striking earlier.\n\nLung, colorectal and female breast cancers led the top-ten list, followed by prostate, liver, oral, thyroid, skin and stomach cancers. The agency stressed that early cancer often has no obvious symptoms and urged everyone eligible for the six publicly funded screening programmes to get checked regularly, since early detection raises survival rates."
    },
    "source": {
     "id": "mohw",
     "name": "衛生福利部",
     "zh": "衛生福利部",
     "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+    "url": "https://www.mohw.gov.tw/cp-16-88905-1.html",
     "author": "國民健康署",
-    "publishedAt": "2026-12-25T10:30:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "publishedAt": "2026-12-29T10:17:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -597,49 +650,49 @@
   },
   {
    "id": "2026-12-29-2",
-   "sourceIndex": 13,
+   "sourceIndex": 2,
    "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
    "zone": "taiwan",
-   "importance": 5,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "疾管署評估中國新疆中東呼吸症候群疫情對台灣整體風險為低，但已將新疆旅遊疫情建議提升至第一級注意，並強化邊境檢疫與醫療院所感染管制；冬季流感等呼吸道疾病正在流行，台灣民眾出國旅遊與日常防疫都直接受影響。",
-    "en": "The Taiwan Centers for Disease Control assesses the overall risk to Taiwan from the MERS cases in Xinjiang, China, as low, but has raised its travel notice for Xinjiang to Level 1 Watch and stepped up border quarantine and hospital infection control; with influenza and other respiratory diseases circulating in winter, the guidance directly affects Taiwanese travellers and everyday disease prevention."
+    "zh": "病歷跨院互通讓台灣民眾轉院、跨層級就醫時不必重複檢查與攜帶紙本病歷，直接影響就醫連續性與醫療品質，是全民健保數位基礎建設的關鍵一步。",
+    "en": "Interoperable medical records spare Taiwanese patients repeat tests and paper files when moving between hospitals, directly affecting continuity and quality of care — a key step in the digital foundations of the national health system."
    },
-   "publishedAt": "2026-12-24T13:52:00+08:00",
+   "publishedAt": "2026-12-29T09:30:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
    },
    "title": {
-    "zh": "中國北方就醫人潮與流感疫情有關 疾管署澄清非中東呼吸症候群疫情 守護民眾健康",
-    "en": "Northern China's Hospital Crowds Are Linked to Influenza, Not a MERS Outbreak, the Taiwan CDC Clarifies to Protect Public Health"
+    "zh": "醫院病歷跨層級跨體系互通 衛福部發表快速醫療互通資源中台成果",
+    "en": "Hospital Records Now Flow Across Tiers and Systems as Health Ministry Unveils FHIR Interoperability Platform"
    },
    "summary": {
-    "zh": "疾病管制署12月24日表示，近日媒體及社群流傳中國北方多地醫院就醫人潮增加、引發對中東呼吸症候群冠狀病毒感染症（MERS）疫情的疑慮，依國際疫情監測資料，中國已進入冬季呼吸道傳染病流行季，主要流行病原體為流感病毒，尚無證據顯示與MERS疫情有關；中國新疆3例MERS確定病例感染源仍待調查，我國迄今無確診病例。",
-    "en": "The Taiwan Centers for Disease Control said on December 24 that reports of growing hospital crowds in northern China, which had fuelled fears of a Middle East respiratory syndrome (MERS) outbreak, reflect China's winter respiratory-disease season, dominated by influenza, with no evidence linking the crowds to MERS. Three confirmed MERS cases in Xinjiang are still under investigation for their source, and Taiwan has recorded no cases."
+    "zh": "衛生福利部12月29日舉辦跨院病歷互通發表會，宣布以快速醫療互通資源（FHIR）國際標準建立的中台架構，已從3家醫學中心先行驗證，擴大到區域醫院與地區醫院等不同層級與體系；透過衛福部首創的「FHIR Box」整合資料轉換、儲存與交換，醫院無須全面更換既有資訊系統，即可依共同標準交換病歷，邁向國家級數位健康基礎建設。",
+    "en": "The Ministry of Health and Welfare showcased cross-hospital record interoperability on December 29. Built on the international FHIR standard, its platform has expanded from a three-medical-centre pilot to regional and district hospitals across different systems. Its 'FHIR Box' bundles data conversion, storage and exchange so hospitals can share records to a common standard without replacing their existing systems."
    },
    "content": {
-    "zh": "疾病管制署表示，依據中國疾控中心第50週（12月7日至13日）監測資料，中國呼吸道疫情現處高峰，檢出以流感病毒最多（41.6%），其中約八成為A型H1N1，其次為人類間質肺炎病毒、鼻病毒、副流感病毒與呼吸道細胞融合病毒等；中國北方省份流感陽性率為41.9%，南方為33.7%，南北疫情仍在上升。有關中國MERS疫情，目前公布之確定病例仍為新疆維吾爾自治區烏魯木齊市3例（其中1例死亡），共匡列367名接觸者，尚未發現續發病例；疾管署指出，MERS病毒基礎再生數約為0.2至0.8，人際傳播能力有限，世界衛生組織評估全球公共衛生風險為中度，目前不建議採取國際交通限制。\n\n疾管署說明，我國迄今尚無MERS本土或境外移入確診病例，評估此次疫情對我國整體風險為低，但已將中國新疆之國際旅遊疫情建議提升至第一級「注意」，並持續強化邊境檢疫、疑似病例監測、實驗室檢驗及醫療院所感染管制。國內第50週類流感及新冠門急診就診分別為9萬489人次及1167人次，疫情處相對低點呈持平趨勢。疾管署提醒，民眾出入人潮擁擠場所建議佩戴口罩，符合公費流感及新冠疫苗接種資格者請儘速接種；前往新疆或中東等地區應避免接觸駱駝，返國後14天內如出現發燒、咳嗽等症狀，請佩戴口罩儘速就醫並主動告知旅遊史。",
-    "en": "The agency says China's respiratory outbreak is at its peak, with influenza the most detected pathogen at 41.6 percent — about 80 percent of it influenza A H1N1 — followed by human metapneumovirus, rhinovirus, parainfluenza and respiratory syncytial virus; flu positivity stood at 41.9 percent in northern provinces and 33.7 percent in the south and was still rising. The confirmed MERS cases remain three in Urumqi, Xinjiang, including one death, with 367 contacts traced and no secondary cases found so far. With a basic reproduction number of roughly 0.2 to 0.8, MERS spreads between people only in a limited way; the World Health Organization rates the global public-health risk as moderate and does not currently recommend international travel restrictions.\n\nTaiwan has recorded no local or imported MERS cases, and the agency rates the overall risk to Taiwan as low, but it has raised the travel notice for Xinjiang to Level 1 'Watch' and continues to strengthen border quarantine, case surveillance, laboratory testing and hospital infection control. Domestically, influenza-like illness and COVID-19 outpatient and emergency visits in week 50 were 90,489 and 1,167 respectively, holding at a relatively low, flat level. The agency advises masks in crowded places, prompt flu and COVID-19 vaccination for those eligible for public funding, avoiding contact with camels when travelling to Xinjiang or the Middle East, and seeking care promptly with a travel history declared if fever or cough develops within 14 days of returning."
+    "zh": "衛生福利部舉辦跨院病歷互通發表會，指出臺灣推動電子病歷互通，已從去年的3家醫學中心先行驗證，擴及跨層級、跨體系醫院，透過共同的資料標準與技術架構，讓不同醫院的病歷資料能正確轉換、交換與運用，民眾跨院就醫時醫療資訊接得上、服務更連續。衛福部首創「FHIR Box」概念，整合資料轉換、儲存與交換功能。\n\n衛福部次長莊人祥表示，今年進一步納入區域醫院層級的衛福部臺北醫院、地區醫院層級的員榮醫院驗證，確認不同規模與資訊架構的醫院，都能在共同標準下交換病歷。醫院無須全面更換原有資訊系統，即可逐步提升互通能力，讓互通從示範驗證走向國家級數位健康基礎建設。",
+    "en": "Taiwan's health ministry said its FHIR-based platform has grown from last year's three-medical-centre pilot to hospitals of different tiers and systems, letting records be converted, exchanged and used accurately under shared standards so care stays continuous when patients move between hospitals. Its 'FHIR Box' integrates conversion, storage and exchange, linking health-data, health-rules and health-application spaces.\n\nDeputy Minister Jhuang Ren-Hsiang said this year's validation adds Taipei Hospital at regional level and Yuan Rong Hospital at district level, confirming that hospitals of different sizes and IT architectures can exchange records under the standard — without replacing their existing systems — as interoperability moves from pilot toward national digital-health infrastructure."
    },
    "source": {
     "id": "mohw",
     "name": "衛生福利部",
     "zh": "衛生福利部",
     "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
-    "author": "疾病管制署",
-    "publishedAt": "2026-12-24T13:52:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "url": "https://www.mohw.gov.tw/cp-16-88903-1.html",
+    "author": "",
+    "publishedAt": "2026-12-29T09:30:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈衛福部推動醫院病歷跨層級、跨體系互通 發表會展現智慧應用落地新願景〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -650,50 +703,50 @@
   },
   {
    "id": "2026-12-29-3",
-   "sourceIndex": 15,
-   "sourceId": "moa",
+   "sourceIndex": 3,
+   "sourceId": "mol",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+   "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
    "zone": "taiwan",
    "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "2027年1月1日起全國全面禁止廚餘養豬且無展延規劃，直接影響台灣養豬業者的飼料成本與轉型進度、廚餘去化管道與非洲豬瘟防疫；循環原料飼料工廠陸續設置，也牽動台灣飼料供應與消費者餐桌上的豬肉安全。",
-    "en": "The nationwide ban on feeding food waste to pigs from January 1, 2027, with no extension planned, directly affects Taiwanese pig farmers' feed costs and transition progress, food-waste disposal channels and African swine fever prevention; new recycled-ingredient feed plants also bear on Taiwan's feed supply and the safety of pork on consumers' tables."
+    "zh": "友善照顧職場標章與配套修法，直接關係台灣勞工能否兼顧育兒與照顧長輩：產假、陪產檢假與托育補助的變化，影響雙薪家庭與中小企業的人力安排。",
+    "en": "The family-care workplace label and accompanying reforms directly affect whether Taiwanese workers can balance jobs with caring for children and elderly parents; changes to maternity leave, paternity leave and childcare subsidies shape both dual-income families and small-business staffing."
    },
-   "publishedAt": "2026-12-24T00:00:00+08:00",
+   "publishedAt": "2026-12-29T00:31:04+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "養豬轉型進入最後階段 2027年起全面禁止廚餘養豬 農業防疫與糧食安全再升級",
-    "en": "Pig Farming Transition Enters Its Final Stage: Food-Waste Feeding to Be Fully Banned from 2027, Upgrading Farm Disease Prevention and Food Security"
+    "zh": "友善家庭照顧職場標章2027年1月啟動 產假延長與托育補助同步加碼",
+    "en": "Family-Friendly Workplace Label Launches in January 2027 with Longer Maternity Leave and Bigger Childcare Subsidies"
    },
    "summary": {
-    "zh": "農業部12月24日於行政院院會報告廚餘養豬轉型進度：為降低非洲豬瘟傳播風險，自2027年1月1日起全國全面禁止廚餘養豬，並無展延規劃；第一階段轉型補助已全數撥款至養豬戶，240場已裝設監控設備的養豬場持續申請第二階段補助，循環原料飼料工廠預計自2026年底至2027年間陸續完成設置。",
-    "en": "The Ministry of Agriculture reported to the Executive Yuan on December 24 that, to cut the risk of African swine fever, feeding food waste to pigs will be banned nationwide from January 1, 2027, with no extension planned. First-stage transition subsidies have been fully disbursed, 240 farms fitted with monitoring equipment are applying for second-stage support, and recycled-ingredient feed plants are expected to be completed from late 2026 into 2027."
+    "zh": "勞動部宣布全國性「友善家庭照顧職場標章」將於2027年1月正式啟動，透過認證與獎勵鼓勵企業提供優於法令的家庭支持制度；配套方面，2027年起將修法延長產假至14週、婚假與陪產檢假增至14日，並補助育兒減工時不扣薪，企業托育升級方案則把托兒設施營運補助加碼至150萬元，協助勞工兼顧工作與家庭照顧。",
+    "en": "The Ministry of Labor announced that a national 'family-friendly caregiving workplace' label will formally launch in January 2027, using certification and incentives to encourage employers to go beyond statutory family-support measures. From 2027, maternity leave will be extended to 14 weeks, wedding and paternity-related leave raised to 14 days, reduced-hours childcare will be subsidised without pay cuts, and operating subsidies for workplace childcare facilities will rise to NT$1.5 million."
    },
    "content": {
-    "zh": "農業部表示，為降低非洲豬瘟疫病傳播風險，政府已明定自2027年1月1日起全國全面禁止廚餘養豬，後續將持續透過轉型補助、輔導措施及跨部會合作，加速協助養豬業者轉用飼料，並同步推動循環原料飼料產業發展，兼顧動物防疫、產業轉型及資源循環利用。在轉型輔導方面，2026年辦理第一階段轉型補助，協助養豬場逐步轉用飼料，目前已全數撥款至養豬戶；另針對已裝設廚餘蒸煮溫度及影像即時監控設備、且符合相關規定的240場養豬場，持續加強輔導申請第二階段轉型補助，並督導地方政府加強稽查及輔導，確保政策如期落實。\n\n在循環原料飼料方面，農業部已完成相關配套法規及管理規範修訂，並輔導業者設置循環原料飼料工廠，目前已有多家業者規劃設置，預計自2026年底至2027年間陸續完成，可提供符合規定之循環原料飼料。農業部也從育種改良、飼料配方研發、品牌行銷等多面向提升黑豬產業競爭力。農業部強調，全面禁止廚餘養豬為既定政策，並無展延規劃，後續將防杜違規使用廚餘餵飼豬隻，朝「配合飼料為主、循環原料飼料為輔」的方向，推動國內養豬產業安全、穩健轉型。",
-    "en": "To reduce the risk of African swine fever, the government has set a nationwide ban on food-waste pig feeding from January 1, 2027, and will keep using subsidies, coaching and cross-agency cooperation to move farmers onto feed while building a recycled-ingredient feed industry that balances disease prevention, industrial transition and resource recycling. First-stage subsidies in 2026 have been fully paid out to pig farmers, and 240 farms that have installed cooking-temperature and live-image monitoring equipment are being coached to apply for second-stage support, with local governments stepping up inspection and guidance so the policy lands on schedule.\n\nSupporting rules and management standards for turning recycled ingredients into feed have been revised, and several companies are planning feed plants expected to come online from late 2026 into 2027, supplying compliant, traceable recycled-ingredient feed. The ministry is also lifting the black-pig sector's competitiveness through breeding, feed-formula research and brand marketing. It stresses the ban is settled policy with no extension planned, and that enforcement will stop illegal food-waste feeding as the industry shifts toward compound feed first and recycled-ingredient feed second, for a safe and steady transition."
+    "zh": "勞動部舉辦「友善家庭照顧職場標章啟動記者會」，由政務次長黃玲娜與全國商業總會、企業及婦女團體代表共同宣示，政府跨部會攜手企業推動友善家庭照顧職場，透過標章認證及獎勵措施，引導企業完善家庭支持制度。勞動部表示，勞工同時肩負育兒與照顧長輩責任，不應被迫在工作與家庭間二選一；今年推動的彈性育嬰留停，男性申請占近半數，顯示制度彈性有助翻轉性別分工。\n\n勞動部並預告2027年起的多項配套：修法延長產假至14週、婚假與陪產檢假增至14日、補助育兒減工時不扣薪及職代與替代人力；「企業托育升級方案」則加碼托兒設施營運補助至150萬元，並擴大專業人力補助，作為支持企業與勞工家庭照顧需求的後盾。",
+    "en": "At the launch press conference, Deputy Minister Huang Ling-Na joined business and women's-group representatives to present the label, which will certify and reward employers whose family-support measures exceed legal requirements. The ministry noted that men now account for nearly half of applicants under this year's flexible parental-leave scheme, suggesting flexibility can shift the gender division of care work.\n\nFrom 2027, supporting measures include extending maternity leave to 14 weeks by law, raising wedding and paternity-related leave to 14 days, subsidising reduced working hours for childcare without pay cuts, and funding substitute staff. A workplace childcare upgrade scheme raises facility operating subsidies to NT$1.5 million and expands professional-staff support."
    },
    "source": {
-    "id": "moa",
-    "name": "農業部",
-    "zh": "農業部",
-    "en": "Ministry of Agriculture",
-    "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
-    "author": "畜牧司",
-    "publishedAt": "2026-12-24T00:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "mol",
+    "name": "勞動部",
+    "zh": "勞動部",
+    "en": "Ministry of Labor",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+    "author": "",
+    "publishedAt": "2026-12-29T00:31:04+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
-    "attribution": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
-    "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827"
+    "license": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
+    "attribution": "資料來源：勞動部（2026）〈職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」116年1月正式啟動〉，依勞動部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫（僅取事實）",
+    "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -703,49 +756,49 @@
   },
   {
    "id": "2026-12-29-4",
-   "sourceIndex": 16,
-   "sourceId": "nstc",
+   "sourceIndex": 4,
+   "sourceId": "tw_ey",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
    "zone": "taiwan",
    "importance": 3,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "國科會與加拿大自然科學暨工程研究委員會共同補助5件雙邊研究計畫，直接影響台灣研究團隊的國際合作機會與科技研發資源；補助經費核定後將復文申請單位，參與學者可藉跨國合作提升台灣在國際學術網絡中的能見度。",
-    "en": "The National Science and Technology Council and Canada's Natural Sciences and Engineering Research Council will jointly fund five bilateral research projects, directly affecting Taiwanese research teams' international collaboration opportunities and science and technology resources; grant amounts will be confirmed to applicant institutions, raising Taiwan's visibility in international academic networks."
+    "zh": "原住民族政策牽動台灣部落的土地、碳匯收益、運動人才培育與文化資產保存，跨部會推動成果直接影響原住民族群的權益與在地經濟。",
+    "en": "Indigenous policy shapes land use, carbon-sink income, sports-talent development and cultural-heritage preservation in Taiwan's Indigenous communities, so cross-ministry progress directly affects their rights and local economies."
    },
-   "publishedAt": "2026-12-22T15:00:00+08:00",
+   "publishedAt": "2026-12-28T19:22:03+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
+    "zh": "文化與生活",
+    "en": "Culture & life"
    },
    "title": {
-    "zh": "臺加科技雙邊協議國際研究計畫核定 共同補助5件計畫 深化跨國科技合作",
-    "en": "Taiwan-Canada Technology Bilateral Agreement Approves Five Joint International Research Projects, Deepening Cross-Border Technology Cooperation"
+    "zh": "原住民族基本法推動會聚焦竹林碳匯 運動人才與文化資產三面向",
+    "en": "Indigenous Peoples Basic Law Council Focuses on Bamboo Carbon Sinks, Sports Talent and Cultural Heritage"
    },
    "summary": {
-    "zh": "國家科學及技術委員會公告，本年度與加拿大自然科學暨工程研究委員會（NSERC）依雙邊協議共同補助5件國際合作研究計畫，核定補助名單已公布；補助經費將另行核定後，復文至各申請單位。",
-    "en": "The National Science and Technology Council announced that it and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five international collaborative research projects this year under their bilateral agreement, with the approved list now published; funding amounts will be confirmed separately to each applicant institution."
+    "zh": "行政院副院長鄭麗君12月28日主持行政院原住民族基本法推動會第18次委員會議，聽取農業部部落參與竹林經營及自然碳匯、原住民族委員會運動人才育成方案、文化部文化資產保護機制等3項報告；鄭麗君表示，三案呼應原住民族發展的產業、人才與文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值並傳承族群文化。",
+    "en": "Vice Premier Cheng Li-chiun chaired the 18th meeting of the Executive Yuan's Indigenous Peoples Basic Law promotion council on December 28, hearing reports on tribal bamboo-forest management and natural carbon sinks, an Indigenous sports-talent programme, and cultural-heritage protection. She said the three tracks — industry, talent and culture — should connect traditional forest stewardship with Taiwan's net-zero transition while creating local economic value."
    },
    "content": {
-    "zh": "國家科學及技術委員會科教發展及國際合作處公告「臺加（NSTC-NSERC）雙邊協議國際研究計畫核定補助名單」：本年度國科會與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件計畫，核定補助名單如公告附檔；補助經費另行核定後，將復文至申請單位。臺加雙邊協議是國科會推動雙邊與多邊國際科技合作的一環，透過與夥伴國研究資助機構共同出資，讓兩國研究團隊就共同議題展開合作研究。\n\n國科會長期透過雙邊協議擴充加值、國際合作加值等機制，支持國內學者與各國團隊合作，並補助國內專家學者與研究生出席國際學術會議、國內舉辦國際學術研討會等交流活動。此次臺加共同補助名單核定後，獲補助團隊可依核定經費展開跨國研究，成果有助於台灣研究能量與國際學術網絡的連結。",
-    "en": "The council's Department of International Cooperation and Science Education published the approved list for the Taiwan-Canada (NSTC-NSERC) bilateral-agreement international research projects: this year the two councils will jointly fund five projects, with the list attached to the announcement, and funding amounts to be confirmed in writing to applicant institutions once decided. The bilateral agreement is part of the council's wider bilateral and multilateral science and technology cooperation, in which funding agencies in both countries co-finance joint research by their teams.\n\nThe council has long supported Taiwanese scholars' international collaboration through bilateral add-on and international-cooperation mechanisms, alongside grants for attending conferences abroad and hosting international symposia at home. With the joint Taiwan-Canada list approved, the funded teams can begin cross-border research once budgets are confirmed, linking Taiwan's research capacity more closely to international academic networks."
+    "zh": "行政院副院長鄭麗君主持「行政院原住民族基本法推動會」第18次委員會議，聽取農業部「部落參與竹林經營及自然碳匯推動成果」、原住民族委員會「原住民族運動人才育成方案」及文化部「原住民族文化資產保護機制推動情形」等3項報告案。鄭麗君表示，三項報告呼應原住民族發展的產業、人才及文化三大面向，期盼讓部落守護山林的傳統智慧接軌國家淨零轉型，同時創造在地經濟價值。\n\n鄭麗君指出，推動會是落實《原住民族基本法》最重要的院級跨部會平臺，前次會議已確立由推動會接續總統府原住民族歷史正義與轉型正義委員會的工作。她也期盼讓原住民族孩子的運動天賦被看見、培育成優秀運動人才，並讓族群記憶與文化永續傳承。",
+    "en": "Vice Premier Cheng Li-chiun chaired the council's 18th meeting, which reviewed the agriculture ministry's work on tribal participation in bamboo-forest management and natural carbon sinks, the Council of Indigenous Peoples' sports-talent cultivation plan, and the culture ministry's heritage-protection mechanism. She said the three reports map to the industry, talent and culture pillars of Indigenous development, and that cross-ministry cooperation should link traditional forest stewardship to the net-zero transition and local income.\n\nCheng noted the council is the Executive Yuan's top cross-ministry platform for implementing the Indigenous Peoples Basic Law, and that it has taken over the work of the Presidential Office's Indigenous historical-justice and transitional-justice committee. She expressed hope that Indigenous children's athletic talent will be spotted and nurtured, and that community memory and culture will be passed on."
    },
    "source": {
-    "id": "nstc",
-    "name": "國家科學及技術委員會",
-    "zh": "國家科學及技術委員會",
-    "en": "National Science and Technology Council",
-    "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
-    "author": "科教發展及國際合作處",
-    "publishedAt": "2026-12-22T15:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "tw_ey",
+    "name": "行政院",
+    "zh": "行政院",
+    "en": "Executive Yuan",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f6876647-799f-4661-917a-5437f07555a7",
+    "author": "行政院",
+    "publishedAt": "2026-12-28T19:22:03+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：行政院（2026）〈主持原住民族基本法推動會 鄭副院長：推動部落參與竹林碳匯、育成原民運動人才與保護文化資產 跨部會打造多元共融臺灣〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -756,49 +809,49 @@
   },
   {
    "id": "2026-12-29-5",
-   "sourceIndex": 14,
-   "sourceId": "moe",
+   "sourceIndex": 5,
+   "sourceId": "cbc",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
    "zone": "taiwan",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "食農教育示範學校與區域支持網絡串聯全台學校、地方農業與社區，直接影響台灣學生認識食物來源、珍惜食物與健康飲食的習慣；鳳山老城飲食文化走讀等做法，也讓家庭餐桌與在地文化連結，延伸到台灣民眾的日常生活。",
-    "en": "The food-and-agriculture education demonstration schools and regional support networks link schools, local farming and communities across Taiwan, directly shaping how Taiwanese students understand where food comes from, value food and eat healthily; walks through Fengshan's old-town food culture also connect family tables with local culture in everyday life."
+    "zh": "中央銀行12月升息後調整準備金乙戶利率，反映銀行存款利率水準，牽動台灣金融機構資金成本與後續存放款利率訂價，與民眾存款利息和貸款成本的走向相關。",
+    "en": "After December's rate hike, the central bank's adjustment of reserve-account interest mirrors banks' deposit rates and feeds into funding costs and future deposit and loan pricing — relevant to savers' interest and borrowers' costs in Taiwan."
    },
-   "publishedAt": "2026-12-26T15:50:00+08:00",
+   "publishedAt": "2026-12-28T08:00:00+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "從地方農業到飲食文化 教育部國教署攜手在地夥伴深化食農教育與生活學習",
-    "en": "From Local Agriculture to Food Culture: The K-12 Education Administration Deepens Food and Farming Education and Everyday Life Learning with Local Partners"
+    "zh": "中央銀行調整準備金乙戶利率 活期來源年息0.867% 定期來源1.583%",
+    "en": "Central Bank Adjusts Reserve Account Rates: 0.867% for Demand-Deposit Portion, 1.583% for Time-Deposit Portion"
    },
    "summary": {
-    "zh": "教育部國教署委請國立清華大學辦理食農教育示範學校與區域支持網絡計畫，12月26日由國立中山大學在高雄辦理「食農同行」成果分享活動，結合食農教育論壇與鳳山老城飲食文化走讀；國教署表示，推動食農教育是培養學生健康飲食、珍惜食物、認同在地文化及關懷環境的素養。",
-    "en": "The K-12 Education Administration commissioned National Tsing Hua University to run its food-and-agriculture education demonstration-school and regional support network programme; on December 26 National Sun Yat-sen University hosted a sharing event in Kaohsiung combining a forum with a food-culture walk through Fengshan's old town. The administration says the goal is to build students' healthy eating, food appreciation, local cultural identity and environmental care."
+    "zh": "中央銀行12月28日宣布，自即日起調整金融機構存放央行的準備金乙戶存款利率：源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。央行表示，12月17日理事會決議各項政策利率自12月18日起調升0.125個百分點，銀行業已因應調整存款牌告利率，本次調整是為反映銀行存款利率的調升。",
+    "en": "The central bank announced on December 28 that interest on banks' reserve (B) accounts held at the central bank is adjusted effective immediately: the portion sourced from demand deposits rises to 0.867% per annum and that from time deposits to 1.583%. The move follows the board's December 17 decision to raise policy rates by 0.125 percentage points from December 18, after which banks adjusted their posted deposit rates."
    },
    "content": {
-    "zh": "教育部國教署表示，一條水圳、一份便當、一座傳統市場，都是貼近生活的食農教育教材。國教署委請國立清華大學辦理「115-116年食農教育示範學校與區域支持網絡計畫」，以學校為核心，串聯地方農業、社區及民間團體等資源，協助學校發展具在地特色的食農教育課程。國立中山大學12月26日在高雄市辦理「食農同行－從地方農業到飲食文化」成果分享活動，上午於大東文化藝術中心舉行食農教育小論壇，分享高雄地區食農教育支持網絡的推動經驗與課程設計。\n\n下午活動以鳳山老城為戶外教室，走訪鳳山縣口廊帶、臺鐵便當工廠、曹公圳及中華街商圈，從水圳與地方農業發展、便當製作與飲食文化，到傳統商圈與居民日常生活，認識食物背後的生產、環境及文化脈絡；論壇也分享「回家好好吃飯合作專案」成果，從日常餐桌連結家庭、社區與地方產業。國教署表示，未來將持續透過示範學校及區域支持網絡，串聯學校、社區大學、在地農業及民間團體資源，讓食農教育從單次體驗走向持續性課程，從校園延伸至家庭與社區。",
-    "en": "A canal, a boxed meal and a traditional market are all food-and-agriculture teaching materials close to daily life, the administration says. Its 2026-2027 demonstration-school and regional support network programme, run by National Tsing Hua University, puts schools at the centre and links local agriculture, communities and civic groups so schools can build distinctive local courses. National Sun Yat-sen University's December 26 sharing event in Kaohsiung opened with a forum at the Dadong Arts Center on support-network experience and course design in the Kaohsiung area.\n\nIn the afternoon, Fengshan's old town became an outdoor classroom, with visits to the Fengshan county-gate corridor, a Taiwan Railways boxed-meal factory, the Caogong Canal and the Zhonghua Street shopping district, tracing food's production, environmental and cultural context from canals and farming to boxed meals and traditional markets. A 'going home to eat well' project also shared how family tables can link households, communities and local industries. The administration says it will keep using demonstration schools and regional networks to connect schools, community colleges, local agriculture and civic groups, moving food-and-agriculture education from one-off experiences toward sustained courses that extend from campus into families and communities."
+    "zh": "中央銀行發布新聞稿指出，本年12月17日理事會決議，各項政策利率自12月18日起分別調升0.125個百分點，銀行業已因應調整其存款牌告利率。為反映銀行存款利率之調升，自12月28日起，金融機構存放央行準備金乙戶存款（應提準備額的55%）的利率，源自活期性存款部分調整為年息0.867%，源自定期性存款部分調整為年息1.583%。\n\n央行並說明，源自外資新臺幣活期存款的準備金乙戶金額，仍依2010年12月30日的公告，全部不給付利息。本次調整屬升息後的配套利率校準，讓金融機構存放央行的準備金報酬與市場存款利率連動。",
+    "en": "In its press release, the central bank said its board resolved on December 17 to raise policy rates by 0.125 percentage points effective December 18, and banks have since adjusted their posted deposit rates. To reflect that increase, interest on reserve (B) accounts — 55% of required reserves — is set from December 28 at 0.867% per annum for the portion sourced from demand deposits and 1.583% for the portion sourced from time deposits.\n\nThe bank added that the portion sourced from foreign investors' New Taiwan dollar demand deposits will continue to earn no interest, under a 2010 announcement. The adjustment is a routine post-hike calibration aligning what banks earn on reserves with market deposit rates."
    },
    "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-26T15:50:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "cbc",
+    "name": "中央銀行",
+    "zh": "中央銀行",
+    "en": "Central Bank of the Republic of China (Taiwan)",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-198437-230f6-1.html",
+    "author": "",
+    "publishedAt": "2026-12-28T08:00:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：中央銀行（2026）〈自115年12月28日起調整金融機構存放本行準備金乙戶存款之利率〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -810,49 +863,49 @@
   {
    "id": "2026-12-29-6",
    "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "zone": "international",
-   "importance": 5,
+   "sourceId": "boca",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
+   "zone": "taiwan",
+   "importance": 4,
    "impact": {
-    "kind": "indirect",
+    "kind": "local",
     "relevant": true,
-    "zh": "阿提米絲協定已有79國簽署、約占全球40%的國家，協定的資料共享、互通性與軌道碎片減量規範透過太空外交與科技供應鏈傳導，牽動台灣太空產業參與國際月球合作的機會與規範環境；簽署國開放的科學酬載與立方衛星搭載機會，也顯示台灣所處的國際太空合作市場持續擴大。",
-    "en": "With 79 signatories covering about 40 percent of the world's nations, the Artemis Accords' norms on data sharing, interoperability and debris mitigation transmit through space diplomacy and the technology supply chain, bearing on Taiwan's space industry opportunities and regulatory environment in international lunar cooperation; the payload and CubeSat opportunities opened to signatories also show the international space-cooperation market around Taiwan keeps expanding."
+    "zh": "海外國人換發護照的線上管道暫停，直接影響旅居海外的台灣民眾辦證安排；領務局提供的駐外館處臨櫃與返國辦理等替代方式，是海外國人近期必須知道的資訊。",
+    "en": "With the online passport-renewal channel suspended, Taiwanese nationals living abroad must use overseas missions or apply after returning home — practical information that directly affects their travel-document plans."
    },
-   "publishedAt": "2026-12-29T04:58:00+08:00",
+   "publishedAt": "2026-12-29T09:43:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "阿提米絲協定簽署國達79國 太空外交邁向月球基地實踐 安全合作加速成形",
-    "en": "Artemis Accords Reach 79 Signatory Nations as Space Diplomacy Moves toward a Moon Base and Security Cooperation Takes Shape"
+    "zh": "海外線上申換護照暫停 數位發展部平臺調整海外連線機制",
+    "en": "Online Passport Renewal from Abroad Suspended as MyData Platform Adjusts Overseas Access"
    },
    "summary": {
-    "zh": "美國國家航空暨太空總署12月28日表示，2027年到來時，全球40%的國家將透過阿提米絲協定與該署合作，推動透明、和平、負責任且安全的太空探索；2026年共有20國簽署、創單年紀錄，年底總數達79國，哈薩克為最新簽署國，簽署國也已開始在月球基地計畫中實踐資料共享、互通性與碎片減量等10項原則。",
-    "en": "NASA said on December 28 that it will head into 2027 with 40 percent of the world's nations working with it through the Artemis Accords to advance transparent, peaceful, responsible and safe space exploration. A record 20 nations signed in 2026, bringing the total to 79 by year-end with Kazakhstan's signing in December, and partners have begun putting the ten principles — data sharing, interoperability and debris mitigation among them — into practice on the Moon Base programme."
+    "zh": "外交部領事事務局12月29日表示，配合數位發展部MyData平臺進行海外連線機制調整、現階段暫停國外網際網路連線使用，居住海外的國人暫時無法透過該平臺下載個人護照資料及完成身分驗證，因此無法使用外交部「有條件式線上申換護照」服務；海外國人如須換發護照，可就近向駐外館處臨櫃申辦，或持有效護照返國後向領務局辦理，系統恢復後將另行公告。",
+    "en": "The Bureau of Consular Affairs said on December 29 that, as the Ministry of Digital Affairs' MyData platform adjusts its overseas connection mechanism and suspends access from foreign IP addresses, nationals living abroad temporarily cannot download passport data or complete identity verification on the platform, and thus cannot use the conditional online passport-renewal service. They may instead apply in person at overseas missions or renew after returning to Taiwan."
    },
    "content": {
-    "zh": "美國國家航空暨太空總署指出，隨著哈薩克於12月簽署，2026年共有20個國家簽署阿提米絲協定、創下單年紀錄，簽署國總數達到79國，相當於全球40%的國家，也約占1967年外太空條約締約國的三分之二。2026年3月，美國國家航空暨太空總署在「點火」活動公布月球基地計畫，邀請所有簽署國參與，並開放各夥伴提出科學與技術示範酬載、搭載於2027年起的月球登陸器，以及在未來阿提米絲任務中發射立方衛星；阿根廷、德國、沙烏地阿拉伯與韓國的4顆立方衛星已隨阿提米絲2號升空。\n\n在實務合作上，2026年5月，美國國家航空暨太空總署、美國國務院與30國代表在秘魯利馬舉行第4屆阿提米絲協定工作坊，討論不干擾、互通性、科學資料共享與軌道碎片減量，並進行桌上演練；其後並舉辦開放科學線上工作坊系列與太空飛行生物研究設計訓練。副署長馬特・安德森表示，協定正從原則走向實踐，夥伴正把共同承諾轉化為互通性、資料共享、碎片減量與技術標準等實際能力，以安全有效地共同運作。",
-    "en": "With Kazakhstan signing in December, a record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 — about 40 percent of the world's nations and roughly two-thirds of the parties to the 1967 Outer Space Treaty. In March 2026 NASA announced its Moon Base plans at its Ignition event and invited all signatories to take part, opening opportunities to propose science and technology demonstration payloads for lunar landers from 2027 and to fly CubeSats on future Artemis missions; four CubeSats from Argentina, Germany, Saudi Arabia and South Korea have already flown aboard Artemis II.\n\nOn the practical side, NASA, the U.S. Department of State and representatives of 30 countries met in Lima, Peru, in May for the fourth Artemis Accords workshop, discussing non-interference, interoperability, scientific data sharing and orbital debris mitigation, with a tabletop exercise; an open-science virtual workshop series and training on designing biological investigations for spaceflight followed. Deputy Administrator Matt Anderson said the accords are moving from principles into practice, turning shared commitments into real capability through interoperability, data sharing, debris mitigation and technical standards for operating together safely."
+    "zh": "外交部領事事務局說明，MyData平臺系統刻正進行海外連線機制調整作業，現階段暫停國外IP連線使用，居住海外之國人無法透過該平臺下載個人護照資料，以及辦理身分驗證及授權帶入個人戶籍與護照資料，所以無法使用外交部「有條件式線上申換護照」服務。領務局表示，系統調整期間，居住海外的國人如須換發護照，可就近向我國駐外館處臨櫃申辦。\n\n領務局並指出，海外國人也可持尚有效期的護照或入國證明書以國人身分返國，再持國民身分證等應備文件向領務局或外交部各辦事處遞件辦理。領務局將持續與數位發展部聯繫，系統恢復海外連線後即公告周知。",
+    "en": "The Bureau of Consular Affairs explained that the MyData platform is adjusting its overseas connection mechanism and currently blocks access from foreign IP addresses, so nationals abroad cannot download their passport data, verify identity, or authorise the import of household and passport records — prerequisites for the conditional online passport-renewal service. During the adjustment, they can apply in person at Taiwan's overseas missions.\n\nAlternatively, nationals may return to Taiwan on a still-valid passport or an entry permit and apply at the bureau or foreign-ministry offices with their national ID card and other required documents. The bureau said it is coordinating with the digital ministry and will announce once overseas access is restored."
    },
    "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-    "author": "Elizabeth Shaw",
-    "publishedAt": "2026-12-29T04:58:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "boca",
+    "name": "外交部領事事務局",
+    "zh": "外交部領事事務局",
+    "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+    "url": "https://www.boca.gov.tw/cp-56-8368-0bb65-1.html",
+    "author": "",
+    "publishedAt": "2026-12-29T09:43:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    "license": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：外交部領事事務局（2026）〈配合數位發展部 MyData 平臺系統調整海外連線機制，國人在海外將暫無法使用外交部「有條件式線上申換護照」服務〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -862,50 +915,50 @@
   },
   {
    "id": "2026-12-29-7",
-   "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "sourceIndex": 7,
+   "sourceId": "eu_commission",
+   "region": "EU",
+   "continent": "Europe",
+   "country": "European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
    "zone": "international",
-   "importance": 4,
+   "importance": 5,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "商業衛星資料評估框架透過衛星遙測資料與太空科技供應鏈傳導，台灣的水利、農業與防災單位同樣採購與運用商業衛星影像監測河川、農地與災害；一套公開、標準化的資料品質評估方法，有助台灣使用者判斷商業衛星資料的可信度與採購規格。",
-    "en": "The commercial satellite data assessment framework transmits through satellite remote-sensing data flows and the space technology supply chain; Taiwan's water, agriculture and disaster agencies likewise buy and use commercial satellite imagery to monitor rivers, farmland and hazards, and a public, standardised quality-assessment method helps Taiwanese users judge commercial data's credibility and procurement specifications."
+    "zh": "美國對古巴的軍事打擊已牽動全球風險情緒與台灣股匯市波動，歐盟呼籲克制與降溫的後續發展，透過地緣政治風險與國際能源、航運市場傳導，影響台灣的出口訂單與物價環境；主要經濟體對軍事行動的國際法立場，也是台灣社會研判台海情勢時的重要參照。",
+    "en": "US strikes on Cuba have already moved global risk sentiment and Taiwan's markets; whether the EU's call for restraint cools the crisis will transmit through geopolitical risk, energy and shipping markets to Taiwan's exports and prices, and major economies' positions on the international-law questions are a reference point in Taiwan's own security debate."
    },
-   "publishedAt": "2026-12-28T23:25:00+08:00",
+   "publishedAt": "2026-12-28T23:10:48+08:00",
    "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "美國太空總署建立商業衛星資料評估框架 科技把關讓商業影像成可信科學資源",
-    "en": "NASA Builds a Commercial Satellite Data Assessment Framework, Using Technology Checks to Turn Commercial Imagery into a Trusted Scientific Resource"
+    "zh": "歐盟回應美國空襲古巴 呼籲最大克制與迅速降溫",
+    "en": "EU Responds to US Strikes on Cuba, Calling for Maximum Restraint and Rapid De-escalation"
    },
    "summary": {
-    "zh": "美國國家航空暨太空總署說明其商業衛星資料取得計畫（CSDA）如何評估商業衛星資料：商業影像具更高空間解析度、更多光譜波段與更頻繁、可調度的觀測能力，該計畫以研究人員主導的標準化流程，獨立評估資料品質、可用性、可及性與科學效用，並已與夥伴建立光學與合成孔徑雷達資料的聯合評估框架與準則。",
-    "en": "NASA explains how its Commercial Satellite Data Acquisition (CSDA) Program evaluates commercial satellite data: commercial imagery offers higher spatial resolution, more spectral bands and more frequent, taskable observations, and the programme uses a standardised, researcher-led process to assess data quality, usability, accessibility and scientific utility independently, with joint assessment guidelines already produced for optical and synthetic aperture radar data."
+    "zh": "歐洲聯盟執行委員會主席馮德萊恩12月28日在布魯塞爾發表聲明表示，歐盟正密切關注美國對古巴發動軍事打擊後的情勢，呼籲各方保持最大克制、迅速降溫，並尊重國際法。這是繼美國總統川普宣稱美軍摧毀哈瓦那港軍事設施後，歐洲方面層級最高的公開回應，也顯示美古衝突正牽動跨大西洋盟友的立場協調。",
+    "en": "European Commission President Ursula von der Leyen said in a Brussels statement on December 28 that the EU is actively monitoring the situation in Cuba after the US military strikes, calling for maximum restraint, rapid de-escalation and respect for international law. It is the most senior European response since President Trump claimed US forces destroyed military facilities at Havana's port, signalling transatlantic coordination over the crisis."
    },
    "content": {
-    "zh": "美國國家航空暨太空總署表示，該署的地球觀測衛星提供全球首創、開放且經驗證的資料，是地球系統科學與應用任務的骨幹；同時，商業衛星資料能以更高空間解析度、獨特的光譜波段組合、更頻繁的觀測、可調度的拍攝與近即時取得等能力，補強監測、預測與應變地球動態系統的能量。為探索商業資料的潛力，該署設立商業衛星資料取得計畫（CSDA），提供經嚴格評估的商業資料授權使用。\n\n在評估方法上，該計畫與夥伴共同建立「聯合地球觀測任務品質評估框架」，已產出光學與合成孔徑雷達資料的評估準則，檢視資料產品文件、輻射與幾何精度及穩定性等項目，確保各評估團隊作法一致。美國國家航空暨太空總署強調，透明是計畫核心：透過標準化、由研究人員主導的獨立評估，商業資料得以轉化為可信的科學資源，加速科學發現、擴大商業能力的使用，並強化機構與研究社群之間的合作。",
-    "en": "NASA says its fleet of Earth-observing satellites delivers global, first-of-its-kind observations with open, validated data that form the backbone of its Earth system science and applications, while commercial satellite data can augment that capacity with higher spatial resolution, unique spectral band combinations, more frequent and taskable observations and flexible, near-real-time access. To explore that potential, the agency established the Commercial Satellite Data Acquisition (CSDA) Program, which provides licensed access to rigorously assessed commercial data.\n\nIts assessment work is built with partners through the Joint Earth Observation Mission Quality Assessment Framework, which has produced guidelines for optical and synthetic aperture radar data, examining provider documentation and radiometric and geometric accuracy and stability so evaluations stay consistent across teams. NASA stresses that transparency is fundamental: through a standardised, researcher-led evaluation process, CSDA provides independent assessments of quality, usability, accessibility and scientific utility, transforming commercial observations into a trusted scientific resource, accelerating discovery and strengthening collaboration across agencies and research communities."
+    "zh": "歐洲聯盟執行委員會12月28日發布主席馮德萊恩的聲明指出，美國對古巴發動軍事打擊後，歐盟正積極監測當地情勢發展，並呼籲最大程度的克制、迅速降溫，以及對國際法的尊重。聲明未直接譴責美方行動，但以降溫與國際法為基調，反映歐洲盟友對加勒比海軍事衝突擴大的憂慮。\n\n這起事件源於美國總統川普宣稱美軍精準打擊並摧毀哈瓦那港的軍事設施，消息一度衝擊全球市場風險情緒。歐盟的回應使美古對峙成為跨大西洋共同面對的外交課題，後續各方是否接受降溫呼籲，將影響能源與航運市場的風險定價。",
+    "en": "In a December 28 statement, Commission President Ursula von der Leyen said the EU is actively monitoring the situation in Cuba after the US military strikes and called for maximum restraint, rapid de-escalation and respect for international law. The statement did not directly condemn the US action, but its emphasis on de-escalation and international law reflects European allies' concern that the Caribbean conflict could widen.\n\nThe crisis began when President Trump claimed US forces had carried out precision strikes destroying military facilities at Havana's port, a shock that briefly rattled global markets. The EU response makes the standoff a shared transatlantic diplomatic problem, and whether the parties heed the call will shape risk pricing in energy and shipping markets."
    },
    "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-    "author": "NASA",
-    "publishedAt": "2026-12-28T23:25:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "eu_commission",
+    "name": "European Commission",
+    "zh": "歐洲聯盟執行委員會",
+    "en": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+    "author": "",
+    "publishedAt": "2026-12-28T23:10:48+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    "license": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
+    "attribution": "Source: European Commission〈Statement by President von der Leyen on Cuba〉, CC BY 4.0 (third-party material excluded); summarised by TransBrief",
+    "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -915,50 +968,50 @@
   },
   {
    "id": "2026-12-29-8",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "sourceIndex": 8,
+   "sourceId": "state_dept",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
    "zone": "international",
-   "importance": 4,
+   "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "無人機威脅是各國軍事基地共同課題，英國以限制空域與法律授權強化基地安全，透過國防安全政策與反無人機科技市場傳導，可供台灣檢視軍事設施周邊空域管制與無人機管理規範；台灣同樣面臨無人機騷擾與安全風險，英國作法是具體的政策對照。",
-    "en": "Hostile drones are a shared concern for military bases worldwide; Britain's use of restricted airspace and legal powers transmits through defence security policy and the counter-drone technology market, offering Taiwan a reference for reviewing airspace controls around military sites and drone management rules, as Taiwan faces similar drone harassment and security risks."
+    "zh": "美國推動的生物研究安全規範若成為國際標準，將透過全球科研治理與生技供應鏈傳導，影響台灣生技產業與學術實驗室的安全管理要求；美英國防工業整合深化，也牽動印太安全合作架構下台灣國防產業的合作環境。",
+    "en": "If US-driven biological-research safety rules become international norms, they will transmit through global research governance and biotech supply chains to the compliance expected of Taiwan's biotech firms and laboratories; deeper US-UK defence-industrial integration also shapes the cooperation environment for Taiwan's defence industry within Indo-Pacific security frameworks."
    },
-   "publishedAt": "2026-12-24T18:59:00+08:00",
+   "publishedAt": "2026-12-24T00:33:24+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "英國155處國防設施設反無人機禁區 未經許可闖入屬違法 安全防護全面升級",
-    "en": "UK Creates Anti-Drone Zones over 155 Defence Sites, Making Unauthorised Entry an Offence as Security Protection Is Upgraded"
+    "zh": "美國國務院赴日內瓦推生物安全 並深化美英國防工業合作",
+    "en": "US State Department Advances Biological Security in Geneva and Deepens Defence-Industrial Cooperation with the UK"
    },
    "summary": {
-    "zh": "英國國防部12月24日宣布，全英155處國防設施即日起新設限制空域「反無人機禁區」：無人機未經許可進入將觸犯國家安全法，基地人員可立即採取行動、必要時以武力摧毀無人機；加上2月已設禁區的44處設施，英國最敏感的國防據點全數納入保護，2027年將進一步擴大。",
-    "en": "The UK Ministry of Defence announced on December 24 that restricted-airspace 'anti-drone zones' take effect over 155 defence sites: drones entering without permission will commit an offence under the National Security Act, and personnel may act immediately, including destroying a drone by force if necessary. Together with 44 sites covered in February, all of the UK's most sensitive defence sites are now protected, with further expansion planned in 2027."
+    "zh": "美國國務院12月23日表示，主管軍備管制與國際安全的次卿迪南諾於12月12日至19日訪問日內瓦與倫敦，推動第14292號行政命令所定的生物研究安全與保全政策，並深化美英在反恐、國防整合與國防工業上的合作。此行顯示美國正把生物安全納入軍備管制議程，並同步鞏固與英國的國防產業鏈結。",
+    "en": "The US State Department said on December 23 that Under Secretary for Arms Control and International Security Thomas G. DiNanno travelled to Geneva and London from December 12 to 19 to advance Executive Order 14292 on improving the safety and security of biological research, and to deepen US-UK cooperation on counterterrorism, defence integration and the defence industry — folding biosecurity into the arms-control agenda."
    },
    "content": {
-    "zh": "英國國防部表示，新設的「反無人機禁區」12月24日生效，涵蓋155處國防部與產業設施；任何無人機未經許可進入禁區，將構成國家安全法下的罪行，基地人員獲授權可立即採取行動，必要時包括以武力摧毀無人機。加上今年2月已對44處設施實施的限制空域，英國最敏感的國防據點如今全數設有禁區，政府並已規劃2027年將措施進一步擴展至更多國防設施。新權力來自12月生效的武裝部隊法相關規定，專門反無人機單位如皇家空軍團，長期以快速哨兵系統等先進能力守護敏感據點。\n\n武裝部隊大臣表示，流氓與潛在敵意無人機對全英國防設施安全的威脅日益增加，新措施讓守護基地的人員有明確的法律依據與快速處置的權力。國防部也特別在平安夜給予耶誕老人豁免，允許其自由穿越新的限制空域、不受反制措施影響，為嚴肅的安全政策添上一筆節慶幽默。",
-    "en": "The Ministry of Defence says the new anti-drone zones, effective December 24, cover 155 Ministry of Defence and industry sites; any drone entering without permission commits an offence under the National Security Act, and personnel are permitted to take immediate action, including destroying the drone with force if necessary. Combined with restricted airspace introduced over 44 sites in February, all of Defence's most sensitive sites now have zones, with planning under way to expand the measures across the defence estate in 2027. The powers follow new provisions in the Armed Forces Act that became law in December, while specialist counter-drone units such as the RAF Regiment have long defended sensitive sites with systems such as Rapid Sentry.\n\nThe Minister for the Armed Forces said rogue and potentially hostile drones pose an increasing threat to defence sites across the UK, and that the measures give personnel defending bases clarity and the power to act rapidly. As the measures took effect on Christmas Eve, the ministry also granted Father Christmas a special exemption to transit the new restricted airspace without facing countermeasures — a festive touch to a serious security policy."
+    "zh": "美國國務院發言人辦公室發布說明指出，主管軍備管制與國際安全的次卿迪南諾12月12日至19日前往日內瓦與倫敦。在日內瓦，他推動川普總統第14292號行政命令「提升生物研究安全與保全」的政策目標，將高風險生物研究的安全管理納入國際軍備管制與安全議程。\n\n在倫敦行程中，迪南諾與英方深化反恐、國防整合與國防工業合作。國務院表示，此行同時服務兩條軸線：一是防範生物技術被誤用或武器化的國際規範，二是強化美英兩國國防產業的協同，兩者都是美國當前安全政策的重點方向。",
+    "en": "According to the State Department, Under Secretary Thomas G. DiNanno visited Geneva and London from December 12 to 19. In Geneva he advanced Executive Order 14292, 'Improving the Safety and Security of Biological Research', bringing the management of high-risk biological research into the international arms-control and security agenda.\n\nIn London, DiNanno worked to deepen US-UK cooperation on counterterrorism, defence integration and defence-industrial collaboration. The department framed the trip around two tracks: international norms against the misuse or weaponisation of biotechnology, and tighter coordination between the two countries' defence industries."
    },
    "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
-    "author": "",
-    "publishedAt": "2026-12-24T18:59:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "state_dept",
+    "name": "U.S. Department of State",
+    "zh": "美國國務院",
+    "en": "U.S. Department of State",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+    "author": "Office of the Spokesman",
+    "publishedAt": "2026-12-24T00:33:24+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    "license": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: U.S. Department of State〈U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London〉, public domain (third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://www.state.gov/copyright-information"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -968,50 +1021,50 @@
   },
   {
    "id": "2026-12-29-9",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "sourceIndex": 9,
+   "sourceId": "treasury",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://home.treasury.gov/news/press-releases/sb0721/",
    "zone": "international",
-   "importance": 3,
+   "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "英國流感活動降至中度、呼吸道融合病毒仍處高檔，透過國際疫情監測與旅遊流動傳導，提醒計畫赴英的台灣旅客與留學生注意呼吸道疾病風險；台灣同處冬季呼吸道傳染病流行季，英國的週報監測與分齡住院觀察，也可對照台灣疾管署的疫情判讀與疫苗接種提醒。",
-    "en": "With UK flu activity easing to moderate levels while respiratory syncytial virus remains high, the data transmits through international disease surveillance and travel flows, reminding Taiwanese tourists and students heading to Britain of respiratory disease risks; Taiwan is in its own winter respiratory season, and the UK weekly surveillance offers a comparison for Taiwan's own disease monitoring and vaccination reminders."
+    "zh": "美元穩定幣是台灣投資人與業者廣泛持有的數位資產，美國聯邦與州級監管框架的成形，透過全球數位資產市場與跨境支付傳導，影響台灣業者的合規成本與產品設計；金融監督管理委員會研議中的虛擬資產與穩定幣監理，也常以美國制度為重要參照。",
+    "en": "US-dollar stablecoins are widely held by Taiwanese investors and firms, so the maturing US federal-state framework transmits through global digital-asset markets and cross-border payments to local compliance costs and product design; Taiwan's financial regulator also treats the US regime as a key reference for its own virtual-asset and stablecoin rules."
    },
-   "publishedAt": "2026-12-24T22:00:00+08:00",
+   "publishedAt": "2026-12-23T08:00:00+08:00",
    "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "英國冬季病毒監測 流感降至中度流行 呼吸道疾病仍多 健康防護不可鬆懈",
-    "en": "UK Winter Virus Surveillance: Flu Eases to Moderate Levels while Respiratory Disease Stays Common, and Health Protection Remains Essential"
+    "zh": "美國財政部發布穩定幣法案最終規則 州級監管銜接聯邦框架",
+    "en": "US Treasury Issues Final Stablecoin Rule Linking State Regimes to the Federal Framework"
    },
    "summary": {
-    "zh": "英國健康安全署12月24日更新的冬季病毒週報顯示，第51週（12月14日至20日）流感活動下降、處於中度流行，新冠病毒活動下降、處於低度流行，呼吸道融合病毒活動上升、處於高檔，仍是兒童病房住院的常見原因；該署提醒，假期聚會與室內活動增加，呼吸道感染傳播機會也隨之上升。",
-    "en": "The UK Health Security Agency's weekly winter virus bulletin, updated on December 24, shows that in week 51 (December 14 to 20) influenza activity decreased and circulated at moderate levels, COVID-19 activity decreased to low levels, and respiratory syncytial virus activity increased to high levels, remaining a very common cause of children's ward admissions. The agency warns that holiday gatherings and more time indoors raise the chances of respiratory infections spreading."
+    "zh": "美國財政部12月23日發布《GENIUS法案》最終規則，訂定判斷各州穩定幣監管制度是否與聯邦框架「實質相似」的原則；依該法，流通規模在100億美元以下的支付穩定幣發行商，可選擇接受州級監管，前提是該州制度經認證與聯邦框架實質相似。既有持州執照的發行商可獲得最長12個月的過渡期安全港，在認證程序進行期間不中斷營運。",
+    "en": "The US Treasury issued a final rule under the GENIUS Act on December 23, setting principles for judging whether state stablecoin regimes are 'substantially similar' to the federal framework. Issuers with up to US$10 billion outstanding may choose state-level regulation if their state regime is certified as substantially similar, and existing state-licensed issuers receive a transitional safe harbor of up to twelve months while certification proceeds."
    },
    "content": {
-    "zh": "英國健康安全署的週報彙整流感、新冠病毒、呼吸道融合病毒與其他病毒的最新監測資料與公共衛生建議，並同步公布流感、新冠與呼吸道融合病毒監測報告，以及諾羅病毒與輪狀病毒監測報告。該署顧問流行病學家表示，最新監測顯示流感活動在過去一週持續下降、目前處於中度流行，新冠病毒活動也下降並維持低度，但呼吸道融合病毒仍是兒童病房住院非常常見的原因。\n\n該署提醒，邁入新年之際，無法預測流感在冬季剩餘月份將如何流行、哪一型病毒株會占主導；假期期間不同世代家人相聚、在室內停留的時間變長，都讓呼吸道感染更容易傳播。民眾若出現呼吸道症狀，應注意手部與呼吸道衛生、保持室內通風，並在人多擁擠處考慮佩戴口罩，以保護自己與高風險親友。",
-    "en": "The bulletin brings together the latest surveillance data and public-health advice for flu, COVID-19, respiratory syncytial virus and other viruses, alongside the weekly flu, COVID-19 and RSV surveillance report and the national norovirus and rotavirus reports. A consultant epidemiologist at the agency said flu activity has continued to decrease over the past week and is now circulating at moderate levels, COVID-19 activity has also decreased and remains low, but RSV remains very common as a cause of children's ward admissions.\n\nHeading into the New Year, the agency cautions that it cannot predict how flu will circulate or which strains will dominate over the rest of the winter, and that the holiday period brings more opportunities for respiratory infections to spread as different generations come together and spend more time indoors. People with respiratory symptoms are advised to practise hand and respiratory hygiene, keep indoor spaces ventilated and consider wearing a mask in crowded places to protect themselves and higher-risk family members."
+    "zh": "美國財政部發布新聞稿表示，這項最終規則推進《GENIUS法案》讓穩定幣發行商可在聯邦或州級監管路徑間選擇的目標，並確保既有業者平順銜接。規則建立了判斷州級制度是否與聯邦框架「實質相似」的廣泛原則；各州須依原則自我檢視後，向穩定幣認證審查委員會提交認證申請。\n\n依《GENIUS法案》，已發行流通總額在100億美元以下的支付穩定幣發行商，得選擇州級監管路徑。財政部並給予既有持州執照發行商最長12個月的過渡安全港，讓業者在認證程序完成前持續營運、不致中斷；財政部將另行宣布委員會開始受理認證的時間。",
+    "en": "The Treasury said the final rule advances the GENIUS Act's goal of letting stablecoin issuers pursue either a federal or a state regulatory pathway while ensuring a smooth transition for existing businesses. It establishes broad principles for determining whether a state regime is substantially similar to the federal framework; states review their regimes against the principles and then submit a certification to the Stablecoin Certification Review Committee.\n\nUnder the Act, payment-stablecoin issuers with consolidated outstanding issuance of up to US$10 billion may opt for state regulation. Existing state-licensed issuers may keep operating for up to twelve months while certification moves forward. Treasury said it will announce when the committee begins accepting certifications."
    },
    "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+    "id": "treasury",
+    "name": "U.S. Department of the Treasury",
+    "zh": "美國財政部",
+    "en": "U.S. Department of the Treasury",
+    "url": "https://home.treasury.gov/news/press-releases/sb0721/",
     "author": "",
-    "publishedAt": "2026-12-24T22:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "publishedAt": "2026-12-23T08:00:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    "license": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1021,50 +1074,103 @@
   },
   {
    "id": "2026-12-29-10",
-   "sourceIndex": 7,
-   "sourceId": "global_voices",
-   "region": "GLOBAL",
-   "continent": "Asia",
-   "country": "India",
-   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "sourceIndex": 10,
+   "sourceId": "beehive",
+   "region": "NZ",
+   "continent": "Oceania",
+   "country": "New Zealand",
+   "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
    "zone": "international",
    "importance": 3,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "印度索拉族以森林竹材手工製作傳統樂器、讓文化在日常生活中延續，透過原住民族文化保存的國際經驗傳導，與台灣原住民族的樂器、語言與文化傳承議題相通；台灣旅客與文化工作者赴印度交流時，這類社區文化資產也是認識當地社會的窗口。",
-    "en": "The Sora people's hand-made bamboo instrument, kept alive in everyday life, transmits through international experience in Indigenous cultural preservation, resonating with Taiwan's own Indigenous instrument, language and heritage work; for Taiwanese travellers and cultural workers engaging with India, such community heritage is also a window into local society."
+    "zh": "美國的貿易救濟與關稅工具正擴及盟友的農產品，透過對美貿易的不確定性傳導，提醒台灣對美出口業者——包括農產與食品加工——即使進口量不大也可能成為課稅對象，須提前評估關稅風險與市場分散。",
+    "en": "US trade-remedy and tariff tools are reaching even allies' farm goods; the uncertainty transmits to Taiwan's exporters to the US — including food and agricultural processors — showing that even small import volumes can be targeted, and that tariff risk and market diversification need early assessment."
    },
-   "publishedAt": "2026-12-25T08:00:00+08:00",
+   "publishedAt": "2026-12-24T08:11:16+08:00",
    "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
+    "zh": "金融與貿易",
+    "en": "Finance & trade"
    },
    "title": {
-    "zh": "印度索拉族竹笛承載社區文化 竹製樂器在日常生活中唱出森林的聲音",
-    "en": "India's Sora Bamboo Flute Carries Community Culture, as a Bamboo Instrument Sings the Forest's Voice in Daily Life"
+    "zh": "美國擬對紐西蘭羊肉加徵關稅 紐方稱失望並強調未傷害美產業",
+    "en": "US Tariff Recommendation on New Zealand Lamb Disappoints Wellington, Which Says Its Exports Do No Harm"
    },
    "summary": {
-    "zh": "全球之聲12月25日報導，印度東部奧里薩邦南部索拉族的傳統竹製管樂器「Tirudui ped」，以挖空的竹身、莎勒葉與植物樹脂手工製成，一側有5個以上音孔；它體型小、易攜帶，融入農民晨間散步、工作與返家路途的日常，而非只在節慶時取出，文化倡議者形容它像森林與村落彼此對話的「聲音」。",
-    "en": "Global Voices reported on December 25 on the Tirudui ped, a traditional bamboo wind instrument of the Sora people of southern Odisha in eastern India. Made from hollowed bamboo joined with sal leaves and plant resin, with five or more holes on one side, the small, portable instrument is woven into farmers' morning walks, work and journeys home rather than kept only for festivals; a cultural activist describes its sound as a 'voice', as if the forest and the village were talking to one another."
+    "zh": "紐西蘭貿易暨投資部長麥克萊就美國國際貿易委員會建議對紐西蘭羊肉課徵關稅發表聲明，表示失望。紐西蘭2025年出口約3萬公噸羊肉到美國，其中約三分之二不受影響，其餘將在現行12.5%關稅之上再面臨約9.5%的加徵；麥克萊強調，紐西蘭羊肉並未傷害美國產業，反而協助培養了美國餐廳市場對高品質羊肉的需求。",
+    "en": "New Zealand Trade and Investment Minister Todd McClay said he was disappointed by the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb. New Zealand exported about 30,000 tonnes of lamb to the US in 2025; around two-thirds would be unaffected, while the rest would face an increase of about 9.5% on top of the existing 12.5% tariff. McClay argued New Zealand lamb is not harming the US industry and has helped grow restaurant demand for quality lamb."
    },
    "content": {
-    "zh": "全球之聲報導指出，Tirudui ped是印度東部奧里薩邦南部拉亞加達與加賈帕蒂地區索拉族原住民族的傳統樂器，常被誤認為一根簡單的竹棍，也容易與另一種竹與黃銅製成的Tarate、以及號角與黃銅製成的Sura Campet混淆；三者都是管樂器，但Tirudui ped以挖空的竹子製成，一側有5個以上的孔、另一側有1個孔，演奏者送氣入孔發出不同音高，音色絲滑柔和，彷彿反映竹材生長地的特質。製材同樣來自森林：莎勒葉用於接合竹節，也可使用植物樹脂。\n\n索拉族文化倡議者帕努埃爾・加曼戈表示，樂器由森林製成，音樂便承載森林的記憶；Tirudui ped不像鼓或小號那樣試圖壓過周圍聲響，而是漂浮在空氣中，如同森林、空地與村落彼此對話。這件樂器小巧易攜，因此融入日常生活：晨間散步、上工與返家途中都能吹奏，而不是被收起來只等節慶。報導認為，這類由社區材料製成、又回饋社區的簡單物件，正是文化在日常習慣中延續的方式。",
-    "en": "Global Voices reports that the Tirudui ped belongs to the Sora, an Indigenous people living mainly in the Rayagada and Gajapati districts of southern Odisha in eastern India. It can be mistaken for a simple bamboo stick, and listeners often confuse it with the Tarate, made of bamboo and brass, or the Sura Campet, made of horn and brass; all three are wind instruments, but the Tirudui ped is hollowed bamboo with five or more holes on one side and one on the other, producing a silky, mellow sound that seems to reflect the place where the bamboo grew. Its materials come from the forest: sal leaves join the bamboo sections, and plant resin can also be used.\n\nSora cultural activist Panuel Gamango explains that when an instrument is made from the forest, its music carries the memory of the forest; unlike a drum or trumpet, the Tirudui ped does not seek to dominate its surroundings but drifts through the air as if the forest, the open spaces and the village were talking with one another. Small and easy to carry, it is integrated into daily life — morning walks, work and the journey home — rather than stored away for festivals alone. The report presents it as an object whose materials and sounds are sourced from, and given back to, the local community: culture carried in a community's habits."
+    "zh": "紐西蘭貿易暨投資部長麥克萊發表聲明，對美國國際貿易委員會建議對紐西蘭羊肉課徵關稅表示失望。依紐方說法，紐西蘭2025年出口約3萬公噸羊肉至美國，以此數量估算，約三分之二的出口量不會受到影響，其餘部分將面臨約9.5%的關稅加徵，疊加在羊肉現行12.5%的關稅之上。\n\n麥克萊表示，紐西蘭羊肉並未傷害美國產業；相反地，紐西蘭的出口協助培養了美國餐廳消費者對高品質羊肉的需求與市場。紐方後續如何與美方交涉，將是觀察美國貿易救濟措施如何對待小型盟友供應國的案例。",
+    "en": "Trade and Investment Minister Todd McClay said the US International Trade Commission's recommendation to impose tariffs on New Zealand lamb was disappointing. On 2025 volumes of about 30,000 tonnes exported to the US, roughly two-thirds would not be affected; the remainder would face a tariff increase of around 9.5%, on top of the 12.5% tariff lamb already faces.\n\nMcClay said New Zealand lamb is not harming the US industry; instead, New Zealand exports have helped grow consumer demand for high-quality lamb in US restaurants and supermarkets. How Wellington engages Washington next will be a closely watched case of how US trade remedies treat small allied suppliers."
    },
    "source": {
-    "id": "global_voices",
-    "name": "Global Voices",
-    "zh": "全球之聲",
-    "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
-    "author": "Abhishek Kumar Dash",
-    "publishedAt": "2026-12-25T08:00:00+08:00",
-    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "id": "beehive",
+    "name": "Beehive (New Zealand Government)",
+    "zh": "紐西蘭政府",
+    "en": "New Zealand Government (Beehive)",
+    "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+    "author": "beehive.govt.nz",
+    "publishedAt": "2026-12-24T08:11:16+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
     "status": "verified",
-    "license": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
-    "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
+    "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉, Crown copyright (accurate reproduction with attribution); facts summarised and rewritten by TransBrief",
+    "licenseUrl": "https://www.beehive.govt.nz/copyright"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-11",
+   "sourceIndex": 11,
+   "sourceId": "mlit",
+   "region": "JP",
+   "continent": "Asia",
+   "country": "Japan",
+   "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "元旦連假是台灣民眾赴日旅遊的高峰，日本跨年大雪可能造成航班、鐵路與高速公路中斷，透過旅遊交通與航空貨運傳導，直接影響赴日台灣旅客的行程安排與日本航線物流，旅客需預留彈性並留意最新交通資訊。",
+    "en": "The New Year holiday is peak season for Taiwanese travel to Japan; heavy snow there could disrupt flights, railways and expressways, transmitting through travel and air-cargo channels to Taiwanese visitors' itineraries and Japan-route logistics, so travellers should build in flexibility and watch transport updates."
+   },
+   "publishedAt": "2026-12-28T08:00:00+08:00",
+   "category": {
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
+   },
+   "title": {
+    "zh": "日本跨年恐迎一週大雪 國土交通省警告交通中斷風險",
+    "en": "Japan Braces for a Week of Heavy Snow over New Year as Transport Ministry Warns of Disruption"
+   },
+   "summary": {
+    "zh": "日本國土交通省12月28日發表大雪因應說明指出，12月31日至1月1日低氣壓將快速發展並通過日本東方海面，之後約一週日本附近維持強烈冬季氣壓配置，北日本到西日本的日本海側將斷續降下大雪、積雪顯著增加，全國也可能出現惡劣天氣與大浪；降雪地區可能發生交通障礙與公共運輸延誤、停駛，正值新年返鄉與回程移動高峰，呼籲民眾留意最新氣象與交通資訊、避免非必要外出。",
+    "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism warned on December 28 that a rapidly developing low-pressure system will pass east of Japan from December 31 to January 1, followed by about a week of strong winter pressure patterns. Heavy snow is expected intermittently on the Sea of Japan side from northern to western Japan with substantial accumulation, alongside rough weather and high seas nationwide — raising risks of road closures and public-transport delays or suspensions during the New Year travel rush."
+   },
+   "content": {
+    "zh": "日本國土交通省12月28日發表「大雪に対する国土交通省発表」指出，低氣壓預計於12月31日至1月1日快速發展，通過本州南岸至日本東方海面，之後日本附近將維持約一週的強烈冬季型氣壓配置，強烈寒氣持續流入。元旦之後約一週，北日本到西日本的日本海側為中心，將斷續降雪並形成大雪，積雪量可能相當可觀；受低氣壓與冬季氣壓配置影響，全國也可能出現惡劣天氣與海上大浪。\n\n國土交通省提醒，預報降雪地區可能因雪造成交通障礙，公共運輸也可能延誤或停駛，新年期間自返鄉地回程的人流移動恐受影響，呼籲民眾留意最新氣象與交通資訊、避免非必要外出；必須開車時應裝妥雪胎與雪鏈，大雪時高速公路與平行國道可能同時封閉，需配合廣域繞道。",
+    "en": "In its December 28 announcement, the transport ministry said a low-pressure system is expected to develop rapidly from December 31 to January 1 as it moves from south of Honshu into the sea east of Japan, after which a strong winter pressure pattern will bring intense cold air for about a week. From the New Year onward, intermittent heavy snow is forecast mainly along the Sea of Japan side from northern to western Japan, with considerable accumulation, plus stormy weather and high seas nationwide.\n\nThe ministry warned of snow-related road disruption and possible delays or suspensions of public transport during the New Year return rush, urging people to follow the latest weather and transport information and to avoid non-essential outings. Drivers who must travel should fit winter tyres and carry chains, and expressways and parallel national roads may close simultaneously, requiring wide detours."
+   },
+   "source": {
+    "id": "mlit",
+    "name": "日本國土交通省",
+    "zh": "日本國土交通省",
+    "en": "Ministry of Land, Infrastructure, Transport and Tourism, Japan",
+    "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+    "author": "",
+    "publishedAt": "2026-12-28T08:00:00+08:00",
+    "accessedAt": "2026-12-29T12:00:00+08:00",
+    "status": "verified",
+    "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
+    "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉, Public Data License 1.0 (compatible with CC BY 4.0); summarised by TransBrief",
+    "licenseUrl": "https://www.mlit.go.jp/link.html"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1074,18 +1180,18 @@
   }
  ],
  "taiwanImpact": {
-  "security": "【間接影響】英國155處國防設施新設反無人機禁區，透過國防安全政策與反無人機科技市場傳導，可供台灣檢視軍事設施周邊空域管制；阿提米絲協定簽署國達79國，台灣同為簽署方，太空外交與規範網絡的擴大牽動台灣周邊安全與合作環境。",
-  "energy": "本版未刊登新的國內能源價格調整；國際方面，商業衛星資料與太空合作屬科技議題，未改變台灣能源價格或供電，僅提供遙測與環境監測的長期應用參照。",
-  "finance": "本版國際新聞未涉及金融市場重大變化，對台灣匯率與股市沒有直接影響；國內方面，養豬轉型補助已全數撥款、循環原料飼料工廠陸續設置，牽動台灣養豬業者的飼料成本與豬肉供應。",
-  "tech": "【間接影響】美國太空總署的商業衛星資料評估框架，透過衛星遙測資料與太空科技供應鏈傳導，與台灣水利、農業與防災單位運用商業衛星影像的方式相連；臺加科技雙邊協議核定5件共同補助計畫，則直接擴大台灣研究團隊的國際合作資源。",
-  "conclusion": "本版國際新聞全數附有具體台灣影響路徑：英國反無人機禁區對照台灣軍事設施空域管制，英國冬季病毒監測提醒赴英旅客與台灣冬季防疫，阿提米絲協定與商業衛星資料則連結台灣的太空合作地位與遙測應用。"
+  "security": "【間接影響】歐盟就美國空襲古巴呼籲最大克制與降溫，透過地緣風險與國際法立場傳導，牽動台灣社會對台海情勢的參照與市場風險情緒；美國推動生物安全規範並深化美英國防工業合作，也透過印太安全合作架構影響台灣的國防產業環境。",
+  "energy": "本版未刊登新的國內能源價格調整；國際方面，美古對峙若擴大，可能經由國際油價與航運風險傳導至台灣能源成本，後續降溫進展值得觀察，本版先以歐盟回應為主要參照。",
+  "finance": "中央銀行調整準備金乙戶利率（活期來源年息0.867%、定期來源1.583%），反映12月升息後的市場利率水準；國際方面，美國穩定幣最終規則與對紐西蘭羊肉的關稅建議，分別透過數位資產監管與對美貿易不確定性傳導，影響台灣金融監理參照與出口業者的關稅風險評估。",
+  "tech": "衛福部以快速醫療互通資源（FHIR）標準推動病歷跨層級、跨體系互通，從醫學中心擴及區域與地區醫院，是台灣數位健康基礎建設的直接進展；國際生物安全規範的收緊，也將透過科研治理傳導至台灣生技實驗室的管理要求。",
+  "conclusion": "本版國際新聞全數附有具體台灣影響路徑：歐盟古巴聲明對照地緣風險與市場情緒，美國生物安全與穩定幣規則連結台灣的生技規範與金融監理，紐西蘭羊肉關稅提醒對美出口風險，日本跨年大雪則直接關係赴日旅客的交通安排。"
  },
  "taiwanImpactEn": {
-  "security": "[Indirect impact] Britain's new anti-drone zones over 155 defence sites transmit through defence security policy and the counter-drone technology market, offering Taiwan a reference for airspace controls around military sites; with the Artemis Accords now at 79 signatories and Taiwan among them, the expanding space-diplomacy and rules network also bears on Taiwan's security and cooperation environment.",
-  "energy": "This edition carries no new domestic energy price change; internationally, the commercial satellite data and space cooperation stories are technology items that do not change Taiwan's energy prices or supply, offering only long-term references for remote sensing and environmental monitoring.",
-  "finance": "This edition's international stories involve no major financial-market change and have no direct effect on Taiwan's exchange rate or stock market; at home, pig-farming transition subsidies have been fully disbursed and recycled-ingredient feed plants are being built, bearing on Taiwanese farmers' feed costs and pork supply.",
-  "tech": "[Indirect impact] NASA's commercial satellite data assessment framework transmits through satellite remote-sensing data flows and the space technology supply chain, connecting to how Taiwan's water, agriculture and disaster agencies use commercial imagery; the Taiwan-Canada technology agreement's five jointly funded projects directly expand Taiwanese research teams' international collaboration resources.",
-  "conclusion": "Every international story in this edition carries a concrete Taiwan impact path: Britain's anti-drone zones mirror Taiwan's military-site airspace controls, UK winter virus surveillance speaks to travellers to Britain and Taiwan's own winter prevention, and the Artemis Accords and commercial satellite data connect to Taiwan's space-cooperation standing and remote-sensing applications."
+  "security": "[Indirect impact] The EU's call for restraint over the US strikes on Cuba transmits through geopolitical risk and international-law positioning to Taiwan's security debate and market sentiment; US biosecurity norms and deeper US-UK defence-industrial ties also shape Taiwan's defence-industry environment within Indo-Pacific frameworks.",
+  "energy": "No new domestic energy price changes appear in this edition. Internationally, a wider US-Cuba confrontation could transmit through oil prices and shipping risk to Taiwan's energy costs; this edition uses the EU response as the main reference point.",
+  "finance": "The central bank adjusted reserve-account interest (0.867% on the demand-deposit portion, 1.583% on the time-deposit portion) after December's hike. Abroad, the US stablecoin final rule and the proposed lamb tariffs transmit through digital-asset regulation and US-trade uncertainty to Taiwan's regulatory references and exporters' tariff-risk assessments.",
+  "tech": "The health ministry's FHIR-based record interoperability, expanding from medical centres to regional and district hospitals, is direct progress in Taiwan's digital-health infrastructure; tightening international biosecurity norms will also transmit through research governance to Taiwanese biotech laboratories.",
+  "conclusion": "Every international story in this edition carries a concrete Taiwan-impact path: the EU Cuba statement maps to geopolitical risk and market sentiment, US biosecurity and stablecoin rules link to Taiwan's biotech norms and financial regulation, the New Zealand lamb tariffs flag US-export risk, and Japan's New Year snow directly affects Taiwanese travellers' transport plans."
  },
  "editionSize": "focused",
  "degradedUsed": false,
@@ -1093,5 +1199,5 @@
  "degradedNote": "",
  "fallbackUsed": false,
  "fallbackCount": 0,
- "fallbackNote": "本版為07:00版人工選稿：今日晨間自動程序國際候選為0（來源成功僅13/42），依三版必出原則由Claude人工選稿頂上。10則均為即時抓取、逐條開啟驗證後首次刊登，國際區5則全數附具體台灣影響路徑；其中2則為48小時內新稿（NASA阿提米絲協定、NASA商業衛星資料），其餘8則選自12月22日至26日尚未刊登的合法授權來源稿件（衛福部2則、農業部、國科會、教育部、英國政府2則、全球之聲）。未使用歷史版次補位或常青庫存。"
+ "fallbackNote": "本版為12:00版人工選稿：今日午間排程漏觸發，手動觸發的第113次執行又因 Gemini 模型 404 導致翻譯全滅、未能出刊，依三版必出原則由 Muse 人工選稿頂上。11 則均為即時抓取、逐條開啟驗證後首次刊登，國際區 5 則全數附具體台灣影響路徑；其中 7 則為 24 小時內新稿（衛福部 2 則、領務局、勞動部、行政院、歐盟執委會、日本國土交通省），其餘 4 則為 12 月 23 至 24 日尚未刊登的合法授權來源稿件（美國國務院、美國財政部、紐西蘭政府、中央銀行 12 月 28 日稿）。未使用歷史版次補位或常青庫存。"
 }
