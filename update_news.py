@@ -3790,6 +3790,237 @@ def reselect_for_impact(
             f"（{reason_stats}）")
     return None
 
+
+def supplement_international(
+    articles_unused: list[dict[str, Any]],
+    *,
+    today_str: str,
+    want: int,
+    target_continents: list[str],
+) -> list[dict[str, Any]]:
+    """定點補稿（2026-12-29 站主核准修法 2(a)）：換選無解時，用「未用過的
+    國際候選」向 Gemini 多打一輪，只要求與台灣有關聯的新稿，補進備選池
+    重跑換選。這是從未用候選「選新稿」，不是叫 Gemini 補寫既有稿的欄位
+    （站主明令禁止的是後者）。
+
+    ``articles_unused`` 由呼叫端先篩好（未用過的國際候選，必要時已依缺
+    洲別鎖定），本函式內不再篩洲別。回傳正規化稿 list（形狀與
+    call_model 的 spares 相同），且只保留 taiwanScore ≥1 的稿；模型若
+    回 0 分稿，丟棄並在日誌註明丟棄數。任何失敗（無 API key、模型全
+    滅、逾時、JSON 壞）只印 WARN、回傳 []，絕不丟例外擋版。
+    """
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        print("WARN: 定點補稿略過：未設定 GEMINI_API_KEY", flush=True)
+        return []
+    if not articles_unused or want <= 0:
+        return []
+    try:
+        first_model = discover_model_v1beta(api_key)
+    except Exception as exc:
+        print(f"WARN: 定點補稿略過：模型探索失敗：{exc}", flush=True)
+        return []
+    models = list(dict.fromkeys([first_model] + DISCOVERED_MODELS))
+    source_map = {
+        int(article["sourceIndex"]): article
+        for article in articles_unused
+        if isinstance(article.get("sourceIndex"), int)
+    }
+    if not source_map:
+        return []
+
+    # 回應 schema 只含 stories（欄位與 call_model 的 story schema 相同）；
+    # 不設 minItems，空清單是合法回應（沒有符合的候選就回空）。
+    impact_schema = {
+        "type": "OBJECT",
+        "properties": {
+            "kind": {"type": "STRING"},
+            "zh": {"type": "STRING"},
+            "en": {"type": "STRING"},
+            "relevant": {"type": "BOOLEAN"},
+        },
+        "required": ["kind", "zh", "en", "relevant"],
+    }
+    story_properties = {
+        "sourceIndex": {"type": "INTEGER"},
+        "sourceId": {"type": "STRING"},
+        "zone": {"type": "STRING"},
+        "importance": {"type": "INTEGER"},
+        "taiwanScore": {"type": "INTEGER"},
+        "impact": impact_schema,
+        "continent": {"type": "STRING"},
+        "country": {"type": "STRING"},
+        "category": {"type": "STRING"},
+        "title": {"type": "STRING"},
+        "summary": {"type": "STRING"},
+        "enTitle": {"type": "STRING"},
+        "enSummary": {"type": "STRING"},
+        "zhContent": {"type": "STRING"},
+        "enContent": {"type": "STRING"},
+    }
+    response_schema = {
+        "type": "OBJECT",
+        "properties": {
+            "stories": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": story_properties,
+                    "required": list(story_properties),
+                },
+            },
+        },
+        "required": ["stories"],
+    }
+    continent_rule = (
+        f"優先選洲別為 {'、'.join(target_continents)} 的候選。"
+        if target_continents else ""
+    )
+    prompt = {
+        "date": today_str,
+        "zone": "international",
+        "articles": [
+            {**article, "derivedZone": "international"}
+            for article in articles_unused
+        ],
+        "instructions": (
+            "只可使用提供的 sourceIndex 與其事實，不得自行產生網址、時間、來源或數字。"
+            f"本次是定點補稿：只處理國際區，從給定候選中選出最多 {want} 則「與台灣有具體關聯」的新聞。"
+            "每則 taiwanScore 必須 ≥1，且 impact 必須寫出具體傳導路徑；符合條件的不足 "
+            f"{want} 則就只回傳符合的，一則都不符合就回傳空的 stories 清單，"
+            "不要為了湊數選入與台灣無關（0 分）的稿。"
+            + continent_rule
+            + "sourceId 與 zone 必須原樣複製候選資料的 sourceId 與 derivedZone，不可自行更改。"
+            "分類只能七類，不硬湊每類一則，分類必須符合標題：security安全與外交、energy能源與物價、finance金融與貿易、tech科技與供應鏈、climate氣候與災害、health健康與社會、culture文化與生活。category必須填這七個主題代碼之一。同一來源最多2則，同一分類最多3則；NASA最多一則並歸入tech。"
+            "continent依新聞實際發生地正確標示，優先遵循 continentHint；只能使用Asia、Europe、Africa、North America、South America、Oceania。"
+            "年份、日期數字、版本號、金額、百分比一律用阿拉伯數字（如2027年、1.0版、47%），禁止寫成中文數字（二○二七年、一。零版、百分之四十七）。"
+            "用自己的文字撰寫繁體中文與英文標題、摘要與內文，不要逐字複製或逐句翻譯title或description。中文標題盡量全中文，英文縮寫展開為中文名稱。摘要一句話不超過60字；zhContent寫兩段共180到300字；enContent寫90到140個英文單字。每則給importance重要度1到5。"
+            "每則 impact 必須完整：kind=direct 或 indirect 時 relevant=true，zh/en 都要寫清對台灣的傳導路徑（影響台灣哪個產業/族群、透過什麼管道、盡量給數字），禁止「將影響全球…」「可作為台灣…參考」「台灣參與空間」等模板推論；寫不出具體路徑的候選不要選。不得省略 impact。zhContent/enContent 只寫新聞事實，不要寫「對於台灣而言」分析段，台灣影響只放在 impact。"
+            "每則必須給 taiwanScore「與台灣關係分數」：0＝與台灣無關、1＝間接（同產業或同區域背景）、2＝明顯（影響台灣市場、政策或供應鏈）、3＝直接（直接點名台灣或直接衝擊台灣民生）。分數必須與 impact 一致：kind=none 只能給 0，kind=indirect 給 1 或 2，kind=direct 給 2 或 3；本補稿只收分數 ≥1 的稿，0 分稿會被系統丟棄。分數缺失、超出 0–3 或與 impact 矛盾，該則會被系統逐則退稿。"
+            "回傳純JSON（不要加說明文字）：stories[{sourceIndex,sourceId,zone,importance,taiwanScore,impact{kind,zh,en,relevant},continent,country,category,title,summary,enTitle,enSummary,zhContent,enContent}]。不要回傳 hook 或 taiwanImpact 段。"
+        ),
+    }
+
+    def build_body(schema_enabled: bool) -> bytes:
+        generation_config: dict[str, Any] = {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 8192,
+            "temperature": 0.2,
+        }
+        if schema_enabled:
+            generation_config["responseSchema"] = response_schema
+        return json.dumps(
+            {
+                "contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}],
+                "generationConfig": generation_config,
+            },
+            ensure_ascii=False,
+        ).encode("utf-8")
+
+    api_version = "v1beta"
+    schema_enabled = True
+    pointer = 0
+    attempts = 0
+    parsed_stories: list[Any] | None = None
+    last_detail = ""
+    while attempts < 3 and pointer < len(models):
+        current_model = models[pointer]
+        endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
+        request = urllib.request.Request(
+            endpoint,
+            data=build_body(schema_enabled),
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "x-goog-api-key": api_key,
+            },
+        )
+        attempts += 1
+        try:
+            GEMINI_STATS["calls"] += 1
+            with urllib.request.urlopen(request, timeout=45) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = extract_json_object(response_text)
+            stories_value = parsed.get("stories")
+            if not isinstance(stories_value, list):
+                raise ValueError("stories 不是清單")
+            parsed_stories = stories_value
+            print(
+                f"INFO: 定點補稿：模型 {current_model} 第 {attempts} 次嘗試"
+                f"回傳 {len(stories_value)} 則",
+                flush=True,
+            )
+            break
+        except urllib.error.HTTPError as exc:
+            try:
+                last_detail = _read_http_error_detail(exc)
+            except Exception:
+                last_detail = repr(exc)
+            if exc.code in (429, 503):
+                GEMINI_STATS[str(exc.code)] += 1
+            if exc.code == 400 and schema_enabled:
+                # 比照 call_model：模型不支援結構化輸出時，關閉
+                # responseSchema 重試同一個模型（計入嘗試次數）。
+                schema_enabled = False
+                print(
+                    f"WARN: 定點補稿：模型 {current_model} 不支援結構化輸出"
+                    "（HTTP 400），關閉 responseSchema 後重試同模型",
+                    flush=True,
+                )
+                continue
+            print(
+                f"WARN: 定點補稿：模型 {current_model} 失敗"
+                f"（HTTP {exc.code}/{classify_http_error(exc.code)}），換下一個模型",
+                flush=True,
+            )
+            pointer += 1
+            continue
+        except Exception as exc:
+            if isinstance(exc, (KeyboardInterrupt, SystemExit)):
+                raise
+            last_detail = repr(exc)
+            print(
+                f"WARN: 定點補稿：模型 {current_model} 回應無法使用"
+                f"（第 {attempts} 次嘗試）：{exc}，換下一個模型",
+                flush=True,
+            )
+            pointer += 1
+            continue
+    if parsed_stories is None:
+        print(
+            f"WARN: 定點補稿失敗：{attempts} 次嘗試皆未取得可用回應"
+            f"（最後狀態：{last_detail}），本版不補稿",
+            flush=True,
+        )
+        return []
+
+    normalized_stories: list[dict[str, Any]] = []
+    seen_indices: set[int] = set()
+    dropped_zero = 0
+    for item in parsed_stories:
+        if not isinstance(item, dict):
+            continue
+        source_index = item.get("sourceIndex")
+        if isinstance(source_index, bool) or not isinstance(source_index, int):
+            continue
+        src = source_map.get(source_index)
+        if not src or source_index in seen_indices:
+            continue
+        normalized = _normalized_model_story(item, src, "international")
+        if normalized is None:
+            continue
+        seen_indices.add(source_index)
+        if (taiwan_relation_score(normalized) or 0) < 1:
+            dropped_zero += 1
+            continue
+        normalized_stories.append(normalized)
+    print(
+        f"INFO: 定點補稿明細：正規化後分數 ≥1 共 {len(normalized_stories)} 則、"
+        f"丟棄 0 分稿 {dropped_zero} 則",
+        flush=True,
+    )
+    return normalized_stories
+
 def main() -> int:
     import safeguards
     if safeguards.kill_switch_on(ROOT_DIR):
@@ -3937,9 +4168,87 @@ def main() -> int:
                 story for story in load_holding_candidates(today_str)
                 if _story_key(story) not in current_keys
             ]
+            supplement_attempted = False
             result = reselect_for_impact(
                 enriched_stories, spare_enriched + holding_pool,
                 today_str=today_str)
+            if result is None and not supplement_attempted:
+                # 定點補稿（2026-12-29 站主核准修法 2(a)）：換選無解
+                # （備選池＋暫存撈回都湊不出有台灣關聯的稿）時，用未用
+                # 過的國際候選向 Gemini 定點補一輪新稿，補進備選池重
+                # 跑一次換選。每版最多補一次；補的是「從未用候選選新
+                # 稿」，不是叫 Gemini 補寫既有稿的欄位。
+                supplement_attempted = True
+                zero_now = sum(
+                    1 for s in enriched_stories
+                    if zone_of_story(s) == "international"
+                    and taiwan_relation_score(s) == 0)
+                want = min(zero_now - PUBLISH_GATE_MAX_NO_RELATION + 1, 3)
+                used_idx = set(used_indices) | set(_spare_used_indices) | {
+                    s["sourceIndex"] for s in holding_pool
+                    if isinstance(s.get("sourceIndex"), int)}
+                unused_intl = [
+                    a for a in articles
+                    if _derived_zone(a) == "international"
+                    and isinstance(a.get("sourceIndex"), int)
+                    and a["sourceIndex"] not in used_idx
+                ]
+                covered_continents: set[str] = set()
+                for s in enriched_stories + spare_enriched + holding_pool:
+                    if (zone_of_story(s) == "taiwan"
+                            or (taiwan_relation_score(s) or 0) >= 1):
+                        _continent = str(s.get("continent") or "").strip()
+                        if _continent:
+                            covered_continents.add(_continent)
+                target_continents: list[str] = []
+                supplement_candidates = unused_intl
+                skip_reason = ""
+                if want < 1:
+                    skip_reason = "0 分未超標，不需補稿"
+                elif not unused_intl:
+                    skip_reason = "未用過的國際候選為空"
+                elif len(covered_continents) < 3:
+                    unused_continents = {
+                        str(a.get("continentHint") or "").strip()
+                        for a in unused_intl}
+                    target_continents = [
+                        c for c in ("Asia", "Europe", "Africa",
+                                    "North America", "South America",
+                                    "Oceania")
+                        if c not in covered_continents
+                        and c in unused_continents]
+                    if not target_continents:
+                        skip_reason = "缺洲別在未用候選中一則都沒有"
+                    else:
+                        supplement_candidates = [
+                            a for a in unused_intl
+                            if str(a.get("continentHint") or "").strip()
+                            in target_continents]
+                if skip_reason:
+                    print(f"INFO: 定點補稿略過：{skip_reason}", flush=True)
+                else:
+                    new_items = supplement_international(
+                        supplement_candidates, today_str=today_str,
+                        want=want, target_continents=target_continents)
+                    kept_ge1 = sum(
+                        1 for s in new_items
+                        if (taiwan_relation_score(s) or 0) >= 1)
+                    if new_items:
+                        extra_enriched, _extra_used_indices = enrich_stories(
+                            new_items, enrich_articles, today_str, now)
+                        if extra_enriched:
+                            spare_enriched = spare_enriched + extra_enriched
+                            result = reselect_for_impact(
+                                enriched_stories,
+                                spare_enriched + holding_pool,
+                                today_str=today_str)
+                    print(
+                        f"INFO: 定點補稿：未用候選 {len(unused_intl)} 則、"
+                        f"鎖定洲別 {'、'.join(target_continents) if target_continents else '不限洲別'}、"
+                        f"送補 {len(supplement_candidates)} 則、"
+                        f"補稿回傳 {len(new_items)} 則（分數 ≥1 共 {kept_ge1} 則）、"
+                        f"重跑換選{'救回' if result is not None else '仍擋下'}",
+                        flush=True)
             if result is not None:
                 candidate_set, swapped_out, swapped_in = result
                 candidate_set, candidate_stock_ids = stockpile.trim_stock_stories(
