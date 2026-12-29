@@ -1,60 +1,60 @@
 {
- "editionDate": "2026-12-28",
+ "editionDate": "2026-12-29",
  "timezone": "Asia/Taipei",
  "updateSchedule": [
   "07:00",
   "12:00",
   "18:00"
  ],
- "updatedAt": "2026-12-28T19:20:00+08:00",
- "date": "2026-12-28",
- "hook": "本版重點：境外網站宣稱持有逾400萬筆診所病患個資，衛福部啟動跨部會聯防；農業部攜手逾100家企業共創農業永續；英國2027年8月起禁止無牌博彩業者贊助運動賽事。",
+ "updatedAt": "2026-12-29T07:00:00+08:00",
+ "date": "2026-12-29",
+ "hook": "本版重點：阿提米絲協定簽署國達79國，太空合作邁向月球基地實踐；冷氣團南下氣溫驟降，衛福部提護心4招守護心血管健康；疾管署澄清中國北方就醫人潮與流感有關、非中東呼吸症候群疫情。",
  "newsList": [
   {
-   "id": "2026-12-28-1",
+   "id": "2026-12-29-1",
    "sourceIndex": 13,
    "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "境外網站宣稱持有台灣逾400萬筆診所病患個資，牽動全台病患隱私與醫療資訊供應鏈安全；民眾接到能說出個人資料的來電也不代表對方身分真實，不點擊不明連結、不提供密碼與驗證碼，有疑慮撥打165查證。",
-    "en": "An overseas website claims to hold data on more than four million clinic patients in Taiwan, putting patient privacy and the medical information supply chain at risk. A caller who can recite personal details is not necessarily genuine: do not click unknown links or share passwords and verification codes, and call 165 with any doubts."
+    "zh": "冷氣團挾帶水氣南下，中部以北氣溫可能下探11度、局部低於10度，心臟疾病與腦血管疾病每年奪走台灣約3萬5000名民眾性命；氣溫驟降直接影響台灣三高族群、長輩與心血管疾病患者的健康風險，保暖與辨識救命警訊是每位民眾的日常防護。",
+    "en": "A cold air mass with moisture is moving south, with temperatures in central and northern Taiwan possibly dropping to 11 degrees Celsius and below 10 in places; heart and cerebrovascular diseases claim about 35,000 lives in Taiwan each year, and sudden cold directly raises the health risk for people with hypertension, high blood sugar or high cholesterol, older adults and cardiovascular patients."
    },
-   "publishedAt": "2026-12-28T09:00:00+08:00",
+   "publishedAt": "2026-12-25T10:30:00+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
    },
    "title": {
-    "zh": "衛福部啟動跨部會聯防 協助診所強化資安安全防護 守護400萬筆病患個資",
-    "en": "Ministry of Health and Welfare Launches Cross-Agency Security Response to Strengthen Clinic Cyber Defences and Protect Patient Data"
+    "zh": "寒流冷氣團南下氣溫驟降 衛福部提護心4招守護心血管健康",
+    "en": "Cold Surge Brings a Sharp Temperature Drop as a Cold Air Mass Moves South; Health Ministry Offers Four Heart-Protection Tips for Cardiovascular Health"
    },
    "summary": {
-    "zh": "針對境外網站「長安不夜城」宣稱持有台灣逾400萬筆診所病患個資，衛生福利部啟動跨部會應變機制，會同資安專責機關及檢調單位查證，並通知全台電子病歷及醫療資訊系統業者全面檢視系統安全。衛福部同時推出「二、三、四」醫療資安強化計畫，建立醫療資安聯防網。",
-    "en": "Responding to an overseas website's claim to hold data on more than four million clinic patients in Taiwan, the Ministry of Health and Welfare has activated a cross-agency response with cybersecurity authorities and prosecutors, and has told electronic medical record and hospital information system vendors nationwide to review system security. It also launched a 'two, three, four' plan to build a joint medical cybersecurity defence network."
+    "zh": "衛生福利部國民健康署依據114年國人死因統計指出，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人性命；適逢連假冷氣團挾帶水氣南下，北部、東半部轉濕冷，國民健康署提出抗寒「護心4招」，提醒三高族群、心血管疾病患者及長輩提高警覺。",
+    "en": "Citing 2025 cause-of-death statistics, the Health Promotion Administration notes that heart disease and cerebrovascular disease rank second and fourth among Taiwan's top ten causes of death, claiming about 35,000 lives a year. With a cold air mass bringing moisture south over the holiday weekend and the north and east turning wet and cold, the agency offers four heart-protection tips and urges people with the 'three highs', cardiovascular patients and older adults to stay alert."
    },
    "content": {
-    "zh": "衛生福利部表示，針對境外網站「長安不夜城」宣稱持有臺灣逾400萬筆診所病患個資，衛福部高度重視，已於第一時間啟動跨部會應變機制，會同資安專責機關及檢調單位展開查證；目前資料真實性、涉及診所及實際影響範圍仍待釐清。衛福部已與數位發展部資通安全署共同研析情資，並通報調查局協助調查，同時通知全臺電子病歷及醫療資訊系統業者全面檢視系統安全、異常存取紀錄及資料傳輸機制，儘速修補漏洞、強化端點偵測與應變，並留意醫療資安情資分享平台的警訊，防範供應鏈資安風險。\n\n協助診所方面，醫事司已請地方衛生局協助疑似涉及診所進行資料比對，並啟動個資保護相關行政調查；資訊處與數位產業署針對疑似涉及的資訊系統及廠商交叉比對，如確認涉及病患個資外洩，將協助診所依個人資料保護法辦理通報及當事人通知。衛福部並啟動「二、三、四」醫療資安強化計畫：依醫學中心及非醫學中心規模訂定二項差異化資安標準，提出涵蓋事件應變、臨床業務持續運作及資安災難復原的三大實務指引，並以四大韌性中心採「以大帶小」策略，由醫學中心帶動區域醫院、逐步邀請基層診所加入區域聯防。衛福部提醒民眾，即使來電者能說出個人資料，也不代表身分真實，切勿點擊不明連結或提供密碼、驗證碼與金融帳戶資料，有疑慮請撥打165反詐騙諮詢專線。",
-    "en": "The ministry says it takes the claim by the overseas website 'Chang'an Buyecheng' — that it holds data on more than four million clinic patients in Taiwan — very seriously, and has activated a cross-agency response with cybersecurity authorities and prosecutors, although the data's authenticity, the clinics involved and the true scope remain to be clarified. It is analysing intelligence with the Administration for Cyber Security under the Ministry of Digital Affairs, has asked the Investigation Bureau to help, and has told electronic medical record and medical information system vendors across Taiwan to review system security, abnormal access logs and data transmission, patch vulnerabilities quickly, strengthen endpoint detection and response, and watch medical-sector threat alerts to guard against supply-chain risk.\n\nLocal health bureaus are helping possibly affected clinics compare records, and administrative investigations under personal-data protection rules have begun; if a leak of patient data is confirmed, clinics will be helped to notify authorities and patients as the Personal Data Protection Act requires. The new 'two, three, four' plan sets two tiers of security standards by hospital scale, three practical guidelines covering incident response, clinical continuity and disaster recovery, and four resilience centres in which medical centres lead regional hospitals and, step by step, clinics into joint defence. The ministry reminds the public that a caller who knows their personal details is not necessarily genuine: never click unknown links or hand over passwords, verification codes or bank details, and call the 165 anti-fraud hotline with any doubts."
+    "zh": "衛生福利部表示，依據114年國人死因統計，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人的性命，尤其氣溫驟降時，容易增加心血管疾病發作風險。國民健康署提醒三高（高血壓、高血糖、高血脂）族群、心血管疾病患者及長輩務必提高警覺。依據中央氣象署天氣預報，12月25日起適逢3天連假，冷氣團挾帶水氣南下，北部、東半部轉濕冷，週末中部以北氣溫可能下探11度、局部地區甚至可能低於10度；冷暖交替與氣溫驟降易造成血管收縮、血壓升高，增加急性心肌梗塞及腦中風的發生風險。\n\n國民健康署提供抗寒「護心4招」，協助民眾降低低溫對心血管健康的影響：從日常保暖穿搭、沐浴防溫差、定期健檢及健檢數據上傳追蹤，到辨識救命警訊，及早做好預防。民眾若出現胸悶、胸痛、呼吸困難或臉部表情不對稱、單側肢體無力等警訊，應儘速就醫，把握黃金治療時間。",
+    "en": "The ministry says heart disease and cerebrovascular disease ranked second and fourth among the top ten causes of death in 2025, claiming about 35,000 lives a year, and that sudden temperature drops raise the risk of cardiovascular episodes. The Health Promotion Administration urges people with high blood pressure, high blood sugar or high cholesterol, cardiovascular patients and older adults to be especially careful. According to the Central Weather Administration forecast, a cold air mass carrying moisture moved south from December 25 over a three-day holiday, turning the north and east wet and cold, with temperatures in central and northern areas possibly falling to 11 degrees Celsius and below 10 in places; sharp temperature swings constrict blood vessels and raise blood pressure, increasing the risk of acute myocardial infarction and stroke.\n\nThe agency's four heart-protection tips cover everyday warm clothing, avoiding temperature shocks when bathing, regular health checks with uploaded results for follow-up, and recognising life-saving warning signs early. Anyone experiencing chest tightness or pain, breathing difficulty, facial asymmetry or one-sided limb weakness should seek medical care immediately to catch the golden treatment window."
    },
    "source": {
     "id": "mohw",
     "name": "衛生福利部",
     "zh": "衛生福利部",
     "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
-    "author": "資訊處",
-    "publishedAt": "2026-12-28T09:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+    "author": "國民健康署",
+    "publishedAt": "2026-12-25T10:30:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -64,50 +64,103 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-2",
-   "sourceIndex": 15,
-   "sourceId": "moa",
+   "id": "2026-12-29-2",
+   "sourceIndex": 13,
+   "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10369",
+   "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
    "zone": "taiwan",
-   "importance": 4,
+   "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "逾100家企業參與農業淨零、資源循環與生態保育，國產大豆契作、有機米進校園等合作直接影響台灣農民收入、糧食供給與學童餐桌；消費者選購國產永續農產品，就是支持在地農業的具體方式。",
-    "en": "More than 100 companies now take part in farm net-zero, resource-cycling and conservation work; domestic soybean contract farming and organic rice in school lunches directly affect Taiwanese farmers' incomes, food supply and children's meals, and buying local sustainable produce is a concrete way to support them."
+    "zh": "疾管署評估中國新疆中東呼吸症候群疫情對台灣整體風險為低，但已將新疆旅遊疫情建議提升至第一級注意，並強化邊境檢疫與醫療院所感染管制；冬季流感等呼吸道疾病正在流行，台灣民眾出國旅遊與日常防疫都直接受影響。",
+    "en": "The Taiwan Centers for Disease Control assesses the overall risk to Taiwan from the MERS cases in Xinjiang, China, as low, but has raised its travel notice for Xinjiang to Level 1 Watch and stepped up border quarantine and hospital infection control; with influenza and other respiratory diseases circulating in winter, the guidance directly affects Taiwanese travellers and everyday disease prevention."
    },
-   "publishedAt": "2026-12-28T00:00:00+08:00",
+   "publishedAt": "2026-12-24T13:52:00+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "農業部攜手逾100家企業共創農業永續新局 國產豆奶與有機米走進日常糧食生活",
-    "en": "Ministry of Agriculture Teams Up with over 100 Companies for Sustainable Farming, Bringing Local Soy Milk and Organic Rice into Daily Food Life"
+    "zh": "中國北方就醫人潮與流感疫情有關 疾管署澄清非中東呼吸症候群疫情 守護民眾健康",
+    "en": "Northern China's Hospital Crowds Are Linked to Influenza, Not a MERS Outbreak, the Taiwan CDC Clarifies to Protect Public Health"
    },
    "summary": {
-    "zh": "農業部12月28日表示，透過公私協力串聯農業專業技術、在地場域及企業資源，迄今已累計逾100家企業參與農業淨零、資源循環、生態保育及農村永續發展；台灣無印良品從國產大豆契作出發讓國產豆奶走進市場，雲林縣逾4萬7000名學童每週享用在地有機米，農業永續走進日常生活。",
-    "en": "The Ministry of Agriculture said on December 28 that public-private cooperation linking farm expertise, local sites and corporate resources has drawn more than 100 companies into agricultural net-zero, resource recycling, ecological conservation and rural sustainability. MUJI Taiwan's contract farming of domestic soybeans has brought local soy milk to market, and more than 47,000 schoolchildren in Yunlin County eat local organic rice every week."
+    "zh": "疾病管制署12月24日表示，近日媒體及社群流傳中國北方多地醫院就醫人潮增加、引發對中東呼吸症候群冠狀病毒感染症（MERS）疫情的疑慮，依國際疫情監測資料，中國已進入冬季呼吸道傳染病流行季，主要流行病原體為流感病毒，尚無證據顯示與MERS疫情有關；中國新疆3例MERS確定病例感染源仍待調查，我國迄今無確診病例。",
+    "en": "The Taiwan Centers for Disease Control said on December 24 that reports of growing hospital crowds in northern China, which had fuelled fears of a Middle East respiratory syndrome (MERS) outbreak, reflect China's winter respiratory-disease season, dominated by influenza, with no evidence linking the crowds to MERS. Three confirmed MERS cases in Xinjiang are still under investigation for their source, and Taiwan has recorded no cases."
    },
    "content": {
-    "zh": "農業部積極推動農業永續ESG政策，透過公私協力，串聯農業專業技術、在地場域及企業資源，迄今已累計逾100家企業參與農業淨零、資源循環、生態保育及農村永續發展，從永續採購、產品創新到科技應用，合作逐步由單一議題走向多元領域。農業部表示，農業不僅提供糧食，更具有自然碳匯、水源涵養、生物多樣性維護及農村文化傳承等多元價值；台灣無印良品從國產大豆契作出發，讓國產豆奶走進消費市場，更將製程產生的豆渣再製成米酥餅，並逐步拓展至森林復育、國產材應用及永續漁業。豐泰文教基金會支持在地有機農業，結合臺南區農業改良場技術，導入具約13.8%節水效益的紙膜插秧技術，並透過校園有機米供應計畫，讓雲林縣逾4.7萬名學童每週享用在地有機米。\n\n其他案例包括新光保全將稻稈轉化為生物炭，應用於澎湖珊瑚復育基座；裕隆汽車從植樹、火炎山地景保育拓展至農村里山食農教育；中華電信運用人工智慧及物聯網技術協助黑面琵鷺保育，並拓展至海草復育。農業部於2024年10月推出「農業永續ESG STORE」平臺，整合永續農業、農村發展及生態保育專案，以一站式服務及客製化媒合協助企業找到合作方向，並訂定媒合參考指引，引導企業建立具在地性、長期性及實質效益的合作關係。",
-    "en": "Under its agricultural sustainability ESG policy, the ministry has linked farm expertise, local sites and corporate resources so that more than 100 companies now work on farm net-zero goals, resource recycling, ecological conservation and rural sustainability, moving from single issues toward product innovation and technology. Agriculture, the ministry notes, provides not only food but also natural carbon sinks, water conservation, biodiversity and rural culture. MUJI Taiwan began with contract-grown domestic soybeans, bringing local soy milk to market and turning leftover okara into rice crackers, and has expanded into forest restoration, domestic timber and sustainable fisheries. The Feng Tay Cultural and Educational Foundation backs local organic farming with Tainan District Agricultural Research and Extension Station techniques, including paper-mulch rice transplanting that saves about 13.8% of water, and its school organic-rice programme serves more than 47,000 Yunlin schoolchildren every week.\n\nOther cases include Shin Kong Security turning rice straw into biochar used in coral-restoration bases in Penghu, Yulon Motor moving from tree planting and Huoyanshan landscape conservation into satoyama food-and-farming education, and Chunghwa Telecom using artificial intelligence and Internet of Things tools to protect black-faced spoonbills and restore seagrass. The ministry's ESG STORE platform, launched in October 2024, matches companies with sustainability, rural development and conservation projects through one-stop, customised services, backed by matching guidelines meant to keep cooperation local, long-term and substantive."
+    "zh": "疾病管制署表示，依據中國疾控中心第50週（12月7日至13日）監測資料，中國呼吸道疫情現處高峰，檢出以流感病毒最多（41.6%），其中約八成為A型H1N1，其次為人類間質肺炎病毒、鼻病毒、副流感病毒與呼吸道細胞融合病毒等；中國北方省份流感陽性率為41.9%，南方為33.7%，南北疫情仍在上升。有關中國MERS疫情，目前公布之確定病例仍為新疆維吾爾自治區烏魯木齊市3例（其中1例死亡），共匡列367名接觸者，尚未發現續發病例；疾管署指出，MERS病毒基礎再生數約為0.2至0.8，人際傳播能力有限，世界衛生組織評估全球公共衛生風險為中度，目前不建議採取國際交通限制。\n\n疾管署說明，我國迄今尚無MERS本土或境外移入確診病例，評估此次疫情對我國整體風險為低，但已將中國新疆之國際旅遊疫情建議提升至第一級「注意」，並持續強化邊境檢疫、疑似病例監測、實驗室檢驗及醫療院所感染管制。國內第50週類流感及新冠門急診就診分別為9萬489人次及1167人次，疫情處相對低點呈持平趨勢。疾管署提醒，民眾出入人潮擁擠場所建議佩戴口罩，符合公費流感及新冠疫苗接種資格者請儘速接種；前往新疆或中東等地區應避免接觸駱駝，返國後14天內如出現發燒、咳嗽等症狀，請佩戴口罩儘速就醫並主動告知旅遊史。",
+    "en": "The agency says China's respiratory outbreak is at its peak, with influenza the most detected pathogen at 41.6 percent — about 80 percent of it influenza A H1N1 — followed by human metapneumovirus, rhinovirus, parainfluenza and respiratory syncytial virus; flu positivity stood at 41.9 percent in northern provinces and 33.7 percent in the south and was still rising. The confirmed MERS cases remain three in Urumqi, Xinjiang, including one death, with 367 contacts traced and no secondary cases found so far. With a basic reproduction number of roughly 0.2 to 0.8, MERS spreads between people only in a limited way; the World Health Organization rates the global public-health risk as moderate and does not currently recommend international travel restrictions.\n\nTaiwan has recorded no local or imported MERS cases, and the agency rates the overall risk to Taiwan as low, but it has raised the travel notice for Xinjiang to Level 1 'Watch' and continues to strengthen border quarantine, case surveillance, laboratory testing and hospital infection control. Domestically, influenza-like illness and COVID-19 outpatient and emergency visits in week 50 were 90,489 and 1,167 respectively, holding at a relatively low, flat level. The agency advises masks in crowded places, prompt flu and COVID-19 vaccination for those eligible for public funding, avoiding contact with camels when travelling to Xinjiang or the Middle East, and seeking care promptly with a travel history declared if fever or cough develops within 14 days of returning."
+   },
+   "source": {
+    "id": "mohw",
+    "name": "衛生福利部",
+    "zh": "衛生福利部",
+    "en": "Ministry of Health and Welfare",
+    "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+    "author": "疾病管制署",
+    "publishedAt": "2026-12-24T13:52:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-3",
+   "sourceIndex": 15,
+   "sourceId": "moa",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "2027年1月1日起全國全面禁止廚餘養豬且無展延規劃，直接影響台灣養豬業者的飼料成本與轉型進度、廚餘去化管道與非洲豬瘟防疫；循環原料飼料工廠陸續設置，也牽動台灣飼料供應與消費者餐桌上的豬肉安全。",
+    "en": "The nationwide ban on feeding food waste to pigs from January 1, 2027, with no extension planned, directly affects Taiwanese pig farmers' feed costs and transition progress, food-waste disposal channels and African swine fever prevention; new recycled-ingredient feed plants also bear on Taiwan's feed supply and the safety of pork on consumers' tables."
+   },
+   "publishedAt": "2026-12-24T00:00:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "養豬轉型進入最後階段 2027年起全面禁止廚餘養豬 農業防疫與糧食安全再升級",
+    "en": "Pig Farming Transition Enters Its Final Stage: Food-Waste Feeding to Be Fully Banned from 2027, Upgrading Farm Disease Prevention and Food Security"
+   },
+   "summary": {
+    "zh": "農業部12月24日於行政院院會報告廚餘養豬轉型進度：為降低非洲豬瘟傳播風險，自2027年1月1日起全國全面禁止廚餘養豬，並無展延規劃；第一階段轉型補助已全數撥款至養豬戶，240場已裝設監控設備的養豬場持續申請第二階段補助，循環原料飼料工廠預計自2026年底至2027年間陸續完成設置。",
+    "en": "The Ministry of Agriculture reported to the Executive Yuan on December 24 that, to cut the risk of African swine fever, feeding food waste to pigs will be banned nationwide from January 1, 2027, with no extension planned. First-stage transition subsidies have been fully disbursed, 240 farms fitted with monitoring equipment are applying for second-stage support, and recycled-ingredient feed plants are expected to be completed from late 2026 into 2027."
+   },
+   "content": {
+    "zh": "農業部表示，為降低非洲豬瘟疫病傳播風險，政府已明定自2027年1月1日起全國全面禁止廚餘養豬，後續將持續透過轉型補助、輔導措施及跨部會合作，加速協助養豬業者轉用飼料，並同步推動循環原料飼料產業發展，兼顧動物防疫、產業轉型及資源循環利用。在轉型輔導方面，2026年辦理第一階段轉型補助，協助養豬場逐步轉用飼料，目前已全數撥款至養豬戶；另針對已裝設廚餘蒸煮溫度及影像即時監控設備、且符合相關規定的240場養豬場，持續加強輔導申請第二階段轉型補助，並督導地方政府加強稽查及輔導，確保政策如期落實。\n\n在循環原料飼料方面，農業部已完成相關配套法規及管理規範修訂，並輔導業者設置循環原料飼料工廠，目前已有多家業者規劃設置，預計自2026年底至2027年間陸續完成，可提供符合規定之循環原料飼料。農業部也從育種改良、飼料配方研發、品牌行銷等多面向提升黑豬產業競爭力。農業部強調，全面禁止廚餘養豬為既定政策，並無展延規劃，後續將防杜違規使用廚餘餵飼豬隻，朝「配合飼料為主、循環原料飼料為輔」的方向，推動國內養豬產業安全、穩健轉型。",
+    "en": "To reduce the risk of African swine fever, the government has set a nationwide ban on food-waste pig feeding from January 1, 2027, and will keep using subsidies, coaching and cross-agency cooperation to move farmers onto feed while building a recycled-ingredient feed industry that balances disease prevention, industrial transition and resource recycling. First-stage subsidies in 2026 have been fully paid out to pig farmers, and 240 farms that have installed cooking-temperature and live-image monitoring equipment are being coached to apply for second-stage support, with local governments stepping up inspection and guidance so the policy lands on schedule.\n\nSupporting rules and management standards for turning recycled ingredients into feed have been revised, and several companies are planning feed plants expected to come online from late 2026 into 2027, supplying compliant, traceable recycled-ingredient feed. The ministry is also lifting the black-pig sector's competitiveness through breeding, feed-formula research and brand marketing. It stresses the ban is settled policy with no extension planned, and that enforcement will stop illegal food-waste feeding as the industry shifts toward compound feed first and recycled-ingredient feed second, for a safe and steady transition."
    },
    "source": {
     "id": "moa",
     "name": "農業部",
     "zh": "農業部",
     "en": "Ministry of Agriculture",
-    "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10369",
-    "author": "資源永續利用司",
-    "publishedAt": "2026-12-28T00:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+    "author": "畜牧司",
+    "publishedAt": "2026-12-24T00:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：農業部（2026）〈農業部深化公私協力 攜手百家企業共創農業永續新局〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
-    "attribution": "資料來源：農業部（2026）〈農業部深化公私協力 攜手百家企業共創農業永續新局〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
+    "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
+    "attribution": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
     "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827"
    },
    "editorial": {
@@ -117,103 +170,103 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-3",
-   "sourceIndex": 14,
-   "sourceId": "moe",
+   "id": "2026-12-29-4",
+   "sourceIndex": 16,
+   "sourceId": "nstc",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
-   "zone": "taiwan",
-   "importance": 4,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "跨域美感計畫已累積161件性別平等跨域課程案例，遍及全台高中職與國中小；學生從金門女子自衛隊歷史與家庭勞動分工中學習尊重差異，直接影響台灣校園的性別平等教育與家庭觀念。",
-    "en": "The cross-disciplinary aesthetics programme has produced 161 gender-equality course cases across Taiwan's senior-high, vocational and elementary schools; learning from the history of Kinmen's women's self-defence corps and from household labour sharing directly shapes gender-equality education and family attitudes in Taiwan."
-   },
-   "publishedAt": "2026-12-28T13:41:00+08:00",
-   "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
-   },
-   "title": {
-    "zh": "教育部跨域美感計畫引導學子從藝術實踐性別平等教育 累積161件課程案例",
-    "en": "Ministry of Education's Cross-Disciplinary Aesthetics Programme Uses Art to Teach Gender Equality in Education, with 161 Course Cases"
-   },
-   "summary": {
-    "zh": "教育部持續推動「跨領域美感教育卓越領航計畫」，鼓勵學校將性別議題融入藝術、歷史與社會領域課程；金門縣多年國小從戰地歷史中的女性角色出發，高雄市新上國小則從家庭勞動分工切入，計畫迄今已於全國累積發展出161件性別平等議題的跨域課程案例。",
-    "en": "The Ministry of Education's cross-disciplinary aesthetics programme encourages schools to weave gender issues into art, history and social-studies courses. Duonian Elementary School in Kinmen starts from women's roles in the islands' battlefield history, while Xinshang Elementary School in Kaohsiung begins with the sharing of household labour; the programme has so far produced 161 gender-equality course cases nationwide."
-   },
-   "content": {
-    "zh": "教育部表示，性別平等不僅是社會關注的重要議題，更是每個人理解差異、尊重彼此的核心素養。「跨領域美感教育卓越領航計畫」以藝術領域為核心、串聯跨科學習，鼓勵學校從生活與文化出發，將性別議題融入藝術、歷史與社會領域，讓學生在創作與探索中看見日常裡容易被忽略的性別意涵，培養同理心與共融素養。金門縣多年國小發展「女力・美力─島嶼記憶裡的色彩」課程，將在地戰地歷史與視覺藝術結合，從金門戰地時期的女性角色出發，引導學生透過史料探究、動畫閱讀及焦點討論，認識金門女子自衛隊的歷史貢獻，並透過藝術創作將共鳴轉化為色彩與視覺符號。\n\n高雄市新上國小以「美感生活力──從土地到心靈的永續旅程」為核心，將性別議題拉回日常餐桌，透過觀察藝術名畫中的家庭情境，引導學生反思「誰在做家事？」，檢視自身家庭的勞動分工，體認家務並非特定性別的責任，而是全家人共同分擔的生活技能，並檢視大眾媒體廣告中的性別刻板設定。跨域美感課程迄今已於全國高中職及國民中小學累積發展出161件性別平等議題的跨域課程案例，透過影像、文字、音樂與視覺藝術等形式，將性平知識融入教學。教育部表示，未來將持續鼓勵各級學校發展創新、多元的跨域美感課程，讓性別平等自然融入學生的生活經驗。",
-    "en": "Gender equality, the ministry says, is not only a social issue but a core literacy of understanding differences and respecting one another. Its cross-disciplinary aesthetics programme uses art as the core and links subjects together, encouraging schools to start from daily life and culture and weave gender themes into art, history and social studies, so students notice the gender meanings hidden in everyday life and build empathy and inclusion. Duonian Elementary School in Kinmen developed a course on women's strength and beauty in island memory, combining local battlefield history with visual art: starting from women's roles in Kinmen's wartime period, students study historical materials, animation and discussion to learn the contribution of the women's self-defence corps, then turn their response into colour and visual symbols.\n\nXinshang Elementary School in Kaohsiung brings gender questions back to the family table, using famous paintings of family scenes to ask 'who does the housework?', examining each family's division of labour and media stereotypes, and teaching that housework is a life skill shared by the whole family rather than one gender's duty. The programme has accumulated 161 gender-equality course cases in senior-high, vocational, junior-high and elementary schools nationwide, using images, text, music and visual art. The ministry says it will keep encouraging innovative, diverse cross-disciplinary courses so gender equality becomes part of students' lived experience."
-   },
-   "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-28T13:41:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-4",
-   "sourceIndex": 14,
-   "sourceId": "moe",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D0A650649558A885",
+   "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
    "zone": "taiwan",
    "importance": 3,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "學校體育計畫已辦理81場教師增能研習、6654人次參與，7068位教師取得體育教學模組認證，推廣遍及全國22縣市；2027年將促進女性學生運動參與，直接影響台灣學生的運動習慣與健康。",
-    "en": "The school physical education programme has run 81 teacher workshops with 6,654 participants and certified 7,068 teachers across all 22 counties and cities; its 2027 push to raise girls' participation in sport directly affects Taiwanese students' exercise habits and health."
+    "zh": "國科會與加拿大自然科學暨工程研究委員會共同補助5件雙邊研究計畫，直接影響台灣研究團隊的國際合作機會與科技研發資源；補助經費核定後將復文申請單位，參與學者可藉跨國合作提升台灣在國際學術網絡中的能見度。",
+    "en": "The National Science and Technology Council and Canada's Natural Sciences and Engineering Research Council will jointly fund five bilateral research projects, directly affecting Taiwanese research teams' international collaboration opportunities and science and technology resources; grant amounts will be confirmed to applicant institutions, raising Taiwan's visibility in international academic networks."
    },
-   "publishedAt": "2026-12-28T13:33:00+08:00",
+   "publishedAt": "2026-12-22T15:00:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
+   },
+   "title": {
+    "zh": "臺加科技雙邊協議國際研究計畫核定 共同補助5件計畫 深化跨國科技合作",
+    "en": "Taiwan-Canada Technology Bilateral Agreement Approves Five Joint International Research Projects, Deepening Cross-Border Technology Cooperation"
+   },
+   "summary": {
+    "zh": "國家科學及技術委員會公告，本年度與加拿大自然科學暨工程研究委員會（NSERC）依雙邊協議共同補助5件國際合作研究計畫，核定補助名單已公布；補助經費將另行核定後，復文至各申請單位。",
+    "en": "The National Science and Technology Council announced that it and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five international collaborative research projects this year under their bilateral agreement, with the approved list now published; funding amounts will be confirmed separately to each applicant institution."
+   },
+   "content": {
+    "zh": "國家科學及技術委員會科教發展及國際合作處公告「臺加（NSTC-NSERC）雙邊協議國際研究計畫核定補助名單」：本年度國科會與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件計畫，核定補助名單如公告附檔；補助經費另行核定後，將復文至申請單位。臺加雙邊協議是國科會推動雙邊與多邊國際科技合作的一環，透過與夥伴國研究資助機構共同出資，讓兩國研究團隊就共同議題展開合作研究。\n\n國科會長期透過雙邊協議擴充加值、國際合作加值等機制，支持國內學者與各國團隊合作，並補助國內專家學者與研究生出席國際學術會議、國內舉辦國際學術研討會等交流活動。此次臺加共同補助名單核定後，獲補助團隊可依核定經費展開跨國研究，成果有助於台灣研究能量與國際學術網絡的連結。",
+    "en": "The council's Department of International Cooperation and Science Education published the approved list for the Taiwan-Canada (NSTC-NSERC) bilateral-agreement international research projects: this year the two councils will jointly fund five projects, with the list attached to the announcement, and funding amounts to be confirmed in writing to applicant institutions once decided. The bilateral agreement is part of the council's wider bilateral and multilateral science and technology cooperation, in which funding agencies in both countries co-finance joint research by their teams.\n\nThe council has long supported Taiwanese scholars' international collaboration through bilateral add-on and international-cooperation mechanisms, alongside grants for attending conferences abroad and hosting international symposia at home. With the joint Taiwan-Canada list approved, the funded teams can begin cross-border research once budgets are confirmed, linking Taiwan's research capacity more closely to international academic networks."
+   },
+   "source": {
+    "id": "nstc",
+    "name": "國家科學及技術委員會",
+    "zh": "國家科學及技術委員會",
+    "en": "National Science and Technology Council",
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+    "author": "科教發展及國際合作處",
+    "publishedAt": "2026-12-22T15:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-5",
+   "sourceIndex": 14,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "食農教育示範學校與區域支持網絡串聯全台學校、地方農業與社區，直接影響台灣學生認識食物來源、珍惜食物與健康飲食的習慣；鳳山老城飲食文化走讀等做法，也讓家庭餐桌與在地文化連結，延伸到台灣民眾的日常生活。",
+    "en": "The food-and-agriculture education demonstration schools and regional support networks link schools, local farming and communities across Taiwan, directly shaping how Taiwanese students understand where food comes from, value food and eat healthily; walks through Fengshan's old-town food culture also connect family tables with local culture in everyday life."
+   },
+   "publishedAt": "2026-12-26T15:50:00+08:00",
    "category": {
     "zh": "文化與生活",
     "en": "Culture & life"
    },
    "title": {
-    "zh": "下一堂體育課 從多元學習到終身運動 教育部推動學校體育新篇章",
-    "en": "The Next Physical Education Class: From Diverse Learning to Lifelong Sport and Exercise, as the Ministry of Education Opens a New Chapter for School Sport"
+    "zh": "從地方農業到飲食文化 教育部國教署攜手在地夥伴深化食農教育與生活學習",
+    "en": "From Local Agriculture to Food Culture: The K-12 Education Administration Deepens Food and Farming Education and Everyday Life Learning with Local Partners"
    },
    "summary": {
-    "zh": "教育部國教署委託國立臺灣師範大學推動「學校體育課程與教學整合推動總計畫」，並辦理年度成果發表會。計畫自2014年起深耕學校體育教育，截至2025年度已辦理81場教師增能研習、共6654人次參與，累計7068位教師取得體育教學模組認證，推廣遍及全國22縣市。",
-    "en": "The K-12 Education Administration commissioned National Taiwan Normal University to run its integrated school physical education programme and held its annual results presentation. Running since 2014, the programme had by 2025 held 81 teacher workshops attended 6,654 times, certified 7,068 teachers under its teaching-module system, and spread across all 22 counties and cities."
+    "zh": "教育部國教署委請國立清華大學辦理食農教育示範學校與區域支持網絡計畫，12月26日由國立中山大學在高雄辦理「食農同行」成果分享活動，結合食農教育論壇與鳳山老城飲食文化走讀；國教署表示，推動食農教育是培養學生健康飲食、珍惜食物、認同在地文化及關懷環境的素養。",
+    "en": "The K-12 Education Administration commissioned National Tsing Hua University to run its food-and-agriculture education demonstration-school and regional support network programme; on December 26 National Sun Yat-sen University hosted a sharing event in Kaohsiung combining a forum with a food-culture walk through Fengshan's old town. The administration says the goal is to build students' healthy eating, food appreciation, local cultural identity and environmental care."
    },
    "content": {
-    "zh": "為提升學校體育課程與教學品質，培養學生身體素養及終身運動習慣，教育部國教署委託國立臺灣師範大學推動「學校體育課程與教學整合推動總計畫」（QPE計畫），並辦理年度成果發表會，透過多元體育教材展示、課程與教學成果分享及專業交流，展現學校體育教學的創新與實踐。國教署說明，QPE計畫自2014年起持續深耕，透過教材研發、教師專業增能及地方輔導網絡，支持第一線教師將素養導向理念融入課程；截至2025年度，已辦理81場QPE教師增能研習、共計6654人次參與，另透過體育教學模組的教師認證機制，累計7068位教師取得認證，並辦理374場縣市增能研習，推廣範圍遍及全國22縣市。\n\n2025年度計畫進一步聚焦學生身心發展及多元學習需求，成果發表會呈現社會情緒學習融入體育教學、防衛與技擊教學模組、體操2.0學校推廣及懸垂能力教材等成果，其中社會情緒學習融入體育教學增能研習共190人次參與，並完成「生長、發展與體適能」及「競爭類型運動」兩大類素養導向評量示例。2027年度計畫將以促進女性學生運動參與、培養規律及終身運動習慣，以及強化差異化教學與多元評量為三大推動重點，透過國際交流汲取性別友善體育教學經驗，讓每位學生都能在運動中獲得樂趣、建立自信，並將運動融入日常生活。",
-    "en": "To raise the quality of school physical education and build students' physical literacy and lifelong exercise habits, the K-12 Education Administration commissioned National Taiwan Normal University to run the Quality Physical Education (QPE) programme and present its annual results, showcasing diverse teaching materials, course outcomes and professional exchange. Since 2014 the programme has supported frontline teachers through materials development, professional training and local coaching networks; by 2025 it had held 81 QPE workshops with 6,654 attendances, certified 7,068 teachers through its teaching-module system, and run 374 county and city workshops across all 22 counties and cities.\n\nRecent work focuses on students' physical and mental development and diverse learning needs, presenting social-emotional learning in PE classes, self-defence and martial-arts modules, a Gymnastics 2.0 school rollout and hanging-ability materials, with 190 attendances at social-emotional learning workshops and new competency-based assessment examples for growth, development and fitness and for competitive sports. The next year will prioritise raising female students' participation in sport, building regular lifelong exercise habits, and strengthening differentiated teaching and diverse assessment, drawing on international exchange for gender-friendly PE teaching so every student can find enjoyment and confidence in sport."
+    "zh": "教育部國教署表示，一條水圳、一份便當、一座傳統市場，都是貼近生活的食農教育教材。國教署委請國立清華大學辦理「115-116年食農教育示範學校與區域支持網絡計畫」，以學校為核心，串聯地方農業、社區及民間團體等資源，協助學校發展具在地特色的食農教育課程。國立中山大學12月26日在高雄市辦理「食農同行－從地方農業到飲食文化」成果分享活動，上午於大東文化藝術中心舉行食農教育小論壇，分享高雄地區食農教育支持網絡的推動經驗與課程設計。\n\n下午活動以鳳山老城為戶外教室，走訪鳳山縣口廊帶、臺鐵便當工廠、曹公圳及中華街商圈，從水圳與地方農業發展、便當製作與飲食文化，到傳統商圈與居民日常生活，認識食物背後的生產、環境及文化脈絡；論壇也分享「回家好好吃飯合作專案」成果，從日常餐桌連結家庭、社區與地方產業。國教署表示，未來將持續透過示範學校及區域支持網絡，串聯學校、社區大學、在地農業及民間團體資源，讓食農教育從單次體驗走向持續性課程，從校園延伸至家庭與社區。",
+    "en": "A canal, a boxed meal and a traditional market are all food-and-agriculture teaching materials close to daily life, the administration says. Its 2026-2027 demonstration-school and regional support network programme, run by National Tsing Hua University, puts schools at the centre and links local agriculture, communities and civic groups so schools can build distinctive local courses. National Sun Yat-sen University's December 26 sharing event in Kaohsiung opened with a forum at the Dadong Arts Center on support-network experience and course design in the Kaohsiung area.\n\nIn the afternoon, Fengshan's old town became an outdoor classroom, with visits to the Fengshan county-gate corridor, a Taiwan Railways boxed-meal factory, the Caogong Canal and the Zhonghua Street shopping district, tracing food's production, environmental and cultural context from canals and farming to boxed meals and traditional markets. A 'going home to eat well' project also shared how family tables can link households, communities and local industries. The administration says it will keep using demonstration schools and regional networks to connect schools, community colleges, local agriculture and civic groups, moving food-and-agriculture education from one-off experiences toward sustained courses that extend from campus into families and communities."
    },
    "source": {
     "id": "moe",
     "name": "教育部",
     "zh": "教育部",
     "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D0A650649558A885",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
     "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-28T13:33:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "publishedAt": "2026-12-26T15:50:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈下一堂體育課！從多元學習到終身運動 開創學校體育新篇章〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈下一堂體育課！從多元學習到終身運動 開創學校體育新篇章〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -223,51 +276,51 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-5",
-   "sourceIndex": 17,
-   "sourceId": "mol",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102772/",
-   "zone": "taiwan",
-   "importance": 4,
+   "id": "2026-12-29-6",
+   "sourceIndex": 6,
+   "sourceId": "nasa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "zone": "international",
+   "importance": 5,
    "impact": {
-    "kind": "local",
+    "kind": "indirect",
     "relevant": true,
-    "zh": "危險作業風險評估及通報新制2027年1月1日施行，雇主在屋頂、施工架、局限空間等高風險作業前須先評估風險、採取防護並向勞動檢查機構通報，直接影響台灣勞工的作業安全與雇主的法定義務。",
-    "en": "The new risk-assessment and notification rules for hazardous work take effect on January 1, 2027: before roofing, scaffolding or confined-space work, employers must assess risks, take protective measures and notify labour inspection agencies, directly affecting Taiwanese workers' safety and employers' legal duties."
+    "zh": "阿提米絲協定已有79國簽署、約占全球40%的國家，協定的資料共享、互通性與軌道碎片減量規範透過太空外交與科技供應鏈傳導，牽動台灣太空產業參與國際月球合作的機會與規範環境；簽署國開放的科學酬載與立方衛星搭載機會，也顯示台灣所處的國際太空合作市場持續擴大。",
+    "en": "With 79 signatories covering about 40 percent of the world's nations, the Artemis Accords' norms on data sharing, interoperability and debris mitigation transmit through space diplomacy and the technology supply chain, bearing on Taiwan's space industry opportunities and regulatory environment in international lunar cooperation; the payload and CubeSat opportunities opened to signatories also show the international space-cooperation market around Taiwan keeps expanding."
    },
-   "publishedAt": "2026-12-22T00:00:00+08:00",
+   "publishedAt": "2026-12-29T04:58:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "危險作業風險評估及通報新制2027年元旦上路 勞動安全防護事前把關",
-    "en": "New Risk Assessment and Notification Rules for Hazardous Work Start January 1, 2027, Putting Workplace Safety Checks First"
+    "zh": "阿提米絲協定簽署國達79國 太空外交邁向月球基地實踐 安全合作加速成形",
+    "en": "Artemis Accords Reach 79 Signatory Nations as Space Diplomacy Moves toward a Moon Base and Security Cooperation Takes Shape"
    },
    "summary": {
-    "zh": "勞動部公告危險作業風險評估、預防措施及作業前通報相關規定，將自2027年1月1日起施行：雇主使勞工從事法定危險作業前，應先辦理風險評估、採取必要安全防護措施，並依規定向勞動檢查機構通報，相關紀錄應保存3年；勞動部並提供線上互動式風險評估工具及輔導資源，協助業者事前防災。",
-    "en": "The Ministry of Labor has announced rules on risk assessment, preventive measures and pre-work notification for hazardous work, effective January 1, 2027: before assigning statutory hazardous work, employers must assess risks, take necessary protective measures and notify labour inspection agencies, keeping records for three years. The ministry also offers an online interactive risk-assessment tool and coaching resources to help businesses prevent accidents in advance."
+    "zh": "美國國家航空暨太空總署12月28日表示，2027年到來時，全球40%的國家將透過阿提米絲協定與該署合作，推動透明、和平、負責任且安全的太空探索；2026年共有20國簽署、創單年紀錄，年底總數達79國，哈薩克為最新簽署國，簽署國也已開始在月球基地計畫中實踐資料共享、互通性與碎片減量等10項原則。",
+    "en": "NASA said on December 28 that it will head into 2027 with 40 percent of the world's nations working with it through the Artemis Accords to advance transparent, peaceful, responsible and safe space exploration. A record 20 nations signed in 2026, bringing the total to 79 by year-end with Kazakhstan's signing in December, and partners have begun putting the ten principles — data sharing, interoperability and debris mitigation among them — into practice on the Moon Base programme."
    },
    "content": {
-    "zh": "勞動部12月22日依據職業安全衛生設施規則第21條之3規定，公告危險作業風險評估、預防措施及作業前通報相關規定，將自2027年1月1日起施行。勞動部表示，近年陸續發生屋頂墜落、施工架倒塌、局限空間缺氧或中毒，以及溺水等重大職業災害，顯示部分事故如能在作業前充分辨識危害、評估風險並落實安全防護，即有機會避免。新制要求雇主應依作業環境及工作內容實施風險評估，規劃並採取相應的預防措施，且應保存相關紀錄3年；作業條件變更時，應重新辦理風險評估並依規定通報。雇主將工作交付承攬、涉及共同作業時，也應落實風險評估、安全防護及通報責任，避免因多層次承攬產生安全管理漏洞。\n\n考量小微型企業職安專業人力及資源相對有限，勞動部除提供「風險評估指引」及「營造工程風險評估技術指引」供業者參考外，也將推出「線上互動式風險評估（T-OiRA）工具」，引導業者逐步完成危害辨識、風險評估及預防措施規劃，並結合技術輔導、教育訓練及補助資源，協助業者提升風險管理能力。勞動部強調，新制目的不是增加業者行政負擔，而是促使雇主在危險作業開始前先辨識危害、做好安全防護，將職災預防由事故發生後的處理推進至作業前的風險管理；施行初期將規劃3個月宣導及輔導期，協助業者逐步落實。",
-    "en": "Acting under Article 21-3 of the Occupational Safety and Health Facilities Rules, the Ministry of Labor announced on December 22 that the new requirements take effect on January 1, 2027. Recent major accidents — falls from roofs, scaffold collapses, oxygen deficiency or poisoning in confined spaces, and drownings — show that many could have been avoided if hazards had been identified and protective measures taken beforehand. Employers must now assess risks according to the work environment and content, plan and adopt preventive measures, and keep records for three years; when conditions change, the assessment must be redone and notification repeated. Where work is contracted out and performed jointly, the employer must also ensure assessment, protection and notification are carried out, so multi-layer subcontracting leaves no safety gaps.\n\nFor small and micro businesses with limited safety staff, the ministry provides risk-assessment guidelines and a construction-specific technical guide, and will launch the online interactive T-OiRA tool to walk employers through hazard identification, assessment and preventive planning, alongside technical coaching, training and subsidies. The ministry stresses the rules are not meant to add paperwork but to move prevention from after-the-accident handling to before-work risk management, and a three-month guidance period at the start will help businesses comply step by step."
+    "zh": "美國國家航空暨太空總署指出，隨著哈薩克於12月簽署，2026年共有20個國家簽署阿提米絲協定、創下單年紀錄，簽署國總數達到79國，相當於全球40%的國家，也約占1967年外太空條約締約國的三分之二。2026年3月，美國國家航空暨太空總署在「點火」活動公布月球基地計畫，邀請所有簽署國參與，並開放各夥伴提出科學與技術示範酬載、搭載於2027年起的月球登陸器，以及在未來阿提米絲任務中發射立方衛星；阿根廷、德國、沙烏地阿拉伯與韓國的4顆立方衛星已隨阿提米絲2號升空。\n\n在實務合作上，2026年5月，美國國家航空暨太空總署、美國國務院與30國代表在秘魯利馬舉行第4屆阿提米絲協定工作坊，討論不干擾、互通性、科學資料共享與軌道碎片減量，並進行桌上演練；其後並舉辦開放科學線上工作坊系列與太空飛行生物研究設計訓練。副署長馬特・安德森表示，協定正從原則走向實踐，夥伴正把共同承諾轉化為互通性、資料共享、碎片減量與技術標準等實際能力，以安全有效地共同運作。",
+    "en": "With Kazakhstan signing in December, a record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 — about 40 percent of the world's nations and roughly two-thirds of the parties to the 1967 Outer Space Treaty. In March 2026 NASA announced its Moon Base plans at its Ignition event and invited all signatories to take part, opening opportunities to propose science and technology demonstration payloads for lunar landers from 2027 and to fly CubeSats on future Artemis missions; four CubeSats from Argentina, Germany, Saudi Arabia and South Korea have already flown aboard Artemis II.\n\nOn the practical side, NASA, the U.S. Department of State and representatives of 30 countries met in Lima, Peru, in May for the fourth Artemis Accords workshop, discussing non-interference, interoperability, scientific data sharing and orbital debris mitigation, with a tabletop exercise; an open-science virtual workshop series and training on designing biological investigations for spaceflight followed. Deputy Administrator Matt Anderson said the accords are moving from principles into practice, turning shared commitments into real capability through interoperability, data sharing, debris mitigation and technical standards for operating together safely."
    },
    "source": {
-    "id": "mol",
-    "name": "勞動部",
-    "zh": "勞動部",
-    "en": "Ministry of Labor",
-    "url": "https://www.mol.gov.tw/1607/1632/1633/102772/",
-    "author": "職業安全衛生署",
-    "publishedAt": "2026-12-22T00:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "id": "nasa",
+    "name": "NASA",
+    "zh": "美國國家航空暨太空總署",
+    "en": "NASA",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "author": "Elizabeth Shaw",
+    "publishedAt": "2026-12-29T04:58:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：勞動部（2026）〈危險作業風險評估及通報新制明年元旦上路 勞動部提供線上工具及輔導資源協助業者事前防災〉，依政府資料開放授權條款－第1版利用，RSS 專頁另有閱讀限制，本頁僅取事實自行改寫；TransBrief 摘要改寫",
-    "attribution": "資料來源：勞動部（2026）〈危險作業風險評估及通報新制明年元旦上路 勞動部提供線上工具及輔導資源協助業者事前防災〉，依政府資料開放授權條款－第1版利用，RSS 專頁另有閱讀限制，本頁僅取事實自行改寫；TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
+    "license": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -276,263 +329,210 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-6",
-   "sourceIndex": 7,
-   "sourceId": "global_voices",
-   "region": "GLOBAL",
-   "continent": "Asia",
-   "country": "Nepal",
-   "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
+   "id": "2026-12-29-7",
+   "sourceIndex": 6,
+   "sourceId": "nasa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
    "zone": "international",
    "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "台灣同樣以刑法處罰婚內性侵害且不因婚姻關係減輕，尼泊爾修法爭議透過亞洲性別平等與法律改革的國際比較傳導，提醒台灣持續檢視性侵害案件的報案障礙、保護令執行與倖存者支持，避免法律平等只停留在條文。",
-    "en": "Taiwan likewise punishes marital rape under its Criminal Code without reducing penalties because of marriage; Nepal's reform debate transmits through Asian comparisons on gender equality and legal reform, reminding Taiwan to keep examining reporting barriers, protection-order enforcement and survivor support so legal equality does not stop at the statute book."
+    "zh": "商業衛星資料評估框架透過衛星遙測資料與太空科技供應鏈傳導，台灣的水利、農業與防災單位同樣採購與運用商業衛星影像監測河川、農地與災害；一套公開、標準化的資料品質評估方法，有助台灣使用者判斷商業衛星資料的可信度與採購規格。",
+    "en": "The commercial satellite data assessment framework transmits through satellite remote-sensing data flows and the space technology supply chain; Taiwan's water, agriculture and disaster agencies likewise buy and use commercial satellite imagery to monitor rivers, farmland and hazards, and a public, standardised quality-assessment method helps Taiwanese users judge commercial data's credibility and procurement specifications."
    },
-   "publishedAt": "2026-12-28T16:21:20+08:00",
+   "publishedAt": "2026-12-28T23:25:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
+   },
+   "title": {
+    "zh": "美國太空總署建立商業衛星資料評估框架 科技把關讓商業影像成可信科學資源",
+    "en": "NASA Builds a Commercial Satellite Data Assessment Framework, Using Technology Checks to Turn Commercial Imagery into a Trusted Scientific Resource"
+   },
+   "summary": {
+    "zh": "美國國家航空暨太空總署說明其商業衛星資料取得計畫（CSDA）如何評估商業衛星資料：商業影像具更高空間解析度、更多光譜波段與更頻繁、可調度的觀測能力，該計畫以研究人員主導的標準化流程，獨立評估資料品質、可用性、可及性與科學效用，並已與夥伴建立光學與合成孔徑雷達資料的聯合評估框架與準則。",
+    "en": "NASA explains how its Commercial Satellite Data Acquisition (CSDA) Program evaluates commercial satellite data: commercial imagery offers higher spatial resolution, more spectral bands and more frequent, taskable observations, and the programme uses a standardised, researcher-led process to assess data quality, usability, accessibility and scientific utility independently, with joint assessment guidelines already produced for optical and synthetic aperture radar data."
+   },
+   "content": {
+    "zh": "美國國家航空暨太空總署表示，該署的地球觀測衛星提供全球首創、開放且經驗證的資料，是地球系統科學與應用任務的骨幹；同時，商業衛星資料能以更高空間解析度、獨特的光譜波段組合、更頻繁的觀測、可調度的拍攝與近即時取得等能力，補強監測、預測與應變地球動態系統的能量。為探索商業資料的潛力，該署設立商業衛星資料取得計畫（CSDA），提供經嚴格評估的商業資料授權使用。\n\n在評估方法上，該計畫與夥伴共同建立「聯合地球觀測任務品質評估框架」，已產出光學與合成孔徑雷達資料的評估準則，檢視資料產品文件、輻射與幾何精度及穩定性等項目，確保各評估團隊作法一致。美國國家航空暨太空總署強調，透明是計畫核心：透過標準化、由研究人員主導的獨立評估，商業資料得以轉化為可信的科學資源，加速科學發現、擴大商業能力的使用，並強化機構與研究社群之間的合作。",
+    "en": "NASA says its fleet of Earth-observing satellites delivers global, first-of-its-kind observations with open, validated data that form the backbone of its Earth system science and applications, while commercial satellite data can augment that capacity with higher spatial resolution, unique spectral band combinations, more frequent and taskable observations and flexible, near-real-time access. To explore that potential, the agency established the Commercial Satellite Data Acquisition (CSDA) Program, which provides licensed access to rigorously assessed commercial data.\n\nIts assessment work is built with partners through the Joint Earth Observation Mission Quality Assessment Framework, which has produced guidelines for optical and synthetic aperture radar data, examining provider documentation and radiometric and geometric accuracy and stability so evaluations stay consistent across teams. NASA stresses that transparency is fundamental: through a standardised, researcher-led evaluation process, CSDA provides independent assessments of quality, usability, accessibility and scientific utility, transforming commercial observations into a trusted scientific resource, accelerating discovery and strengthening collaboration across agencies and research communities."
+   },
+   "source": {
+    "id": "nasa",
+    "name": "NASA",
+    "zh": "美國國家航空暨太空總署",
+    "en": "NASA",
+    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+    "author": "NASA",
+    "publishedAt": "2026-12-28T23:25:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-8",
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "無人機威脅是各國軍事基地共同課題，英國以限制空域與法律授權強化基地安全，透過國防安全政策與反無人機科技市場傳導，可供台灣檢視軍事設施周邊空域管制與無人機管理規範；台灣同樣面臨無人機騷擾與安全風險，英國作法是具體的政策對照。",
+    "en": "Hostile drones are a shared concern for military bases worldwide; Britain's use of restricted airspace and legal powers transmits through defence security policy and the counter-drone technology market, offering Taiwan a reference for reviewing airspace controls around military sites and drone management rules, as Taiwan faces similar drone harassment and security risks."
+   },
+   "publishedAt": "2026-12-24T18:59:00+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "英國155處國防設施設反無人機禁區 未經許可闖入屬違法 安全防護全面升級",
+    "en": "UK Creates Anti-Drone Zones over 155 Defence Sites, Making Unauthorised Entry an Offence as Security Protection Is Upgraded"
+   },
+   "summary": {
+    "zh": "英國國防部12月24日宣布，全英155處國防設施即日起新設限制空域「反無人機禁區」：無人機未經許可進入將觸犯國家安全法，基地人員可立即採取行動、必要時以武力摧毀無人機；加上2月已設禁區的44處設施，英國最敏感的國防據點全數納入保護，2027年將進一步擴大。",
+    "en": "The UK Ministry of Defence announced on December 24 that restricted-airspace 'anti-drone zones' take effect over 155 defence sites: drones entering without permission will commit an offence under the National Security Act, and personnel may act immediately, including destroying a drone by force if necessary. Together with 44 sites covered in February, all of the UK's most sensitive defence sites are now protected, with further expansion planned in 2027."
+   },
+   "content": {
+    "zh": "英國國防部表示，新設的「反無人機禁區」12月24日生效，涵蓋155處國防部與產業設施；任何無人機未經許可進入禁區，將構成國家安全法下的罪行，基地人員獲授權可立即採取行動，必要時包括以武力摧毀無人機。加上今年2月已對44處設施實施的限制空域，英國最敏感的國防據點如今全數設有禁區，政府並已規劃2027年將措施進一步擴展至更多國防設施。新權力來自12月生效的武裝部隊法相關規定，專門反無人機單位如皇家空軍團，長期以快速哨兵系統等先進能力守護敏感據點。\n\n武裝部隊大臣表示，流氓與潛在敵意無人機對全英國防設施安全的威脅日益增加，新措施讓守護基地的人員有明確的法律依據與快速處置的權力。國防部也特別在平安夜給予耶誕老人豁免，允許其自由穿越新的限制空域、不受反制措施影響，為嚴肅的安全政策添上一筆節慶幽默。",
+    "en": "The Ministry of Defence says the new anti-drone zones, effective December 24, cover 155 Ministry of Defence and industry sites; any drone entering without permission commits an offence under the National Security Act, and personnel are permitted to take immediate action, including destroying the drone with force if necessary. Combined with restricted airspace introduced over 44 sites in February, all of Defence's most sensitive sites now have zones, with planning under way to expand the measures across the defence estate in 2027. The powers follow new provisions in the Armed Forces Act that became law in December, while specialist counter-drone units such as the RAF Regiment have long defended sensitive sites with systems such as Rapid Sentry.\n\nThe Minister for the Armed Forces said rogue and potentially hostile drones pose an increasing threat to defence sites across the UK, and that the measures give personnel defending bases clarity and the power to act rapidly. As the measures took effect on Christmas Eve, the ministry also granted Father Christmas a special exemption to transit the new restricted airspace without facing countermeasures — a festive touch to a serious security policy."
+   },
+   "source": {
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+    "author": "",
+    "publishedAt": "2026-12-24T18:59:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-9",
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "英國流感活動降至中度、呼吸道融合病毒仍處高檔，透過國際疫情監測與旅遊流動傳導，提醒計畫赴英的台灣旅客與留學生注意呼吸道疾病風險；台灣同處冬季呼吸道傳染病流行季，英國的週報監測與分齡住院觀察，也可對照台灣疾管署的疫情判讀與疫苗接種提醒。",
+    "en": "With UK flu activity easing to moderate levels while respiratory syncytial virus remains high, the data transmits through international disease surveillance and travel flows, reminding Taiwanese tourists and students heading to Britain of respiratory disease risks; Taiwan is in its own winter respiratory season, and the UK weekly surveillance offers a comparison for Taiwan's own disease monitoring and vaccination reminders."
+   },
+   "publishedAt": "2026-12-24T22:00:00+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "尼泊爾婚內性侵害刑期上限僅5年惹議 倡議者籲法律改革給予平等保護與社會正義",
-    "en": "Nepal's Five-Year Cap on Marital Rape Sentences Draws Fire, as Advocates Call for Legal Reform, Equal Protection and Social Justice"
+    "zh": "英國冬季病毒監測 流感降至中度流行 呼吸道疾病仍多 健康防護不可鬆懈",
+    "en": "UK Winter Virus Surveillance: Flu Eases to Moderate Levels while Respiratory Disease Stays Common, and Health Protection Remains Essential"
    },
    "summary": {
-    "zh": "全球之聲12月28日報導，南亞約95%已婚女性對婚內性侵害缺乏明確平等的法律保護。尼泊爾2017年國家刑法典雖將婚內性侵害入罪，刑期卻以5年為上限且無最低刑期，一般性侵害則為7至10年；2026年提出的刑法修正草案仍保留3至5年的較輕刑度，倡議者要求比照一般性侵害給予平等保護。",
-    "en": "Global Voices reported on December 28 that about 95 percent of married women in South Asia lack clear, equal legal protection against marital rape. Nepal's 2017 National Penal Code criminalises marital rape but caps punishment at five years with no minimum, while other rape of an adult carries seven to ten years; a 2026 draft amendment still proposes a lighter three-to-five-year range, and advocates demand equal protection."
+    "zh": "英國健康安全署12月24日更新的冬季病毒週報顯示，第51週（12月14日至20日）流感活動下降、處於中度流行，新冠病毒活動下降、處於低度流行，呼吸道融合病毒活動上升、處於高檔，仍是兒童病房住院的常見原因；該署提醒，假期聚會與室內活動增加，呼吸道感染傳播機會也隨之上升。",
+    "en": "The UK Health Security Agency's weekly winter virus bulletin, updated on December 24, shows that in week 51 (December 14 to 20) influenza activity decreased and circulated at moderate levels, COVID-19 activity decreased to low levels, and respiratory syncytial virus activity increased to high levels, remaining a very common cause of children's ward admissions. The agency warns that holiday gatherings and more time indoors raise the chances of respiratory infections spreading."
    },
    "content": {
-    "zh": "全球之聲報導指出，婚內性侵害的法律地位在尼泊爾及南亞仍是明顯缺口，區域內約95%已婚女性缺乏明確且平等的保護。尼泊爾最高法院2002年在米拉・東加納案中移除婚內性侵害的豁免，認定丈夫不能僅因丈夫身分主張免責，2008年另一判決也駁回政府「婚內性侵害影響只在家庭內、較不嚴重」的說法。然而倖存者仍難以獲得正義：警方常未登記報案或拒絕調查，許多人因污名、責備受害者、經濟依賴丈夫及維持婚姻的壓力而撤案或從未報案，且因與被告同住而陷入重複暴力循環。\n\n尼泊爾2017年國家刑法典將婚內性侵害入罪，但刑期上限僅5年且無最低刑期，一般性侵害則為7至10年；夫妻已進入離婚或財產分割程序、或妻子分得財產後分居時，才回歸一般性侵害規定。人權組織指出，不平等的刑度向社會傳遞「婚姻內的性暴力較不嚴重」的訊息，並強化丈夫對妻子身體有權利的觀念，較短刑期也讓加害者容易交保後重施暴力。2026年法務部提出刑法修正草案，卻仍建議婚內性侵害處3至5年。報導比較印度仍保留婚內性侵害例外、馬爾地夫2021年修法移除較輕刑度的經驗，主張尼泊爾應採同意為本的定義、落實消除對婦女一切形式歧視公約建議，並取消性暴力追訴時效等改革。",
-    "en": "Global Voices reports that the legal status of marital rape remains a glaring gap in Nepal and South Asia, leaving about 95 percent of married women in the region without clear and equal protection. Nepal's Supreme Court removed the marital-rape exemption in the landmark 2002 Meera Dhungana ruling, holding that no husband can claim immunity simply because he is her husband, and a 2008 ruling rejected the government's argument that rape within marriage is less severe because its impacts stay within the family. Yet survivors still struggle for justice: police often fail to register complaints or refuse to investigate, and many withdraw or never report because of stigma, victim-blaming, dependence on their husbands and pressure to preserve the marriage, while living with the accused traps them in repeated violence.\n\nNepal's 2017 National Penal Code criminalises marital rape but caps the sentence at five years with no minimum, against seven to ten years for other rape of an adult; only once divorce or property-partition proceedings begin, or a wife lives separately after receiving her share, do the general provisions apply. Rights groups say unequal sentencing tells society that sexual violence in marriage is less serious and reinforces the idea that a husband is entitled to his wife's body, while shorter terms let perpetrators win bail and resume violence. A 2026 draft amendment from the law ministry still proposes only three to five years. The report contrasts India's surviving marital-rape exception with the Maldives' 2021 reform removing lighter penalties, and argues Nepal should adopt consent-based definitions, follow CEDAW recommendations and remove statutes of limitation for sexual violence."
+    "zh": "英國健康安全署的週報彙整流感、新冠病毒、呼吸道融合病毒與其他病毒的最新監測資料與公共衛生建議，並同步公布流感、新冠與呼吸道融合病毒監測報告，以及諾羅病毒與輪狀病毒監測報告。該署顧問流行病學家表示，最新監測顯示流感活動在過去一週持續下降、目前處於中度流行，新冠病毒活動也下降並維持低度，但呼吸道融合病毒仍是兒童病房住院非常常見的原因。\n\n該署提醒，邁入新年之際，無法預測流感在冬季剩餘月份將如何流行、哪一型病毒株會占主導；假期期間不同世代家人相聚、在室內停留的時間變長，都讓呼吸道感染更容易傳播。民眾若出現呼吸道症狀，應注意手部與呼吸道衛生、保持室內通風，並在人多擁擠處考慮佩戴口罩，以保護自己與高風險親友。",
+    "en": "The bulletin brings together the latest surveillance data and public-health advice for flu, COVID-19, respiratory syncytial virus and other viruses, alongside the weekly flu, COVID-19 and RSV surveillance report and the national norovirus and rotavirus reports. A consultant epidemiologist at the agency said flu activity has continued to decrease over the past week and is now circulating at moderate levels, COVID-19 activity has also decreased and remains low, but RSV remains very common as a cause of children's ward admissions.\n\nHeading into the New Year, the agency cautions that it cannot predict how flu will circulate or which strains will dominate over the rest of the winter, and that the holiday period brings more opportunities for respiratory infections to spread as different generations come together and spend more time indoors. People with respiratory symptoms are advised to practise hand and respiratory hygiene, keep indoor spaces ventilated and consider wearing a mask in crowded places to protect themselves and higher-risk family members."
+   },
+   "source": {
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+    "author": "",
+    "publishedAt": "2026-12-24T22:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-10",
+   "sourceIndex": 7,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Asia",
+   "country": "India",
+   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "印度索拉族以森林竹材手工製作傳統樂器、讓文化在日常生活中延續，透過原住民族文化保存的國際經驗傳導，與台灣原住民族的樂器、語言與文化傳承議題相通；台灣旅客與文化工作者赴印度交流時，這類社區文化資產也是認識當地社會的窗口。",
+    "en": "The Sora people's hand-made bamboo instrument, kept alive in everyday life, transmits through international experience in Indigenous cultural preservation, resonating with Taiwan's own Indigenous instrument, language and heritage work; for Taiwanese travellers and cultural workers engaging with India, such community heritage is also a window into local society."
+   },
+   "publishedAt": "2026-12-25T08:00:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "印度索拉族竹笛承載社區文化 竹製樂器在日常生活中唱出森林的聲音",
+    "en": "India's Sora Bamboo Flute Carries Community Culture, as a Bamboo Instrument Sings the Forest's Voice in Daily Life"
+   },
+   "summary": {
+    "zh": "全球之聲12月25日報導，印度東部奧里薩邦南部索拉族的傳統竹製管樂器「Tirudui ped」，以挖空的竹身、莎勒葉與植物樹脂手工製成，一側有5個以上音孔；它體型小、易攜帶，融入農民晨間散步、工作與返家路途的日常，而非只在節慶時取出，文化倡議者形容它像森林與村落彼此對話的「聲音」。",
+    "en": "Global Voices reported on December 25 on the Tirudui ped, a traditional bamboo wind instrument of the Sora people of southern Odisha in eastern India. Made from hollowed bamboo joined with sal leaves and plant resin, with five or more holes on one side, the small, portable instrument is woven into farmers' morning walks, work and journeys home rather than kept only for festivals; a cultural activist describes its sound as a 'voice', as if the forest and the village were talking to one another."
+   },
+   "content": {
+    "zh": "全球之聲報導指出，Tirudui ped是印度東部奧里薩邦南部拉亞加達與加賈帕蒂地區索拉族原住民族的傳統樂器，常被誤認為一根簡單的竹棍，也容易與另一種竹與黃銅製成的Tarate、以及號角與黃銅製成的Sura Campet混淆；三者都是管樂器，但Tirudui ped以挖空的竹子製成，一側有5個以上的孔、另一側有1個孔，演奏者送氣入孔發出不同音高，音色絲滑柔和，彷彿反映竹材生長地的特質。製材同樣來自森林：莎勒葉用於接合竹節，也可使用植物樹脂。\n\n索拉族文化倡議者帕努埃爾・加曼戈表示，樂器由森林製成，音樂便承載森林的記憶；Tirudui ped不像鼓或小號那樣試圖壓過周圍聲響，而是漂浮在空氣中，如同森林、空地與村落彼此對話。這件樂器小巧易攜，因此融入日常生活：晨間散步、上工與返家途中都能吹奏，而不是被收起來只等節慶。報導認為，這類由社區材料製成、又回饋社區的簡單物件，正是文化在日常習慣中延續的方式。",
+    "en": "Global Voices reports that the Tirudui ped belongs to the Sora, an Indigenous people living mainly in the Rayagada and Gajapati districts of southern Odisha in eastern India. It can be mistaken for a simple bamboo stick, and listeners often confuse it with the Tarate, made of bamboo and brass, or the Sura Campet, made of horn and brass; all three are wind instruments, but the Tirudui ped is hollowed bamboo with five or more holes on one side and one on the other, producing a silky, mellow sound that seems to reflect the place where the bamboo grew. Its materials come from the forest: sal leaves join the bamboo sections, and plant resin can also be used.\n\nSora cultural activist Panuel Gamango explains that when an instrument is made from the forest, its music carries the memory of the forest; unlike a drum or trumpet, the Tirudui ped does not seek to dominate its surroundings but drifts through the air as if the forest, the open spaces and the village were talking with one another. Small and easy to carry, it is integrated into daily life — morning walks, work and the journey home — rather than stored away for festivals alone. The report presents it as an object whose materials and sounds are sourced from, and given back to, the local community: culture carried in a community's habits."
    },
    "source": {
     "id": "global_voices",
     "name": "Global Voices",
     "zh": "全球之聲",
     "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
-    "author": "",
-    "publishedAt": "2026-12-28T16:21:20+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+    "author": "Abhishek Kumar Dash",
+    "publishedAt": "2026-12-25T08:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "來源：Global Voices〈The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：Global Voices〈The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal〉，CC BY 3.0，經摘要改寫",
+    "license": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
     "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-7",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
-   "zone": "international",
-   "importance": 3,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "英國以440萬英鎊改善河濱步道，透過旅遊與休閒市場傳導：英國是台灣旅客的熱門目的地，新步道直接進入台灣旅客的英國行程選項；其以無障礙路徑串聯地方社區的做法，也可供台灣河濱步道與國家綠道政策在旅遊產品設計上參照。",
-    "en": "Britain's GBP 4.4 million upgrade of riverside walks transmits through the travel and leisure market: the UK is a popular destination for Taiwanese tourists, so the new walks enter their itinerary options directly, and the accessible-path, community-linked model offers a reference for Taiwan's own riverside trails and greenway tourism products."
-   },
-   "publishedAt": "2026-12-26T08:01:04+08:00",
-   "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
-   },
-   "title": {
-    "zh": "英國投入440萬英鎊打造4條國家河濱步道 數百萬人受惠 旅遊休閒新選擇",
-    "en": "UK Invests GBP 4.4 Million in Four New National River Walks to Benefit Millions, Adding Travel and Leisure Options"
-   },
-   "summary": {
-    "zh": "英國政府12月26日宣布投入440萬英鎊，在東北英格蘭、約克郡、西密德蘭與倫敦新設4條國家河濱步道，改善標示、路面與無障礙設施；加上先前公布的默西谷步道，執政黨承諾的9條國家河濱步道已有5條公布，目標讓更多民眾親近住家附近的河流與綠地。",
-    "en": "The UK government announced on December 26 a GBP 4.4 million investment in four new National River Walks in the North East, Yorkshire, the West Midlands and London, with better signage, surfaces and accessibility. Together with the earlier Mersey Valley Way, five of the nine promised National River Walks — one in every English region — have now been announced."
-   },
-   "content": {
-    "zh": "英國環境、食品暨鄉村事務部12月26日宣布，440萬英鎊資金將改善東北英格蘭、約克郡、西密德蘭與倫敦4段河流的步行路線，讓更多人享受住家附近的河流與綠地。新步道包括桑德蘭的威爾河26公里路線、由海港地標一路延伸至內陸綠地；西密德蘭沃茲利的斯陶爾河19公里路線，穿越林地、鄉村公園與歷史工業社區；倫敦西部伊靈的布倫特河3.5公里段落，串聯公園並提供觀察野生動物的機會；以及西約克郡斯萊思韋特的科恩河4.98公里段落，沿河岸林地與鐵路高架橋而行。改善工程包括鋪設更平整的路面、增設標示與移除通行障礙，讓步道更安全、易達、好走。\n\n環境大臣表示，節慶期間到大自然散步是許多人的重頭戲，政府要讓每個人都能親近住家附近安全、標示清楚的步行路線，因此推動英格蘭每個區域各設一條、共9條國家河濱步道。河流信託表示，河濱步道讓人們親近自然、促進健康與福祉，第一條國家河濱步道默西谷步道已證明非常受歡迎。新步道的交付也支持政府的環境改善計畫，目標包括恢復自然、改善公共健康與支持永續成長。",
-    "en": "The Department for Environment, Food and Rural Affairs announced on December 26 that GBP 4.4 million will improve river walking routes in the North East, Yorkshire, the West Midlands and London. The four new walks are the 26-kilometre River Wear route in Sunderland, from Roker Pier and Lighthouse to greener inland landscapes; the 19-kilometre River Stour at Wordsley in the West Midlands, through woodland, country parks and historic industrial communities; a 3.5-kilometre River Brent section in Ealing, west London, linking parks and wildlife spots; and a 4.98-kilometre River Colne section at Slaithwaite in West Yorkshire, along riverside woodland and railway viaducts. Improvements include resurfaced paths, better signage and removing physical barriers to make the walks safer and more accessible.\n\nThe Environment Secretary said festive-season walks in nature are a highlight for many people and that everyone should have safe, well-signposted routes close to home — hence the commitment to nine National River Walks, one in every English region. The Rivers Trust said river walks help people enjoy nature and improve health and wellbeing, and that the first walk, the Mersey Valley Way, is already proving very popular. Delivering the walks also supports the government's Environmental Improvement Plan to recover nature, improve public health and support sustainable growth."
-   },
-   "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
-    "author": "",
-    "publishedAt": "2026-12-26T08:01:04+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: GOV.UK〈Millions of people set to benefit from new National River Walks〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Millions of people set to benefit from new National River Walks〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-8",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "英超是台灣球迷收看與投注討論最密集的海外聯賽之一，英國禁止無牌博彩業者贊助球隊，透過運動轉播與贊助市場傳導，將改變台灣球迷在球衣、場邊廣告看到的品牌，也提醒台灣檢視運動贊助與非法博彩網站引流的界線。",
-    "en": "The Premier League is one of the most-watched overseas leagues among Taiwan's football fans; Britain's ban on unlicensed gambling sponsors transmits through the sports broadcast and sponsorship market, changing the brands Taiwanese viewers see on kits and pitchside boards, and prompting Taiwan to review the line between sports sponsorship and illegal betting-site traffic."
-   },
-   "publishedAt": "2026-12-26T08:01:04+08:00",
-   "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
-   },
-   "title": {
-    "zh": "英國2027年8月起禁止無牌博彩業者贊助運動賽事 英超球隊也在內 守護球迷消費安全",
-    "en": "UK to Ban Unlicensed Gambling Firms from Sports Sponsorship from August 2027, Including Premier League Clubs, to Protect Fans' Safety"
-   },
-   "summary": {
-    "zh": "英國政府12月26日宣布，自2027年8月、2027/28足球賽季開始前，無英國博彩委員會牌照的博彩公司將被禁止贊助英超球隊及所有領域的運動贊助與實體廣告，現有合約不設豁免，違規將構成刑事罪行；政府表示無牌業者不受消費者保護規範約束，讓球迷面臨詐騙與博彩傷害風險。",
-    "en": "The UK government announced on December 26 that from August 2027, before the 2027/28 football season, gambling firms without a British Gambling Commission licence will be barred from sponsoring Premier League clubs and from sponsorship and physical advertising across all sectors, with no exemption for existing contracts and breaches made a criminal offence. Ministers say unlicensed operators sit outside consumer-protection rules, exposing fans to scams and gambling harm."
-   },
-   "content": {
-    "zh": "英國數位、文化、媒體暨體育部12月26日宣布，無牌博彩公司將被禁止贊助英超球隊，禁令自2027年8月、2027/28賽季開始前生效。現行漏洞允許未持有英國博彩委員會牌照的公司，藉贊助高知名度球隊與運動員取得合法形象並推廣不安全的博彩網站；這些公司不遵守保護消費者的法律與指引，讓投注者面臨更高的博彩傷害、詐騙與身分盜用等金融犯罪風險，也對合法持牌業者構成不公平競爭。政府在諮詢獲得壓倒性支持後推進禁令，現有合約不設豁免，並將提出次級立法，違規贊助將構成刑事罪行。\n\n禁令涵蓋贊助與實體廣告：無牌業者不得出現在球衣、場邊廣告與球場品牌，也不得取得冠名權；禁令適用所有領域，避免業者轉向活動、音樂或藝術等其他產業，政府並承諾在國會時間允許時進一步限制線上廣告。文化大臣表示，數百萬英國人享受運動投注，但無牌業者不守規則、不負責任，不應借用英國最大球會的形象吸引球迷；博彩大臣表示，球迷投注時應有信心受到保障，包括防範博彩傷害與金融犯罪的措施，以及贏錢時能確實拿到彩金。英超此前已自願在本賽季起禁止球衣正面的博彩贊助。",
-    "en": "The Department for Culture, Media and Sport announced on December 26 that unlicensed gambling companies will be barred from sponsoring Premier League clubs from August 2027, before the 2027/28 season. A loophole currently lets firms without a Gambling Commission licence use high-profile teams and athletes to gain legitimacy and promote unsafe gambling sites; they do not follow consumer-protection laws and guidelines, leaving punters at greater risk of gambling harm, scams and financial crime such as fraud and identity theft, and competing unfairly with licensed firms. Following a consultation showing overwhelming support, the government will legislate with no exemption for existing contracts, and breaching the ban will be a criminal offence.\n\nThe ban covers sponsorship and physical advertising — kits, pitchside boards, stadium branding and naming rights — and applies across all sectors so operators cannot simply shift into events, music or the arts, with further online-advertising restrictions promised when parliamentary time allows. The Culture Secretary said millions enjoy betting on sport but unlicensed operators are irresponsible and unaccountable and should not borrow the image of Britain's biggest clubs; the Gambling Minister said fans deserve confidence in protections against gambling harm and financial crime, and a guarantee of being paid when they win. The Premier League had already voluntarily banned front-of-shirt gambling sponsorship from this season."
-   },
-   "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
-    "author": "",
-    "publishedAt": "2026-12-26T08:01:04+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: GOV.UK〈Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-9",
-   "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "系外行星大氣研究仰賴紫外線光譜儀與偵測器等精密儀器，透過太空科技與半導體偵測器供應鏈傳導，與台灣的光電、半導體與天文研究社群相連；這類基礎科學成果也進入台灣的大學天文課程與科普教育，影響下一代科技人才培育。",
-    "en": "Exoplanet atmosphere research depends on precision instruments such as ultraviolet spectrographs and detectors; transmitted through the space-technology and semiconductor detector supply chain, it connects with Taiwan's optoelectronics, semiconductor and astronomy research communities, and such basic-science results feed university astronomy teaching and science education in Taiwan."
-   },
-   "publishedAt": "2026-12-24T18:00:00+08:00",
-   "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
-   },
-   "title": {
-    "zh": "哈伯望遠鏡首見恆星磁場吸走行星大氣 科技觀測揭年輕行星演化新現象",
-    "en": "Hubble Telescope Spots a Star's Magnetic Field Siphoning a Planet's Atmosphere, as Technology Reveals a New Phase of Young Planet Evolution"
-   },
-   "summary": {
-    "zh": "美國國家航空暨太空總署表示，天文學家以哈伯太空望遠鏡觀測距地球約140光年的年輕行星DS Tucanae A b，發現其逃逸的大氣不僅被恆星風吹散，還被恆星磁場捕捉、沿磁力線被導引回恆星，成為首見的「磁場虹吸」現象；研究發表於《自然天文學》，顯示恆星磁場能塑造年輕行星的早期演化。",
-    "en": "NASA says astronomers using the Hubble Space Telescope observed the young planet DS Tucanae A b, about 140 light-years away, and found its escaping atmosphere is not only blown away by the stellar wind but captured by the star's magnetic field and funnelled back along field lines — the first seen case of magnetic siphoning. The study, published in Nature Astronomy, shows stellar magnetic fields can shape young planets' early evolution."
-   },
-   "content": {
-    "zh": "美國國家航空暨太空總署指出，年輕的系外行星若軌道靠近恆星，會承受強烈恆星風與輻射，大氣可能被吹散。天文學家以哈伯太空望遠鏡觀測行星DS Tucanae A b：這顆溫暖、海王星大小的行星每8天繞行其類太陽恆星一圈，距離不到1300萬公里，恆星距地球僅約140光年。研究團隊2020年起以哈伯的紫外線觀測與高解析光譜研究其高層大氣，發現氫氣以每秒100至400公里的速度流向恆星，與預期被恆星風向外吹散的方向相反，並在行星前後都偵測到氫氣訊號；比對荷蘭萊登大學團隊的模型後，結論是大氣被恆星磁力線捕捉，沿磁力線流向恆星磁極並被吞入，成為首度觀測到的磁場虹吸式星球交互作用。\n\n研究估計，該行星每10億年流失超過4倍地球質量的物質；考量其質量不到地球的15倍，大氣可能最終幾乎蒸發殆盡、只留下緻密的岩石核心，不過隨著恆星老化、活動減弱，加上氫流失使大氣金屬含量升高，蒸發速度應會放緩。團隊已取得新的哈伯觀測計畫，將研究更多行星系統尋找類似訊號，初步跡象顯示許多行星都有大氣逃逸，這可能是一種普遍模式。哈伯望遠鏡已運作逾30年，由美國國家航空暨太空總署與歐洲太空總署合作運行。",
-    "en": "NASA notes that young exoplanets in close orbits face powerful stellar winds and radiation that can strip their atmospheres. Astronomers turned the Hubble Space Telescope on DS Tucanae A b, a warm, Neptune-sized planet orbiting its Sun-like star every eight days at under 13 million kilometres, about 140 light-years from Earth. Observing since 2020, the team used Hubble's ultraviolet capability and high-resolution spectra to study the upper atmosphere and found hydrogen streaming toward the star at 100 to 400 kilometres per second — the opposite of the expected outward flow — with hydrogen detected both ahead of and behind the planet. Comparing the data with models from Leiden University, they concluded the escaping atmosphere is trapped by the star's magnetic field lines and funnelled toward its magnetic poles, the first observed case of this magnetic siphoning interaction.\n\nThe planet may be losing more than four Earth masses of material every billion years; at under 15 Earth masses in total, its atmosphere could eventually evaporate almost entirely, leaving a dense rocky core, though the rate should slow as the star ages and grows quieter and as hydrogen loss enriches the remaining atmosphere in heavier elements. The team has a new Hubble programme to survey more planetary systems for similar signs, with early indications that many planets have escaping atmospheres and that this may be a pattern. Hubble has operated for more than three decades as a NASA and European Space Agency partnership."
-   },
-   "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-    "author": "NASA",
-    "publishedAt": "2026-12-24T18:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-10",
-   "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-   "zone": "international",
-   "importance": 3,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "Landsat衛星影像是開放資料，透過衛星遙測資料傳導，台灣的水利、農業與防災單位同樣運用衛星影像監測河川洪氾平原、農地與濕地變化；美國熊河的洪氾平原與灌溉農業紀錄，提供台灣河川治理與水資源調配的對照案例。",
-    "en": "Landsat satellite imagery is open data; transmitted through satellite remote-sensing data flows, it is the same kind of imagery Taiwan's water, agriculture and disaster agencies use to monitor river floodplains, farmland and wetlands, and the Bear River's floodplain and irrigation record offers a comparison case for Taiwan's river management and water allocation."
-   },
-   "publishedAt": "2026-12-28T13:05:00+08:00",
-   "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
-   },
-   "title": {
-    "zh": "衛星影像倒數迎2027 熊河洪水氾濫平原彎出數字4 氣候地貌紀錄成教材",
-    "en": "Counting Down to 2027: Satellite Image Shows the Bear River Floodplain Bending into a Number Four, a Climate and Landform Record"
-   },
-   "summary": {
-    "zh": "美國國家航空暨太空總署地球觀測站12月28日發布「倒數迎2027」系列影像：Landsat 9衛星2026年9月25日拍攝的假色影像中，美國猶他州與懷俄明州交界的熊河上游河谷急轉彎、與支流匯合，形狀神似數字「4」；熊河是北美最長的不入海河流，其洪氾平原混合農地與濕地，流域用水以農業灌溉為主。",
-    "en": "NASA's Earth Observatory published its 'Counting Down to 2027' image on December 28: in a false-colour Landsat 9 image taken on September 25, 2026, the upper Bear River valley on the Utah-Wyoming border bends sharply and merges with tributaries to resemble the number four. The Bear River is the longest continuously flowing river in North America that does not reach an ocean, and its floodplain mixes farmland and wetlands, with most basin water used for farm irrigation."
-   },
-   "content": {
-    "zh": "美國國家航空暨太空總署地球觀測站的「倒數迎2027」系列，選用形狀像數字的衛星影像迎接新年。熊河流經美國西部猶他州、懷俄明州與愛達荷州一角，全長數百英里，五度跨越州界、繞了一個大彎，最後注入大鹽湖前身的盆地，終點距源頭烏英塔山脈僅約150公里。Landsat 9衛星的光學陸地成像儀於2026年9月25日拍攝的假色影像中，植被呈鮮綠色、裸露岩石與稀疏植被呈淺棕色；熊河先向北流入懷俄明州的伍德拉夫峽谷水庫，河谷隨即90度轉向進入猶他州、再彎回北方，河道在谷底只是一條細細的藍線，彎折與支流匯合的形狀神似數字「4」。\n\n熊河上游洪氾平原混合農地與濕地，流域用水以洪水灌溉為主；美國農業部的作物資料顯示，河谷邊緣部分鮮綠田地2025年種植苜蓿，其他谷底土地則為牧草生產與濕地，Landsat觀測也支援這類年度作物地圖的製作。地質史上，熊河原本匯入蛇河、最終抵達哥倫比亞河與太平洋，但約5萬5000年前愛達荷州東南部的火山熔岩流改變河道，使其轉向注入邦納維爾盆地，後來匯入邦納維爾湖，其遺跡包括今日的大鹽湖；熊河如今是大鹽湖的重要水源，也是北美最長的不入海河流。",
-    "en": "NASA Earth Observatory's countdown to 2027 features satellite images of natural phenomena shaped like numbers. The Bear River traces an unusual course through corners of Utah, Wyoming and Idaho, crossing state borders five times over several hundred miles, pulling a sweeping U-turn and ending only about 150 kilometres from its headwaters in the Uinta Mountains. In the false-colour image acquired by Landsat 9's Operational Land Imager on September 25, 2026, vegetation appears bright green while bare rock and sparse vegetation look light brown; the river flows north into Woodruff Narrows Reservoir in Wyoming, the valley turns 90 degrees into Utah and bends back north, and the thin blue river, merging with tributaries, resembles the number four.\n\nThe upper Bear River floodplain mixes agricultural land and wetlands, and most water use in the basin goes to flood irrigation; United States Department of Agriculture crop mapping shows alfalfa in some of the brightest green fields along the valley in 2025, with hay production and wetlands elsewhere, and Landsat observations feed those annual crop maps. In the geologic past the river joined the Snake River and reached the Columbia River and the Pacific, but volcanic eruptions in southeastern Idaho about 55,000 years ago diverted it into the Bonneville Basin and ancient Lake Bonneville, whose remnants include today's Great Salt Lake; the Bear River is now a significant water source for the lake and the longest continuously flowing river in North America that does not reach an ocean."
-   },
-   "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-    "author": "NASA Earth Observatory",
-    "publishedAt": "2026-12-28T13:05:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -543,50 +543,50 @@
  ],
  "stories": [
   {
-   "id": "2026-12-28-1",
+   "id": "2026-12-29-1",
    "sourceIndex": 13,
    "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
+   "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
    "zone": "taiwan",
    "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "境外網站宣稱持有台灣逾400萬筆診所病患個資，牽動全台病患隱私與醫療資訊供應鏈安全；民眾接到能說出個人資料的來電也不代表對方身分真實，不點擊不明連結、不提供密碼與驗證碼，有疑慮撥打165查證。",
-    "en": "An overseas website claims to hold data on more than four million clinic patients in Taiwan, putting patient privacy and the medical information supply chain at risk. A caller who can recite personal details is not necessarily genuine: do not click unknown links or share passwords and verification codes, and call 165 with any doubts."
+    "zh": "冷氣團挾帶水氣南下，中部以北氣溫可能下探11度、局部低於10度，心臟疾病與腦血管疾病每年奪走台灣約3萬5000名民眾性命；氣溫驟降直接影響台灣三高族群、長輩與心血管疾病患者的健康風險，保暖與辨識救命警訊是每位民眾的日常防護。",
+    "en": "A cold air mass with moisture is moving south, with temperatures in central and northern Taiwan possibly dropping to 11 degrees Celsius and below 10 in places; heart and cerebrovascular diseases claim about 35,000 lives in Taiwan each year, and sudden cold directly raises the health risk for people with hypertension, high blood sugar or high cholesterol, older adults and cardiovascular patients."
    },
-   "publishedAt": "2026-12-28T09:00:00+08:00",
+   "publishedAt": "2026-12-25T10:30:00+08:00",
    "category": {
-    "zh": "安全與外交",
-    "en": "Security & diplomacy"
+    "zh": "氣候與災害",
+    "en": "Climate & disasters"
    },
    "title": {
-    "zh": "衛福部啟動跨部會聯防 協助診所強化資安安全防護 守護400萬筆病患個資",
-    "en": "Ministry of Health and Welfare Launches Cross-Agency Security Response to Strengthen Clinic Cyber Defences and Protect Patient Data"
+    "zh": "寒流冷氣團南下氣溫驟降 衛福部提護心4招守護心血管健康",
+    "en": "Cold Surge Brings a Sharp Temperature Drop as a Cold Air Mass Moves South; Health Ministry Offers Four Heart-Protection Tips for Cardiovascular Health"
    },
    "summary": {
-    "zh": "針對境外網站「長安不夜城」宣稱持有台灣逾400萬筆診所病患個資，衛生福利部啟動跨部會應變機制，會同資安專責機關及檢調單位查證，並通知全台電子病歷及醫療資訊系統業者全面檢視系統安全。衛福部同時推出「二、三、四」醫療資安強化計畫，建立醫療資安聯防網。",
-    "en": "Responding to an overseas website's claim to hold data on more than four million clinic patients in Taiwan, the Ministry of Health and Welfare has activated a cross-agency response with cybersecurity authorities and prosecutors, and has told electronic medical record and hospital information system vendors nationwide to review system security. It also launched a 'two, three, four' plan to build a joint medical cybersecurity defence network."
+    "zh": "衛生福利部國民健康署依據114年國人死因統計指出，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人性命；適逢連假冷氣團挾帶水氣南下，北部、東半部轉濕冷，國民健康署提出抗寒「護心4招」，提醒三高族群、心血管疾病患者及長輩提高警覺。",
+    "en": "Citing 2025 cause-of-death statistics, the Health Promotion Administration notes that heart disease and cerebrovascular disease rank second and fourth among Taiwan's top ten causes of death, claiming about 35,000 lives a year. With a cold air mass bringing moisture south over the holiday weekend and the north and east turning wet and cold, the agency offers four heart-protection tips and urges people with the 'three highs', cardiovascular patients and older adults to stay alert."
    },
    "content": {
-    "zh": "衛生福利部表示，針對境外網站「長安不夜城」宣稱持有臺灣逾400萬筆診所病患個資，衛福部高度重視，已於第一時間啟動跨部會應變機制，會同資安專責機關及檢調單位展開查證；目前資料真實性、涉及診所及實際影響範圍仍待釐清。衛福部已與數位發展部資通安全署共同研析情資，並通報調查局協助調查，同時通知全臺電子病歷及醫療資訊系統業者全面檢視系統安全、異常存取紀錄及資料傳輸機制，儘速修補漏洞、強化端點偵測與應變，並留意醫療資安情資分享平台的警訊，防範供應鏈資安風險。\n\n協助診所方面，醫事司已請地方衛生局協助疑似涉及診所進行資料比對，並啟動個資保護相關行政調查；資訊處與數位產業署針對疑似涉及的資訊系統及廠商交叉比對，如確認涉及病患個資外洩，將協助診所依個人資料保護法辦理通報及當事人通知。衛福部並啟動「二、三、四」醫療資安強化計畫：依醫學中心及非醫學中心規模訂定二項差異化資安標準，提出涵蓋事件應變、臨床業務持續運作及資安災難復原的三大實務指引，並以四大韌性中心採「以大帶小」策略，由醫學中心帶動區域醫院、逐步邀請基層診所加入區域聯防。衛福部提醒民眾，即使來電者能說出個人資料，也不代表身分真實，切勿點擊不明連結或提供密碼、驗證碼與金融帳戶資料，有疑慮請撥打165反詐騙諮詢專線。",
-    "en": "The ministry says it takes the claim by the overseas website 'Chang'an Buyecheng' — that it holds data on more than four million clinic patients in Taiwan — very seriously, and has activated a cross-agency response with cybersecurity authorities and prosecutors, although the data's authenticity, the clinics involved and the true scope remain to be clarified. It is analysing intelligence with the Administration for Cyber Security under the Ministry of Digital Affairs, has asked the Investigation Bureau to help, and has told electronic medical record and medical information system vendors across Taiwan to review system security, abnormal access logs and data transmission, patch vulnerabilities quickly, strengthen endpoint detection and response, and watch medical-sector threat alerts to guard against supply-chain risk.\n\nLocal health bureaus are helping possibly affected clinics compare records, and administrative investigations under personal-data protection rules have begun; if a leak of patient data is confirmed, clinics will be helped to notify authorities and patients as the Personal Data Protection Act requires. The new 'two, three, four' plan sets two tiers of security standards by hospital scale, three practical guidelines covering incident response, clinical continuity and disaster recovery, and four resilience centres in which medical centres lead regional hospitals and, step by step, clinics into joint defence. The ministry reminds the public that a caller who knows their personal details is not necessarily genuine: never click unknown links or hand over passwords, verification codes or bank details, and call the 165 anti-fraud hotline with any doubts."
+    "zh": "衛生福利部表示，依據114年國人死因統計，心臟疾病與腦血管疾病分居十大死因第2、4位，每年奪走約3萬5000名國人的性命，尤其氣溫驟降時，容易增加心血管疾病發作風險。國民健康署提醒三高（高血壓、高血糖、高血脂）族群、心血管疾病患者及長輩務必提高警覺。依據中央氣象署天氣預報，12月25日起適逢3天連假，冷氣團挾帶水氣南下，北部、東半部轉濕冷，週末中部以北氣溫可能下探11度、局部地區甚至可能低於10度；冷暖交替與氣溫驟降易造成血管收縮、血壓升高，增加急性心肌梗塞及腦中風的發生風險。\n\n國民健康署提供抗寒「護心4招」，協助民眾降低低溫對心血管健康的影響：從日常保暖穿搭、沐浴防溫差、定期健檢及健檢數據上傳追蹤，到辨識救命警訊，及早做好預防。民眾若出現胸悶、胸痛、呼吸困難或臉部表情不對稱、單側肢體無力等警訊，應儘速就醫，把握黃金治療時間。",
+    "en": "The ministry says heart disease and cerebrovascular disease ranked second and fourth among the top ten causes of death in 2025, claiming about 35,000 lives a year, and that sudden temperature drops raise the risk of cardiovascular episodes. The Health Promotion Administration urges people with high blood pressure, high blood sugar or high cholesterol, cardiovascular patients and older adults to be especially careful. According to the Central Weather Administration forecast, a cold air mass carrying moisture moved south from December 25 over a three-day holiday, turning the north and east wet and cold, with temperatures in central and northern areas possibly falling to 11 degrees Celsius and below 10 in places; sharp temperature swings constrict blood vessels and raise blood pressure, increasing the risk of acute myocardial infarction and stroke.\n\nThe agency's four heart-protection tips cover everyday warm clothing, avoiding temperature shocks when bathing, regular health checks with uploaded results for follow-up, and recognising life-saving warning signs early. Anyone experiencing chest tightness or pain, breathing difficulty, facial asymmetry or one-sided limb weakness should seek medical care immediately to catch the golden treatment window."
    },
    "source": {
     "id": "mohw",
     "name": "衛生福利部",
     "zh": "衛生福利部",
     "en": "Ministry of Health and Welfare",
-    "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
-    "author": "資訊處",
-    "publishedAt": "2026-12-28T09:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "url": "https://www.mohw.gov.tw/cp-16-88895-1.html",
+    "author": "國民健康署",
+    "publishedAt": "2026-12-25T10:30:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部（2026）〈低溫慎防心血管疾病 謹記「護心4招」抗寒保健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -596,50 +596,103 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-2",
-   "sourceIndex": 15,
-   "sourceId": "moa",
+   "id": "2026-12-29-2",
+   "sourceIndex": 13,
+   "sourceId": "mohw",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10369",
+   "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
    "zone": "taiwan",
-   "importance": 4,
+   "importance": 5,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "逾100家企業參與農業淨零、資源循環與生態保育，國產大豆契作、有機米進校園等合作直接影響台灣農民收入、糧食供給與學童餐桌；消費者選購國產永續農產品，就是支持在地農業的具體方式。",
-    "en": "More than 100 companies now take part in farm net-zero, resource-cycling and conservation work; domestic soybean contract farming and organic rice in school lunches directly affect Taiwanese farmers' incomes, food supply and children's meals, and buying local sustainable produce is a concrete way to support them."
+    "zh": "疾管署評估中國新疆中東呼吸症候群疫情對台灣整體風險為低，但已將新疆旅遊疫情建議提升至第一級注意，並強化邊境檢疫與醫療院所感染管制；冬季流感等呼吸道疾病正在流行，台灣民眾出國旅遊與日常防疫都直接受影響。",
+    "en": "The Taiwan Centers for Disease Control assesses the overall risk to Taiwan from the MERS cases in Xinjiang, China, as low, but has raised its travel notice for Xinjiang to Level 1 Watch and stepped up border quarantine and hospital infection control; with influenza and other respiratory diseases circulating in winter, the guidance directly affects Taiwanese travellers and everyday disease prevention."
    },
-   "publishedAt": "2026-12-28T00:00:00+08:00",
+   "publishedAt": "2026-12-24T13:52:00+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "農業部攜手逾100家企業共創農業永續新局 國產豆奶與有機米走進日常糧食生活",
-    "en": "Ministry of Agriculture Teams Up with over 100 Companies for Sustainable Farming, Bringing Local Soy Milk and Organic Rice into Daily Food Life"
+    "zh": "中國北方就醫人潮與流感疫情有關 疾管署澄清非中東呼吸症候群疫情 守護民眾健康",
+    "en": "Northern China's Hospital Crowds Are Linked to Influenza, Not a MERS Outbreak, the Taiwan CDC Clarifies to Protect Public Health"
    },
    "summary": {
-    "zh": "農業部12月28日表示，透過公私協力串聯農業專業技術、在地場域及企業資源，迄今已累計逾100家企業參與農業淨零、資源循環、生態保育及農村永續發展；台灣無印良品從國產大豆契作出發讓國產豆奶走進市場，雲林縣逾4萬7000名學童每週享用在地有機米，農業永續走進日常生活。",
-    "en": "The Ministry of Agriculture said on December 28 that public-private cooperation linking farm expertise, local sites and corporate resources has drawn more than 100 companies into agricultural net-zero, resource recycling, ecological conservation and rural sustainability. MUJI Taiwan's contract farming of domestic soybeans has brought local soy milk to market, and more than 47,000 schoolchildren in Yunlin County eat local organic rice every week."
+    "zh": "疾病管制署12月24日表示，近日媒體及社群流傳中國北方多地醫院就醫人潮增加、引發對中東呼吸症候群冠狀病毒感染症（MERS）疫情的疑慮，依國際疫情監測資料，中國已進入冬季呼吸道傳染病流行季，主要流行病原體為流感病毒，尚無證據顯示與MERS疫情有關；中國新疆3例MERS確定病例感染源仍待調查，我國迄今無確診病例。",
+    "en": "The Taiwan Centers for Disease Control said on December 24 that reports of growing hospital crowds in northern China, which had fuelled fears of a Middle East respiratory syndrome (MERS) outbreak, reflect China's winter respiratory-disease season, dominated by influenza, with no evidence linking the crowds to MERS. Three confirmed MERS cases in Xinjiang are still under investigation for their source, and Taiwan has recorded no cases."
    },
    "content": {
-    "zh": "農業部積極推動農業永續ESG政策，透過公私協力，串聯農業專業技術、在地場域及企業資源，迄今已累計逾100家企業參與農業淨零、資源循環、生態保育及農村永續發展，從永續採購、產品創新到科技應用，合作逐步由單一議題走向多元領域。農業部表示，農業不僅提供糧食，更具有自然碳匯、水源涵養、生物多樣性維護及農村文化傳承等多元價值；台灣無印良品從國產大豆契作出發，讓國產豆奶走進消費市場，更將製程產生的豆渣再製成米酥餅，並逐步拓展至森林復育、國產材應用及永續漁業。豐泰文教基金會支持在地有機農業，結合臺南區農業改良場技術，導入具約13.8%節水效益的紙膜插秧技術，並透過校園有機米供應計畫，讓雲林縣逾4.7萬名學童每週享用在地有機米。\n\n其他案例包括新光保全將稻稈轉化為生物炭，應用於澎湖珊瑚復育基座；裕隆汽車從植樹、火炎山地景保育拓展至農村里山食農教育；中華電信運用人工智慧及物聯網技術協助黑面琵鷺保育，並拓展至海草復育。農業部於2024年10月推出「農業永續ESG STORE」平臺，整合永續農業、農村發展及生態保育專案，以一站式服務及客製化媒合協助企業找到合作方向，並訂定媒合參考指引，引導企業建立具在地性、長期性及實質效益的合作關係。",
-    "en": "Under its agricultural sustainability ESG policy, the ministry has linked farm expertise, local sites and corporate resources so that more than 100 companies now work on farm net-zero goals, resource recycling, ecological conservation and rural sustainability, moving from single issues toward product innovation and technology. Agriculture, the ministry notes, provides not only food but also natural carbon sinks, water conservation, biodiversity and rural culture. MUJI Taiwan began with contract-grown domestic soybeans, bringing local soy milk to market and turning leftover okara into rice crackers, and has expanded into forest restoration, domestic timber and sustainable fisheries. The Feng Tay Cultural and Educational Foundation backs local organic farming with Tainan District Agricultural Research and Extension Station techniques, including paper-mulch rice transplanting that saves about 13.8% of water, and its school organic-rice programme serves more than 47,000 Yunlin schoolchildren every week.\n\nOther cases include Shin Kong Security turning rice straw into biochar used in coral-restoration bases in Penghu, Yulon Motor moving from tree planting and Huoyanshan landscape conservation into satoyama food-and-farming education, and Chunghwa Telecom using artificial intelligence and Internet of Things tools to protect black-faced spoonbills and restore seagrass. The ministry's ESG STORE platform, launched in October 2024, matches companies with sustainability, rural development and conservation projects through one-stop, customised services, backed by matching guidelines meant to keep cooperation local, long-term and substantive."
+    "zh": "疾病管制署表示，依據中國疾控中心第50週（12月7日至13日）監測資料，中國呼吸道疫情現處高峰，檢出以流感病毒最多（41.6%），其中約八成為A型H1N1，其次為人類間質肺炎病毒、鼻病毒、副流感病毒與呼吸道細胞融合病毒等；中國北方省份流感陽性率為41.9%，南方為33.7%，南北疫情仍在上升。有關中國MERS疫情，目前公布之確定病例仍為新疆維吾爾自治區烏魯木齊市3例（其中1例死亡），共匡列367名接觸者，尚未發現續發病例；疾管署指出，MERS病毒基礎再生數約為0.2至0.8，人際傳播能力有限，世界衛生組織評估全球公共衛生風險為中度，目前不建議採取國際交通限制。\n\n疾管署說明，我國迄今尚無MERS本土或境外移入確診病例，評估此次疫情對我國整體風險為低，但已將中國新疆之國際旅遊疫情建議提升至第一級「注意」，並持續強化邊境檢疫、疑似病例監測、實驗室檢驗及醫療院所感染管制。國內第50週類流感及新冠門急診就診分別為9萬489人次及1167人次，疫情處相對低點呈持平趨勢。疾管署提醒，民眾出入人潮擁擠場所建議佩戴口罩，符合公費流感及新冠疫苗接種資格者請儘速接種；前往新疆或中東等地區應避免接觸駱駝，返國後14天內如出現發燒、咳嗽等症狀，請佩戴口罩儘速就醫並主動告知旅遊史。",
+    "en": "The agency says China's respiratory outbreak is at its peak, with influenza the most detected pathogen at 41.6 percent — about 80 percent of it influenza A H1N1 — followed by human metapneumovirus, rhinovirus, parainfluenza and respiratory syncytial virus; flu positivity stood at 41.9 percent in northern provinces and 33.7 percent in the south and was still rising. The confirmed MERS cases remain three in Urumqi, Xinjiang, including one death, with 367 contacts traced and no secondary cases found so far. With a basic reproduction number of roughly 0.2 to 0.8, MERS spreads between people only in a limited way; the World Health Organization rates the global public-health risk as moderate and does not currently recommend international travel restrictions.\n\nTaiwan has recorded no local or imported MERS cases, and the agency rates the overall risk to Taiwan as low, but it has raised the travel notice for Xinjiang to Level 1 'Watch' and continues to strengthen border quarantine, case surveillance, laboratory testing and hospital infection control. Domestically, influenza-like illness and COVID-19 outpatient and emergency visits in week 50 were 90,489 and 1,167 respectively, holding at a relatively low, flat level. The agency advises masks in crowded places, prompt flu and COVID-19 vaccination for those eligible for public funding, avoiding contact with camels when travelling to Xinjiang or the Middle East, and seeking care promptly with a travel history declared if fever or cough develops within 14 days of returning."
+   },
+   "source": {
+    "id": "mohw",
+    "name": "衛生福利部",
+    "zh": "衛生福利部",
+    "en": "Ministry of Health and Welfare",
+    "url": "https://www.mohw.gov.tw/cp-16-88888-1.html",
+    "author": "疾病管制署",
+    "publishedAt": "2026-12-24T13:52:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：衛生福利部疾病管制署（2026）〈中國北方多地醫院就醫人潮增加引發民眾對MERS疫情疑慮，疾管署說明目前主要流行病原體為流感病毒〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-3",
+   "sourceIndex": 15,
+   "sourceId": "moa",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+   "zone": "taiwan",
+   "importance": 4,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "2027年1月1日起全國全面禁止廚餘養豬且無展延規劃，直接影響台灣養豬業者的飼料成本與轉型進度、廚餘去化管道與非洲豬瘟防疫；循環原料飼料工廠陸續設置，也牽動台灣飼料供應與消費者餐桌上的豬肉安全。",
+    "en": "The nationwide ban on feeding food waste to pigs from January 1, 2027, with no extension planned, directly affects Taiwanese pig farmers' feed costs and transition progress, food-waste disposal channels and African swine fever prevention; new recycled-ingredient feed plants also bear on Taiwan's feed supply and the safety of pork on consumers' tables."
+   },
+   "publishedAt": "2026-12-24T00:00:00+08:00",
+   "category": {
+    "zh": "健康與社會",
+    "en": "Health & society"
+   },
+   "title": {
+    "zh": "養豬轉型進入最後階段 2027年起全面禁止廚餘養豬 農業防疫與糧食安全再升級",
+    "en": "Pig Farming Transition Enters Its Final Stage: Food-Waste Feeding to Be Fully Banned from 2027, Upgrading Farm Disease Prevention and Food Security"
+   },
+   "summary": {
+    "zh": "農業部12月24日於行政院院會報告廚餘養豬轉型進度：為降低非洲豬瘟傳播風險，自2027年1月1日起全國全面禁止廚餘養豬，並無展延規劃；第一階段轉型補助已全數撥款至養豬戶，240場已裝設監控設備的養豬場持續申請第二階段補助，循環原料飼料工廠預計自2026年底至2027年間陸續完成設置。",
+    "en": "The Ministry of Agriculture reported to the Executive Yuan on December 24 that, to cut the risk of African swine fever, feeding food waste to pigs will be banned nationwide from January 1, 2027, with no extension planned. First-stage transition subsidies have been fully disbursed, 240 farms fitted with monitoring equipment are applying for second-stage support, and recycled-ingredient feed plants are expected to be completed from late 2026 into 2027."
+   },
+   "content": {
+    "zh": "農業部表示，為降低非洲豬瘟疫病傳播風險，政府已明定自2027年1月1日起全國全面禁止廚餘養豬，後續將持續透過轉型補助、輔導措施及跨部會合作，加速協助養豬業者轉用飼料，並同步推動循環原料飼料產業發展，兼顧動物防疫、產業轉型及資源循環利用。在轉型輔導方面，2026年辦理第一階段轉型補助，協助養豬場逐步轉用飼料，目前已全數撥款至養豬戶；另針對已裝設廚餘蒸煮溫度及影像即時監控設備、且符合相關規定的240場養豬場，持續加強輔導申請第二階段轉型補助，並督導地方政府加強稽查及輔導，確保政策如期落實。\n\n在循環原料飼料方面，農業部已完成相關配套法規及管理規範修訂，並輔導業者設置循環原料飼料工廠，目前已有多家業者規劃設置，預計自2026年底至2027年間陸續完成，可提供符合規定之循環原料飼料。農業部也從育種改良、飼料配方研發、品牌行銷等多面向提升黑豬產業競爭力。農業部強調，全面禁止廚餘養豬為既定政策，並無展延規劃，後續將防杜違規使用廚餘餵飼豬隻，朝「配合飼料為主、循環原料飼料為輔」的方向，推動國內養豬產業安全、穩健轉型。",
+    "en": "To reduce the risk of African swine fever, the government has set a nationwide ban on food-waste pig feeding from January 1, 2027, and will keep using subsidies, coaching and cross-agency cooperation to move farmers onto feed while building a recycled-ingredient feed industry that balances disease prevention, industrial transition and resource recycling. First-stage subsidies in 2026 have been fully paid out to pig farmers, and 240 farms that have installed cooking-temperature and live-image monitoring equipment are being coached to apply for second-stage support, with local governments stepping up inspection and guidance so the policy lands on schedule.\n\nSupporting rules and management standards for turning recycled ingredients into feed have been revised, and several companies are planning feed plants expected to come online from late 2026 into 2027, supplying compliant, traceable recycled-ingredient feed. The ministry is also lifting the black-pig sector's competitiveness through breeding, feed-formula research and brand marketing. It stresses the ban is settled policy with no extension planned, and that enforcement will stop illegal food-waste feeding as the industry shifts toward compound feed first and recycled-ingredient feed second, for a safe and steady transition."
    },
    "source": {
     "id": "moa",
     "name": "農業部",
     "zh": "農業部",
     "en": "Ministry of Agriculture",
-    "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10369",
-    "author": "資源永續利用司",
-    "publishedAt": "2026-12-28T00:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10368",
+    "author": "畜牧司",
+    "publishedAt": "2026-12-24T00:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：農業部（2026）〈農業部深化公私協力 攜手百家企業共創農業永續新局〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
-    "attribution": "資料來源：農業部（2026）〈農業部深化公私協力 攜手百家企業共創農業永續新局〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
+    "license": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
+    "attribution": "資料來源：農業部（2026）〈養豬轉型進入最後階段 116年起全面禁止廚餘養豬〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 自行摘要改寫",
     "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827"
    },
    "editorial": {
@@ -649,103 +702,103 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-3",
-   "sourceIndex": 14,
-   "sourceId": "moe",
+   "id": "2026-12-29-4",
+   "sourceIndex": 16,
+   "sourceId": "nstc",
    "region": "TW",
    "continent": "Asia",
    "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
-   "zone": "taiwan",
-   "importance": 4,
-   "impact": {
-    "kind": "local",
-    "relevant": true,
-    "zh": "跨域美感計畫已累積161件性別平等跨域課程案例，遍及全台高中職與國中小；學生從金門女子自衛隊歷史與家庭勞動分工中學習尊重差異，直接影響台灣校園的性別平等教育與家庭觀念。",
-    "en": "The cross-disciplinary aesthetics programme has produced 161 gender-equality course cases across Taiwan's senior-high, vocational and elementary schools; learning from the history of Kinmen's women's self-defence corps and from household labour sharing directly shapes gender-equality education and family attitudes in Taiwan."
-   },
-   "publishedAt": "2026-12-28T13:41:00+08:00",
-   "category": {
-    "zh": "健康與社會",
-    "en": "Health & society"
-   },
-   "title": {
-    "zh": "教育部跨域美感計畫引導學子從藝術實踐性別平等教育 累積161件課程案例",
-    "en": "Ministry of Education's Cross-Disciplinary Aesthetics Programme Uses Art to Teach Gender Equality in Education, with 161 Course Cases"
-   },
-   "summary": {
-    "zh": "教育部持續推動「跨領域美感教育卓越領航計畫」，鼓勵學校將性別議題融入藝術、歷史與社會領域課程；金門縣多年國小從戰地歷史中的女性角色出發，高雄市新上國小則從家庭勞動分工切入，計畫迄今已於全國累積發展出161件性別平等議題的跨域課程案例。",
-    "en": "The Ministry of Education's cross-disciplinary aesthetics programme encourages schools to weave gender issues into art, history and social-studies courses. Duonian Elementary School in Kinmen starts from women's roles in the islands' battlefield history, while Xinshang Elementary School in Kaohsiung begins with the sharing of household labour; the programme has so far produced 161 gender-equality course cases nationwide."
-   },
-   "content": {
-    "zh": "教育部表示，性別平等不僅是社會關注的重要議題，更是每個人理解差異、尊重彼此的核心素養。「跨領域美感教育卓越領航計畫」以藝術領域為核心、串聯跨科學習，鼓勵學校從生活與文化出發，將性別議題融入藝術、歷史與社會領域，讓學生在創作與探索中看見日常裡容易被忽略的性別意涵，培養同理心與共融素養。金門縣多年國小發展「女力・美力─島嶼記憶裡的色彩」課程，將在地戰地歷史與視覺藝術結合，從金門戰地時期的女性角色出發，引導學生透過史料探究、動畫閱讀及焦點討論，認識金門女子自衛隊的歷史貢獻，並透過藝術創作將共鳴轉化為色彩與視覺符號。\n\n高雄市新上國小以「美感生活力──從土地到心靈的永續旅程」為核心，將性別議題拉回日常餐桌，透過觀察藝術名畫中的家庭情境，引導學生反思「誰在做家事？」，檢視自身家庭的勞動分工，體認家務並非特定性別的責任，而是全家人共同分擔的生活技能，並檢視大眾媒體廣告中的性別刻板設定。跨域美感課程迄今已於全國高中職及國民中小學累積發展出161件性別平等議題的跨域課程案例，透過影像、文字、音樂與視覺藝術等形式，將性平知識融入教學。教育部表示，未來將持續鼓勵各級學校發展創新、多元的跨域美感課程，讓性別平等自然融入學生的生活經驗。",
-    "en": "Gender equality, the ministry says, is not only a social issue but a core literacy of understanding differences and respecting one another. Its cross-disciplinary aesthetics programme uses art as the core and links subjects together, encouraging schools to start from daily life and culture and weave gender themes into art, history and social studies, so students notice the gender meanings hidden in everyday life and build empathy and inclusion. Duonian Elementary School in Kinmen developed a course on women's strength and beauty in island memory, combining local battlefield history with visual art: starting from women's roles in Kinmen's wartime period, students study historical materials, animation and discussion to learn the contribution of the women's self-defence corps, then turn their response into colour and visual symbols.\n\nXinshang Elementary School in Kaohsiung brings gender questions back to the family table, using famous paintings of family scenes to ask 'who does the housework?', examining each family's division of labour and media stereotypes, and teaching that housework is a life skill shared by the whole family rather than one gender's duty. The programme has accumulated 161 gender-equality course cases in senior-high, vocational, junior-high and elementary schools nationwide, using images, text, music and visual art. The ministry says it will keep encouraging innovative, diverse cross-disciplinary courses so gender equality becomes part of students' lived experience."
-   },
-   "source": {
-    "id": "moe",
-    "name": "教育部",
-    "zh": "教育部",
-    "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
-    "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-28T13:41:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-4",
-   "sourceIndex": 14,
-   "sourceId": "moe",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D0A650649558A885",
+   "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
    "zone": "taiwan",
    "importance": 3,
    "impact": {
     "kind": "local",
     "relevant": true,
-    "zh": "學校體育計畫已辦理81場教師增能研習、6654人次參與，7068位教師取得體育教學模組認證，推廣遍及全國22縣市；2027年將促進女性學生運動參與，直接影響台灣學生的運動習慣與健康。",
-    "en": "The school physical education programme has run 81 teacher workshops with 6,654 participants and certified 7,068 teachers across all 22 counties and cities; its 2027 push to raise girls' participation in sport directly affects Taiwanese students' exercise habits and health."
+    "zh": "國科會與加拿大自然科學暨工程研究委員會共同補助5件雙邊研究計畫，直接影響台灣研究團隊的國際合作機會與科技研發資源；補助經費核定後將復文申請單位，參與學者可藉跨國合作提升台灣在國際學術網絡中的能見度。",
+    "en": "The National Science and Technology Council and Canada's Natural Sciences and Engineering Research Council will jointly fund five bilateral research projects, directly affecting Taiwanese research teams' international collaboration opportunities and science and technology resources; grant amounts will be confirmed to applicant institutions, raising Taiwan's visibility in international academic networks."
    },
-   "publishedAt": "2026-12-28T13:33:00+08:00",
+   "publishedAt": "2026-12-22T15:00:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
+   },
+   "title": {
+    "zh": "臺加科技雙邊協議國際研究計畫核定 共同補助5件計畫 深化跨國科技合作",
+    "en": "Taiwan-Canada Technology Bilateral Agreement Approves Five Joint International Research Projects, Deepening Cross-Border Technology Cooperation"
+   },
+   "summary": {
+    "zh": "國家科學及技術委員會公告，本年度與加拿大自然科學暨工程研究委員會（NSERC）依雙邊協議共同補助5件國際合作研究計畫，核定補助名單已公布；補助經費將另行核定後，復文至各申請單位。",
+    "en": "The National Science and Technology Council announced that it and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five international collaborative research projects this year under their bilateral agreement, with the approved list now published; funding amounts will be confirmed separately to each applicant institution."
+   },
+   "content": {
+    "zh": "國家科學及技術委員會科教發展及國際合作處公告「臺加（NSTC-NSERC）雙邊協議國際研究計畫核定補助名單」：本年度國科會與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件計畫，核定補助名單如公告附檔；補助經費另行核定後，將復文至申請單位。臺加雙邊協議是國科會推動雙邊與多邊國際科技合作的一環，透過與夥伴國研究資助機構共同出資，讓兩國研究團隊就共同議題展開合作研究。\n\n國科會長期透過雙邊協議擴充加值、國際合作加值等機制，支持國內學者與各國團隊合作，並補助國內專家學者與研究生出席國際學術會議、國內舉辦國際學術研討會等交流活動。此次臺加共同補助名單核定後，獲補助團隊可依核定經費展開跨國研究，成果有助於台灣研究能量與國際學術網絡的連結。",
+    "en": "The council's Department of International Cooperation and Science Education published the approved list for the Taiwan-Canada (NSTC-NSERC) bilateral-agreement international research projects: this year the two councils will jointly fund five projects, with the list attached to the announcement, and funding amounts to be confirmed in writing to applicant institutions once decided. The bilateral agreement is part of the council's wider bilateral and multilateral science and technology cooperation, in which funding agencies in both countries co-finance joint research by their teams.\n\nThe council has long supported Taiwanese scholars' international collaboration through bilateral add-on and international-cooperation mechanisms, alongside grants for attending conferences abroad and hosting international symposia at home. With the joint Taiwan-Canada list approved, the funded teams can begin cross-border research once budgets are confirmed, linking Taiwan's research capacity more closely to international academic networks."
+   },
+   "source": {
+    "id": "nstc",
+    "name": "國家科學及技術委員會",
+    "zh": "國家科學及技術委員會",
+    "en": "National Science and Technology Council",
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+    "author": "科教發展及國際合作處",
+    "publishedAt": "2026-12-22T15:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC) 雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "licenseUrl": "https://data.gov.tw/license"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-5",
+   "sourceIndex": 14,
+   "sourceId": "moe",
+   "region": "TW",
+   "continent": "Asia",
+   "country": "臺灣",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
+   "zone": "taiwan",
+   "importance": 3,
+   "impact": {
+    "kind": "local",
+    "relevant": true,
+    "zh": "食農教育示範學校與區域支持網絡串聯全台學校、地方農業與社區，直接影響台灣學生認識食物來源、珍惜食物與健康飲食的習慣；鳳山老城飲食文化走讀等做法，也讓家庭餐桌與在地文化連結，延伸到台灣民眾的日常生活。",
+    "en": "The food-and-agriculture education demonstration schools and regional support networks link schools, local farming and communities across Taiwan, directly shaping how Taiwanese students understand where food comes from, value food and eat healthily; walks through Fengshan's old-town food culture also connect family tables with local culture in everyday life."
+   },
+   "publishedAt": "2026-12-26T15:50:00+08:00",
    "category": {
     "zh": "文化與生活",
     "en": "Culture & life"
    },
    "title": {
-    "zh": "下一堂體育課 從多元學習到終身運動 教育部推動學校體育新篇章",
-    "en": "The Next Physical Education Class: From Diverse Learning to Lifelong Sport and Exercise, as the Ministry of Education Opens a New Chapter for School Sport"
+    "zh": "從地方農業到飲食文化 教育部國教署攜手在地夥伴深化食農教育與生活學習",
+    "en": "From Local Agriculture to Food Culture: The K-12 Education Administration Deepens Food and Farming Education and Everyday Life Learning with Local Partners"
    },
    "summary": {
-    "zh": "教育部國教署委託國立臺灣師範大學推動「學校體育課程與教學整合推動總計畫」，並辦理年度成果發表會。計畫自2014年起深耕學校體育教育，截至2025年度已辦理81場教師增能研習、共6654人次參與，累計7068位教師取得體育教學模組認證，推廣遍及全國22縣市。",
-    "en": "The K-12 Education Administration commissioned National Taiwan Normal University to run its integrated school physical education programme and held its annual results presentation. Running since 2014, the programme had by 2025 held 81 teacher workshops attended 6,654 times, certified 7,068 teachers under its teaching-module system, and spread across all 22 counties and cities."
+    "zh": "教育部國教署委請國立清華大學辦理食農教育示範學校與區域支持網絡計畫，12月26日由國立中山大學在高雄辦理「食農同行」成果分享活動，結合食農教育論壇與鳳山老城飲食文化走讀；國教署表示，推動食農教育是培養學生健康飲食、珍惜食物、認同在地文化及關懷環境的素養。",
+    "en": "The K-12 Education Administration commissioned National Tsing Hua University to run its food-and-agriculture education demonstration-school and regional support network programme; on December 26 National Sun Yat-sen University hosted a sharing event in Kaohsiung combining a forum with a food-culture walk through Fengshan's old town. The administration says the goal is to build students' healthy eating, food appreciation, local cultural identity and environmental care."
    },
    "content": {
-    "zh": "為提升學校體育課程與教學品質，培養學生身體素養及終身運動習慣，教育部國教署委託國立臺灣師範大學推動「學校體育課程與教學整合推動總計畫」（QPE計畫），並辦理年度成果發表會，透過多元體育教材展示、課程與教學成果分享及專業交流，展現學校體育教學的創新與實踐。國教署說明，QPE計畫自2014年起持續深耕，透過教材研發、教師專業增能及地方輔導網絡，支持第一線教師將素養導向理念融入課程；截至2025年度，已辦理81場QPE教師增能研習、共計6654人次參與，另透過體育教學模組的教師認證機制，累計7068位教師取得認證，並辦理374場縣市增能研習，推廣範圍遍及全國22縣市。\n\n2025年度計畫進一步聚焦學生身心發展及多元學習需求，成果發表會呈現社會情緒學習融入體育教學、防衛與技擊教學模組、體操2.0學校推廣及懸垂能力教材等成果，其中社會情緒學習融入體育教學增能研習共190人次參與，並完成「生長、發展與體適能」及「競爭類型運動」兩大類素養導向評量示例。2027年度計畫將以促進女性學生運動參與、培養規律及終身運動習慣，以及強化差異化教學與多元評量為三大推動重點，透過國際交流汲取性別友善體育教學經驗，讓每位學生都能在運動中獲得樂趣、建立自信，並將運動融入日常生活。",
-    "en": "To raise the quality of school physical education and build students' physical literacy and lifelong exercise habits, the K-12 Education Administration commissioned National Taiwan Normal University to run the Quality Physical Education (QPE) programme and present its annual results, showcasing diverse teaching materials, course outcomes and professional exchange. Since 2014 the programme has supported frontline teachers through materials development, professional training and local coaching networks; by 2025 it had held 81 QPE workshops with 6,654 attendances, certified 7,068 teachers through its teaching-module system, and run 374 county and city workshops across all 22 counties and cities.\n\nRecent work focuses on students' physical and mental development and diverse learning needs, presenting social-emotional learning in PE classes, self-defence and martial-arts modules, a Gymnastics 2.0 school rollout and hanging-ability materials, with 190 attendances at social-emotional learning workshops and new competency-based assessment examples for growth, development and fitness and for competitive sports. The next year will prioritise raising female students' participation in sport, building regular lifelong exercise habits, and strengthening differentiated teaching and diverse assessment, drawing on international exchange for gender-friendly PE teaching so every student can find enjoyment and confidence in sport."
+    "zh": "教育部國教署表示，一條水圳、一份便當、一座傳統市場，都是貼近生活的食農教育教材。國教署委請國立清華大學辦理「115-116年食農教育示範學校與區域支持網絡計畫」，以學校為核心，串聯地方農業、社區及民間團體等資源，協助學校發展具在地特色的食農教育課程。國立中山大學12月26日在高雄市辦理「食農同行－從地方農業到飲食文化」成果分享活動，上午於大東文化藝術中心舉行食農教育小論壇，分享高雄地區食農教育支持網絡的推動經驗與課程設計。\n\n下午活動以鳳山老城為戶外教室，走訪鳳山縣口廊帶、臺鐵便當工廠、曹公圳及中華街商圈，從水圳與地方農業發展、便當製作與飲食文化，到傳統商圈與居民日常生活，認識食物背後的生產、環境及文化脈絡；論壇也分享「回家好好吃飯合作專案」成果，從日常餐桌連結家庭、社區與地方產業。國教署表示，未來將持續透過示範學校及區域支持網絡，串聯學校、社區大學、在地農業及民間團體資源，讓食農教育從單次體驗走向持續性課程，從校園延伸至家庭與社區。",
+    "en": "A canal, a boxed meal and a traditional market are all food-and-agriculture teaching materials close to daily life, the administration says. Its 2026-2027 demonstration-school and regional support network programme, run by National Tsing Hua University, puts schools at the centre and links local agriculture, communities and civic groups so schools can build distinctive local courses. National Sun Yat-sen University's December 26 sharing event in Kaohsiung opened with a forum at the Dadong Arts Center on support-network experience and course design in the Kaohsiung area.\n\nIn the afternoon, Fengshan's old town became an outdoor classroom, with visits to the Fengshan county-gate corridor, a Taiwan Railways boxed-meal factory, the Caogong Canal and the Zhonghua Street shopping district, tracing food's production, environmental and cultural context from canals and farming to boxed meals and traditional markets. A 'going home to eat well' project also shared how family tables can link households, communities and local industries. The administration says it will keep using demonstration schools and regional networks to connect schools, community colleges, local agriculture and civic groups, moving food-and-agriculture education from one-off experiences toward sustained courses that extend from campus into families and communities."
    },
    "source": {
     "id": "moe",
     "name": "教育部",
     "zh": "教育部",
     "en": "Ministry of Education",
-    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D0A650649558A885",
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=29AA2EFFDEC21587",
     "author": "2.16.886.101.20003",
-    "publishedAt": "2026-12-28T13:33:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "publishedAt": "2026-12-26T15:50:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：教育部（2026）〈下一堂體育課！從多元學習到終身運動 開創學校體育新篇章〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-    "attribution": "資料來源：教育部（2026）〈下一堂體育課！從多元學習到終身運動 開創學校體育新篇章〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "license": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+    "attribution": "資料來源：教育部（2026）〈從地方農業到飲食文化 國教署攜手在地夥伴深化食農教育〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
     "licenseUrl": "https://data.gov.tw/license"
    },
    "editorial": {
@@ -755,51 +808,51 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-5",
-   "sourceIndex": 17,
-   "sourceId": "mol",
-   "region": "TW",
-   "continent": "Asia",
-   "country": "臺灣",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102772/",
-   "zone": "taiwan",
-   "importance": 4,
+   "id": "2026-12-29-6",
+   "sourceIndex": 6,
+   "sourceId": "nasa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "zone": "international",
+   "importance": 5,
    "impact": {
-    "kind": "local",
+    "kind": "indirect",
     "relevant": true,
-    "zh": "危險作業風險評估及通報新制2027年1月1日施行，雇主在屋頂、施工架、局限空間等高風險作業前須先評估風險、採取防護並向勞動檢查機構通報，直接影響台灣勞工的作業安全與雇主的法定義務。",
-    "en": "The new risk-assessment and notification rules for hazardous work take effect on January 1, 2027: before roofing, scaffolding or confined-space work, employers must assess risks, take protective measures and notify labour inspection agencies, directly affecting Taiwanese workers' safety and employers' legal duties."
+    "zh": "阿提米絲協定已有79國簽署、約占全球40%的國家，協定的資料共享、互通性與軌道碎片減量規範透過太空外交與科技供應鏈傳導，牽動台灣太空產業參與國際月球合作的機會與規範環境；簽署國開放的科學酬載與立方衛星搭載機會，也顯示台灣所處的國際太空合作市場持續擴大。",
+    "en": "With 79 signatories covering about 40 percent of the world's nations, the Artemis Accords' norms on data sharing, interoperability and debris mitigation transmit through space diplomacy and the technology supply chain, bearing on Taiwan's space industry opportunities and regulatory environment in international lunar cooperation; the payload and CubeSat opportunities opened to signatories also show the international space-cooperation market around Taiwan keeps expanding."
    },
-   "publishedAt": "2026-12-22T00:00:00+08:00",
+   "publishedAt": "2026-12-29T04:58:00+08:00",
    "category": {
     "zh": "安全與外交",
     "en": "Security & diplomacy"
    },
    "title": {
-    "zh": "危險作業風險評估及通報新制2027年元旦上路 勞動安全防護事前把關",
-    "en": "New Risk Assessment and Notification Rules for Hazardous Work Start January 1, 2027, Putting Workplace Safety Checks First"
+    "zh": "阿提米絲協定簽署國達79國 太空外交邁向月球基地實踐 安全合作加速成形",
+    "en": "Artemis Accords Reach 79 Signatory Nations as Space Diplomacy Moves toward a Moon Base and Security Cooperation Takes Shape"
    },
    "summary": {
-    "zh": "勞動部公告危險作業風險評估、預防措施及作業前通報相關規定，將自2027年1月1日起施行：雇主使勞工從事法定危險作業前，應先辦理風險評估、採取必要安全防護措施，並依規定向勞動檢查機構通報，相關紀錄應保存3年；勞動部並提供線上互動式風險評估工具及輔導資源，協助業者事前防災。",
-    "en": "The Ministry of Labor has announced rules on risk assessment, preventive measures and pre-work notification for hazardous work, effective January 1, 2027: before assigning statutory hazardous work, employers must assess risks, take necessary protective measures and notify labour inspection agencies, keeping records for three years. The ministry also offers an online interactive risk-assessment tool and coaching resources to help businesses prevent accidents in advance."
+    "zh": "美國國家航空暨太空總署12月28日表示，2027年到來時，全球40%的國家將透過阿提米絲協定與該署合作，推動透明、和平、負責任且安全的太空探索；2026年共有20國簽署、創單年紀錄，年底總數達79國，哈薩克為最新簽署國，簽署國也已開始在月球基地計畫中實踐資料共享、互通性與碎片減量等10項原則。",
+    "en": "NASA said on December 28 that it will head into 2027 with 40 percent of the world's nations working with it through the Artemis Accords to advance transparent, peaceful, responsible and safe space exploration. A record 20 nations signed in 2026, bringing the total to 79 by year-end with Kazakhstan's signing in December, and partners have begun putting the ten principles — data sharing, interoperability and debris mitigation among them — into practice on the Moon Base programme."
    },
    "content": {
-    "zh": "勞動部12月22日依據職業安全衛生設施規則第21條之3規定，公告危險作業風險評估、預防措施及作業前通報相關規定，將自2027年1月1日起施行。勞動部表示，近年陸續發生屋頂墜落、施工架倒塌、局限空間缺氧或中毒，以及溺水等重大職業災害，顯示部分事故如能在作業前充分辨識危害、評估風險並落實安全防護，即有機會避免。新制要求雇主應依作業環境及工作內容實施風險評估，規劃並採取相應的預防措施，且應保存相關紀錄3年；作業條件變更時，應重新辦理風險評估並依規定通報。雇主將工作交付承攬、涉及共同作業時，也應落實風險評估、安全防護及通報責任，避免因多層次承攬產生安全管理漏洞。\n\n考量小微型企業職安專業人力及資源相對有限，勞動部除提供「風險評估指引」及「營造工程風險評估技術指引」供業者參考外，也將推出「線上互動式風險評估（T-OiRA）工具」，引導業者逐步完成危害辨識、風險評估及預防措施規劃，並結合技術輔導、教育訓練及補助資源，協助業者提升風險管理能力。勞動部強調，新制目的不是增加業者行政負擔，而是促使雇主在危險作業開始前先辨識危害、做好安全防護，將職災預防由事故發生後的處理推進至作業前的風險管理；施行初期將規劃3個月宣導及輔導期，協助業者逐步落實。",
-    "en": "Acting under Article 21-3 of the Occupational Safety and Health Facilities Rules, the Ministry of Labor announced on December 22 that the new requirements take effect on January 1, 2027. Recent major accidents — falls from roofs, scaffold collapses, oxygen deficiency or poisoning in confined spaces, and drownings — show that many could have been avoided if hazards had been identified and protective measures taken beforehand. Employers must now assess risks according to the work environment and content, plan and adopt preventive measures, and keep records for three years; when conditions change, the assessment must be redone and notification repeated. Where work is contracted out and performed jointly, the employer must also ensure assessment, protection and notification are carried out, so multi-layer subcontracting leaves no safety gaps.\n\nFor small and micro businesses with limited safety staff, the ministry provides risk-assessment guidelines and a construction-specific technical guide, and will launch the online interactive T-OiRA tool to walk employers through hazard identification, assessment and preventive planning, alongside technical coaching, training and subsidies. The ministry stresses the rules are not meant to add paperwork but to move prevention from after-the-accident handling to before-work risk management, and a three-month guidance period at the start will help businesses comply step by step."
+    "zh": "美國國家航空暨太空總署指出，隨著哈薩克於12月簽署，2026年共有20個國家簽署阿提米絲協定、創下單年紀錄，簽署國總數達到79國，相當於全球40%的國家，也約占1967年外太空條約締約國的三分之二。2026年3月，美國國家航空暨太空總署在「點火」活動公布月球基地計畫，邀請所有簽署國參與，並開放各夥伴提出科學與技術示範酬載、搭載於2027年起的月球登陸器，以及在未來阿提米絲任務中發射立方衛星；阿根廷、德國、沙烏地阿拉伯與韓國的4顆立方衛星已隨阿提米絲2號升空。\n\n在實務合作上，2026年5月，美國國家航空暨太空總署、美國國務院與30國代表在秘魯利馬舉行第4屆阿提米絲協定工作坊，討論不干擾、互通性、科學資料共享與軌道碎片減量，並進行桌上演練；其後並舉辦開放科學線上工作坊系列與太空飛行生物研究設計訓練。副署長馬特・安德森表示，協定正從原則走向實踐，夥伴正把共同承諾轉化為互通性、資料共享、碎片減量與技術標準等實際能力，以安全有效地共同運作。",
+    "en": "With Kazakhstan signing in December, a record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 — about 40 percent of the world's nations and roughly two-thirds of the parties to the 1967 Outer Space Treaty. In March 2026 NASA announced its Moon Base plans at its Ignition event and invited all signatories to take part, opening opportunities to propose science and technology demonstration payloads for lunar landers from 2027 and to fly CubeSats on future Artemis missions; four CubeSats from Argentina, Germany, Saudi Arabia and South Korea have already flown aboard Artemis II.\n\nOn the practical side, NASA, the U.S. Department of State and representatives of 30 countries met in Lima, Peru, in May for the fourth Artemis Accords workshop, discussing non-interference, interoperability, scientific data sharing and orbital debris mitigation, with a tabletop exercise; an open-science virtual workshop series and training on designing biological investigations for spaceflight followed. Deputy Administrator Matt Anderson said the accords are moving from principles into practice, turning shared commitments into real capability through interoperability, data sharing, debris mitigation and technical standards for operating together safely."
    },
    "source": {
-    "id": "mol",
-    "name": "勞動部",
-    "zh": "勞動部",
-    "en": "Ministry of Labor",
-    "url": "https://www.mol.gov.tw/1607/1632/1633/102772/",
-    "author": "職業安全衛生署",
-    "publishedAt": "2026-12-22T00:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "id": "nasa",
+    "name": "NASA",
+    "zh": "美國國家航空暨太空總署",
+    "en": "NASA",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "author": "Elizabeth Shaw",
+    "publishedAt": "2026-12-29T04:58:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "資料來源：勞動部（2026）〈危險作業風險評估及通報新制明年元旦上路 勞動部提供線上工具及輔導資源協助業者事前防災〉，依政府資料開放授權條款－第1版利用，RSS 專頁另有閱讀限制，本頁僅取事實自行改寫；TransBrief 摘要改寫",
-    "attribution": "資料來源：勞動部（2026）〈危險作業風險評估及通報新制明年元旦上路 勞動部提供線上工具及輔導資源協助業者事前防災〉，依政府資料開放授權條款－第1版利用，RSS 專頁另有閱讀限制，本頁僅取事實自行改寫；TransBrief 摘要改寫",
-    "licenseUrl": "https://data.gov.tw/license"
+    "license": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: NASA〈NASA, Artemis Accords Partners Build Momentum for Lunar Exploration〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -808,263 +861,210 @@
    "degraded": false
   },
   {
-   "id": "2026-12-28-6",
-   "sourceIndex": 7,
-   "sourceId": "global_voices",
-   "region": "GLOBAL",
-   "continent": "Asia",
-   "country": "Nepal",
-   "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
+   "id": "2026-12-29-7",
+   "sourceIndex": 6,
+   "sourceId": "nasa",
+   "region": "US",
+   "continent": "North America",
+   "country": "United States",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
    "zone": "international",
    "importance": 4,
    "impact": {
     "kind": "indirect",
     "relevant": true,
-    "zh": "台灣同樣以刑法處罰婚內性侵害且不因婚姻關係減輕，尼泊爾修法爭議透過亞洲性別平等與法律改革的國際比較傳導，提醒台灣持續檢視性侵害案件的報案障礙、保護令執行與倖存者支持，避免法律平等只停留在條文。",
-    "en": "Taiwan likewise punishes marital rape under its Criminal Code without reducing penalties because of marriage; Nepal's reform debate transmits through Asian comparisons on gender equality and legal reform, reminding Taiwan to keep examining reporting barriers, protection-order enforcement and survivor support so legal equality does not stop at the statute book."
+    "zh": "商業衛星資料評估框架透過衛星遙測資料與太空科技供應鏈傳導，台灣的水利、農業與防災單位同樣採購與運用商業衛星影像監測河川、農地與災害；一套公開、標準化的資料品質評估方法，有助台灣使用者判斷商業衛星資料的可信度與採購規格。",
+    "en": "The commercial satellite data assessment framework transmits through satellite remote-sensing data flows and the space technology supply chain; Taiwan's water, agriculture and disaster agencies likewise buy and use commercial satellite imagery to monitor rivers, farmland and hazards, and a public, standardised quality-assessment method helps Taiwanese users judge commercial data's credibility and procurement specifications."
    },
-   "publishedAt": "2026-12-28T16:21:20+08:00",
+   "publishedAt": "2026-12-28T23:25:00+08:00",
+   "category": {
+    "zh": "科技與供應鏈",
+    "en": "Technology & supply chains"
+   },
+   "title": {
+    "zh": "美國太空總署建立商業衛星資料評估框架 科技把關讓商業影像成可信科學資源",
+    "en": "NASA Builds a Commercial Satellite Data Assessment Framework, Using Technology Checks to Turn Commercial Imagery into a Trusted Scientific Resource"
+   },
+   "summary": {
+    "zh": "美國國家航空暨太空總署說明其商業衛星資料取得計畫（CSDA）如何評估商業衛星資料：商業影像具更高空間解析度、更多光譜波段與更頻繁、可調度的觀測能力，該計畫以研究人員主導的標準化流程，獨立評估資料品質、可用性、可及性與科學效用，並已與夥伴建立光學與合成孔徑雷達資料的聯合評估框架與準則。",
+    "en": "NASA explains how its Commercial Satellite Data Acquisition (CSDA) Program evaluates commercial satellite data: commercial imagery offers higher spatial resolution, more spectral bands and more frequent, taskable observations, and the programme uses a standardised, researcher-led process to assess data quality, usability, accessibility and scientific utility independently, with joint assessment guidelines already produced for optical and synthetic aperture radar data."
+   },
+   "content": {
+    "zh": "美國國家航空暨太空總署表示，該署的地球觀測衛星提供全球首創、開放且經驗證的資料，是地球系統科學與應用任務的骨幹；同時，商業衛星資料能以更高空間解析度、獨特的光譜波段組合、更頻繁的觀測、可調度的拍攝與近即時取得等能力，補強監測、預測與應變地球動態系統的能量。為探索商業資料的潛力，該署設立商業衛星資料取得計畫（CSDA），提供經嚴格評估的商業資料授權使用。\n\n在評估方法上，該計畫與夥伴共同建立「聯合地球觀測任務品質評估框架」，已產出光學與合成孔徑雷達資料的評估準則，檢視資料產品文件、輻射與幾何精度及穩定性等項目，確保各評估團隊作法一致。美國國家航空暨太空總署強調，透明是計畫核心：透過標準化、由研究人員主導的獨立評估，商業資料得以轉化為可信的科學資源，加速科學發現、擴大商業能力的使用，並強化機構與研究社群之間的合作。",
+    "en": "NASA says its fleet of Earth-observing satellites delivers global, first-of-its-kind observations with open, validated data that form the backbone of its Earth system science and applications, while commercial satellite data can augment that capacity with higher spatial resolution, unique spectral band combinations, more frequent and taskable observations and flexible, near-real-time access. To explore that potential, the agency established the Commercial Satellite Data Acquisition (CSDA) Program, which provides licensed access to rigorously assessed commercial data.\n\nIts assessment work is built with partners through the Joint Earth Observation Mission Quality Assessment Framework, which has produced guidelines for optical and synthetic aperture radar data, examining provider documentation and radiometric and geometric accuracy and stability so evaluations stay consistent across teams. NASA stresses that transparency is fundamental: through a standardised, researcher-led evaluation process, CSDA provides independent assessments of quality, usability, accessibility and scientific utility, transforming commercial observations into a trusted scientific resource, accelerating discovery and strengthening collaboration across agencies and research communities."
+   },
+   "source": {
+    "id": "nasa",
+    "name": "NASA",
+    "zh": "美國國家航空暨太空總署",
+    "en": "NASA",
+    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+    "author": "NASA",
+    "publishedAt": "2026-12-28T23:25:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "attribution": "Source: NASA〈From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-8",
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "zone": "international",
+   "importance": 4,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "無人機威脅是各國軍事基地共同課題，英國以限制空域與法律授權強化基地安全，透過國防安全政策與反無人機科技市場傳導，可供台灣檢視軍事設施周邊空域管制與無人機管理規範；台灣同樣面臨無人機騷擾與安全風險，英國作法是具體的政策對照。",
+    "en": "Hostile drones are a shared concern for military bases worldwide; Britain's use of restricted airspace and legal powers transmits through defence security policy and the counter-drone technology market, offering Taiwan a reference for reviewing airspace controls around military sites and drone management rules, as Taiwan faces similar drone harassment and security risks."
+   },
+   "publishedAt": "2026-12-24T18:59:00+08:00",
+   "category": {
+    "zh": "安全與外交",
+    "en": "Security & diplomacy"
+   },
+   "title": {
+    "zh": "英國155處國防設施設反無人機禁區 未經許可闖入屬違法 安全防護全面升級",
+    "en": "UK Creates Anti-Drone Zones over 155 Defence Sites, Making Unauthorised Entry an Offence as Security Protection Is Upgraded"
+   },
+   "summary": {
+    "zh": "英國國防部12月24日宣布，全英155處國防設施即日起新設限制空域「反無人機禁區」：無人機未經許可進入將觸犯國家安全法，基地人員可立即採取行動、必要時以武力摧毀無人機；加上2月已設禁區的44處設施，英國最敏感的國防據點全數納入保護，2027年將進一步擴大。",
+    "en": "The UK Ministry of Defence announced on December 24 that restricted-airspace 'anti-drone zones' take effect over 155 defence sites: drones entering without permission will commit an offence under the National Security Act, and personnel may act immediately, including destroying a drone by force if necessary. Together with 44 sites covered in February, all of the UK's most sensitive defence sites are now protected, with further expansion planned in 2027."
+   },
+   "content": {
+    "zh": "英國國防部表示，新設的「反無人機禁區」12月24日生效，涵蓋155處國防部與產業設施；任何無人機未經許可進入禁區，將構成國家安全法下的罪行，基地人員獲授權可立即採取行動，必要時包括以武力摧毀無人機。加上今年2月已對44處設施實施的限制空域，英國最敏感的國防據點如今全數設有禁區，政府並已規劃2027年將措施進一步擴展至更多國防設施。新權力來自12月生效的武裝部隊法相關規定，專門反無人機單位如皇家空軍團，長期以快速哨兵系統等先進能力守護敏感據點。\n\n武裝部隊大臣表示，流氓與潛在敵意無人機對全英國防設施安全的威脅日益增加，新措施讓守護基地的人員有明確的法律依據與快速處置的權力。國防部也特別在平安夜給予耶誕老人豁免，允許其自由穿越新的限制空域、不受反制措施影響，為嚴肅的安全政策添上一筆節慶幽默。",
+    "en": "The Ministry of Defence says the new anti-drone zones, effective December 24, cover 155 Ministry of Defence and industry sites; any drone entering without permission commits an offence under the National Security Act, and personnel are permitted to take immediate action, including destroying the drone with force if necessary. Combined with restricted airspace introduced over 44 sites in February, all of Defence's most sensitive sites now have zones, with planning under way to expand the measures across the defence estate in 2027. The powers follow new provisions in the Armed Forces Act that became law in December, while specialist counter-drone units such as the RAF Regiment have long defended sensitive sites with systems such as Rapid Sentry.\n\nThe Minister for the Armed Forces said rogue and potentially hostile drones pose an increasing threat to defence sites across the UK, and that the measures give personnel defending bases clarity and the power to act rapidly. As the measures took effect on Christmas Eve, the ministry also granted Father Christmas a special exemption to transit the new restricted airspace without facing countermeasures — a festive touch to a serious security policy."
+   },
+   "source": {
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+    "author": "",
+    "publishedAt": "2026-12-24T18:59:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-9",
+   "sourceIndex": 5,
+   "sourceId": "govuk",
+   "region": "GB",
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "英國流感活動降至中度、呼吸道融合病毒仍處高檔，透過國際疫情監測與旅遊流動傳導，提醒計畫赴英的台灣旅客與留學生注意呼吸道疾病風險；台灣同處冬季呼吸道傳染病流行季，英國的週報監測與分齡住院觀察，也可對照台灣疾管署的疫情判讀與疫苗接種提醒。",
+    "en": "With UK flu activity easing to moderate levels while respiratory syncytial virus remains high, the data transmits through international disease surveillance and travel flows, reminding Taiwanese tourists and students heading to Britain of respiratory disease risks; Taiwan is in its own winter respiratory season, and the UK weekly surveillance offers a comparison for Taiwan's own disease monitoring and vaccination reminders."
+   },
+   "publishedAt": "2026-12-24T22:00:00+08:00",
    "category": {
     "zh": "健康與社會",
     "en": "Health & society"
    },
    "title": {
-    "zh": "尼泊爾婚內性侵害刑期上限僅5年惹議 倡議者籲法律改革給予平等保護與社會正義",
-    "en": "Nepal's Five-Year Cap on Marital Rape Sentences Draws Fire, as Advocates Call for Legal Reform, Equal Protection and Social Justice"
+    "zh": "英國冬季病毒監測 流感降至中度流行 呼吸道疾病仍多 健康防護不可鬆懈",
+    "en": "UK Winter Virus Surveillance: Flu Eases to Moderate Levels while Respiratory Disease Stays Common, and Health Protection Remains Essential"
    },
    "summary": {
-    "zh": "全球之聲12月28日報導，南亞約95%已婚女性對婚內性侵害缺乏明確平等的法律保護。尼泊爾2017年國家刑法典雖將婚內性侵害入罪，刑期卻以5年為上限且無最低刑期，一般性侵害則為7至10年；2026年提出的刑法修正草案仍保留3至5年的較輕刑度，倡議者要求比照一般性侵害給予平等保護。",
-    "en": "Global Voices reported on December 28 that about 95 percent of married women in South Asia lack clear, equal legal protection against marital rape. Nepal's 2017 National Penal Code criminalises marital rape but caps punishment at five years with no minimum, while other rape of an adult carries seven to ten years; a 2026 draft amendment still proposes a lighter three-to-five-year range, and advocates demand equal protection."
+    "zh": "英國健康安全署12月24日更新的冬季病毒週報顯示，第51週（12月14日至20日）流感活動下降、處於中度流行，新冠病毒活動下降、處於低度流行，呼吸道融合病毒活動上升、處於高檔，仍是兒童病房住院的常見原因；該署提醒，假期聚會與室內活動增加，呼吸道感染傳播機會也隨之上升。",
+    "en": "The UK Health Security Agency's weekly winter virus bulletin, updated on December 24, shows that in week 51 (December 14 to 20) influenza activity decreased and circulated at moderate levels, COVID-19 activity decreased to low levels, and respiratory syncytial virus activity increased to high levels, remaining a very common cause of children's ward admissions. The agency warns that holiday gatherings and more time indoors raise the chances of respiratory infections spreading."
    },
    "content": {
-    "zh": "全球之聲報導指出，婚內性侵害的法律地位在尼泊爾及南亞仍是明顯缺口，區域內約95%已婚女性缺乏明確且平等的保護。尼泊爾最高法院2002年在米拉・東加納案中移除婚內性侵害的豁免，認定丈夫不能僅因丈夫身分主張免責，2008年另一判決也駁回政府「婚內性侵害影響只在家庭內、較不嚴重」的說法。然而倖存者仍難以獲得正義：警方常未登記報案或拒絕調查，許多人因污名、責備受害者、經濟依賴丈夫及維持婚姻的壓力而撤案或從未報案，且因與被告同住而陷入重複暴力循環。\n\n尼泊爾2017年國家刑法典將婚內性侵害入罪，但刑期上限僅5年且無最低刑期，一般性侵害則為7至10年；夫妻已進入離婚或財產分割程序、或妻子分得財產後分居時，才回歸一般性侵害規定。人權組織指出，不平等的刑度向社會傳遞「婚姻內的性暴力較不嚴重」的訊息，並強化丈夫對妻子身體有權利的觀念，較短刑期也讓加害者容易交保後重施暴力。2026年法務部提出刑法修正草案，卻仍建議婚內性侵害處3至5年。報導比較印度仍保留婚內性侵害例外、馬爾地夫2021年修法移除較輕刑度的經驗，主張尼泊爾應採同意為本的定義、落實消除對婦女一切形式歧視公約建議，並取消性暴力追訴時效等改革。",
-    "en": "Global Voices reports that the legal status of marital rape remains a glaring gap in Nepal and South Asia, leaving about 95 percent of married women in the region without clear and equal protection. Nepal's Supreme Court removed the marital-rape exemption in the landmark 2002 Meera Dhungana ruling, holding that no husband can claim immunity simply because he is her husband, and a 2008 ruling rejected the government's argument that rape within marriage is less severe because its impacts stay within the family. Yet survivors still struggle for justice: police often fail to register complaints or refuse to investigate, and many withdraw or never report because of stigma, victim-blaming, dependence on their husbands and pressure to preserve the marriage, while living with the accused traps them in repeated violence.\n\nNepal's 2017 National Penal Code criminalises marital rape but caps the sentence at five years with no minimum, against seven to ten years for other rape of an adult; only once divorce or property-partition proceedings begin, or a wife lives separately after receiving her share, do the general provisions apply. Rights groups say unequal sentencing tells society that sexual violence in marriage is less serious and reinforces the idea that a husband is entitled to his wife's body, while shorter terms let perpetrators win bail and resume violence. A 2026 draft amendment from the law ministry still proposes only three to five years. The report contrasts India's surviving marital-rape exception with the Maldives' 2021 reform removing lighter penalties, and argues Nepal should adopt consent-based definitions, follow CEDAW recommendations and remove statutes of limitation for sexual violence."
+    "zh": "英國健康安全署的週報彙整流感、新冠病毒、呼吸道融合病毒與其他病毒的最新監測資料與公共衛生建議，並同步公布流感、新冠與呼吸道融合病毒監測報告，以及諾羅病毒與輪狀病毒監測報告。該署顧問流行病學家表示，最新監測顯示流感活動在過去一週持續下降、目前處於中度流行，新冠病毒活動也下降並維持低度，但呼吸道融合病毒仍是兒童病房住院非常常見的原因。\n\n該署提醒，邁入新年之際，無法預測流感在冬季剩餘月份將如何流行、哪一型病毒株會占主導；假期期間不同世代家人相聚、在室內停留的時間變長，都讓呼吸道感染更容易傳播。民眾若出現呼吸道症狀，應注意手部與呼吸道衛生、保持室內通風，並在人多擁擠處考慮佩戴口罩，以保護自己與高風險親友。",
+    "en": "The bulletin brings together the latest surveillance data and public-health advice for flu, COVID-19, respiratory syncytial virus and other viruses, alongside the weekly flu, COVID-19 and RSV surveillance report and the national norovirus and rotavirus reports. A consultant epidemiologist at the agency said flu activity has continued to decrease over the past week and is now circulating at moderate levels, COVID-19 activity has also decreased and remains low, but RSV remains very common as a cause of children's ward admissions.\n\nHeading into the New Year, the agency cautions that it cannot predict how flu will circulate or which strains will dominate over the rest of the winter, and that the holiday period brings more opportunities for respiratory infections to spread as different generations come together and spend more time indoors. People with respiratory symptoms are advised to practise hand and respiratory hygiene, keep indoor spaces ventilated and consider wearing a mask in crowded places to protect themselves and higher-risk family members."
+   },
+   "source": {
+    "id": "govuk",
+    "name": "GOV.UK",
+    "zh": "英國政府",
+    "en": "United Kingdom Government",
+    "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+    "author": "",
+    "publishedAt": "2026-12-24T22:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
+    "status": "verified",
+    "license": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+    "attribution": "Source: GOV.UK〈Latest weekly winter virus surveillance data〉, Open Government Licence v3.0; summarised by TransBrief",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   "editorial": {
+    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
+    "verified": true
+   },
+   "degraded": false
+  },
+  {
+   "id": "2026-12-29-10",
+   "sourceIndex": 7,
+   "sourceId": "global_voices",
+   "region": "GLOBAL",
+   "continent": "Asia",
+   "country": "India",
+   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "zone": "international",
+   "importance": 3,
+   "impact": {
+    "kind": "indirect",
+    "relevant": true,
+    "zh": "印度索拉族以森林竹材手工製作傳統樂器、讓文化在日常生活中延續，透過原住民族文化保存的國際經驗傳導，與台灣原住民族的樂器、語言與文化傳承議題相通；台灣旅客與文化工作者赴印度交流時，這類社區文化資產也是認識當地社會的窗口。",
+    "en": "The Sora people's hand-made bamboo instrument, kept alive in everyday life, transmits through international experience in Indigenous cultural preservation, resonating with Taiwan's own Indigenous instrument, language and heritage work; for Taiwanese travellers and cultural workers engaging with India, such community heritage is also a window into local society."
+   },
+   "publishedAt": "2026-12-25T08:00:00+08:00",
+   "category": {
+    "zh": "文化與生活",
+    "en": "Culture & life"
+   },
+   "title": {
+    "zh": "印度索拉族竹笛承載社區文化 竹製樂器在日常生活中唱出森林的聲音",
+    "en": "India's Sora Bamboo Flute Carries Community Culture, as a Bamboo Instrument Sings the Forest's Voice in Daily Life"
+   },
+   "summary": {
+    "zh": "全球之聲12月25日報導，印度東部奧里薩邦南部索拉族的傳統竹製管樂器「Tirudui ped」，以挖空的竹身、莎勒葉與植物樹脂手工製成，一側有5個以上音孔；它體型小、易攜帶，融入農民晨間散步、工作與返家路途的日常，而非只在節慶時取出，文化倡議者形容它像森林與村落彼此對話的「聲音」。",
+    "en": "Global Voices reported on December 25 on the Tirudui ped, a traditional bamboo wind instrument of the Sora people of southern Odisha in eastern India. Made from hollowed bamboo joined with sal leaves and plant resin, with five or more holes on one side, the small, portable instrument is woven into farmers' morning walks, work and journeys home rather than kept only for festivals; a cultural activist describes its sound as a 'voice', as if the forest and the village were talking to one another."
+   },
+   "content": {
+    "zh": "全球之聲報導指出，Tirudui ped是印度東部奧里薩邦南部拉亞加達與加賈帕蒂地區索拉族原住民族的傳統樂器，常被誤認為一根簡單的竹棍，也容易與另一種竹與黃銅製成的Tarate、以及號角與黃銅製成的Sura Campet混淆；三者都是管樂器，但Tirudui ped以挖空的竹子製成，一側有5個以上的孔、另一側有1個孔，演奏者送氣入孔發出不同音高，音色絲滑柔和，彷彿反映竹材生長地的特質。製材同樣來自森林：莎勒葉用於接合竹節，也可使用植物樹脂。\n\n索拉族文化倡議者帕努埃爾・加曼戈表示，樂器由森林製成，音樂便承載森林的記憶；Tirudui ped不像鼓或小號那樣試圖壓過周圍聲響，而是漂浮在空氣中，如同森林、空地與村落彼此對話。這件樂器小巧易攜，因此融入日常生活：晨間散步、上工與返家途中都能吹奏，而不是被收起來只等節慶。報導認為，這類由社區材料製成、又回饋社區的簡單物件，正是文化在日常習慣中延續的方式。",
+    "en": "Global Voices reports that the Tirudui ped belongs to the Sora, an Indigenous people living mainly in the Rayagada and Gajapati districts of southern Odisha in eastern India. It can be mistaken for a simple bamboo stick, and listeners often confuse it with the Tarate, made of bamboo and brass, or the Sura Campet, made of horn and brass; all three are wind instruments, but the Tirudui ped is hollowed bamboo with five or more holes on one side and one on the other, producing a silky, mellow sound that seems to reflect the place where the bamboo grew. Its materials come from the forest: sal leaves join the bamboo sections, and plant resin can also be used.\n\nSora cultural activist Panuel Gamango explains that when an instrument is made from the forest, its music carries the memory of the forest; unlike a drum or trumpet, the Tirudui ped does not seek to dominate its surroundings but drifts through the air as if the forest, the open spaces and the village were talking with one another. Small and easy to carry, it is integrated into daily life — morning walks, work and the journey home — rather than stored away for festivals alone. The report presents it as an object whose materials and sounds are sourced from, and given back to, the local community: culture carried in a community's habits."
    },
    "source": {
     "id": "global_voices",
     "name": "Global Voices",
     "zh": "全球之聲",
     "en": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
-    "author": "",
-    "publishedAt": "2026-12-28T16:21:20+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
+    "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+    "author": "Abhishek Kumar Dash",
+    "publishedAt": "2026-12-25T08:00:00+08:00",
+    "accessedAt": "2026-12-29T07:00:00+08:00",
     "status": "verified",
-    "license": "來源：Global Voices〈The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal〉，CC BY 3.0，經摘要改寫",
-    "attribution": "來源：Global Voices〈The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal〉，CC BY 3.0，經摘要改寫",
+    "license": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
+    "attribution": "來源：Global Voices〈Tirudui ped: A bamboo voice that carries a community in India〉，CC BY 3.0，經摘要改寫",
     "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-7",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
-   "zone": "international",
-   "importance": 3,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "英國以440萬英鎊改善河濱步道，透過旅遊與休閒市場傳導：英國是台灣旅客的熱門目的地，新步道直接進入台灣旅客的英國行程選項；其以無障礙路徑串聯地方社區的做法，也可供台灣河濱步道與國家綠道政策在旅遊產品設計上參照。",
-    "en": "Britain's GBP 4.4 million upgrade of riverside walks transmits through the travel and leisure market: the UK is a popular destination for Taiwanese tourists, so the new walks enter their itinerary options directly, and the accessible-path, community-linked model offers a reference for Taiwan's own riverside trails and greenway tourism products."
-   },
-   "publishedAt": "2026-12-26T08:01:04+08:00",
-   "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
-   },
-   "title": {
-    "zh": "英國投入440萬英鎊打造4條國家河濱步道 數百萬人受惠 旅遊休閒新選擇",
-    "en": "UK Invests GBP 4.4 Million in Four New National River Walks to Benefit Millions, Adding Travel and Leisure Options"
-   },
-   "summary": {
-    "zh": "英國政府12月26日宣布投入440萬英鎊，在東北英格蘭、約克郡、西密德蘭與倫敦新設4條國家河濱步道，改善標示、路面與無障礙設施；加上先前公布的默西谷步道，執政黨承諾的9條國家河濱步道已有5條公布，目標讓更多民眾親近住家附近的河流與綠地。",
-    "en": "The UK government announced on December 26 a GBP 4.4 million investment in four new National River Walks in the North East, Yorkshire, the West Midlands and London, with better signage, surfaces and accessibility. Together with the earlier Mersey Valley Way, five of the nine promised National River Walks — one in every English region — have now been announced."
-   },
-   "content": {
-    "zh": "英國環境、食品暨鄉村事務部12月26日宣布，440萬英鎊資金將改善東北英格蘭、約克郡、西密德蘭與倫敦4段河流的步行路線，讓更多人享受住家附近的河流與綠地。新步道包括桑德蘭的威爾河26公里路線、由海港地標一路延伸至內陸綠地；西密德蘭沃茲利的斯陶爾河19公里路線，穿越林地、鄉村公園與歷史工業社區；倫敦西部伊靈的布倫特河3.5公里段落，串聯公園並提供觀察野生動物的機會；以及西約克郡斯萊思韋特的科恩河4.98公里段落，沿河岸林地與鐵路高架橋而行。改善工程包括鋪設更平整的路面、增設標示與移除通行障礙，讓步道更安全、易達、好走。\n\n環境大臣表示，節慶期間到大自然散步是許多人的重頭戲，政府要讓每個人都能親近住家附近安全、標示清楚的步行路線，因此推動英格蘭每個區域各設一條、共9條國家河濱步道。河流信託表示，河濱步道讓人們親近自然、促進健康與福祉，第一條國家河濱步道默西谷步道已證明非常受歡迎。新步道的交付也支持政府的環境改善計畫，目標包括恢復自然、改善公共健康與支持永續成長。",
-    "en": "The Department for Environment, Food and Rural Affairs announced on December 26 that GBP 4.4 million will improve river walking routes in the North East, Yorkshire, the West Midlands and London. The four new walks are the 26-kilometre River Wear route in Sunderland, from Roker Pier and Lighthouse to greener inland landscapes; the 19-kilometre River Stour at Wordsley in the West Midlands, through woodland, country parks and historic industrial communities; a 3.5-kilometre River Brent section in Ealing, west London, linking parks and wildlife spots; and a 4.98-kilometre River Colne section at Slaithwaite in West Yorkshire, along riverside woodland and railway viaducts. Improvements include resurfaced paths, better signage and removing physical barriers to make the walks safer and more accessible.\n\nThe Environment Secretary said festive-season walks in nature are a highlight for many people and that everyone should have safe, well-signposted routes close to home — hence the commitment to nine National River Walks, one in every English region. The Rivers Trust said river walks help people enjoy nature and improve health and wellbeing, and that the first walk, the Mersey Valley Way, is already proving very popular. Delivering the walks also supports the government's Environmental Improvement Plan to recover nature, improve public health and support sustainable growth."
-   },
-   "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
-    "author": "",
-    "publishedAt": "2026-12-26T08:01:04+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: GOV.UK〈Millions of people set to benefit from new National River Walks〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Millions of people set to benefit from new National River Walks〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-8",
-   "sourceIndex": 5,
-   "sourceId": "govuk",
-   "region": "GB",
-   "continent": "Europe",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "英超是台灣球迷收看與投注討論最密集的海外聯賽之一，英國禁止無牌博彩業者贊助球隊，透過運動轉播與贊助市場傳導，將改變台灣球迷在球衣、場邊廣告看到的品牌，也提醒台灣檢視運動贊助與非法博彩網站引流的界線。",
-    "en": "The Premier League is one of the most-watched overseas leagues among Taiwan's football fans; Britain's ban on unlicensed gambling sponsors transmits through the sports broadcast and sponsorship market, changing the brands Taiwanese viewers see on kits and pitchside boards, and prompting Taiwan to review the line between sports sponsorship and illegal betting-site traffic."
-   },
-   "publishedAt": "2026-12-26T08:01:04+08:00",
-   "category": {
-    "zh": "文化與生活",
-    "en": "Culture & life"
-   },
-   "title": {
-    "zh": "英國2027年8月起禁止無牌博彩業者贊助運動賽事 英超球隊也在內 守護球迷消費安全",
-    "en": "UK to Ban Unlicensed Gambling Firms from Sports Sponsorship from August 2027, Including Premier League Clubs, to Protect Fans' Safety"
-   },
-   "summary": {
-    "zh": "英國政府12月26日宣布，自2027年8月、2027/28足球賽季開始前，無英國博彩委員會牌照的博彩公司將被禁止贊助英超球隊及所有領域的運動贊助與實體廣告，現有合約不設豁免，違規將構成刑事罪行；政府表示無牌業者不受消費者保護規範約束，讓球迷面臨詐騙與博彩傷害風險。",
-    "en": "The UK government announced on December 26 that from August 2027, before the 2027/28 football season, gambling firms without a British Gambling Commission licence will be barred from sponsoring Premier League clubs and from sponsorship and physical advertising across all sectors, with no exemption for existing contracts and breaches made a criminal offence. Ministers say unlicensed operators sit outside consumer-protection rules, exposing fans to scams and gambling harm."
-   },
-   "content": {
-    "zh": "英國數位、文化、媒體暨體育部12月26日宣布，無牌博彩公司將被禁止贊助英超球隊，禁令自2027年8月、2027/28賽季開始前生效。現行漏洞允許未持有英國博彩委員會牌照的公司，藉贊助高知名度球隊與運動員取得合法形象並推廣不安全的博彩網站；這些公司不遵守保護消費者的法律與指引，讓投注者面臨更高的博彩傷害、詐騙與身分盜用等金融犯罪風險，也對合法持牌業者構成不公平競爭。政府在諮詢獲得壓倒性支持後推進禁令，現有合約不設豁免，並將提出次級立法，違規贊助將構成刑事罪行。\n\n禁令涵蓋贊助與實體廣告：無牌業者不得出現在球衣、場邊廣告與球場品牌，也不得取得冠名權；禁令適用所有領域，避免業者轉向活動、音樂或藝術等其他產業，政府並承諾在國會時間允許時進一步限制線上廣告。文化大臣表示，數百萬英國人享受運動投注，但無牌業者不守規則、不負責任，不應借用英國最大球會的形象吸引球迷；博彩大臣表示，球迷投注時應有信心受到保障，包括防範博彩傷害與金融犯罪的措施，以及贏錢時能確實拿到彩金。英超此前已自願在本賽季起禁止球衣正面的博彩贊助。",
-    "en": "The Department for Culture, Media and Sport announced on December 26 that unlicensed gambling companies will be barred from sponsoring Premier League clubs from August 2027, before the 2027/28 season. A loophole currently lets firms without a Gambling Commission licence use high-profile teams and athletes to gain legitimacy and promote unsafe gambling sites; they do not follow consumer-protection laws and guidelines, leaving punters at greater risk of gambling harm, scams and financial crime such as fraud and identity theft, and competing unfairly with licensed firms. Following a consultation showing overwhelming support, the government will legislate with no exemption for existing contracts, and breaching the ban will be a criminal offence.\n\nThe ban covers sponsorship and physical advertising — kits, pitchside boards, stadium branding and naming rights — and applies across all sectors so operators cannot simply shift into events, music or the arts, with further online-advertising restrictions promised when parliamentary time allows. The Culture Secretary said millions enjoy betting on sport but unlicensed operators are irresponsible and unaccountable and should not borrow the image of Britain's biggest clubs; the Gambling Minister said fans deserve confidence in protections against gambling harm and financial crime, and a guarantee of being paid when they win. The Premier League had already voluntarily banned front-of-shirt gambling sponsorship from this season."
-   },
-   "source": {
-    "id": "govuk",
-    "name": "GOV.UK",
-    "zh": "英國政府",
-    "en": "United Kingdom Government",
-    "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
-    "author": "",
-    "publishedAt": "2026-12-26T08:01:04+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: GOV.UK〈Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season〉, Open Government Licence v3.0; summarised by TransBrief",
-    "attribution": "Source: GOV.UK〈Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season〉, Open Government Licence v3.0; summarised by TransBrief",
-    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-9",
-   "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "zone": "international",
-   "importance": 4,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "系外行星大氣研究仰賴紫外線光譜儀與偵測器等精密儀器，透過太空科技與半導體偵測器供應鏈傳導，與台灣的光電、半導體與天文研究社群相連；這類基礎科學成果也進入台灣的大學天文課程與科普教育，影響下一代科技人才培育。",
-    "en": "Exoplanet atmosphere research depends on precision instruments such as ultraviolet spectrographs and detectors; transmitted through the space-technology and semiconductor detector supply chain, it connects with Taiwan's optoelectronics, semiconductor and astronomy research communities, and such basic-science results feed university astronomy teaching and science education in Taiwan."
-   },
-   "publishedAt": "2026-12-24T18:00:00+08:00",
-   "category": {
-    "zh": "科技與供應鏈",
-    "en": "Technology & supply chains"
-   },
-   "title": {
-    "zh": "哈伯望遠鏡首見恆星磁場吸走行星大氣 科技觀測揭年輕行星演化新現象",
-    "en": "Hubble Telescope Spots a Star's Magnetic Field Siphoning a Planet's Atmosphere, as Technology Reveals a New Phase of Young Planet Evolution"
-   },
-   "summary": {
-    "zh": "美國國家航空暨太空總署表示，天文學家以哈伯太空望遠鏡觀測距地球約140光年的年輕行星DS Tucanae A b，發現其逃逸的大氣不僅被恆星風吹散，還被恆星磁場捕捉、沿磁力線被導引回恆星，成為首見的「磁場虹吸」現象；研究發表於《自然天文學》，顯示恆星磁場能塑造年輕行星的早期演化。",
-    "en": "NASA says astronomers using the Hubble Space Telescope observed the young planet DS Tucanae A b, about 140 light-years away, and found its escaping atmosphere is not only blown away by the stellar wind but captured by the star's magnetic field and funnelled back along field lines — the first seen case of magnetic siphoning. The study, published in Nature Astronomy, shows stellar magnetic fields can shape young planets' early evolution."
-   },
-   "content": {
-    "zh": "美國國家航空暨太空總署指出，年輕的系外行星若軌道靠近恆星，會承受強烈恆星風與輻射，大氣可能被吹散。天文學家以哈伯太空望遠鏡觀測行星DS Tucanae A b：這顆溫暖、海王星大小的行星每8天繞行其類太陽恆星一圈，距離不到1300萬公里，恆星距地球僅約140光年。研究團隊2020年起以哈伯的紫外線觀測與高解析光譜研究其高層大氣，發現氫氣以每秒100至400公里的速度流向恆星，與預期被恆星風向外吹散的方向相反，並在行星前後都偵測到氫氣訊號；比對荷蘭萊登大學團隊的模型後，結論是大氣被恆星磁力線捕捉，沿磁力線流向恆星磁極並被吞入，成為首度觀測到的磁場虹吸式星球交互作用。\n\n研究估計，該行星每10億年流失超過4倍地球質量的物質；考量其質量不到地球的15倍，大氣可能最終幾乎蒸發殆盡、只留下緻密的岩石核心，不過隨著恆星老化、活動減弱，加上氫流失使大氣金屬含量升高，蒸發速度應會放緩。團隊已取得新的哈伯觀測計畫，將研究更多行星系統尋找類似訊號，初步跡象顯示許多行星都有大氣逃逸，這可能是一種普遍模式。哈伯望遠鏡已運作逾30年，由美國國家航空暨太空總署與歐洲太空總署合作運行。",
-    "en": "NASA notes that young exoplanets in close orbits face powerful stellar winds and radiation that can strip their atmospheres. Astronomers turned the Hubble Space Telescope on DS Tucanae A b, a warm, Neptune-sized planet orbiting its Sun-like star every eight days at under 13 million kilometres, about 140 light-years from Earth. Observing since 2020, the team used Hubble's ultraviolet capability and high-resolution spectra to study the upper atmosphere and found hydrogen streaming toward the star at 100 to 400 kilometres per second — the opposite of the expected outward flow — with hydrogen detected both ahead of and behind the planet. Comparing the data with models from Leiden University, they concluded the escaping atmosphere is trapped by the star's magnetic field lines and funnelled toward its magnetic poles, the first observed case of this magnetic siphoning interaction.\n\nThe planet may be losing more than four Earth masses of material every billion years; at under 15 Earth masses in total, its atmosphere could eventually evaporate almost entirely, leaving a dense rocky core, though the rate should slow as the star ages and grows quieter and as hydrogen loss enriches the remaining atmosphere in heavier elements. The team has a new Hubble programme to survey more planetary systems for similar signs, with early indications that many planets have escaping atmospheres and that this may be a pattern. Hubble has operated for more than three decades as a NASA and European Space Agency partnership."
-   },
-   "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-    "author": "NASA",
-    "publishedAt": "2026-12-24T18:00:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-   },
-   "editorial": {
-    "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
-    "verified": true
-   },
-   "degraded": false
-  },
-  {
-   "id": "2026-12-28-10",
-   "sourceIndex": 6,
-   "sourceId": "nasa",
-   "region": "US",
-   "continent": "North America",
-   "country": "United States",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-   "zone": "international",
-   "importance": 3,
-   "impact": {
-    "kind": "indirect",
-    "relevant": true,
-    "zh": "Landsat衛星影像是開放資料，透過衛星遙測資料傳導，台灣的水利、農業與防災單位同樣運用衛星影像監測河川洪氾平原、農地與濕地變化；美國熊河的洪氾平原與灌溉農業紀錄，提供台灣河川治理與水資源調配的對照案例。",
-    "en": "Landsat satellite imagery is open data; transmitted through satellite remote-sensing data flows, it is the same kind of imagery Taiwan's water, agriculture and disaster agencies use to monitor river floodplains, farmland and wetlands, and the Bear River's floodplain and irrigation record offers a comparison case for Taiwan's river management and water allocation."
-   },
-   "publishedAt": "2026-12-28T13:05:00+08:00",
-   "category": {
-    "zh": "氣候與災害",
-    "en": "Climate & disasters"
-   },
-   "title": {
-    "zh": "衛星影像倒數迎2027 熊河洪水氾濫平原彎出數字4 氣候地貌紀錄成教材",
-    "en": "Counting Down to 2027: Satellite Image Shows the Bear River Floodplain Bending into a Number Four, a Climate and Landform Record"
-   },
-   "summary": {
-    "zh": "美國國家航空暨太空總署地球觀測站12月28日發布「倒數迎2027」系列影像：Landsat 9衛星2026年9月25日拍攝的假色影像中，美國猶他州與懷俄明州交界的熊河上游河谷急轉彎、與支流匯合，形狀神似數字「4」；熊河是北美最長的不入海河流，其洪氾平原混合農地與濕地，流域用水以農業灌溉為主。",
-    "en": "NASA's Earth Observatory published its 'Counting Down to 2027' image on December 28: in a false-colour Landsat 9 image taken on September 25, 2026, the upper Bear River valley on the Utah-Wyoming border bends sharply and merges with tributaries to resemble the number four. The Bear River is the longest continuously flowing river in North America that does not reach an ocean, and its floodplain mixes farmland and wetlands, with most basin water used for farm irrigation."
-   },
-   "content": {
-    "zh": "美國國家航空暨太空總署地球觀測站的「倒數迎2027」系列，選用形狀像數字的衛星影像迎接新年。熊河流經美國西部猶他州、懷俄明州與愛達荷州一角，全長數百英里，五度跨越州界、繞了一個大彎，最後注入大鹽湖前身的盆地，終點距源頭烏英塔山脈僅約150公里。Landsat 9衛星的光學陸地成像儀於2026年9月25日拍攝的假色影像中，植被呈鮮綠色、裸露岩石與稀疏植被呈淺棕色；熊河先向北流入懷俄明州的伍德拉夫峽谷水庫，河谷隨即90度轉向進入猶他州、再彎回北方，河道在谷底只是一條細細的藍線，彎折與支流匯合的形狀神似數字「4」。\n\n熊河上游洪氾平原混合農地與濕地，流域用水以洪水灌溉為主；美國農業部的作物資料顯示，河谷邊緣部分鮮綠田地2025年種植苜蓿，其他谷底土地則為牧草生產與濕地，Landsat觀測也支援這類年度作物地圖的製作。地質史上，熊河原本匯入蛇河、最終抵達哥倫比亞河與太平洋，但約5萬5000年前愛達荷州東南部的火山熔岩流改變河道，使其轉向注入邦納維爾盆地，後來匯入邦納維爾湖，其遺跡包括今日的大鹽湖；熊河如今是大鹽湖的重要水源，也是北美最長的不入海河流。",
-    "en": "NASA Earth Observatory's countdown to 2027 features satellite images of natural phenomena shaped like numbers. The Bear River traces an unusual course through corners of Utah, Wyoming and Idaho, crossing state borders five times over several hundred miles, pulling a sweeping U-turn and ending only about 150 kilometres from its headwaters in the Uinta Mountains. In the false-colour image acquired by Landsat 9's Operational Land Imager on September 25, 2026, vegetation appears bright green while bare rock and sparse vegetation look light brown; the river flows north into Woodruff Narrows Reservoir in Wyoming, the valley turns 90 degrees into Utah and bends back north, and the thin blue river, merging with tributaries, resembles the number four.\n\nThe upper Bear River floodplain mixes agricultural land and wetlands, and most water use in the basin goes to flood irrigation; United States Department of Agriculture crop mapping shows alfalfa in some of the brightest green fields along the valley in 2025, with hay production and wetlands elsewhere, and Landsat observations feed those annual crop maps. In the geologic past the river joined the Snake River and reached the Columbia River and the Pacific, but volcanic eruptions in southeastern Idaho about 55,000 years ago diverted it into the Bonneville Basin and ancient Lake Bonneville, whose remnants include today's Great Salt Lake; the Bear River is now a significant water source for the lake and the longest continuously flowing river in North America that does not reach an ocean."
-   },
-   "source": {
-    "id": "nasa",
-    "name": "NASA",
-    "zh": "美國國家航空暨太空總署",
-    "en": "NASA",
-    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-    "author": "NASA Earth Observatory",
-    "publishedAt": "2026-12-28T13:05:00+08:00",
-    "accessedAt": "2026-12-28T19:20:00+08:00",
-    "status": "verified",
-    "license": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "attribution": "Source: NASA〈NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere〉, NASA public material (no copyright asserted, third-party material excepted); summarised by TransBrief",
-    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
    },
    "editorial": {
     "note": "編輯分析：依公開來源整理，供雙語閱讀參考。",
@@ -1074,18 +1074,18 @@
   }
  ],
  "taiwanImpact": {
-  "security": "【直接影響】境外網站宣稱持有台灣逾400萬筆診所病患個資，衛福部已啟動跨部會聯防與醫療資安強化計畫；勞動部危險作業通報新制2027年元旦上路，雇主須在高風險作業前先完成風險評估與安全防護，民眾與勞工的個資與作業安全都直接受影響。",
-  "energy": "本版未刊登新的國內能源價格調整；國際方面，英國河濱步道與衛星遙測屬環境與休閒議題，未改變台灣能源價格或供電，僅提供環境治理的長期參照。",
-  "finance": "【間接影響】英國禁止無牌博彩業者贊助運動賽事，透過運動轉播與贊助市場傳導，改變台灣球迷接觸到的博彩品牌與引流管道；農業部與逾100家企業的永續合作，則牽動國產農產品採購與食品供應鏈。",
-  "tech": "【間接影響】哈伯望遠鏡的紫外線光譜觀測與Landsat衛星開放影像，透過太空科技、半導體偵測器供應鏈與遙測資料傳導，與台灣的光電、半導體、天文研究及水利防災應用相連。",
-  "conclusion": "本版國際新聞全數附有具體台灣影響路徑：尼泊爾婚內性侵害修法對照台灣性別平等法律執行，英國步道與博彩贊助新制牽動台灣旅客與球迷，NASA的太空與衛星觀測則連結台灣的科技供應鏈與防災遙測應用。"
+  "security": "【間接影響】英國155處國防設施新設反無人機禁區，透過國防安全政策與反無人機科技市場傳導，可供台灣檢視軍事設施周邊空域管制；阿提米絲協定簽署國達79國，台灣同為簽署方，太空外交與規範網絡的擴大牽動台灣周邊安全與合作環境。",
+  "energy": "本版未刊登新的國內能源價格調整；國際方面，商業衛星資料與太空合作屬科技議題，未改變台灣能源價格或供電，僅提供遙測與環境監測的長期應用參照。",
+  "finance": "本版國際新聞未涉及金融市場重大變化，對台灣匯率與股市沒有直接影響；國內方面，養豬轉型補助已全數撥款、循環原料飼料工廠陸續設置，牽動台灣養豬業者的飼料成本與豬肉供應。",
+  "tech": "【間接影響】美國太空總署的商業衛星資料評估框架，透過衛星遙測資料與太空科技供應鏈傳導，與台灣水利、農業與防災單位運用商業衛星影像的方式相連；臺加科技雙邊協議核定5件共同補助計畫，則直接擴大台灣研究團隊的國際合作資源。",
+  "conclusion": "本版國際新聞全數附有具體台灣影響路徑：英國反無人機禁區對照台灣軍事設施空域管制，英國冬季病毒監測提醒赴英旅客與台灣冬季防疫，阿提米絲協定與商業衛星資料則連結台灣的太空合作地位與遙測應用。"
  },
  "taiwanImpactEn": {
-  "security": "[Direct impact] An overseas website claims to hold data on more than four million clinic patients in Taiwan, and the health ministry has launched a cross-agency response and a medical cybersecurity plan; new hazardous-work notification rules from January 1, 2027 also require risk assessments before high-risk work, directly affecting personal-data and workplace safety in Taiwan.",
-  "energy": "This edition carries no new domestic energy price change; internationally, the UK river walks and satellite remote sensing are environmental and leisure stories that do not change Taiwan's energy prices or supply, offering only long-term environmental governance references.",
-  "finance": "[Indirect impact] Britain's ban on unlicensed gambling sponsorship transmits through sports broadcasting and the sponsorship market, changing the betting brands and traffic channels Taiwanese fans encounter; the agriculture ministry's sustainability work with over 100 companies also bears on domestic produce procurement and food supply chains.",
-  "tech": "[Indirect impact] Hubble's ultraviolet spectroscopy and Landsat's open imagery transmit through space technology, the semiconductor detector supply chain and remote-sensing data flows, connecting to Taiwan's optoelectronics, semiconductor and astronomy research and to water and disaster applications.",
-  "conclusion": "Every international story in this edition carries a concrete Taiwan impact path: Nepal's marital-rape reform debate mirrors Taiwan's gender-equality law enforcement, Britain's trail and gambling-sponsorship rules reach Taiwanese travellers and fans, and NASA's space and satellite observations connect to Taiwan's technology supply chain and disaster remote sensing."
+  "security": "[Indirect impact] Britain's new anti-drone zones over 155 defence sites transmit through defence security policy and the counter-drone technology market, offering Taiwan a reference for airspace controls around military sites; with the Artemis Accords now at 79 signatories and Taiwan among them, the expanding space-diplomacy and rules network also bears on Taiwan's security and cooperation environment.",
+  "energy": "This edition carries no new domestic energy price change; internationally, the commercial satellite data and space cooperation stories are technology items that do not change Taiwan's energy prices or supply, offering only long-term references for remote sensing and environmental monitoring.",
+  "finance": "This edition's international stories involve no major financial-market change and have no direct effect on Taiwan's exchange rate or stock market; at home, pig-farming transition subsidies have been fully disbursed and recycled-ingredient feed plants are being built, bearing on Taiwanese farmers' feed costs and pork supply.",
+  "tech": "[Indirect impact] NASA's commercial satellite data assessment framework transmits through satellite remote-sensing data flows and the space technology supply chain, connecting to how Taiwan's water, agriculture and disaster agencies use commercial imagery; the Taiwan-Canada technology agreement's five jointly funded projects directly expand Taiwanese research teams' international collaboration resources.",
+  "conclusion": "Every international story in this edition carries a concrete Taiwan impact path: Britain's anti-drone zones mirror Taiwan's military-site airspace controls, UK winter virus surveillance speaks to travellers to Britain and Taiwan's own winter prevention, and the Artemis Accords and commercial satellite data connect to Taiwan's space-cooperation standing and remote-sensing applications."
  },
  "editionSize": "focused",
  "degradedUsed": false,
@@ -1093,5 +1093,5 @@
  "degradedNote": "",
  "fallbackUsed": false,
  "fallbackCount": 0,
- "fallbackNote": "本版為18:00版人工選稿：今日晚間自動程序產出未通過驗證（國際區4則缺少台灣影響欄位，超過上限3則），依三版必出原則由Claude人工選稿頂上。10則均為即時抓取、逐條開啟驗證後首次刊登，國際區5則全數附具體台灣影響路徑；其中8則為48小時內新稿，其餘2則選自12月22日及24日尚未刊登的合法授權來源稿件（勞動部危險作業新制、NASA哈伯望遠鏡研究）。未使用歷史版次補位或常青庫存。"
+ "fallbackNote": "本版為07:00版人工選稿：今日晨間自動程序國際候選為0（來源成功僅13/42），依三版必出原則由Claude人工選稿頂上。10則均為即時抓取、逐條開啟驗證後首次刊登，國際區5則全數附具體台灣影響路徑；其中2則為48小時內新稿（NASA阿提米絲協定、NASA商業衛星資料），其餘8則選自12月22日至26日尚未刊登的合法授權來源稿件（衛福部2則、農業部、國科會、教育部、英國政府2則、全球之聲）。未使用歷史版次補位或常青庫存。"
 }
