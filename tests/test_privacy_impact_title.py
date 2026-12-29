@@ -1,8 +1,8 @@
-import copy, json, unittest
+import copy, json, re, unittest
 from pathlib import Path
 import build_site
 from check_build import REQUIRED_FILES
-from redesign_rules import publish_gate, impact_is_valid
+from redesign_rules import publish_gate, impact_is_valid, impact_has_concrete_path
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -30,6 +30,22 @@ class TestPrivacyImpactTitle(unittest.TestCase):
         # Make a compliant edition: translate Latin titles, cap none at 2.
         for s in stories:
             s["title"]["zh"] = s["title"]["zh"].replace("NASA", "美國太空總署").replace("Tirudui ped", "提魯杜伊佩德")
+        # 現行版次的中文標題可能出現上面兩個寫死替換涵蓋不到的拉丁字
+        # （例如 AI、Ib 型），本測試的目的是驗合規版次能過 gate，不是
+        # 逐版追趕已發布標題用字，故再做一次通用清除：任何拉丁字母
+        # 串一律換成中文占位字，確保合規版次的標題不含拉丁字母。
+        for s in stories:
+            s["title"]["zh"] = re.sub(r"[A-Za-z]+", "外文", s["title"]["zh"])
+        # 同理，現行版次的國際則 impact 可能是模板推論（無具體傳導
+        # 路徑），合規版次須換成帶具體路徑的寫法，與下方 none 轉換
+        # 用的句子相同；gate 規則本身不動。
+        for s in stories:
+            imp = s.get("impact") or {}
+            if str(imp.get("kind") or "") in ("direct", "indirect") \
+                    and not impact_has_concrete_path(s):
+                s["impact"] = {"kind": "indirect", "relevant": True,
+                    "zh": "透過國際貿易市場價格傳導，影響台灣進口成本。",
+                    "en": "Transmitted to Taiwan through trade market prices and import costs."}
         none_seen = 0
         for s in stories:
             if s["impact"]["kind"] == "none":
