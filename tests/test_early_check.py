@@ -24,6 +24,7 @@ import copy
 import datetime as dt
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -440,6 +441,11 @@ class EarlyNoOpTests(MainFlowBase):
                     if k not in self.VOLATILE}
         if isinstance(obj, list):
             return [self._strip(v) for v in obj]
+        if isinstance(obj, str):
+            # 報告 markdown 裡嵌的實測耗時（如表格格 "| 0.1 |"）是量測值，
+            # 兩次 run_main 落在不同 0.1 秒桶就會假性不一致（實測抓到
+            # 0.1 vs 0.0 的 flake），比對前正規化成固定字串。
+            return re.sub(r"\|\s*\d+\.\d+\s*\|", "| <elapsed> |", obj)
         return obj
 
     def test_clean_batch_output_identical_with_and_without_early_check(self):
