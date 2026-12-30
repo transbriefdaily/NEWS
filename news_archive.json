@@ -7,6 +7,1467 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-30T19:02:36+08:00",
+    "date": "2026-12-30",
+    "hook": "本版重點：臺大醫院設置全國首座兒少心智病房 衛福部推動優化醫療照護；元旦起實施公費輪狀病毒疫苗 守護幼兒健康減輕家庭負擔；財政部配合國際租稅標準 修正金融機構共同申報及盡職審查作業辦法。",
+    "newsList": [
+      {
+        "id": "2026-12-30-1",
+        "sourceIndex": 2,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mohw.gov.tw/cp-16-88925-1.html",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全國兒童青少年及家長，自即日起可享有更完善的精神醫療資源與專屬心智病房照護。",
+          "en": "Affects children, teenagers, and families nationwide by providing enhanced psychiatric medical resources and specialized mental health wards starting immediately.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T10:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "臺大醫院設置全國首座兒少心智病房 衛福部推動優化醫療照護",
+          "en": "National Taiwan University Hospital Establishes First Child and Adolescent Mental Health Ward"
+        },
+        "summary": {
+          "zh": "衛生福利部與臺大醫院共同發表全國首座兒童青少年專屬心智病房，落實兒少健康權。",
+          "en": "The Ministry of Health and Welfare and National Taiwan University Hospital jointly unveiled the first dedicated psychiatric ward for children and adolescents."
+        },
+        "content": {
+          "zh": "衛生福利部近日與國立臺灣大學醫學院附設醫院兒童醫院共同舉辦成果發表會，正式推出全國首座兒童青少年專屬心智病房。這項舉措是落實行政院優化兒童醫療照護計畫的重要里程碑，旨在解決國內過去缺乏兒童青少年專屬精神科病房的問題。調查顯示學童終生罹患任一精神疾病的比例不低，透過跨專業醫療團隊提供友善且安全的住院照護環境，能依據不同年齡與診斷給予適切治療。未來衛福部將持續推動第二期計畫，預計在2017年底前完成北、中、南三處專屬心智病房的布建，全面守護國內年輕世代的身心健康。 此次心智病房的建置不僅提供專業的住院環境，更建立了完善的院內照會、轉介及出院後社區資源轉銜機制。計畫團隊同時完成工作指引並辦理專業人員教育訓練，作為未來各地心智病房設置與人才培育的重要參考。政府期盼藉由資源的持續投入與跨專業合作，逐步建構更完整的兒少心理健康安全網，為臺灣的兒童青少年醫療照護開啟嶄新篇章。",
+          "en": "The Ministry of Health and Welfare, in collaboration with the National Taiwan University Children's Hospital, has unveiled Taiwan's first dedicated psychiatric ward for children and adolescents. This initiative marks a crucial milestone in optimizing pediatric medical care and addressing the previous lack of specialized inpatient facilities for young people with mental health conditions. Backed by comprehensive epidemiological data showing significant prevalence rates among students, the project establishes a multidisciplinary medical team comprising psychiatrists, nurses, psychologists, and social workers to deliver friendly and secure care environments. The government plans to expand these specialized wards across northern, central, and southern regions by the end of 2017, aiming to construct a robust mental health safety net for the younger generation."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare",
+          "url": "https://www.mohw.gov.tw/cp-16-88925-1.html",
+          "publishedAt": "2026-12-30T10:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈開啟兒少精神醫療新頁 全國首座兒少心智病房成果發表〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈開啟兒少精神醫療新頁 全國首座兒少心智病房成果發表〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-2",
+        "sourceIndex": 6,
+        "sourceId": "cdc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ?typeid=9",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全國新生兒家長，自一月一日起可善用公費輪狀病毒疫苗減輕育兒負擔。",
+          "en": "Affects parents of newborns nationwide, who can utilize the public-funded rotavirus vaccine starting January 1 to reduce parenting burdens.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "元旦起實施公費輪狀病毒疫苗 守護幼兒健康減輕家庭負擔",
+          "en": "Public-Funded Rotavirus Vaccine Program Launches on January 1"
+        },
+        "summary": {
+          "zh": "疾病管制署宣布自一月一日起全面實施公費輪狀病毒疫苗，同時感謝民間基金會長期支持。",
+          "en": "The Centers for Disease Control announced the implementation of the public-funded rotavirus vaccine starting January 1 to protect infant health."
+        },
+        "content": {
+          "zh": "疾病管制署宣布自一月一日起正式實施公費輪狀病毒疫苗政策，共同守護下一代的健康。這項新政策的推動能夠有效降低嬰幼兒感染輪狀病毒引發的嚴重腹瀉與脫水風險，大幅減輕年輕家庭在自費疫苗上的經濟負擔。適逢相關公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第十年，政府與民間攜手合作，持續擴大幼兒公費疫苗的涵蓋範圍，為臺灣的公共衛生防護網奠定更為扎實的基礎。 透過公費疫苗的陸續上路與民間資源的挹注，臺灣在預防醫學領域不斷向前邁進。主管機關呼籲家長依照時程帶家中寶貝前往合約醫療院所接種疫苗，讓每位幼兒都能在安全的保護下成長。未來衛生單位也將持續監測各項傳染病疫情，結合預防接種政策，確保全體國民尤其是幼童的健康安全不受威脅。",
+          "en": "The Centers for Disease Control announced the official implementation of the public-funded rotavirus vaccine policy starting January 1 to safeguard the health of the next generation. This new initiative effectively reduces the risk of severe diarrhea and dehydration caused by rotavirus infections among infants while substantially easing the financial burden on young families regarding out-of-pocket vaccine expenses. Coinciding with the tenth year of a private charity foundation's donation of pediatric hepatitis A vaccines, the government and private sector continue to collaborate to expand the coverage of public vaccines, establishing a solid foundation for Taiwan's public health defense network. Health authorities urge parents to have their children vaccinated according to schedule."
+        },
+        "source": {
+          "id": "cdc",
+          "name": "疾病管制署",
+          "zh": "疾病管制署",
+          "en": "疾病管制署",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ?typeid=9",
+          "publishedAt": "2026-12-30T08:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：疾病管制署（2026）〈「公費疫苗傳遞愛 共同守護下一代」1月1日起公費輪狀病毒疫苗上路暨感恩寶佳公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第10年〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：疾病管制署（2026）〈「公費疫苗傳遞愛 共同守護下一代」1月1日起公費輪狀病毒疫苗上路暨感恩寶佳公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第10年〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-3",
+        "sourceIndex": 7,
+        "sourceId": "mof",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3510ef61e7fa4ac69d872b840c83ad2d",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響國內金融機構與跨國納稅人，須配合經濟合作暨發展組織租稅透明標準調整申報作業。",
+          "en": "Affects domestic financial institutions and cross-border taxpayers, who must adjust reporting operations to comply with OECD tax transparency standards.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "財政部配合國際租稅標準 修正金融機構共同申報及盡職審查作業辦法",
+          "en": "Ministry of Finance Amends Common Reporting Standard Regulations to Align with International Tax Standards"
+        },
+        "summary": {
+          "zh": "為接軌國際租稅透明標準，財政部依據經濟合作暨發展組織準則修正相關法規。",
+          "en": "To align with international tax transparency standards, the Ministry of Finance amended relevant regulations based on OECD guidelines."
+        },
+        "content": {
+          "zh": "為積極接軌國際租稅透明標準，財政部依據經濟合作暨發展組織相關準則，正式修正金融機構執行共同申報及盡職審查作業辦法部分條文。此項法規修正旨在強化我國金融資訊交換機制的完備性，確保國內金融機構在執行帳戶盡職審查與資料申報時，能完全符合國際最新規範，提升我國在全球打擊跨國逃漏稅及推動租稅透明化上的信譽與合作表現。 近年來國際社會高度重視跨境稅務合規，臺灣透過法規的持續精進，展現與全球主要經濟體同步打擊避稅行為的決心。財政部強調，相關金融機構應熟悉修正後的條文內容，並在期限內完成內部系統與作業流程的調整。這項措施有助於維護公平合理的租稅環境，保障國家稅收，並鞏固臺灣作為合規金融樞紐的地位。",
+          "en": "To actively align with international tax transparency standards, the Ministry of Finance amended provisions of the regulations governing financial institutions in executing common reporting and due diligence operations based on OECD guidelines. This regulatory revision aims to enhance the completeness of Taiwan's financial information exchange mechanism, ensuring that domestic financial institutions fully comply with the latest international norms during account due diligence and data reporting. This improves Taiwan's credibility and cooperative performance in combating cross-border tax evasion and promoting tax transparency globally. The Ministry emphasizes that financial institutions must familiarize themselves with the revised provisions and complete internal system adjustments within the stipulated timeframe."
+        },
+        "source": {
+          "id": "mof",
+          "name": "財政部",
+          "zh": "財政部",
+          "en": "財政部",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3510ef61e7fa4ac69d872b840c83ad2d",
+          "publishedAt": "2026-12-30T08:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：財政部（2026）〈為接軌國際租稅透明標準，依據OECD相關準則修正金融機構執行共同申報及盡職審查作業辦法部分條文〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：財政部（2026）〈為接軌國際租稅透明標準，依據OECD相關準則修正金融機構執行共同申報及盡職審查作業辦法部分條文〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-4",
+        "sourceIndex": 39,
+        "sourceId": "mof",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=7d1ebd947c4749c1adc4dd63abdf5361",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響國內金融市場投資人與債券發行人，透過修正證券交易稅條例活絡債券市場交易。",
+          "en": "Affects domestic financial market investors and bond issuers, revitalizing bond market transactions through amendments to the Securities Transaction Tax Act.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "總統修正公布證券交易稅條例 財政部推動活絡國內債券市場",
+          "en": "President Promulgates Amendments to Securities Transaction Tax Act to Revitalize Bond Market"
+        },
+        "summary": {
+          "zh": "總統修正公布證券交易稅條例第2條之1條文，期盼藉此進一步活絡國內債券市場。",
+          "en": "The President promulgated amendments to Article 2-1 of the Securities Transaction Tax Act, aiming to further vitalize the domestic bond market."
+        },
+        "content": {
+          "zh": "總統近日正式修正公布證券交易稅條例第二條之一條文，財政部隨之推動相關配套，期望藉此有效活絡國內債券市場。隨著金融市場環境的不斷變遷與投資需求的多元化，調整債券交易相關的稅賦規定有助於降低交易成本、提高市場流動性，並吸引更多國內外資金參與我國債券市場的投資與發行，進而健全整體資本市場的深度與廣度。 此項修法對於提升我國金融市場的國際競爭力具有正面助益。財政部與相關金融監理機關將持續關注債券市場的反應，並確保各項實務作業順利接軌。市場法人普遍認為，適度的法規鬆綁與稅制優化將有助於吸引機構法人增加配置，為國內債券市場注入新的成長動能，同時鞏固臺灣作為區域金融發展中心的地位。",
+          "en": "The President recently officially promulgated amendments to Article 2-1 of the Securities Transaction Tax Act, and the Ministry of Finance subsequently promoted related supporting measures, hoping to effectively vitalize the domestic bond market. With the continuous changes in the financial market environment and the diversification of investment demands, adjusting tax regulations related to bond trading helps lower transaction costs, increase market liquidity, and attract more domestic and foreign capital to participate in the investment and issuance of Taiwan's bond market, thereby strengthening the depth and breadth of the overall capital market. This legislative amendment has a positive impact on enhancing the international competitiveness of Taiwan's financial market."
+        },
+        "source": {
+          "id": "mof",
+          "name": "財政部",
+          "zh": "財政部",
+          "en": "財政部",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=7d1ebd947c4749c1adc4dd63abdf5361",
+          "publishedAt": "2026-12-30T08:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：財政部（2026）〈總統今（30）日修正公布「證券交易稅條例」第2條之1條文，活絡債券市場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：財政部（2026）〈總統今（30）日修正公布「證券交易稅條例」第2條之1條文，活絡債券市場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-5",
+        "sourceIndex": 0,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/7e31ba6a-218f-4f83-9cfe-3793a8ce49ce",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "行政院副院長鄭麗君主持觀光產業振興諮詢會議，全力達成2030觀光兆元產業目標，提升國際旅客規模。",
+          "en": "Executive Yuan Vice Premier Cheng Li-chiun presided over the tourism industry revitalization advisory meeting to achieve the NT$1 trillion tourism industry target by 2030 and increase international visitor scale.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T14:29:20+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "行政院全力推進2030觀光兆元產業願景",
+          "en": "Executive Yuan Promotes 2030 NT$1 Trillion Tourism Industry Vision"
+        },
+        "summary": {
+          "zh": "行政院召開觀光產業振興諮詢會議，推動跨部會資源整合與多元市場布局，以實現觀光立國。",
+          "en": "The Executive Yuan held a tourism revitalization meeting to drive cross-ministerial resource integration and achieve the tourism nation goal."
+        },
+        "content": {
+          "zh": "行政院副院長鄭麗君於會議中強調，政府將以質量並進與價值升級為核心策略，整合跨部會資源及公私協力，推動國際展會活動跨部會資源整合、觀光雙輪驅動方案及縱走臺灣計畫，落實部部有觀光、處處有觀光之願景。 透過財團法人台灣觀光研訓院在政策研究、國際合作及人才培育方面的動能，今年來臺旅客已大幅成長，觀光產值持續突破，期許交通部觀光署持續深耕既有市場並拓展新南向與歐美市場。",
+          "en": "Executive Yuan Vice Premier Cheng Li-chiun emphasized that the government will adopt quality enhancement and value upgrading as core strategies. By integrating cross-ministerial resources and public-private partnerships, the government aims to implement the Taiwan-wide tourism initiatives and achieve the NT$1 trillion tourism target by 2030. Through the newly established Taiwan Tourism Research and Training Institute, international cooperation and talent cultivation will receive new momentum, helping Taiwan attract more diverse global visitors and boost overall tourism revenue significantly."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "Executive Yuan",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/7e31ba6a-218f-4f83-9cfe-3793a8ce49ce",
+          "publishedAt": "2026-12-29T14:29:20+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈主持政院觀光產業振興諮詢會議 鄭副院長：落實「部部有觀光、處處有觀光」，全力達成「2030觀光兆元產業」之目標〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈主持政院觀光產業振興諮詢會議 鄭副院長：落實「部部有觀光、處處有觀光」，全力達成「2030觀光兆元產業」之目標〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-6",
+        "sourceIndex": 1,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124965",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "經濟部指出受惠人工智慧商機熱絡，我國11月外銷訂單與製造業生產顯著年增，展現經濟成長動能。",
+          "en": "The Ministry of Economic Affairs noted that benefiting from booming AI business opportunities, export orders and manufacturing production in November saw significant annual growth, demonstrating economic momentum.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T16:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "人工智慧商機帶動我國外銷訂單與製造業生產強勁成長",
+          "en": "AI Business Opportunities Drive Strong Growth in Export Orders and Manufacturing"
+        },
+        "summary": {
+          "zh": "受惠全球高效能運算及雲端服務應用蓬勃發展，我國11月製造業生產與外銷訂單皆呈現大幅年增。",
+          "en": "Driven by global high-performance computing and cloud services, Taiwan's manufacturing production and export orders saw substantial annual growth in November."
+        },
+        "content": {
+          "zh": "根據經濟部發布當前經濟情勢概況，全球經濟在國際預測機構評估下持續展現韌性。在國內部分，受惠於人工智慧商機熱絡，高效能運算及雲端服務應用蓬勃發展，帶動我國11月外銷訂單與製造業生產大幅成長。 展望未來，雖然全球經濟仍受地緣政治與貿易政策約制，但主要雲端服務業者擴建人工智慧基礎設施步伐未歇，對我國半導體及伺服器供應鏈需求不墜，可望維繫我國製造業與外銷接單的成長動能。",
+          "en": "According to the Ministry of Economic Affairs, the global economy continues to show resilience. Domestically, propelled by booming artificial intelligence business opportunities, high-performance computing, and cloud service applications, Taiwan's export orders and manufacturing production experienced substantial year-on-year growth in November. Looking ahead, although global economic momentum remains constrained by geopolitical and trade policy uncertainties, continuous infrastructure expansion by major cloud service providers ensures sustained demand for Taiwan's semiconductor and server supply chains."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "Ministry of Economic Affairs",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124965",
+          "publishedAt": "2026-12-29T16:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：經濟部（2026）〈當前經濟情勢概況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：經濟部（2026）〈當前經濟情勢概況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20007.20039"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-7",
+        "sourceIndex": 3,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=2E373F5CFF1EB52F",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "教育部依原住民族教育發展計畫訂定關鍵領袖人才培育方案，厚植原住民學生核心能力。",
+          "en": "The Ministry of Education established a key leadership talent cultivation program under the Indigenous Education Development Plan to strengthen the core competencies of indigenous students.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T09:42:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部推動原住民族關鍵領袖人才培育方案",
+          "en": "Ministry of Education Promotes Indigenous Key Leadership Talent Cultivation Program"
+        },
+        "summary": {
+          "zh": "教育部為原住民族培育專業治理與公共領導人才，建構自高中至大學及研究所的培育制度。",
+          "en": "The Ministry of Education cultivates professional governance and public leadership talents for indigenous peoples, building a comprehensive education system."
+        },
+        "content": {
+          "zh": "為落實原住民族教育發展計畫，教育部與原住民族委員會共同推動原住民族關鍵領袖人才培育方案。該方案強調自核心價值出發，厚植原住民學生的文化根基、專業治理、公共領導以及民族永續與國家治理等核心能力。 推動目標包含回應各界對高階學術及公務人才的需求，優先發掘具備使命感且有意投入公部門或學術研究領域的原住民學生，透過升學進路、課程設計及部落實作等支持管道，培育新世代族群領袖。",
+          "en": "To implement the Indigenous Education Development Plan, the Ministry of Education and the Indigenous Peoples Commission jointly promoted the indigenous key leadership talent cultivation program. The program emphasizes cultural roots, professional governance, public leadership, and national governance. Its goals include responding to the demand for high-level academic and public service talents, prioritizing indigenous students with a strong sense of mission to enter the public sector or academic research, and offering support systems through academic advancement, curriculum design, and tribal fieldwork."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=2E373F5CFF1EB52F",
+          "publishedAt": "2026-12-30T09:42:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2026）〈扎根文化、接軌國際—教育部培育原住民族自主治理人才〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2026）〈扎根文化、接軌國際—教育部培育原住民族自主治理人才〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-8",
+        "sourceIndex": 21,
+        "sourceId": "govuk",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "英國勞動力市場的擴張與病假福利改革，為台灣企業在歐洲市場的人力資源管理與勞動法規遵循提供參考案例。",
+          "en": "The expansion of the UK labor market and sick pay reforms provide a reference case for Taiwanese companies regarding human resource management and labor law compliance in European markets.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-30T03:13:04+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國勞動力市場年度報告：就業人數增加與病假福利提升",
+          "en": "UK Employment Year-in-Review: 400,000 More Jobs and Enhanced Sick Pay"
+        },
+        "summary": {
+          "zh": "英國政府報告指出，今年就業人數增加40萬人，並推動了青年就業機會與病假福利改革。",
+          "en": "The UK government reports 400,000 more people in work and new initiatives for youth employment and sick pay benefits."
+        },
+        "content": {
+          "zh": "英國政府發布年度就業報告，顯示今年全國就業人數顯著增加，新增約40萬個工作崗位。政府透過一系列創新政策，為年輕人創造更多進入職場的機會，並改善了勞工的福利保障。其中，約130萬名勞工現在可以在生病時請假，且不會面臨收入損失。這些措施旨在提升勞動力參與率，並減輕家庭在生活成本壓力下的經濟負擔，同時促進整體經濟的穩定發展。",
+          "en": "The UK government has released its annual employment report, highlighting a significant increase in the national workforce with approximately 400,000 new jobs created this year. Through various innovative policies, the government has expanded entry-level opportunities for young people and improved worker welfare protections. Notably, up to 1.3 million workers are now eligible for sick pay from the first day of absence without facing income loss. These initiatives are designed to boost labor force participation, alleviate the economic burden on households amidst rising living costs, and foster overall economic stability across the country."
+        },
+        "source": {
+          "id": "govuk",
+          "name": "GOV.UK",
+          "zh": "英國政府",
+          "en": "United Kingdom Government",
+          "url": "https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one",
+          "publishedAt": "2026-12-30T03:13:04+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "Source: GOV.UK〈A year in employment: 400,000 more in work, new opportunities for young people and sick pay from day one〉, Open Government Licence v3.0; summarised by TransBrief",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: GOV.UK〈A year in employment: 400,000 more in work, new opportunities for young people and sick pay from day one〉, Open Government Licence v3.0; summarised by TransBrief",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-9",
+        "sourceIndex": 17,
+        "sourceId": "fda",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國食品藥物管理局發布的魚類回收警報，提醒台灣食品進出口業者需加強對未處理內臟水產品的檢疫標準。",
+          "en": "The FDA fish recall alert serves as a reminder for Taiwanese food importers and exporters to strengthen quarantine standards for uneviscerated aquatic products.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-29T06:36:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美國食品藥物管理局發布未處理內臟魚類回收警報",
+          "en": "FDA Issues Recall Alert for Uneviscerated Dry Silver Pomfret"
+        },
+        "summary": {
+          "zh": "南亞食品公司因產品未處理內臟，主動回收200公克裝的乾銀鯧魚產品。",
+          "en": "South Asian Food Inc. is recalling 200g packages of Dry Silver Pomfret due to the product being uneviscerated."
+        },
+        "content": {
+          "zh": "美國食品藥物管理局(FDA)發布安全警報，指出位於紐約州馬斯佩斯的南亞食品公司(South Asian Food Inc.)正在回收其生產的200公克裝「乾銀鯧魚」。回收原因是該產品被發現未進行內臟處理，可能存在食品安全風險。FDA呼籲消費者切勿食用該批次產品，並已要求廠商下架回收，以防止潛在的食源性疾病發生。",
+          "en": "The US Food and Drug Administration (FDA) has issued a safety alert regarding a recall by South Asian Food Inc. of Maspeth, NY, for its 200g packages of Dry Silver Pomfret. The product is being recalled because it was found to be uneviscerated, posing potential food safety risks. The FDA advises consumers not to consume the affected product and has instructed the company to remove the items from the market to prevent potential foodborne illnesses."
+        },
+        "source": {
+          "id": "fda",
+          "name": "美國食品藥物管理局",
+          "zh": "美國食品藥物管理局",
+          "en": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+          "publishedAt": "2026-12-29T06:36:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "Source: 美國食品藥物管理局〈South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+          "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "attribution": "Source: 美國食品藥物管理局〈South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+          "author": "FDA"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-10",
+        "sourceIndex": 12,
+        "sourceId": "global_voices",
+        "region": "GLOBAL",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "direct",
+          "zh": "心理學家透過拼圖推廣台灣文化，直接提升台灣在國際社會的能見度與文化軟實力。",
+          "en": "A psychologist promoting Taiwanese culture through jigsaw puzzles directly enhances Taiwan's international visibility and cultural soft power.",
+          "relevant": true
+        },
+        "taiwanScore": 3,
+        "publishedAt": "2026-12-30T16:27:05+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "透過拼圖拼湊台灣：心理學家的文化推廣計畫",
+          "en": "Piecing Taiwan into the World, One Puzzle at a Time"
+        },
+        "summary": {
+          "zh": "心理學家蕭文洛透過拼圖活動，在國際間推廣台灣文化，促進社群對話與連結。",
+          "en": "Psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles, sparking conversation and community."
+        },
+        "content": {
+          "zh": "心理學家蕭文洛(Hsiao-Wen Lo)發起了一項獨特的文化推廣計畫，透過拼圖這種大眾化的媒介，將台灣的意象帶入全球視野。這項計畫不僅是為了娛樂，更旨在透過拼圖的過程，引發國際間對於台灣的對話與好奇。蕭文洛認為，拼圖能建立社群連結，並賦予參與者探索台灣文化的主動權，讓台灣在政治與新聞頭條之外，展現出更多元且溫暖的文化面貌。",
+          "en": "Psychologist Hsiao-Wen Lo has launched a unique cultural promotion project, using jigsaw puzzles as a medium to bring images of Taiwan into the global spotlight. This initiative goes beyond mere entertainment; it aims to spark international conversation and curiosity about Taiwan through the process of assembling puzzles. Lo believes that puzzles can foster community connections and empower participants to take agency in exploring Taiwanese culture, allowing Taiwan to showcase a more diverse and warm cultural identity beyond the headlines of politics and news."
+        },
+        "source": {
+          "id": "global_voices",
+          "name": "Global Voices",
+          "zh": "全球之聲",
+          "en": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+          "publishedAt": "2026-12-30T16:27:05+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "來源：Yanne C.／Global Voices〈Piecing Taiwan into the world, one puzzle at a time〉，CC BY 3.0，經摘要改寫",
+          "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "attribution": "來源：Yanne C.／Global Voices〈Piecing Taiwan into the world, one puzzle at a time〉，CC BY 3.0，經摘要改寫",
+          "author": "Yanne C."
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-11",
+        "sourceIndex": 14,
+        "sourceId": "eu_commission",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Bulgaria",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "none",
+          "zh": "此為歐盟內部紀念活動，對台灣無直接經濟或政治傳導路徑。",
+          "en": "This is an internal EU commemorative event with no direct economic or political transmission path to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "歐盟慶祝保加利亞加入成員國20週年",
+          "en": "EU Celebrates 20th Anniversary of Bulgaria's Membership"
+        },
+        "summary": {
+          "zh": "歐盟執委會主席馮德萊恩發表談話，紀念保加利亞於2007年正式加入歐盟大家庭。",
+          "en": "Commission President von der Leyen issued a video message marking 20 years since Bulgaria joined the European Union in 2007."
+        },
+        "content": {
+          "zh": "歐盟執委會主席馮德萊恩於12月30日發表視訊談話，紀念保加利亞加入歐盟20週年。她在談話中回顧了2007年保加利亞重返歐洲大家庭的歷史性時刻，強調這20年來保加利亞在歐盟架構下所取得的經濟與社會發展成果。 此次紀念活動不僅是對過去成就的肯定，也象徵歐盟對東歐成員國整合的持續承諾。歐盟同時發布了相關事實清單，詳細列出保加利亞在加入歐盟後，於基礎建設、法治改革及市場整合方面的具體進展，並重申未來將繼續深化雙邊合作，共同應對歐洲面臨的各項挑戰。",
+          "en": "European Commission President von der Leyen delivered a video message marking the 20th anniversary of Bulgaria's membership in the European Union. She reflected on the day in 2007 when Bulgaria rejoined the European family, highlighting the economic and social progress achieved over the past two decades.\n\nThe commemoration serves as a testament to the success of European integration. The European Commission also released a factsheet detailing Bulgaria's advancements in infrastructure, rule of law, and market integration since 2007, reaffirming the EU's commitment to deepening cooperation with Bulgaria to address future challenges facing the continent."
+        },
+        "source": {
+          "id": "eu_commission",
+          "name": "European Commission",
+          "zh": "歐盟執委會",
+          "en": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+          "publishedAt": "2026-12-30T07:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+          "attribution": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-12",
+        "sourceIndex": 28,
+        "sourceId": "eu_commission",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Romania",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "none",
+          "zh": "此為歐盟內部紀念活動，對台灣無直接經濟或政治傳導路徑。",
+          "en": "This is an internal EU commemorative event with no direct economic or political transmission path to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "歐盟慶祝羅馬尼亞加入成員國20週年",
+          "en": "EU Celebrates 20th Anniversary of Romania's Membership"
+        },
+        "summary": {
+          "zh": "歐盟執委會主席馮德萊恩發表談話，紀念羅馬尼亞於2007年加入歐盟，重返歐洲核心。",
+          "en": "Commission President von der Leyen marked the 20th anniversary of Romania joining the EU, emphasizing its return to the European heart."
+        },
+        "content": {
+          "zh": "歐盟執委會主席馮德萊恩於12月30日發表視訊談話，紀念羅馬尼亞加入歐盟20週年。她向羅馬尼亞人民致意，強調2007年羅馬尼亞重返歐洲核心，成為歐盟大家庭不可或缺的一員。 歐盟同步發布了羅馬尼亞加入歐盟20週年的事實清單，回顧了該國在加入歐盟後，於經濟成長、民主制度鞏固及區域安全合作方面的顯著成就。馮德萊恩表示，羅馬尼亞的加入不僅強化了歐洲的團結，也為區域穩定做出了重要貢獻，未來歐盟將持續支持羅馬尼亞在歐洲事務中發揮更積極的作用。",
+          "en": "European Commission President von der Leyen delivered a video message marking the 20th anniversary of Romania's membership in the European Union. She addressed the Romanian people, emphasizing their return to the heart of Europe in 2007.\n\nThe European Commission released a factsheet highlighting Romania's achievements in economic growth, democratic consolidation, and regional security cooperation since joining the bloc. President von der Leyen noted that Romania's membership has strengthened European unity and contributed significantly to regional stability, pledging continued EU support for Romania's active role in European affairs."
+        },
+        "source": {
+          "id": "eu_commission",
+          "name": "European Commission",
+          "zh": "歐盟執委會",
+          "en": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+          "publishedAt": "2026-12-30T07:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+          "attribution": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-30-1",
+        "sourceIndex": 2,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mohw.gov.tw/cp-16-88925-1.html",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全國兒童青少年及家長，自即日起可享有更完善的精神醫療資源與專屬心智病房照護。",
+          "en": "Affects children, teenagers, and families nationwide by providing enhanced psychiatric medical resources and specialized mental health wards starting immediately.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T10:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "臺大醫院設置全國首座兒少心智病房 衛福部推動優化醫療照護",
+          "en": "National Taiwan University Hospital Establishes First Child and Adolescent Mental Health Ward"
+        },
+        "summary": {
+          "zh": "衛生福利部與臺大醫院共同發表全國首座兒童青少年專屬心智病房，落實兒少健康權。",
+          "en": "The Ministry of Health and Welfare and National Taiwan University Hospital jointly unveiled the first dedicated psychiatric ward for children and adolescents."
+        },
+        "content": {
+          "zh": "衛生福利部近日與國立臺灣大學醫學院附設醫院兒童醫院共同舉辦成果發表會，正式推出全國首座兒童青少年專屬心智病房。這項舉措是落實行政院優化兒童醫療照護計畫的重要里程碑，旨在解決國內過去缺乏兒童青少年專屬精神科病房的問題。調查顯示學童終生罹患任一精神疾病的比例不低，透過跨專業醫療團隊提供友善且安全的住院照護環境，能依據不同年齡與診斷給予適切治療。未來衛福部將持續推動第二期計畫，預計在2017年底前完成北、中、南三處專屬心智病房的布建，全面守護國內年輕世代的身心健康。 此次心智病房的建置不僅提供專業的住院環境，更建立了完善的院內照會、轉介及出院後社區資源轉銜機制。計畫團隊同時完成工作指引並辦理專業人員教育訓練，作為未來各地心智病房設置與人才培育的重要參考。政府期盼藉由資源的持續投入與跨專業合作，逐步建構更完整的兒少心理健康安全網，為臺灣的兒童青少年醫療照護開啟嶄新篇章。",
+          "en": "The Ministry of Health and Welfare, in collaboration with the National Taiwan University Children's Hospital, has unveiled Taiwan's first dedicated psychiatric ward for children and adolescents. This initiative marks a crucial milestone in optimizing pediatric medical care and addressing the previous lack of specialized inpatient facilities for young people with mental health conditions. Backed by comprehensive epidemiological data showing significant prevalence rates among students, the project establishes a multidisciplinary medical team comprising psychiatrists, nurses, psychologists, and social workers to deliver friendly and secure care environments. The government plans to expand these specialized wards across northern, central, and southern regions by the end of 2017, aiming to construct a robust mental health safety net for the younger generation."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare",
+          "url": "https://www.mohw.gov.tw/cp-16-88925-1.html",
+          "publishedAt": "2026-12-30T10:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈開啟兒少精神醫療新頁 全國首座兒少心智病房成果發表〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈開啟兒少精神醫療新頁 全國首座兒少心智病房成果發表〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-2",
+        "sourceIndex": 6,
+        "sourceId": "cdc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ?typeid=9",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全國新生兒家長，自一月一日起可善用公費輪狀病毒疫苗減輕育兒負擔。",
+          "en": "Affects parents of newborns nationwide, who can utilize the public-funded rotavirus vaccine starting January 1 to reduce parenting burdens.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "元旦起實施公費輪狀病毒疫苗 守護幼兒健康減輕家庭負擔",
+          "en": "Public-Funded Rotavirus Vaccine Program Launches on January 1"
+        },
+        "summary": {
+          "zh": "疾病管制署宣布自一月一日起全面實施公費輪狀病毒疫苗，同時感謝民間基金會長期支持。",
+          "en": "The Centers for Disease Control announced the implementation of the public-funded rotavirus vaccine starting January 1 to protect infant health."
+        },
+        "content": {
+          "zh": "疾病管制署宣布自一月一日起正式實施公費輪狀病毒疫苗政策，共同守護下一代的健康。這項新政策的推動能夠有效降低嬰幼兒感染輪狀病毒引發的嚴重腹瀉與脫水風險，大幅減輕年輕家庭在自費疫苗上的經濟負擔。適逢相關公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第十年，政府與民間攜手合作，持續擴大幼兒公費疫苗的涵蓋範圍，為臺灣的公共衛生防護網奠定更為扎實的基礎。 透過公費疫苗的陸續上路與民間資源的挹注，臺灣在預防醫學領域不斷向前邁進。主管機關呼籲家長依照時程帶家中寶貝前往合約醫療院所接種疫苗，讓每位幼兒都能在安全的保護下成長。未來衛生單位也將持續監測各項傳染病疫情，結合預防接種政策，確保全體國民尤其是幼童的健康安全不受威脅。",
+          "en": "The Centers for Disease Control announced the official implementation of the public-funded rotavirus vaccine policy starting January 1 to safeguard the health of the next generation. This new initiative effectively reduces the risk of severe diarrhea and dehydration caused by rotavirus infections among infants while substantially easing the financial burden on young families regarding out-of-pocket vaccine expenses. Coinciding with the tenth year of a private charity foundation's donation of pediatric hepatitis A vaccines, the government and private sector continue to collaborate to expand the coverage of public vaccines, establishing a solid foundation for Taiwan's public health defense network. Health authorities urge parents to have their children vaccinated according to schedule."
+        },
+        "source": {
+          "id": "cdc",
+          "name": "疾病管制署",
+          "zh": "疾病管制署",
+          "en": "疾病管制署",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ?typeid=9",
+          "publishedAt": "2026-12-30T08:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：疾病管制署（2026）〈「公費疫苗傳遞愛 共同守護下一代」1月1日起公費輪狀病毒疫苗上路暨感恩寶佳公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第10年〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：疾病管制署（2026）〈「公費疫苗傳遞愛 共同守護下一代」1月1日起公費輪狀病毒疫苗上路暨感恩寶佳公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第10年〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-3",
+        "sourceIndex": 7,
+        "sourceId": "mof",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3510ef61e7fa4ac69d872b840c83ad2d",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響國內金融機構與跨國納稅人，須配合經濟合作暨發展組織租稅透明標準調整申報作業。",
+          "en": "Affects domestic financial institutions and cross-border taxpayers, who must adjust reporting operations to comply with OECD tax transparency standards.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "財政部配合國際租稅標準 修正金融機構共同申報及盡職審查作業辦法",
+          "en": "Ministry of Finance Amends Common Reporting Standard Regulations to Align with International Tax Standards"
+        },
+        "summary": {
+          "zh": "為接軌國際租稅透明標準，財政部依據經濟合作暨發展組織準則修正相關法規。",
+          "en": "To align with international tax transparency standards, the Ministry of Finance amended relevant regulations based on OECD guidelines."
+        },
+        "content": {
+          "zh": "為積極接軌國際租稅透明標準，財政部依據經濟合作暨發展組織相關準則，正式修正金融機構執行共同申報及盡職審查作業辦法部分條文。此項法規修正旨在強化我國金融資訊交換機制的完備性，確保國內金融機構在執行帳戶盡職審查與資料申報時，能完全符合國際最新規範，提升我國在全球打擊跨國逃漏稅及推動租稅透明化上的信譽與合作表現。 近年來國際社會高度重視跨境稅務合規，臺灣透過法規的持續精進，展現與全球主要經濟體同步打擊避稅行為的決心。財政部強調，相關金融機構應熟悉修正後的條文內容，並在期限內完成內部系統與作業流程的調整。這項措施有助於維護公平合理的租稅環境，保障國家稅收，並鞏固臺灣作為合規金融樞紐的地位。",
+          "en": "To actively align with international tax transparency standards, the Ministry of Finance amended provisions of the regulations governing financial institutions in executing common reporting and due diligence operations based on OECD guidelines. This regulatory revision aims to enhance the completeness of Taiwan's financial information exchange mechanism, ensuring that domestic financial institutions fully comply with the latest international norms during account due diligence and data reporting. This improves Taiwan's credibility and cooperative performance in combating cross-border tax evasion and promoting tax transparency globally. The Ministry emphasizes that financial institutions must familiarize themselves with the revised provisions and complete internal system adjustments within the stipulated timeframe."
+        },
+        "source": {
+          "id": "mof",
+          "name": "財政部",
+          "zh": "財政部",
+          "en": "財政部",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3510ef61e7fa4ac69d872b840c83ad2d",
+          "publishedAt": "2026-12-30T08:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：財政部（2026）〈為接軌國際租稅透明標準，依據OECD相關準則修正金融機構執行共同申報及盡職審查作業辦法部分條文〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：財政部（2026）〈為接軌國際租稅透明標準，依據OECD相關準則修正金融機構執行共同申報及盡職審查作業辦法部分條文〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-4",
+        "sourceIndex": 39,
+        "sourceId": "mof",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=7d1ebd947c4749c1adc4dd63abdf5361",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響國內金融市場投資人與債券發行人，透過修正證券交易稅條例活絡債券市場交易。",
+          "en": "Affects domestic financial market investors and bond issuers, revitalizing bond market transactions through amendments to the Securities Transaction Tax Act.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "總統修正公布證券交易稅條例 財政部推動活絡國內債券市場",
+          "en": "President Promulgates Amendments to Securities Transaction Tax Act to Revitalize Bond Market"
+        },
+        "summary": {
+          "zh": "總統修正公布證券交易稅條例第2條之1條文，期盼藉此進一步活絡國內債券市場。",
+          "en": "The President promulgated amendments to Article 2-1 of the Securities Transaction Tax Act, aiming to further vitalize the domestic bond market."
+        },
+        "content": {
+          "zh": "總統近日正式修正公布證券交易稅條例第二條之一條文，財政部隨之推動相關配套，期望藉此有效活絡國內債券市場。隨著金融市場環境的不斷變遷與投資需求的多元化，調整債券交易相關的稅賦規定有助於降低交易成本、提高市場流動性，並吸引更多國內外資金參與我國債券市場的投資與發行，進而健全整體資本市場的深度與廣度。 此項修法對於提升我國金融市場的國際競爭力具有正面助益。財政部與相關金融監理機關將持續關注債券市場的反應，並確保各項實務作業順利接軌。市場法人普遍認為，適度的法規鬆綁與稅制優化將有助於吸引機構法人增加配置，為國內債券市場注入新的成長動能，同時鞏固臺灣作為區域金融發展中心的地位。",
+          "en": "The President recently officially promulgated amendments to Article 2-1 of the Securities Transaction Tax Act, and the Ministry of Finance subsequently promoted related supporting measures, hoping to effectively vitalize the domestic bond market. With the continuous changes in the financial market environment and the diversification of investment demands, adjusting tax regulations related to bond trading helps lower transaction costs, increase market liquidity, and attract more domestic and foreign capital to participate in the investment and issuance of Taiwan's bond market, thereby strengthening the depth and breadth of the overall capital market. This legislative amendment has a positive impact on enhancing the international competitiveness of Taiwan's financial market."
+        },
+        "source": {
+          "id": "mof",
+          "name": "財政部",
+          "zh": "財政部",
+          "en": "財政部",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=7d1ebd947c4749c1adc4dd63abdf5361",
+          "publishedAt": "2026-12-30T08:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：財政部（2026）〈總統今（30）日修正公布「證券交易稅條例」第2條之1條文，活絡債券市場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：財政部（2026）〈總統今（30）日修正公布「證券交易稅條例」第2條之1條文，活絡債券市場〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-5",
+        "sourceIndex": 0,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/7e31ba6a-218f-4f83-9cfe-3793a8ce49ce",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "行政院副院長鄭麗君主持觀光產業振興諮詢會議，全力達成2030觀光兆元產業目標，提升國際旅客規模。",
+          "en": "Executive Yuan Vice Premier Cheng Li-chiun presided over the tourism industry revitalization advisory meeting to achieve the NT$1 trillion tourism industry target by 2030 and increase international visitor scale.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T14:29:20+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "行政院全力推進2030觀光兆元產業願景",
+          "en": "Executive Yuan Promotes 2030 NT$1 Trillion Tourism Industry Vision"
+        },
+        "summary": {
+          "zh": "行政院召開觀光產業振興諮詢會議，推動跨部會資源整合與多元市場布局，以實現觀光立國。",
+          "en": "The Executive Yuan held a tourism revitalization meeting to drive cross-ministerial resource integration and achieve the tourism nation goal."
+        },
+        "content": {
+          "zh": "行政院副院長鄭麗君於會議中強調，政府將以質量並進與價值升級為核心策略，整合跨部會資源及公私協力，推動國際展會活動跨部會資源整合、觀光雙輪驅動方案及縱走臺灣計畫，落實部部有觀光、處處有觀光之願景。 透過財團法人台灣觀光研訓院在政策研究、國際合作及人才培育方面的動能，今年來臺旅客已大幅成長，觀光產值持續突破，期許交通部觀光署持續深耕既有市場並拓展新南向與歐美市場。",
+          "en": "Executive Yuan Vice Premier Cheng Li-chiun emphasized that the government will adopt quality enhancement and value upgrading as core strategies. By integrating cross-ministerial resources and public-private partnerships, the government aims to implement the Taiwan-wide tourism initiatives and achieve the NT$1 trillion tourism target by 2030. Through the newly established Taiwan Tourism Research and Training Institute, international cooperation and talent cultivation will receive new momentum, helping Taiwan attract more diverse global visitors and boost overall tourism revenue significantly."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "Executive Yuan",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/7e31ba6a-218f-4f83-9cfe-3793a8ce49ce",
+          "publishedAt": "2026-12-29T14:29:20+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈主持政院觀光產業振興諮詢會議 鄭副院長：落實「部部有觀光、處處有觀光」，全力達成「2030觀光兆元產業」之目標〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈主持政院觀光產業振興諮詢會議 鄭副院長：落實「部部有觀光、處處有觀光」，全力達成「2030觀光兆元產業」之目標〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-6",
+        "sourceIndex": 1,
+        "sourceId": "moea",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124965",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "經濟部指出受惠人工智慧商機熱絡，我國11月外銷訂單與製造業生產顯著年增，展現經濟成長動能。",
+          "en": "The Ministry of Economic Affairs noted that benefiting from booming AI business opportunities, export orders and manufacturing production in November saw significant annual growth, demonstrating economic momentum.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T16:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "人工智慧商機帶動我國外銷訂單與製造業生產強勁成長",
+          "en": "AI Business Opportunities Drive Strong Growth in Export Orders and Manufacturing"
+        },
+        "summary": {
+          "zh": "受惠全球高效能運算及雲端服務應用蓬勃發展，我國11月製造業生產與外銷訂單皆呈現大幅年增。",
+          "en": "Driven by global high-performance computing and cloud services, Taiwan's manufacturing production and export orders saw substantial annual growth in November."
+        },
+        "content": {
+          "zh": "根據經濟部發布當前經濟情勢概況，全球經濟在國際預測機構評估下持續展現韌性。在國內部分，受惠於人工智慧商機熱絡，高效能運算及雲端服務應用蓬勃發展，帶動我國11月外銷訂單與製造業生產大幅成長。 展望未來，雖然全球經濟仍受地緣政治與貿易政策約制，但主要雲端服務業者擴建人工智慧基礎設施步伐未歇，對我國半導體及伺服器供應鏈需求不墜，可望維繫我國製造業與外銷接單的成長動能。",
+          "en": "According to the Ministry of Economic Affairs, the global economy continues to show resilience. Domestically, propelled by booming artificial intelligence business opportunities, high-performance computing, and cloud service applications, Taiwan's export orders and manufacturing production experienced substantial year-on-year growth in November. Looking ahead, although global economic momentum remains constrained by geopolitical and trade policy uncertainties, continuous infrastructure expansion by major cloud service providers ensures sustained demand for Taiwan's semiconductor and server supply chains."
+        },
+        "source": {
+          "id": "moea",
+          "name": "經濟部",
+          "zh": "經濟部",
+          "en": "Ministry of Economic Affairs",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124965",
+          "publishedAt": "2026-12-29T16:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：經濟部（2026）〈當前經濟情勢概況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：經濟部（2026）〈當前經濟情勢概況〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20007.20039"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-7",
+        "sourceIndex": 3,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "臺灣",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=2E373F5CFF1EB52F",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "教育部依原住民族教育發展計畫訂定關鍵領袖人才培育方案，厚植原住民學生核心能力。",
+          "en": "The Ministry of Education established a key leadership talent cultivation program under the Indigenous Education Development Plan to strengthen the core competencies of indigenous students.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-30T09:42:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部推動原住民族關鍵領袖人才培育方案",
+          "en": "Ministry of Education Promotes Indigenous Key Leadership Talent Cultivation Program"
+        },
+        "summary": {
+          "zh": "教育部為原住民族培育專業治理與公共領導人才，建構自高中至大學及研究所的培育制度。",
+          "en": "The Ministry of Education cultivates professional governance and public leadership talents for indigenous peoples, building a comprehensive education system."
+        },
+        "content": {
+          "zh": "為落實原住民族教育發展計畫，教育部與原住民族委員會共同推動原住民族關鍵領袖人才培育方案。該方案強調自核心價值出發，厚植原住民學生的文化根基、專業治理、公共領導以及民族永續與國家治理等核心能力。 推動目標包含回應各界對高階學術及公務人才的需求，優先發掘具備使命感且有意投入公部門或學術研究領域的原住民學生，透過升學進路、課程設計及部落實作等支持管道，培育新世代族群領袖。",
+          "en": "To implement the Indigenous Education Development Plan, the Ministry of Education and the Indigenous Peoples Commission jointly promoted the indigenous key leadership talent cultivation program. The program emphasizes cultural roots, professional governance, public leadership, and national governance. Its goals include responding to the demand for high-level academic and public service talents, prioritizing indigenous students with a strong sense of mission to enter the public sector or academic research, and offering support systems through academic advancement, curriculum design, and tribal fieldwork."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=2E373F5CFF1EB52F",
+          "publishedAt": "2026-12-30T09:42:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2026）〈扎根文化、接軌國際—教育部培育原住民族自主治理人才〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2026）〈扎根文化、接軌國際—教育部培育原住民族自主治理人才〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-8",
+        "sourceIndex": 21,
+        "sourceId": "govuk",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "英國勞動力市場的擴張與病假福利改革，為台灣企業在歐洲市場的人力資源管理與勞動法規遵循提供參考案例。",
+          "en": "The expansion of the UK labor market and sick pay reforms provide a reference case for Taiwanese companies regarding human resource management and labor law compliance in European markets.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-30T03:13:04+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國勞動力市場年度報告：就業人數增加與病假福利提升",
+          "en": "UK Employment Year-in-Review: 400,000 More Jobs and Enhanced Sick Pay"
+        },
+        "summary": {
+          "zh": "英國政府報告指出，今年就業人數增加40萬人，並推動了青年就業機會與病假福利改革。",
+          "en": "The UK government reports 400,000 more people in work and new initiatives for youth employment and sick pay benefits."
+        },
+        "content": {
+          "zh": "英國政府發布年度就業報告，顯示今年全國就業人數顯著增加，新增約40萬個工作崗位。政府透過一系列創新政策，為年輕人創造更多進入職場的機會，並改善了勞工的福利保障。其中，約130萬名勞工現在可以在生病時請假，且不會面臨收入損失。這些措施旨在提升勞動力參與率，並減輕家庭在生活成本壓力下的經濟負擔，同時促進整體經濟的穩定發展。",
+          "en": "The UK government has released its annual employment report, highlighting a significant increase in the national workforce with approximately 400,000 new jobs created this year. Through various innovative policies, the government has expanded entry-level opportunities for young people and improved worker welfare protections. Notably, up to 1.3 million workers are now eligible for sick pay from the first day of absence without facing income loss. These initiatives are designed to boost labor force participation, alleviate the economic burden on households amidst rising living costs, and foster overall economic stability across the country."
+        },
+        "source": {
+          "id": "govuk",
+          "name": "GOV.UK",
+          "zh": "英國政府",
+          "en": "United Kingdom Government",
+          "url": "https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one",
+          "publishedAt": "2026-12-30T03:13:04+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "Source: GOV.UK〈A year in employment: 400,000 more in work, new opportunities for young people and sick pay from day one〉, Open Government Licence v3.0; summarised by TransBrief",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: GOV.UK〈A year in employment: 400,000 more in work, new opportunities for young people and sick pay from day one〉, Open Government Licence v3.0; summarised by TransBrief",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-9",
+        "sourceIndex": 17,
+        "sourceId": "fda",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國食品藥物管理局發布的魚類回收警報，提醒台灣食品進出口業者需加強對未處理內臟水產品的檢疫標準。",
+          "en": "The FDA fish recall alert serves as a reminder for Taiwanese food importers and exporters to strengthen quarantine standards for uneviscerated aquatic products.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-29T06:36:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美國食品藥物管理局發布未處理內臟魚類回收警報",
+          "en": "FDA Issues Recall Alert for Uneviscerated Dry Silver Pomfret"
+        },
+        "summary": {
+          "zh": "南亞食品公司因產品未處理內臟，主動回收200公克裝的乾銀鯧魚產品。",
+          "en": "South Asian Food Inc. is recalling 200g packages of Dry Silver Pomfret due to the product being uneviscerated."
+        },
+        "content": {
+          "zh": "美國食品藥物管理局(FDA)發布安全警報，指出位於紐約州馬斯佩斯的南亞食品公司(South Asian Food Inc.)正在回收其生產的200公克裝「乾銀鯧魚」。回收原因是該產品被發現未進行內臟處理，可能存在食品安全風險。FDA呼籲消費者切勿食用該批次產品，並已要求廠商下架回收，以防止潛在的食源性疾病發生。",
+          "en": "The US Food and Drug Administration (FDA) has issued a safety alert regarding a recall by South Asian Food Inc. of Maspeth, NY, for its 200g packages of Dry Silver Pomfret. The product is being recalled because it was found to be uneviscerated, posing potential food safety risks. The FDA advises consumers not to consume the affected product and has instructed the company to remove the items from the market to prevent potential foodborne illnesses."
+        },
+        "source": {
+          "id": "fda",
+          "name": "美國食品藥物管理局",
+          "zh": "美國食品藥物管理局",
+          "en": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+          "publishedAt": "2026-12-29T06:36:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "Source: 美國食品藥物管理局〈South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+          "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "attribution": "Source: 美國食品藥物管理局〈South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+          "author": "FDA"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-10",
+        "sourceIndex": 12,
+        "sourceId": "global_voices",
+        "region": "GLOBAL",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "direct",
+          "zh": "心理學家透過拼圖推廣台灣文化，直接提升台灣在國際社會的能見度與文化軟實力。",
+          "en": "A psychologist promoting Taiwanese culture through jigsaw puzzles directly enhances Taiwan's international visibility and cultural soft power.",
+          "relevant": true
+        },
+        "taiwanScore": 3,
+        "publishedAt": "2026-12-30T16:27:05+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "透過拼圖拼湊台灣：心理學家的文化推廣計畫",
+          "en": "Piecing Taiwan into the World, One Puzzle at a Time"
+        },
+        "summary": {
+          "zh": "心理學家蕭文洛透過拼圖活動，在國際間推廣台灣文化，促進社群對話與連結。",
+          "en": "Psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles, sparking conversation and community."
+        },
+        "content": {
+          "zh": "心理學家蕭文洛(Hsiao-Wen Lo)發起了一項獨特的文化推廣計畫，透過拼圖這種大眾化的媒介，將台灣的意象帶入全球視野。這項計畫不僅是為了娛樂，更旨在透過拼圖的過程，引發國際間對於台灣的對話與好奇。蕭文洛認為，拼圖能建立社群連結，並賦予參與者探索台灣文化的主動權，讓台灣在政治與新聞頭條之外，展現出更多元且溫暖的文化面貌。",
+          "en": "Psychologist Hsiao-Wen Lo has launched a unique cultural promotion project, using jigsaw puzzles as a medium to bring images of Taiwan into the global spotlight. This initiative goes beyond mere entertainment; it aims to spark international conversation and curiosity about Taiwan through the process of assembling puzzles. Lo believes that puzzles can foster community connections and empower participants to take agency in exploring Taiwanese culture, allowing Taiwan to showcase a more diverse and warm cultural identity beyond the headlines of politics and news."
+        },
+        "source": {
+          "id": "global_voices",
+          "name": "Global Voices",
+          "zh": "全球之聲",
+          "en": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+          "publishedAt": "2026-12-30T16:27:05+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "來源：Yanne C.／Global Voices〈Piecing Taiwan into the world, one puzzle at a time〉，CC BY 3.0，經摘要改寫",
+          "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "attribution": "來源：Yanne C.／Global Voices〈Piecing Taiwan into the world, one puzzle at a time〉，CC BY 3.0，經摘要改寫",
+          "author": "Yanne C."
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-11",
+        "sourceIndex": 14,
+        "sourceId": "eu_commission",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Bulgaria",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "none",
+          "zh": "此為歐盟內部紀念活動，對台灣無直接經濟或政治傳導路徑。",
+          "en": "This is an internal EU commemorative event with no direct economic or political transmission path to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "歐盟慶祝保加利亞加入成員國20週年",
+          "en": "EU Celebrates 20th Anniversary of Bulgaria's Membership"
+        },
+        "summary": {
+          "zh": "歐盟執委會主席馮德萊恩發表談話，紀念保加利亞於2007年正式加入歐盟大家庭。",
+          "en": "Commission President von der Leyen issued a video message marking 20 years since Bulgaria joined the European Union in 2007."
+        },
+        "content": {
+          "zh": "歐盟執委會主席馮德萊恩於12月30日發表視訊談話，紀念保加利亞加入歐盟20週年。她在談話中回顧了2007年保加利亞重返歐洲大家庭的歷史性時刻，強調這20年來保加利亞在歐盟架構下所取得的經濟與社會發展成果。 此次紀念活動不僅是對過去成就的肯定，也象徵歐盟對東歐成員國整合的持續承諾。歐盟同時發布了相關事實清單，詳細列出保加利亞在加入歐盟後，於基礎建設、法治改革及市場整合方面的具體進展，並重申未來將繼續深化雙邊合作，共同應對歐洲面臨的各項挑戰。",
+          "en": "European Commission President von der Leyen delivered a video message marking the 20th anniversary of Bulgaria's membership in the European Union. She reflected on the day in 2007 when Bulgaria rejoined the European family, highlighting the economic and social progress achieved over the past two decades.\n\nThe commemoration serves as a testament to the success of European integration. The European Commission also released a factsheet detailing Bulgaria's advancements in infrastructure, rule of law, and market integration since 2007, reaffirming the EU's commitment to deepening cooperation with Bulgaria to address future challenges facing the continent."
+        },
+        "source": {
+          "id": "eu_commission",
+          "name": "European Commission",
+          "zh": "歐盟執委會",
+          "en": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+          "publishedAt": "2026-12-30T07:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+          "attribution": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-30-12",
+        "sourceIndex": 28,
+        "sourceId": "eu_commission",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "Romania",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "none",
+          "zh": "此為歐盟內部紀念活動，對台灣無直接經濟或政治傳導路徑。",
+          "en": "This is an internal EU commemorative event with no direct economic or political transmission path to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "歐盟慶祝羅馬尼亞加入成員國20週年",
+          "en": "EU Celebrates 20th Anniversary of Romania's Membership"
+        },
+        "summary": {
+          "zh": "歐盟執委會主席馮德萊恩發表談話，紀念羅馬尼亞於2007年加入歐盟，重返歐洲核心。",
+          "en": "Commission President von der Leyen marked the 20th anniversary of Romania joining the EU, emphasizing its return to the European heart."
+        },
+        "content": {
+          "zh": "歐盟執委會主席馮德萊恩於12月30日發表視訊談話，紀念羅馬尼亞加入歐盟20週年。她向羅馬尼亞人民致意，強調2007年羅馬尼亞重返歐洲核心，成為歐盟大家庭不可或缺的一員。 歐盟同步發布了羅馬尼亞加入歐盟20週年的事實清單，回顧了該國在加入歐盟後，於經濟成長、民主制度鞏固及區域安全合作方面的顯著成就。馮德萊恩表示，羅馬尼亞的加入不僅強化了歐洲的團結，也為區域穩定做出了重要貢獻，未來歐盟將持續支持羅馬尼亞在歐洲事務中發揮更積極的作用。",
+          "en": "European Commission President von der Leyen delivered a video message marking the 20th anniversary of Romania's membership in the European Union. She addressed the Romanian people, emphasizing their return to the heart of Europe in 2007.\n\nThe European Commission released a factsheet highlighting Romania's achievements in economic growth, democratic consolidation, and regional security cooperation since joining the bloc. President von der Leyen noted that Romania's membership has strengthened European unity and contributed significantly to regional stability, pledging continued EU support for Romania's active role in European affairs."
+        },
+        "source": {
+          "id": "eu_commission",
+          "name": "European Commission",
+          "zh": "歐盟執委會",
+          "en": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+          "publishedAt": "2026-12-30T07:00:00+08:00",
+          "accessedAt": "2026-12-30T19:02:36+08:00",
+          "status": "verified",
+          "license": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+          "attribution": "來源：European Commission〈Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「歐盟慶祝保加利亞加入成員國20週年」影響區域安全與供應鏈風險，（歐盟執委會主席馮德萊恩發表談話，紀念保加利亞於2007年正式加入歐盟大家庭。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "finance": "【間接影響】「財政部配合國際租稅標準 修正金融機構共同申報及盡職審查作業辦法」涉及貿易與市場動向，（為接軌國際租稅透明標準，財政部依據經濟合作暨發展組織準則修正相關法規。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「人工智慧商機帶動我國外銷訂單與製造業生產強勁成長」關係到科技與供應鏈布局，（受惠全球高效能運算及雲端服務應用蓬勃發展，我國11月製造業生產與外銷訂單皆呈現大幅年增。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "國際局勢方面，美國的勞動政策調整與英國的外交表態為主要變數，台灣企業需密切關注美國勞動法規變動對海外營運的影響。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"EU Celebrates 20th Anniversary of Bulgaria's Membership\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "finance": "[Indirect impact] This edition's story \"Ministry of Finance Amends Common Reporting Standard Regulations to Align with International Tax Standards\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"AI Business Opportunities Drive Strong Growth in Export Orders and Manufacturing\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "Regarding the international situation, adjustments in US labor policies and the UK's diplomatic stance are key variables; Taiwanese companies should closely monitor how changes in US labor regulations affect their overseas operations."
+    },
+    "degradedUsed": false,
+    "degradedCount": 0,
+    "degradedNote": "",
+    "editionRecord": {
+      "date": "2026-12-30",
+      "slot": "18:00",
+      "updatedAt": "2026-12-30T19:02:36+08:00",
+      "sourceOk": 41,
+      "sourceTotal": 42,
+      "poolTaiwan": 21,
+      "poolInternational": 21,
+      "selectedTaiwan": 7,
+      "selectedInternational": 5,
+      "selectedTotal": 12,
+      "sevenPlusSeven": false,
+      "editionSize": "focused",
+      "generationMode": "normal",
+      "degradedCount": 0,
+      "fallbackCount": 0,
+      "geminiCalls": 4,
+      "gemini429": 0,
+      "gemini503": 0,
+      "durationSeconds": 147.1,
+      "duplicatesBlocked": 127,
+      "eventUpdates": 0,
+      "linksOk": 12,
+      "linksTotal": 12,
+      "summaryQuality": "未抽查",
+      "mobileChecked": "未驗證",
+      "voiceChecked": "未驗證",
+      "published": true,
+      "keptPrevious": false,
+      "problems": [],
+      "stockpileUsed": 0,
+      "stockpileStoryIds": []
+    },
+    "distribution": {
+      "degraded": false,
+      "socialAutoPost": true,
+      "shortsAutoMake": true,
+      "reason": ""
+    },
+    "quota": {
+      "geminiCalls": 4,
+      "errors429": 0,
+      "errors503": 0,
+      "retryCapPerStory": 2,
+      "paidRisk": false
+    },
+    "scheduleSlots": [
+      {
+        "slot": "07:00",
+        "fetch": "06:13",
+        "retry": [
+          "07:17",
+          "07:47"
+        ]
+      },
+      {
+        "slot": "12:00",
+        "fetch": "11:13",
+        "retry": [
+          "12:17",
+          "12:47"
+        ]
+      },
+      {
+        "slot": "18:00",
+        "fetch": "17:13",
+        "retry": [
+          "18:17",
+          "18:47"
+        ]
+      }
+    ],
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "editionPath": "reselected",
+    "reselectionUsed": true,
+    "reselectionSwappedOut": [
+      "global_voices"
+    ],
+    "reselectionSwappedIn": [],
+    "editionSize": "focused",
+    "stockpileUsed": 0,
+    "stockpileStoryIds": [],
+    "fallbackNote": "本版 12 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。"
+  },
+  {
+    "editionDate": "2026-12-30",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-30T18:59:26+08:00",
     "date": "2026-12-30",
     "hook": "本版重點：卓榮泰視察臺鐵元旦疏運與行車安全要求落實標準程序；經濟部投審會通過輝達與鴻海等十一件重大投資案；勞動部調整屋頂作業新制小微型工程輔導期延長一年。",
