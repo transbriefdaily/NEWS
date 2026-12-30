@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "editionDate": "2026-12-31",
+  "editionSlot": "07:00",
+  "slot": "07:00",
+  "scheduledSwitchAt": "2026-12-31T07:00:00+08:00",
+  "scheduledPublishAt": "2026-12-31T07:00:00+08:00",
+  "preparedAt": "2026-12-31T07:36:31+08:00",
+  "prepareRun": "https://github.com/transbriefdaily/NEWS/actions/runs/52842016440",
+  "newsUpdatedAt": "2026-12-31T07:33:57+08:00",
+  "baseHashes": {
+    "news.json": "f1c53940c23609f4a300990e6085e59836d233f599990227964038ed27efc70a",
+    "news_archive.json": "607c2000067e51db4fbc2f15429e1757d9f66ff6e6ac692babc0e48da6ab6b44",
+    "stockpile.json": null
+  },
+  "baseUpdatedAt": "2026-12-31T07:00:00+08:00",
+  "previousFormalUpdatedAt": "2026-12-31T07:00:00+08:00",
+  "files": {
+    "news.json": {
+      "sha256": "870734be5466a22ac1c0797c125f6580a268e861013456a3df0e386e985373e2",
+      "bytes": 94115,
+      "required": true,
+      "storyCount": 11,
+      "selectedTaiwan": 7,
+      "selectedInternational": 4,
+      "degradedUsed": false,
+      "degradedCount": 0
+    },
+    "news_archive.json": {
+      "sha256": "ebd679afbaf9d0582e65478564f43013f6e85ac23cc4a0b2e90819244447ac62",
+      "bytes": 2680173,
+      "required": true
+    },
+    "stockpile.json": {
+      "sha256": "cb120cdef32be94c8ddd16f03e147beec62d0faea0889b5a9c13d2badcf56363",
+      "bytes": 18518,
+      "required": false
+    }
+  },
+  "selectedTaiwan": 7,
+  "selectedInternational": 4,
+  "editionSize": "focused",
+  "generationMode": "normal",
+  "degradedUsed": false,
+  "degradedCount": 0
+}

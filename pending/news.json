@@ -1,0 +1,1350 @@
+{
+  "editionDate": "2026-12-31",
+  "timezone": "Asia/Taipei",
+  "updateSchedule": [
+    "07:00",
+    "12:00",
+    "18:00"
+  ],
+  "updatedAt": "2026-12-31T07:33:57+08:00",
+  "date": "2026-12-31",
+  "hook": "本版重點：行政院全面推動道路交通安全革新 落實跨部會與地方協調；經濟部發布中小企業白皮書 助攻產業數位與淨零雙軸轉型；行政院強化食品安全管理 嚴格把關農產品農藥殘留與市售端。",
+  "newsList": [
+    {
+      "id": "2026-12-31-1",
+      "sourceIndex": 0,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全國用路人與各級地方政府，行政院要求地方首長親自主持道安會報以強化交通安全改善。讀者應配合交通安全宣導並注意行車安全。",
+        "en": "Affects all road users and local governments nationwide, as the Executive Yuan urges local leaders to personally chair road safety meetings. Readers should follow traffic safety guidelines and remain cautious while commuting.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-30T18:10:36+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "行政院全面推動道路交通安全革新 落實跨部會與地方協調",
+        "en": "Executive Yuan Promotes Comprehensive Road Safety Reforms"
+      },
+      "summary": {
+        "zh": "行政院長卓榮泰主持道安會報，要求地方首長親自落實各項交通改善措施。",
+        "en": "Premier Cho Jung-tai chaired a road safety meeting, demanding local leaders to personally oversee traffic improvements."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰日前主持中央道路交通安全會報，針對國內整體與行人道路交通事故死亡人數進行檢討。儘管部分數據較基準年下降，但仍未完全達成年度目標。行政院特別要求各地方政府首長務必親自主持道安會報，強化跨局處資源整合，全面從工程、執法、救護及教育等面向落實道安工作。 此外，針對高齡者、行人及自行車等高風險族群，政府將持續推動具體改善措施，同時精進無障礙人行環境。透過中央與地方的緊密合作，期盼有效降低事故發生率，共同回應國人對於道路交通安全的期待。",
+        "en": "Premier Cho Jung-tai recently chaired the central road safety meeting to review national traffic accident statistics and pedestrian fatalities. Although several mortality figures have decreased compared to the baseline year, annual targets have not yet been fully met. The Executive Yuan has explicitly requested all local government leaders to personally chair road safety meetings, strengthen cross-departmental resource integration, and implement targeted improvements across engineering, enforcement, emergency response, and education. Furthermore, the government will continue refining barrier-free pedestrian environments, aiming to significantly reduce accident rates and address public safety concerns."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "Executive Yuan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
+        "publishedAt": "2026-12-30T18:10:36+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：行政院（2026）〈主持道安會報 卓揆：落實工程、執法、救護、教育面向 全面提升道路交通安全〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（2026）〈主持道安會報 卓揆：落實工程、執法、救護、教育面向 全面提升道路交通安全〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-2",
+      "sourceIndex": 1,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內中小微企業與產業界，經濟部發布最新白皮書並推動數位與淨零轉型輔導。企業主可參考相關政策資源進行升級。",
+        "en": "Affects domestic small and medium-sized enterprises and industries, as the Ministry of Economic Affairs releases the latest white paper and promotes digital and net-zero transition support. Business owners can leverage relevant policy resources to upgrade operations.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T15:30:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "經濟部發布中小企業白皮書 助攻產業數位與淨零雙軸轉型",
+        "en": "Ministry of Economic Affairs Releases White Paper to Boost SME Transformation"
+      },
+      "summary": {
+        "zh": "經濟部公布最新中小企業白皮書，強調中小企業為驅動經濟成長之關鍵力量。",
+        "en": "The MOEA released the latest SME white paper, highlighting small businesses as key drivers of economic growth."
+      },
+      "content": {
+        "zh": "經濟部中小及新創企業署發表年度中小企業白皮書，指出我國中小微企業家數與就業人數均占全國極高比例，為支撐國內經濟發展與出口動能的核心力量。面對全球供應鏈重組及人工智慧與淨零轉型的趨勢，政府已提出支持與壯大中小微企業的具體方案。 調查顯示，不同規模業者在數位應用與碳盤查進程上各有差異，政府將分階段投入輔導資源，協助企業優化流程並拓展海外市場。透過跨領域政策支持，期盼帶領百工百業持續提升經營韌性，創造更穩健的經濟成長。",
+        "en": "The Small and Medium Enterprise Administration of the Ministry of Economic Affairs published its annual white paper, noting that small and micro enterprises account for a significant share of domestic businesses and employment, serving as the core engine of economic development and export momentum. Facing global supply chain restructuring, artificial intelligence integration, and net-zero trends, the government has launched comprehensive support programs. Surveys indicate that businesses of varying scales progress differently in digital applications and carbon accounting, prompting the government to allocate phased advisory resources to help enterprises optimize workflows and expand overseas."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+        "publishedAt": "2026-12-29T15:30:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20136"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-3",
+      "sourceIndex": 2,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.mohw.gov.tw/cp-16-88924-1.html",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全國消費者與食品餐飲業者，行政院食品安全會報要求強化農藥殘留源頭管理。民眾在年節期間應注意飲食衛生安全。",
+        "en": "Affects consumers and food service operators nationwide, as the Executive Yuan food safety board demands strengthened source management of pesticide residues. Citizens should remain vigilant about food hygiene during the festive season.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T19:15:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "行政院強化食品安全管理 嚴格把關農產品農藥殘留與市售端",
+        "en": "Executive Yuan Strengthens Food Safety Management and Pesticide Residue Control"
+      },
+      "summary": {
+        "zh": "行政院長卓榮泰主持食安會報，要求跨部會整合檢驗情資以維護國人飲食健康。",
+        "en": "Premier Cho Jung-tai chaired the food safety meeting, demanding cross-departmental coordination to protect public health."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰主持食品安全會報，聽取農業部有關農產品農藥殘留管理與精進作為之報告。有鑑於近年發生多起食安事件，政府強調食安工作絕不打折，並要求農業部與衛生福利部強化跨部會檢驗情資的共享與分析應用，從源頭做好安全把關。 隨著年關將近及尾牙餐敘旺季到來，相關部會將持續加強食材供應與餐飲業者的衛生監督。面對氣候變遷帶來的病蟲害防治挑戰，政府將滾動調整管理措施，逐步降低高風險農產品的不合格率，全面守護國人的飲食安全與健康。",
+        "en": "Premier Cho Jung-tai chaired the food safety board meeting, reviewing reports on pesticide residue management in agricultural products. Given recent food safety incidents, the government emphasized that food safety standards are non-negotiable and urged the Ministry of Agriculture and the Ministry of Health and Welfare to strengthen cross-departmental data sharing for upstream safety controls. With the approaching Lunar New Year and festive dining season, relevant agencies will intensify hygiene inspections on food suppliers and catering businesses, while dynamically adjusting management measures to reduce high-risk agricultural product non-compliance rates."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88924-1.html",
+        "publishedAt": "2026-12-29T19:15:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測 維護國人飲食安全與健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測 維護國人飲食安全與健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-4",
+      "sourceIndex": 9,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內老人福利機構與照顧服務人員，衛福部將評鑑週期延長並精簡指標。機構可減少行政負擔並專注於住民照護。",
+        "en": "Affects domestic elderly welfare institutions and care workers, as the Ministry of Health and Welfare extends the evaluation cycle and streamlines indicators. Facilities can reduce administrative burdens and focus on resident care.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T16:26:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "衛福部延長老人福利機構評鑑週期 減輕基層行政負擔",
+        "en": "MOHW Extends Evaluation Cycle for Elderly Welfare Institutions to Ease Administrative Burdens"
+      },
+      "summary": {
+        "zh": "衛生福利部宣布老人福利機構評鑑週期改為6年，並大幅精簡評鑑指標以回歸照顧本質。",
+        "en": "The Ministry of Health and Welfare announced that evaluation cycles for senior care facilities will be extended to six years with streamlined indicators."
+      },
+      "content": {
+        "zh": "衛生福利部為持續精進長照與社福制度，宣佈將老人福利機構的評鑑週期由現行4年延長為6年，與長照機構評鑑制度順利接軌。此舉旨在減少機構的重複行政負擔，讓第一線的照顧服務人員能有更多時間與心力投入住民的日常陪伴與照護工作。 此外，相關實施計畫已將評鑑指標大幅精簡，並針對新增或修訂項目明定不溯及既往原則。未來衛福部將持續秉持簡化行政、回歸照顧本質的方針，在兼顧服務品質與住民安全的前提下，提供更貼近長者需求的溫暖服務。",
+        "en": "To further refine long-term care and social welfare systems, the Ministry of Health and Welfare announced the extension of the evaluation cycle for elderly welfare institutions from four to six years, aligning with general long-term care facility evaluations. This policy aims to reduce administrative burdens, allowing frontline caregivers to dedicate more time and energy to daily resident care. Additionally, evaluation indicators have been significantly streamlined with clear guidelines ensuring no retroactive enforcement for new standards. The ministry remains committed to simplifying administrative procedures while upholding service quality."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+        "publishedAt": "2026-12-29T16:26:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-5",
+      "sourceIndex": 10,
+      "sourceId": "moi",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響地方政府與都市計畫審議進度，內政部都委會審決案量大幅成長。地方民眾與產業發展將受惠於加速推動的城鄉規劃。",
+        "en": "Affects local governments and urban planning review progress, with the Ministry of the Interior Urban Planning Commission seeing a significant increase in approved cases. Local residents and industrial development will benefit from accelerated urban planning.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T12:35:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "內政部都委會審決案量翻倍成長 助力地方市政與產業發展",
+        "en": "Ministry of the Interior Urban Planning Approvals Double, Supporting Local Development"
+      },
+      "summary": {
+        "zh": "內政部都市計畫委員會今年審決案件較去年大幅增加，積極推動城鄉規劃與公共設施通檢。",
+        "en": "The Urban Planning Commission of the MOI saw a sharp rise in approved cases this year, actively advancing regional development."
+      },
+      "content": {
+        "zh": "隨著全國地方首長就職，內政部積極與地方政府建立新市政推動共識，並提醒各縣市檢視跨屆次都市計畫內容。統計顯示，內政部都市計畫委員會今年共審決多起重大案件，審查件數較去年大幅成長超過一倍，展現顯著的行政審查效率。 內政部透過多次專案小組會議與審議機制，凝聚中央與地方處理共識，順利推動多項產業園區及公共設施通檢案。未來將持續優化審議流程，兼顧地方市政發展願景與民眾權益，確保國土規劃穩健前行。",
+        "en": "Following the inauguration of local government leaders nationwide, the Ministry of the Interior has actively established consensus on municipal administration with local authorities, reminding counties and cities to review cross-term urban plans. Statistics show that the Urban Planning Commission reviewed and approved significantly more major cases this year compared to last year, demonstrating marked administrative efficiency. Through dedicated subcommittee meetings and rigorous review mechanisms, the ministry has successfully advanced various industrial parks and public facility general inspections, balancing regional development visions and public rights."
+      },
+      "source": {
+        "id": "moi",
+        "name": "內政部",
+        "zh": "內政部",
+        "en": "內政部",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
+        "publishedAt": "2026-12-29T12:35:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20001"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-6",
+      "sourceIndex": 40,
+      "sourceId": "mof",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內全體民眾及金融防詐機制，財政部於2026年12月30日針對偽冒普發現金網站啟動防護，讀者應提高警覺防範詐騙。",
+        "en": "Affecting the general public and financial anti-fraud mechanisms in Taiwan, the Ministry of Finance initiated protection measures against counterfeit cash handout websites on December 29-30, 2026, urging vigilance.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-30T08:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "財政部發現偽冒普發現金網站已啟動防護措施防範詐騙",
+        "en": "Ministry of Finance Initiates Safeguards Against Fake Cash Handout Websites"
+      },
+      "summary": {
+        "zh": "財政部發現有心人士架設偽冒普發現金網站，已立即啟動相關防護與查處機制，並呼籲民眾注意防範詐騙。",
+        "en": "The Ministry of Finance discovered counterfeit websites imitating the cash handout platform, promptly launched security protections, and urged the public to beware of fraud."
+      },
+      "content": {
+        "zh": "財政部於2026年12月30日表示，近期發現有不肖分子架設偽冒之普發現金網站意圖進行詐騙。對此，財政部已會同相關單位迅速啟動必要防護措施，進行網站下架與阻斷，以保障民眾財產安全。 財政部再次提醒國人，政府不會透過簡訊或電子郵件通知領取現金，亦不會要求民眾點擊不明連結輸入個人資料。民眾若接獲可疑訊息應提高警覺，並撥打165反詐騙專線查詢，避免落入陷阱。",
+        "en": "The Ministry of Finance stated on December 30, 2026, that fraudulent websites imitating the cash handout platform have been detected. In response, the ministry has promptly coordinated with relevant units to initiate necessary protective measures, taking down malicious links to protect public assets. The ministry reiterates that the government will not notify citizens to claim cash via text messages or emails, nor will it ask users to click unknown links. The public should remain vigilant against suspicious messages and dial the anti-fraud hotline."
+      },
+      "source": {
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d",
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：財政部（2026）〈發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：財政部（2026）〈發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-7",
+      "sourceIndex": 7,
+      "sourceId": "cwa",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響宜蘭地區民眾，提醒注意餘震並檢查建物安全。",
+        "en": "Affects residents in the Yilan area; reminders to stay alert for aftershocks and check building safety.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T05:41:19+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "宜蘭近海發生規模4.2有感地震",
+        "en": "Magnitude 4.2 Earthquake Strikes Offshore Yilan"
+      },
+      "summary": {
+        "zh": "12月31日清晨宜蘭近海發生規模4.2地震，最大震度達4級，提醒民眾留意後續餘震。",
+        "en": "A magnitude 4.2 earthquake occurred offshore Yilan on the morning of December 31, with a maximum intensity of 4; residents are advised to be aware of potential aftershocks."
+      },
+      "content": {
+        "zh": "中央氣象署發布地震報告,12月31日清晨5時41分，宜蘭縣近海發生芮氏規模4.2的有感地震。此次地震震央位於宜蘭縣近海，最大震度出現在宜蘭縣南澳，達到4級。雖然地震規模屬於中小型，但由於震源深度較淺，當地民眾感受明顯。氣象署提醒，近期地殼活動頻繁，請民眾保持警覺，注意可能發生的餘震，並檢查家中建物是否有裂痕或物品掉落，確保居住安全。",
+        "en": "The Central Weather Administration has issued a seismic report regarding a magnitude 4.2 earthquake that occurred offshore Yilan County at 5:41 AM on December 31. The maximum intensity reached level 4 in Nanao, Yilan. Although the magnitude is considered moderate to small, the shallow focal depth caused significant shaking for local residents. The administration reminds the public to remain vigilant due to recent crustal activity, watch for potential aftershocks, and inspect their homes for cracks or falling objects to ensure safety."
+      },
+      "source": {
+        "id": "cwa",
+        "name": "中央氣象署",
+        "zh": "中央氣象署",
+        "en": "中央氣象署",
+        "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+        "publishedAt": "2026-12-31T05:41:19+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-8",
+      "sourceIndex": 18,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "Mexico",
+      "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美墨加協定下的勞工調查可能影響供應鏈穩定，間接影響台灣在北美市場的競爭佈局。",
+        "en": "Labor investigations under the USMCA may affect supply chain stability, indirectly impacting Taiwan's competitive positioning in the North American market.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-30T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國勞工部啟動對墨西哥飲料廠勞權調查",
+        "en": "US Department of Labor initiates labor rights investigation into Mexican beverage facility"
+      },
+      "summary": {
+        "zh": "美國勞工部與貿易代表署要求墨西哥調查飲料製造商Jugomex的勞工權益違規指控。",
+        "en": "The US Department of Labor and USTR have requested an investigation into alleged labor rights violations at Jugomex in Mexico."
+      },
+      "content": {
+        "zh": "美國勞工部與美國貿易代表署共同主持的跨部會勞工監測與執行委員會，於2026年12月30日正式要求墨西哥政府，針對位於墨西哥埃卡特佩克的飲料製造商Jugomex S.A. de C.V.進行調查。該公司被指控存在嚴重違反勞工權益的行為，包括剝削勞工與不公平競爭手段。此舉是基於美墨加協定的相關條款，旨在確保跨境貿易中的勞工標準符合規範，並防止透過壓榨勞工獲取的不公平價格優勢進入美國市場。美國政府強調，此類執法行動是為了維護全球貿易的公平競爭環境，保障美國勞工權益，並要求墨西哥當局在期限內提交調查報告與改善計畫。",
+        "en": "The Interagency Labor Committee for Monitoring and Enforcement, co-chaired by the US Department of Labor and the US Trade Representative, requested on December 30, 2026, that the Mexican government investigate alleged labor rights violations at Jugomex S.A. de C.V. in Ecatepec de Morelos. The company, which exports beverages to the US, faces accusations of unfair labor practices. This action, taken under the US-Mexico-Canada Agreement, aims to uphold labor standards and prevent goods produced through unfair competition from entering the US market. The US government emphasizes that such enforcement is critical to ensuring fair global competition and protecting the rights of workers both domestically and abroad."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+        "publishedAt": "2026-12-30T20:00:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-9",
+      "sourceIndex": 17,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "美國國務院政策規劃主任的人事異動屬於美國內部行政事務，對台灣無直接傳導路徑。",
+        "en": "The appointment of a new Director of Policy Planning at the US Department of State is an internal administrative matter with no direct transmission path to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T03:56:44+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國國務院任命傑·門斯為政策規劃主任",
+        "en": "US Department of State appoints Jay Mens as Director of Policy Planning"
+      },
+      "summary": {
+        "zh": "美國國務院宣布由傑·門斯接任政策規劃主任，負責提供外交政策分析與建議。",
+        "en": "The US Department of State has announced the appointment of Jay Mens as the new Director of Policy Planning."
+      },
+      "content": {
+        "zh": "美國國務院於2026年12月31日發布新聞稿，正式宣布任命傑·門斯(Jay Mens)擔任政策規劃主任。該職位在國務院體系中扮演關鍵角色，負責領導政策規劃辦公室，為國務卿提供戰略性的外交政策分析與諮詢。門斯擁有豐富的私人企業與學術背景，此前曾任職於政策規劃團隊，並擔任過國務院顧問的幕僚。此次人事異動顯示美國國務院在面對複雜國際局勢下，持續強化其政策規劃能力。門斯將負責協調跨部門資源，協助制定長期的外交戰略，以應對當前全球安全與經濟挑戰。",
+        "en": "The US Department of State announced on December 31, 2026, the appointment of Jay Mens as the Director of Policy Planning. This office serves as a vital source of strategic policy analysis and advice for the Secretary of State. Mens brings extensive experience from the private sector and academia, having previously served on the Policy Planning staff and as a staffer to the Counselor of the Department. This appointment underscores the State Department's commitment to strengthening its policy planning capabilities amidst complex global challenges. Mens will lead the office in coordinating interagency efforts to develop long-term diplomatic strategies for the United States."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+        "publishedAt": "2026-12-31T03:56:44+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-10",
+      "sourceIndex": 12,
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Europe",
+      "country": "Portugal",
+      "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "葡萄牙鋰礦抗爭反映歐洲新能源供應鏈在地阻力，間接影響全球關鍵礦產開採成本與電動車電池原物料布局，對台灣電動車產業供應鏈具備相似的環保與社會溝通參考價值。",
+        "en": "Protests over lithium mining in Portugal reflect local resistance in European green supply chains, indirectly affecting global critical mineral costs and EV battery material strategies, offering a reference for Taiwan's electric vehicle supply chain on environmental communication.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-31T04:13:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "葡萄牙北部小鎮居民運用社群平台串聯抗議鋰礦開採計畫",
+        "en": "Portuguese community fights lithium mining project using social media"
+      },
+      "summary": {
+        "zh": "葡萄牙北部一處村莊自2018年起組成居民運動，透過社群網路串聯反對當地推動的鋰礦開採專案，盼凝聚更多盟友共同守護家園環境。",
+        "en": "Residents of a small village in northern Portugal are utilizing social media to build alliances against a controversial lithium mining project proposed on their land."
+      },
+      "content": {
+        "zh": "葡萄牙北部一處鄉村的居民近期透過社群媒體積極發聲，試圖凝聚更多社會力量，對抗當地推動的鋰礦開採計畫。該抗爭運動自2018年萌芽以來，當地居民持續質疑這項在居住地開展的採礦專案對環境與生活帶來的潛在衝擊。隨著全球對電動車與綠能電池需求飆升，鋰礦開發成為各國焦點，但也面臨越來越嚴峻的基層社區反彈。 這群居民藉由數位工具跨越地理限制，向外界揭露開採過程可能帶來的生態破壞與用水隱憂。他們強調，在追求綠色能源轉型的同時，必須正視在地居民的生存權益與知情權。此類基層抗爭凸顯了全球能源轉型過程中，原物料產地所面臨的社會摩擦與治理挑戰，也成為觀察歐洲關鍵礦產供應鏈穩定度的一個縮影。",
+        "en": "Residents in a small northern Portuguese village are utilizing social media platforms to garner broad public support and build alliances against a planned lithium mining project in their region. Organized as a grassroots movement since 2018, the community continues to question the justification for installing a major mining venture directly on their traditional lands. As global demand for battery-grade minerals surges, local populations are increasingly pushing back against industrial developments that threaten their immediate environment and water resources. By leveraging digital tools to share their stories and coordinate protests, these villagers aim to challenge official narratives and demand greater transparency from both corporate developers and government regulators regarding the true cost of the green energy transition."
+      },
+      "source": {
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+        "publishedAt": "2026-12-31T04:13:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "來源：Fernanda Canofre／Global Voices〈A community fighting over lithium mining in Portugal is using social media to gain new allies〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Fernanda Canofre／Global Voices〈A community fighting over lithium mining in Portugal is using social media to gain new allies〉，CC BY 3.0，經摘要改寫",
+        "author": "Fernanda Canofre"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-11",
+      "sourceIndex": 16,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "紐西蘭公布年度新年榮譽榜表揚國內各界傑出人士，屬於其國內內政事務與社會表彰，對台灣無直接經濟或安全影響。",
+        "en": "New Zealand's announcement of its New Year Honours list recognizes domestic achievers, which is an internal civic matter and does not directly affect Taiwan's economy or security.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-30T23:59:05+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "紐西蘭總理克里斯多夫·盧克森公開祝賀新年榮譽榜受獎者",
+        "en": "New Zealand Prime Minister congratulates New Year Honours recipients"
+      },
+      "summary": {
+        "zh": "紐西蘭總理克里斯多夫·盧克森發表聲明，向名列2027年新年榮譽榜的182位各界傑出貢獻人士表達誠摯祝賀與感謝。",
+        "en": "Prime Minister Christopher Luxon congratulated the 182 individuals recognized in the 2027 New Year Honours List for their exceptional contributions."
+      },
+      "content": {
+        "zh": "紐西蘭總理克里斯多夫·盧克森日前正式發表官方聲明，向列入2027年新年榮譽榜的所有傑出受獎人表達最高敬意與祝賀。盧克森指出，這些獲獎者在慈善、體育、社區服務及商業等各個領域的卓越貢獻與無私奉獻，讓整個國家變得更加美好，社會大眾皆深受其益。 在本次公布的182名受獎名單中，共有7人獲封為紐西蘭功績勳章的騎士及爵士同伴，其中包括已故前議長阿德里安·魯拉維希。紐西蘭政府強調，透過國家榮譽系統表彰長期為社會付出的人士，不僅能肯定個人的成就，更能凝聚國民向心力，激勵更多世代投入公共服務與國家建設。",
+        "en": "New Zealand Prime Minister Christopher Luxon has officially congratulated the individuals named in the 2027 New Year Honours List, praising their dedication to making the country a better place. Luxon highlighted that whether through philanthropy, sports, community leadership, or business innovation, all citizens benefit from the remarkable efforts of those being recognized. Among the 182 honorees, seven individuals were appointed as Knights and Dames Companion of the New Zealand Order of Merit, including a posthumous knighthood for former Speaker Adrian Rurawhe. The government emphasized that celebrating these achievements reinforces national values and encourages ongoing civic engagement."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "紐西蘭政府",
+        "en": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+        "publishedAt": "2026-12-30T23:59:05+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-31-1",
+      "sourceIndex": 0,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全國用路人與各級地方政府，行政院要求地方首長親自主持道安會報以強化交通安全改善。讀者應配合交通安全宣導並注意行車安全。",
+        "en": "Affects all road users and local governments nationwide, as the Executive Yuan urges local leaders to personally chair road safety meetings. Readers should follow traffic safety guidelines and remain cautious while commuting.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-30T18:10:36+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "行政院全面推動道路交通安全革新 落實跨部會與地方協調",
+        "en": "Executive Yuan Promotes Comprehensive Road Safety Reforms"
+      },
+      "summary": {
+        "zh": "行政院長卓榮泰主持道安會報，要求地方首長親自落實各項交通改善措施。",
+        "en": "Premier Cho Jung-tai chaired a road safety meeting, demanding local leaders to personally oversee traffic improvements."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰日前主持中央道路交通安全會報，針對國內整體與行人道路交通事故死亡人數進行檢討。儘管部分數據較基準年下降，但仍未完全達成年度目標。行政院特別要求各地方政府首長務必親自主持道安會報，強化跨局處資源整合，全面從工程、執法、救護及教育等面向落實道安工作。 此外，針對高齡者、行人及自行車等高風險族群，政府將持續推動具體改善措施，同時精進無障礙人行環境。透過中央與地方的緊密合作，期盼有效降低事故發生率，共同回應國人對於道路交通安全的期待。",
+        "en": "Premier Cho Jung-tai recently chaired the central road safety meeting to review national traffic accident statistics and pedestrian fatalities. Although several mortality figures have decreased compared to the baseline year, annual targets have not yet been fully met. The Executive Yuan has explicitly requested all local government leaders to personally chair road safety meetings, strengthen cross-departmental resource integration, and implement targeted improvements across engineering, enforcement, emergency response, and education. Furthermore, the government will continue refining barrier-free pedestrian environments, aiming to significantly reduce accident rates and address public safety concerns."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "Executive Yuan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
+        "publishedAt": "2026-12-30T18:10:36+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：行政院（2026）〈主持道安會報 卓揆：落實工程、執法、救護、教育面向 全面提升道路交通安全〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（2026）〈主持道安會報 卓揆：落實工程、執法、救護、教育面向 全面提升道路交通安全〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-2",
+      "sourceIndex": 1,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內中小微企業與產業界，經濟部發布最新白皮書並推動數位與淨零轉型輔導。企業主可參考相關政策資源進行升級。",
+        "en": "Affects domestic small and medium-sized enterprises and industries, as the Ministry of Economic Affairs releases the latest white paper and promotes digital and net-zero transition support. Business owners can leverage relevant policy resources to upgrade operations.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T15:30:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "經濟部發布中小企業白皮書 助攻產業數位與淨零雙軸轉型",
+        "en": "Ministry of Economic Affairs Releases White Paper to Boost SME Transformation"
+      },
+      "summary": {
+        "zh": "經濟部公布最新中小企業白皮書，強調中小企業為驅動經濟成長之關鍵力量。",
+        "en": "The MOEA released the latest SME white paper, highlighting small businesses as key drivers of economic growth."
+      },
+      "content": {
+        "zh": "經濟部中小及新創企業署發表年度中小企業白皮書，指出我國中小微企業家數與就業人數均占全國極高比例，為支撐國內經濟發展與出口動能的核心力量。面對全球供應鏈重組及人工智慧與淨零轉型的趨勢，政府已提出支持與壯大中小微企業的具體方案。 調查顯示，不同規模業者在數位應用與碳盤查進程上各有差異，政府將分階段投入輔導資源，協助企業優化流程並拓展海外市場。透過跨領域政策支持，期盼帶領百工百業持續提升經營韌性，創造更穩健的經濟成長。",
+        "en": "The Small and Medium Enterprise Administration of the Ministry of Economic Affairs published its annual white paper, noting that small and micro enterprises account for a significant share of domestic businesses and employment, serving as the core engine of economic development and export momentum. Facing global supply chain restructuring, artificial intelligence integration, and net-zero trends, the government has launched comprehensive support programs. Surveys indicate that businesses of varying scales progress differently in digital applications and carbon accounting, prompting the government to allocate phased advisory resources to help enterprises optimize workflows and expand overseas."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+        "publishedAt": "2026-12-29T15:30:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20136"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-3",
+      "sourceIndex": 2,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.mohw.gov.tw/cp-16-88924-1.html",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全國消費者與食品餐飲業者，行政院食品安全會報要求強化農藥殘留源頭管理。民眾在年節期間應注意飲食衛生安全。",
+        "en": "Affects consumers and food service operators nationwide, as the Executive Yuan food safety board demands strengthened source management of pesticide residues. Citizens should remain vigilant about food hygiene during the festive season.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T19:15:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "行政院強化食品安全管理 嚴格把關農產品農藥殘留與市售端",
+        "en": "Executive Yuan Strengthens Food Safety Management and Pesticide Residue Control"
+      },
+      "summary": {
+        "zh": "行政院長卓榮泰主持食安會報，要求跨部會整合檢驗情資以維護國人飲食健康。",
+        "en": "Premier Cho Jung-tai chaired the food safety meeting, demanding cross-departmental coordination to protect public health."
+      },
+      "content": {
+        "zh": "行政院長卓榮泰主持食品安全會報，聽取農業部有關農產品農藥殘留管理與精進作為之報告。有鑑於近年發生多起食安事件，政府強調食安工作絕不打折，並要求農業部與衛生福利部強化跨部會檢驗情資的共享與分析應用，從源頭做好安全把關。 隨著年關將近及尾牙餐敘旺季到來，相關部會將持續加強食材供應與餐飲業者的衛生監督。面對氣候變遷帶來的病蟲害防治挑戰，政府將滾動調整管理措施，逐步降低高風險農產品的不合格率，全面守護國人的飲食安全與健康。",
+        "en": "Premier Cho Jung-tai chaired the food safety board meeting, reviewing reports on pesticide residue management in agricultural products. Given recent food safety incidents, the government emphasized that food safety standards are non-negotiable and urged the Ministry of Agriculture and the Ministry of Health and Welfare to strengthen cross-departmental data sharing for upstream safety controls. With the approaching Lunar New Year and festive dining season, relevant agencies will intensify hygiene inspections on food suppliers and catering businesses, while dynamically adjusting management measures to reduce high-risk agricultural product non-compliance rates."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88924-1.html",
+        "publishedAt": "2026-12-29T19:15:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測 維護國人飲食安全與健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈主持食安會報 卓揆：強化農產品農藥殘留源頭管理與市售端監測 維護國人飲食安全與健康〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-4",
+      "sourceIndex": 9,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內老人福利機構與照顧服務人員，衛福部將評鑑週期延長並精簡指標。機構可減少行政負擔並專注於住民照護。",
+        "en": "Affects domestic elderly welfare institutions and care workers, as the Ministry of Health and Welfare extends the evaluation cycle and streamlines indicators. Facilities can reduce administrative burdens and focus on resident care.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T16:26:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "衛福部延長老人福利機構評鑑週期 減輕基層行政負擔",
+        "en": "MOHW Extends Evaluation Cycle for Elderly Welfare Institutions to Ease Administrative Burdens"
+      },
+      "summary": {
+        "zh": "衛生福利部宣布老人福利機構評鑑週期改為6年，並大幅精簡評鑑指標以回歸照顧本質。",
+        "en": "The Ministry of Health and Welfare announced that evaluation cycles for senior care facilities will be extended to six years with streamlined indicators."
+      },
+      "content": {
+        "zh": "衛生福利部為持續精進長照與社福制度，宣佈將老人福利機構的評鑑週期由現行4年延長為6年，與長照機構評鑑制度順利接軌。此舉旨在減少機構的重複行政負擔，讓第一線的照顧服務人員能有更多時間與心力投入住民的日常陪伴與照護工作。 此外，相關實施計畫已將評鑑指標大幅精簡，並針對新增或修訂項目明定不溯及既往原則。未來衛福部將持續秉持簡化行政、回歸照顧本質的方針，在兼顧服務品質與住民安全的前提下，提供更貼近長者需求的溫暖服務。",
+        "en": "To further refine long-term care and social welfare systems, the Ministry of Health and Welfare announced the extension of the evaluation cycle for elderly welfare institutions from four to six years, aligning with general long-term care facility evaluations. This policy aims to reduce administrative burdens, allowing frontline caregivers to dedicate more time and energy to daily resident care. Additionally, evaluation indicators have been significantly streamlined with clear guidelines ensuring no retroactive enforcement for new standards. The ministry remains committed to simplifying administrative procedures while upholding service quality."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+        "publishedAt": "2026-12-29T16:26:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-5",
+      "sourceIndex": 10,
+      "sourceId": "moi",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響地方政府與都市計畫審議進度，內政部都委會審決案量大幅成長。地方民眾與產業發展將受惠於加速推動的城鄉規劃。",
+        "en": "Affects local governments and urban planning review progress, with the Ministry of the Interior Urban Planning Commission seeing a significant increase in approved cases. Local residents and industrial development will benefit from accelerated urban planning.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T12:35:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "內政部都委會審決案量翻倍成長 助力地方市政與產業發展",
+        "en": "Ministry of the Interior Urban Planning Approvals Double, Supporting Local Development"
+      },
+      "summary": {
+        "zh": "內政部都市計畫委員會今年審決案件較去年大幅增加，積極推動城鄉規劃與公共設施通檢。",
+        "en": "The Urban Planning Commission of the MOI saw a sharp rise in approved cases this year, actively advancing regional development."
+      },
+      "content": {
+        "zh": "隨著全國地方首長就職，內政部積極與地方政府建立新市政推動共識，並提醒各縣市檢視跨屆次都市計畫內容。統計顯示，內政部都市計畫委員會今年共審決多起重大案件，審查件數較去年大幅成長超過一倍，展現顯著的行政審查效率。 內政部透過多次專案小組會議與審議機制，凝聚中央與地方處理共識，順利推動多項產業園區及公共設施通檢案。未來將持續優化審議流程，兼顧地方市政發展願景與民眾權益，確保國土規劃穩健前行。",
+        "en": "Following the inauguration of local government leaders nationwide, the Ministry of the Interior has actively established consensus on municipal administration with local authorities, reminding counties and cities to review cross-term urban plans. Statistics show that the Urban Planning Commission reviewed and approved significantly more major cases this year compared to last year, demonstrating marked administrative efficiency. Through dedicated subcommittee meetings and rigorous review mechanisms, the ministry has successfully advanced various industrial parks and public facility general inspections, balancing regional development visions and public rights."
+      },
+      "source": {
+        "id": "moi",
+        "name": "內政部",
+        "zh": "內政部",
+        "en": "內政部",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
+        "publishedAt": "2026-12-29T12:35:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20001"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-6",
+      "sourceIndex": 40,
+      "sourceId": "mof",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內全體民眾及金融防詐機制，財政部於2026年12月30日針對偽冒普發現金網站啟動防護，讀者應提高警覺防範詐騙。",
+        "en": "Affecting the general public and financial anti-fraud mechanisms in Taiwan, the Ministry of Finance initiated protection measures against counterfeit cash handout websites on December 29-30, 2026, urging vigilance.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-30T08:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "財政部發現偽冒普發現金網站已啟動防護措施防範詐騙",
+        "en": "Ministry of Finance Initiates Safeguards Against Fake Cash Handout Websites"
+      },
+      "summary": {
+        "zh": "財政部發現有心人士架設偽冒普發現金網站，已立即啟動相關防護與查處機制，並呼籲民眾注意防範詐騙。",
+        "en": "The Ministry of Finance discovered counterfeit websites imitating the cash handout platform, promptly launched security protections, and urged the public to beware of fraud."
+      },
+      "content": {
+        "zh": "財政部於2026年12月30日表示，近期發現有不肖分子架設偽冒之普發現金網站意圖進行詐騙。對此，財政部已會同相關單位迅速啟動必要防護措施，進行網站下架與阻斷，以保障民眾財產安全。 財政部再次提醒國人，政府不會透過簡訊或電子郵件通知領取現金，亦不會要求民眾點擊不明連結輸入個人資料。民眾若接獲可疑訊息應提高警覺，並撥打165反詐騙專線查詢，避免落入陷阱。",
+        "en": "The Ministry of Finance stated on December 30, 2026, that fraudulent websites imitating the cash handout platform have been detected. In response, the ministry has promptly coordinated with relevant units to initiate necessary protective measures, taking down malicious links to protect public assets. The ministry reiterates that the government will not notify citizens to claim cash via text messages or emails, nor will it ask users to click unknown links. The public should remain vigilant against suspicious messages and dial the anti-fraud hotline."
+      },
+      "source": {
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d",
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：財政部（2026）〈發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：財政部（2026）〈發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-7",
+      "sourceIndex": 7,
+      "sourceId": "cwa",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響宜蘭地區民眾，提醒注意餘震並檢查建物安全。",
+        "en": "Affects residents in the Yilan area; reminders to stay alert for aftershocks and check building safety.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T05:41:19+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "宜蘭近海發生規模4.2有感地震",
+        "en": "Magnitude 4.2 Earthquake Strikes Offshore Yilan"
+      },
+      "summary": {
+        "zh": "12月31日清晨宜蘭近海發生規模4.2地震，最大震度達4級，提醒民眾留意後續餘震。",
+        "en": "A magnitude 4.2 earthquake occurred offshore Yilan on the morning of December 31, with a maximum intensity of 4; residents are advised to be aware of potential aftershocks."
+      },
+      "content": {
+        "zh": "中央氣象署發布地震報告,12月31日清晨5時41分，宜蘭縣近海發生芮氏規模4.2的有感地震。此次地震震央位於宜蘭縣近海，最大震度出現在宜蘭縣南澳，達到4級。雖然地震規模屬於中小型，但由於震源深度較淺，當地民眾感受明顯。氣象署提醒，近期地殼活動頻繁，請民眾保持警覺，注意可能發生的餘震，並檢查家中建物是否有裂痕或物品掉落，確保居住安全。",
+        "en": "The Central Weather Administration has issued a seismic report regarding a magnitude 4.2 earthquake that occurred offshore Yilan County at 5:41 AM on December 31. The maximum intensity reached level 4 in Nanao, Yilan. Although the magnitude is considered moderate to small, the shallow focal depth caused significant shaking for local residents. The administration reminds the public to remain vigilant due to recent crustal activity, watch for potential aftershocks, and inspect their homes for cracks or falling objects to ensure safety."
+      },
+      "source": {
+        "id": "cwa",
+        "name": "中央氣象署",
+        "zh": "中央氣象署",
+        "en": "中央氣象署",
+        "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+        "publishedAt": "2026-12-31T05:41:19+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-8",
+      "sourceIndex": 18,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "Mexico",
+      "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美墨加協定下的勞工調查可能影響供應鏈穩定，間接影響台灣在北美市場的競爭佈局。",
+        "en": "Labor investigations under the USMCA may affect supply chain stability, indirectly impacting Taiwan's competitive positioning in the North American market.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-30T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國勞工部啟動對墨西哥飲料廠勞權調查",
+        "en": "US Department of Labor initiates labor rights investigation into Mexican beverage facility"
+      },
+      "summary": {
+        "zh": "美國勞工部與貿易代表署要求墨西哥調查飲料製造商Jugomex的勞工權益違規指控。",
+        "en": "The US Department of Labor and USTR have requested an investigation into alleged labor rights violations at Jugomex in Mexico."
+      },
+      "content": {
+        "zh": "美國勞工部與美國貿易代表署共同主持的跨部會勞工監測與執行委員會，於2026年12月30日正式要求墨西哥政府，針對位於墨西哥埃卡特佩克的飲料製造商Jugomex S.A. de C.V.進行調查。該公司被指控存在嚴重違反勞工權益的行為，包括剝削勞工與不公平競爭手段。此舉是基於美墨加協定的相關條款，旨在確保跨境貿易中的勞工標準符合規範，並防止透過壓榨勞工獲取的不公平價格優勢進入美國市場。美國政府強調，此類執法行動是為了維護全球貿易的公平競爭環境，保障美國勞工權益，並要求墨西哥當局在期限內提交調查報告與改善計畫。",
+        "en": "The Interagency Labor Committee for Monitoring and Enforcement, co-chaired by the US Department of Labor and the US Trade Representative, requested on December 30, 2026, that the Mexican government investigate alleged labor rights violations at Jugomex S.A. de C.V. in Ecatepec de Morelos. The company, which exports beverages to the US, faces accusations of unfair labor practices. This action, taken under the US-Mexico-Canada Agreement, aims to uphold labor standards and prevent goods produced through unfair competition from entering the US market. The US government emphasizes that such enforcement is critical to ensuring fair global competition and protecting the rights of workers both domestically and abroad."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+        "publishedAt": "2026-12-30T20:00:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-9",
+      "sourceIndex": 17,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "美國國務院政策規劃主任的人事異動屬於美國內部行政事務，對台灣無直接傳導路徑。",
+        "en": "The appointment of a new Director of Policy Planning at the US Department of State is an internal administrative matter with no direct transmission path to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T03:56:44+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國國務院任命傑·門斯為政策規劃主任",
+        "en": "US Department of State appoints Jay Mens as Director of Policy Planning"
+      },
+      "summary": {
+        "zh": "美國國務院宣布由傑·門斯接任政策規劃主任，負責提供外交政策分析與建議。",
+        "en": "The US Department of State has announced the appointment of Jay Mens as the new Director of Policy Planning."
+      },
+      "content": {
+        "zh": "美國國務院於2026年12月31日發布新聞稿，正式宣布任命傑·門斯(Jay Mens)擔任政策規劃主任。該職位在國務院體系中扮演關鍵角色，負責領導政策規劃辦公室，為國務卿提供戰略性的外交政策分析與諮詢。門斯擁有豐富的私人企業與學術背景，此前曾任職於政策規劃團隊，並擔任過國務院顧問的幕僚。此次人事異動顯示美國國務院在面對複雜國際局勢下，持續強化其政策規劃能力。門斯將負責協調跨部門資源，協助制定長期的外交戰略，以應對當前全球安全與經濟挑戰。",
+        "en": "The US Department of State announced on December 31, 2026, the appointment of Jay Mens as the Director of Policy Planning. This office serves as a vital source of strategic policy analysis and advice for the Secretary of State. Mens brings extensive experience from the private sector and academia, having previously served on the Policy Planning staff and as a staffer to the Counselor of the Department. This appointment underscores the State Department's commitment to strengthening its policy planning capabilities amidst complex global challenges. Mens will lead the office in coordinating interagency efforts to develop long-term diplomatic strategies for the United States."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+        "publishedAt": "2026-12-31T03:56:44+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-10",
+      "sourceIndex": 12,
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Europe",
+      "country": "Portugal",
+      "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "葡萄牙鋰礦抗爭反映歐洲新能源供應鏈在地阻力，間接影響全球關鍵礦產開採成本與電動車電池原物料布局，對台灣電動車產業供應鏈具備相似的環保與社會溝通參考價值。",
+        "en": "Protests over lithium mining in Portugal reflect local resistance in European green supply chains, indirectly affecting global critical mineral costs and EV battery material strategies, offering a reference for Taiwan's electric vehicle supply chain on environmental communication.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-31T04:13:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "葡萄牙北部小鎮居民運用社群平台串聯抗議鋰礦開採計畫",
+        "en": "Portuguese community fights lithium mining project using social media"
+      },
+      "summary": {
+        "zh": "葡萄牙北部一處村莊自2018年起組成居民運動，透過社群網路串聯反對當地推動的鋰礦開採專案，盼凝聚更多盟友共同守護家園環境。",
+        "en": "Residents of a small village in northern Portugal are utilizing social media to build alliances against a controversial lithium mining project proposed on their land."
+      },
+      "content": {
+        "zh": "葡萄牙北部一處鄉村的居民近期透過社群媒體積極發聲，試圖凝聚更多社會力量，對抗當地推動的鋰礦開採計畫。該抗爭運動自2018年萌芽以來，當地居民持續質疑這項在居住地開展的採礦專案對環境與生活帶來的潛在衝擊。隨著全球對電動車與綠能電池需求飆升，鋰礦開發成為各國焦點，但也面臨越來越嚴峻的基層社區反彈。 這群居民藉由數位工具跨越地理限制，向外界揭露開採過程可能帶來的生態破壞與用水隱憂。他們強調，在追求綠色能源轉型的同時，必須正視在地居民的生存權益與知情權。此類基層抗爭凸顯了全球能源轉型過程中，原物料產地所面臨的社會摩擦與治理挑戰，也成為觀察歐洲關鍵礦產供應鏈穩定度的一個縮影。",
+        "en": "Residents in a small northern Portuguese village are utilizing social media platforms to garner broad public support and build alliances against a planned lithium mining project in their region. Organized as a grassroots movement since 2018, the community continues to question the justification for installing a major mining venture directly on their traditional lands. As global demand for battery-grade minerals surges, local populations are increasingly pushing back against industrial developments that threaten their immediate environment and water resources. By leveraging digital tools to share their stories and coordinate protests, these villagers aim to challenge official narratives and demand greater transparency from both corporate developers and government regulators regarding the true cost of the green energy transition."
+      },
+      "source": {
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+        "publishedAt": "2026-12-31T04:13:00+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "來源：Fernanda Canofre／Global Voices〈A community fighting over lithium mining in Portugal is using social media to gain new allies〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Fernanda Canofre／Global Voices〈A community fighting over lithium mining in Portugal is using social media to gain new allies〉，CC BY 3.0，經摘要改寫",
+        "author": "Fernanda Canofre"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-11",
+      "sourceIndex": 16,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "紐西蘭公布年度新年榮譽榜表揚國內各界傑出人士，屬於其國內內政事務與社會表彰，對台灣無直接經濟或安全影響。",
+        "en": "New Zealand's announcement of its New Year Honours list recognizes domestic achievers, which is an internal civic matter and does not directly affect Taiwan's economy or security.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-30T23:59:05+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "紐西蘭總理克里斯多夫·盧克森公開祝賀新年榮譽榜受獎者",
+        "en": "New Zealand Prime Minister congratulates New Year Honours recipients"
+      },
+      "summary": {
+        "zh": "紐西蘭總理克里斯多夫·盧克森發表聲明，向名列2027年新年榮譽榜的182位各界傑出貢獻人士表達誠摯祝賀與感謝。",
+        "en": "Prime Minister Christopher Luxon congratulated the 182 individuals recognized in the 2027 New Year Honours List for their exceptional contributions."
+      },
+      "content": {
+        "zh": "紐西蘭總理克里斯多夫·盧克森日前正式發表官方聲明，向列入2027年新年榮譽榜的所有傑出受獎人表達最高敬意與祝賀。盧克森指出，這些獲獎者在慈善、體育、社區服務及商業等各個領域的卓越貢獻與無私奉獻，讓整個國家變得更加美好，社會大眾皆深受其益。 在本次公布的182名受獎名單中，共有7人獲封為紐西蘭功績勳章的騎士及爵士同伴，其中包括已故前議長阿德里安·魯拉維希。紐西蘭政府強調，透過國家榮譽系統表彰長期為社會付出的人士，不僅能肯定個人的成就，更能凝聚國民向心力，激勵更多世代投入公共服務與國家建設。",
+        "en": "New Zealand Prime Minister Christopher Luxon has officially congratulated the individuals named in the 2027 New Year Honours List, praising their dedication to making the country a better place. Luxon highlighted that whether through philanthropy, sports, community leadership, or business innovation, all citizens benefit from the remarkable efforts of those being recognized. Among the 182 honorees, seven individuals were appointed as Knights and Dames Companion of the New Zealand Order of Merit, including a posthumous knighthood for former Speaker Adrian Rurawhe. The government emphasized that celebrating these achievements reinforces national values and encourages ongoing civic engagement."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "紐西蘭政府",
+        "en": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+        "publishedAt": "2026-12-30T23:59:05+08:00",
+        "accessedAt": "2026-12-31T07:33:57+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  ],
+  "taiwanImpact": {
+    "security": "【間接影響】「財政部發現偽冒普發現金網站已啟動防護措施防範詐騙」影響區域安全與供應鏈風險，（財政部發現有心人士架設偽冒普發現金網站，已立即啟動相關防護與查處機制，並呼籲民眾注意防範詐騙。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「葡萄牙北部小鎮居民運用社群平台串聯抗議鋰礦開採計畫」與能源供應和物價有關，（葡萄牙北部一處村莊自2018年起組成居民運動，透過社群網路串聯反對當地推動的鋰礦開採專案，盼凝聚更多盟友共同守護家園環境。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「經濟部發布中小企業白皮書 助攻產業數位與淨零雙軸轉型」涉及貿易與市場動向，（經濟部公布最新中小企業白皮書，強調中小企業為驅動經濟成長之關鍵力量。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【無直接關聯】本版沒有科技與供應鏈主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+    "conclusion": "國際局勢平穩，主要關注點為美國對墨西哥勞工權益的監管，以及日本北海道的極端氣候對物流的潛在影響。"
+  },
+  "taiwanImpactEn": {
+    "security": "[Indirect impact] This edition's story \"Ministry of Finance Initiates Safeguards Against Fake Cash Handout Websites\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"Portuguese community fights lithium mining project using social media\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"Ministry of Economic Affairs Releases White Paper to Boost SME Transformation\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+    "conclusion": "The international situation remains stable, with primary focus on US labor regulation in Mexico and potential logistics disruptions due to extreme weather in Hokkaido, Japan."
+  },
+  "degradedUsed": false,
+  "degradedCount": 0,
+  "degradedNote": "",
+  "editionRecord": {
+    "date": "2026-12-31",
+    "slot": "07:00",
+    "updatedAt": "2026-12-31T07:33:57+08:00",
+    "sourceOk": 41,
+    "sourceTotal": 42,
+    "poolTaiwan": 17,
+    "poolInternational": 25,
+    "selectedTaiwan": 7,
+    "selectedInternational": 4,
+    "selectedTotal": 11,
+    "sevenPlusSeven": false,
+    "editionSize": "focused",
+    "generationMode": "normal",
+    "degradedCount": 0,
+    "fallbackCount": 0,
+    "geminiCalls": 7,
+    "gemini429": 0,
+    "gemini503": 0,
+    "durationSeconds": 154.2,
+    "duplicatesBlocked": 134,
+    "eventUpdates": 0,
+    "linksOk": 11,
+    "linksTotal": 11,
+    "summaryQuality": "未抽查",
+    "mobileChecked": "未驗證",
+    "voiceChecked": "未驗證",
+    "published": true,
+    "keptPrevious": false,
+    "problems": [],
+    "stockpileUsed": 0,
+    "stockpileStoryIds": []
+  },
+  "distribution": {
+    "degraded": false,
+    "socialAutoPost": true,
+    "shortsAutoMake": true,
+    "reason": ""
+  },
+  "quota": {
+    "geminiCalls": 7,
+    "errors429": 0,
+    "errors503": 0,
+    "retryCapPerStory": 2,
+    "paidRisk": false
+  },
+  "scheduleSlots": [
+    {
+      "slot": "07:00",
+      "fetch": "06:13",
+      "retry": [
+        "07:17",
+        "07:47"
+      ]
+    },
+    {
+      "slot": "12:00",
+      "fetch": "11:13",
+      "retry": [
+        "12:17",
+        "12:47"
+      ]
+    },
+    {
+      "slot": "18:00",
+      "fetch": "17:13",
+      "retry": [
+        "18:17",
+        "18:47"
+      ]
+    }
+  ],
+  "fallbackUsed": false,
+  "fallbackCount": 0,
+  "editionPath": "reselected",
+  "reselectionUsed": true,
+  "reselectionSwappedOut": [
+    "dol"
+  ],
+  "reselectionSwappedIn": [],
+  "editionSize": "focused",
+  "stockpileUsed": 0,
+  "stockpileStoryIds": [],
+  "fallbackNote": "本版 11 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。",
+  "dailyTrialReport": "# TransBrief 試運日報 2026-12-31\n\n- 版次：1 版，成功發布 1 版，保留上一版 0 版\n- 生成模式：normal 1 版；降級則數合計 0\n- Gemini：呼叫 7 次，429 共 0 次，503 共 0 次\n- 跨版重複擋下 134 則，事件更新放行 0 則\n\n| 版次 | 來源成功 | 候選池 台/國 | 選出 台/國 | 模式 | 降級 | 連結 | 耗時秒 |\n|---|---|---|---|---|---|---|---|\n| 07:00 | 41/42 | 17/25 | 7/4 | normal | 0 | 11/11 | 154.2 |\n\n## 問題\n- 無記錄問題（品質/手機/語音抽查狀態見每版記錄）\n\n## 抽查狀態\n- 07:00：摘要品質 未抽查；手機版 未驗證；語音 未驗證\n"
+}
