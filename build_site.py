@@ -210,7 +210,7 @@ def page_shell(title: str, description: str, body: str, active: str, path: str, 
 </head><body><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><span class="seal">譯</span><span><strong>譯界簡報 TransBrief</strong><small>GLOBAL NEWS IN CHINESE</small></span></a><nav class="site-nav" aria-label="主要導覽">{nav(active)}<button type="button" class="nav-link font-toggle" id="font-toggle" aria-label="切換字體大小">字體</button></nav><button type="button" class="share-button header-share" data-share-title="譯界簡報 TransBrief">分享這一頁</button></div></header><div class="watermark" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/transbrief-watermark-90.webp 90w, assets/images/transbrief-watermark-180.webp 180w, assets/images/transbrief-watermark-360.webp 360w" sizes="(max-width: 520px) 58px, 78px"><img src="assets/images/transbrief-watermark-180.png" width="180" height="176" loading="lazy" decoding="async" alt=""></picture></div>
 <main id="main" class="wrap">{body}</main>
-<footer class="site-footer"><div class="wrap footer-grid"><div class="footer-left"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，資料每日 07:00、12:00 與 18:00（台灣時間）更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<p><a href="privacy.html">隱私政策 Privacy Policy</a></p></div><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form><p class="newsletter-privacy">訂閱由 Substack 處理，信箱只用於寄送電子報；每封信末都有退訂連結，可隨時取消。送出後請到信箱點確認信完成訂閱。</p></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
+<footer class="site-footer"><div class="wrap footer-grid"><div class="footer-left"><strong>譯界簡報 TransBrief</strong><p>內容依各原始來源條款整理與摘要，每日三版更新。若發現錯誤，請先以原始來源為準。</p>{SOCIAL_LINKS}<p><a href="privacy.html">隱私政策 Privacy Policy</a></p></div><section class="newsletter"><h2>每日電子報</h2><p>每天一封，三版重點一次看完。</p><form class="newsletter-form" action="https://transbriefdaily.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><label>電子信箱<input type="email" name="email" required placeholder="you@example.com"></label><button type="submit">訂閱</button></form><p class="newsletter-privacy">訂閱由 Substack 處理，信箱只用於寄送電子報；每封信末都有退訂連結，可隨時取消。送出後請到信箱點確認信完成訂閱。</p></section></div></footer>{player_html()}<script src="app.min.js" defer></script></body></html>'''
 
 
 def source_button(item: dict) -> str:
@@ -414,7 +414,7 @@ def render_home(data: dict) -> str:
 <section class="story-list" aria-label="本版重要新聞">{rows}</section>
 <nav class="home-entries"><a class="hl-link" href="taiwan.html">台灣區：{len(split_zones(data["newsList"])[0])}則詳細 →</a><a class="hl-link" href="international.html">國際區：{len(split_zones(data["newsList"])[1])}則詳細 →</a><a class="hl-link" href="today.html">今日新聞 · TODAY：全部{len(data["newsList"])}則詳細，看這裡 →</a></nav>
 <script type="application/json" id="brief-data">{brief_json}</script>"""
-    return page_shell("譯界簡報 TransBrief｜台灣區與國際區新聞｜每日更新",f"台灣區與國際區{len(data['newsList'])}則中英文新聞，附在地與台灣影響。",body,"home","/",data["editionDate"])
+    return page_shell("譯界簡報 TransBrief｜台灣區與國際區新聞｜每日更新","台灣區與國際區中英文新聞，附在地與台灣影響。",body,"home","/",data["editionDate"])
 
 def render_zone(data: dict, zone: str) -> str:
     tw,intl=split_zones(data["newsList"]); items=tw if zone=="taiwan" else intl
