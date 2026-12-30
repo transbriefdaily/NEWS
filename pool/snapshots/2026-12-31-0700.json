@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T07:33:49.027926+08:00",
+ "generated_at": "2026-12-31T07:35:02.168784+08:00",
  "date": "2026-12-31",
  "slot": "0700",
  "accepted": true,
@@ -1223,7 +1223,7 @@
    "url": "https://www.mod.go.jp/js/pdf/2027/p20270100_01e.pdf",
    "description": "",
    "author": "",
-   "publishedAt": "2026-12-31T07:34:31.449588+08:00",
+   "publishedAt": "2026-12-31T07:35:40.414623+08:00",
    "fingerprint": "url:https://www.mod.go.jp/js/pdf/2027/p20270100_01e.pdf",
    "is_update": false,
    "zone": "international",
@@ -2768,7 +2768,7 @@
     "source_id": "tw_ey",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2136,
+    "latency_ms": 1253,
     "latest_published_at": "2026-12-30T18:10:36+08:00",
     "error": "",
     "stale": false
@@ -2777,7 +2777,7 @@
     "source_id": "nasa",
     "status": "ok",
     "count": 4,
-    "latency_ms": 71,
+    "latency_ms": 230,
     "latest_published_at": "2026-12-31T04:20:27+08:00",
     "error": "",
     "stale": false
@@ -2786,7 +2786,7 @@
     "source_id": "state_dept",
     "status": "ok",
     "count": 5,
-    "latency_ms": 117,
+    "latency_ms": 128,
     "latest_published_at": "2026-12-31T03:56:44+08:00",
     "error": "",
     "stale": false
@@ -2795,7 +2795,7 @@
     "source_id": "noaa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 217,
+    "latency_ms": 184,
     "latest_published_at": "2026-12-30T00:26:57+08:00",
     "error": "",
     "stale": false
@@ -2804,7 +2804,7 @@
     "source_id": "dol",
     "status": "ok",
     "count": 5,
-    "latency_ms": 105,
+    "latency_ms": 121,
     "latest_published_at": "2026-12-30T20:00:00+08:00",
     "error": "",
     "stale": false
@@ -2813,7 +2813,7 @@
     "source_id": "govuk",
     "status": "ok",
     "count": 5,
-    "latency_ms": 35,
+    "latency_ms": 156,
     "latest_published_at": "2026-12-31T06:40:37+08:00",
     "error": "",
     "stale": false
@@ -2822,7 +2822,7 @@
     "source_id": "eu_commission",
     "status": "ok",
     "count": 5,
-    "latency_ms": 369,
+    "latency_ms": 508,
     "latest_published_at": "2026-12-30T07:00:00+08:00",
     "error": "",
     "stale": false
@@ -2831,7 +2831,7 @@
     "source_id": "global_voices",
     "status": "ok",
     "count": 5,
-    "latency_ms": 3029,
+    "latency_ms": 1345,
     "latest_published_at": "2026-12-31T04:13:00+08:00",
     "error": "",
     "stale": false
@@ -2840,7 +2840,7 @@
     "source_id": "beehive",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1507,
+    "latency_ms": 1341,
     "latest_published_at": "2026-12-30T23:59:05+08:00",
     "error": "",
     "stale": false
@@ -2849,7 +2849,7 @@
     "source_id": "moea",
     "status": "ok",
     "count": 5,
-    "latency_ms": 582,
+    "latency_ms": 199,
     "latest_published_at": "2026-12-30T17:30:00+08:00",
     "error": "",
     "stale": false
@@ -2858,7 +2858,7 @@
     "source_id": "moa",
     "status": "ok",
     "count": 4,
-    "latency_ms": 1598,
+    "latency_ms": 1014,
     "latest_published_at": "2026-12-30T00:00:00+08:00",
     "error": "",
     "stale": false
@@ -2867,7 +2867,7 @@
     "source_id": "nstc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2334,
+    "latency_ms": 963,
     "latest_published_at": "2026-12-22T15:00:00+08:00",
     "error": "",
     "stale": true
@@ -2876,7 +2876,7 @@
     "source_id": "mol",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2069,
+    "latency_ms": 1546,
     "latest_published_at": "2026-12-31T01:28:23+08:00",
     "error": "",
     "stale": false
@@ -2885,7 +2885,7 @@
     "source_id": "mohw",
     "status": "ok",
     "count": 5,
-    "latency_ms": 3380,
+    "latency_ms": 1677,
     "latest_published_at": "2026-12-30T14:47:00+08:00",
     "error": "",
     "stale": false
@@ -2894,7 +2894,7 @@
     "source_id": "moe",
     "status": "ok",
     "count": 5,
-    "latency_ms": 4132,
+    "latency_ms": 4647,
     "latest_published_at": "2026-12-30T10:12:00+08:00",
     "error": "",
     "stale": false
@@ -2903,7 +2903,7 @@
     "source_id": "motc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2564,
+    "latency_ms": 1939,
     "latest_published_at": "2026-12-19T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -2912,7 +2912,7 @@
     "source_id": "moi",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1149,
+    "latency_ms": 580,
     "latest_published_at": "2026-12-30T13:36:00+08:00",
     "error": "",
     "stale": false
@@ -2921,7 +2921,7 @@
     "source_id": "fsc",
     "status": "empty",
     "count": 0,
-    "latency_ms": 1171,
+    "latency_ms": 827,
     "latest_published_at": "",
     "error": "",
     "stale": false
@@ -2930,7 +2930,7 @@
     "source_id": "cbc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2331,
+    "latency_ms": 1763,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2939,7 +2939,7 @@
     "source_id": "cdc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2739,
+    "latency_ms": 2010,
     "latest_published_at": "2026-12-30T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2948,7 +2948,7 @@
     "source_id": "mof",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2396,
+    "latency_ms": 1241,
     "latest_published_at": "2026-12-30T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2957,7 +2957,7 @@
     "source_id": "cwa",
     "status": "ok",
     "count": 3,
-    "latency_ms": 8066,
+    "latency_ms": 14170,
     "latest_published_at": "2026-12-31T05:41:19+08:00",
     "error": "",
     "stale": false
@@ -2966,8 +2966,8 @@
     "source_id": "japan_mod",
     "status": "ok",
     "count": 5,
-    "latency_ms": 173,
-    "latest_published_at": "2026-12-31T07:34:31.449588+08:00",
+    "latency_ms": 282,
+    "latest_published_at": "2026-12-31T07:35:40.414623+08:00",
     "error": "",
     "stale": false
    },
@@ -2975,7 +2975,7 @@
     "source_id": "boca",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2183,
+    "latency_ms": 1377,
     "latest_published_at": "2026-12-30T13:03:00+08:00",
     "error": "",
     "stale": false
@@ -2984,7 +2984,7 @@
     "source_id": "jma",
     "status": "ok",
     "count": 5,
-    "latency_ms": 318,
+    "latency_ms": 682,
     "latest_published_at": "2026-12-31T07:19:33+08:00",
     "error": "",
     "stale": false
@@ -2993,7 +2993,7 @@
     "source_id": "mlit",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1198,
+    "latency_ms": 391,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -3002,7 +3002,7 @@
     "source_id": "mhlw",
     "status": "ok",
     "count": 5,
-    "latency_ms": 500,
+    "latency_ms": 489,
     "latest_published_at": "2026-12-28T14:30:00+08:00",
     "error": "",
     "stale": false
@@ -3011,7 +3011,7 @@
     "source_id": "caa_jp",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1219,
+    "latency_ms": 816,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -3020,7 +3020,7 @@
     "source_id": "ecdc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 229,
+    "latency_ms": 315,
     "latest_published_at": "2026-12-17T00:59:42+08:00",
     "error": "",
     "stale": true
@@ -3029,7 +3029,7 @@
     "source_id": "fda",
     "status": "ok",
     "count": 5,
-    "latency_ms": 181,
+    "latency_ms": 201,
     "latest_published_at": "2026-12-30T00:35:00+08:00",
     "error": "",
     "stale": false
@@ -3038,7 +3038,7 @@
     "source_id": "cpsc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 620,
+    "latency_ms": 238,
     "latest_published_at": "2026-12-17T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -3047,7 +3047,7 @@
     "source_id": "fsa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 474,
+    "latency_ms": 751,
     "latest_published_at": "2026-12-30T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -3056,7 +3056,7 @@
     "source_id": "treasury",
     "status": "ok",
     "count": 5,
-    "latency_ms": 108,
+    "latency_ms": 98,
     "latest_published_at": "2026-12-30T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -3065,7 +3065,7 @@
     "source_id": "mof_jp",
     "status": "ok",
     "count": 5,
-    "latency_ms": 612,
+    "latency_ms": 333,
     "latest_published_at": "2026-12-30T18:00:00+08:00",
     "error": "",
     "stale": false
@@ -3074,7 +3074,7 @@
     "source_id": "ecb",
     "status": "ok",
     "count": 5,
-    "latency_ms": 372,
+    "latency_ms": 806,
     "latest_published_at": "2026-12-24T15:00:00+08:00",
     "error": "",
     "stale": true
@@ -3083,7 +3083,7 @@
     "source_id": "eea",
     "status": "ok",
     "count": 5,
-    "latency_ms": 523,
+    "latency_ms": 850,
     "latest_published_at": "2026-12-18T17:00:00+08:00",
     "error": "",
     "stale": true
@@ -3092,7 +3092,7 @@
     "source_id": "dfe",
     "status": "ok",
     "count": 5,
-    "latency_ms": 27,
+    "latency_ms": 243,
     "latest_published_at": "2026-12-23T00:42:57+08:00",
     "error": "",
     "stale": true
@@ -3110,7 +3110,7 @@
     "source_id": "nsf",
     "status": "ok",
     "count": 5,
-    "latency_ms": 136,
+    "latency_ms": 108,
     "latest_published_at": "2026-12-11T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -3119,7 +3119,7 @@
     "source_id": "jp_sports",
     "status": "ok",
     "count": 2,
-    "latency_ms": 1375,
+    "latency_ms": 580,
     "latest_published_at": "2026-12-17T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -3128,7 +3128,7 @@
     "source_id": "bunka",
     "status": "ok",
     "count": 5,
-    "latency_ms": 897,
+    "latency_ms": 479,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -3137,7 +3137,7 @@
     "source_id": "bpa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 591,
+    "latency_ms": 668,
     "latest_published_at": "2026-12-28T19:45:35+08:00",
     "error": "",
     "stale": false
@@ -3166,6 +3166,6 @@
   },
   "missing_categories": [],
   "inventory_total": 0,
-  "freshest_published_at": "2026-12-31T07:34:31.449588+08:00"
+  "freshest_published_at": "2026-12-31T07:35:40.414623+08:00"
  }
 }
