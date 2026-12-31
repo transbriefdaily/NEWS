@@ -297,7 +297,15 @@ class StagedPublishTests(unittest.TestCase):
         self.assertIn("預排發布切換", log)
         status = subprocess.run(["git", "status", "--porcelain"], cwd=self.root,
                                 capture_output=True, text=True).stdout
-        self.assertEqual(status.strip(), "")
+        # 切換 commit 之外只剩切換紀錄未進版控（設計書 v2：紀錄由
+        # workflow 保存步驟獨立提交，不混進切換 commit 本身）。
+        self.assertEqual(status.strip(), "?? edition_records/")
+        records = list((self.root / "edition_records").glob("*-switch.json"))
+        self.assertEqual(len(records), 1)
+        record = json.loads(records[0].read_text(encoding="utf-8"))
+        self.assertEqual(record["kind"], "switch")
+        self.assertTrue(record["switched"])
+        self.assertFalse(record["dryRun"])
 
     # ---------------------------------------------------------- 資料目錄覆寫
 

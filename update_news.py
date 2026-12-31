@@ -144,12 +144,13 @@ if _DATA_DIR_OVERRIDE:
 # 內部暫存區（2026-12-28 站主拍板）：被編輯驗證擋下的稿子不再憑空
 # 消失，存進 holding/holding.json（網站建置不讀、讀者看不到），之後
 # 版次的換選與人工組版可撈回（撈回仍須過完整驗證才准刊）。
-# 保留上限：只留最近 HOLDING_RETENTION_DAYS 天、總量最多
-# HOLDING_MAX_ENTRIES 則，舊的先淘汰；已刊過的稿子不進暫存。
+# 保留上限：savedAt 起算 48 小時（2026-12-31 設計書 v2 改實算，
+# 不用日期相減）、總量最多 HOLDING_MAX_ENTRIES 則，舊的先淘汰；
+# 已刊過的稿子不進暫存。
 HOLDING_DIR = ROOT_DIR / "holding"
 HOLDING_JSON_PATH = HOLDING_DIR / "holding.json"
 HOLDING_MAX_ENTRIES = 60
-HOLDING_RETENTION_DAYS = 3
+HOLDING_RETENTION_HOURS = 48
 # 暫存原因類別（2026-12-29 早驗 v2 修訂）：composition_overflow＝配比
 # 擠掉、稿本身合格，可直接撈回；evidence_hollow＝證據／路徑問題，
 # 撈回仍會被同一套驗證擋下，禁止直接撈回（load_holding_candidates
@@ -158,6 +159,46 @@ HOLDING_RETENTION_DAYS = 3
 HOLDING_CLASS_COMPOSITION = "composition_overflow"
 HOLDING_CLASS_EVIDENCE = "evidence_hollow"
 EARLY_EVIDENCE_REASON = "early_evidence_hollow"
+
+# 出刊紀錄與持久化包（2026-12-31 設計書 v2）：每版一檔獨立紀錄，
+# 目錄錨在 repo 根目錄（與 holding 同層級；準備模式下同樣落在根目錄
+# 工作區，由 workflow 保存步驟收送，不進 pending 待發成品）。
+EDITION_RECORDS_DIR = ROOT_DIR / "edition_records"
+
+# 單則淘汰原因代碼（設計書 v2 設計二 (a)）：新條目一律帶碼，判定與
+# 統計只看代碼；reasonClass 改由代碼對映產生（相容欄位）。
+# 多重原因時只記優先順序最高者（先擋先記、硬性失效優先、配比最後）。
+REASON_CODE_PRIORITY = (
+    "DUPLICATE", "STALE", "SRC_DEAD", "LINK_DEAD", "MODEL_FORMAT",
+    "ZH_FIELD", "EN_FIELD", "CAT_MISMATCH", "EVIDENCE",
+    "CAT_OVER", "SRC_OVER", "ZERO_OVER", "OTHER",
+)
+REASON_CODES = frozenset(REASON_CODE_PRIORITY)
+# 代碼 → reasonClass 對映：證據類歸 evidence_hollow（禁直接撈回），
+# 其餘（含配比類與欄位類）歸 composition_overflow。
+_REASON_CODE_CLASS = {code: HOLDING_CLASS_COMPOSITION
+                      for code in REASON_CODE_PRIORITY}
+_REASON_CODE_CLASS["EVIDENCE"] = HOLDING_CLASS_EVIDENCE
+
+# 整版失敗代碼（設計書 v2 設計二 (b)）：整版中止不產生單則淘汰
+# 紀錄，改在該版紀錄檔記 editionFailureCode。
+EDITION_FAILURE_CODES = frozenset({
+    "CONTINENT_FAIL", "COUNT_BELOW_FLOOR", "VALIDATION_FAIL",
+    "EXCEPTION_ABORT", "PYTHON_NOT_STARTED", "RECORD_WRITE_FAILED",
+})
+
+# 階段耗時鍵集合（設計書 v2 設計三）：固定六段，不增減。
+STAGE_TIMING_KEYS = (
+    "fetch", "writing", "earlyCheckRescue", "validation", "build",
+    "publish",
+)
+
+# holding 生命週期事件（EXPIRED）：save_to_holding 清理時 append，
+# main() 收尾時收進該版紀錄檔（只記在紀錄、不另存檔）。
+HOLDING_LIFECYCLE_EVENTS: list[dict[str, Any]] = []
+# 寫稿層逐則攔截紀錄（_normalized_model_story 擋下時 append），
+# main() 收尾時收進該版紀錄的淘汰清單。
+WRITING_REJECTIONS: list[dict[str, Any]] = []
 
 # 國際區「與台灣關係 0 分」則數上限：validate_editorial_set 用 3
 # （站主定案維持 3）；redesign_rules.publish_gate 另有上限 2，
@@ -2372,14 +2413,22 @@ def _normalized_model_story(
     """
     derived_source_id = str(src.get("sourceId") or src.get("id") or "").strip()
     if not derived_source_id or _derived_zone(src) != zone:
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "MODEL_FORMAT")
         return None
     supplied_source_id = str(item.get("sourceId") or "").strip()
     if supplied_source_id and supplied_source_id != derived_source_id:
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "MODEL_FORMAT")
         return None
     supplied_zone = str(item.get("zone") or "").strip()
     if supplied_zone and supplied_zone != zone:
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "MODEL_FORMAT")
         return None
     if not _impact_is_valid(item.get("impact"), zone):
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "EVIDENCE")
         return None
     # 與台灣關係分數（2026-12-28 站主定案）：國際稿寫稿當下必須由同
     # 一次 Gemini 輸出帶 taiwanScore（0–3），且須與 impact 一致
@@ -2389,12 +2438,22 @@ def _normalized_model_story(
     if zone == "international":
         score = item.get("taiwanScore")
         if not _valid_taiwan_score(score):
+            _note_writing_rejection(
+                derived_source_id, str(item.get("title") or ""),
+                "MODEL_FORMAT")
             return None
         impact_kind = str(item["impact"]["kind"]).strip()
         if (impact_kind == "none") != (score == 0):
+            _note_writing_rejection(
+                derived_source_id, str(item.get("title") or ""),
+                "MODEL_FORMAT")
             return None
     for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
         if not str(item.get(field) or "").strip():
+            _note_writing_rejection(
+                derived_source_id, str(item.get("title") or ""),
+                "ZH_FIELD" if field in ("title", "summary", "zhContent")
+                else "EN_FIELD")
             return None
     # 中文標題混英文字串（2026-12-30 站主核准 B 案）：與 publish_gate
     # 共用 redesign_rules.zh_title_latin_run 同一條規則，寫稿出生就
@@ -2409,11 +2468,17 @@ def _normalized_model_story(
             f"INFO: 寫稿攔截：來源 {derived_source_id} 中文標題混英文字串"
             f"「{_latin_run}」，本則不採用",
             flush=True)
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "ZH_FIELD")
         return None
     importance = item.get("importance")
     if isinstance(importance, bool) or not isinstance(importance, int):
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "MODEL_FORMAT")
         return None
     if not 1 <= importance <= 5:
+        _note_writing_rejection(derived_source_id,
+                                str(item.get("title") or ""), "MODEL_FORMAT")
         return None
 
     normalized = dict(item)
@@ -3678,6 +3743,125 @@ def _story_key(story: dict[str, Any]) -> tuple[str, str]:
     )
 
 
+def _parse_saved_at(entry: dict[str, Any]) -> dt.datetime | None:
+    """解析 holding 條目的存入時間；savedAt 缺失時以 editionDate
+    當日 00:00（台北）回退；都解析不出回傳 None（視為無法判定）。
+
+    savedAt 有值卻無法解析、或兩個欄位都無法解析時，記一筆
+    INVALID_SAVED_AT 告警（只 log、不刪條目）：這類條目在保留期
+    判定上保守不淘汰（_holding_entry_expired 回 False），靠告警
+    讓人工查得到，不讓壞資料靜默永久留存（外評 ChatGPT P2-1）。
+    """
+    raw = str(entry.get("savedAt") or "")
+    if raw:
+        try:
+            parsed = dt.datetime.fromisoformat(raw)
+        except ValueError:
+            parsed = None
+        if parsed is not None:
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=TZ_TPE)
+            return parsed
+        print(
+            f"WARN: INVALID_SAVED_AT：暫存條目 savedAt 無法解析"
+            f"（{raw!r}），改以 editionDate 回退判定、不刪除",
+            flush=True)
+    try:
+        day = dt.date.fromisoformat(str(entry.get("editionDate") or ""))
+    except ValueError:
+        print(
+            "WARN: INVALID_SAVED_AT：暫存條目 savedAt 與 editionDate "
+            "都無法解析，保留不淘汰（請人工檢查）",
+            flush=True)
+        return None
+    return dt.datetime(day.year, day.month, day.day, tzinfo=TZ_TPE)
+
+
+def _holding_entry_expired(entry: dict[str, Any], now: dt.datetime) -> bool:
+    """48 小時實算（設計書 v2）：now − savedAt > 48h 才算到期；
+    恰滿 48:00 仍保留。時間無法解析時保守不淘汰（不誤殺）。"""
+    saved = _parse_saved_at(entry)
+    if saved is None:
+        return False
+    return (now - saved) > dt.timedelta(hours=HOLDING_RETENTION_HOURS)
+
+
+def _note_holding_expired(entry: dict[str, Any], now: dt.datetime) -> None:
+    """holding 條目到期淘汰時記一筆 EXPIRED 生命週期事件（只進
+    該版出刊紀錄，不另存檔、不算淘汰碼）。"""
+    story = entry.get("story") if isinstance(entry.get("story"), dict) else {}
+    title = story.get("title") if isinstance(story.get("title"), dict) else {}
+    HOLDING_LIFECYCLE_EVENTS.append({
+        "event": "EXPIRED",
+        "storyId": str(story.get("id") or ""),
+        "sourceId": str(story.get("sourceId") or ""),
+        "titleZh": str(title.get("zh") or ""),
+        "savedAt": str(entry.get("savedAt") or ""),
+        "expiredAt": now.isoformat(timespec="seconds"),
+    })
+
+
+def reason_class_for_code(reason_code: str | None) -> str:
+    """由單則淘汰代碼對映 reasonClass（相容欄位）；未知代碼保守
+    歸 composition_overflow（不誤殺可回收的好稿）。"""
+    if not reason_code:
+        return HOLDING_CLASS_COMPOSITION
+    return _REASON_CODE_CLASS.get(str(reason_code),
+                                  HOLDING_CLASS_COMPOSITION)
+
+
+def pick_reason_code(codes: list[str]) -> str | None:
+    """多重原因取優先順序最高者（REASON_CODE_PRIORITY）；空回 None。"""
+    valid = [c for c in codes if c in REASON_CODES]
+    if not valid:
+        return None
+    return min(valid, key=REASON_CODE_PRIORITY.index)
+
+
+def holding_retrieve_enabled() -> bool:
+    """暫存撈回開關（設計書 v2，站主 B 拍板）：環境變數
+    TRANSBRIEF_HOLDING_RETRIEVE 明示啟用才開，預設關閉。
+    關閉時 main 流程不得把 holding 候選併入備選池。"""
+    return os.environ.get(
+        "TRANSBRIEF_HOLDING_RETRIEVE", "").strip().lower() in (
+            "1", "true", "yes", "on")
+
+
+def records_fail_test_active() -> bool:
+    """故意失敗測試開關（設計書 v2）：雙重條件——環境變數
+    TRANSBRIEF_RECORDS_FAIL_TEST=1，且 GITHUB_REF 存在且不是
+    main（外評 ChatGPT P2-3：只封 main 不夠，ref 缺失時也不該
+    啟用）。在 main 上誤設變數時拒絕啟用並印警告，主流程照常。"""
+    if os.environ.get("TRANSBRIEF_RECORDS_FAIL_TEST", "").strip() != "1":
+        return False
+    ref = os.environ.get("GITHUB_REF", "").strip()
+    if not ref:
+        print(
+            "WARN: TRANSBRIEF_RECORDS_FAIL_TEST 已設定但 GITHUB_REF "
+            "不存在，拒絕啟用（無法證明不在 main 上），主流程照常。",
+            flush=True)
+        return False
+    if ref == "refs/heads/main":
+        print(
+            "WARN: TRANSBRIEF_RECORDS_FAIL_TEST 在 main 上拒絕啟用"
+            "（故意失敗測試只准在分支上跑），主流程照常運行。",
+            flush=True)
+        return False
+    return True
+
+
+def _note_writing_rejection(source_id: str, title_zh: str,
+                            reason_code: str) -> None:
+    """寫稿層逐則攔截紀錄：收進該版出刊紀錄的淘汰清單。"""
+    WRITING_REJECTIONS.append({
+        "storyId": "",
+        "sourceId": str(source_id or ""),
+        "titleZh": str(title_zh or ""),
+        "stage": "writing",
+        "reasonCode": reason_code,
+    })
+
+
 def load_holding() -> list[dict[str, Any]]:
     """讀取內部暫存區（holding/holding.json）；不存在或壞檔回傳 []。"""
     try:
@@ -3719,19 +3903,25 @@ def save_to_holding(
     slot: str,
     now: dt.datetime,
     reason_class: str | None = None,
+    reason_code: str | None = None,
 ) -> int:
     """把被驗證擋下的發布格式稿件存進內部暫存區，連同被擋原因。
 
-    每則存 {savedAt, editionDate, slot, reason, reasonClass, story}。
-    reasonClass 未明示時由 _holding_reason_class 依 reason 文字判定。
-    去重：已刊過（news.json／archive 有同 sourceId+url）的不進、
-    暫存內已有的不重複進。保留上限：只留最近
-    HOLDING_RETENTION_DAYS 天、總量最多 HOLDING_MAX_ENTRIES 則
-    （舊的先淘汰）。回傳實際新增則數。
+    每則存 {savedAt, editionDate, slot, reason, reasonClass, story}；
+    呼叫端有給 reason_code（設計書 v2 單則淘汰代碼）時另存
+    reasonCode，且 reasonClass 改由代碼對映產生（呼叫端明示
+    reason_class 時以明示為準）。去重：已刊過（news.json／archive
+    有同 sourceId+url）的不進、暫存內已有的不重複進。保留上限：
+    savedAt 起算 48 小時實算（到期記 EXPIRED 生命週期事件）、
+    總量最多 HOLDING_MAX_ENTRIES 則（舊的先淘汰）。
+    回傳實際新增則數。
     暫存是保命機制，不能反過來擋出刊流程：任何失敗只印 WARN。
     """
     if reason_class is None:
-        reason_class = _holding_reason_class(reason)
+        if reason_code:
+            reason_class = reason_class_for_code(reason_code)
+        else:
+            reason_class = _holding_reason_class(reason)
     try:
         entries = load_holding()
         published = _published_story_keys()
@@ -3747,21 +3937,28 @@ def save_to_holding(
             key = _story_key(story)
             if not key[0] or not key[1] or key in published or key in known:
                 continue
-            entries.append({
+            new_entry: dict[str, Any] = {
                 "savedAt": now.isoformat(timespec="seconds"),
                 "editionDate": today_str,
                 "slot": slot,
                 "reason": str(reason),
                 "reasonClass": reason_class,
                 "story": story,
-            })
+            }
+            if reason_code:
+                new_entry["reasonCode"] = str(reason_code)
+            entries.append(new_entry)
             known.add(key)
             added += 1
-        cutoff = (now.date() - dt.timedelta(days=HOLDING_RETENTION_DAYS)).isoformat()
-        entries = [
-            entry for entry in entries
-            if isinstance(entry, dict) and str(entry.get("editionDate") or "") >= cutoff
-        ]
+        kept_entries: list[dict[str, Any]] = []
+        for entry in entries:
+            if not isinstance(entry, dict):
+                continue
+            if _holding_entry_expired(entry, now):
+                _note_holding_expired(entry, now)
+                continue
+            kept_entries.append(entry)
+        entries = kept_entries
         if len(entries) > HOLDING_MAX_ENTRIES:
             entries = entries[-HOLDING_MAX_ENTRIES:]
         atomic_write_json(HOLDING_JSON_PATH, entries)
@@ -3777,19 +3974,24 @@ def save_to_holding(
         return 0
 
 
-def load_holding_candidates(today_str: str) -> list[dict[str, Any]]:
+def load_holding_candidates(
+    today_str: str, now: dt.datetime | None = None,
+) -> list[dict[str, Any]]:
     """撈回候選：保留期內、未刊過的暫存稿（發布格式）。
 
     供之後版次的換選與人工組版使用；撈回不刪除，真正刊出後由
     consume_holding 移除。撈回的稿子仍須過完整驗證才准刊。
     reasonClass == evidence_hollow 的條目禁止直接撈回（撈回仍會被
     同一套驗證擋下、只會空轉）；無此欄位的舊條目視為可撈回。
+    保留期以 savedAt 實算 48 小時（設計書 v2）；now 未給時以
+    today_str 當日 00:00（台北）為基準時刻。
     """
-    try:
-        current = dt.date.fromisoformat(today_str)
-    except ValueError:
-        return []
-    cutoff = (current - dt.timedelta(days=HOLDING_RETENTION_DAYS)).isoformat()
+    if now is None:
+        try:
+            day = dt.date.fromisoformat(today_str)
+        except ValueError:
+            return []
+        now = dt.datetime(day.year, day.month, day.day, tzinfo=TZ_TPE)
     published = _published_story_keys()
     candidates: list[dict[str, Any]] = []
     for entry in load_holding():
@@ -3797,7 +3999,7 @@ def load_holding_candidates(today_str: str) -> list[dict[str, Any]]:
             continue
         if entry.get("reasonClass") == HOLDING_CLASS_EVIDENCE:
             continue
-        if str(entry.get("editionDate") or "") < cutoff:
+        if _holding_entry_expired(entry, now):
             continue
         story = entry.get("story")
         if not isinstance(story, dict):
@@ -4775,6 +4977,7 @@ def _attempt_rescue(
     validation_error: str,
     supplement_attempted: bool,
     path_label: str,
+    elimination_stage: str = "validation",
 ) -> tuple[dict[str, Any] | None, bool, list[dict[str, Any]]]:
     """既有救援鏈（換選 → 定點補稿 → 再換選），早驗與終驗共用。
 
@@ -4882,11 +5085,25 @@ def _attempt_rescue(
         except RuntimeError as exc:
             print(f"INFO: 換選後仍未通過完整驗證：{exc}")
         else:
+            # 配比代碼決策點直給（Phase B 接線）：換出稿是因國際區
+            # 0 分（無台灣影響）超額被換選淘汰，決策當下即定碼
+            # ZERO_OVER，不再靠事後重判。淘汰條目隨 outcome 回傳，
+            # 由呼叫端收進出刊紀錄（本函式無 ctx）。
             save_to_holding(
                 swapped_out,
                 reason=f"換選落選：國際區 0 分過多（原擋版原因：{validation_error}）",
+                reason_code="ZERO_OVER",
                 today_str=today_str,
                 slot=edition_ops.slot_for_hour(now.hour), now=now)
+            try:
+                swapped_out_entries = [
+                    _elimination_entry(s, elimination_stage, "ZERO_OVER")
+                    for s in swapped_out]
+            except Exception as exc:  # 紀錄接線不擋救援主路徑
+                print(
+                    f"WARN: 換選淘汰紀錄接線失敗"
+                    f"（不影響出刊流程）：{exc}", flush=True)
+                swapped_out_entries = []
             print(
                 f"INFO: 換選成功：換出 {len(swapped_out)} 則 0 分國際稿"
                 f"（換入 {len(swapped_in)} 則有台灣關係稿、"
@@ -4896,6 +5113,7 @@ def _attempt_rescue(
             return ({
                 "stories": candidate_set,
                 "stock_used_ids": candidate_stock_ids,
+                "swapped_out_entries": swapped_out_entries,
                 "reselect_record": {
                     "swappedOut": [str(s.get("sourceId") or "") for s in swapped_out],
                     "swappedIn": [str(s.get("sourceId") or "") for s in swapped_in],
@@ -4964,16 +5182,195 @@ def _try_drop_defective(
     return None
 
 
-def main() -> int:
+def _elimination_entry(story: dict[str, Any], stage: str,
+                       reason_code: str) -> dict[str, Any]:
+    """出刊紀錄的單則淘汰條目：哪一則、哪一關、什麼原因碼。"""
+    title = story.get("title") if isinstance(story.get("title"), dict) else {}
+    return {
+        "storyId": str(story.get("id") or ""),
+        "sourceId": str(story.get("sourceId") or ""),
+        "titleZh": str(title.get("zh") or ""),
+        "stage": stage,
+        "reasonCode": reason_code,
+    }
+
+
+def _extend_eliminations(ctx: dict[str, Any], entries: Any) -> None:
+    """把淘汰條目收進本版紀錄的例外隔離（外評 Claude P1）：紀錄
+    接線是旁路，_elimination_entry／_gate_defect_code 等紀錄相關
+    呼叫出任何例外都只印 WARN、不得穿透主流程（比照
+    save_to_holding 的隔離模式）——紀錄壞掉不能倒出刊。"""
+    try:
+        ctx["eliminations"].extend(entries)
+    except Exception as exc:
+        print(f"WARN: 淘汰紀錄接線失敗（不影響出刊流程）：{exc}",
+              flush=True)
+
+
+def _gate_defect_code(story: dict[str, Any]) -> str:
+    """以 publish_gate 同一套確定性判準判定單則缺陷碼（剔除降量用）。
+
+    定位（Phase B 核對結論）：本函式是 fallback——配比類決策點
+    已改為在原決策處直接帶碼（CAT_OVER／SRC_OVER／ZERO_OVER，
+    見 _composition_block_code 與換選存入點）；只有剔除降量這種
+    「gate 只給全版錯誤、沒有逐則結構化原因」的出口，才用本
+    函式事後重判單則缺陷碼。重判與真實原因可能有落差，統計解讀
+    時須把本路徑產生的碼與決策點直給的碼分開看。
+
+    不讀自由文字：逐項重跑 gate 對單則的檢查（網址、中文標題
+    拉丁字串、英文欄位混中文、類別、impact 有效性），依
+    REASON_CODE_PRIORITY 取最高者；都查不出回 OTHER。
+    """
+    codes: list[str] = []
+    url = str(story.get("url")
+              or (story.get("source") or {}).get("url") or "")
+    if not url.startswith("https://"):
+        codes.append("LINK_DEAD")
+    from redesign_rules import CATEGORIES, zh_title_latin_run
+
+    title = story.get("title") if isinstance(story.get("title"), dict) else {}
+    if zh_title_latin_run(title.get("zh")):
+        codes.append("ZH_FIELD")
+    content = story.get("content") if isinstance(
+        story.get("content"), dict) else {}
+    if re.search(r"[\u4e00-\u9fff]", str(content.get("en") or "")):
+        codes.append("EN_FIELD")  # 英文欄位混中文字元
+    category = story.get("category") if isinstance(
+        story.get("category"), dict) else {}
+    if str(category.get("zh") or "") not in CATEGORIES:
+        codes.append("CAT_MISMATCH")
+    if not _impact_is_valid(story.get("impact"), zone_of_story(story)):
+        codes.append("EVIDENCE")
+    return pick_reason_code(codes) or "OTHER"
+
+
+# 配比擋版的錯誤原文標記 → 單則淘汰代碼（與 redesign_rules 的
+# publish_gate／zone_concentration_errors 原文對齊；原文若改版，
+# 這裡要跟著改，tests/test_edition_records 有對照測試）。
+_COMPOSITION_CODE_MARKERS = (
+    ("分類集中度過高", "CAT_OVER"),
+    ("來源集中度過高", "SRC_OVER"),
+    ("無台灣影響", "ZERO_OVER"),
+)
+
+
+def _composition_block_code(validation_error: Any,
+                            gate_errors: Any = ()) -> str | None:
+    """整版被配比擋下時，依擋版錯誤原文判定配比代碼（決策點直給）。
+
+    用在「編輯驗證擋下」整批存入點：validation_error／gate_errors
+    裡實際出現哪種配比錯誤就帶哪個碼（多種並存依
+    REASON_CODE_PRIORITY 裁決）；沒有任何配比訊號回 None（該批
+    不硬附碼，維持無碼存入）。這不是事後猜測：原文就是
+    publish_gate 在決策當下產生的擋版理由。
+    """
+    texts = [str(validation_error or "")]
+    texts.extend(str(e) for e in (gate_errors or ()))
+    codes = [code for marker, code in _COMPOSITION_CODE_MARKERS
+             if any(marker in text for text in texts)]
+    return pick_reason_code(codes)
+
+
+def _sanitize_run_part(value: str, fallback: str) -> str:
+    """run_id／attempt 淨化（外評 ChatGPT P2-6）：只准
+    [A-Za-z0-9-]，含路徑分隔符等其他字元一律視為無效、回退
+    fallback，避免環境變數被汙染時把紀錄寫到目錄外。"""
+    text = str(value or "").strip()
+    return text if re.fullmatch(r"[A-Za-z0-9-]+", text) else fallback
+
+
+def _run_id_attempt() -> tuple[str, str]:
+    """本 run 的 (run_id, attempt)，已淨化；本機缺 CI 環境變數
+    時為 (local, 1)。"""
+    return (
+        _sanitize_run_part(os.environ.get("GITHUB_RUN_ID", ""), "local"),
+        _sanitize_run_part(os.environ.get("GITHUB_RUN_ATTEMPT", ""), "1"),
+    )
+
+
+def _edition_record_filename(ctx: dict[str, Any]) -> str:
+    """紀錄檔名（設計書 v2）：<日期>-<時段HHMM>-r<run_id>-a<attempt>.json；
+    本機缺 CI 環境變數時 run_id 記 local、attempt 記 1。"""
+    run_id, attempt = _run_id_attempt()
+    slot_hhmm = str(ctx["slot"]).replace(":", "")
+    return f"{ctx['todayStr']}-{slot_hhmm}-r{run_id}-a{attempt}.json"
+
+
+def _stage_timings_snapshot(
+        ctx: dict[str, Any]) -> dict[str, float | None]:
+    """stageTimings 快照（schema 固定六鍵，外評合成結論）：跑完
+    的階段記實際秒數（一位小數，可為 0.0＝已執行但取整為 0），
+    未執行到的階段一律記 None——六鍵永遠齊全，讀者不需猜缺鍵
+    是「沒跑」還是「漏記」。"""
+    marks: dict[str, float] = ctx["stageMarks"]
+    timings: dict[str, float | None] = {}
+    prev = float(ctx["startedMonotonic"])
+    for key in STAGE_TIMING_KEYS:
+        if key in marks:
+            timings[key] = round(marks[key] - prev, 1)
+            prev = marks[key]
+        else:
+            timings[key] = None
+    return timings
+
+
+def _finalize_edition_record(ctx: dict[str, Any]) -> None:
+    """main() 的 finally：把本版紀錄寫成獨立檔（設計書 v2 設計四）。
+
+    保證範圍：一般出口（正常／降級／驗證擋下／程式例外）都寫；
+    runner 被強殺等基礎設施中斷不在此保證內（由 workflow 層
+    最小紀錄盡力補）。寫入採原子寫入，且整段再包一層例外隔離：
+    寫紀錄失敗只印警告，絕不讓主流程跟著倒（脫鉤條款）。
+    """
+    try:
+        base = ctx.get("editionRecord")
+        if isinstance(base, dict):
+            record: dict[str, Any] = dict(base)
+        else:
+            # 版在組版完成前就結束（保留上一版／停發／例外）：完整
+            # editionRecord 從未產生，寫最小但誠實的紀錄——事後要
+            # 查得到「哪一版、倒在哪一關、什麼整版碼」。
+            record = {
+                "date": ctx["todayStr"], "slot": ctx["slot"],
+                "updatedAt": ctx["now"].isoformat(timespec="seconds"),
+                "published": False, "keptPrevious": True,
+            }
+        record["stageTimings"] = _stage_timings_snapshot(ctx)
+        record["eliminations"] = (
+            list(ctx["eliminations"])
+            + WRITING_REJECTIONS[ctx["writingRejectionsStart"]:])
+        record["lifecycleEvents"] = list(
+            HOLDING_LIFECYCLE_EVENTS[ctx["lifecycleEventsStart"]:])
+        record["editionFailureCode"] = ctx.get("editionFailureCode")
+        record["outcome"] = ctx.get("outcome")
+        record["holdingRetrieveEnabled"] = bool(
+            ctx["holdingRetrieveEnabled"])
+        record["mode"] = "prepare" if _DATA_DIR_OVERRIDE else "direct"
+        record["runId"], record["runAttempt"] = _run_id_attempt()
+        # 發布（push／部署）發生在 Python 結束之後，finally 量不到：
+        # 先記 pending，由 workflow 保存步驟事後回填實際結果。
+        record["publishResult"] = "pending"
+        record["recordedAt"] = dt.datetime.now(TZ_TPE).isoformat(
+            timespec="seconds")
+        path = EDITION_RECORDS_DIR / _edition_record_filename(ctx)
+        atomic_write_json(path, record)
+        print(f"INFO: 出刊紀錄已寫入 {path}", flush=True)
+    except Exception as exc:  # 紀錄寫入失敗不擋出刊流程（脫鉤條款）
+        print(f"WARN: 出刊紀錄寫入失敗（不影響出刊流程）：{exc}",
+              flush=True)
+
+
+def _main_impl(ctx: dict[str, Any]) -> int:
     import safeguards
     if safeguards.kill_switch_on(ROOT_DIR):
         print("STOP: 一鍵停發啟動，保留上一版，不出刊。")
+        ctx["outcome"] = "kill_switch"
         return 0
-    _started = time.monotonic()
+    _started = ctx["startedMonotonic"]
     GEMINI_STATS.update({"calls": 0, "429": 0, "503": 0})
     DEDUP_STATS.update({"blocked": 0, "event_updates": 0})
-    now = dt.datetime.now(TZ_TPE)
-    today_str = now.strftime("%Y-%m-%d")
+    now = ctx["now"]
+    today_str = ctx["todayStr"]
     # 池子寫稿層（第 2 層第一步）：僅 12:00 版先試快照供稿，
     # 其餘版次與失敗時 _pool_noon_supply 回 None，走現行抓料。
     _pool_articles = _pool_noon_supply(now, today_str)
@@ -4982,6 +5379,7 @@ def main() -> int:
     else:
         articles = collect_diverse_articles()
     _pool_fp_map = _pool_fingerprint_map(articles)
+    ctx["stageMarks"]["fetch"] = time.monotonic()
     if len(articles) < ZONE_STORY_MIN * 2:
         print(
             f"INFO: 可用白名單來源只有 {len(articles)} 則，"
@@ -5053,6 +5451,14 @@ def main() -> int:
             f"（{', '.join(str(s.get('stockId') or '') for s in stock_used_stories)}）"
             "補到每區最低則數，庫存稿已照常通過全部出刊把關。"
         )
+    ctx["stageMarks"]["writing"] = time.monotonic()
+    # 故意失敗測試（設計書 v2）：寫稿完成後、驗證前強制中止，模擬
+    # 「版在中途倒掉」；開關雙重條件（見 records_fail_test_active），
+    # 正式排程永遠不會同時滿足，main 上誤設也拒絕啟用。
+    if records_fail_test_active():
+        raise RuntimeError(
+            "故意失敗測試（TRANSBRIEF_RECORDS_FAIL_TEST）："
+            "寫稿完成後、驗證前強制中止")
 
     # 彈性門檻（2026-12-26 站主批准）：每區以本時段新稿判定，目標 7 則、
     # 最低 4 則（重點版）；任一區低於 4 則才保留上一版。不再以歷史舊稿
@@ -5079,6 +5485,8 @@ def main() -> int:
             today_str=today_str,
             slot=edition_ops.slot_for_hour(now.hour), now=now)
         print("INFO: 本版路徑：分區則數不足 → 被擋稿件已存內部暫存區 → 保留上一版（沒料階梯：下一時段重新嘗試）")
+        ctx["outcome"] = "kept_previous"
+        ctx["editionFailureCode"] = "COUNT_BELOW_FLOOR"
         return 1
     if len(enriched_stories) < 14:
         print(
@@ -5095,10 +5503,24 @@ def main() -> int:
         enrich_stories(spare_items, enrich_articles, today_str, now)
         if spare_items else ([], set()))
     _main_keys = {_story_key(s) for s in enriched_stories}
-    holding_pool = [
-        story for story in load_holding_candidates(today_str)
-        if _story_key(story) not in _main_keys
-    ]
+    # 暫存撈回開關（設計書 v2，站主 B 拍板：先只存不撈）：預設
+    # 關閉——關閉時不讀撈回候選、不併入備選池，選稿行為與 holding
+    # 恆為空的現行完全一致；啟用須另案核准。
+    if holding_retrieve_enabled():
+        holding_pool = [
+            story for story in load_holding_candidates(today_str, now=now)
+            if _story_key(story) not in _main_keys
+        ]
+        print(
+            f"INFO: 暫存撈回開關開啟（TRANSBRIEF_HOLDING_RETRIEVE）："
+            f"撈回候選 {len(holding_pool)} 則併入備選池",
+            flush=True)
+    else:
+        holding_pool = []
+        print(
+            "INFO: 暫存撈回開關關閉（TRANSBRIEF_HOLDING_RETRIEVE 未啟用）："
+            f"暫存區現有 {len(load_holding())} 則，本版不撈回",
+            flush=True)
     spare_pool = spare_enriched + holding_pool
     supplement_attempted = False
     early_rescue_attempted = False
@@ -5119,8 +5541,12 @@ def main() -> int:
             save_to_holding(
                 early["held"], reason=EARLY_EVIDENCE_REASON,
                 reason_class=HOLDING_CLASS_EVIDENCE,
+                reason_code="EVIDENCE",
                 today_str=today_str,
                 slot=edition_ops.slot_for_hour(now.hour), now=now)
+            _extend_eliminations(ctx, (
+                _elimination_entry(s, "earlyCheckRescue", "EVIDENCE")
+                for s in early["held"]))
         _early_rescue_note = "未啟動"
         _composition_label = (
             "組得起來" if not early["composition_errors"] else "組不起來")
@@ -5136,8 +5562,11 @@ def main() -> int:
                 today_str=today_str, now=now,
                 validation_error="；".join(early["composition_errors"]),
                 supplement_attempted=supplement_attempted,
-                path_label="早驗配比未過")
+                path_label="早驗配比未過",
+                elimination_stage="earlyCheckRescue")
             if _outcome is not None:
+                _extend_eliminations(
+                    ctx, _outcome.get("swapped_out_entries") or [])
                 enriched_stories = _outcome["stories"]
                 _stock_used_ids = _outcome["stock_used_ids"]
                 stock_used_stories = [
@@ -5185,12 +5614,19 @@ def main() -> int:
         if isinstance(a.get("sourceIndex"), int)
     }
     if not allow_degraded:
+        _pre_repair_stories = list(enriched_stories)
         enriched_stories, _en_repair_stats = repair_english_fields(
             enriched_stories, _source_titles, today_str=today_str)
         if _en_repair_stats["dropped"]:
+            _kept_ids = {str(s.get("id") or "") for s in enriched_stories}
+            _extend_eliminations(ctx, (
+                _elimination_entry(s, "earlyCheckRescue", "EN_FIELD")
+                for s in _pre_repair_stories
+                if str(s.get("id") or "") not in _kept_ids))
             _tw_total = sum(1 for s in enriched_stories
                             if zone_of_story(s) == "taiwan")
             _intl_total = len(enriched_stories) - _tw_total
+    ctx["stageMarks"]["earlyCheckRescue"] = time.monotonic()
     validation_error: str | None = None
     impact_blocked = False
     try:
@@ -5230,8 +5666,11 @@ def main() -> int:
                 today_str=today_str, now=now,
                 validation_error=validation_error,
                 supplement_attempted=supplement_attempted,
-                path_label="驗證擋下（0 分過多）")
+                path_label="驗證擋下（0 分過多）",
+                elimination_stage="validation")
             if _outcome is not None:
+                _extend_eliminations(
+                    ctx, _outcome.get("swapped_out_entries") or [])
                 enriched_stories = _outcome["stories"]
                 _stock_used_ids = _outcome["stock_used_ids"]
                 stock_used_stories = [
@@ -5243,10 +5682,17 @@ def main() -> int:
                 # 換入的備選稿可能帶英文欄位缺陷：本版批次修補額度
                 # 已用完，只走確定性修補（來源標題備援／捨棄）；捨棄
                 # 後組不起來就視同救援未成立，照原路徑進暫存保留上一版。
+                _pre_rescue_stories = list(enriched_stories)
                 enriched_stories, _rescue_repair = repair_english_fields(
                     enriched_stories, _source_titles, today_str=today_str,
                     allow_model_call=False)
                 if _rescue_repair["dropped"]:
+                    _kept_ids = {str(s.get("id") or "")
+                                 for s in enriched_stories}
+                    _extend_eliminations(ctx, (
+                        _elimination_entry(s, "validation", "EN_FIELD")
+                        for s in _pre_rescue_stories
+                        if str(s.get("id") or "") not in _kept_ids))
                     _repair_ok = True
                     try:
                         validate_editorial_set(
@@ -5276,9 +5722,26 @@ def main() -> int:
             if _drop_result is not None:
                 enriched_stories, _dropped_stories, _drop_reasons = (
                     _drop_result)
+                # 紀錄接線例外隔離（C1）：_gate_defect_code 重判
+                # 與條目產生整段包 try，紀錄故障只印 WARN、不穿透
+                # 剔除降量主路徑（碼算不出時存入不帶碼）。
+                try:
+                    _drop_codes = [_gate_defect_code(s)
+                                   for s in _dropped_stories]
+                    _extend_eliminations(ctx, (
+                        _elimination_entry(s, "validation", code)
+                        for s, code in zip(_dropped_stories,
+                                           _drop_codes)))
+                except Exception as exc:
+                    print(
+                        f"WARN: 剔除降量淘汰紀錄接線失敗"
+                        f"（不影響出刊流程）：{exc}", flush=True)
+                    _drop_codes = []
                 save_to_holding(
                     _dropped_stories,
                     reason="剔除降量：" + "；".join(_drop_reasons),
+                    reason_code=(_drop_codes[0]
+                                 if len(set(_drop_codes)) == 1 else None),
                     today_str=today_str,
                     slot=edition_ops.slot_for_hour(now.hour), now=now)
                 stock_used_stories = [
@@ -5303,11 +5766,21 @@ def main() -> int:
             save_to_holding(
                 enriched_stories,
                 reason=f"編輯驗證擋下：{validation_error}",
+                # 配比代碼決策點直給：擋版原文含配比訊號才帶碼
+                # （分類／來源集中度、0 分超額），無訊號不硬附。
+                reason_code=_composition_block_code(
+                    validation_error, gate_errors),
                 today_str=today_str,
                 slot=edition_ops.slot_for_hour(now.hour), now=now)
             print("INFO: 本版路徑：驗證擋下 → 換選不可行或仍未過 → 被擋稿件已存內部暫存區 → 保留上一版（沒料階梯：下一時段重新嘗試／人工頂上）")
             print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+            ctx["outcome"] = "kept_previous"
+            ctx["editionFailureCode"] = (
+                "CONTINENT_FAIL"
+                if "至少要來自 3 個洲" in str(validation_error)
+                else "VALIDATION_FAIL")
             return 1
+    ctx["stageMarks"]["validation"] = time.monotonic()
 
     # 備稿餘裕警示（2026-12-29 早驗 v2 量測，只記錄、不擋版）：
     # 最終組版完成時備選池已無可用備稿——剛好湊滿，任一則出事
@@ -5328,9 +5801,14 @@ def main() -> int:
         save_to_holding(
             enriched_stories,
             reason="NASA 超過每版最多一則上限，保留上一版",
+            # 單一來源超過每版上限＝來源配比決策，決策點直給
+            # SRC_OVER（整版碼仍為 VALIDATION_FAIL，見偏離 1）。
+            reason_code="SRC_OVER",
             today_str=today_str,
             slot=edition_ops.slot_for_hour(now.hour), now=now)
         print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        ctx["outcome"] = "kept_previous"
+        ctx["editionFailureCode"] = "VALIDATION_FAIL"
         return 1
 
     # Hook and Taiwan-impact must describe THIS edition. The model
@@ -5530,6 +6008,8 @@ def main() -> int:
             f"本版 {len(enriched_stories)} 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。"
         ),
     }
+    ctx["stageMarks"]["build"] = time.monotonic()
+    ctx["editionRecord"] = news_payload["editionRecord"]
     atomic_write_json(NEWS_JSON_PATH, news_payload)
 
     archive_payload: list[dict[str, Any]] = []
@@ -5565,7 +6045,42 @@ def main() -> int:
                              today_str, now)
 
     print(f"PASS: 已更新 {NEWS_JSON_PATH}（{len(enriched_stories)} 則，時間 {news_payload['updatedAt']}）")
+    ctx["stageMarks"]["publish"] = time.monotonic()
+    ctx["outcome"] = "published"
     return 0
+
+
+def main() -> int:
+    """出刊主進入點：包一層出刊紀錄收尾（設計書 v2 設計四）。
+
+    _main_impl 的所有一般出口（正常／降級／驗證擋下保留上一版／
+    程式例外）都由 finally 寫獨立紀錄檔；未捕捉例外先標
+    EXCEPTION_ABORT 再照原樣往外拋（__main__ 的行為不變）。
+    """
+    now = dt.datetime.now(TZ_TPE)
+    ctx: dict[str, Any] = {
+        "now": now,
+        "todayStr": now.strftime("%Y-%m-%d"),
+        "slot": edition_ops.slot_for_hour(now.hour),
+        "startedMonotonic": time.monotonic(),
+        "stageMarks": {},
+        "eliminations": [],
+        "editionRecord": None,
+        "editionFailureCode": None,
+        "outcome": None,
+        "holdingRetrieveEnabled": holding_retrieve_enabled(),
+        "lifecycleEventsStart": len(HOLDING_LIFECYCLE_EVENTS),
+        "writingRejectionsStart": len(WRITING_REJECTIONS),
+    }
+    try:
+        return _main_impl(ctx)
+    except Exception:
+        if not ctx.get("editionFailureCode"):
+            ctx["editionFailureCode"] = "EXCEPTION_ABORT"
+        ctx["outcome"] = ctx.get("outcome") or "exception"
+        raise
+    finally:
+        _finalize_edition_record(ctx)
 
 
 if __name__ == "__main__":
