@@ -7,6 +7,1579 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2026-12-31T11:57:44+08:00",
+    "date": "2026-12-31",
+    "hook": "本版重點：勞動部預告修正就服法薪資揭示標準 強化求職市場透明度；老人福利機構評鑑週期延長為6年 衛福部力推減輕行政負擔；國科會延長116年度多項專案計畫與大批申請期限。",
+    "newsList": [
+      {
+        "id": "2026-12-31-1",
+        "sourceIndex": 38,
+        "sourceId": "mol",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102935/",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "勞動部預告修正就服法薪資揭示標準，將薪資公開門檻改採最新本國籍全時受僱員工全年總薪資中位數計算，並建立動態調整機制，保障求職者知情權，預計將促使企業在招聘時更加透明。",
+          "en": "The Ministry of Labor announced a draft amendment to the Employment Service Act to revise salary disclosure standards, linking the transparency threshold to the median annual salary of full-time local employees and establishing a dynamic adjustment mechanism to protect job seekers' rights.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T21:50:54+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "勞動部預告修正就服法薪資揭示標準 強化求職市場透明度",
+          "en": "Ministry of Labor Proposes Amendments to Salary Disclosure Standards to Enhance Market Transparency"
+        },
+        "summary": {
+          "zh": "勞動部預告修正就服法，將薪資揭示門檻改以經常性薪資結合總薪資中位數計算，並設動態調整機制。",
+          "en": "The Ministry of Labor has proposed amendments to the Employment Service Act to update salary disclosure thresholds based on median wages with dynamic adjustment mechanisms."
+        },
+        "content": {
+          "zh": "為持續提升就業市場的薪資透明度，勞動部於近期預告修正就業服務法第五條部分條文。本次修法重點在於將現行經常性薪資未達4萬元的固定揭示門檻，改以主計總處公布最近年度本國籍全時受僱員工全年總薪資中位數換算之每月薪資為基準，並增訂後續的動態調整機制。當薪資累計成長率超過特定比例時將自動調整，藉此保障求職者的知情權益，並促進勞雇雙方更高效的媒合。勞動部表示，此舉有助於順應近年來基本工資與初任人員平均薪資的成長趨勢，同時兼顧法律的穩定性與彈性。未來新制上路後，相關主管機關將持續宣導並公告計算基準與級距，確保企業與求職者都能依循規範，營造更為公平健康的職場環境。",
+          "en": "To further enhance wage transparency in the job market, the Ministry of Labor has proposed amendments to Article 5 of the Employment Service Act. The revision replaces the fixed NTD 40,000 threshold with a dynamic benchmark tied to the median monthly earnings of full-time local employees as published by the Directorate-General of Budget, Accounting and Statistics. A dynamic adjustment mechanism will also be introduced to update the threshold when cumulative wage growth exceeds specific rates. This initiative aims to protect job seekers' right to information and improve matching efficiency. Authorities will ensure smooth implementation through clear announcements, fostering a fairer and more transparent employment environment across the nation."
+        },
+        "source": {
+          "id": "mol",
+          "name": "勞動部",
+          "zh": "勞動部",
+          "en": "Ministry of Labor",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102935/",
+          "publishedAt": "2026-12-29T21:50:54+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：勞動部（2026）〈勞動部預告修正就服法薪資揭示標準 保障求職人知情權並設動態調整機制〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：勞動部（2026）〈勞動部預告修正就服法薪資揭示標準 保障求職人知情權並設動態調整機制〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-2",
+        "sourceIndex": 43,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "衛生福利部宣布將老人福利機構評鑑週期由4年延長為6年，並精簡近兩成評鑑指標，有助於大幅減輕第一線照顧機構的行政負擔，讓照護人員能將更多心力投入住民的實際照顧。",
+          "en": "The Ministry of Health and Welfare announced the extension of evaluation cycles for elderly welfare institutions from four to six years and reduced evaluation indicators by nearly twenty percent, aiming to ease administrative burdens on frontline care staff.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T16:26:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "老人福利機構評鑑週期延長為6年 衛福部力推減輕行政負擔",
+          "en": "Evaluation Cycles for Elderly Welfare Institutions Extended to Six Years to Reduce Administrative Burdens"
+        },
+        "summary": {
+          "zh": "衛生福利部宣布老人福利機構評鑑週期改為6年，並精簡評鑑指標，讓第一線照護人員回歸照顧本質。",
+          "en": "The Ministry of Health and Welfare has extended the evaluation cycle for elderly welfare facilities to six years and streamlined indicators to allow staff to focus on resident care."
+        },
+        "content": {
+          "zh": "為落實簡化行政並回歸照顧本質的政策方向，衛生福利部宣布將老人福利機構的評鑑週期由現行的4年延長為6年，正式與長照機構評鑑制度接軌。衛福部指出，這項變革將能有效減輕第一線機構的行政工作負擔，使照顧人員擁有更多時間與心力投入日常的住民陪伴與專業照護。除了延長週期外，相關單位在116年度的實施計畫中，也已將評鑑指標從74項大幅精簡至60項，降幅近19%,且明定新增或修訂的指標不溯及既往。未來主管機關將持續透過跨界研商會議，凝聚地方政府與民間團體的共識，完善過渡期間的配套措施，確保長者獲得更優質且貼近需求的照顧服務。",
+          "en": "To streamline administration and refocus on care quality, the Ministry of Health and Welfare announced that the evaluation cycle for elderly welfare institutions will be extended from four to six years, aligning with long-term care facility standards. This change aims to significantly reduce administrative burdens on frontline facilities, allowing care staff to dedicate more time and energy to daily resident care. In addition to extending the cycle, evaluation indicators for the upcoming year have been reduced from 74 to 60, a decrease of nearly 19 percent, with new or revised metrics set to apply prospectively. Authorities will continue to collaborate with local governments and civil groups to ensure smooth policy integration and safeguard senior care quality."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare",
+          "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+          "publishedAt": "2026-12-29T16:26:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-3",
+        "sourceIndex": 44,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0AADFC4BD7A6532E",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "教育部公布115年公費留學考試錄取名單，共錄取156名學子，並首度在五大信賴產業電資及工程學群試辦先書審後面試，持續為國家關鍵產業培育前瞻國際人才。",
+          "en": "The Ministry of Education announced the admission list for the government-sponsored study abroad examination, selecting 156 candidates and pioneering preliminary document reviews for key industrial fields.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T09:52:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部公布115年公費留學考試錄取名單 培育關鍵產業國際人才",
+          "en": "Ministry of Education Announces Government-Sponsored Study Abroad Admissions to Cultivate Global Talent"
+        },
+        "summary": {
+          "zh": "教育部公告公費留學考試錄取156名，並在五大信賴產業試辦先書審後面試，強化前瞻科技人才培育。",
+          "en": "The Ministry of Education has released the admission list for its government-sponsored study abroad program, highlighting support for key industries and diverse scholarly backgrounds."
+        },
+        "content": {
+          "zh": "教育部於年底正式公告115年公費留學考試錄取名單，本次考試總計錄取156名優秀學子。為了配合國家的核心戰略與人才培育需求，今年特別在「五大信賴產業」的電資與工程學群試辦「先書審後面試」機制，藉此鼓勵優秀人才赴海外頂尖大學深造，汲取前瞻科技的專業知能。此外，錄取名單中包含多位原住民、身心障礙及赴新南向國家的公費生，展現政府對多元背景優秀學子的支持，持續為我國關鍵產業與國際交流注入充沛動能。",
+          "en": "The Ministry of Education announced the official admission list for the government-sponsored study abroad examinations, admitting a total of 156 candidates. To align with national strategic goals and talent cultivation needs, this year's program piloted a document review preceding interviews for electrical, information, and engineering fields under key industrial categories. The selection includes various special quotas, such as indigenous and disabled students, reflecting the government's commitment to fostering diverse global talent and injecting momentum into critical domestic industries."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0AADFC4BD7A6532E",
+          "publishedAt": "2026-12-31T09:52:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2026）〈從臺灣出發，築夢國際！教育部公布115年公費留學考試錄取名單〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2026）〈從臺灣出發，築夢國際！教育部公布115年公費留學考試錄取名單〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-4",
+        "sourceIndex": 70,
+        "sourceId": "boca",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.boca.gov.tw/cp-56-8359-1876c-1.html",
+        "zone": "taiwan",
+        "importance": 2,
+        "impact": {
+          "kind": "local",
+          "zh": "外交部領事事務局提醒年關將至欲出國民眾提前申辦護照，並多加利用網路預約、線上申換或戶所一站式服務，避免春節前湧現人潮。",
+          "en": "The Bureau of Consular Affairs reminds citizens planning overseas travel during the upcoming holiday season to apply for passport renewals in advance and utilize online reservation services.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-15T09:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "年關將至外交部提醒民眾提前申辦護照 多加利用線上預約與多元管道",
+          "en": "Ministry of Foreign Affairs Advises Early Passport Applications Ahead of the Holiday Season"
+        },
+        "summary": {
+          "zh": "外交部領務局呼籲計畫春節出國民眾提早申辦護照，並善用網路預約及戶所一站式服務節省時間。",
+          "en": "The Bureau of Consular Affairs advises citizens planning trips for the upcoming Lunar New Year to apply for passport renewals early and utilize online booking and convenient local services."
+        },
+        "content": {
+          "zh": "隨著農曆春節假期即將到來，許多民眾正規劃出國行程。外交部領事事務局特別發布提醒，計畫在明年初春節前後出國的民眾，若有申換護照的需求，建議儘早於年底前安排時間辦理，避免在節前湧現大量送件人潮而延長等候時間。為了讓申辦流程更加便捷，領務局鼓勵民眾多加利用網路預約、有條件式線上申換護照系統，或是透過戶政事務所的一站式服務就近辦理，同時出國前務必檢查護照效期是否符合目的地國家的規定。",
+          "en": "With the upcoming Lunar New Year holiday approaching, the Bureau of Foreign Affairs reminds citizens planning overseas trips to apply for passport renewals ahead of time to avoid heavy crowds and long waiting hours right before the break. To streamline the process, the bureau encourages the public to utilize online appointment systems, remote renewal services, or local household registration office services. Travelers are also reminded to verify their passport validity before departure to ensure compliance with destination entry requirements."
+        },
+        "source": {
+          "id": "boca",
+          "name": "外交部領事事務局",
+          "zh": "外交部領事事務局",
+          "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+          "url": "https://www.boca.gov.tw/cp-56-8359-1876c-1.html",
+          "publishedAt": "2026-12-15T09:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：外交部領事事務局（2026）〈年關將至，外交部提醒國人預為規劃申辦護照時程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：外交部領事事務局（2026）〈年關將至，外交部提醒國人預為規劃申辦護照時程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-5",
+        "sourceIndex": 35,
+        "sourceId": "nstc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/e328b772-1e20-4168-90a1-8d083316b46e?l=CH&utm_source=rss",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響臺灣學術界與科研人員，國家科學及技術委員會因應系統維護調整，宣佈延長116年度多項大批及相關專案計畫的申請期限。",
+          "en": "Affects researchers and academic institutions in Taiwan as the National Science and Technology Commission extends application deadlines for multiple 2027 research grants due to system maintenance.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-12T12:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "國科會延長116年度多項專案計畫與大批申請期限",
+          "en": "NSTC Extends Application Deadlines for 2027 Research Grants"
+        },
+        "summary": {
+          "zh": "國家科學及技術委員會因應資訊系統維護調整，宣佈將116年度專題研究計畫及多項優秀學者專案申請截止日期順延。",
+          "en": "The National Science and Technology Commission extended the application deadlines for 2027 thematic research projects and elite scholar grants due to system maintenance."
+        },
+        "content": {
+          "zh": "考量近期資訊系統進行維護調整作業，為保障全國申請人的權益，國家科學及技術委員會日前宣佈延長116年度相關計畫的申請收件期限。原定於116年1月初截止的專題研究計畫與特約研究計畫補助案，全面順延至116年1月21日截止。此外，多項重要學術獎項與專案計畫，包括優秀年輕學者研究計畫、青穗學者計畫、吳大猷先生紀念獎研究計畫以及鼓勵女性從事科學及技術研究專案計畫等，收件日期亦一併延長。 國科會表示，此次延長措施旨在確保所有學研界申請人有充裕時間完成線上送件程序，避免因系統調整影響研究資源的爭取。各學術機構與研究人員應密切注意相關公告與時程變動，妥善規劃研究計畫書的撰寫與上傳作業。透過此次彈性調整，國科會持續展現對國內基礎科學研究與科技人才培育的支持，確保各項前瞻研究計畫能夠順利推動。",
+          "en": "In response to recent information system maintenance and to protect the rights of applicants, the National Science and Technology Commission announced an extension of application deadlines for various 2027 research grants. The submission deadline for thematic research projects and special research projects has been postponed to January 21, 2027. Additionally, application deadlines for elite young scholar programs, Wu Ta-You Memorial Awards, and women-in-science grants have been similarly extended."
+        },
+        "source": {
+          "id": "nstc",
+          "name": "國家科學及技術委員會",
+          "zh": "國家科學及技術委員會",
+          "en": "National Science and Technology Council",
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/e328b772-1e20-4168-90a1-8d083316b46e?l=CH&utm_source=rss",
+          "publishedAt": "2026-12-12T12:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：國家科學及技術委員會（2026）〈本會116年度大批及相關專案計畫申請，延長受理期限 115年12月12日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：國家科學及技術委員會（2026）〈本會116年度大批及相關專案計畫申請，延長受理期限 115年12月12日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20068"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-6",
+        "sourceIndex": 59,
+        "sourceId": "cwa",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響宜蘭地區居民與用路安全，宜蘭縣近海發生規模4.2有感地震，最大震度達4級，民眾應防範餘震並注意行車安全。",
+          "en": "Affects residents and traffic safety in Yilan as an offshore earthquake of magnitude 4.2 struck with a maximum intensity of level 4, reminding citizens to stay alert for aftershocks.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T05:41:19+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "宜蘭縣近海發生規模4.2有感地震最大震度達4級",
+          "en": "Magnitude 4.2 Earthquake Strikes Offshore Yilan County"
+        },
+        "summary": {
+          "zh": "中央氣象署發布地震報告，宜蘭縣近海發生規模4.2有感地震，最大震度出現在宜蘭縣南澳達4級。",
+          "en": "The Central Weather Administration reported a magnitude 4.2 earthquake offshore Yilan County, registering a maximum intensity of level 4 in Nanao."
+        },
+        "content": {
+          "zh": "根據中央氣象署地震觀測網即時資料顯示，臺灣東部海域於年底發生有感地震。宜蘭縣近海於清晨時分發生芮氏規模4.2的有感地震，震源深度屬於中淺層。此次地震造成宜蘭縣地區感受到明顯搖晃，其中最大震度出現在宜蘭縣南澳達到4級，鄰近地區如花蓮縣與臺北市等地亦有不同程度的零星震感。 交通部中央氣象署指出，這起地震屬於台灣東部板塊運動頻繁區的正常能量釋放。雖然目前尚未傳出重大災情或人員傷亡通報，但適逢跨年假期前夕，氣象署提醒民眾與相關單位仍需保持警覺，留意後續可能發生的餘震。山區居民與用路人應特別防範落石與道路坍方，確保假期出遊與日常生活的安全。",
+          "en": "According to the Central Weather Administration, a felt earthquake with a magnitude of 4.2 occurred offshore Yilan County early in the morning. The earthquake caused noticeable shaking in eastern Taiwan, with a maximum intensity of level 4 recorded in Nanao, Yilan County. Minor tremors were also felt in neighboring regions including Hualien and Taipei. Authorities noted it was a normal release of tectonic energy and urged citizens to remain vigilant for potential aftershocks."
+        },
+        "source": {
+          "id": "cwa",
+          "name": "中央氣象署",
+          "zh": "中央氣象署",
+          "en": "中央氣象署",
+          "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+          "publishedAt": "2026-12-31T05:41:19+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-7",
+        "sourceIndex": 47,
+        "sourceId": "moi",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344178",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響南投地區宗教團體與信眾，內政部與南投縣政府舉辦宗教政策座談會，宣導土地建物合法化及推動國際宗教文化交流。",
+          "en": "Affects religious groups and believers in Nantou as the Ministry of Interior and Nantou County Government held a forum to promote the legalization of religious properties and international exchanges.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-28T19:59:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "內政部赴南投舉辦宗教政策座談會推動合法化與國際交流",
+          "en": "MOI Holds Religious Policy Forum in Nantou to Promote Legalization"
+        },
+        "summary": {
+          "zh": "內政部與南投縣政府合辦宗教政策座談會，向基層宗教團體說明土地建物合法化、財務申報及推動國際文化交流。",
+          "en": "The Ministry of Interior and Nantou County co-hosted a religious policy forum to brief local groups on property legalization, financial reporting, and international exchanges."
+        },
+        "content": {
+          "zh": "內政部持續推動全臺宗教政策巡迴座談會，日前與南投縣政府共同舉辦第14場宣導活動。部長劉世芳與地方首長共同出席，吸引近250位地方宗教團體代表熱情參與。會中針對宗教團體高度關注的土地及建物合法化輔導、不動產處理暫行條例、財務申報規範以及兩岸與國際宗教交流等議題進行深入說明，並與基層代表進行雙向溝通，廣納寶貴意見。 劉世芳在會中強調，政府除了積極協助宗教場所解決歷史土地建物問題外，也鼓勵傳統宗教文化融入現代生活創新發展。同時，內政部大力支持國內宗教團體走向國際，透過赴海外進行會香與文化交流，展現臺灣宗教深耕國際社會的軟實力。此次座談會不僅為新舊世代建立良好的溝通橋樑，也肯定了各大宗教團體長期投入公益慈善與社會教化的卓越貢獻，成為維護社會安定與溫暖的重要力量。",
+          "en": "Continuing its nationwide tour of religious policy forums, the Ministry of Interior co-hosted the 14th session with the Nantou County Government, drawing nearly 250 representatives from local religious groups. The meeting covered critical topics such as land and building legalization assistance, temporary property disposition regulations, financial reporting, and international cultural exchanges. Minister Liu Shih-fang emphasized government efforts to resolve historical property issues."
+        },
+        "source": {
+          "id": "moi",
+          "name": "內政部",
+          "zh": "內政部",
+          "en": "內政部",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344178",
+          "publishedAt": "2026-12-28T19:59:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：內政部（2026）〈宗教政策座談會前進南投！ 內政部推動土地建物合法化輔導及鼓勵國際交流〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：內政部（2026）〈宗教政策座談會前進南投！ 內政部推動土地建物合法化輔導及鼓勵國際交流〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20001"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-8",
+        "sourceIndex": 13,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "Mexico",
+        "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美墨貿易協定勞工條款執行趨嚴，可能影響台商在墨西哥設廠的勞動成本與合規風險。",
+          "en": "Stricter enforcement of labor provisions under the US-Mexico-Canada Agreement may increase labor costs and compliance risks for Taiwanese manufacturers operating in Mexico.",
+          "relevant": true
+        },
+        "taiwanScore": 2,
+        "publishedAt": "2026-12-30T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美墨貿易協定勞工委員會調查墨西哥家具廠勞權違規",
+          "en": "US Labor Department and USTR investigate labor rights violations at Mexican furniture plant"
+        },
+        "summary": {
+          "zh": "美國勞工部與貿易代表署要求墨西哥政府調查Javid de Mexico家具廠的勞工權益違規指控。",
+          "en": "The US Interagency Labor Committee has requested a probe into alleged labor rights abuses at a furniture manufacturing facility in Sonora, Mexico."
+        },
+        "content": {
+          "zh": "美國勞工部與美國貿易代表署共同主持的跨部門勞工監控與執行委員會，於2026年12月30日正式要求墨西哥政府，針對位於索諾拉州的Javid de Mexico家具製造廠進行調查。該廠主要生產並直接出口家具至美國市場。美方指出，此次行動旨在確保全球供應鏈的公平競爭環境，防止透過壓榨勞工權益獲取不當競爭優勢。美方強調，對於違反勞工權益的企業將採取零容忍政策，以保障美國國內勞工的就業權益，並維持美墨加貿易協定下的勞動標準。",
+          "en": "The US Department of Labor and the Office of the United States Trade Representative, co-chairing the Interagency Labor Committee, formally requested the Mexican government on December 30, 2026, to investigate alleged labor rights violations at Javid de México. This manufacturing facility in Sonora, Mexico, produces furniture for direct export to the United States. US officials stated that the investigation aims to ensure fair competition in global supply chains and prevent unfair advantages gained through labor exploitation. The US maintains a zero-tolerance policy toward labor abuses to protect domestic workers and uphold the labor standards established under the United States-Mexico-Canada Agreement."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "美國勞工部",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+          "publishedAt": "2026-12-30T20:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+          "attribution": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-9",
+        "sourceIndex": 94,
+        "sourceId": "ecdc",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "EU",
+        "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "歐洲呼吸道病毒疫情升溫，可能影響台歐人員往來與相關防疫物資需求。",
+          "en": "Rising respiratory virus infections in Europe may impact travel between Taiwan and Europe and demand for related medical supplies.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-14T19:21:10+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "歐洲疾病預防控制中心示警呼吸道病毒擴散",
+          "en": "ECDC urges preventive measures as respiratory viruses spread across Europe"
+        },
+        "summary": {
+          "zh": "歐洲各地流感及呼吸道病毒感染病例增加，當局呼籲民眾採取預防措施以保護脆弱族群。",
+          "en": "The European Centre for Disease Prevention and Control warns of rising flu and respiratory viral infections, urging public caution."
+        },
+        "content": {
+          "zh": "歐洲疾病預防控制中心於2026年12月14日發布警報，指出歐洲地區的流感及其他呼吸道病毒感染病例正呈現上升趨勢。該機構提醒公眾及醫療專業人員，必須採取一切必要的預防措施，以降低病毒傳播速度，並保護高齡者及患有慢性疾病等脆弱族群免受嚴重疾病威脅。隨著冬季進入高峰期，醫療系統面臨壓力，當局強調疫苗接種與個人衛生習慣的重要性，以減輕醫療資源負擔。",
+          "en": "The European Centre for Disease Prevention and Control issued an alert on December 14, 2026, regarding the rising trend of influenza and other respiratory viral infections across Europe. The agency urged the public and healthcare professionals to implement necessary preventive measures to reduce transmission and protect vulnerable populations, including the elderly and those with chronic conditions, from severe illness. As the winter season peaks, the agency emphasized the importance of vaccination and personal hygiene to alleviate pressure on healthcare systems and manage the spread of these respiratory pathogens."
+        },
+        "source": {
+          "id": "ecdc",
+          "name": "歐洲疾病預防控制中心",
+          "zh": "歐洲疾病預防控制中心",
+          "en": "European Centre for Disease Prevention and Control",
+          "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+          "publishedAt": "2026-12-14T19:21:10+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 歐洲疾病預防控制中心〈ECDC urges preventive measures as flu and other respiratory viruses spread across Europe〉; summarised by TransBrief, not endorsed by 歐洲疾病預防控制中心",
+          "licenseUrl": "https://www.ecdc.europa.eu/en/copyrightInformation",
+          "attribution": "Source: 歐洲疾病預防控制中心〈ECDC urges preventive measures as flu and other respiratory viruses spread across Europe〉; summarised by TransBrief, not endorsed by 歐洲疾病預防控制中心",
+          "author": "ECDC"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-10",
+        "sourceIndex": 124,
+        "sourceId": "eea",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "EU",
+        "url": "https://www.eea.europa.eu/en/newsroom/news/circularity-can-play-crucial-role-to-boost-europes-competitiveness-resilience-and-prosperity",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "歐洲推動循環經濟以降低關鍵原料供應風險，可能影響台灣相關產業的出口策略。",
+          "en": "Europe's push for a circular economy to reduce critical raw material supply risks may influence Taiwan's export strategies for related industries.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-18T17:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "歐洲環境署：循環經濟有助提升競爭力與韌性",
+          "en": "EEA: Circularity can boost Europe's competitiveness, resilience, and prosperity"
+        },
+        "summary": {
+          "zh": "歐洲環境署發布簡報，強調轉型循環經濟能降低關鍵原料供應風險並促進經濟繁榮。",
+          "en": "The European Environment Agency reports that shifting to a circular economy reduces raw material supply risks and boosts prosperity."
+        },
+        "content": {
+          "zh": "歐洲環境署於2026年12月18日發布一系列關於循環經濟的簡報，指出轉型至循環經濟模式，不僅能帶來顯著的環境與氣候效益，更在提升歐洲競爭力、韌性與繁榮方面扮演關鍵角色。報告強調，透過循環利用資源，歐洲可以有效降低對外部關鍵原料的依賴，減緩供應鏈中斷的風險。此政策方向顯示歐盟將持續強化資源效率，並鼓勵企業採用更永續的生產與消費模式，以應對全球經濟的不確定性。",
+          "en": "The European Environment Agency published a series of briefings on December 18, 2026, highlighting that transitioning to a circular economy model not only yields positive environmental and climate effects but also plays a crucial role in boosting Europe's competitiveness, resilience, and prosperity. The report emphasizes that by recycling resources, Europe can effectively reduce its reliance on external critical raw materials and mitigate the risks of supply chain disruptions. This policy direction indicates that the European Union will continue to strengthen resource efficiency and encourage businesses to adopt more sustainable production and consumption patterns to navigate global economic uncertainties."
+        },
+        "source": {
+          "id": "eea",
+          "name": "歐洲環境署",
+          "zh": "歐洲環境署",
+          "en": "European Environment Agency",
+          "url": "https://www.eea.europa.eu/en/newsroom/news/circularity-can-play-crucial-role-to-boost-europes-competitiveness-resilience-and-prosperity",
+          "publishedAt": "2026-12-18T17:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 歐洲環境署〈Circularity can play crucial role to boost Europe’s competitiveness, resilience and prosperity〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "licenseUrl": "https://www.eea.europa.eu/en/legal-notice",
+          "attribution": "Source: 歐洲環境署〈Circularity can play crucial role to boost Europe’s competitiveness, resilience and prosperity〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "author": "a7475420-242f-4a40-9dda-06c545cb8c86"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-11",
+        "sourceIndex": 148,
+        "sourceId": "bpa",
+        "region": "DE",
+        "continent": "Europe",
+        "country": "Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/-gauckeltasche-ist-das-literarische-wort-des-jahres-2026-neue-auszeichnung-soll-wahrnehmung-von-literatur-staerken-und-denkanstoesse-fuer-debatten-liefern-2467744",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "此為德國文學獎項相關新聞，與台灣無直接關聯。",
+          "en": "This is news regarding a German literary award and has no direct link to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-28T17:14:18+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "德國選出2026年度文學詞彙",
+          "en": "Germany selects 2026 Literary Word of the Year"
+        },
+        "summary": {
+          "zh": "德國格里梅爾斯豪森協會選出17世紀詞彙「Gauckeltasche」作為年度文學詞彙，以反思假新聞與深偽技術時代。",
+          "en": "The Grimmelshausen Society has chosen the 17th-century term 'Gauckeltasche' as the Literary Word of the Year to reflect on the era of fake news."
+        },
+        "content": {
+          "zh": "德國格里梅爾斯豪森協會於2026年12月28日宣布，選出「Gauckeltasche」作為2026年度文學詞彙。該詞源自17世紀巴洛克作家約翰·雅各·克里斯多福·馮·格里梅爾斯豪森的作品，意指欺騙與幻象。評審團認為，在當前假新聞、深偽技術與網路機器人氾濫的時代，此詞彙具有高度的現實意義。這項新設立的獎項旨在加強大眾對文學的關注，並為當前的社會辯論提供思考空間。",
+          "en": "The Grimmelshausen Society announced on December 28, 2026, that 'Gauckeltasche' has been selected as the 2026 Literary Word of the Year. The term, originating from the works of 17th-century Baroque writer Johann Jacob Christoph von Grimmelshausen, refers to deception and illusion. The jury believes the term holds great relevance in today's era of fake news, deepfakes, and troll factories. This newly established award aims to strengthen the perception of literature and provide food for thought for contemporary societal debates."
+        },
+        "source": {
+          "id": "bpa",
+          "name": "德國聯邦政府",
+          "zh": "德國聯邦政府",
+          "en": "Federal Government of Germany",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/-gauckeltasche-ist-das-literarische-wort-des-jahres-2026-neue-auszeichnung-soll-wahrnehmung-von-literatur-staerken-und-denkanstoesse-fuer-debatten-liefern-2467744",
+          "publishedAt": "2026-12-28T17:14:18+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 德國聯邦政府〈„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für Debatten liefern〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+          "attribution": "Source: 德國聯邦政府〈„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für Debatten liefern〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-12",
+        "sourceIndex": 149,
+        "sourceId": "bpa",
+        "region": "DE",
+        "continent": "Europe",
+        "country": "Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/die-bundesregierung-laedt-ein-tag-der-offenen-tuer-am-26-und-27-juni-2027-2467474",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "此為德國政府活動宣傳，與台灣無直接關聯。",
+          "en": "This is a promotional announcement for a German government event and has no direct link to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-18T18:55:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "德國聯邦政府宣布2027年開放日活動",
+          "en": "German Federal Government announces 2027 Open House days"
+        },
+        "summary": {
+          "zh": "德國總理梅爾茨與聯邦政府成員邀請民眾參加2027年6月26日至27日的開放日活動。",
+          "en": "Chancellor Friedrich Merz and the German government invite citizens to the Open House event on June 26-27, 2027."
+        },
+        "content": {
+          "zh": "德國聯邦政府於2026年12月18日宣布，聯邦總理弗里德里希·梅爾茨及全體政府成員，將於2027年6月26日至27日舉辦開放日活動。該週末旨在促進政府與公民之間的直接交流與互動。參觀者將有機會深入了解政府運作的幕後工作，獲取當前政治計畫的資訊，並與相關決策官員進行對話。此次活動由聯邦新聞局與各部會共同籌辦，歡迎民眾踴躍參與。",
+          "en": "The German Federal Government announced on December 18, 2026, that Federal Chancellor Friedrich Merz and all members of the government will host an Open House event on June 26-27, 2027. The weekend is dedicated to fostering direct exchange and interaction between the government and citizens. Visitors will have the opportunity to look behind the scenes of government operations, learn about current political projects, and engage in dialogue with decision-makers. The event is organized by the Federal Press Office and various ministries, and citizens are encouraged to participate."
+        },
+        "source": {
+          "id": "bpa",
+          "name": "德國聯邦政府",
+          "zh": "德國聯邦政府",
+          "en": "Federal Government of Germany",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/die-bundesregierung-laedt-ein-tag-der-offenen-tuer-am-26-und-27-juni-2027-2467474",
+          "publishedAt": "2026-12-18T18:55:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 德國聯邦政府〈Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+          "attribution": "Source: 德國聯邦政府〈Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-13",
+        "sourceIndex": 126,
+        "sourceId": "eea",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "EU",
+        "url": "https://www.eea.europa.eu/en/newsroom/news/eu-makes-some-progress-towards-2030-environment-goals-but-overall-outlook-remains-challenging",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "歐盟環境目標進度落後，將促使歐盟加強碳邊境調整機制與綠色供應鏈要求，影響台灣出口製造業。",
+          "en": "The EU's slow progress toward environmental goals will likely lead to stricter Carbon Border Adjustment Mechanisms and green supply chain requirements, affecting Taiwan's export manufacturing sector.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-11T19:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "歐洲環境署評估歐盟2030年環境目標進度",
+          "en": "EEA Assessment: EU Progress Toward 2030 Environmental Goals"
+        },
+        "summary": {
+          "zh": "歐洲環境署最新報告指出，歐盟在實現2030年環境與氣候目標方面進展緩慢，多數指標仍未達標。",
+          "en": "The latest European Environment Agency report indicates that the EU is lagging in meeting its 2030 environmental and climate targets."
+        },
+        "content": {
+          "zh": "歐洲環境署(EEA)於12月11日發布最新評估報告，指出歐盟在邁向2030年環境與氣候目標的過程中，僅在部分領域取得進展，整體而言仍面臨巨大挑戰。報告顯示，多數關鍵指標的進度與去年相比並無顯著改善，若要達成既定目標，歐盟必須加速政策執行、增加投資力度並採取更多額外措施。 報告強調，氣候變遷、生物多樣性喪失與資源消耗仍是歐盟面臨的主要威脅。儘管歐盟已推動多項綠色轉型政策，但執行效率與產業配合度仍有待提升。歐洲環境署呼籲各成員國應將環境目標納入國家發展核心，並透過技術創新與循環經濟模式，縮小與目標之間的差距，以確保歐洲在應對全球氣候危機中的領導地位。",
+          "en": "The European Environment Agency (EEA) released an assessment on December 11, indicating that the European Union has made progress toward some of its 2030 environmental and climate objectives but remains off track for most. The report shows that the outlook for most indicators remains unchanged from last year, and faster implementation, sufficient investment, and additional measures are required to meet the targets.\n\nThe report highlights that climate change, biodiversity loss, and resource consumption remain major threats. While the EU has implemented various green transition policies, efficiency and industry compliance need improvement. The EEA urges member states to integrate environmental goals into national development and use technological innovation and circular economy models to bridge the gap and maintain Europe's leadership in addressing the global climate crisis."
+        },
+        "source": {
+          "id": "eea",
+          "name": "歐洲環境署",
+          "zh": "歐洲環境署",
+          "en": "European Environment Agency",
+          "url": "https://www.eea.europa.eu/en/newsroom/news/eu-makes-some-progress-towards-2030-environment-goals-but-overall-outlook-remains-challenging",
+          "publishedAt": "2026-12-11T19:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 歐洲環境署〈EU makes some progress towards 2030 environment goals, but overall outlook remains challenging〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "licenseUrl": "https://www.eea.europa.eu/en/legal-notice",
+          "attribution": "Source: 歐洲環境署〈EU makes some progress towards 2030 environment goals, but overall outlook remains challenging〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "author": "a2bd312a-9abf-4db5-a0af-2b655b52ef9a"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2026-12-31-1",
+        "sourceIndex": 38,
+        "sourceId": "mol",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102935/",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "勞動部預告修正就服法薪資揭示標準，將薪資公開門檻改採最新本國籍全時受僱員工全年總薪資中位數計算，並建立動態調整機制，保障求職者知情權，預計將促使企業在招聘時更加透明。",
+          "en": "The Ministry of Labor announced a draft amendment to the Employment Service Act to revise salary disclosure standards, linking the transparency threshold to the median annual salary of full-time local employees and establishing a dynamic adjustment mechanism to protect job seekers' rights.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T21:50:54+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "勞動部預告修正就服法薪資揭示標準 強化求職市場透明度",
+          "en": "Ministry of Labor Proposes Amendments to Salary Disclosure Standards to Enhance Market Transparency"
+        },
+        "summary": {
+          "zh": "勞動部預告修正就服法，將薪資揭示門檻改以經常性薪資結合總薪資中位數計算，並設動態調整機制。",
+          "en": "The Ministry of Labor has proposed amendments to the Employment Service Act to update salary disclosure thresholds based on median wages with dynamic adjustment mechanisms."
+        },
+        "content": {
+          "zh": "為持續提升就業市場的薪資透明度，勞動部於近期預告修正就業服務法第五條部分條文。本次修法重點在於將現行經常性薪資未達4萬元的固定揭示門檻，改以主計總處公布最近年度本國籍全時受僱員工全年總薪資中位數換算之每月薪資為基準，並增訂後續的動態調整機制。當薪資累計成長率超過特定比例時將自動調整，藉此保障求職者的知情權益，並促進勞雇雙方更高效的媒合。勞動部表示，此舉有助於順應近年來基本工資與初任人員平均薪資的成長趨勢，同時兼顧法律的穩定性與彈性。未來新制上路後，相關主管機關將持續宣導並公告計算基準與級距，確保企業與求職者都能依循規範，營造更為公平健康的職場環境。",
+          "en": "To further enhance wage transparency in the job market, the Ministry of Labor has proposed amendments to Article 5 of the Employment Service Act. The revision replaces the fixed NTD 40,000 threshold with a dynamic benchmark tied to the median monthly earnings of full-time local employees as published by the Directorate-General of Budget, Accounting and Statistics. A dynamic adjustment mechanism will also be introduced to update the threshold when cumulative wage growth exceeds specific rates. This initiative aims to protect job seekers' right to information and improve matching efficiency. Authorities will ensure smooth implementation through clear announcements, fostering a fairer and more transparent employment environment across the nation."
+        },
+        "source": {
+          "id": "mol",
+          "name": "勞動部",
+          "zh": "勞動部",
+          "en": "Ministry of Labor",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102935/",
+          "publishedAt": "2026-12-29T21:50:54+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：勞動部（2026）〈勞動部預告修正就服法薪資揭示標準 保障求職人知情權並設動態調整機制〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：勞動部（2026）〈勞動部預告修正就服法薪資揭示標準 保障求職人知情權並設動態調整機制〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-2",
+        "sourceIndex": 43,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "衛生福利部宣布將老人福利機構評鑑週期由4年延長為6年，並精簡近兩成評鑑指標，有助於大幅減輕第一線照顧機構的行政負擔，讓照護人員能將更多心力投入住民的實際照顧。",
+          "en": "The Ministry of Health and Welfare announced the extension of evaluation cycles for elderly welfare institutions from four to six years and reduced evaluation indicators by nearly twenty percent, aiming to ease administrative burdens on frontline care staff.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-29T16:26:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "老人福利機構評鑑週期延長為6年 衛福部力推減輕行政負擔",
+          "en": "Evaluation Cycles for Elderly Welfare Institutions Extended to Six Years to Reduce Administrative Burdens"
+        },
+        "summary": {
+          "zh": "衛生福利部宣布老人福利機構評鑑週期改為6年，並精簡評鑑指標，讓第一線照護人員回歸照顧本質。",
+          "en": "The Ministry of Health and Welfare has extended the evaluation cycle for elderly welfare facilities to six years and streamlined indicators to allow staff to focus on resident care."
+        },
+        "content": {
+          "zh": "為落實簡化行政並回歸照顧本質的政策方向，衛生福利部宣布將老人福利機構的評鑑週期由現行的4年延長為6年，正式與長照機構評鑑制度接軌。衛福部指出，這項變革將能有效減輕第一線機構的行政工作負擔，使照顧人員擁有更多時間與心力投入日常的住民陪伴與專業照護。除了延長週期外，相關單位在116年度的實施計畫中，也已將評鑑指標從74項大幅精簡至60項，降幅近19%,且明定新增或修訂的指標不溯及既往。未來主管機關將持續透過跨界研商會議，凝聚地方政府與民間團體的共識，完善過渡期間的配套措施，確保長者獲得更優質且貼近需求的照顧服務。",
+          "en": "To streamline administration and refocus on care quality, the Ministry of Health and Welfare announced that the evaluation cycle for elderly welfare institutions will be extended from four to six years, aligning with long-term care facility standards. This change aims to significantly reduce administrative burdens on frontline facilities, allowing care staff to dedicate more time and energy to daily resident care. In addition to extending the cycle, evaluation indicators for the upcoming year have been reduced from 74 to 60, a decrease of nearly 19 percent, with new or revised metrics set to apply prospectively. Authorities will continue to collaborate with local governments and civil groups to ensure smooth policy integration and safeguard senior care quality."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare",
+          "url": "https://www.mohw.gov.tw/cp-16-88922-1.html",
+          "publishedAt": "2026-12-29T16:26:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2026）〈老人福利機構評鑑週期延長為6年 減輕行政負擔、照顧人員更多心力投入住民照護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-3",
+        "sourceIndex": 44,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0AADFC4BD7A6532E",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "教育部公布115年公費留學考試錄取名單，共錄取156名學子，並首度在五大信賴產業電資及工程學群試辦先書審後面試，持續為國家關鍵產業培育前瞻國際人才。",
+          "en": "The Ministry of Education announced the admission list for the government-sponsored study abroad examination, selecting 156 candidates and pioneering preliminary document reviews for key industrial fields.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T09:52:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部公布115年公費留學考試錄取名單 培育關鍵產業國際人才",
+          "en": "Ministry of Education Announces Government-Sponsored Study Abroad Admissions to Cultivate Global Talent"
+        },
+        "summary": {
+          "zh": "教育部公告公費留學考試錄取156名，並在五大信賴產業試辦先書審後面試，強化前瞻科技人才培育。",
+          "en": "The Ministry of Education has released the admission list for its government-sponsored study abroad program, highlighting support for key industries and diverse scholarly backgrounds."
+        },
+        "content": {
+          "zh": "教育部於年底正式公告115年公費留學考試錄取名單，本次考試總計錄取156名優秀學子。為了配合國家的核心戰略與人才培育需求，今年特別在「五大信賴產業」的電資與工程學群試辦「先書審後面試」機制，藉此鼓勵優秀人才赴海外頂尖大學深造，汲取前瞻科技的專業知能。此外，錄取名單中包含多位原住民、身心障礙及赴新南向國家的公費生，展現政府對多元背景優秀學子的支持，持續為我國關鍵產業與國際交流注入充沛動能。",
+          "en": "The Ministry of Education announced the official admission list for the government-sponsored study abroad examinations, admitting a total of 156 candidates. To align with national strategic goals and talent cultivation needs, this year's program piloted a document review preceding interviews for electrical, information, and engineering fields under key industrial categories. The selection includes various special quotas, such as indigenous and disabled students, reflecting the government's commitment to fostering diverse global talent and injecting momentum into critical domestic industries."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0AADFC4BD7A6532E",
+          "publishedAt": "2026-12-31T09:52:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2026）〈從臺灣出發，築夢國際！教育部公布115年公費留學考試錄取名單〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2026）〈從臺灣出發，築夢國際！教育部公布115年公費留學考試錄取名單〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-4",
+        "sourceIndex": 70,
+        "sourceId": "boca",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.boca.gov.tw/cp-56-8359-1876c-1.html",
+        "zone": "taiwan",
+        "importance": 2,
+        "impact": {
+          "kind": "local",
+          "zh": "外交部領事事務局提醒年關將至欲出國民眾提前申辦護照，並多加利用網路預約、線上申換或戶所一站式服務，避免春節前湧現人潮。",
+          "en": "The Bureau of Consular Affairs reminds citizens planning overseas travel during the upcoming holiday season to apply for passport renewals in advance and utilize online reservation services.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-15T09:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "年關將至外交部提醒民眾提前申辦護照 多加利用線上預約與多元管道",
+          "en": "Ministry of Foreign Affairs Advises Early Passport Applications Ahead of the Holiday Season"
+        },
+        "summary": {
+          "zh": "外交部領務局呼籲計畫春節出國民眾提早申辦護照，並善用網路預約及戶所一站式服務節省時間。",
+          "en": "The Bureau of Consular Affairs advises citizens planning trips for the upcoming Lunar New Year to apply for passport renewals early and utilize online booking and convenient local services."
+        },
+        "content": {
+          "zh": "隨著農曆春節假期即將到來，許多民眾正規劃出國行程。外交部領事事務局特別發布提醒，計畫在明年初春節前後出國的民眾，若有申換護照的需求，建議儘早於年底前安排時間辦理，避免在節前湧現大量送件人潮而延長等候時間。為了讓申辦流程更加便捷，領務局鼓勵民眾多加利用網路預約、有條件式線上申換護照系統，或是透過戶政事務所的一站式服務就近辦理，同時出國前務必檢查護照效期是否符合目的地國家的規定。",
+          "en": "With the upcoming Lunar New Year holiday approaching, the Bureau of Foreign Affairs reminds citizens planning overseas trips to apply for passport renewals ahead of time to avoid heavy crowds and long waiting hours right before the break. To streamline the process, the bureau encourages the public to utilize online appointment systems, remote renewal services, or local household registration office services. Travelers are also reminded to verify their passport validity before departure to ensure compliance with destination entry requirements."
+        },
+        "source": {
+          "id": "boca",
+          "name": "外交部領事事務局",
+          "zh": "外交部領事事務局",
+          "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+          "url": "https://www.boca.gov.tw/cp-56-8359-1876c-1.html",
+          "publishedAt": "2026-12-15T09:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：外交部領事事務局（2026）〈年關將至，外交部提醒國人預為規劃申辦護照時程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：外交部領事事務局（2026）〈年關將至，外交部提醒國人預為規劃申辦護照時程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-5",
+        "sourceIndex": 35,
+        "sourceId": "nstc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/e328b772-1e20-4168-90a1-8d083316b46e?l=CH&utm_source=rss",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響臺灣學術界與科研人員，國家科學及技術委員會因應系統維護調整，宣佈延長116年度多項大批及相關專案計畫的申請期限。",
+          "en": "Affects researchers and academic institutions in Taiwan as the National Science and Technology Commission extends application deadlines for multiple 2027 research grants due to system maintenance.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-12T12:00:00+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "國科會延長116年度多項專案計畫與大批申請期限",
+          "en": "NSTC Extends Application Deadlines for 2027 Research Grants"
+        },
+        "summary": {
+          "zh": "國家科學及技術委員會因應資訊系統維護調整，宣佈將116年度專題研究計畫及多項優秀學者專案申請截止日期順延。",
+          "en": "The National Science and Technology Commission extended the application deadlines for 2027 thematic research projects and elite scholar grants due to system maintenance."
+        },
+        "content": {
+          "zh": "考量近期資訊系統進行維護調整作業，為保障全國申請人的權益，國家科學及技術委員會日前宣佈延長116年度相關計畫的申請收件期限。原定於116年1月初截止的專題研究計畫與特約研究計畫補助案，全面順延至116年1月21日截止。此外，多項重要學術獎項與專案計畫，包括優秀年輕學者研究計畫、青穗學者計畫、吳大猷先生紀念獎研究計畫以及鼓勵女性從事科學及技術研究專案計畫等，收件日期亦一併延長。 國科會表示，此次延長措施旨在確保所有學研界申請人有充裕時間完成線上送件程序，避免因系統調整影響研究資源的爭取。各學術機構與研究人員應密切注意相關公告與時程變動，妥善規劃研究計畫書的撰寫與上傳作業。透過此次彈性調整，國科會持續展現對國內基礎科學研究與科技人才培育的支持，確保各項前瞻研究計畫能夠順利推動。",
+          "en": "In response to recent information system maintenance and to protect the rights of applicants, the National Science and Technology Commission announced an extension of application deadlines for various 2027 research grants. The submission deadline for thematic research projects and special research projects has been postponed to January 21, 2027. Additionally, application deadlines for elite young scholar programs, Wu Ta-You Memorial Awards, and women-in-science grants have been similarly extended."
+        },
+        "source": {
+          "id": "nstc",
+          "name": "國家科學及技術委員會",
+          "zh": "國家科學及技術委員會",
+          "en": "National Science and Technology Council",
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/e328b772-1e20-4168-90a1-8d083316b46e?l=CH&utm_source=rss",
+          "publishedAt": "2026-12-12T12:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：國家科學及技術委員會（2026）〈本會116年度大批及相關專案計畫申請，延長受理期限 115年12月12日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：國家科學及技術委員會（2026）〈本會116年度大批及相關專案計畫申請，延長受理期限 115年12月12日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20068"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-6",
+        "sourceIndex": 59,
+        "sourceId": "cwa",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響宜蘭地區居民與用路安全，宜蘭縣近海發生規模4.2有感地震，最大震度達4級，民眾應防範餘震並注意行車安全。",
+          "en": "Affects residents and traffic safety in Yilan as an offshore earthquake of magnitude 4.2 struck with a maximum intensity of level 4, reminding citizens to stay alert for aftershocks.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T05:41:19+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "宜蘭縣近海發生規模4.2有感地震最大震度達4級",
+          "en": "Magnitude 4.2 Earthquake Strikes Offshore Yilan County"
+        },
+        "summary": {
+          "zh": "中央氣象署發布地震報告，宜蘭縣近海發生規模4.2有感地震，最大震度出現在宜蘭縣南澳達4級。",
+          "en": "The Central Weather Administration reported a magnitude 4.2 earthquake offshore Yilan County, registering a maximum intensity of level 4 in Nanao."
+        },
+        "content": {
+          "zh": "根據中央氣象署地震觀測網即時資料顯示，臺灣東部海域於年底發生有感地震。宜蘭縣近海於清晨時分發生芮氏規模4.2的有感地震，震源深度屬於中淺層。此次地震造成宜蘭縣地區感受到明顯搖晃，其中最大震度出現在宜蘭縣南澳達到4級，鄰近地區如花蓮縣與臺北市等地亦有不同程度的零星震感。 交通部中央氣象署指出，這起地震屬於台灣東部板塊運動頻繁區的正常能量釋放。雖然目前尚未傳出重大災情或人員傷亡通報，但適逢跨年假期前夕，氣象署提醒民眾與相關單位仍需保持警覺，留意後續可能發生的餘震。山區居民與用路人應特別防範落石與道路坍方，確保假期出遊與日常生活的安全。",
+          "en": "According to the Central Weather Administration, a felt earthquake with a magnitude of 4.2 occurred offshore Yilan County early in the morning. The earthquake caused noticeable shaking in eastern Taiwan, with a maximum intensity of level 4 recorded in Nanao, Yilan County. Minor tremors were also felt in neighboring regions including Hualien and Taipei. Authorities noted it was a normal release of tectonic energy and urged citizens to remain vigilant for potential aftershocks."
+        },
+        "source": {
+          "id": "cwa",
+          "name": "中央氣象署",
+          "zh": "中央氣象署",
+          "en": "中央氣象署",
+          "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026084",
+          "publishedAt": "2026-12-31T05:41:19+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：中央氣象署（2026）〈宜蘭縣近海發生規模4.2有感地震，最大震度宜蘭縣南澳4級〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-7",
+        "sourceIndex": 47,
+        "sourceId": "moi",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344178",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響南投地區宗教團體與信眾，內政部與南投縣政府舉辦宗教政策座談會，宣導土地建物合法化及推動國際宗教文化交流。",
+          "en": "Affects religious groups and believers in Nantou as the Ministry of Interior and Nantou County Government held a forum to promote the legalization of religious properties and international exchanges.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-28T19:59:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "內政部赴南投舉辦宗教政策座談會推動合法化與國際交流",
+          "en": "MOI Holds Religious Policy Forum in Nantou to Promote Legalization"
+        },
+        "summary": {
+          "zh": "內政部與南投縣政府合辦宗教政策座談會，向基層宗教團體說明土地建物合法化、財務申報及推動國際文化交流。",
+          "en": "The Ministry of Interior and Nantou County co-hosted a religious policy forum to brief local groups on property legalization, financial reporting, and international exchanges."
+        },
+        "content": {
+          "zh": "內政部持續推動全臺宗教政策巡迴座談會，日前與南投縣政府共同舉辦第14場宣導活動。部長劉世芳與地方首長共同出席，吸引近250位地方宗教團體代表熱情參與。會中針對宗教團體高度關注的土地及建物合法化輔導、不動產處理暫行條例、財務申報規範以及兩岸與國際宗教交流等議題進行深入說明，並與基層代表進行雙向溝通，廣納寶貴意見。 劉世芳在會中強調，政府除了積極協助宗教場所解決歷史土地建物問題外，也鼓勵傳統宗教文化融入現代生活創新發展。同時，內政部大力支持國內宗教團體走向國際，透過赴海外進行會香與文化交流，展現臺灣宗教深耕國際社會的軟實力。此次座談會不僅為新舊世代建立良好的溝通橋樑，也肯定了各大宗教團體長期投入公益慈善與社會教化的卓越貢獻，成為維護社會安定與溫暖的重要力量。",
+          "en": "Continuing its nationwide tour of religious policy forums, the Ministry of Interior co-hosted the 14th session with the Nantou County Government, drawing nearly 250 representatives from local religious groups. The meeting covered critical topics such as land and building legalization assistance, temporary property disposition regulations, financial reporting, and international cultural exchanges. Minister Liu Shih-fang emphasized government efforts to resolve historical property issues."
+        },
+        "source": {
+          "id": "moi",
+          "name": "內政部",
+          "zh": "內政部",
+          "en": "內政部",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344178",
+          "publishedAt": "2026-12-28T19:59:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "資料來源：內政部（2026）〈宗教政策座談會前進南投！ 內政部推動土地建物合法化輔導及鼓勵國際交流〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：內政部（2026）〈宗教政策座談會前進南投！ 內政部推動土地建物合法化輔導及鼓勵國際交流〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20001"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-8",
+        "sourceIndex": 13,
+        "sourceId": "dol",
+        "region": "US",
+        "continent": "North America",
+        "country": "Mexico",
+        "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美墨貿易協定勞工條款執行趨嚴，可能影響台商在墨西哥設廠的勞動成本與合規風險。",
+          "en": "Stricter enforcement of labor provisions under the US-Mexico-Canada Agreement may increase labor costs and compliance risks for Taiwanese manufacturers operating in Mexico.",
+          "relevant": true
+        },
+        "taiwanScore": 2,
+        "publishedAt": "2026-12-30T20:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "美墨貿易協定勞工委員會調查墨西哥家具廠勞權違規",
+          "en": "US Labor Department and USTR investigate labor rights violations at Mexican furniture plant"
+        },
+        "summary": {
+          "zh": "美國勞工部與貿易代表署要求墨西哥政府調查Javid de Mexico家具廠的勞工權益違規指控。",
+          "en": "The US Interagency Labor Committee has requested a probe into alleged labor rights abuses at a furniture manufacturing facility in Sonora, Mexico."
+        },
+        "content": {
+          "zh": "美國勞工部與美國貿易代表署共同主持的跨部門勞工監控與執行委員會，於2026年12月30日正式要求墨西哥政府，針對位於索諾拉州的Javid de Mexico家具製造廠進行調查。該廠主要生產並直接出口家具至美國市場。美方指出，此次行動旨在確保全球供應鏈的公平競爭環境，防止透過壓榨勞工權益獲取不當競爭優勢。美方強調，對於違反勞工權益的企業將採取零容忍政策，以保障美國國內勞工的就業權益，並維持美墨加貿易協定下的勞動標準。",
+          "en": "The US Department of Labor and the Office of the United States Trade Representative, co-chairing the Interagency Labor Committee, formally requested the Mexican government on December 30, 2026, to investigate alleged labor rights violations at Javid de México. This manufacturing facility in Sonora, Mexico, produces furniture for direct export to the United States. US officials stated that the investigation aims to ensure fair competition in global supply chains and prevent unfair advantages gained through labor exploitation. The US maintains a zero-tolerance policy toward labor abuses to protect domestic workers and uphold the labor standards established under the United States-Mexico-Canada Agreement."
+        },
+        "source": {
+          "id": "dol",
+          "name": "U.S. Department of Labor",
+          "zh": "美國勞工部",
+          "en": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+          "publishedAt": "2026-12-30T20:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+          "attribution": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-9",
+        "sourceIndex": 94,
+        "sourceId": "ecdc",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "EU",
+        "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "歐洲呼吸道病毒疫情升溫，可能影響台歐人員往來與相關防疫物資需求。",
+          "en": "Rising respiratory virus infections in Europe may impact travel between Taiwan and Europe and demand for related medical supplies.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-14T19:21:10+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "歐洲疾病預防控制中心示警呼吸道病毒擴散",
+          "en": "ECDC urges preventive measures as respiratory viruses spread across Europe"
+        },
+        "summary": {
+          "zh": "歐洲各地流感及呼吸道病毒感染病例增加，當局呼籲民眾採取預防措施以保護脆弱族群。",
+          "en": "The European Centre for Disease Prevention and Control warns of rising flu and respiratory viral infections, urging public caution."
+        },
+        "content": {
+          "zh": "歐洲疾病預防控制中心於2026年12月14日發布警報，指出歐洲地區的流感及其他呼吸道病毒感染病例正呈現上升趨勢。該機構提醒公眾及醫療專業人員，必須採取一切必要的預防措施，以降低病毒傳播速度，並保護高齡者及患有慢性疾病等脆弱族群免受嚴重疾病威脅。隨著冬季進入高峰期，醫療系統面臨壓力，當局強調疫苗接種與個人衛生習慣的重要性，以減輕醫療資源負擔。",
+          "en": "The European Centre for Disease Prevention and Control issued an alert on December 14, 2026, regarding the rising trend of influenza and other respiratory viral infections across Europe. The agency urged the public and healthcare professionals to implement necessary preventive measures to reduce transmission and protect vulnerable populations, including the elderly and those with chronic conditions, from severe illness. As the winter season peaks, the agency emphasized the importance of vaccination and personal hygiene to alleviate pressure on healthcare systems and manage the spread of these respiratory pathogens."
+        },
+        "source": {
+          "id": "ecdc",
+          "name": "歐洲疾病預防控制中心",
+          "zh": "歐洲疾病預防控制中心",
+          "en": "European Centre for Disease Prevention and Control",
+          "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+          "publishedAt": "2026-12-14T19:21:10+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 歐洲疾病預防控制中心〈ECDC urges preventive measures as flu and other respiratory viruses spread across Europe〉; summarised by TransBrief, not endorsed by 歐洲疾病預防控制中心",
+          "licenseUrl": "https://www.ecdc.europa.eu/en/copyrightInformation",
+          "attribution": "Source: 歐洲疾病預防控制中心〈ECDC urges preventive measures as flu and other respiratory viruses spread across Europe〉; summarised by TransBrief, not endorsed by 歐洲疾病預防控制中心",
+          "author": "ECDC"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-10",
+        "sourceIndex": 124,
+        "sourceId": "eea",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "EU",
+        "url": "https://www.eea.europa.eu/en/newsroom/news/circularity-can-play-crucial-role-to-boost-europes-competitiveness-resilience-and-prosperity",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "歐洲推動循環經濟以降低關鍵原料供應風險，可能影響台灣相關產業的出口策略。",
+          "en": "Europe's push for a circular economy to reduce critical raw material supply risks may influence Taiwan's export strategies for related industries.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-18T17:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "歐洲環境署：循環經濟有助提升競爭力與韌性",
+          "en": "EEA: Circularity can boost Europe's competitiveness, resilience, and prosperity"
+        },
+        "summary": {
+          "zh": "歐洲環境署發布簡報，強調轉型循環經濟能降低關鍵原料供應風險並促進經濟繁榮。",
+          "en": "The European Environment Agency reports that shifting to a circular economy reduces raw material supply risks and boosts prosperity."
+        },
+        "content": {
+          "zh": "歐洲環境署於2026年12月18日發布一系列關於循環經濟的簡報，指出轉型至循環經濟模式，不僅能帶來顯著的環境與氣候效益，更在提升歐洲競爭力、韌性與繁榮方面扮演關鍵角色。報告強調，透過循環利用資源，歐洲可以有效降低對外部關鍵原料的依賴，減緩供應鏈中斷的風險。此政策方向顯示歐盟將持續強化資源效率，並鼓勵企業採用更永續的生產與消費模式，以應對全球經濟的不確定性。",
+          "en": "The European Environment Agency published a series of briefings on December 18, 2026, highlighting that transitioning to a circular economy model not only yields positive environmental and climate effects but also plays a crucial role in boosting Europe's competitiveness, resilience, and prosperity. The report emphasizes that by recycling resources, Europe can effectively reduce its reliance on external critical raw materials and mitigate the risks of supply chain disruptions. This policy direction indicates that the European Union will continue to strengthen resource efficiency and encourage businesses to adopt more sustainable production and consumption patterns to navigate global economic uncertainties."
+        },
+        "source": {
+          "id": "eea",
+          "name": "歐洲環境署",
+          "zh": "歐洲環境署",
+          "en": "European Environment Agency",
+          "url": "https://www.eea.europa.eu/en/newsroom/news/circularity-can-play-crucial-role-to-boost-europes-competitiveness-resilience-and-prosperity",
+          "publishedAt": "2026-12-18T17:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 歐洲環境署〈Circularity can play crucial role to boost Europe’s competitiveness, resilience and prosperity〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "licenseUrl": "https://www.eea.europa.eu/en/legal-notice",
+          "attribution": "Source: 歐洲環境署〈Circularity can play crucial role to boost Europe’s competitiveness, resilience and prosperity〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "author": "a7475420-242f-4a40-9dda-06c545cb8c86"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-11",
+        "sourceIndex": 148,
+        "sourceId": "bpa",
+        "region": "DE",
+        "continent": "Europe",
+        "country": "Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/-gauckeltasche-ist-das-literarische-wort-des-jahres-2026-neue-auszeichnung-soll-wahrnehmung-von-literatur-staerken-und-denkanstoesse-fuer-debatten-liefern-2467744",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "此為德國文學獎項相關新聞，與台灣無直接關聯。",
+          "en": "This is news regarding a German literary award and has no direct link to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-28T17:14:18+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "德國選出2026年度文學詞彙",
+          "en": "Germany selects 2026 Literary Word of the Year"
+        },
+        "summary": {
+          "zh": "德國格里梅爾斯豪森協會選出17世紀詞彙「Gauckeltasche」作為年度文學詞彙，以反思假新聞與深偽技術時代。",
+          "en": "The Grimmelshausen Society has chosen the 17th-century term 'Gauckeltasche' as the Literary Word of the Year to reflect on the era of fake news."
+        },
+        "content": {
+          "zh": "德國格里梅爾斯豪森協會於2026年12月28日宣布，選出「Gauckeltasche」作為2026年度文學詞彙。該詞源自17世紀巴洛克作家約翰·雅各·克里斯多福·馮·格里梅爾斯豪森的作品，意指欺騙與幻象。評審團認為，在當前假新聞、深偽技術與網路機器人氾濫的時代，此詞彙具有高度的現實意義。這項新設立的獎項旨在加強大眾對文學的關注，並為當前的社會辯論提供思考空間。",
+          "en": "The Grimmelshausen Society announced on December 28, 2026, that 'Gauckeltasche' has been selected as the 2026 Literary Word of the Year. The term, originating from the works of 17th-century Baroque writer Johann Jacob Christoph von Grimmelshausen, refers to deception and illusion. The jury believes the term holds great relevance in today's era of fake news, deepfakes, and troll factories. This newly established award aims to strengthen the perception of literature and provide food for thought for contemporary societal debates."
+        },
+        "source": {
+          "id": "bpa",
+          "name": "德國聯邦政府",
+          "zh": "德國聯邦政府",
+          "en": "Federal Government of Germany",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/-gauckeltasche-ist-das-literarische-wort-des-jahres-2026-neue-auszeichnung-soll-wahrnehmung-von-literatur-staerken-und-denkanstoesse-fuer-debatten-liefern-2467744",
+          "publishedAt": "2026-12-28T17:14:18+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 德國聯邦政府〈„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für Debatten liefern〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+          "attribution": "Source: 德國聯邦政府〈„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für Debatten liefern〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-12",
+        "sourceIndex": 149,
+        "sourceId": "bpa",
+        "region": "DE",
+        "continent": "Europe",
+        "country": "Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/die-bundesregierung-laedt-ein-tag-der-offenen-tuer-am-26-und-27-juni-2027-2467474",
+        "zone": "international",
+        "importance": 2,
+        "impact": {
+          "kind": "none",
+          "zh": "此為德國政府活動宣傳，與台灣無直接關聯。",
+          "en": "This is a promotional announcement for a German government event and has no direct link to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-18T18:55:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "德國聯邦政府宣布2027年開放日活動",
+          "en": "German Federal Government announces 2027 Open House days"
+        },
+        "summary": {
+          "zh": "德國總理梅爾茨與聯邦政府成員邀請民眾參加2027年6月26日至27日的開放日活動。",
+          "en": "Chancellor Friedrich Merz and the German government invite citizens to the Open House event on June 26-27, 2027."
+        },
+        "content": {
+          "zh": "德國聯邦政府於2026年12月18日宣布，聯邦總理弗里德里希·梅爾茨及全體政府成員，將於2027年6月26日至27日舉辦開放日活動。該週末旨在促進政府與公民之間的直接交流與互動。參觀者將有機會深入了解政府運作的幕後工作，獲取當前政治計畫的資訊，並與相關決策官員進行對話。此次活動由聯邦新聞局與各部會共同籌辦，歡迎民眾踴躍參與。",
+          "en": "The German Federal Government announced on December 18, 2026, that Federal Chancellor Friedrich Merz and all members of the government will host an Open House event on June 26-27, 2027. The weekend is dedicated to fostering direct exchange and interaction between the government and citizens. Visitors will have the opportunity to look behind the scenes of government operations, learn about current political projects, and engage in dialogue with decision-makers. The event is organized by the Federal Press Office and various ministries, and citizens are encouraged to participate."
+        },
+        "source": {
+          "id": "bpa",
+          "name": "德國聯邦政府",
+          "zh": "德國聯邦政府",
+          "en": "Federal Government of Germany",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/die-bundesregierung-laedt-ein-tag-der-offenen-tuer-am-26-und-27-juni-2027-2467474",
+          "publishedAt": "2026-12-18T18:55:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 德國聯邦政府〈Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+          "attribution": "Source: 德國聯邦政府〈Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2026-12-31-13",
+        "sourceIndex": 126,
+        "sourceId": "eea",
+        "region": "EU",
+        "continent": "Europe",
+        "country": "EU",
+        "url": "https://www.eea.europa.eu/en/newsroom/news/eu-makes-some-progress-towards-2030-environment-goals-but-overall-outlook-remains-challenging",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "indirect",
+          "zh": "歐盟環境目標進度落後，將促使歐盟加強碳邊境調整機制與綠色供應鏈要求，影響台灣出口製造業。",
+          "en": "The EU's slow progress toward environmental goals will likely lead to stricter Carbon Border Adjustment Mechanisms and green supply chain requirements, affecting Taiwan's export manufacturing sector.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-11T19:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "歐洲環境署評估歐盟2030年環境目標進度",
+          "en": "EEA Assessment: EU Progress Toward 2030 Environmental Goals"
+        },
+        "summary": {
+          "zh": "歐洲環境署最新報告指出，歐盟在實現2030年環境與氣候目標方面進展緩慢，多數指標仍未達標。",
+          "en": "The latest European Environment Agency report indicates that the EU is lagging in meeting its 2030 environmental and climate targets."
+        },
+        "content": {
+          "zh": "歐洲環境署(EEA)於12月11日發布最新評估報告，指出歐盟在邁向2030年環境與氣候目標的過程中，僅在部分領域取得進展，整體而言仍面臨巨大挑戰。報告顯示，多數關鍵指標的進度與去年相比並無顯著改善，若要達成既定目標，歐盟必須加速政策執行、增加投資力度並採取更多額外措施。 報告強調，氣候變遷、生物多樣性喪失與資源消耗仍是歐盟面臨的主要威脅。儘管歐盟已推動多項綠色轉型政策，但執行效率與產業配合度仍有待提升。歐洲環境署呼籲各成員國應將環境目標納入國家發展核心，並透過技術創新與循環經濟模式，縮小與目標之間的差距，以確保歐洲在應對全球氣候危機中的領導地位。",
+          "en": "The European Environment Agency (EEA) released an assessment on December 11, indicating that the European Union has made progress toward some of its 2030 environmental and climate objectives but remains off track for most. The report shows that the outlook for most indicators remains unchanged from last year, and faster implementation, sufficient investment, and additional measures are required to meet the targets.\n\nThe report highlights that climate change, biodiversity loss, and resource consumption remain major threats. While the EU has implemented various green transition policies, efficiency and industry compliance need improvement. The EEA urges member states to integrate environmental goals into national development and use technological innovation and circular economy models to bridge the gap and maintain Europe's leadership in addressing the global climate crisis."
+        },
+        "source": {
+          "id": "eea",
+          "name": "歐洲環境署",
+          "zh": "歐洲環境署",
+          "en": "European Environment Agency",
+          "url": "https://www.eea.europa.eu/en/newsroom/news/eu-makes-some-progress-towards-2030-environment-goals-but-overall-outlook-remains-challenging",
+          "publishedAt": "2026-12-11T19:00:00+08:00",
+          "accessedAt": "2026-12-31T11:57:44+08:00",
+          "status": "verified",
+          "license": "Source: 歐洲環境署〈EU makes some progress towards 2030 environment goals, but overall outlook remains challenging〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "licenseUrl": "https://www.eea.europa.eu/en/legal-notice",
+          "attribution": "Source: 歐洲環境署〈EU makes some progress towards 2030 environment goals, but overall outlook remains challenging〉; summarised by TransBrief, not endorsed by 歐洲環境署",
+          "author": "a2bd312a-9abf-4db5-a0af-2b655b52ef9a"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「年關將至外交部提醒民眾提前申辦護照 多加利用線上預約與多元管道」影響區域安全與供應鏈風險，（外交部領務局呼籲計畫春節出國民眾提早申辦護照，並善用網路預約及戶所一站式服務節省時間。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "finance": "【間接影響】「歐洲環境署：循環經濟有助提升競爭力與韌性」涉及貿易與市場動向，（歐洲環境署發布簡報，強調轉型循環經濟能降低關鍵原料供應風險並促進經濟繁榮。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】「國科會延長116年度多項專案計畫與大批申請期限」關係到科技與供應鏈布局，（國家科學及技術委員會因應資訊系統維護調整，宣佈將116年度專題研究計畫及多項優秀學者專案申請截止日期順延。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "conclusion": "綜觀本期國際資訊，多數為歐美機構的政策更新與行政公告。對台灣而言，主要透過金融資本監管與航太科技供應鏈帶來間接參考與產業連動效應，未對國內民生經濟造成直接衝擊。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"Ministry of Foreign Affairs Advises Early Passport Applications Ahead of the Holiday Season\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "finance": "[Indirect impact] This edition's story \"EEA: Circularity can boost Europe's competitiveness, resilience, and prosperity\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] This edition's story \"NSTC Extends Application Deadlines for 2027 Research Grants\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "conclusion": "Overall, current international news focuses on institutional policy updates and administrative announcements in Western nations, bringing indirect reference and supply chain links to Taiwan without causing direct domestic disruptions."
+    },
+    "degradedUsed": false,
+    "degradedCount": 0,
+    "degradedNote": "",
+    "editionRecord": {
+      "date": "2026-12-31",
+      "slot": "12:00",
+      "updatedAt": "2026-12-31T11:57:44+08:00",
+      "sourceOk": 0,
+      "sourceTotal": 0,
+      "poolTaiwan": 38,
+      "poolInternational": 112,
+      "selectedTaiwan": 7,
+      "selectedInternational": 6,
+      "selectedTotal": 13,
+      "sevenPlusSeven": false,
+      "editionSize": "focused",
+      "generationMode": "normal",
+      "degradedCount": 0,
+      "fallbackCount": 0,
+      "geminiCalls": 6,
+      "gemini429": 0,
+      "gemini503": 0,
+      "durationSeconds": 65.3,
+      "duplicatesBlocked": 0,
+      "eventUpdates": 0,
+      "linksOk": 13,
+      "linksTotal": 13,
+      "summaryQuality": "未抽查",
+      "mobileChecked": "未驗證",
+      "voiceChecked": "未驗證",
+      "published": true,
+      "keptPrevious": false,
+      "problems": [],
+      "stockpileUsed": 0,
+      "stockpileStoryIds": []
+    },
+    "distribution": {
+      "degraded": false,
+      "socialAutoPost": true,
+      "shortsAutoMake": true,
+      "reason": ""
+    },
+    "quota": {
+      "geminiCalls": 6,
+      "errors429": 0,
+      "errors503": 0,
+      "retryCapPerStory": 2,
+      "paidRisk": false
+    },
+    "scheduleSlots": [
+      {
+        "slot": "07:00",
+        "fetch": "06:13",
+        "retry": [
+          "07:17",
+          "07:47"
+        ]
+      },
+      {
+        "slot": "12:00",
+        "fetch": "11:13",
+        "retry": [
+          "12:17",
+          "12:47"
+        ]
+      },
+      {
+        "slot": "18:00",
+        "fetch": "17:13",
+        "retry": [
+          "18:17",
+          "18:47"
+        ]
+      }
+    ],
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "editionPath": "reselected",
+    "reselectionUsed": true,
+    "reselectionSwappedOut": [
+      "state_dept"
+    ],
+    "reselectionSwappedIn": [],
+    "editionSize": "focused",
+    "stockpileUsed": 0,
+    "stockpileStoryIds": [],
+    "fallbackNote": "本版 13 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。"
+  },
+  {
+    "editionDate": "2026-12-31",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2026-12-31T11:19:06+08:00",
     "date": "2026-12-31",
     "hook": "本版重點：行政院長卓榮泰主持道安會報 要求地方落實道安與提升交通安全；美歐多國呼籲烏克蘭實現全面停火；經濟部推動節能與分散供電 強化我國整體能源韌性。",
