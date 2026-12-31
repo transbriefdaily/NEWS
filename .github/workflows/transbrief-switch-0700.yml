@@ -60,6 +60,31 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      # 啟動標記（Phase B 核對結論）：切換程式跑起來之前先落一張
+      # 標記，隨待保存檔案一起上傳；切換版次固定 07:00。
+      - name: 寫入啟動標記（切換紀錄保存用）
+        env:
+          MARKER_RUN_ID: ${{ github.run_id }}
+          MARKER_RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          tz = timezone(timedelta(hours=8))
+          now = datetime.now(tz)
+          marker = {
+              "runId": os.environ.get("MARKER_RUN_ID", ""),
+              "runAttempt": os.environ.get("MARKER_RUN_ATTEMPT", ""),
+              "date": now.strftime("%Y-%m-%d"),
+              "slot": "07:00",
+              "startedAt": now.isoformat(timespec="seconds"),
+              "skipped": False,
+          }
+          with open("run-marker.json", "w", encoding="utf-8") as fh:
+              json.dump(marker, fh, ensure_ascii=False, indent=2)
+          print(f"啟動標記已寫入：{marker}")
+          PY
+
       - name: 決定影子模式（dry-run）
         id: mode
         shell: bash
@@ -97,6 +122,122 @@ jobs:
             python3 switch_edition.py --slot 07:00 --dry-run
           fi
 
+      # 切換紀錄保存（2026-12-31 設計書 v2）：切換步驟寫出的切換紀錄
+      # 打包，交給獨立的 save-records job 在乾淨工作區提交——本 job
+      # 無論成敗都執行（if: always()），切換紀錄不混進切換 commit。
+      - name: 上傳待保存檔案（切換紀錄保存用）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: edition-records-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            edition_records/
+            run-marker.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  # 獨立保存 job（設計書 v2）：另行 checkout 當下最新 main，只帶
+  # 白名單路徑（edition_records/）。保存成敗不影響切換 job 的成敗。
+  save-records:
+    needs: switch
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      alarms_present: ${{ steps.merge.outputs.alarms_present }}
+    env:
+      MAIN_JOB_RESULT: ${{ needs.switch.result }}
+      ARTIFACT_NAME: edition-records-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      # 明示 ref: main（Phase B 修復）：保存目標永遠是最新 main。
+      - name: 下載最新 main（乾淨工作區）
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      # 下載失敗不吞（Phase B 修復）：保存 job 直接失敗並告警。
+      - name: 下載待保存檔案
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ env.ARTIFACT_NAME }}
+          path: incoming-records
+
+      # 驗證邏輯統一在 repo 共用腳本 save_records.py；切換紀錄不
+      # 回填、不代寫最小紀錄。
+      - name: 驗證並帶入切換紀錄（壞檔不提交）
+        id: merge
+        run: |
+          python3 save_records.py merge \
+            --incoming incoming-records \
+            --workdir . \
+            --run-id "${GITHUB_RUN_ID}" \
+            --attempt "${GITHUB_RUN_ATTEMPT}" \
+            --main-result "${MAIN_JOB_RESULT}" \
+            --backfill 0 \
+            --minimal 0 \
+            --alarms-out save-alarms.txt
+
+      - name: 提交並推送紀錄（最多重試 3 次）
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 目錄不存在先判斷跳過；實際 add 失敗即讓步驟失敗
+          # （不再 || true 吞錯造成假成功）。
+          if [ -d edition_records ]; then git add edition_records; fi
+          if git diff --cached --quiet; then
+            echo "沒有待保存的新內容，不建立空提交。"
+            exit 0
+          fi
+          git commit -m "chore: 保存切換紀錄（run ${GITHUB_RUN_ID}）"
+          pushed=""
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:main"; then
+              echo "紀錄保存推送成功（第 ${attempt} 次）。"
+              pushed="yes"
+              break
+            fi
+            echo "第 ${attempt} 次推送被拒，fetch 最新 main 並 rebase 後重試。"
+            if ! git fetch origin main; then
+              echo "fetch 失敗，本次重試計為失敗（不讓 set -e 吃掉重試次數）。"
+              continue
+            fi
+            if ! git rebase origin/main; then
+              # 本 job 只保存 edition_records，衝突一律 abort 並
+              # 讓本次重試失敗（holding union 解法不適用於此）。
+              git rebase --abort || true
+              echo "rebase 衝突，本次重試失敗。"
+            fi
+          done
+          if [ -z "$pushed" ]; then
+            echo "::error::切換紀錄保存連續推送失敗，待保存檔案將留存為 artifact 供人工補登。"
+            exit 1
+          fi
+
+      - name: 保存告警清單留存（供 Issue 查閱）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: edition-records-alarms-${{ github.run_id }}-${{ github.run_attempt }}
+          path: save-alarms.txt
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: 保存失敗時留存 artifact 供人工補登
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: edition-records-unsaved-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            incoming-records/
+            edition_records/
+            save-alarms.txt
+          if-no-files-found: ignore
+          retention-days: 30
+
   notify-failure:
     needs: switch
     if: ${{ always() && needs.switch.result == 'failure' }}
@@ -120,3 +261,55 @@ jobs:
             --repo "${GITHUB_REPOSITORY}" \
             --title "預排發布切換失敗：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
             --body "預排發布 07:00 版切換失敗（分支 ${BRANCH_NAME}），正式版未更新；請查看 Actions 紀錄：${RUN_URL}"
+
+  # 保存步驟最終失敗時比照既有失敗通知開 Issue 告警（與切換失敗分開、
+  # 標題不同、各自去重）；待保存檔案已留存為 artifact 供人工補登。
+  notify-save-failure:
+    needs: save-records
+    if: ${{ always() && needs.save-records.result == 'failure' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 建立 GitHub Issue 保存失敗通知
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BRANCH_NAME: ${{ github.ref_name }}
+        run: |
+          if ! EXISTING=$(gh issue list --repo "${GITHUB_REPOSITORY}" --state open --search "預排發布切換紀錄保存失敗：${BRANCH_NAME} in:title" --json number --jq 'length'); then
+            echo "::error::gh issue list 搜尋失敗"
+            exit 1
+          fi
+          if [ "$EXISTING" -gt 0 ]; then
+            echo "已有相同分支未結案保存失敗 Issue，不重複建立"
+            exit 0
+          fi
+          gh issue create \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "預排發布切換紀錄保存失敗：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
+            --body "切換紀錄保存步驟（save-records）連續推送失敗，本次的切換紀錄可能沒有存上 main。待保存檔案已留存為該 run 的 artifact（edition-records-unsaved-*），請人工補登。Actions 紀錄：${RUN_URL}"
+
+  # 保存有告警但保存本身成功時，比照既有 notify 模式開 Issue；
+  # 告警清單全文留存於該 run 的 edition-records-alarms-* artifact。
+  notify-save-alarms:
+    needs: save-records
+    if: ${{ always() && needs.save-records.outputs.alarms_present == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 建立 GitHub Issue 保存告警通知
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BRANCH_NAME: ${{ github.ref_name }}
+        run: |
+          if ! EXISTING=$(gh issue list --repo "${GITHUB_REPOSITORY}" --state open --search "預排發布切換紀錄保存告警：${BRANCH_NAME} in:title" --json number --jq 'length'); then
+            echo "::error::gh issue list 搜尋失敗"
+            exit 1
+          fi
+          if [ "$EXISTING" -gt 0 ]; then
+            echo "已有相同分支未結案保存告警 Issue，不重複建立"
+            exit 0
+          fi
+          gh issue create \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "預排發布切換紀錄保存告警：${BRANCH_NAME}（Run ${GITHUB_RUN_ID}）" \
+            --body "切換紀錄保存步驟（save-records）完成了保存，但過程有告警（例如壞紀錄檔被跳過未提交）。告警清單全文在該 run 的 artifact（edition-records-alarms-*）裡的 save-alarms.txt。Actions 紀錄：${RUN_URL}"
