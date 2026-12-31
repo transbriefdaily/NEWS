@@ -1,0 +1,15 @@
+{
+  "kind": "switch",
+  "date": "2027-01-01",
+  "slot": "07:00",
+  "recordedAt": "2027-01-01T07:21:20+08:00",
+  "runId": "53054641102",
+  "runAttempt": "1",
+  "hasProduct": false,
+  "action": "skip",
+  "message": "待發區沒有成品（manifest 不存在），略過。",
+  "dryRun": false,
+  "switched": false,
+  "backupLocation": null,
+  "result": "not_switched"
+}
