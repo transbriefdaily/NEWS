@@ -6,99 +6,43 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2026-12-31T07:00:00+08:00",
+  "updatedAt": "2026-12-31T11:19:06+08:00",
   "date": "2026-12-31",
-  "hook": "本版重點：投審會核准輝達增資15億元、台廠赴美布局人工智慧伺服器；德國政府表示尚無足夠證據顯示美國空襲古巴符合國際法；元旦連假臺鐵疏運高峰日運量上看80萬人次；台灣與新加坡租稅協定新約2027年元旦起適用。",
+  "hook": "本版重點：行政院長卓榮泰主持道安會報 要求地方落實道安與提升交通安全；美歐多國呼籲烏克蘭實現全面停火；經濟部推動節能與分散供電 強化我國整體能源韌性。",
   "newsList": [
     {
       "id": "2026-12-31-1",
-      "sourceIndex": 1,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "臺灣",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/767d0870-66b4-493a-ba17-93d929825f5f",
-      "zone": "taiwan",
-      "importance": 4,
-      "impact": {
-        "kind": "local",
-        "zh": "元旦連假與農曆春節期間搭乘臺鐵與其他大眾運輸的旅客直接受影響，疏運高峰日運量上看60萬至80萬人次；近期多起事故後，臺鐵的行車安全改善進度關係每位通勤與返鄉旅客的安全。",
-        "en": "Travellers using Taiwan Railways and other public transport over the New Year holiday and Lunar New Year are directly affected, with peak daily ridership expected to reach 600,000 to 800,000 trips; after several recent incidents, the pace of Taiwan Railways' safety improvements bears on every commuter's and homebound traveller's safety.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T12:37:50+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "元旦連假疏運高峰日運量上看80萬人次 行政院視察臺鐵並要求釐清事故原因",
-        "en": "New Year Peak Rail Travel May Hit 800,000 Trips a Day as Premier Inspects Taiwan Railways and Demands Answers on Accidents"
-      },
-      "summary": {
-        "zh": "元旦連假將至，行政院長卓榮泰12月30日前往臺北車站聯合防災中心，視察元旦連假疏運及臺鐵行車安全改善辦理情形。卓榮泰指出，從元旦連假到農曆春節運輸需求龐大，每日運量上看60萬至80萬人次；針對近期臺鐵多起行車安全事故，他要求務必釐清事故原因、確切落實標準作業程序，並表示政府會全力支持臺鐵推動改革。",
-        "en": "Ahead of the New Year holiday, Premier Cho Jung-tai inspected the joint disaster-prevention centre at Taipei Main Station on December 30 to review holiday transport arrangements and Taiwan Railways' safety improvements. Cho said transport demand from the New Year holiday through Lunar New Year is enormous, with daily ridership expected to reach 600,000 to 800,000 trips. In light of several recent Taiwan Railways safety incidents, he demanded that causes be clarified and standard operating procedures strictly followed, and said the government will fully support the company's reforms."
-      },
-      "content": {
-        "zh": "行政院長卓榮泰12月30日前往臺北車站聯合防災中心，聽取交通部「116年元旦連續假期交通疏運計畫」與臺鐵公司疏運及行車安全精進簡報。卓榮泰表示，明天起即迎來元旦連假疏運高峰，從元旦連假至農曆春節期間運輸需求非常龐大，面對每日上看60萬至80萬人次的高運量考驗，第一線同仁必須更加提高警覺。\n\n不過卓榮泰也指出，近期臺鐵接連發生多起事故，包括12月16日臺南拔林站及12月23日平溪線嶺腳站民眾侵入軌道、12月25日苗栗南勢站月臺天橋遮雨棚掉落鐵軌，以及12月26日臺南柳營站列車事故等。他要求臺鐵務必釐清每起事故原因、確切落實標準作業程序並提高警覺，降低未來行車安全風險；政府會全力支持臺鐵公司推動改革、提升公司治理效率並照顧同仁基本權益，為國人提供更好的交通運輸服務。",
-        "en": "Premier Cho Jung-tai visited the joint disaster-prevention centre at Taipei Main Station on December 30 and was briefed by the Ministry of Transportation and Communications on the 2027 New Year holiday transport plan and by Taiwan Railways on its holiday arrangements and safety improvements. Cho said the transport peak begins tomorrow, and that demand from the New Year holiday through Lunar New Year is very large, with daily ridership of 600,000 to 800,000 trips testing front-line staff, who must stay extra vigilant.\n\nCho also noted a string of recent Taiwan Railways incidents, including members of the public entering the tracks at Tainan's Balin Station on December 16 and at Lingjiao Station on the Pingxi line on December 23, a platform canopy falling onto the track at Miaoli's Nanshi Station on December 25, and a train incident at Tainan's Liuying Station on December 26. He demanded that the cause of each incident be clarified, standard operating procedures be strictly implemented and vigilance raised to reduce future safety risks, adding that the government will fully support Taiwan Railways' reforms, better corporate governance and staff welfare so the public gets better transport services."
-      },
-      "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "Executive Yuan",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/767d0870-66b4-493a-ba17-93d929825f5f",
-        "publishedAt": "2026-12-30T12:37:50+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
-        "status": "verified",
-        "license": "資料來源：行政院（2026）〈視察臺鐵元旦連假疏運及行車安全改善 卓揆慰勉同仁辛勞 籲釐清事故原因 降低未來行車安全風險〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：行政院（2026）〈視察臺鐵元旦連假疏運及行車安全改善 卓揆慰勉同仁辛勞 籲釐清事故原因 降低未來行車安全風險〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": "epaper@ey.gov.tw (行政院)"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2026-12-31-2",
-      "sourceIndex": 2,
+      "sourceIndex": 0,
       "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
       "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
       "zone": "taiwan",
-      "importance": 4,
+      "importance": 5,
       "impact": {
         "kind": "local",
-        "zh": "所有用路人與行人直接受影響：今年1至10月整體及行人事故死亡人數雖較2023年同期下降，但未達年度降幅目標，高齡者、行人與自行車安全仍是改善重點，與每個家庭的日常出行安全相關。",
-        "en": "All road users and pedestrians are directly affected: overall and pedestrian road deaths in January–October fell versus the same period of 2023 but missed the annual reduction targets, and the safety of older people, pedestrians and cyclists remains the focus of improvement, bearing on every family's daily travel safety.",
+        "zh": "影響全國用路人與地方首長道安責任，請民眾注意跨年連假行車安全。",
+        "en": "Affects national road users and local leaders' traffic safety responsibilities, reminding citizens to prioritize safety during the New Year holiday.",
         "relevant": true
       },
       "taiwanScore": null,
       "publishedAt": "2026-12-30T18:10:36+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "道安死亡人數下降仍未達年度目標 行政院要求地方首長親自主持道安會報",
-        "en": "Road Deaths Fall but Miss Annual Targets as Cabinet Orders Mayors to Chair Safety Meetings in Person"
+        "zh": "行政院長卓榮泰主持道安會報 要求地方落實道安與提升交通安全",
+        "en": "Premier Cho Jung-tai Chairs Traffic Safety Meeting to Enhance Road Safety Measures"
       },
       "summary": {
-        "zh": "行政院長卓榮泰12月30日主持中央道路交通安全會報第4次會議時表示，今年1至10月整體及行人道路交通事故死亡人數較2023年同期下降，但仍未達成整體下降14%、行人下降22%的年度目標。他要求各部會與地方政府持續推動道安工作，並要求地方首長親自主持道安會報、強化跨局處資源整合，從工程、執法、救護及教育等面向全面提升道路交通安全。",
-        "en": "Premier Cho Jung-tai, chairing the fourth meeting of the central road traffic safety council on December 30, said overall and pedestrian road-traffic deaths in January–October this year fell compared with the same period of 2023 but still missed the annual targets of a 14% overall reduction and a 22% pedestrian reduction. He asked ministries and local governments to keep pushing road-safety work, required local leaders to chair their road-safety meetings in person and integrate cross-department resources, and called for improvements across engineering, enforcement, rescue and education to raise road safety overall."
+        "zh": "行政院長卓榮泰主持中央道路交通安全會報，要求地方首長親自主持會議，並強化工程與執法面向以提升道安。",
+        "en": "Premier Cho Jung-tai chaired the central road safety meeting, demanding local leaders personally lead safety efforts and strengthen engineering and enforcement."
       },
       "content": {
-        "zh": "行政院長卓榮泰12月30日主持「中央道路交通安全會報115年第4次會議」。依交通部統計，今年1至10月的30日整體及行人道路交通事故死亡人數，皆較2023年基準年同期下降，機車、高齡者、酒駕、行人與兒少死亡人數也較2023年同期減少；但整體及行人死亡人數尚未達成今年分別下降14%及22%的目標。卓榮泰請各部會與地方政府持續積極改善，並針對高齡者、行人及自行車交通安全，從工程、執法、救護及教育等面向提出具體改善措施，同時精進無障礙人行環境。\n\n卓榮泰並指出，依據各縣市道路交通安全會報統計，目前仍有13個縣市首長未落實每月親自主持會議；由於多位新任地方首長甫上任，他再次要求所有地方首長務必親自主持道安會報，強化跨局處資源整合並親自督導各項工作成效，有效推動地方道安工作。",
-        "en": "Premier Cho Jung-tai chaired the fourth 2026 meeting of the central road traffic safety council on December 30. Ministry of Transportation and Communications statistics show that 30-day overall and pedestrian road-traffic deaths in January–October fell versus the 2023 baseline period, and deaths among motorcyclists, older people, drunk-driving cases, pedestrians and children and adolescents also declined versus 2023; however, overall and pedestrian deaths have not yet met this year's targets of 14% and 22% reductions respectively. Cho asked ministries and local governments to keep improving, to propose concrete measures for older people, pedestrians and cyclists across engineering, enforcement, rescue and education, and to improve accessible pedestrian environments.\n\nCho also noted that, according to county and city road-safety council statistics, the leaders of 13 counties and cities still do not personally chair the monthly meetings as required. With several new local leaders just taking office, he again required all local leaders to chair the meetings in person, strengthen cross-department resource integration and personally supervise results so local road-safety work is effectively driven forward."
+        "zh": "行政院長卓榮泰於中央道路交通安全會報中指出，儘管整體及行人道路交通事故死亡人數較基準年下降，但仍未達年度降幅目標。他特別要求地方首長務必親自主持道安會報，強化跨局處資源整合與督導成效。同時，針對高齡者、行人及自行車族群，從工程、執法、救護及教育等面向提出具體改善措施，全面提升國內道路交通安全水準。 政府強調跨部門協調的重要性，期盼藉由地方首長的直接參與，落實各項防制策略。隨著跨年及連假到來，交通部與內政部也將加強公路監理與警察執法，防範重大交通事故發生，呼籲國人共同遵守交通規則，確保行車平安。",
+        "en": "Premier Cho Jung-tai presided over the central road safety meeting, noting that while overall and pedestrian traffic fatalities have decreased compared to the baseline year, annual reduction targets have not yet been met. He strongly urged local government leaders to personally chair safety meetings and strengthen cross-departmental resource integration. Furthermore, specific improvements across engineering, law enforcement, emergency medical services, and education are being implemented to protect vulnerable groups such as the elderly, pedestrians, and cyclists.\n\nThe administration emphasizes inter-departmental coordination to ensure effective local safety interventions. With the upcoming holidays, transportation and interior ministries are intensifying highway supervision and police enforcement to prevent major accidents, reminding the public to obey traffic regulations for a safe journey."
       },
       "source": {
         "id": "tw_ey",
@@ -107,7 +51,7 @@
         "en": "Executive Yuan",
         "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
         "publishedAt": "2026-12-30T18:10:36+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
         "license": "資料來源：行政院（2026）〈主持道安會報 卓揆：落實工程、執法、救護、教育面向 全面提升道路交通安全〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
@@ -123,52 +67,108 @@
       }
     },
     {
-      "id": "2026-12-31-3",
-      "sourceIndex": 3,
+      "id": "2026-12-31-2",
+      "sourceIndex": 33,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124980",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
       "zone": "taiwan",
-      "importance": 5,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "台灣的科技業與就業市場直接受影響：輝達增資深化其在台布局，緯創、鴻海等台廠赴美投資人工智慧伺服器產能，牽動台灣供應鏈的訂單分配、研發留台與赴海外設廠的人力布局。",
-        "en": "Taiwan's technology sector and job market are directly affected: NVIDIA's capital increase deepens its Taiwan footprint, while Wistron, Foxconn and other Taiwanese firms invest in AI server capacity in the United States, shaping how orders, research and development kept in Taiwan, and overseas plant staffing are distributed across Taiwan's supply chain.",
+        "zh": "影響國內企業與家戶能源使用與電網韌性，請產業界關注節能補助與儲能佈建。",
+        "en": "Affects energy consumption and grid resilience for domestic businesses and households, encouraging participation in energy-saving subsidies and storage deployments.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T17:30:00+08:00",
+      "publishedAt": "2026-12-30T10:00:00+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Technology & supply chains"
+        "zh": "能源與物價",
+        "en": "Energy & prices"
       },
       "title": {
-        "zh": "投審會核准11件重大投資 輝達增資15億元、台廠赴美布局人工智慧伺服器",
-        "en": "Investment Commission Approves 11 Major Cases: NVIDIA Adds NT$1.5 Billion as Taiwanese Firms Build AI Server Capacity in the US"
+        "zh": "經濟部推動節能與分散供電 強化我國整體能源韌性",
+        "en": "MOEA Advances Energy Conservation and Decentralized Power to Strengthen Energy Resilience"
       },
       "summary": {
-        "zh": "經濟部投資審議會12月30日召開第38次會議，核准重大投資案件11件。僑外投資方面，美商輝達公司以新臺幣15億元增資台灣輝達經典股份有限公司，用於商辦大樓土地地上權取得及開發；對外投資8件、金額約13億8,800萬美元，包括緯創資通以1億5,000萬美元增資美國子公司從事人工智慧伺服器製造、鴻海以1億8,800萬美元增資美國子公司並於矽谷設立人工智慧機櫃實驗室及新產品導入產線，顯示台廠持續深化全球人工智慧供應鏈布局。",
-        "en": "The Ministry of Economic Affairs' Investment Commission held its 38th meeting on December 30 and approved 11 major investment cases. On the inbound side, NVIDIA Corporation of the United States invested NT$1.5 billion to increase capital in its Taiwan subsidiary, for acquiring land surface rights for an office building and development. Eight outbound cases totalled about US$1.388 billion, including Wistron's US$150 million capital increase in its US subsidiary for AI server manufacturing and Foxconn's US$188 million increase in its US subsidiary to set up an AI rack laboratory and a new-product-introduction line in Silicon Valley, showing Taiwanese firms continuing to deepen their global AI supply-chain presence."
+        "zh": "經濟部能源署積極推動深度節能、自主分散式電力與儲能三大政策，擴大再生能源與提升電力系統韌性。",
+        "en": "The Energy Administration of the MOEA is actively promoting deep energy conservation, decentralized power, and energy storage policies to expand renewables."
       },
       "content": {
-        "zh": "經濟部投資審議會12月30日召開第38次會議，核准重大投資案件共11件。僑外投資核備1件：美商輝達公司以新臺幣15億元增資台灣輝達經典股份有限公司，用於商辦大樓之土地地上權取得及開發。陸資投資核准1件：香港商鵬鼎國際有限公司以新臺幣20億元增資鵬鼎科技股份有限公司，用於償還銀行借款及營運周轉金。\n\n對外投資核准8件、金額約13億8,800萬美元：台達電子以5億1,000萬美元增資香港子公司改善財務結構；鴻海以1億8,800萬美元增資美國子公司、再轉增資於矽谷設立人工智慧機櫃實驗室及新產品導入產線，另分別以1億1,700萬美元及1億1,400萬美元增資越南子公司建置伺服器與存儲器工廠；緯創資通以1億5,000萬美元增資美國子公司從事人工智慧伺服器製造；啓碁科技以1億美元增資美國子公司；健鼎科技以1億1,000萬美元增資越南子公司從事印刷電路板製造；晶豪科技以9,900萬美元增資英屬維京群島子公司投入投資等級公司債。對大陸投資核准1件：巨大機械以約8,916萬美元間接取得大陸鼎鎂新材料科技股權，從事工業鋁材與自行車零配件生產。",
-        "en": "The Investment Commission's 38th meeting on December 30 approved 11 major cases. One inbound case was filed: NVIDIA Corporation invested NT$1.5 billion to increase capital in its Taiwan subsidiary for office-building land surface rights and development. One mainland-China-capital case was approved: Hong Kong-based Garuda International Limited invested NT$2 billion to increase capital in Pengding Technology Co., Ltd., to repay bank loans and fund working capital.\n\nEight outbound cases totalling about US$1.388 billion were approved: Delta Electronics invested US$510 million in its Hong Kong subsidiary to improve its financial structure; Foxconn invested US$188 million in its US subsidiary, onward-invested to establish an AI rack laboratory and new-product-introduction line in Silicon Valley, and US$117 million and US$114 million respectively into Vietnamese subsidiaries to build server and storage plants; Wistron invested US$150 million in its US subsidiary for AI server manufacturing; WNC invested US$100 million in its US subsidiary; Tripod Technology invested US$110 million in its Vietnamese subsidiary for printed-circuit-board manufacturing; and Elite Semiconductor Memory Technology invested US$99 million in its British Virgin Islands subsidiary to buy investment-grade corporate bonds. One investment in mainland China was approved: Giant Manufacturing indirectly acquired, for about US$89.16 million, an equity stake in Dingmei New Material Technology in mainland China, which produces industrial aluminium and bicycle and motorcycle parts."
+        "zh": "為因應淨零轉型及確保能源穩定供應，經濟部能源署持續推動節能、自主分散式電力與儲能三大核心政策。我國再生能源裝置容量已顯著成長，深度節能成效亦相當亮眼，相當於節省數百萬戶家庭的全年用電量。政府透過住宅家電汰舊換新補助及企業設備升級支援，有效降低碳排放並兼顧產業競爭力。 在自主分散式電力方面，能源署從家戶、社區到企業逐步擴大分散式電源布建，推動建築物設置太陽光電與公民電廠參與。透過多層次的能源轉型策略，不僅提升民眾與企業的節能意識，更強化我國電力系統的應變與韌性，為未來的綠色永續發展奠定穩固基礎。",
+        "en": "To address net-zero transition and ensure stable energy supplies, the Energy Administration is advancing three core policies: energy conservation, decentralized power, and energy storage. Taiwan's renewable energy capacity has grown significantly, and deep energy conservation efforts have saved substantial electricity equivalent to millions of households' annual usage. Through household appliance upgrade subsidies and industrial energy-efficiency support, the government is successfully reducing carbon emissions while maintaining industrial competitiveness.\n\nIn terms of decentralized power, the administration is expanding deployment across households, communities, and enterprises by promoting rooftop solar installations and community power plants. These multi-layered transition strategies enhance public awareness and strengthen the overall resilience and adaptability of Taiwan's power grid."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "Ministry of Economic Affairs",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124980",
-        "publishedAt": "2026-12-30T17:30:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
+        "publishedAt": "2026-12-30T10:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：經濟部（2026）〈經濟部投資審議會第38次新聞稿〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：經濟部（2026）〈經濟部投資審議會第38次新聞稿〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20135"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-3",
+      "sourceIndex": 34,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內近百萬家中小微企業轉型與就業勞工，請企業主參考白皮書布局數位與淨零。",
+        "en": "Affects nearly one million domestic small and medium enterprises and their workforce, guiding business owners in digital and net-zero transitions.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T15:30:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "發布2026中小企業白皮書 驅動我國經濟成長關鍵力量",
+        "en": "Release of the 2026 White Paper on SMEs Highlighting Key Drivers of Economic Growth"
+      },
+      "summary": {
+        "zh": "經濟部發布中小企業白皮書，顯示中小企業家數突破一百七十三萬家，撐起國內近八成就業機會。",
+        "en": "The Ministry of Economic Affairs released the SME White Paper, showing over 1.73 million small businesses supporting nearly 80 percent of domestic employment."
+      },
+      "content": {
+        "zh": "經濟部中小及新創企業署舉辦中小企業白皮書發布會，深入剖析我國中小微企業在變動環境下的發展軌跡。資料顯示國內中小微企業家數達一百七十三萬九千家，占全體企業九成八以上，提供全國近八成就業機會，且銷售額與出口額均展現強勁成長動能，成為支撐經濟發展的關鍵脊樑。 面對全球供應鏈重組及人工智慧、淨零轉型趨勢，經濟部已提出支持與壯大中小微企業方案，分階段投入輔導資源。白皮書調查亦指出不同規模業者在數位應用與碳盤查上的差異，政府將持續深化轉型協助，確保台灣中小企業在全球市場中維持高度競爭力與韌性。",
+        "en": "The Small and Medium Enterprise Administration hosted a press conference for the SME White Paper, detailing the development trajectory of micro, small, and medium enterprises. Statistics show that the number of SMEs reached 1.739 million, accounting for over 98 percent of all enterprises and providing nearly 80 percent of national employment. Their sales and export figures demonstrate robust growth, acting as the backbone of economic development.\n\nFaced with global supply chain restructuring, AI adoption, and net-zero trends, the ministry has launched support programs to provide phased guidance. The white paper highlights varying degrees of digital and carbon-auditing readiness among businesses, and the government remains committed to deepening assistance to ensure high competitiveness and resilience."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+        "publishedAt": "2026-12-29T15:30:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20136"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -180,50 +180,50 @@
     },
     {
       "id": "2026-12-31-4",
-      "sourceIndex": 4,
-      "sourceId": "moea",
+      "sourceIndex": 50,
+      "sourceId": "motc",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
       "zone": "taiwan",
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "全台家庭與企業的用電直接相關：家電汰舊換新補助、屋頂光電與產業儲能補助都開放民眾與企業申請，深度節能成果也關係電價成本與供電穩定。",
-        "en": "Electricity use by households and businesses nationwide is directly involved: appliance-replacement subsidies, rooftop solar and industrial storage subsidies are open to public and corporate applicants, and deep energy-saving results bear on electricity costs and supply stability.",
+        "zh": "影響國內外旅客在台旅遊體驗與智慧導覽服務，請遊客多加利用台灣行動旅服。",
+        "en": "Affects domestic and international tourists' travel experiences and smart guidance services in Taiwan, encouraging use of the mobile travel app.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T10:00:00+08:00",
+      "publishedAt": "2026-12-18T08:00:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "再生能源裝置容量突破2518萬瓩 經濟部以節能、分散供電與儲能強化能源韌性",
-        "en": "Renewable Capacity Tops 25.18 Gigawatts as Ministry Pushes Saving, Distributed Power and Storage for Energy Resilience"
+        "zh": "觀光署智慧旅服生態系獲政府服務獎 順應人工智慧潮流讓世界看見台灣",
+        "en": "Tourism Administration's Smart Travel Service Ecosystem Wins Government Service Award"
       },
       "summary": {
-        "zh": "經濟部能源署12月30日表示，將持續推動節能、自主分散式電力與儲能三大政策。我國再生能源裝置容量已達2,518萬瓩，較2016年的472萬瓩成長逾4倍；深度節能截至今年11月累計節電164.93億度，相當於398萬戶家庭全年用電量。能源署並透過家電汰舊換新補助、公民電廠、燃料電池與產業儲能補助，擴大分散式電源應用並強化電力系統韌性。",
-        "en": "The Energy Administration said on December 30 that it will keep advancing three policy tracks: energy saving, autonomous distributed power and storage. Taiwan's installed renewable capacity has reached 25.18 gigawatts, more than four times the 4.72 gigawatts of 2016, and deep energy saving had accumulated 16.493 billion kilowatt-hours of savings by November this year, equivalent to the annual electricity use of 3.98 million households. Through appliance-replacement subsidies, citizen power plants, fuel cells and industrial storage subsidies, the administration is expanding distributed generation and strengthening grid resilience."
+        "zh": "交通部觀光署以數位驅動的智慧旅服生態系榮獲第9屆政府服務獎，整合跨部會資源供全球人工智慧優先取用。",
+        "en": "The Tourism Administration won the 9th Government Service Award for its digital travel ecosystem, integrating cross-ministerial resources for global AI access."
       },
       "content": {
-        "zh": "經濟部能源署12月30日表示，為因應淨零轉型及確保能源穩定供應，將持續推動節能、自主分散式電力與儲能三大政策。我國再生能源裝置容量已達2,518萬瓩，較2016年的472萬瓩成長逾4倍；深度節能截至今年11月累計節電164.93億度，相當於398萬戶家庭全年用電量。在節能方面，能源署自2023年起推動住宅家電汰舊換新補助，鼓勵民眾把老舊冷氣及冰箱換為1級能效產品、每台補助3,000元，截至今年11月底累計補助約638萬台家電、節電約41.8億度；另已協助超過5.5萬家企業提升能源效率，其中中小企業占比超過九成。\n\n在分散式電力方面，能源署自今年8月起與內政部合作推動建築物設置太陽光電，並自2020年起推動公民電廠，已協助超過57個社區參與設置。企業自主供電方面，2026年至2029年辦理定置型燃料電池發電系統獎勵、每瓩補助5萬至7萬元，今年已有7家業者通過申請、累計建置容量突破5,000瓩；產業儲能設置補助首年受理28案、申請容量達123.31千度（百萬瓦時），其中核准21案、合計105.91千度，藉儲能彈性充放電強化電網韌性。",
-        "en": "The Energy Administration said on December 30 that, to support the net-zero transition and ensure stable energy supply, it will keep advancing energy saving, autonomous distributed power and storage. Taiwan's installed renewable capacity has reached 25.18 gigawatts, over four times the 4.72 gigawatts of 2016, and deep energy saving had saved a cumulative 16.493 billion kilowatt-hours by November, equal to a year of electricity for 3.98 million households. On saving, the appliance-replacement subsidy running since 2023 pays NT$3,000 per unit for replacing old air conditioners and refrigerators with top-efficiency models; by the end of November about 6.38 million appliances had been subsidised, saving about 4.18 billion kilowatt-hours, and more than 55,000 enterprises — over 90% of them small and medium enterprises — had been helped to improve energy efficiency.\n\nOn distributed power, the administration has worked with the Ministry of the Interior since August to promote building-integrated solar, and citizen power plants promoted since 2020 now involve more than 57 communities. For corporate self-generation, a 2026–2029 subsidy for stationary fuel-cell systems pays NT$50,000–70,000 per kilowatt; seven firms have been approved this year with combined capacity above 5,000 kilowatts. The first year of the industrial storage subsidy drew 28 applications totalling 123.31 megawatt-hours, of which 21 cases totalling 105.91 megawatt-hours were approved, using flexible charging and discharging to strengthen grid resilience."
+        "zh": "自由行旅遊已成全球主流，交通部觀光署以順應人工智慧潮流的數位驅動智慧旅服生態系專案，榮獲第9屆政府服務獎。觀光署打破機關資訊分散限制，重塑國家級觀光資料庫，跨部會整合官方把關的可信賴旅遊資料，確保全球旅客無論使用何種人工智慧工具，皆能取得最正確的第一手台灣旅遊資訊。 在民眾應用方面，推出的台灣行動旅服內建人工智慧客服，提供24小時多語自然對話與行程建議服務，並整合各大運輸票券訂購功能。上線至今創造百萬次使用量，其中海外旅客占比超越國內，展現強大國際吸引力，成功利用科技為旅程增添溫度，將台灣觀光推向世界舞臺。",
+        "en": "With independent travel becoming a global trend, the Tourism Administration won the 9th Government Service Award for its AI-driven smart travel service ecosystem project. By breaking down information silos, the administration restructured a national tourism database integrating trusted cross-ministerial resources, ensuring global travelers obtain accurate firsthand information regardless of the AI tool used.\n\nFor practical applications, the mobile travel service features an AI customer service assistant providing 24/7 multilingual dialogues and itinerary suggestions, alongside integrated transportation booking. With millions of uses and significant overseas traveler engagement, the initiative demonstrates strong international appeal, successfully leveraging technology to enhance travel experiences."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "Ministry of Economic Affairs",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
-        "publishedAt": "2026-12-30T10:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
+        "publishedAt": "2026-12-18T08:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -236,50 +236,50 @@
     },
     {
       "id": "2026-12-31-5",
-      "sourceIndex": 5,
+      "sourceIndex": 46,
       "sourceId": "mohw",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mohw.gov.tw/cp-16-88931-1.html",
+      "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "有就醫領藥需求的民眾直接受影響：在導入電子處方箋的醫院看診後，可持手機到特約藥局掃碼領藥，不必保管紙本處方箋，遺失或毀損也不必重新掛號。",
-        "en": "People who see a doctor and collect medicine are directly affected: after a visit at a hospital offering electronic prescriptions, they can collect medicine at a contracted pharmacy by showing their phone for a code scan, without keeping a paper prescription or re-registering if it is lost or damaged.",
+        "zh": "影響國內M痘高風險族群健康與防疫安全，請符合條件民眾儘速接種2劑疫苗。",
+        "en": "Affects the health and epidemic prevention safety of high-risk monkeypox groups in Taiwan, urging eligible citizens to promptly receive two vaccine doses.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T14:47:00+08:00",
+      "publishedAt": "2026-12-29T15:41:00+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "健保電子處方箋擴大推動 持手機掃碼即可在社區藥局領藥",
-        "en": "NHI Electronic Prescriptions Expand: Collect Medicine at Community Pharmacies by Phone Scan"
+        "zh": "國內M痘病例累計近百創三年新高 呼籲高風險族群儘速接種疫苗",
+        "en": "Domestic Mpox Cases Nearing One Hundred Reach Three-Year High Prompting Vaccination Urges"
       },
       "summary": {
-        "zh": "中央健康保險署自2025年起推動電子處方箋，民眾在有導入的醫院看診後，可利用健保快易通應用程式或醫院專屬應用程式，持手機到提供服務的健保特約藥局，由藥師掃描電子處方箋條碼快速領藥。健保署12月30日與臺中榮民總醫院共同舉辦分享會，邀集醫院、社區藥局及資訊廠商交流實務經驗，並以示範藥局獎勵計畫鼓勵更多藥局加入。",
-        "en": "The National Health Insurance Administration has promoted electronic prescriptions since 2025: after a visit at a hospital that has adopted the system, patients can use the NHI app or the hospital's own app and show their phone at a contracted pharmacy offering the service, where the pharmacist scans the electronic prescription code for quick dispensing. On December 30 the administration and Taichung Veterans General Hospital jointly held a sharing session for hospitals, community pharmacies and IT vendors to exchange practical experience, and a demonstration-pharmacy incentive programme encourages more pharmacies to join."
+        "zh": "疾病管制署公布今年M痘病例數高於前兩年同期,Ib病毒株已成主流，呼籲風險族群儘速完成2劑疫苗接種。",
+        "en": "The CDC reported domestic mpox cases exceeding previous years with the Ib strain becoming dominant, urging high-risk groups to complete two vaccine doses."
       },
       "content": {
-        "zh": "衛生福利部表示，因應醫療照護數位轉型，中央健康保險署自2025年起推動電子處方箋，以數位化取代紙本處方箋。民眾到有加入電子處方箋的醫院看診後，可用健保快易通應用程式或醫院專屬應用程式，持手機到可提供服務的健保特約藥局，藥師掃描電子處方箋條碼即可快速完成領藥。健保署與臺中榮民總醫院12月30日舉辦「電子處方箋分享會」，臺中榮總分享慢性病連續處方箋電子化成果，彰化秀傳紀念醫院分享導入經驗，社區藥局與資訊廠商也分別說明調劑實務與系統串接。\n\n健保署署長陳亮妤表示，紙本處方箋若遺失、毀損，民眾需重新掛號就醫，徒增往返時間；健保署已推出「全民健康保險電子處方箋示範藥局推動獎勵計畫」，鼓勵特約藥局申請成為示範藥局，逐步建構全國服務據點。健保署中區業務組表示，未來將透過獎勵計畫與中區醫院品質指標擴充服務量能，提升民眾用藥安全、領藥更便利。",
-        "en": "The Ministry of Health and Welfare said the National Health Insurance Administration has promoted electronic prescriptions since 2025 to replace paper prescriptions as care goes digital. After a visit at a participating hospital, patients can use the NHI app or the hospital's app and show their phone at a contracted pharmacy offering the service; the pharmacist scans the electronic prescription code to dispense quickly. At a sharing session on December 30, Taichung Veterans General Hospital presented its results in digitising chronic-disease refill prescriptions, Changhua Show Chwan Memorial Hospital shared its adoption experience, and community pharmacies and IT vendors explained dispensing practice and system integration.\n\nNHIA Director-General Chen Liang-yu said that when a paper prescription is lost or damaged, patients must register and see a doctor again, wasting travel and time; the administration has therefore launched a demonstration-pharmacy incentive programme for electronic prescriptions, encouraging contracted pharmacies to become demonstration sites and gradually build a nationwide service network. The NHIA's central-region office said service capacity will be expanded through the incentive programme and hospital quality indicators, improving medication safety and convenience."
+        "zh": "疾病管制署表示，國內今年M痘確定病例數高於前兩年同期，且自9月起呈上升趨勢。新增病例中多數感染第一分支Ib子分支，顯示Ib病毒株已取代舊型成為國內主要流行病毒株。疫調顯示多數個案有不安全性行為且未完整接種疫苗，部分個案曾感染其他性傳染病，防疫形勢不容輕忽。 疾管署呼籲，接種M痘疫苗能同時預防不同分支病毒株感染。曾感染性傳染病或近1年有風險性行為者，包括多重性伴侶等，應儘速完成2劑疫苗接種。潛伏期可長達21天且具備傳播力，民眾切勿掉以輕心，落實自我防護與健康監測，共同維護社群健康。",
+        "en": "The Centers for Disease Control reported that domestic confirmed mpox cases exceed those of the same period in previous years, showing an upward trend since September. Most new cases involve the clade Ib sub-lineage, indicating it has become the dominant circulating strain. Investigations show that most infected individuals had unsafe sexual behaviors and lacked full vaccination, with some having a history of other sexually transmitted infections.\n\nThe CDC urges high-risk individuals—including those with multiple partners or past STIs—to quickly complete two vaccine doses. With an incubation period of up to 21 days and transmission risks before symptoms appear, the public is advised to maintain personal protection and health monitoring."
       },
       "source": {
         "id": "mohw",
         "name": "衛生福利部",
         "zh": "衛生福利部",
         "en": "Ministry of Health and Welfare",
-        "url": "https://www.mohw.gov.tw/cp-16-88931-1.html",
-        "publishedAt": "2026-12-30T14:47:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
+        "publishedAt": "2026-12-29T15:41:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：衛生福利部（2026）〈健保署攜手中榮推動電子處方箋 分享實務經驗 民眾領藥更便利〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升 呼籲自身或伴侶曾感染性病或有風險性行為者 儘速接種2劑疫苗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：衛生福利部（2026）〈健保署攜手中榮推動電子處方箋 分享實務經驗 民眾領藥更便利〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升 呼籲自身或伴侶曾感染性病或有風險性行為者 儘速接種2劑疫苗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -292,51 +292,51 @@
     },
     {
       "id": "2026-12-31-6",
-      "sourceIndex": 6,
-      "sourceId": "mof",
+      "sourceIndex": 47,
+      "sourceId": "moe",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
+      "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "與新加坡有投資、工程、服務或海空運業務往來的台灣企業與個人直接受影響：新約自2027年1月1日起適用，常設機構認定與稅額扣抵規則改變，跨越新舊約期間的案件須留意過渡規定與證明文件保存。",
-        "en": "Taiwanese companies and individuals with investment, construction, service or shipping and aviation business involving Singapore are directly affected: the new agreement applies from January 1, 2027, permanent-establishment determinations and tax-credit rules change, and cases spanning the transition must heed the transitional rules and keep supporting documents.",
+        "zh": "影響校園學子美感素養與性別平等教育推動，請教育工作者參考跨域課程設計。",
+        "en": "Affects students' aesthetic literacy and the promotion of gender equality education in schools, encouraging educators to adopt cross-disciplinary designs.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T08:00:00+08:00",
+      "publishedAt": "2026-12-28T13:41:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "台灣與新加坡租稅協定新約2027年元旦起適用 財政部提醒留意過渡規定",
-        "en": "New Taiwan–Singapore Tax Agreement Applies from January 1, 2027; Ministry Reminds Taxpayers of Transition Rules"
+        "zh": "教育部跨域美感計畫引導學子 從藝術實踐性別平等與同理心",
+        "en": "Ministry of Education Cross-Disciplinary Aesthetic Project Fosters Gender Equality"
       },
       "summary": {
-        "zh": "財政部12月30日表示，我國與新加坡所得稅協定新約已於2026年2月13日生效，將自2027年1月1日起適用，1981年簽署的舊約就新約涵蓋案件不再適用。新約修正常設機構的工程門檻並增訂服務常設機構規定，增訂國際海空運輸利潤含相關利息免稅，並規定間接稅額扣抵與視同已納稅額扣抵僅適用於2027年至2029年度的所得稅申報案件，財政部提醒納稅義務人留意新舊約差異及過渡期間規定。",
-        "en": "The Ministry of Finance said on December 30 that the new Taiwan–Singapore income tax agreement entered into force on February 13, 2026 and will apply from January 1, 2027, with the agreement signed in 1981 no longer applying to covered cases. The new agreement revises the construction threshold for permanent establishments and adds a services permanent-establishment rule, extends the exemption for international shipping and aviation profits to related interest, and limits indirect and deemed-paid tax credits to income-tax filings for the 2027–2029 tax years; the ministry reminded taxpayers to note the differences and the transitional rules."
+        "zh": "教育部推動跨領域美感教育卓越領航計畫，結合在地歷史與日常生活，帶領學生從藝術創作中理解性別平等。",
+        "en": "The Ministry of Education promotes a cross-disciplinary aesthetic education project connecting local history and daily life to foster gender equality through art."
       },
       "content": {
-        "zh": "財政部表示，為接軌國際租稅制度並因應台灣與新加坡經貿關係發展，我國與新加坡所得稅協定新約於2026年2月13日生效、自2027年1月1日起適用，原於1981年簽署的舊約就新約所涵蓋案件不再適用；2027年1月1日以後的所得，納稅義務人得依新約申請減免，以前年度已課稅所得，則得在規定期間內申請適用舊約的減免規定。新約修正第5條常設機構的工程門檻並增訂服務常設機構規定；新加坡企業在我國境內從事工程或提供服務、跨越新舊約適用期間者，放寬以全部期間依新約門檻認定是否構成常設機構，但能證明營業利潤在2026年12月31日以前發生且未構成其他常設機構者，該部分仍得適用舊約免稅規定，納稅義務人應保存相關文據。\n\n財政部說明，新約第8條增訂新加坡企業從事國際海空運輸取得的利潤、包括與經營該業務有關資金產生的利息，得併同適用免稅；第23條規定的間接稅額扣抵及視同已納稅額扣抵，僅適用於2027年度至2029年度所得稅申報案件，我國營利事業適用受控外國企業制度者亦同。財政部並已於2026年12月16日以解釋令說明不適用於新約涵蓋案件的現行5則解釋函，提醒納稅義務人正確適用新約。",
-        "en": "The Ministry of Finance said the new Taiwan–Singapore income tax agreement, concluded to align with international tax practice and the development of economic ties, entered into force on February 13, 2026 and applies from January 1, 2027; the 1981 agreement no longer applies to covered cases. Income arising on or after January 1, 2027 may claim relief under the new agreement, while income taxed in earlier years may still claim relief under the old agreement within the prescribed period. The new agreement revises the construction threshold in Article 5 and adds a services permanent establishment; where a Singapore enterprise's construction or services in Taiwan span the changeover, the whole period is assessed under the new thresholds, but profits proven to have arisen before December 31, 2026 without constituting another permanent establishment may still use the old agreement's exemption, and taxpayers should keep supporting documents.\n\nThe ministry explained that Article 8 of the new agreement extends the exemption for a Singapore enterprise's profits from international shipping and aviation to interest arising from funds connected with that business, and that the indirect and deemed-paid tax credits under Article 23 apply only to income-tax filings for the 2027–2029 tax years, including for Taiwanese enterprises under the controlled-foreign-company regime. By a ruling dated December 16, 2026, the ministry also identified five existing interpretive rulings that do not apply to cases covered by the new agreement, and reminded taxpayers to apply the new agreement correctly."
+        "zh": "性別平等是理解差異與尊重彼此的核心素養。教育部持續推動跨領域美感教育卓越領航計畫，鼓勵學校從生活與文化出發，將性別議題巧妙融入藝術與社會領域。透過跨域課程引導，讓學生在創作與探索中，看見日常裡容易被忽略的性別意涵，培養同理心與共融素養，展現美感教育結合性平議題的豐碩成果。 例如部分國小將在地戰地歷史與視覺藝術結合，認識女性在守護家園中的重要角色；也有學校從日常餐桌出發，引導學生反思家務分工與大眾媒體刻板印象。透過藝術與生活的緊密結合，成功將性別平等意識與社會覺察深植學子心中，開創多元學習的新篇章。",
+        "en": "Gender equality is a core competency for understanding differences and respecting others. The Ministry of Education continues to promote the cross-disciplinary aesthetic education project, encouraging schools to integrate gender issues into arts and social studies. Through cross-disciplinary courses, students explore overlooked gender meanings in daily life, cultivating empathy and inclusivity.\n\nFor example, elementary schools have combined local wartime history with visual arts to highlight women's roles in defending homes, while others reflected on household labor divisions and media stereotypes. This tight integration of art and life successfully implants gender equality awareness into students' minds."
       },
       "source": {
-        "id": "mof",
-        "name": "財政部",
-        "zh": "財政部",
-        "en": "Ministry of Finance",
-        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
-        "publishedAt": "2026-12-30T08:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "moe",
+        "name": "教育部",
+        "zh": "教育部",
+        "en": "Ministry of Education",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
+        "publishedAt": "2026-12-28T13:41:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用，請納稅義務人留意新舊約差異及過渡期間適用規定〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用，請納稅義務人留意新舊約差異及過渡期間適用規定〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -348,50 +348,50 @@
     },
     {
       "id": "2026-12-31-7",
-      "sourceIndex": 7,
-      "sourceId": "mohw",
+      "sourceIndex": 43,
+      "sourceId": "mol",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
       "zone": "taiwan",
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "曾在診所就醫的民眾直接相關：若個資外洩屬實，就醫紀錄等敏感資料可能被用於詐騙；衛福部提醒，接到能說出個人資料的電話也不代表對方身分真實，不點不明連結、不提供密碼與驗證碼，有疑慮撥打165反詐騙專線。",
-        "en": "Anyone who has visited a clinic is directly concerned: if the leak is real, sensitive data such as visit records could be used for fraud. The ministry warns that a caller who can recite personal data is not necessarily genuine — do not click unknown links or give out passwords or verification codes, and call the 165 anti-fraud line with any doubts.",
+        "zh": "影響全國數百萬名勞工薪資待遇與育兒職場福利，請雇主與勞工注意新制上路規定。",
+        "en": "Affects millions of workers' wages and parenting workplace benefits nationwide, reminding employers and employees to note the new regulations.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-28T17:00:00+08:00",
+      "publishedAt": "2026-12-23T23:30:39+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "境外網站宣稱持有逾400萬筆診所病患個資 衛福部啟動跨部會資安聯防",
-        "en": "Overseas Site Claims over 4 Million Taiwan Clinic Patient Records as Ministry Launches Cross-Agency Cyber Response"
+        "zh": "2027年勞動新制元旦上路 最低工資調升與育兒友善職場全面升級",
+        "en": "New Labor Regulations Take Effect in 2027 Featuring Minimum Wage Hikes and Parental Leave"
       },
       "summary": {
-        "zh": "境外網站「長安不夜城」宣稱持有台灣逾400萬筆診所病患個資，衛生福利部表示已第一時間啟動跨部會應變機制，會同資安專責機關及檢調單位展開查證，目前資料真實性、涉及診所及實際影響範圍仍待釐清。衛福部已通知全台電子病歷及醫療資訊系統業者全面檢視系統安全，並啟動「二、三、四」醫療資安強化計畫，建立醫療資安聯防網，同時提醒民眾慎防個資詐騙。",
-        "en": "An overseas website, 'Chang'an Buyecheng', claims to hold more than 4 million records of patients at clinics in Taiwan. The Ministry of Health and Welfare said it immediately activated a cross-agency response with cybersecurity authorities and prosecutors and police to verify the claim, and that the data's authenticity, the clinics involved and the actual scope remain to be clarified. The ministry has told electronic-medical-record and medical IT vendors nationwide to review system security, and has launched a '2-3-4' medical cybersecurity programme to build a joint defence network, while warning the public to guard against personal-data fraud."
+        "zh": "勞動部宣佈最低工資調升至三萬零九百元，並推動性別平等工作法新制，全面升級育兒與產假保障。",
+        "en": "The Ministry of Labor announced the minimum wage rising to 30,900 NTD alongside new gender equality work act provisions upgrading parental leave protections."
       },
       "content": {
-        "zh": "衛生福利部表示，針對境外網站「長安不夜城」宣稱持有台灣逾400萬筆診所病患個資，衛福部已與數位發展部資通安全署共同研析情資，並通報法務部調查局協助調查，釐清資料來源及可能涉及的資訊系統與廠商；同時通知全台電子病歷及醫療資訊系統業者全面檢視系統安全、異常存取紀錄及資料傳輸機制，儘速修補漏洞、強化端點偵測與應變，並留意醫療資安警訊。醫事司已請地方衛生局協助疑似涉及診所進行資料比對並啟動個資保護行政調查；如確認涉及病患個資外洩，將協助診所依法辦理通報及當事人通知。\n\n衛福部並啟動「二、三、四」醫療資安強化計畫：依醫學中心及非醫學中心規模訂定二項資安標準、提出資安事件應變等三大實務指引、設四大韌性中心以「以大帶小」策略帶動區域醫院並逐步邀請基層診所加入聯防。衛福部提醒民眾，即使接到自稱診所、衛生單位或檢警機關的電話，對方能說出個人資料也不代表身分真實；請勿點擊不明連結、不提供密碼、驗證碼或金融帳戶資料，接獲可疑電話應掛斷後自行撥打官方電話查證，有疑慮撥打165反詐騙諮詢專線。",
-        "en": "The ministry said it is analysing the intelligence jointly with the Administration for Cyber Security under the Ministry of Digital Affairs and has notified the Investigation Bureau to help trace the data's source and the systems and vendors possibly involved. Vendors of electronic medical records and medical information systems nationwide have been told to review system security, abnormal access logs and data-transmission mechanisms, patch vulnerabilities promptly, strengthen endpoint detection and response, and watch medical cybersecurity alerts. Local health bureaus are helping clinics possibly involved to compare data, and a personal-data-protection administrative investigation has begun; if a leak of patient data is confirmed, the clinics will be helped to make the legally required notifications to authorities and affected persons.\n\nThe ministry has also launched a '2-3-4' medical cybersecurity strengthening programme: two cybersecurity standards tiered by hospital size, three practical guides covering incident response and continuity, and four resilience centres in which medical centres lead regional hospitals, with grassroots clinics gradually invited into joint defence. The ministry reminded the public that even if a caller claiming to be from a clinic, a health agency or the police can recite personal data, that does not prove the caller is genuine: do not click unknown links, do not provide passwords, verification codes or financial account details, hang up on suspicious calls and verify through official numbers, and call the 165 anti-fraud hotline with any doubts."
+        "zh": "為保障勞工基本生活，自2027年一月一日起，每月最低工資調升為新台幣三萬零九百元，每小時最低工資調升為二百零五元，約二百二十萬名本國勞工受惠。這是最低工資連續十一年調漲，同時外送員每筆訂單基本報酬保障金額也配合調升，確保外送員短程訂單的合理報酬。 此外，育兒友善職場新制同步上路，性別平等工作法修正內容從懷孕、生產到育兒階段全面升級保障。包含延長陪產檢及陪產假、產假由八週延長為十四週，並將育兒留職停薪子女年齡提高至八歲以下。政府透過全額補助新增加給與假別薪資，協助企業降低負擔，共同守護勞工權益與家庭幸福。",
+        "en": "To safeguard basic livelihoods, the monthly minimum wage will rise to 30,900 NTD starting January 1, 2027, with the hourly rate increasing to 205 NTD, benefiting approximately 2.2 million workers. This marks the eleventh consecutive annual hike, and delivery workers' baseline order compensation will also be adjusted upward.\n\nAdditionally, family-friendly workplace regulations under the Gender Equality in Employment Act take effect, upgrading protections from pregnancy to childcare. These include extended accompaniment and paternity leaves, maternity leave extended from 8 to 14 weeks, and raising the eligible child age for parental leave to under 8. The government will fully subsidize new leave compensation to help employers."
       },
       "source": {
-        "id": "mohw",
-        "name": "衛生福利部",
-        "zh": "衛生福利部",
-        "en": "Ministry of Health and Welfare",
-        "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
-        "publishedAt": "2026-12-28T17:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "Ministry of Labor",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+        "publishedAt": "2026-12-23T23:30:39+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -404,162 +404,50 @@
     },
     {
       "id": "2026-12-31-8",
-      "sourceIndex": 8,
-      "sourceId": "bpa",
-      "region": "DE",
-      "continent": "Europe",
-      "country": "Germany",
-      "url": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748",
-      "zone": "international",
-      "importance": 4,
-      "impact": {
-        "kind": "indirect",
-        "zh": "德國是美國在歐洲的核心盟友，其對動武合法性的保留，透過聯合國外交折衝與盟友一致性傳導，影響台灣研判美國對盟友承諾與印太安全承諾可信度的參照框架，也牽動市場對地緣風險的定價。",
-        "en": "Germany is a core US ally in Europe, and its reservation about the legality of the use of force transmits through UN diplomacy and allied cohesion to the frame Taiwan uses to judge the credibility of US commitments to allies and to Indo-Pacific security, and also affects how markets price geopolitical risk.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-28T19:45:35+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "德國政府：尚無足夠證據顯示美國空襲古巴符合國際法 籲避免軍事升級",
-        "en": "Germany: No Sufficient Evidence Yet that US Strike on Cuba Complies with International Law; Avoid Further Escalation"
-      },
-      "summary": {
-        "zh": "德國聯邦政府發言人柯尼利烏斯表示，德國已注意到美國總統川普就美軍空襲古巴的公開說明，預期美國會向夥伴說明事件背景。德國政府的衡量標準是《聯合國憲章》所載的禁止使用武力、尊重主權與領土完整原則；德國目前尚無足夠資訊，能認定這次軍事介入符合國際法。德國同時指出古巴政府須為數十年來的壓迫與人權侵害負責，並呼籲避免進一步軍事升級、以外交途徑使局勢降溫。【後續追蹤：美國空襲古巴與各國反應】",
-        "en": "German federal government spokesperson Stefan Kornelius said Germany has taken note of President Trump's public communication about the US military strike on Cuba and expects the United States to explain the background to its partners. Germany's yardstick, he said, is the UN Charter's prohibition of the use of force and respect for sovereignty and territorial integrity; Germany so far has no sufficient information to regard this military intervention as being in line with international law. Germany also said the Cuban government bears responsibility for decades of repression and human-rights violations, and called for avoiding further military escalation and working diplomatically toward calming the situation. [Follow-up: US strikes on Cuba and international reactions]"
-      },
-      "content": {
-        "zh": "德國聯邦政府發言人柯尼利烏斯透過聯邦政府網站發表聲明指出，德國已注意到美國總統川普就美軍對古巴軍事打擊的公開說明，並預期美國會向夥伴說明事件背景。聲明表示，德國政府的衡量標準是《聯合國憲章》，其中載明禁止使用武力，以及尊重每個國家的主權與領土完整；德國政府目前尚無足夠的資訊，能認定這次軍事介入符合國際法。\n\n聲明同時指出，從德國政府的角度來看，古巴政府須為古巴數十年來的壓迫、對政治自由的系統性漠視與嚴重人權侵害負責。德國呼籲避免進一步的軍事升級，透過外交途徑使局勢平靜下來，並表示正與夥伴保持溝通；德國駐古巴大使館也與在古巴的德國公民保持聯繫。此前歐盟已呼籲最大克制與迅速降溫，英國政府也表示未見空襲的國際法依據，德國的表態使歐洲主要國家對此事的法律保留再添一國。【後續追蹤：美國空襲古巴與聯合國緊急會議】",
-        "en": "In a statement published on the federal government website, spokesperson Stefan Kornelius said Germany has taken note of President Trump's public communication regarding the US military strike against Cuba and expects the United States to lay out the background to its partners. The statement said Germany's yardstick is the Charter of the United Nations, which enshrines the prohibition of the use of force and respect for the sovereignty and territorial integrity of every country; the German government so far has no sufficient information that would make this military intervention appear justified under international law.\n\nThe statement also said that, in the German government's view, the Cuban government bears responsibility for decades of repression, systematic disregard of political freedoms and grave human-rights violations in Cuba. Germany called for avoiding further military escalation and for working through diplomacy to calm the situation, said it is in contact with partners, and noted that the German embassy is in touch with German nationals in Cuba. The EU has already called for maximum restraint and rapid de-escalation, and the UK government has said it has seen no international-law basis for the strikes; Germany's statement adds another major European country to those expressing legal reservations. [Follow-up: US strikes on Cuba and the UN emergency meeting]"
-      },
-      "source": {
-        "id": "bpa",
-        "name": "德國聯邦政府",
-        "zh": "德國聯邦政府",
-        "en": "Federal Government of Germany",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748",
-        "publishedAt": "2026-12-28T19:45:35+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
-        "status": "verified",
-        "license": "資料來源：德國聯邦政府（2026）〈Zu dem Luftschlag der USA gegen Kuba〉，依德國聯邦政府利用條件僅取事實利用；本頁為 TransBrief 自行撰寫",
-        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
-        "attribution": "資料來源：德國聯邦政府（2026）〈Zu dem Luftschlag der USA gegen Kuba〉，依德國聯邦政府利用條件僅取事實利用；本頁為 TransBrief 自行撰寫",
-        "author": "Stefan Kornelius, Government Spokesperson"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2026-12-31-9",
-      "sourceIndex": 9,
+      "sourceIndex": 18,
       "sourceId": "govuk",
       "region": "GB",
       "continent": "Europe",
-      "country": "Sudan",
-      "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
       "zone": "international",
-      "importance": 3,
+      "importance": 2,
       "impact": {
         "kind": "none",
-        "zh": "蘇丹內戰的人道與區域穩定議題值得關注，但與台灣之間目前沒有具體的經濟、產業或政治傳導路徑，本則不附台灣影響。",
-        "en": "Sudan's humanitarian and regional-stability crisis merits attention, but there is currently no concrete economic, industrial or political transmission path to Taiwan, so no Taiwan impact is attached to this item.",
+        "zh": "英國政府發布新年榮譽名單，表彰公共衛生與各界傑出人士，純屬英國國內行政與授勳事務，對台灣無直接傳導路徑。",
+        "en": "The UK government released its New Year Honours list recognizing contributions to public health and other fields. This is an internal British administrative matter with no direct impact on Taiwan.",
         "relevant": false
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T17:35:43+08:00",
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T06:40:37+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "英國外交大臣對蘇丹快速支援部隊自衣索比亞越境攻勢表達深切憂慮",
-        "en": "UK Foreign Secretary Deeply Concerned by RSF Offensive into Sudan from Ethiopian Territory"
+        "zh": "英國公布新年榮譽名單表彰公衛貢獻",
+        "en": "UK Recognizes Public Health Figures in New Year Honours"
       },
       "summary": {
-        "zh": "英國外交大臣米勒班12月30日發表聲明，對蘇丹準軍事組織快速支援部隊自衣索比亞領土向蘇丹加達里夫州發動的持續攻勢表達深切憂慮。英國已在本週一的聯合國安全理事會閉門會議中，呼籲立即停止這波攻勢，並終止外部勢力對蘇丹交戰各方的支援。聲明指出，這波升級威脅區域穩定、使平民陷入險境，並加深蘇丹的人道危機。",
-        "en": "UK Foreign Secretary Ed Miliband issued a statement on December 30 expressing deep concern at the ongoing offensive by Sudan's paramilitary Rapid Support Forces (RSF) into Sudan's Gedaref State from Ethiopian territory. At Monday's private UN Security Council meeting, the UK called for an immediate halt to the RSF offensive and an end to external support for Sudan's warring parties. The statement said the escalation threatens regional stability, puts civilians at risk and deepens Sudan's humanitarian crisis."
+        "zh": "英國政府公布最新年度新年榮譽名單，多位在公共衛生、科學研究及社會服務領域有卓越貢獻的人士獲得勳章表彰。",
+        "en": "The UK government announced its annual New Year Honours list, celebrating individuals for exceptional dedication to public health and community service."
       },
       "content": {
-        "zh": "英國外交大臣米勒班12月30日發表聲明表示，他對快速支援部隊自衣索比亞領土向蘇丹加達里夫州發動的持續攻勢深感憂慮；這波攻勢發生之際，衣索比亞總理阿比此前曾承諾不會自衣索比亞領土對蘇丹發動攻擊，蘇丹武裝部隊近期也曾發表降溫言論。米勒班表示，英國已在本週一的聯合國安全理事會閉門會議中，呼籲立即停止快速支援部隊的攻勢，並終止外部勢力對蘇丹交戰各方的支援。\n\n聲明指出，這波升級威脅區域穩定、使平民面臨風險，並加深蘇丹的人道危機；聯合國（包括安全理事會）、非洲聯盟與政府間發展組織必須採取行動，協助降低緊張、保護平民並確保人道救援通道。英國重申，將堅定支持一切旨在結束這場戰爭、維護國際人道法，並因應蘇丹及周邊地區最迫切人道需求的努力。",
-        "en": "UK Foreign Secretary Ed Miliband said in a statement on December 30 that he is deeply concerned by the ongoing offensive by the Rapid Support Forces into Sudan's Gedaref State from Ethiopian territory. The offensive comes despite Ethiopian Prime Minister Abiy Ahmed's commitment that no attacks on Sudan would be launched from Ethiopia, and recent de-escalatory statements by the Sudanese Armed Forces. Miliband said the UK had, at Monday's private UN Security Council meeting, called for an immediate halt to the RSF offensive and an end to external support for Sudan's warring parties.\n\nThe statement said this escalation threatens regional stability, puts civilians at risk and deepens Sudan's humanitarian crisis, and that the United Nations, including the Security Council, the African Union and the Intergovernmental Authority on Development must act to help de-escalate tensions, protect civilians and secure humanitarian access. The UK remains resolute in supporting all efforts to bring the war to an end, uphold international humanitarian law and meet the most urgent humanitarian needs in Sudan and the wider region."
+        "zh": "英國政府於近日正式公布最新年度的新年榮譽名單，多位在公共衛生、科學界及公共服務領域表現傑出的專業人士獲得大英帝國勳章等殊榮。此次授勳旨在肯定獲獎者長期以來對提升社會福祉、推動科學研究以及支持社群發展所做出的卓越貢獻。 這項年度榮譽傳統不僅是對個人成就的高度肯定，也彰顯了英國社會對各行各業關鍵貢獻者的重視。獲獎名單涵蓋了從醫療從業人員到科學研究員的多個領域，展現了國家對公共服務精神的持續推崇。",
+        "en": "The UK government released its annual New Year Honours list, recognizing numerous professionals for their exceptional contributions to public health, scientific research, and community service. The awards highlight individual dedication and underscore the national commitment to honoring excellence across various sectors of society."
       },
       "source": {
         "id": "govuk",
-        "name": "英國政府",
+        "name": "GOV.UK",
         "zh": "英國政府",
         "en": "United Kingdom Government",
-        "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
-        "publishedAt": "2026-12-30T17:35:43+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+        "publishedAt": "2026-12-31T06:40:37+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "Source: GOV.UK〈Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory〉, Open Government Licence v3.0; summarised by TransBrief",
+        "license": "Source: GOV.UK〈MHRA colleague recognised in 2027 New Year Honours for services to public health〉, Open Government Licence v3.0; summarised by TransBrief",
         "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: GOV.UK〈Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory〉, Open Government Licence v3.0; summarised by TransBrief",
-        "author": "Foreign, Commonwealth & Development Office"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2026-12-31-10",
-      "sourceIndex": 10,
-      "sourceId": "mof_jp",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
-      "zone": "international",
-      "importance": 3,
-      "impact": {
-        "kind": "indirect",
-        "zh": "日圓匯率透過進口物價與出口競爭力傳導到台灣：日本是台灣重要進口來源與出口競爭對手，日本官方是否進場干預匯市，影響日圓走勢，進而牽動台灣的進口成本、赴日旅遊與採購成本，以及出口業者的價格競爭。",
-        "en": "The yen transmits to Taiwan through import prices and export competitiveness: Japan is a major import source and export rival for Taiwan, and whether Japanese authorities intervene in the currency market affects the yen's course, which in turn bears on Taiwan's import costs, travel and purchasing costs in Japan, and exporters' price competitiveness.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T18:00:00+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "日本財務省公布11月底至12月底外匯干預金額為零 期間未進場干預匯市",
-        "en": "Japan's Finance Ministry Reports Zero Yen Intervention from Late November to Late December"
-      },
-      "summary": {
-        "zh": "日本財務省12月30日公布，2026年11月27日至12月28日期間，日本的外匯干預操作總額為0日圓，顯示日本當局在這段期間並未進場買賣外匯干預匯市。這項每月公布的數據，是市場判斷日本政府是否出手阻貶日圓或抑制匯率過度波動的重要依據。",
-        "en": "Japan's Ministry of Finance announced on December 30 that the total amount of its foreign-exchange intervention operations from November 27 to December 28, 2026 was zero yen, showing that Japanese authorities did not buy or sell foreign exchange to intervene in the market during the period. The monthly disclosure is a key reference markets use to judge whether the Japanese government has stepped in to resist yen depreciation or curb excessive currency moves."
-      },
-      "content": {
-        "zh": "日本財務省12月30日公布每月外匯干預實績：2026年11月27日至12月28日期間，外匯干預操作總額為0日圓。換言之，在市場持續關注日圓匯率走勢的這段期間，日本當局並未實際進場干預匯市。日本財務省按月公布干預金額，實際干預通常由日本銀行依財務省指示執行，金額大小被視為日本政府對匯率水準容忍度的訊號。\n\n這次公布延續近期「零干預」的紀錄，顯示日本當局傾向以口頭警告與利率政策因應匯率波動，而非直接進場買賣日圓。對市場而言，零干預意味著日圓走勢短期內仍主要由美日利差與市場預期主導；後續日本財務省是否改變作法，將視日圓貶值速度與物價壓力而定，市場將持續緊盯下一次每月公布與日本銀行政策動向。",
-        "en": "Japan's Ministry of Finance published its monthly intervention results on December 30: total foreign-exchange intervention from November 27 to December 28, 2026 was zero yen. In other words, during a period when markets have closely watched the yen, Japanese authorities did not actually intervene in the currency market. The ministry publishes intervention amounts monthly; actual operations are normally executed by the Bank of Japan on the ministry's instruction, and the size is read as a signal of the government's tolerance for the exchange-rate level.\n\nThe release continues a recent run of zero-intervention readings, indicating the authorities prefer verbal warnings and interest-rate policy to direct yen buying or selling in response to currency moves. For markets, zero intervention means the yen's course in the near term remains driven mainly by the US–Japan rate gap and market expectations; whether the ministry changes approach will depend on the pace of yen weakness and price pressures, and markets will keep watching the next monthly release and Bank of Japan policy signals."
-      },
-      "source": {
-        "id": "mof_jp",
-        "name": "日本財務省",
-        "zh": "日本財務省",
-        "en": "Ministry of Finance, Japan",
-        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
-        "publishedAt": "2026-12-30T18:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
-        "status": "verified",
-        "license": "Source: Ministry of Finance, Japan〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉, Public Data License 1.0 (Japanese Government Standard Terms of Use, compatible with CC BY 4.0); summarised by TransBrief",
-        "licenseUrl": "https://www.mof.go.jp/english/notice.htm",
-        "attribution": "Source: Ministry of Finance, Japan〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉, Public Data License 1.0 (Japanese Government Standard Terms of Use, compatible with CC BY 4.0); summarised by TransBrief",
+        "attribution": "Source: GOV.UK〈MHRA colleague recognised in 2027 New Year Honours for services to public health〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
       "degraded": false,
@@ -571,52 +459,164 @@
       }
     },
     {
-      "id": "2026-12-31-11",
-      "sourceIndex": 11,
-      "sourceId": "govuk",
-      "region": "GB",
+      "id": "2026-12-31-9",
+      "sourceIndex": 23,
+      "sourceId": "eu_commission",
+      "region": "EU",
       "continent": "Europe",
-      "country": "United Kingdom",
-      "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
+      "country": "Belgium",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "台灣行政院甫於2026年12月通過國家都市林整體計畫草案並提出立法架構，英國以國家森林結合碳匯、空氣品質與社區綠地可近性的作法，透過造林與都市綠化政策的國際參照傳導，為台灣的碳匯與都市林政策提供量化規模與治理模式的對照。",
-        "en": "Taiwan's Executive Yuan in December 2026 adopted a draft national urban-forest plan and a legislative framework; the UK's use of a national forest to combine carbon sinks, air quality and community access to green space transmits through international policy reference for afforestation and urban greening, giving Taiwan's carbon-sink and urban-forest policies a comparison for scale and governance.",
+        "zh": "歐盟發布羅馬尼亞與保加利亞加入歐盟二十週年的事實報告，歐盟一體化與東擴進程對全球經貿版圖及區域穩定有宏觀影響，間接牽動台灣與歐盟整體的經貿與外交互動背景。",
+        "en": "The European Commission published factsheets marking the 20th anniversary of Romania and Bulgaria joining the EU. European integration trends broadly influence global trade frameworks, indirectly affecting Taiwan-EU relations.",
         "relevant": true
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T08:01:02+08:00",
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-30T07:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "英國投入750萬英鎊在東北部建第三座國家森林 面積上看600平方英里",
-        "en": "UK Commits £7.5 Million to a Third National Forest in the North East, Spanning up to 600 Square Miles"
+        "zh": "歐盟紀念羅馬尼亞與保加利亞入盟二十週年",
+        "en": "European Commission Marks 20 Years of EU Membership for Romania and Bulgaria"
       },
       "summary": {
-        "zh": "英國政府12月30日確認，將投入最高750萬英鎊，在英格蘭東北部打造英國第三座新國家森林，範圍涵蓋達勒姆、紐卡索、蓋茨黑德與桑德蘭等地，面積上看600平方英里。當地約180萬居民中，有七成居住在樹冠覆蓋率低於平均的社區；新森林由紐卡索市議會主導推動，預計2027年5月正式啟動、同年11月種下第一棵樹，目標包括碳匯、空氣品質與讓社區更容易親近綠地。",
-        "en": "The UK government confirmed on December 30 that it will commit up to £7.5 million to create England's third new national forest in the North East, covering Durham, Newcastle, Gateshead and Sunderland and spanning up to 600 square miles. Of the area's roughly 1.8 million residents, 70% live in neighbourhoods with below-average tree canopy cover. Led by Newcastle City Council, the forest is to launch officially in May 2027 with the first tree planted in November 2027, aiming at carbon sequestration, air quality and easier community access to green space."
+        "zh": "歐洲委員會發布專題報告，紀念羅馬尼亞與保加利亞加入歐盟滿二十週年，回顧兩國在經濟與體制整合方面取得的成果。",
+        "en": "The European Commission issued factsheets celebrating the 20th anniversary of Romania and Bulgaria joining the European Union, highlighting integration milestones."
       },
       "content": {
-        "zh": "英國政府12月30日宣布，首相提出的「英國十年計畫」將在英格蘭東北部設置第三座新國家森林，政府承諾投入最高750萬英鎊。森林範圍涵蓋達勒姆、紐卡索、蓋茨黑德與桑德蘭等城鎮，面積上看600平方英里；當地約180萬居民中，七成住在樹冠覆蓋率低於平均的社區，部分地區也是全英社會弱勢程度最高的地區。環境大臣伊格爾表示，這座森林將成為東北部的標誌性地景，讓自然走進社區家門口。\n\n新森林由紐卡索市議會主導，夥同東北社區森林與大諾森伯蘭森林等夥伴推動，預計2027年5月正式啟動，並在2027年11月的植樹季種下第一棵樹；除新植數百萬棵樹，也將擴充與支援既有林地。政府表示，森林將帶來碳匯、棲地連結、生物多樣性與局部空氣品質改善等公共效益，並在鄉村地區與農民合作，以獎勵方式把造林與農林混作納入農場經營，讓增加綠地不必犧牲糧食生產。",
-        "en": "The UK government announced on December 30 that, under the Prime Minister's 10 Year Plan for Britain, a third new national forest will be created in the North East of England with up to £7.5 million of government funding. The forest will span up to 600 square miles across towns and cities including Durham, Newcastle, Gateshead and Sunderland; of the area's roughly 1.8 million residents, 70% live in neighbourhoods with below-average tree canopy cover, and parts of the area have some of the highest levels of social deprivation in the country. Environment Secretary Angela Eagle said the forest will become an iconic landmark in the North East and bring nature to communities' doorsteps.\n\nThe new forest will be led by Newcastle City Council working with the North East Community Forest, the Great Northumberland Forest and other partners; it will officially launch in May 2027 and plant its first tree at the start of the November 2027 planting season. Alongside planting millions of new trees, existing woodlands will be expanded and supported. The government said the forest will deliver public goods including carbon sequestration, habitat connectivity, biodiversity and local air-quality improvements, and that in rural areas it will work with farmers and landowners, using incentives to integrate woodland creation and agroforestry into farm businesses without compromising food production."
+        "zh": "歐洲委員會近日發布系列事實報告，紀念羅馬尼亞與保加利亞加入歐洲聯盟滿二十週年。報告詳細回顧了兩國自2007年入盟以來，在推動民主改革、促進經濟發展以及加強區域基礎設施整合方面所獲得的顯著進展與挑戰。 這兩個東歐國家的成功融入，不僅擴大了歐盟的單一市場規模，也強化了歐洲大陸的整體穩定與安全。歐盟未來將持續透過各項政策支持其深化改革，確保區域經濟的均衡發展與長期繁榮。",
+        "en": "The European Commission published factsheets marking the 20th anniversary of Romania and Bulgaria's accession to the European Union. The reports review the two nations' progress in democratic reform, economic development, and institutional integration since joining in 2007, highlighting their roles within the broader European framework."
       },
       "source": {
-        "id": "govuk",
-        "name": "英國政府",
-        "zh": "英國政府",
-        "en": "United Kingdom Government",
-        "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
-        "publishedAt": "2026-12-30T08:01:02+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "eu_commission",
+        "name": "European Commission",
+        "zh": "歐盟執委會",
+        "en": "European Commission",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "Source: GOV.UK〈Government confirms £7.5m for new national forest in North East〉, Open Government Licence v3.0; summarised by TransBrief",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: GOV.UK〈Government confirms £7.5m for new national forest in North East〉, Open Government Licence v3.0; summarised by TransBrief",
-        "author": "Department for Environment, Food & Rural Affairs"
+        "license": "來源：European Commission〈Factsheet on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+        "attribution": "來源：European Commission〈Factsheet on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-10",
+      "sourceIndex": 29,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "紐西蘭政府公布新年榮譽名單與國內基建合約，屬於紐西蘭內政與地方施政，與台灣無直接關聯。",
+        "en": "The New Zealand government announced its New Year Honours and local infrastructure contracts. These are domestic policy and administrative matters with no direct connection to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-30T23:59:05+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "紐西蘭總理祝賀新年榮譽名單得主",
+        "en": "New Zealand Prime Minister Congratulates New Year Honours Recipients"
+      },
+      "summary": {
+        "zh": "紐西蘭總理公開祝賀新一年度榮譽名單的獲得者，肯定各界人士在體育、商業、慈善及社群服務中的傑出貢獻。",
+        "en": "New Zealand's Prime Minister congratulated recipients of the 2027 New Year Honours list, praising their contributions across sports, business, and community service."
+      },
+      "content": {
+        "zh": "紐西蘭總理於近日發表聲明，公開祝賀新一年度榮譽名單的獲獎者。本次名單共表彰了一百八十二位在慈善、體育、商業及社區發展等領域有卓越表現的公民，其中包括多位獲頒爵士封號的傑出代表。總理表示，這些國民的無私奉獻與成就讓國家變得更美好。 除了公布榮譽名單外，紐西蘭政府近期亦積極推進多項國內交通與基礎設施升級計畫，透過優化工程採購與合約管理，降低行政與施工成本，以提升整體的經濟韌性與交通安全。",
+        "en": "New Zealand's Prime Minister issued a statement congratulating the recipients of the 2027 New Year Honours list. The awards acknowledge individuals for their contributions to philanthropy, sport, business, and community service. Meanwhile, the government continues to advance key domestic infrastructure and transport upgrade initiatives."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "紐西蘭政府",
+        "en": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+        "publishedAt": "2026-12-30T23:59:05+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-11",
+      "sourceIndex": 120,
+      "sourceId": "treasury",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://home.treasury.gov/news/press-releases/sb0723/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國財政部發布年度施政成效與金融監管規則，其美國聯邦財政政策與加密貨幣等合規架構將直接牽動全球資本市場流向及美元匯率，間接影響以美元計價的外貿與台灣金融市場表現。",
+        "en": "The U.S. Department of the Treasury released policy updates and regulatory frameworks. U.S. fiscal and financial policies significantly influence global capital flows and exchange rates, indirectly affecting Taiwan's financial markets and trade.",
+        "relevant": true
+      },
+      "taiwanScore": 2,
+      "publishedAt": "2026-12-30T08:00:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "美國財政部公布政策成果與法規更新",
+        "en": "U.S. Treasury Highlights Policy Achievements and Regulatory Updates"
+      },
+      "summary": {
+        "zh": "美國財政部近期發表年度施政總結，並持續發布針對財政法規、稅務合規及數位資產監管的各項重要準則。",
+        "en": "The U.S. Department of the Treasury released year-end updates regarding its policy achievements, tax administration rules, and regulatory frameworks for financial markets."
+      },
+      "content": {
+        "zh": "美國財政部近日發表了一系列關於推動財政政策與經濟管理的年度成果報告，並同步就稅務申報、財政贊助安排及數位資產監管發布了多項最終規則與修訂草案。這些政策旨在加強聯邦財政透明度，防範稅收抵免濫用，並為新興金融市場提供明確的法規指引。 隨著各項財政與稅務新規的落實，美國政府持續透過法規調整來強化國內經濟安全與市場秩序。這些舉措不僅對美國本土金融體系產生深遠影響，也透過全球資本流動與匯率變動，間接牽動國際金融市場的走向。",
+        "en": "The U.S. Department of the Treasury released comprehensive summaries of its policy achievements alongside new proposed and final regulations covering tax reporting, fiscal sponsorships, and digital asset oversight. These measures aim to enhance financial transparency, prevent regulatory abuse, and provide clearer guidance for domestic and international markets."
+      },
+      "source": {
+        "id": "treasury",
+        "name": "美國財政部",
+        "zh": "美國財政部",
+        "en": "U.S. Department of the Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0723/",
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: 美國財政部〈Treasury Delivers Under President Trump〉; summarised by TransBrief, not endorsed by 美國財政部",
+        "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices",
+        "attribution": "Source: 美國財政部〈Treasury Delivers Under President Trump〉; summarised by TransBrief, not endorsed by 美國財政部",
+        "author": ""
       },
       "degraded": false,
       "fromStockpile": false,
@@ -628,50 +628,162 @@
     },
     {
       "id": "2026-12-31-12",
-      "sourceIndex": 12,
-      "sourceId": "treasury",
+      "sourceIndex": 159,
+      "sourceId": "bpa",
+      "region": "DE",
+      "continent": "Europe",
+      "country": "Germany",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
+      "zone": "international",
+      "importance": 5,
+      "impact": {
+        "kind": "indirect",
+        "zh": "烏克蘭停火協議若能緩解地緣政治緊張，有助於穩定全球能源與原物料價格，間接降低台灣輸入性通膨壓力。",
+        "en": "A ceasefire in Ukraine could stabilize global energy and commodity prices, indirectly reducing Taiwan's imported inflation pressure.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-24T16:15:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美歐多國呼籲烏克蘭實現全面停火",
+        "en": "US and European Leaders Call for Full Ceasefire in Ukraine"
+      },
+      "summary": {
+        "zh": "法國、德國、英國及歐盟領袖共同呼籲烏克蘭實現全面停火，以結束俄羅斯對基礎設施的攻擊。",
+        "en": "Leaders from France, Germany, the UK, and the EU call for a full ceasefire in Ukraine to end Russian strikes on infrastructure."
+      },
+      "content": {
+        "zh": "法國總統、德國總理、義大利總理、波蘭總理、英國首相以及歐盟理事會與執委會主席發表聯合聲明，對美國總統川普宣布的烏克蘭節日停火表示歡迎。聲明指出，這些停火時段應成為邁向更永久和平的契機，呼籲俄羅斯停止對烏克蘭平民及能源、水利基礎設施的攻擊。各國領袖重申對烏克蘭人民的團結與支持，並強調目前是推動全面且持續停火的關鍵時刻，期望能藉此結束戰事帶來的嚴重人道危機與基礎設施破壞。",
+        "en": "Leaders from France, Germany, Italy, Poland, the UK, and the EU issued a joint statement welcoming the holiday ceasefires in Ukraine announced by President Trump. The statement emphasizes that these pauses should serve as a unique opportunity to move toward a more permanent peace. The leaders called for an end to the appalling Russian strikes that have targeted Ukrainian civilians and critical energy and water infrastructure. Reaffirming their solidarity with the Ukrainian people, the leaders urged for the establishment of a full and continuous ceasefire on land and in the air, aiming to resolve the ongoing conflict and mitigate the humanitarian crisis caused by the war."
+      },
+      "source": {
+        "id": "bpa",
+        "name": "德國聯邦政府",
+        "zh": "德國聯邦政府",
+        "en": "Federal Government of Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
+        "publishedAt": "2026-12-24T16:15:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: 德國聯邦政府〈Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+        "attribution": "Source: 德國聯邦政府〈Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-13",
+      "sourceIndex": 161,
+      "sourceId": "bpa",
+      "region": "DE",
+      "continent": "Europe",
+      "country": "Germany",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "德國強制串流平台投資在地影視，可能促使全球串流業者調整內容預算配置，間接影響台灣影視產業的國際合作機會。",
+        "en": "Germany's mandate for streaming platforms to invest in local content may force global streamers to adjust budget allocations, indirectly affecting Taiwan's international film collaboration opportunities.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-18T00:05:15+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "德國立法強制串流平台投資影視產業",
+        "en": "Germany Passes Law Requiring Streaming Platforms to Invest in Film Industry"
+      },
+      "summary": {
+        "zh": "德國聯邦議會通過新法，強制Netflix等串流平台與電視台投資德國及歐洲影視製作。",
+        "en": "The German Bundestag passed a law requiring streaming services and TV stations to invest in German and European film productions."
+      },
+      "content": {
+        "zh": "德國聯邦議會正式通過《媒體服務投資義務法》,規定串流平台與電視台自明年起，必須對德國及歐洲的影視製作進行合理投資。政府預計未來五年內，此舉將帶動數百億歐元的產業投資。此外，德國政府在2027年亦大幅提升經濟電影補助金至每年2億歐元以上。媒體國務部長魏默表示，這項政策將啟動德國影視產業的「電影助推器」，預期能顯著提升德國影視作品的國際競爭力與產量。",
+        "en": "The German Bundestag has officially passed the Media Services Investment Obligation Act, requiring streaming services and television broadcasters to make reasonable investments in German and European film productions starting next year. The federal government expects this measure to generate tens of billions of euros in investment over the next five years. Additionally, the government has significantly increased its economic film subsidies to over 200 million euros annually for 2027. Media Minister of State Wolfram Weimer stated that this policy will ignite the next stage of the 'film booster,' which is expected to significantly enhance the international competitiveness and output of the German film industry."
+      },
+      "source": {
+        "id": "bpa",
+        "name": "德國聯邦政府",
+        "zh": "德國聯邦政府",
+        "en": "Federal Government of Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450",
+        "publishedAt": "2026-12-18T00:05:15+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: 德國聯邦政府〈Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwarten Milliardeninvestitionen“〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+        "attribution": "Source: 德國聯邦政府〈Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwarten Milliardeninvestitionen“〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-14",
+      "sourceIndex": 13,
+      "sourceId": "dol",
       "region": "US",
       "continent": "North America",
-      "country": "United States",
-      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "country": "Mexico",
+      "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
       "zone": "international",
       "importance": 3,
       "impact": {
-        "kind": "none",
-        "zh": "這是美國國內非營利組織稅務申報制度的技術性調整，與台灣之間沒有具體的經濟或產業傳導路徑，本則不附台灣影響。",
-        "en": "This is a technical change to US domestic nonprofit tax-reporting rules with no concrete economic or industrial transmission path to Taiwan, so no Taiwan impact is attached to this item.",
-        "relevant": false
+        "kind": "indirect",
+        "zh": "美國針對墨西哥製造業勞權調查，可能影響供應鏈穩定性，台灣在墨西哥設廠的企業需留意當地勞動法規變動風險。",
+        "en": "US investigations into labor rights in Mexican manufacturing could affect supply chain stability; Taiwanese firms with plants in Mexico should monitor local labor regulation risks.",
+        "relevant": true
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-29T08:00:00+08:00",
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-30T20:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "美國財政部與國稅局提新制 要求慈善組織申報財政贊助安排強化透明",
-        "en": "US Treasury and IRS Propose Reporting Rules for Charities' Fiscal Sponsorship Arrangements"
+        "zh": "美墨加協定委員會調查墨西哥飲料廠勞權違規",
+        "en": "US-Mexico-Canada Agreement Committee Investigates Labor Violations at Mexican Beverage Plant"
       },
       "summary": {
-        "zh": "美國財政部與國稅局12月29日提出法規草案，要求擔任「財政贊助者」的公益慈善組織，在年度資訊申報表中逐項申報其財政贊助安排。財政部估計全美約有1,000家財政贊助機構；新制預定先就2026年起的稅務年度要求有限度申報，2027年起的稅務年度須以新附表完整申報，目的是提高捐款流向的透明度，防止免稅身分被用來掩蓋詐欺與濫用。",
-        "en": "The US Department of the Treasury and the Internal Revenue Service issued proposed regulations on December 29 that would require public charities serving as fiscal sponsors to report each fiscal sponsorship arrangement on their annual information returns. The Treasury estimates there are about 1,000 fiscal sponsors in the United States; limited reporting would begin for tax years starting in 2026, with full reporting on a new schedule for tax years beginning in 2027, aiming to improve transparency over donated funds and prevent tax-exempt status being used to conceal fraud and abuse."
+        "zh": "美國勞工部與貿易代表署要求墨西哥政府調查飲料製造商Jugomex的勞工權益違規指控。",
+        "en": "The US Department of Labor and USTR requested the Mexican government to investigate alleged labor rights violations at Jugomex."
       },
       "content": {
-        "zh": "美國財政部與國稅局12月29日發布法規草案。所謂財政贊助，是指公益慈善組織代為接收與管理善款、支持由他人發起執行的慈善計畫；現行年度資訊申報（Form 990）並未要求贊助機構逐項揭露每件贊助安排。草案要求贊助機構在申報表中申報有限度的資訊，包括贊助計畫的用途與資金流向；由於Form 990資訊原則上可供公眾查閱，新制將讓捐款人與社會大眾更清楚免稅組織如何運用善款支持其他計畫。\n\n財政部長貝森特表示，公共資金與免稅身分需要公共問責，新制有助防止非營利身分被用來促成或掩蓋詐欺、濫用與非法極端活動。國稅局表示，草案同時協助主管機關掌握財政贊助活動的規模，包括美國境外的活動與補助，評估不合規風險並配置查核資源。若草案定案，2026年起稅務年度先採有限度申報並可使用簡化格式，2027年起的稅務年度則須以新附表P完整申報。",
-        "en": "The US Treasury and the IRS released proposed regulations on December 29. Fiscal sponsorship is an arrangement in which a public charity receives and administers funds for charitable projects carried out by others; current annual information returns (Form 990) do not require sponsors to identify each arrangement separately. The proposal would require sponsors to report a limited set of information for each sponsored project, including its purpose and how funds are used; because Form 990 information is generally open to public inspection, the rules would give donors and the public a better view of how tax-exempt organisations use donated funds to support other projects.\n\nTreasury Secretary Scott Bessent said public money and tax-exempt status demand public accountability, and that the rules help prevent nonprofit status from being used to enable or conceal fraud, abuse and illegal extremist activity. The IRS said the proposal also helps authorities understand the scope of fiscal sponsorship activity, including grants and activities outside the United States, assess noncompliance risks and allocate examination resources. If finalised as proposed, limited reporting using a streamlined format would apply to tax years beginning in 2026, with full reporting on the new Schedule P required for tax years beginning in 2027 or later."
+        "zh": "美國與墨西哥、加拿大協定(USMCA)下的跨部會勞工監測與執行委員會，正式要求墨西哥政府針對飲料製造商Jugomex S.A. de C.V.進行調查。該公司位於墨西哥埃卡特佩克，主要生產並出口飲料至美國市場。美國勞工部與貿易代表署共同主持該委員會，旨在識別並解決海外勞工權益受損問題，防止不公平競爭的商品進入美國市場，確保全球貿易對美國勞工而言具備公平競爭環境。",
+        "en": "The Interagency Labor Committee for Monitoring and Enforcement under the US-Mexico-Canada Agreement has called on the Mexican government to investigate alleged labor rights violations at Jugomex S.A. de C.V., a beverage producer in Ecatepec de Morelos, Mexico. The company manufactures, packages, and exports beverages to the US. The US Department of Labor and the US Trade Representative co-chair the committee, which aims to identify and address labor abuses abroad. This initiative is intended to keep goods produced through unfair competition out of US markets and ensure fair global competition for American workers."
       },
       "source": {
-        "id": "treasury",
-        "name": "美國財政部",
-        "zh": "美國財政部",
-        "en": "U.S. Department of the Treasury",
-        "url": "https://home.treasury.gov/news/press-releases/sb0722/",
-        "publishedAt": "2026-12-29T08:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+        "publishedAt": "2026-12-30T20:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "Source: U.S. Department of the Treasury〈Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
-        "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices",
-        "attribution": "Source: U.S. Department of the Treasury〈Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
+        "license": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
         "author": ""
       },
       "degraded": false,
@@ -686,93 +798,37 @@
   "stories": [
     {
       "id": "2026-12-31-1",
-      "sourceIndex": 1,
-      "sourceId": "tw_ey",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "臺灣",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/767d0870-66b4-493a-ba17-93d929825f5f",
-      "zone": "taiwan",
-      "importance": 4,
-      "impact": {
-        "kind": "local",
-        "zh": "元旦連假與農曆春節期間搭乘臺鐵與其他大眾運輸的旅客直接受影響，疏運高峰日運量上看60萬至80萬人次；近期多起事故後，臺鐵的行車安全改善進度關係每位通勤與返鄉旅客的安全。",
-        "en": "Travellers using Taiwan Railways and other public transport over the New Year holiday and Lunar New Year are directly affected, with peak daily ridership expected to reach 600,000 to 800,000 trips; after several recent incidents, the pace of Taiwan Railways' safety improvements bears on every commuter's and homebound traveller's safety.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T12:37:50+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "元旦連假疏運高峰日運量上看80萬人次 行政院視察臺鐵並要求釐清事故原因",
-        "en": "New Year Peak Rail Travel May Hit 800,000 Trips a Day as Premier Inspects Taiwan Railways and Demands Answers on Accidents"
-      },
-      "summary": {
-        "zh": "元旦連假將至，行政院長卓榮泰12月30日前往臺北車站聯合防災中心，視察元旦連假疏運及臺鐵行車安全改善辦理情形。卓榮泰指出，從元旦連假到農曆春節運輸需求龐大，每日運量上看60萬至80萬人次；針對近期臺鐵多起行車安全事故，他要求務必釐清事故原因、確切落實標準作業程序，並表示政府會全力支持臺鐵推動改革。",
-        "en": "Ahead of the New Year holiday, Premier Cho Jung-tai inspected the joint disaster-prevention centre at Taipei Main Station on December 30 to review holiday transport arrangements and Taiwan Railways' safety improvements. Cho said transport demand from the New Year holiday through Lunar New Year is enormous, with daily ridership expected to reach 600,000 to 800,000 trips. In light of several recent Taiwan Railways safety incidents, he demanded that causes be clarified and standard operating procedures strictly followed, and said the government will fully support the company's reforms."
-      },
-      "content": {
-        "zh": "行政院長卓榮泰12月30日前往臺北車站聯合防災中心，聽取交通部「116年元旦連續假期交通疏運計畫」與臺鐵公司疏運及行車安全精進簡報。卓榮泰表示，明天起即迎來元旦連假疏運高峰，從元旦連假至農曆春節期間運輸需求非常龐大，面對每日上看60萬至80萬人次的高運量考驗，第一線同仁必須更加提高警覺。\n\n不過卓榮泰也指出，近期臺鐵接連發生多起事故，包括12月16日臺南拔林站及12月23日平溪線嶺腳站民眾侵入軌道、12月25日苗栗南勢站月臺天橋遮雨棚掉落鐵軌，以及12月26日臺南柳營站列車事故等。他要求臺鐵務必釐清每起事故原因、確切落實標準作業程序並提高警覺，降低未來行車安全風險；政府會全力支持臺鐵公司推動改革、提升公司治理效率並照顧同仁基本權益，為國人提供更好的交通運輸服務。",
-        "en": "Premier Cho Jung-tai visited the joint disaster-prevention centre at Taipei Main Station on December 30 and was briefed by the Ministry of Transportation and Communications on the 2027 New Year holiday transport plan and by Taiwan Railways on its holiday arrangements and safety improvements. Cho said the transport peak begins tomorrow, and that demand from the New Year holiday through Lunar New Year is very large, with daily ridership of 600,000 to 800,000 trips testing front-line staff, who must stay extra vigilant.\n\nCho also noted a string of recent Taiwan Railways incidents, including members of the public entering the tracks at Tainan's Balin Station on December 16 and at Lingjiao Station on the Pingxi line on December 23, a platform canopy falling onto the track at Miaoli's Nanshi Station on December 25, and a train incident at Tainan's Liuying Station on December 26. He demanded that the cause of each incident be clarified, standard operating procedures be strictly implemented and vigilance raised to reduce future safety risks, adding that the government will fully support Taiwan Railways' reforms, better corporate governance and staff welfare so the public gets better transport services."
-      },
-      "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "Executive Yuan",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/767d0870-66b4-493a-ba17-93d929825f5f",
-        "publishedAt": "2026-12-30T12:37:50+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
-        "status": "verified",
-        "license": "資料來源：行政院（2026）〈視察臺鐵元旦連假疏運及行車安全改善 卓揆慰勉同仁辛勞 籲釐清事故原因 降低未來行車安全風險〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：行政院（2026）〈視察臺鐵元旦連假疏運及行車安全改善 卓揆慰勉同仁辛勞 籲釐清事故原因 降低未來行車安全風險〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": "epaper@ey.gov.tw (行政院)"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2026-12-31-2",
-      "sourceIndex": 2,
+      "sourceIndex": 0,
       "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
       "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
       "zone": "taiwan",
-      "importance": 4,
+      "importance": 5,
       "impact": {
         "kind": "local",
-        "zh": "所有用路人與行人直接受影響：今年1至10月整體及行人事故死亡人數雖較2023年同期下降，但未達年度降幅目標，高齡者、行人與自行車安全仍是改善重點，與每個家庭的日常出行安全相關。",
-        "en": "All road users and pedestrians are directly affected: overall and pedestrian road deaths in January–October fell versus the same period of 2023 but missed the annual reduction targets, and the safety of older people, pedestrians and cyclists remains the focus of improvement, bearing on every family's daily travel safety.",
+        "zh": "影響全國用路人與地方首長道安責任，請民眾注意跨年連假行車安全。",
+        "en": "Affects national road users and local leaders' traffic safety responsibilities, reminding citizens to prioritize safety during the New Year holiday.",
         "relevant": true
       },
       "taiwanScore": null,
       "publishedAt": "2026-12-30T18:10:36+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "道安死亡人數下降仍未達年度目標 行政院要求地方首長親自主持道安會報",
-        "en": "Road Deaths Fall but Miss Annual Targets as Cabinet Orders Mayors to Chair Safety Meetings in Person"
+        "zh": "行政院長卓榮泰主持道安會報 要求地方落實道安與提升交通安全",
+        "en": "Premier Cho Jung-tai Chairs Traffic Safety Meeting to Enhance Road Safety Measures"
       },
       "summary": {
-        "zh": "行政院長卓榮泰12月30日主持中央道路交通安全會報第4次會議時表示，今年1至10月整體及行人道路交通事故死亡人數較2023年同期下降，但仍未達成整體下降14%、行人下降22%的年度目標。他要求各部會與地方政府持續推動道安工作，並要求地方首長親自主持道安會報、強化跨局處資源整合，從工程、執法、救護及教育等面向全面提升道路交通安全。",
-        "en": "Premier Cho Jung-tai, chairing the fourth meeting of the central road traffic safety council on December 30, said overall and pedestrian road-traffic deaths in January–October this year fell compared with the same period of 2023 but still missed the annual targets of a 14% overall reduction and a 22% pedestrian reduction. He asked ministries and local governments to keep pushing road-safety work, required local leaders to chair their road-safety meetings in person and integrate cross-department resources, and called for improvements across engineering, enforcement, rescue and education to raise road safety overall."
+        "zh": "行政院長卓榮泰主持中央道路交通安全會報，要求地方首長親自主持會議，並強化工程與執法面向以提升道安。",
+        "en": "Premier Cho Jung-tai chaired the central road safety meeting, demanding local leaders personally lead safety efforts and strengthen engineering and enforcement."
       },
       "content": {
-        "zh": "行政院長卓榮泰12月30日主持「中央道路交通安全會報115年第4次會議」。依交通部統計，今年1至10月的30日整體及行人道路交通事故死亡人數，皆較2023年基準年同期下降，機車、高齡者、酒駕、行人與兒少死亡人數也較2023年同期減少；但整體及行人死亡人數尚未達成今年分別下降14%及22%的目標。卓榮泰請各部會與地方政府持續積極改善，並針對高齡者、行人及自行車交通安全，從工程、執法、救護及教育等面向提出具體改善措施，同時精進無障礙人行環境。\n\n卓榮泰並指出，依據各縣市道路交通安全會報統計，目前仍有13個縣市首長未落實每月親自主持會議；由於多位新任地方首長甫上任，他再次要求所有地方首長務必親自主持道安會報，強化跨局處資源整合並親自督導各項工作成效，有效推動地方道安工作。",
-        "en": "Premier Cho Jung-tai chaired the fourth 2026 meeting of the central road traffic safety council on December 30. Ministry of Transportation and Communications statistics show that 30-day overall and pedestrian road-traffic deaths in January–October fell versus the 2023 baseline period, and deaths among motorcyclists, older people, drunk-driving cases, pedestrians and children and adolescents also declined versus 2023; however, overall and pedestrian deaths have not yet met this year's targets of 14% and 22% reductions respectively. Cho asked ministries and local governments to keep improving, to propose concrete measures for older people, pedestrians and cyclists across engineering, enforcement, rescue and education, and to improve accessible pedestrian environments.\n\nCho also noted that, according to county and city road-safety council statistics, the leaders of 13 counties and cities still do not personally chair the monthly meetings as required. With several new local leaders just taking office, he again required all local leaders to chair the meetings in person, strengthen cross-department resource integration and personally supervise results so local road-safety work is effectively driven forward."
+        "zh": "行政院長卓榮泰於中央道路交通安全會報中指出，儘管整體及行人道路交通事故死亡人數較基準年下降，但仍未達年度降幅目標。他特別要求地方首長務必親自主持道安會報，強化跨局處資源整合與督導成效。同時，針對高齡者、行人及自行車族群，從工程、執法、救護及教育等面向提出具體改善措施，全面提升國內道路交通安全水準。 政府強調跨部門協調的重要性，期盼藉由地方首長的直接參與，落實各項防制策略。隨著跨年及連假到來，交通部與內政部也將加強公路監理與警察執法，防範重大交通事故發生，呼籲國人共同遵守交通規則，確保行車平安。",
+        "en": "Premier Cho Jung-tai presided over the central road safety meeting, noting that while overall and pedestrian traffic fatalities have decreased compared to the baseline year, annual reduction targets have not yet been met. He strongly urged local government leaders to personally chair safety meetings and strengthen cross-departmental resource integration. Furthermore, specific improvements across engineering, law enforcement, emergency medical services, and education are being implemented to protect vulnerable groups such as the elderly, pedestrians, and cyclists.\n\nThe administration emphasizes inter-departmental coordination to ensure effective local safety interventions. With the upcoming holidays, transportation and interior ministries are intensifying highway supervision and police enforcement to prevent major accidents, reminding the public to obey traffic regulations for a safe journey."
       },
       "source": {
         "id": "tw_ey",
@@ -781,7 +837,7 @@
         "en": "Executive Yuan",
         "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1b06d000-f04b-409b-88e9-54bf99c818b4",
         "publishedAt": "2026-12-30T18:10:36+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
         "license": "資料來源：行政院（2026）〈主持道安會報 卓揆：落實工程、執法、救護、教育面向 全面提升道路交通安全〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
@@ -797,52 +853,108 @@
       }
     },
     {
-      "id": "2026-12-31-3",
-      "sourceIndex": 3,
+      "id": "2026-12-31-2",
+      "sourceIndex": 33,
       "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124980",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
       "zone": "taiwan",
-      "importance": 5,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "台灣的科技業與就業市場直接受影響：輝達增資深化其在台布局，緯創、鴻海等台廠赴美投資人工智慧伺服器產能，牽動台灣供應鏈的訂單分配、研發留台與赴海外設廠的人力布局。",
-        "en": "Taiwan's technology sector and job market are directly affected: NVIDIA's capital increase deepens its Taiwan footprint, while Wistron, Foxconn and other Taiwanese firms invest in AI server capacity in the United States, shaping how orders, research and development kept in Taiwan, and overseas plant staffing are distributed across Taiwan's supply chain.",
+        "zh": "影響國內企業與家戶能源使用與電網韌性，請產業界關注節能補助與儲能佈建。",
+        "en": "Affects energy consumption and grid resilience for domestic businesses and households, encouraging participation in energy-saving subsidies and storage deployments.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T17:30:00+08:00",
+      "publishedAt": "2026-12-30T10:00:00+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Technology & supply chains"
+        "zh": "能源與物價",
+        "en": "Energy & prices"
       },
       "title": {
-        "zh": "投審會核准11件重大投資 輝達增資15億元、台廠赴美布局人工智慧伺服器",
-        "en": "Investment Commission Approves 11 Major Cases: NVIDIA Adds NT$1.5 Billion as Taiwanese Firms Build AI Server Capacity in the US"
+        "zh": "經濟部推動節能與分散供電 強化我國整體能源韌性",
+        "en": "MOEA Advances Energy Conservation and Decentralized Power to Strengthen Energy Resilience"
       },
       "summary": {
-        "zh": "經濟部投資審議會12月30日召開第38次會議，核准重大投資案件11件。僑外投資方面，美商輝達公司以新臺幣15億元增資台灣輝達經典股份有限公司，用於商辦大樓土地地上權取得及開發；對外投資8件、金額約13億8,800萬美元，包括緯創資通以1億5,000萬美元增資美國子公司從事人工智慧伺服器製造、鴻海以1億8,800萬美元增資美國子公司並於矽谷設立人工智慧機櫃實驗室及新產品導入產線，顯示台廠持續深化全球人工智慧供應鏈布局。",
-        "en": "The Ministry of Economic Affairs' Investment Commission held its 38th meeting on December 30 and approved 11 major investment cases. On the inbound side, NVIDIA Corporation of the United States invested NT$1.5 billion to increase capital in its Taiwan subsidiary, for acquiring land surface rights for an office building and development. Eight outbound cases totalled about US$1.388 billion, including Wistron's US$150 million capital increase in its US subsidiary for AI server manufacturing and Foxconn's US$188 million increase in its US subsidiary to set up an AI rack laboratory and a new-product-introduction line in Silicon Valley, showing Taiwanese firms continuing to deepen their global AI supply-chain presence."
+        "zh": "經濟部能源署積極推動深度節能、自主分散式電力與儲能三大政策，擴大再生能源與提升電力系統韌性。",
+        "en": "The Energy Administration of the MOEA is actively promoting deep energy conservation, decentralized power, and energy storage policies to expand renewables."
       },
       "content": {
-        "zh": "經濟部投資審議會12月30日召開第38次會議，核准重大投資案件共11件。僑外投資核備1件：美商輝達公司以新臺幣15億元增資台灣輝達經典股份有限公司，用於商辦大樓之土地地上權取得及開發。陸資投資核准1件：香港商鵬鼎國際有限公司以新臺幣20億元增資鵬鼎科技股份有限公司，用於償還銀行借款及營運周轉金。\n\n對外投資核准8件、金額約13億8,800萬美元：台達電子以5億1,000萬美元增資香港子公司改善財務結構；鴻海以1億8,800萬美元增資美國子公司、再轉增資於矽谷設立人工智慧機櫃實驗室及新產品導入產線，另分別以1億1,700萬美元及1億1,400萬美元增資越南子公司建置伺服器與存儲器工廠；緯創資通以1億5,000萬美元增資美國子公司從事人工智慧伺服器製造；啓碁科技以1億美元增資美國子公司；健鼎科技以1億1,000萬美元增資越南子公司從事印刷電路板製造；晶豪科技以9,900萬美元增資英屬維京群島子公司投入投資等級公司債。對大陸投資核准1件：巨大機械以約8,916萬美元間接取得大陸鼎鎂新材料科技股權，從事工業鋁材與自行車零配件生產。",
-        "en": "The Investment Commission's 38th meeting on December 30 approved 11 major cases. One inbound case was filed: NVIDIA Corporation invested NT$1.5 billion to increase capital in its Taiwan subsidiary for office-building land surface rights and development. One mainland-China-capital case was approved: Hong Kong-based Garuda International Limited invested NT$2 billion to increase capital in Pengding Technology Co., Ltd., to repay bank loans and fund working capital.\n\nEight outbound cases totalling about US$1.388 billion were approved: Delta Electronics invested US$510 million in its Hong Kong subsidiary to improve its financial structure; Foxconn invested US$188 million in its US subsidiary, onward-invested to establish an AI rack laboratory and new-product-introduction line in Silicon Valley, and US$117 million and US$114 million respectively into Vietnamese subsidiaries to build server and storage plants; Wistron invested US$150 million in its US subsidiary for AI server manufacturing; WNC invested US$100 million in its US subsidiary; Tripod Technology invested US$110 million in its Vietnamese subsidiary for printed-circuit-board manufacturing; and Elite Semiconductor Memory Technology invested US$99 million in its British Virgin Islands subsidiary to buy investment-grade corporate bonds. One investment in mainland China was approved: Giant Manufacturing indirectly acquired, for about US$89.16 million, an equity stake in Dingmei New Material Technology in mainland China, which produces industrial aluminium and bicycle and motorcycle parts."
+        "zh": "為因應淨零轉型及確保能源穩定供應，經濟部能源署持續推動節能、自主分散式電力與儲能三大核心政策。我國再生能源裝置容量已顯著成長，深度節能成效亦相當亮眼，相當於節省數百萬戶家庭的全年用電量。政府透過住宅家電汰舊換新補助及企業設備升級支援，有效降低碳排放並兼顧產業競爭力。 在自主分散式電力方面，能源署從家戶、社區到企業逐步擴大分散式電源布建，推動建築物設置太陽光電與公民電廠參與。透過多層次的能源轉型策略，不僅提升民眾與企業的節能意識，更強化我國電力系統的應變與韌性，為未來的綠色永續發展奠定穩固基礎。",
+        "en": "To address net-zero transition and ensure stable energy supplies, the Energy Administration is advancing three core policies: energy conservation, decentralized power, and energy storage. Taiwan's renewable energy capacity has grown significantly, and deep energy conservation efforts have saved substantial electricity equivalent to millions of households' annual usage. Through household appliance upgrade subsidies and industrial energy-efficiency support, the government is successfully reducing carbon emissions while maintaining industrial competitiveness.\n\nIn terms of decentralized power, the administration is expanding deployment across households, communities, and enterprises by promoting rooftop solar installations and community power plants. These multi-layered transition strategies enhance public awareness and strengthen the overall resilience and adaptability of Taiwan's power grid."
       },
       "source": {
         "id": "moea",
         "name": "經濟部",
         "zh": "經濟部",
         "en": "Ministry of Economic Affairs",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124980",
-        "publishedAt": "2026-12-30T17:30:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
+        "publishedAt": "2026-12-30T10:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：經濟部（2026）〈經濟部投資審議會第38次新聞稿〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：經濟部（2026）〈經濟部投資審議會第38次新聞稿〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20135"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-3",
+      "sourceIndex": 34,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內近百萬家中小微企業轉型與就業勞工，請企業主參考白皮書布局數位與淨零。",
+        "en": "Affects nearly one million domestic small and medium enterprises and their workforce, guiding business owners in digital and net-zero transitions.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-29T15:30:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "發布2026中小企業白皮書 驅動我國經濟成長關鍵力量",
+        "en": "Release of the 2026 White Paper on SMEs Highlighting Key Drivers of Economic Growth"
+      },
+      "summary": {
+        "zh": "經濟部發布中小企業白皮書，顯示中小企業家數突破一百七十三萬家，撐起國內近八成就業機會。",
+        "en": "The Ministry of Economic Affairs released the SME White Paper, showing over 1.73 million small businesses supporting nearly 80 percent of domestic employment."
+      },
+      "content": {
+        "zh": "經濟部中小及新創企業署舉辦中小企業白皮書發布會，深入剖析我國中小微企業在變動環境下的發展軌跡。資料顯示國內中小微企業家數達一百七十三萬九千家，占全體企業九成八以上，提供全國近八成就業機會，且銷售額與出口額均展現強勁成長動能，成為支撐經濟發展的關鍵脊樑。 面對全球供應鏈重組及人工智慧、淨零轉型趨勢，經濟部已提出支持與壯大中小微企業方案，分階段投入輔導資源。白皮書調查亦指出不同規模業者在數位應用與碳盤查上的差異，政府將持續深化轉型協助，確保台灣中小企業在全球市場中維持高度競爭力與韌性。",
+        "en": "The Small and Medium Enterprise Administration hosted a press conference for the SME White Paper, detailing the development trajectory of micro, small, and medium enterprises. Statistics show that the number of SMEs reached 1.739 million, accounting for over 98 percent of all enterprises and providing nearly 80 percent of national employment. Their sales and export figures demonstrate robust growth, acting as the backbone of economic development.\n\nFaced with global supply chain restructuring, AI adoption, and net-zero trends, the ministry has launched support programs to provide phased guidance. The white paper highlights varying degrees of digital and carbon-auditing readiness among businesses, and the government remains committed to deepening assistance to ensure high competitiveness and resilience."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124969",
+        "publishedAt": "2026-12-29T15:30:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈《2026中小企業白皮書》發布 中小企業遍布百工百業 驅動經濟成長關鍵力量〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20136"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -854,50 +966,50 @@
     },
     {
       "id": "2026-12-31-4",
-      "sourceIndex": 4,
-      "sourceId": "moea",
+      "sourceIndex": 50,
+      "sourceId": "motc",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
       "zone": "taiwan",
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "全台家庭與企業的用電直接相關：家電汰舊換新補助、屋頂光電與產業儲能補助都開放民眾與企業申請，深度節能成果也關係電價成本與供電穩定。",
-        "en": "Electricity use by households and businesses nationwide is directly involved: appliance-replacement subsidies, rooftop solar and industrial storage subsidies are open to public and corporate applicants, and deep energy-saving results bear on electricity costs and supply stability.",
+        "zh": "影響國內外旅客在台旅遊體驗與智慧導覽服務，請遊客多加利用台灣行動旅服。",
+        "en": "Affects domestic and international tourists' travel experiences and smart guidance services in Taiwan, encouraging use of the mobile travel app.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T10:00:00+08:00",
+      "publishedAt": "2026-12-18T08:00:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "再生能源裝置容量突破2518萬瓩 經濟部以節能、分散供電與儲能強化能源韌性",
-        "en": "Renewable Capacity Tops 25.18 Gigawatts as Ministry Pushes Saving, Distributed Power and Storage for Energy Resilience"
+        "zh": "觀光署智慧旅服生態系獲政府服務獎 順應人工智慧潮流讓世界看見台灣",
+        "en": "Tourism Administration's Smart Travel Service Ecosystem Wins Government Service Award"
       },
       "summary": {
-        "zh": "經濟部能源署12月30日表示，將持續推動節能、自主分散式電力與儲能三大政策。我國再生能源裝置容量已達2,518萬瓩，較2016年的472萬瓩成長逾4倍；深度節能截至今年11月累計節電164.93億度，相當於398萬戶家庭全年用電量。能源署並透過家電汰舊換新補助、公民電廠、燃料電池與產業儲能補助，擴大分散式電源應用並強化電力系統韌性。",
-        "en": "The Energy Administration said on December 30 that it will keep advancing three policy tracks: energy saving, autonomous distributed power and storage. Taiwan's installed renewable capacity has reached 25.18 gigawatts, more than four times the 4.72 gigawatts of 2016, and deep energy saving had accumulated 16.493 billion kilowatt-hours of savings by November this year, equivalent to the annual electricity use of 3.98 million households. Through appliance-replacement subsidies, citizen power plants, fuel cells and industrial storage subsidies, the administration is expanding distributed generation and strengthening grid resilience."
+        "zh": "交通部觀光署以數位驅動的智慧旅服生態系榮獲第9屆政府服務獎，整合跨部會資源供全球人工智慧優先取用。",
+        "en": "The Tourism Administration won the 9th Government Service Award for its digital travel ecosystem, integrating cross-ministerial resources for global AI access."
       },
       "content": {
-        "zh": "經濟部能源署12月30日表示，為因應淨零轉型及確保能源穩定供應，將持續推動節能、自主分散式電力與儲能三大政策。我國再生能源裝置容量已達2,518萬瓩，較2016年的472萬瓩成長逾4倍；深度節能截至今年11月累計節電164.93億度，相當於398萬戶家庭全年用電量。在節能方面，能源署自2023年起推動住宅家電汰舊換新補助，鼓勵民眾把老舊冷氣及冰箱換為1級能效產品、每台補助3,000元，截至今年11月底累計補助約638萬台家電、節電約41.8億度；另已協助超過5.5萬家企業提升能源效率，其中中小企業占比超過九成。\n\n在分散式電力方面，能源署自今年8月起與內政部合作推動建築物設置太陽光電，並自2020年起推動公民電廠，已協助超過57個社區參與設置。企業自主供電方面，2026年至2029年辦理定置型燃料電池發電系統獎勵、每瓩補助5萬至7萬元，今年已有7家業者通過申請、累計建置容量突破5,000瓩；產業儲能設置補助首年受理28案、申請容量達123.31千度（百萬瓦時），其中核准21案、合計105.91千度，藉儲能彈性充放電強化電網韌性。",
-        "en": "The Energy Administration said on December 30 that, to support the net-zero transition and ensure stable energy supply, it will keep advancing energy saving, autonomous distributed power and storage. Taiwan's installed renewable capacity has reached 25.18 gigawatts, over four times the 4.72 gigawatts of 2016, and deep energy saving had saved a cumulative 16.493 billion kilowatt-hours by November, equal to a year of electricity for 3.98 million households. On saving, the appliance-replacement subsidy running since 2023 pays NT$3,000 per unit for replacing old air conditioners and refrigerators with top-efficiency models; by the end of November about 6.38 million appliances had been subsidised, saving about 4.18 billion kilowatt-hours, and more than 55,000 enterprises — over 90% of them small and medium enterprises — had been helped to improve energy efficiency.\n\nOn distributed power, the administration has worked with the Ministry of the Interior since August to promote building-integrated solar, and citizen power plants promoted since 2020 now involve more than 57 communities. For corporate self-generation, a 2026–2029 subsidy for stationary fuel-cell systems pays NT$50,000–70,000 per kilowatt; seven firms have been approved this year with combined capacity above 5,000 kilowatts. The first year of the industrial storage subsidy drew 28 applications totalling 123.31 megawatt-hours, of which 21 cases totalling 105.91 megawatt-hours were approved, using flexible charging and discharging to strengthen grid resilience."
+        "zh": "自由行旅遊已成全球主流，交通部觀光署以順應人工智慧潮流的數位驅動智慧旅服生態系專案，榮獲第9屆政府服務獎。觀光署打破機關資訊分散限制，重塑國家級觀光資料庫，跨部會整合官方把關的可信賴旅遊資料，確保全球旅客無論使用何種人工智慧工具，皆能取得最正確的第一手台灣旅遊資訊。 在民眾應用方面，推出的台灣行動旅服內建人工智慧客服，提供24小時多語自然對話與行程建議服務，並整合各大運輸票券訂購功能。上線至今創造百萬次使用量，其中海外旅客占比超越國內，展現強大國際吸引力，成功利用科技為旅程增添溫度，將台灣觀光推向世界舞臺。",
+        "en": "With independent travel becoming a global trend, the Tourism Administration won the 9th Government Service Award for its AI-driven smart travel service ecosystem project. By breaking down information silos, the administration restructured a national tourism database integrating trusted cross-ministerial resources, ensuring global travelers obtain accurate firsthand information regardless of the AI tool used.\n\nFor practical applications, the mobile travel service features an AI customer service assistant providing 24/7 multilingual dialogues and itinerary suggestions, alongside integrated transportation booking. With millions of uses and significant overseas traveler engagement, the initiative demonstrates strong international appeal, successfully leveraging technology to enhance travel experiences."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "Ministry of Economic Affairs",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124972",
-        "publishedAt": "2026-12-30T10:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a5f8c6b3-1af0-438c-84bf-153c4b224390",
+        "publishedAt": "2026-12-18T08:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：經濟部（2026）〈節能、分散供電與儲能並進 強化能源韌性〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：交通部（2026）〈讓 AI 看見台灣！觀光署「智慧旅服生態系」勇奪第 9 屆政府服務獎〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -910,50 +1022,50 @@
     },
     {
       "id": "2026-12-31-5",
-      "sourceIndex": 5,
+      "sourceIndex": 46,
       "sourceId": "mohw",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mohw.gov.tw/cp-16-88931-1.html",
+      "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "有就醫領藥需求的民眾直接受影響：在導入電子處方箋的醫院看診後，可持手機到特約藥局掃碼領藥，不必保管紙本處方箋，遺失或毀損也不必重新掛號。",
-        "en": "People who see a doctor and collect medicine are directly affected: after a visit at a hospital offering electronic prescriptions, they can collect medicine at a contracted pharmacy by showing their phone for a code scan, without keeping a paper prescription or re-registering if it is lost or damaged.",
+        "zh": "影響國內M痘高風險族群健康與防疫安全，請符合條件民眾儘速接種2劑疫苗。",
+        "en": "Affects the health and epidemic prevention safety of high-risk monkeypox groups in Taiwan, urging eligible citizens to promptly receive two vaccine doses.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T14:47:00+08:00",
+      "publishedAt": "2026-12-29T15:41:00+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "健保電子處方箋擴大推動 持手機掃碼即可在社區藥局領藥",
-        "en": "NHI Electronic Prescriptions Expand: Collect Medicine at Community Pharmacies by Phone Scan"
+        "zh": "國內M痘病例累計近百創三年新高 呼籲高風險族群儘速接種疫苗",
+        "en": "Domestic Mpox Cases Nearing One Hundred Reach Three-Year High Prompting Vaccination Urges"
       },
       "summary": {
-        "zh": "中央健康保險署自2025年起推動電子處方箋，民眾在有導入的醫院看診後，可利用健保快易通應用程式或醫院專屬應用程式，持手機到提供服務的健保特約藥局，由藥師掃描電子處方箋條碼快速領藥。健保署12月30日與臺中榮民總醫院共同舉辦分享會，邀集醫院、社區藥局及資訊廠商交流實務經驗，並以示範藥局獎勵計畫鼓勵更多藥局加入。",
-        "en": "The National Health Insurance Administration has promoted electronic prescriptions since 2025: after a visit at a hospital that has adopted the system, patients can use the NHI app or the hospital's own app and show their phone at a contracted pharmacy offering the service, where the pharmacist scans the electronic prescription code for quick dispensing. On December 30 the administration and Taichung Veterans General Hospital jointly held a sharing session for hospitals, community pharmacies and IT vendors to exchange practical experience, and a demonstration-pharmacy incentive programme encourages more pharmacies to join."
+        "zh": "疾病管制署公布今年M痘病例數高於前兩年同期,Ib病毒株已成主流，呼籲風險族群儘速完成2劑疫苗接種。",
+        "en": "The CDC reported domestic mpox cases exceeding previous years with the Ib strain becoming dominant, urging high-risk groups to complete two vaccine doses."
       },
       "content": {
-        "zh": "衛生福利部表示，因應醫療照護數位轉型，中央健康保險署自2025年起推動電子處方箋，以數位化取代紙本處方箋。民眾到有加入電子處方箋的醫院看診後，可用健保快易通應用程式或醫院專屬應用程式，持手機到可提供服務的健保特約藥局，藥師掃描電子處方箋條碼即可快速完成領藥。健保署與臺中榮民總醫院12月30日舉辦「電子處方箋分享會」，臺中榮總分享慢性病連續處方箋電子化成果，彰化秀傳紀念醫院分享導入經驗，社區藥局與資訊廠商也分別說明調劑實務與系統串接。\n\n健保署署長陳亮妤表示，紙本處方箋若遺失、毀損，民眾需重新掛號就醫，徒增往返時間；健保署已推出「全民健康保險電子處方箋示範藥局推動獎勵計畫」，鼓勵特約藥局申請成為示範藥局，逐步建構全國服務據點。健保署中區業務組表示，未來將透過獎勵計畫與中區醫院品質指標擴充服務量能，提升民眾用藥安全、領藥更便利。",
-        "en": "The Ministry of Health and Welfare said the National Health Insurance Administration has promoted electronic prescriptions since 2025 to replace paper prescriptions as care goes digital. After a visit at a participating hospital, patients can use the NHI app or the hospital's app and show their phone at a contracted pharmacy offering the service; the pharmacist scans the electronic prescription code to dispense quickly. At a sharing session on December 30, Taichung Veterans General Hospital presented its results in digitising chronic-disease refill prescriptions, Changhua Show Chwan Memorial Hospital shared its adoption experience, and community pharmacies and IT vendors explained dispensing practice and system integration.\n\nNHIA Director-General Chen Liang-yu said that when a paper prescription is lost or damaged, patients must register and see a doctor again, wasting travel and time; the administration has therefore launched a demonstration-pharmacy incentive programme for electronic prescriptions, encouraging contracted pharmacies to become demonstration sites and gradually build a nationwide service network. The NHIA's central-region office said service capacity will be expanded through the incentive programme and hospital quality indicators, improving medication safety and convenience."
+        "zh": "疾病管制署表示，國內今年M痘確定病例數高於前兩年同期，且自9月起呈上升趨勢。新增病例中多數感染第一分支Ib子分支，顯示Ib病毒株已取代舊型成為國內主要流行病毒株。疫調顯示多數個案有不安全性行為且未完整接種疫苗，部分個案曾感染其他性傳染病，防疫形勢不容輕忽。 疾管署呼籲，接種M痘疫苗能同時預防不同分支病毒株感染。曾感染性傳染病或近1年有風險性行為者，包括多重性伴侶等，應儘速完成2劑疫苗接種。潛伏期可長達21天且具備傳播力，民眾切勿掉以輕心，落實自我防護與健康監測，共同維護社群健康。",
+        "en": "The Centers for Disease Control reported that domestic confirmed mpox cases exceed those of the same period in previous years, showing an upward trend since September. Most new cases involve the clade Ib sub-lineage, indicating it has become the dominant circulating strain. Investigations show that most infected individuals had unsafe sexual behaviors and lacked full vaccination, with some having a history of other sexually transmitted infections.\n\nThe CDC urges high-risk individuals—including those with multiple partners or past STIs—to quickly complete two vaccine doses. With an incubation period of up to 21 days and transmission risks before symptoms appear, the public is advised to maintain personal protection and health monitoring."
       },
       "source": {
         "id": "mohw",
         "name": "衛生福利部",
         "zh": "衛生福利部",
         "en": "Ministry of Health and Welfare",
-        "url": "https://www.mohw.gov.tw/cp-16-88931-1.html",
-        "publishedAt": "2026-12-30T14:47:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "url": "https://www.mohw.gov.tw/cp-16-88920-1.html",
+        "publishedAt": "2026-12-29T15:41:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：衛生福利部（2026）〈健保署攜手中榮推動電子處方箋 分享實務經驗 民眾領藥更便利〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升 呼籲自身或伴侶曾感染性病或有風險性行為者 儘速接種2劑疫苗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：衛生福利部（2026）〈健保署攜手中榮推動電子處方箋 分享實務經驗 民眾領藥更便利〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：衛生福利部（2026）〈國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升 呼籲自身或伴侶曾感染性病或有風險性行為者 儘速接種2劑疫苗〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -966,51 +1078,51 @@
     },
     {
       "id": "2026-12-31-6",
-      "sourceIndex": 6,
-      "sourceId": "mof",
+      "sourceIndex": 47,
+      "sourceId": "moe",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
+      "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "與新加坡有投資、工程、服務或海空運業務往來的台灣企業與個人直接受影響：新約自2027年1月1日起適用，常設機構認定與稅額扣抵規則改變，跨越新舊約期間的案件須留意過渡規定與證明文件保存。",
-        "en": "Taiwanese companies and individuals with investment, construction, service or shipping and aviation business involving Singapore are directly affected: the new agreement applies from January 1, 2027, permanent-establishment determinations and tax-credit rules change, and cases spanning the transition must heed the transitional rules and keep supporting documents.",
+        "zh": "影響校園學子美感素養與性別平等教育推動，請教育工作者參考跨域課程設計。",
+        "en": "Affects students' aesthetic literacy and the promotion of gender equality education in schools, encouraging educators to adopt cross-disciplinary designs.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T08:00:00+08:00",
+      "publishedAt": "2026-12-28T13:41:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "台灣與新加坡租稅協定新約2027年元旦起適用 財政部提醒留意過渡規定",
-        "en": "New Taiwan–Singapore Tax Agreement Applies from January 1, 2027; Ministry Reminds Taxpayers of Transition Rules"
+        "zh": "教育部跨域美感計畫引導學子 從藝術實踐性別平等與同理心",
+        "en": "Ministry of Education Cross-Disciplinary Aesthetic Project Fosters Gender Equality"
       },
       "summary": {
-        "zh": "財政部12月30日表示，我國與新加坡所得稅協定新約已於2026年2月13日生效，將自2027年1月1日起適用，1981年簽署的舊約就新約涵蓋案件不再適用。新約修正常設機構的工程門檻並增訂服務常設機構規定，增訂國際海空運輸利潤含相關利息免稅，並規定間接稅額扣抵與視同已納稅額扣抵僅適用於2027年至2029年度的所得稅申報案件，財政部提醒納稅義務人留意新舊約差異及過渡期間規定。",
-        "en": "The Ministry of Finance said on December 30 that the new Taiwan–Singapore income tax agreement entered into force on February 13, 2026 and will apply from January 1, 2027, with the agreement signed in 1981 no longer applying to covered cases. The new agreement revises the construction threshold for permanent establishments and adds a services permanent-establishment rule, extends the exemption for international shipping and aviation profits to related interest, and limits indirect and deemed-paid tax credits to income-tax filings for the 2027–2029 tax years; the ministry reminded taxpayers to note the differences and the transitional rules."
+        "zh": "教育部推動跨領域美感教育卓越領航計畫，結合在地歷史與日常生活，帶領學生從藝術創作中理解性別平等。",
+        "en": "The Ministry of Education promotes a cross-disciplinary aesthetic education project connecting local history and daily life to foster gender equality through art."
       },
       "content": {
-        "zh": "財政部表示，為接軌國際租稅制度並因應台灣與新加坡經貿關係發展，我國與新加坡所得稅協定新約於2026年2月13日生效、自2027年1月1日起適用，原於1981年簽署的舊約就新約所涵蓋案件不再適用；2027年1月1日以後的所得，納稅義務人得依新約申請減免，以前年度已課稅所得，則得在規定期間內申請適用舊約的減免規定。新約修正第5條常設機構的工程門檻並增訂服務常設機構規定；新加坡企業在我國境內從事工程或提供服務、跨越新舊約適用期間者，放寬以全部期間依新約門檻認定是否構成常設機構，但能證明營業利潤在2026年12月31日以前發生且未構成其他常設機構者，該部分仍得適用舊約免稅規定，納稅義務人應保存相關文據。\n\n財政部說明，新約第8條增訂新加坡企業從事國際海空運輸取得的利潤、包括與經營該業務有關資金產生的利息，得併同適用免稅；第23條規定的間接稅額扣抵及視同已納稅額扣抵，僅適用於2027年度至2029年度所得稅申報案件，我國營利事業適用受控外國企業制度者亦同。財政部並已於2026年12月16日以解釋令說明不適用於新約涵蓋案件的現行5則解釋函，提醒納稅義務人正確適用新約。",
-        "en": "The Ministry of Finance said the new Taiwan–Singapore income tax agreement, concluded to align with international tax practice and the development of economic ties, entered into force on February 13, 2026 and applies from January 1, 2027; the 1981 agreement no longer applies to covered cases. Income arising on or after January 1, 2027 may claim relief under the new agreement, while income taxed in earlier years may still claim relief under the old agreement within the prescribed period. The new agreement revises the construction threshold in Article 5 and adds a services permanent establishment; where a Singapore enterprise's construction or services in Taiwan span the changeover, the whole period is assessed under the new thresholds, but profits proven to have arisen before December 31, 2026 without constituting another permanent establishment may still use the old agreement's exemption, and taxpayers should keep supporting documents.\n\nThe ministry explained that Article 8 of the new agreement extends the exemption for a Singapore enterprise's profits from international shipping and aviation to interest arising from funds connected with that business, and that the indirect and deemed-paid tax credits under Article 23 apply only to income-tax filings for the 2027–2029 tax years, including for Taiwanese enterprises under the controlled-foreign-company regime. By a ruling dated December 16, 2026, the ministry also identified five existing interpretive rulings that do not apply to cases covered by the new agreement, and reminded taxpayers to apply the new agreement correctly."
+        "zh": "性別平等是理解差異與尊重彼此的核心素養。教育部持續推動跨領域美感教育卓越領航計畫，鼓勵學校從生活與文化出發，將性別議題巧妙融入藝術與社會領域。透過跨域課程引導，讓學生在創作與探索中，看見日常裡容易被忽略的性別意涵，培養同理心與共融素養，展現美感教育結合性平議題的豐碩成果。 例如部分國小將在地戰地歷史與視覺藝術結合，認識女性在守護家園中的重要角色；也有學校從日常餐桌出發，引導學生反思家務分工與大眾媒體刻板印象。透過藝術與生活的緊密結合，成功將性別平等意識與社會覺察深植學子心中，開創多元學習的新篇章。",
+        "en": "Gender equality is a core competency for understanding differences and respecting others. The Ministry of Education continues to promote the cross-disciplinary aesthetic education project, encouraging schools to integrate gender issues into arts and social studies. Through cross-disciplinary courses, students explore overlooked gender meanings in daily life, cultivating empathy and inclusivity.\n\nFor example, elementary schools have combined local wartime history with visual arts to highlight women's roles in defending homes, while others reflected on household labor divisions and media stereotypes. This tight integration of art and life successfully implants gender equality awareness into students' minds."
       },
       "source": {
-        "id": "mof",
-        "name": "財政部",
-        "zh": "財政部",
-        "en": "Ministry of Finance",
-        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
-        "publishedAt": "2026-12-30T08:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "moe",
+        "name": "教育部",
+        "zh": "教育部",
+        "en": "Ministry of Education",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=781A165D2017AA68",
+        "publishedAt": "2026-12-28T13:41:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用，請納稅義務人留意新舊約差異及過渡期間適用規定〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用，請納稅義務人留意新舊約差異及過渡期間適用規定〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：教育部（2026）〈打破框架，看見多元 教育部跨域美感計畫引導學子從藝術實踐性別平等〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -1022,50 +1134,50 @@
     },
     {
       "id": "2026-12-31-7",
-      "sourceIndex": 7,
-      "sourceId": "mohw",
+      "sourceIndex": 43,
+      "sourceId": "mol",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
       "zone": "taiwan",
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "曾在診所就醫的民眾直接相關：若個資外洩屬實，就醫紀錄等敏感資料可能被用於詐騙；衛福部提醒，接到能說出個人資料的電話也不代表對方身分真實，不點不明連結、不提供密碼與驗證碼，有疑慮撥打165反詐騙專線。",
-        "en": "Anyone who has visited a clinic is directly concerned: if the leak is real, sensitive data such as visit records could be used for fraud. The ministry warns that a caller who can recite personal data is not necessarily genuine — do not click unknown links or give out passwords or verification codes, and call the 165 anti-fraud line with any doubts.",
+        "zh": "影響全國數百萬名勞工薪資待遇與育兒職場福利，請雇主與勞工注意新制上路規定。",
+        "en": "Affects millions of workers' wages and parenting workplace benefits nationwide, reminding employers and employees to note the new regulations.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-28T17:00:00+08:00",
+      "publishedAt": "2026-12-23T23:30:39+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "境外網站宣稱持有逾400萬筆診所病患個資 衛福部啟動跨部會資安聯防",
-        "en": "Overseas Site Claims over 4 Million Taiwan Clinic Patient Records as Ministry Launches Cross-Agency Cyber Response"
+        "zh": "2027年勞動新制元旦上路 最低工資調升與育兒友善職場全面升級",
+        "en": "New Labor Regulations Take Effect in 2027 Featuring Minimum Wage Hikes and Parental Leave"
       },
       "summary": {
-        "zh": "境外網站「長安不夜城」宣稱持有台灣逾400萬筆診所病患個資，衛生福利部表示已第一時間啟動跨部會應變機制，會同資安專責機關及檢調單位展開查證，目前資料真實性、涉及診所及實際影響範圍仍待釐清。衛福部已通知全台電子病歷及醫療資訊系統業者全面檢視系統安全，並啟動「二、三、四」醫療資安強化計畫，建立醫療資安聯防網，同時提醒民眾慎防個資詐騙。",
-        "en": "An overseas website, 'Chang'an Buyecheng', claims to hold more than 4 million records of patients at clinics in Taiwan. The Ministry of Health and Welfare said it immediately activated a cross-agency response with cybersecurity authorities and prosecutors and police to verify the claim, and that the data's authenticity, the clinics involved and the actual scope remain to be clarified. The ministry has told electronic-medical-record and medical IT vendors nationwide to review system security, and has launched a '2-3-4' medical cybersecurity programme to build a joint defence network, while warning the public to guard against personal-data fraud."
+        "zh": "勞動部宣佈最低工資調升至三萬零九百元，並推動性別平等工作法新制，全面升級育兒與產假保障。",
+        "en": "The Ministry of Labor announced the minimum wage rising to 30,900 NTD alongside new gender equality work act provisions upgrading parental leave protections."
       },
       "content": {
-        "zh": "衛生福利部表示，針對境外網站「長安不夜城」宣稱持有台灣逾400萬筆診所病患個資，衛福部已與數位發展部資通安全署共同研析情資，並通報法務部調查局協助調查，釐清資料來源及可能涉及的資訊系統與廠商；同時通知全台電子病歷及醫療資訊系統業者全面檢視系統安全、異常存取紀錄及資料傳輸機制，儘速修補漏洞、強化端點偵測與應變，並留意醫療資安警訊。醫事司已請地方衛生局協助疑似涉及診所進行資料比對並啟動個資保護行政調查；如確認涉及病患個資外洩，將協助診所依法辦理通報及當事人通知。\n\n衛福部並啟動「二、三、四」醫療資安強化計畫：依醫學中心及非醫學中心規模訂定二項資安標準、提出資安事件應變等三大實務指引、設四大韌性中心以「以大帶小」策略帶動區域醫院並逐步邀請基層診所加入聯防。衛福部提醒民眾，即使接到自稱診所、衛生單位或檢警機關的電話，對方能說出個人資料也不代表身分真實；請勿點擊不明連結、不提供密碼、驗證碼或金融帳戶資料，接獲可疑電話應掛斷後自行撥打官方電話查證，有疑慮撥打165反詐騙諮詢專線。",
-        "en": "The ministry said it is analysing the intelligence jointly with the Administration for Cyber Security under the Ministry of Digital Affairs and has notified the Investigation Bureau to help trace the data's source and the systems and vendors possibly involved. Vendors of electronic medical records and medical information systems nationwide have been told to review system security, abnormal access logs and data-transmission mechanisms, patch vulnerabilities promptly, strengthen endpoint detection and response, and watch medical cybersecurity alerts. Local health bureaus are helping clinics possibly involved to compare data, and a personal-data-protection administrative investigation has begun; if a leak of patient data is confirmed, the clinics will be helped to make the legally required notifications to authorities and affected persons.\n\nThe ministry has also launched a '2-3-4' medical cybersecurity strengthening programme: two cybersecurity standards tiered by hospital size, three practical guides covering incident response and continuity, and four resilience centres in which medical centres lead regional hospitals, with grassroots clinics gradually invited into joint defence. The ministry reminded the public that even if a caller claiming to be from a clinic, a health agency or the police can recite personal data, that does not prove the caller is genuine: do not click unknown links, do not provide passwords, verification codes or financial account details, hang up on suspicious calls and verify through official numbers, and call the 165 anti-fraud hotline with any doubts."
+        "zh": "為保障勞工基本生活，自2027年一月一日起，每月最低工資調升為新台幣三萬零九百元，每小時最低工資調升為二百零五元，約二百二十萬名本國勞工受惠。這是最低工資連續十一年調漲，同時外送員每筆訂單基本報酬保障金額也配合調升，確保外送員短程訂單的合理報酬。 此外，育兒友善職場新制同步上路，性別平等工作法修正內容從懷孕、生產到育兒階段全面升級保障。包含延長陪產檢及陪產假、產假由八週延長為十四週，並將育兒留職停薪子女年齡提高至八歲以下。政府透過全額補助新增加給與假別薪資，協助企業降低負擔，共同守護勞工權益與家庭幸福。",
+        "en": "To safeguard basic livelihoods, the monthly minimum wage will rise to 30,900 NTD starting January 1, 2027, with the hourly rate increasing to 205 NTD, benefiting approximately 2.2 million workers. This marks the eleventh consecutive annual hike, and delivery workers' baseline order compensation will also be adjusted upward.\n\nAdditionally, family-friendly workplace regulations under the Gender Equality in Employment Act take effect, upgrading protections from pregnancy to childcare. These include extended accompaniment and paternity leaves, maternity leave extended from 8 to 14 weeks, and raising the eligible child age for parental leave to under 8. The government will fully subsidize new leave compensation to help employers."
       },
       "source": {
-        "id": "mohw",
-        "name": "衛生福利部",
-        "zh": "衛生福利部",
-        "en": "Ministry of Health and Welfare",
-        "url": "https://www.mohw.gov.tw/cp-16-88901-1.html",
-        "publishedAt": "2026-12-28T17:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "Ministry of Labor",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/102791/",
+        "publishedAt": "2026-12-23T23:30:39+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：衛生福利部（2026）〈衛福部啟動跨部會聯防 協助診所強化資安防護〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：勞動部（2026）〈2027年勞動新制上路，持續守護勞工！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1078,162 +1190,50 @@
     },
     {
       "id": "2026-12-31-8",
-      "sourceIndex": 8,
-      "sourceId": "bpa",
-      "region": "DE",
-      "continent": "Europe",
-      "country": "Germany",
-      "url": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748",
-      "zone": "international",
-      "importance": 4,
-      "impact": {
-        "kind": "indirect",
-        "zh": "德國是美國在歐洲的核心盟友，其對動武合法性的保留，透過聯合國外交折衝與盟友一致性傳導，影響台灣研判美國對盟友承諾與印太安全承諾可信度的參照框架，也牽動市場對地緣風險的定價。",
-        "en": "Germany is a core US ally in Europe, and its reservation about the legality of the use of force transmits through UN diplomacy and allied cohesion to the frame Taiwan uses to judge the credibility of US commitments to allies and to Indo-Pacific security, and also affects how markets price geopolitical risk.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-28T19:45:35+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "德國政府：尚無足夠證據顯示美國空襲古巴符合國際法 籲避免軍事升級",
-        "en": "Germany: No Sufficient Evidence Yet that US Strike on Cuba Complies with International Law; Avoid Further Escalation"
-      },
-      "summary": {
-        "zh": "德國聯邦政府發言人柯尼利烏斯表示，德國已注意到美國總統川普就美軍空襲古巴的公開說明，預期美國會向夥伴說明事件背景。德國政府的衡量標準是《聯合國憲章》所載的禁止使用武力、尊重主權與領土完整原則；德國目前尚無足夠資訊，能認定這次軍事介入符合國際法。德國同時指出古巴政府須為數十年來的壓迫與人權侵害負責，並呼籲避免進一步軍事升級、以外交途徑使局勢降溫。【後續追蹤：美國空襲古巴與各國反應】",
-        "en": "German federal government spokesperson Stefan Kornelius said Germany has taken note of President Trump's public communication about the US military strike on Cuba and expects the United States to explain the background to its partners. Germany's yardstick, he said, is the UN Charter's prohibition of the use of force and respect for sovereignty and territorial integrity; Germany so far has no sufficient information to regard this military intervention as being in line with international law. Germany also said the Cuban government bears responsibility for decades of repression and human-rights violations, and called for avoiding further military escalation and working diplomatically toward calming the situation. [Follow-up: US strikes on Cuba and international reactions]"
-      },
-      "content": {
-        "zh": "德國聯邦政府發言人柯尼利烏斯透過聯邦政府網站發表聲明指出，德國已注意到美國總統川普就美軍對古巴軍事打擊的公開說明，並預期美國會向夥伴說明事件背景。聲明表示，德國政府的衡量標準是《聯合國憲章》，其中載明禁止使用武力，以及尊重每個國家的主權與領土完整；德國政府目前尚無足夠的資訊，能認定這次軍事介入符合國際法。\n\n聲明同時指出，從德國政府的角度來看，古巴政府須為古巴數十年來的壓迫、對政治自由的系統性漠視與嚴重人權侵害負責。德國呼籲避免進一步的軍事升級，透過外交途徑使局勢平靜下來，並表示正與夥伴保持溝通；德國駐古巴大使館也與在古巴的德國公民保持聯繫。此前歐盟已呼籲最大克制與迅速降溫，英國政府也表示未見空襲的國際法依據，德國的表態使歐洲主要國家對此事的法律保留再添一國。【後續追蹤：美國空襲古巴與聯合國緊急會議】",
-        "en": "In a statement published on the federal government website, spokesperson Stefan Kornelius said Germany has taken note of President Trump's public communication regarding the US military strike against Cuba and expects the United States to lay out the background to its partners. The statement said Germany's yardstick is the Charter of the United Nations, which enshrines the prohibition of the use of force and respect for the sovereignty and territorial integrity of every country; the German government so far has no sufficient information that would make this military intervention appear justified under international law.\n\nThe statement also said that, in the German government's view, the Cuban government bears responsibility for decades of repression, systematic disregard of political freedoms and grave human-rights violations in Cuba. Germany called for avoiding further military escalation and for working through diplomacy to calm the situation, said it is in contact with partners, and noted that the German embassy is in touch with German nationals in Cuba. The EU has already called for maximum restraint and rapid de-escalation, and the UK government has said it has seen no international-law basis for the strikes; Germany's statement adds another major European country to those expressing legal reservations. [Follow-up: US strikes on Cuba and the UN emergency meeting]"
-      },
-      "source": {
-        "id": "bpa",
-        "name": "德國聯邦政府",
-        "zh": "德國聯邦政府",
-        "en": "Federal Government of Germany",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748",
-        "publishedAt": "2026-12-28T19:45:35+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
-        "status": "verified",
-        "license": "資料來源：德國聯邦政府（2026）〈Zu dem Luftschlag der USA gegen Kuba〉，依德國聯邦政府利用條件僅取事實利用；本頁為 TransBrief 自行撰寫",
-        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
-        "attribution": "資料來源：德國聯邦政府（2026）〈Zu dem Luftschlag der USA gegen Kuba〉，依德國聯邦政府利用條件僅取事實利用；本頁為 TransBrief 自行撰寫",
-        "author": "Stefan Kornelius, Government Spokesperson"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2026-12-31-9",
-      "sourceIndex": 9,
+      "sourceIndex": 18,
       "sourceId": "govuk",
       "region": "GB",
       "continent": "Europe",
-      "country": "Sudan",
-      "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
       "zone": "international",
-      "importance": 3,
+      "importance": 2,
       "impact": {
         "kind": "none",
-        "zh": "蘇丹內戰的人道與區域穩定議題值得關注，但與台灣之間目前沒有具體的經濟、產業或政治傳導路徑，本則不附台灣影響。",
-        "en": "Sudan's humanitarian and regional-stability crisis merits attention, but there is currently no concrete economic, industrial or political transmission path to Taiwan, so no Taiwan impact is attached to this item.",
+        "zh": "英國政府發布新年榮譽名單，表彰公共衛生與各界傑出人士，純屬英國國內行政與授勳事務，對台灣無直接傳導路徑。",
+        "en": "The UK government released its New Year Honours list recognizing contributions to public health and other fields. This is an internal British administrative matter with no direct impact on Taiwan.",
         "relevant": false
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T17:35:43+08:00",
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T06:40:37+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "英國外交大臣對蘇丹快速支援部隊自衣索比亞越境攻勢表達深切憂慮",
-        "en": "UK Foreign Secretary Deeply Concerned by RSF Offensive into Sudan from Ethiopian Territory"
+        "zh": "英國公布新年榮譽名單表彰公衛貢獻",
+        "en": "UK Recognizes Public Health Figures in New Year Honours"
       },
       "summary": {
-        "zh": "英國外交大臣米勒班12月30日發表聲明，對蘇丹準軍事組織快速支援部隊自衣索比亞領土向蘇丹加達里夫州發動的持續攻勢表達深切憂慮。英國已在本週一的聯合國安全理事會閉門會議中，呼籲立即停止這波攻勢，並終止外部勢力對蘇丹交戰各方的支援。聲明指出，這波升級威脅區域穩定、使平民陷入險境，並加深蘇丹的人道危機。",
-        "en": "UK Foreign Secretary Ed Miliband issued a statement on December 30 expressing deep concern at the ongoing offensive by Sudan's paramilitary Rapid Support Forces (RSF) into Sudan's Gedaref State from Ethiopian territory. At Monday's private UN Security Council meeting, the UK called for an immediate halt to the RSF offensive and an end to external support for Sudan's warring parties. The statement said the escalation threatens regional stability, puts civilians at risk and deepens Sudan's humanitarian crisis."
+        "zh": "英國政府公布最新年度新年榮譽名單，多位在公共衛生、科學研究及社會服務領域有卓越貢獻的人士獲得勳章表彰。",
+        "en": "The UK government announced its annual New Year Honours list, celebrating individuals for exceptional dedication to public health and community service."
       },
       "content": {
-        "zh": "英國外交大臣米勒班12月30日發表聲明表示，他對快速支援部隊自衣索比亞領土向蘇丹加達里夫州發動的持續攻勢深感憂慮；這波攻勢發生之際，衣索比亞總理阿比此前曾承諾不會自衣索比亞領土對蘇丹發動攻擊，蘇丹武裝部隊近期也曾發表降溫言論。米勒班表示，英國已在本週一的聯合國安全理事會閉門會議中，呼籲立即停止快速支援部隊的攻勢，並終止外部勢力對蘇丹交戰各方的支援。\n\n聲明指出，這波升級威脅區域穩定、使平民面臨風險，並加深蘇丹的人道危機；聯合國（包括安全理事會）、非洲聯盟與政府間發展組織必須採取行動，協助降低緊張、保護平民並確保人道救援通道。英國重申，將堅定支持一切旨在結束這場戰爭、維護國際人道法，並因應蘇丹及周邊地區最迫切人道需求的努力。",
-        "en": "UK Foreign Secretary Ed Miliband said in a statement on December 30 that he is deeply concerned by the ongoing offensive by the Rapid Support Forces into Sudan's Gedaref State from Ethiopian territory. The offensive comes despite Ethiopian Prime Minister Abiy Ahmed's commitment that no attacks on Sudan would be launched from Ethiopia, and recent de-escalatory statements by the Sudanese Armed Forces. Miliband said the UK had, at Monday's private UN Security Council meeting, called for an immediate halt to the RSF offensive and an end to external support for Sudan's warring parties.\n\nThe statement said this escalation threatens regional stability, puts civilians at risk and deepens Sudan's humanitarian crisis, and that the United Nations, including the Security Council, the African Union and the Intergovernmental Authority on Development must act to help de-escalate tensions, protect civilians and secure humanitarian access. The UK remains resolute in supporting all efforts to bring the war to an end, uphold international humanitarian law and meet the most urgent humanitarian needs in Sudan and the wider region."
+        "zh": "英國政府於近日正式公布最新年度的新年榮譽名單，多位在公共衛生、科學界及公共服務領域表現傑出的專業人士獲得大英帝國勳章等殊榮。此次授勳旨在肯定獲獎者長期以來對提升社會福祉、推動科學研究以及支持社群發展所做出的卓越貢獻。 這項年度榮譽傳統不僅是對個人成就的高度肯定，也彰顯了英國社會對各行各業關鍵貢獻者的重視。獲獎名單涵蓋了從醫療從業人員到科學研究員的多個領域，展現了國家對公共服務精神的持續推崇。",
+        "en": "The UK government released its annual New Year Honours list, recognizing numerous professionals for their exceptional contributions to public health, scientific research, and community service. The awards highlight individual dedication and underscore the national commitment to honoring excellence across various sectors of society."
       },
       "source": {
         "id": "govuk",
-        "name": "英國政府",
+        "name": "GOV.UK",
         "zh": "英國政府",
         "en": "United Kingdom Government",
-        "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
-        "publishedAt": "2026-12-30T17:35:43+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+        "publishedAt": "2026-12-31T06:40:37+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "Source: GOV.UK〈Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory〉, Open Government Licence v3.0; summarised by TransBrief",
+        "license": "Source: GOV.UK〈MHRA colleague recognised in 2027 New Year Honours for services to public health〉, Open Government Licence v3.0; summarised by TransBrief",
         "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: GOV.UK〈Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory〉, Open Government Licence v3.0; summarised by TransBrief",
-        "author": "Foreign, Commonwealth & Development Office"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2026-12-31-10",
-      "sourceIndex": 10,
-      "sourceId": "mof_jp",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
-      "zone": "international",
-      "importance": 3,
-      "impact": {
-        "kind": "indirect",
-        "zh": "日圓匯率透過進口物價與出口競爭力傳導到台灣：日本是台灣重要進口來源與出口競爭對手，日本官方是否進場干預匯市，影響日圓走勢，進而牽動台灣的進口成本、赴日旅遊與採購成本，以及出口業者的價格競爭。",
-        "en": "The yen transmits to Taiwan through import prices and export competitiveness: Japan is a major import source and export rival for Taiwan, and whether Japanese authorities intervene in the currency market affects the yen's course, which in turn bears on Taiwan's import costs, travel and purchasing costs in Japan, and exporters' price competitiveness.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T18:00:00+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "日本財務省公布11月底至12月底外匯干預金額為零 期間未進場干預匯市",
-        "en": "Japan's Finance Ministry Reports Zero Yen Intervention from Late November to Late December"
-      },
-      "summary": {
-        "zh": "日本財務省12月30日公布，2026年11月27日至12月28日期間，日本的外匯干預操作總額為0日圓，顯示日本當局在這段期間並未進場買賣外匯干預匯市。這項每月公布的數據，是市場判斷日本政府是否出手阻貶日圓或抑制匯率過度波動的重要依據。",
-        "en": "Japan's Ministry of Finance announced on December 30 that the total amount of its foreign-exchange intervention operations from November 27 to December 28, 2026 was zero yen, showing that Japanese authorities did not buy or sell foreign exchange to intervene in the market during the period. The monthly disclosure is a key reference markets use to judge whether the Japanese government has stepped in to resist yen depreciation or curb excessive currency moves."
-      },
-      "content": {
-        "zh": "日本財務省12月30日公布每月外匯干預實績：2026年11月27日至12月28日期間，外匯干預操作總額為0日圓。換言之，在市場持續關注日圓匯率走勢的這段期間，日本當局並未實際進場干預匯市。日本財務省按月公布干預金額，實際干預通常由日本銀行依財務省指示執行，金額大小被視為日本政府對匯率水準容忍度的訊號。\n\n這次公布延續近期「零干預」的紀錄，顯示日本當局傾向以口頭警告與利率政策因應匯率波動，而非直接進場買賣日圓。對市場而言，零干預意味著日圓走勢短期內仍主要由美日利差與市場預期主導；後續日本財務省是否改變作法，將視日圓貶值速度與物價壓力而定，市場將持續緊盯下一次每月公布與日本銀行政策動向。",
-        "en": "Japan's Ministry of Finance published its monthly intervention results on December 30: total foreign-exchange intervention from November 27 to December 28, 2026 was zero yen. In other words, during a period when markets have closely watched the yen, Japanese authorities did not actually intervene in the currency market. The ministry publishes intervention amounts monthly; actual operations are normally executed by the Bank of Japan on the ministry's instruction, and the size is read as a signal of the government's tolerance for the exchange-rate level.\n\nThe release continues a recent run of zero-intervention readings, indicating the authorities prefer verbal warnings and interest-rate policy to direct yen buying or selling in response to currency moves. For markets, zero intervention means the yen's course in the near term remains driven mainly by the US–Japan rate gap and market expectations; whether the ministry changes approach will depend on the pace of yen weakness and price pressures, and markets will keep watching the next monthly release and Bank of Japan policy signals."
-      },
-      "source": {
-        "id": "mof_jp",
-        "name": "日本財務省",
-        "zh": "日本財務省",
-        "en": "Ministry of Finance, Japan",
-        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
-        "publishedAt": "2026-12-30T18:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
-        "status": "verified",
-        "license": "Source: Ministry of Finance, Japan〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉, Public Data License 1.0 (Japanese Government Standard Terms of Use, compatible with CC BY 4.0); summarised by TransBrief",
-        "licenseUrl": "https://www.mof.go.jp/english/notice.htm",
-        "attribution": "Source: Ministry of Finance, Japan〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉, Public Data License 1.0 (Japanese Government Standard Terms of Use, compatible with CC BY 4.0); summarised by TransBrief",
+        "attribution": "Source: GOV.UK〈MHRA colleague recognised in 2027 New Year Honours for services to public health〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
       "degraded": false,
@@ -1245,52 +1245,164 @@
       }
     },
     {
-      "id": "2026-12-31-11",
-      "sourceIndex": 11,
-      "sourceId": "govuk",
-      "region": "GB",
+      "id": "2026-12-31-9",
+      "sourceIndex": 23,
+      "sourceId": "eu_commission",
+      "region": "EU",
       "continent": "Europe",
-      "country": "United Kingdom",
-      "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
+      "country": "Belgium",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "台灣行政院甫於2026年12月通過國家都市林整體計畫草案並提出立法架構，英國以國家森林結合碳匯、空氣品質與社區綠地可近性的作法，透過造林與都市綠化政策的國際參照傳導，為台灣的碳匯與都市林政策提供量化規模與治理模式的對照。",
-        "en": "Taiwan's Executive Yuan in December 2026 adopted a draft national urban-forest plan and a legislative framework; the UK's use of a national forest to combine carbon sinks, air quality and community access to green space transmits through international policy reference for afforestation and urban greening, giving Taiwan's carbon-sink and urban-forest policies a comparison for scale and governance.",
+        "zh": "歐盟發布羅馬尼亞與保加利亞加入歐盟二十週年的事實報告，歐盟一體化與東擴進程對全球經貿版圖及區域穩定有宏觀影響，間接牽動台灣與歐盟整體的經貿與外交互動背景。",
+        "en": "The European Commission published factsheets marking the 20th anniversary of Romania and Bulgaria joining the EU. European integration trends broadly influence global trade frameworks, indirectly affecting Taiwan-EU relations.",
         "relevant": true
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-30T08:01:02+08:00",
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-30T07:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "英國投入750萬英鎊在東北部建第三座國家森林 面積上看600平方英里",
-        "en": "UK Commits £7.5 Million to a Third National Forest in the North East, Spanning up to 600 Square Miles"
+        "zh": "歐盟紀念羅馬尼亞與保加利亞入盟二十週年",
+        "en": "European Commission Marks 20 Years of EU Membership for Romania and Bulgaria"
       },
       "summary": {
-        "zh": "英國政府12月30日確認，將投入最高750萬英鎊，在英格蘭東北部打造英國第三座新國家森林，範圍涵蓋達勒姆、紐卡索、蓋茨黑德與桑德蘭等地，面積上看600平方英里。當地約180萬居民中，有七成居住在樹冠覆蓋率低於平均的社區；新森林由紐卡索市議會主導推動，預計2027年5月正式啟動、同年11月種下第一棵樹，目標包括碳匯、空氣品質與讓社區更容易親近綠地。",
-        "en": "The UK government confirmed on December 30 that it will commit up to £7.5 million to create England's third new national forest in the North East, covering Durham, Newcastle, Gateshead and Sunderland and spanning up to 600 square miles. Of the area's roughly 1.8 million residents, 70% live in neighbourhoods with below-average tree canopy cover. Led by Newcastle City Council, the forest is to launch officially in May 2027 with the first tree planted in November 2027, aiming at carbon sequestration, air quality and easier community access to green space."
+        "zh": "歐洲委員會發布專題報告，紀念羅馬尼亞與保加利亞加入歐盟滿二十週年，回顧兩國在經濟與體制整合方面取得的成果。",
+        "en": "The European Commission issued factsheets celebrating the 20th anniversary of Romania and Bulgaria joining the European Union, highlighting integration milestones."
       },
       "content": {
-        "zh": "英國政府12月30日宣布，首相提出的「英國十年計畫」將在英格蘭東北部設置第三座新國家森林，政府承諾投入最高750萬英鎊。森林範圍涵蓋達勒姆、紐卡索、蓋茨黑德與桑德蘭等城鎮，面積上看600平方英里；當地約180萬居民中，七成住在樹冠覆蓋率低於平均的社區，部分地區也是全英社會弱勢程度最高的地區。環境大臣伊格爾表示，這座森林將成為東北部的標誌性地景，讓自然走進社區家門口。\n\n新森林由紐卡索市議會主導，夥同東北社區森林與大諾森伯蘭森林等夥伴推動，預計2027年5月正式啟動，並在2027年11月的植樹季種下第一棵樹；除新植數百萬棵樹，也將擴充與支援既有林地。政府表示，森林將帶來碳匯、棲地連結、生物多樣性與局部空氣品質改善等公共效益，並在鄉村地區與農民合作，以獎勵方式把造林與農林混作納入農場經營，讓增加綠地不必犧牲糧食生產。",
-        "en": "The UK government announced on December 30 that, under the Prime Minister's 10 Year Plan for Britain, a third new national forest will be created in the North East of England with up to £7.5 million of government funding. The forest will span up to 600 square miles across towns and cities including Durham, Newcastle, Gateshead and Sunderland; of the area's roughly 1.8 million residents, 70% live in neighbourhoods with below-average tree canopy cover, and parts of the area have some of the highest levels of social deprivation in the country. Environment Secretary Angela Eagle said the forest will become an iconic landmark in the North East and bring nature to communities' doorsteps.\n\nThe new forest will be led by Newcastle City Council working with the North East Community Forest, the Great Northumberland Forest and other partners; it will officially launch in May 2027 and plant its first tree at the start of the November 2027 planting season. Alongside planting millions of new trees, existing woodlands will be expanded and supported. The government said the forest will deliver public goods including carbon sequestration, habitat connectivity, biodiversity and local air-quality improvements, and that in rural areas it will work with farmers and landowners, using incentives to integrate woodland creation and agroforestry into farm businesses without compromising food production."
+        "zh": "歐洲委員會近日發布系列事實報告，紀念羅馬尼亞與保加利亞加入歐洲聯盟滿二十週年。報告詳細回顧了兩國自2007年入盟以來，在推動民主改革、促進經濟發展以及加強區域基礎設施整合方面所獲得的顯著進展與挑戰。 這兩個東歐國家的成功融入，不僅擴大了歐盟的單一市場規模，也強化了歐洲大陸的整體穩定與安全。歐盟未來將持續透過各項政策支持其深化改革，確保區域經濟的均衡發展與長期繁榮。",
+        "en": "The European Commission published factsheets marking the 20th anniversary of Romania and Bulgaria's accession to the European Union. The reports review the two nations' progress in democratic reform, economic development, and institutional integration since joining in 2007, highlighting their roles within the broader European framework."
       },
       "source": {
-        "id": "govuk",
-        "name": "英國政府",
-        "zh": "英國政府",
-        "en": "United Kingdom Government",
-        "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
-        "publishedAt": "2026-12-30T08:01:02+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "eu_commission",
+        "name": "European Commission",
+        "zh": "歐盟執委會",
+        "en": "European Commission",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "Source: GOV.UK〈Government confirms £7.5m for new national forest in North East〉, Open Government Licence v3.0; summarised by TransBrief",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: GOV.UK〈Government confirms £7.5m for new national forest in North East〉, Open Government Licence v3.0; summarised by TransBrief",
-        "author": "Department for Environment, Food & Rural Affairs"
+        "license": "來源：European Commission〈Factsheet on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+        "attribution": "來源：European Commission〈Factsheet on the 20th anniversary of Romania's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-10",
+      "sourceIndex": 29,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "New Zealand",
+      "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "紐西蘭政府公布新年榮譽名單與國內基建合約，屬於紐西蘭內政與地方施政，與台灣無直接關聯。",
+        "en": "The New Zealand government announced its New Year Honours and local infrastructure contracts. These are domestic policy and administrative matters with no direct connection to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-30T23:59:05+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "紐西蘭總理祝賀新年榮譽名單得主",
+        "en": "New Zealand Prime Minister Congratulates New Year Honours Recipients"
+      },
+      "summary": {
+        "zh": "紐西蘭總理公開祝賀新一年度榮譽名單的獲得者，肯定各界人士在體育、商業、慈善及社群服務中的傑出貢獻。",
+        "en": "New Zealand's Prime Minister congratulated recipients of the 2027 New Year Honours list, praising their contributions across sports, business, and community service."
+      },
+      "content": {
+        "zh": "紐西蘭總理於近日發表聲明，公開祝賀新一年度榮譽名單的獲獎者。本次名單共表彰了一百八十二位在慈善、體育、商業及社區發展等領域有卓越表現的公民，其中包括多位獲頒爵士封號的傑出代表。總理表示，這些國民的無私奉獻與成就讓國家變得更美好。 除了公布榮譽名單外，紐西蘭政府近期亦積極推進多項國內交通與基礎設施升級計畫，透過優化工程採購與合約管理，降低行政與施工成本，以提升整體的經濟韌性與交通安全。",
+        "en": "New Zealand's Prime Minister issued a statement congratulating the recipients of the 2027 New Year Honours list. The awards acknowledge individuals for their contributions to philanthropy, sport, business, and community service. Meanwhile, the government continues to advance key domestic infrastructure and transport upgrade initiatives."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "紐西蘭政府",
+        "en": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/new-years-honours-recipients-congratulated",
+        "publishedAt": "2026-12-30T23:59:05+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈New Year’s Honours recipients congratulated〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-11",
+      "sourceIndex": 120,
+      "sourceId": "treasury",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://home.treasury.gov/news/press-releases/sb0723/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國財政部發布年度施政成效與金融監管規則，其美國聯邦財政政策與加密貨幣等合規架構將直接牽動全球資本市場流向及美元匯率，間接影響以美元計價的外貿與台灣金融市場表現。",
+        "en": "The U.S. Department of the Treasury released policy updates and regulatory frameworks. U.S. fiscal and financial policies significantly influence global capital flows and exchange rates, indirectly affecting Taiwan's financial markets and trade.",
+        "relevant": true
+      },
+      "taiwanScore": 2,
+      "publishedAt": "2026-12-30T08:00:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "美國財政部公布政策成果與法規更新",
+        "en": "U.S. Treasury Highlights Policy Achievements and Regulatory Updates"
+      },
+      "summary": {
+        "zh": "美國財政部近期發表年度施政總結，並持續發布針對財政法規、稅務合規及數位資產監管的各項重要準則。",
+        "en": "The U.S. Department of the Treasury released year-end updates regarding its policy achievements, tax administration rules, and regulatory frameworks for financial markets."
+      },
+      "content": {
+        "zh": "美國財政部近日發表了一系列關於推動財政政策與經濟管理的年度成果報告，並同步就稅務申報、財政贊助安排及數位資產監管發布了多項最終規則與修訂草案。這些政策旨在加強聯邦財政透明度，防範稅收抵免濫用，並為新興金融市場提供明確的法規指引。 隨著各項財政與稅務新規的落實，美國政府持續透過法規調整來強化國內經濟安全與市場秩序。這些舉措不僅對美國本土金融體系產生深遠影響，也透過全球資本流動與匯率變動，間接牽動國際金融市場的走向。",
+        "en": "The U.S. Department of the Treasury released comprehensive summaries of its policy achievements alongside new proposed and final regulations covering tax reporting, fiscal sponsorships, and digital asset oversight. These measures aim to enhance financial transparency, prevent regulatory abuse, and provide clearer guidance for domestic and international markets."
+      },
+      "source": {
+        "id": "treasury",
+        "name": "美國財政部",
+        "zh": "美國財政部",
+        "en": "U.S. Department of the Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0723/",
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: 美國財政部〈Treasury Delivers Under President Trump〉; summarised by TransBrief, not endorsed by 美國財政部",
+        "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices",
+        "attribution": "Source: 美國財政部〈Treasury Delivers Under President Trump〉; summarised by TransBrief, not endorsed by 美國財政部",
+        "author": ""
       },
       "degraded": false,
       "fromStockpile": false,
@@ -1302,50 +1414,162 @@
     },
     {
       "id": "2026-12-31-12",
-      "sourceIndex": 12,
-      "sourceId": "treasury",
+      "sourceIndex": 159,
+      "sourceId": "bpa",
+      "region": "DE",
+      "continent": "Europe",
+      "country": "Germany",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
+      "zone": "international",
+      "importance": 5,
+      "impact": {
+        "kind": "indirect",
+        "zh": "烏克蘭停火協議若能緩解地緣政治緊張，有助於穩定全球能源與原物料價格，間接降低台灣輸入性通膨壓力。",
+        "en": "A ceasefire in Ukraine could stabilize global energy and commodity prices, indirectly reducing Taiwan's imported inflation pressure.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-24T16:15:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美歐多國呼籲烏克蘭實現全面停火",
+        "en": "US and European Leaders Call for Full Ceasefire in Ukraine"
+      },
+      "summary": {
+        "zh": "法國、德國、英國及歐盟領袖共同呼籲烏克蘭實現全面停火，以結束俄羅斯對基礎設施的攻擊。",
+        "en": "Leaders from France, Germany, the UK, and the EU call for a full ceasefire in Ukraine to end Russian strikes on infrastructure."
+      },
+      "content": {
+        "zh": "法國總統、德國總理、義大利總理、波蘭總理、英國首相以及歐盟理事會與執委會主席發表聯合聲明，對美國總統川普宣布的烏克蘭節日停火表示歡迎。聲明指出，這些停火時段應成為邁向更永久和平的契機，呼籲俄羅斯停止對烏克蘭平民及能源、水利基礎設施的攻擊。各國領袖重申對烏克蘭人民的團結與支持，並強調目前是推動全面且持續停火的關鍵時刻，期望能藉此結束戰事帶來的嚴重人道危機與基礎設施破壞。",
+        "en": "Leaders from France, Germany, Italy, Poland, the UK, and the EU issued a joint statement welcoming the holiday ceasefires in Ukraine announced by President Trump. The statement emphasizes that these pauses should serve as a unique opportunity to move toward a more permanent peace. The leaders called for an end to the appalling Russian strikes that have targeted Ukrainian civilians and critical energy and water infrastructure. Reaffirming their solidarity with the Ukrainian people, the leaders urged for the establishment of a full and continuous ceasefire on land and in the air, aiming to resolve the ongoing conflict and mitigate the humanitarian crisis caused by the war."
+      },
+      "source": {
+        "id": "bpa",
+        "name": "德國聯邦政府",
+        "zh": "德國聯邦政府",
+        "en": "Federal Government of Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
+        "publishedAt": "2026-12-24T16:15:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: 德國聯邦政府〈Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+        "attribution": "Source: 德國聯邦政府〈Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-13",
+      "sourceIndex": 161,
+      "sourceId": "bpa",
+      "region": "DE",
+      "continent": "Europe",
+      "country": "Germany",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "德國強制串流平台投資在地影視，可能促使全球串流業者調整內容預算配置，間接影響台灣影視產業的國際合作機會。",
+        "en": "Germany's mandate for streaming platforms to invest in local content may force global streamers to adjust budget allocations, indirectly affecting Taiwan's international film collaboration opportunities.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-18T00:05:15+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "德國立法強制串流平台投資影視產業",
+        "en": "Germany Passes Law Requiring Streaming Platforms to Invest in Film Industry"
+      },
+      "summary": {
+        "zh": "德國聯邦議會通過新法，強制Netflix等串流平台與電視台投資德國及歐洲影視製作。",
+        "en": "The German Bundestag passed a law requiring streaming services and TV stations to invest in German and European film productions."
+      },
+      "content": {
+        "zh": "德國聯邦議會正式通過《媒體服務投資義務法》,規定串流平台與電視台自明年起，必須對德國及歐洲的影視製作進行合理投資。政府預計未來五年內，此舉將帶動數百億歐元的產業投資。此外，德國政府在2027年亦大幅提升經濟電影補助金至每年2億歐元以上。媒體國務部長魏默表示，這項政策將啟動德國影視產業的「電影助推器」，預期能顯著提升德國影視作品的國際競爭力與產量。",
+        "en": "The German Bundestag has officially passed the Media Services Investment Obligation Act, requiring streaming services and television broadcasters to make reasonable investments in German and European film productions starting next year. The federal government expects this measure to generate tens of billions of euros in investment over the next five years. Additionally, the government has significantly increased its economic film subsidies to over 200 million euros annually for 2027. Media Minister of State Wolfram Weimer stated that this policy will ignite the next stage of the 'film booster,' which is expected to significantly enhance the international competitiveness and output of the German film industry."
+      },
+      "source": {
+        "id": "bpa",
+        "name": "德國聯邦政府",
+        "zh": "德國聯邦政府",
+        "en": "Federal Government of Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450",
+        "publishedAt": "2026-12-18T00:05:15+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
+        "status": "verified",
+        "license": "Source: 德國聯邦政府〈Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwarten Milliardeninvestitionen“〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+        "attribution": "Source: 德國聯邦政府〈Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwarten Milliardeninvestitionen“〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2026-12-31-14",
+      "sourceIndex": 13,
+      "sourceId": "dol",
       "region": "US",
       "continent": "North America",
-      "country": "United States",
-      "url": "https://home.treasury.gov/news/press-releases/sb0722/",
+      "country": "Mexico",
+      "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
       "zone": "international",
       "importance": 3,
       "impact": {
-        "kind": "none",
-        "zh": "這是美國國內非營利組織稅務申報制度的技術性調整，與台灣之間沒有具體的經濟或產業傳導路徑，本則不附台灣影響。",
-        "en": "This is a technical change to US domestic nonprofit tax-reporting rules with no concrete economic or industrial transmission path to Taiwan, so no Taiwan impact is attached to this item.",
-        "relevant": false
+        "kind": "indirect",
+        "zh": "美國針對墨西哥製造業勞權調查，可能影響供應鏈穩定性，台灣在墨西哥設廠的企業需留意當地勞動法規變動風險。",
+        "en": "US investigations into labor rights in Mexican manufacturing could affect supply chain stability; Taiwanese firms with plants in Mexico should monitor local labor regulation risks.",
+        "relevant": true
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-29T08:00:00+08:00",
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-30T20:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "美國財政部與國稅局提新制 要求慈善組織申報財政贊助安排強化透明",
-        "en": "US Treasury and IRS Propose Reporting Rules for Charities' Fiscal Sponsorship Arrangements"
+        "zh": "美墨加協定委員會調查墨西哥飲料廠勞權違規",
+        "en": "US-Mexico-Canada Agreement Committee Investigates Labor Violations at Mexican Beverage Plant"
       },
       "summary": {
-        "zh": "美國財政部與國稅局12月29日提出法規草案，要求擔任「財政贊助者」的公益慈善組織，在年度資訊申報表中逐項申報其財政贊助安排。財政部估計全美約有1,000家財政贊助機構；新制預定先就2026年起的稅務年度要求有限度申報，2027年起的稅務年度須以新附表完整申報，目的是提高捐款流向的透明度，防止免稅身分被用來掩蓋詐欺與濫用。",
-        "en": "The US Department of the Treasury and the Internal Revenue Service issued proposed regulations on December 29 that would require public charities serving as fiscal sponsors to report each fiscal sponsorship arrangement on their annual information returns. The Treasury estimates there are about 1,000 fiscal sponsors in the United States; limited reporting would begin for tax years starting in 2026, with full reporting on a new schedule for tax years beginning in 2027, aiming to improve transparency over donated funds and prevent tax-exempt status being used to conceal fraud and abuse."
+        "zh": "美國勞工部與貿易代表署要求墨西哥政府調查飲料製造商Jugomex的勞工權益違規指控。",
+        "en": "The US Department of Labor and USTR requested the Mexican government to investigate alleged labor rights violations at Jugomex."
       },
       "content": {
-        "zh": "美國財政部與國稅局12月29日發布法規草案。所謂財政贊助，是指公益慈善組織代為接收與管理善款、支持由他人發起執行的慈善計畫；現行年度資訊申報（Form 990）並未要求贊助機構逐項揭露每件贊助安排。草案要求贊助機構在申報表中申報有限度的資訊，包括贊助計畫的用途與資金流向；由於Form 990資訊原則上可供公眾查閱，新制將讓捐款人與社會大眾更清楚免稅組織如何運用善款支持其他計畫。\n\n財政部長貝森特表示，公共資金與免稅身分需要公共問責，新制有助防止非營利身分被用來促成或掩蓋詐欺、濫用與非法極端活動。國稅局表示，草案同時協助主管機關掌握財政贊助活動的規模，包括美國境外的活動與補助，評估不合規風險並配置查核資源。若草案定案，2026年起稅務年度先採有限度申報並可使用簡化格式，2027年起的稅務年度則須以新附表P完整申報。",
-        "en": "The US Treasury and the IRS released proposed regulations on December 29. Fiscal sponsorship is an arrangement in which a public charity receives and administers funds for charitable projects carried out by others; current annual information returns (Form 990) do not require sponsors to identify each arrangement separately. The proposal would require sponsors to report a limited set of information for each sponsored project, including its purpose and how funds are used; because Form 990 information is generally open to public inspection, the rules would give donors and the public a better view of how tax-exempt organisations use donated funds to support other projects.\n\nTreasury Secretary Scott Bessent said public money and tax-exempt status demand public accountability, and that the rules help prevent nonprofit status from being used to enable or conceal fraud, abuse and illegal extremist activity. The IRS said the proposal also helps authorities understand the scope of fiscal sponsorship activity, including grants and activities outside the United States, assess noncompliance risks and allocate examination resources. If finalised as proposed, limited reporting using a streamlined format would apply to tax years beginning in 2026, with full reporting on the new Schedule P required for tax years beginning in 2027 or later."
+        "zh": "美國與墨西哥、加拿大協定(USMCA)下的跨部會勞工監測與執行委員會，正式要求墨西哥政府針對飲料製造商Jugomex S.A. de C.V.進行調查。該公司位於墨西哥埃卡特佩克，主要生產並出口飲料至美國市場。美國勞工部與貿易代表署共同主持該委員會，旨在識別並解決海外勞工權益受損問題，防止不公平競爭的商品進入美國市場，確保全球貿易對美國勞工而言具備公平競爭環境。",
+        "en": "The Interagency Labor Committee for Monitoring and Enforcement under the US-Mexico-Canada Agreement has called on the Mexican government to investigate alleged labor rights violations at Jugomex S.A. de C.V., a beverage producer in Ecatepec de Morelos, Mexico. The company manufactures, packages, and exports beverages to the US. The US Department of Labor and the US Trade Representative co-chair the committee, which aims to identify and address labor abuses abroad. This initiative is intended to keep goods produced through unfair competition out of US markets and ensure fair global competition for American workers."
       },
       "source": {
-        "id": "treasury",
-        "name": "美國財政部",
-        "zh": "美國財政部",
-        "en": "U.S. Department of the Treasury",
-        "url": "https://home.treasury.gov/news/press-releases/sb0722/",
-        "publishedAt": "2026-12-29T08:00:00+08:00",
-        "accessedAt": "2026-12-31T07:00:00+08:00",
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+        "publishedAt": "2026-12-30T20:00:00+08:00",
+        "accessedAt": "2026-12-31T11:19:06+08:00",
         "status": "verified",
-        "license": "Source: U.S. Department of the Treasury〈Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
-        "licenseUrl": "https://home.treasury.gov/subfooter/site-policies-and-notices",
-        "attribution": "Source: U.S. Department of the Treasury〈Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements〉, public domain (17 U.S.C. §105; third-party material excepted); summarised by TransBrief",
+        "license": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
         "author": ""
       },
       "degraded": false,
@@ -1358,24 +1582,103 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】德國政府就美國空襲古巴表示，目前尚無足夠證據認定軍事介入符合國際法，並以《聯合國憲章》的禁止武力原則為衡量標準；繼歐盟呼籲降溫、英國表示未見國際法依據之後，歐洲主要盟國的法律保留透過聯合國外交與盟友一致性傳導，影響台灣研判美國盟友承諾與台海情勢的參照框架。英國就蘇丹快速支援部隊越境攻勢呼籲停火與停止外部支援，則屬人道與區域穩定議題，與台灣無具體傳導路徑。",
-    "energy": "本版未刊登新的國內能源價格調整；國內方面，經濟部公布再生能源裝置容量達2,518萬瓩、深度節能累計節電164.93億度，並以家電補助、公民電廠與產業儲能補助擴大分散式電源，關係全台家庭與企業的用電成本與供電韌性。",
-    "finance": "【直接影響】投審會核准輝達以15億元增資台灣子公司，緯創、鴻海等台廠赴美投資人工智慧伺服器產能約13億8,800萬美元，牽動台灣供應鏈布局；台灣與新加坡租稅協定新約2027年元旦起適用，影響與星國有往來的企業與個人。【間接影響】日本財務省公布11月底至12月底外匯干預金額為零，日圓走勢透過進口物價與出口競爭傳導至台灣；美國財政部與國稅局的慈善財政贊助申報草案屬美國國內稅制調整，與台灣無具體傳導路徑。",
-    "tech": "【直接影響】輝達增資深化在台布局、台廠人工智慧伺服器產能外移與留台並進，牽動台灣科技業的訂單、研發與人力配置；國內健保電子處方箋擴大推動，則是醫療數位轉型的具體進展，就醫民眾可持手機至社區藥局掃碼領藥。",
-    "conclusion": "本版國際線以古巴後續與匯率、稅制為主軸：歐洲盟國對動武合法性的保留值得持續追蹤，日本零干預與臺星租稅新約直接關係台灣的成本與企業布局；國內線則聚焦連假疏運安全、道安目標未達標與能源韌性數字，皆為跨年期間與民眾最切身的變化。"
+    "security": "【間接影響】烏克蘭停火協議若能緩解地緣政治緊張，有助於穩定全球能源與原物料價格，間接降低台灣輸入性通膨壓力。",
+    "energy": "【間接影響】「經濟部推動節能與分散供電 強化我國整體能源韌性」與能源供應和物價有關，（經濟部能源署積極推動深度節能、自主分散式電力與儲能三大政策，擴大再生能源與提升電力系統韌性。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「發布2026中小企業白皮書 驅動我國經濟成長關鍵力量」涉及貿易與市場動向，（經濟部發布中小企業白皮書，顯示中小企業家數突破一百七十三萬家，撐起國內近八成就業機會。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】「觀光署智慧旅服生態系獲政府服務獎 順應人工智慧潮流讓世界看見台灣」關係到科技與供應鏈布局，（交通部觀光署以數位驅動的智慧旅服生態系榮獲第9屆政府服務獎，整合跨部會資源供全球人工智慧優先取用。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "國際地緣政治與勞動法規變動為主要觀察點，對台灣影響多屬間接，需持續關注全球供應鏈穩定性。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] Germany said it has no sufficient evidence that the US strike on Cuba complies with international law and takes the UN Charter's prohibition of force as its yardstick; following the EU's call for de-escalation and the UK's statement that it saw no legal basis, major European allies' legal reservations transmit through UN diplomacy and allied cohesion to the frame Taiwan uses to judge US allied commitments and the cross-strait situation. The UK's call over the RSF offensive into Sudan concerns humanitarian and regional stability, with no concrete transmission path to Taiwan.",
-    "energy": "This edition carries no new domestic energy price adjustment. Domestically, the Ministry of Economic Affairs reported installed renewable capacity of 25.18 gigawatts and cumulative deep energy savings of 16.493 billion kilowatt-hours, expanding distributed power through appliance subsidies, citizen power plants and industrial storage subsidies, which bear on electricity costs and supply resilience for households and businesses.",
-    "finance": "[Direct impact] The Investment Commission approved NVIDIA's NT$1.5 billion capital increase in Taiwan and about US$1.388 billion of US-bound AI server investment by Wistron, Foxconn and others, shaping Taiwan's supply-chain layout; the new Taiwan–Singapore tax agreement applies from January 1, 2027, affecting businesses and individuals dealing with Singapore. [Indirect impact] Japan's zero foreign-exchange intervention for late November to late December transmits to Taiwan through import prices and export competition via the yen; the US Treasury and IRS fiscal-sponsorship reporting proposal is a domestic US tax adjustment with no concrete path to Taiwan.",
-    "tech": "[Direct impact] NVIDIA's deeper Taiwan investment, alongside Taiwanese AI server capacity moving to the US while research stays in Taiwan, affects orders, research and staffing in Taiwan's technology sector; the expansion of NHI electronic prescriptions is concrete progress in digital healthcare, letting patients collect medicine at community pharmacies by phone scan.",
-    "conclusion": "This edition's international line centres on the Cuba follow-up, currencies and tax rules: European allies' legal reservations over the use of force merit continued tracking, while Japan's zero intervention and the new Taiwan–Singapore tax agreement bear directly on Taiwan's costs and corporate planning. The domestic line focuses on holiday transport safety, missed road-safety targets and energy-resilience figures — the changes closest to daily life over the New Year period."
+    "security": "[Indirect impact] A ceasefire in Ukraine could stabilize global energy and commodity prices, indirectly reducing Taiwan's imported inflation pressure.",
+    "energy": "[Indirect impact] No news directly affects Taiwan's energy supply or prices.",
+    "finance": "[Indirect impact] This edition's story \"Release of the 2026 White Paper on SMEs Highlighting Key Drivers of Economic Growth\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"Tourism Administration's Smart Travel Service Ecosystem Wins Government Service Award\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "Geopolitical and labor regulation changes are the primary focus, with mostly indirect impacts on Taiwan; global supply chain stability remains key."
   },
-  "editionSize": "focused",
   "degradedUsed": false,
   "degradedCount": 0,
   "degradedNote": "",
+  "editionRecord": {
+    "date": "2026-12-31",
+    "slot": "12:00",
+    "updatedAt": "2026-12-31T11:19:06+08:00",
+    "sourceOk": 0,
+    "sourceTotal": 0,
+    "poolTaiwan": 44,
+    "poolInternational": 118,
+    "selectedTaiwan": 7,
+    "selectedInternational": 7,
+    "selectedTotal": 14,
+    "sevenPlusSeven": true,
+    "editionSize": "full",
+    "generationMode": "normal",
+    "degradedCount": 0,
+    "fallbackCount": 0,
+    "geminiCalls": 3,
+    "gemini429": 0,
+    "gemini503": 0,
+    "durationSeconds": 33.9,
+    "duplicatesBlocked": 0,
+    "eventUpdates": 0,
+    "linksOk": 14,
+    "linksTotal": 14,
+    "summaryQuality": "未抽查",
+    "mobileChecked": "未驗證",
+    "voiceChecked": "未驗證",
+    "published": true,
+    "keptPrevious": false,
+    "problems": [],
+    "stockpileUsed": 0,
+    "stockpileStoryIds": []
+  },
+  "distribution": {
+    "degraded": false,
+    "socialAutoPost": true,
+    "shortsAutoMake": true,
+    "reason": ""
+  },
+  "quota": {
+    "geminiCalls": 3,
+    "errors429": 0,
+    "errors503": 0,
+    "retryCapPerStory": 2,
+    "paidRisk": false
+  },
+  "scheduleSlots": [
+    {
+      "slot": "07:00",
+      "fetch": "06:13",
+      "retry": [
+        "07:17",
+        "07:47"
+      ]
+    },
+    {
+      "slot": "12:00",
+      "fetch": "11:13",
+      "retry": [
+        "12:17",
+        "12:47"
+      ]
+    },
+    {
+      "slot": "18:00",
+      "fetch": "17:13",
+      "retry": [
+        "18:17",
+        "18:47"
+      ]
+    }
+  ],
   "fallbackUsed": false,
   "fallbackCount": 0,
-  "fallbackNote": "本版為07:00版人工選稿：今晨 GitHub Actions 佇列卡死，預備程序多次執行均卡住、無待切換稿件，正式站停留在12月30日18:00版，依三版必出原則由 Muse 人工選稿頂上。12則均為逐條開啟原文驗證後首次刊登（台灣區7則、國際區5則），未使用歷史版次補位或常青庫存；國際區5則中3則附具體台灣影響路徑、2則經研判無具體傳導路徑而依站規隱藏影響欄。德國聯邦政府就美國空襲古巴的表態為未結追蹤線的後續發展，僅刊登新進展。"
+  "editionPath": "normal",
+  "reselectionUsed": false,
+  "reselectionSwappedOut": [],
+  "reselectionSwappedIn": [],
+  "editionSize": "full",
+  "stockpileUsed": 0,
+  "stockpileStoryIds": [],
+  "fallbackNote": "本版 14 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。",
+  "dailyTrialReport": "# TransBrief 試運日報 2026-12-31\n\n- 版次：1 版，成功發布 1 版，保留上一版 0 版\n- 生成模式：normal 1 版；降級則數合計 0\n- Gemini：呼叫 3 次，429 共 0 次，503 共 0 次\n- 跨版重複擋下 0 則，事件更新放行 0 則\n\n| 版次 | 來源成功 | 候選池 台/國 | 選出 台/國 | 模式 | 降級 | 連結 | 耗時秒 |\n|---|---|---|---|---|---|---|---|\n| 12:00 | 0/0 | 44/118 | 7/7 | normal | 0 | 14/14 | 33.9 |\n\n## 問題\n- 無記錄問題（品質/手機/語音抽查狀態見每版記錄）\n\n## 抽查狀態\n- 12:00：摘要品質 未抽查；手機版 未驗證；語音 未驗證\n"
 }
