@@ -958,5 +958,645 @@
       }
     },
     "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-2",
+      "sourceIndex": 10,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
+      "zone": "taiwan",
+      "importance": 5,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全臺300萬名0至18歲兒童與少年家庭，自2027年1月4日起開放線上申請每月5000元成長津貼。",
+        "en": "Affects families of over 3 million children aged zero to eighteen in Taiwan, with online applications for monthly allowances starting January 4, 2027.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T14:30:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "0至18歲兒少成長津貼1月4日起開放線上申請",
+        "en": "Online Applications for Child Growth Allowance Open on January 4"
+      },
+      "summary": {
+        "zh": "衛福部推動0至18歲兒少成長津貼，每人每月發放5000元，預計116年1月4日起分流開放線上申請。",
+        "en": "The Ministry of Health and Welfare launches the NT$5000 monthly child growth allowance for residents aged 0 to 18."
+      },
+      "content": {
+        "zh": "為落實國家希望工程與家庭支持政策，衛生福利部推出0至18歲兒少成長津貼，提供符合資格的兒童與少年每人每月新臺幣5,000元補助。此項津貼不排富、不排擠現有福利，並採現金與專戶雙軌制。未滿6歲者全數發給現金，滿6歲至18歲者則半數發放現金、半數提撥至專戶，累積至成年可獲得可觀之經濟基礎，預計受益人數超過300萬人。 成長津貼第一階段將於2027年1月4日上午10時起開放線上申請，首週依身分證尾數進行分流,1月9日起全面開放，後續並將提供臨櫃申辦服務。政府呼籲家長屆時透過官方網站申辦，並提醒民眾注意防詐宣導，確保各項育兒支持措施能實際減輕家庭經濟負擔，共同投資臺灣的未來世代。",
+        "en": "To implement national family support strategies, the Ministry of Health and Welfare has introduced a monthly growth allowance of NT$5000 for children and adolescents aged zero to eighteen. The program features a dual cash and savings account mechanism without income restrictions, benefiting over 3 million individuals. Online applications open on January 4, 2027, with identity number-based traffic sorting for the first week. The initiative aims to ease family financial burdens and invest in the future development of the younger generation."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
+        "publishedAt": "2026-12-31T14:30:00+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2026）〈0-18歲兒少成長津貼1/4起可線上申請 首週依「身分證尾數」分流 1/9起全面開放〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2026）〈0-18歲兒少成長津貼1/4起可線上申請 首週依「身分證尾數」分流 1/9起全面開放〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-3",
+      "sourceIndex": 5,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=9af79f6c-d4a1-47d2-90b0-df7ab0d1bff0",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響元旦連假期間搭機返鄉與出遊旅客，交通部已啟動疏運ABC計畫並視天候狀況機動調整航班。",
+        "en": "Affects holiday travelers during the New Year weekend; the Ministry of Transport has initiated contingency plans for flight adjustments.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "交通部次長林國顯視察松山機場元旦疏運",
+        "en": "MOTC Inspects Songshan Airport New Year Transport Operations"
+      },
+      "summary": {
+        "zh": "交通部次長林國顯視察松山機場元旦疏運狀況，呼籲旅客留意天候變化並妥善規劃行程。",
+        "en": "Deputy Minister of Transportation Lin Kuo-hsien inspected holiday transport operations at Songshan Airport, urging travelers to monitor weather conditions."
+      },
+      "content": {
+        "zh": "元旦連假疏運首日，交通部次長林國顯前往松山機場關心疏運狀況，並要求民航局做好各項整備工作，視天候與旅運需求啟動疏運應變計畫。民航局已協調航空公司在連假期間增班，國內航線預計提供超過1,100架次航班，離島管制航線亦提供充裕座位，同時呼籲旅客留意氣象資訊與鋰電池攜帶規定，確保飛行安全與旅途順暢。 針對部分地區受天候不佳影響航班的情況，民航局與相關單位將持續掌握疏運情形並適時採取應變措施。交通部提醒購買特惠機票的旅客注意退票規定，並鼓勵民眾善用公共運輸工具，讓有限的空運資源發揮最大效益，確保元旦連假交通安全與秩序。",
+        "en": "On the first day of the New Year holiday transport period, Deputy Minister of Transportation Lin Kuo-hsien inspected operations at Songshan Airport. The Civil Aeronautics Administration has coordinated with airlines to increase flights, providing over 1100 domestic flights to meet travel demands. Officials urged passengers to pay close attention to weather forecasts and safety regulations regarding lithium batteries. Authorities remain prepared to adjust schedules dynamically to ensure safe and smooth holiday travels."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=9af79f6c-d4a1-47d2-90b0-df7ab0d1bff0",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2026）〈林國顯視察元旦連假疏運，籲旅客留意天候、妥善規劃行程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2026）〈林國顯視察元旦連假疏運，籲旅客留意天候、妥善規劃行程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-5",
+      "sourceIndex": 3,
+      "sourceId": "nstc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "臺灣",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/b07fbdb5-8748-493d-b8a4-4674cffb3282?l=CH&utm_source=rss",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "協助國內學研界參與國際合作計畫，透過駐外科技組彙整資訊提升台灣在全球科學研究的能見度。",
+        "en": "Assists domestic academic and research communities in participating in international cooperation projects, enhancing Taiwan's global scientific visibility through overseas tech offices.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T18:00:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "國科會提供最新國際合作徵案資訊 鼓勵國內學研界積極參與",
+        "en": "National Science and Technology Council Provides Latest International Project Call Information"
+      },
+      "summary": {
+        "zh": "國科會透過駐外科技組定期彙整國際合作方案資訊，提供國內學研人員規劃申請，促進跨國學術交流與科研發展。",
+        "en": "The NSTC regularly compiles international cooperation project information via overseas technology offices to encourage domestic researchers to apply and foster cross-border academic exchange."
+      },
+      "content": {
+        "zh": "為促進國內學人積極參與國際合作方案，國家科學 and 技術委員會透過駐外科技組定期蒐集並彙整轄區國家的國際徵案資訊。相關彙整訊息定期於委員會網站公布，供國內研究人員參酌規劃，並自行向國外受理機構遞案申請或加入國際研究團隊。此舉旨在降低跨國合作的資訊門檻，拓展台灣學研界在國際舞台的能見度與影響力。 國科會說明，各項徵案資訊均依據國外辦理機構公布內容為準，申請人若需了解細節可直接透過簡表連結洽詢窗口。此項定期彙整服務不僅便利學者掌握全球科研動態，也為台灣推動前瞻科技研發與國際人才交流奠定良好基礎，持續深化台灣與全球主要科技國家的夥伴關係。",
+        "en": "To encourage domestic scholars to participate in international cooperation initiatives, the National Science and Technology Council regularly compiles international call information gathered by overseas science and technology divisions. These summaries are published periodically on the council's website to help researchers plan applications or join international teams. This initiative aims to lower information barriers and expand the global visibility and influence of Taiwan's academic community. The council notes that applicants should refer directly to foreign organizing institutions for detailed guidelines. This regular compilation service facilitates global scientific awareness and lays a solid foundation for advanced technological R&D."
+      },
+      "source": {
+        "id": "nstc",
+        "name": "國家科學及技術委員會",
+        "zh": "國家科學及技術委員會",
+        "en": "National Science and Technology Council",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/b07fbdb5-8748-493d-b8a4-4674cffb3282?l=CH&utm_source=rss",
+        "publishedAt": "2026-12-31T18:00:00+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "資料來源：國家科學及技術委員會（2026）〈提供相關國家徵求國際合作方案(International Call for Projects) 資訊，歡迎參用。 115年12月31日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：國家科學及技術委員會（2026）〈提供相關國家徵求國際合作方案(International Call for Projects) 資訊，歡迎參用。 115年12月31日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20068"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-7",
+      "sourceIndex": 36,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=0b9ebed7-38a7-4d52-bcc6-3151e9550c45",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "元旦連假國道車潮湧現，建議用路人避開尖峰時段並善用替代道路。",
+        "en": "Heavy traffic expected on national highways during the New Year holiday; travelers are advised to avoid peak hours and use alternative routes.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "元旦連假國道疏運 高公局籲避開尖峰時段出發",
+        "en": "New Year Holiday Traffic: Highway Bureau Advises Avoiding Peak Travel Times"
+      },
+      "summary": {
+        "zh": "元旦連假國道車潮預計湧現，高公局建議用路人避開尖峰時段，並多利用公共運輸與替代道路。",
+        "en": "Heavy traffic is expected on national highways during the New Year holiday; the Highway Bureau advises travelers to avoid peak hours and use public transport."
+      },
+      "content": {
+        "zh": "元旦連續假期首日，高速公路局預估國道交通量將達平日的1.2倍，南向交通量更可能達到平日的1.3倍。為紓解車潮，高公局實施多項疏導措施，包括匝道封閉、單一費率及開放路肩等。高公局建議，西部國道南向用路人儘量於上午6時前或中午12時後出發，國5南向則建議於上午5時前或下午5時後出發。呼籲民眾出發前檢查車況，切勿疲勞駕駛，並多利用公共運輸，以確保行車順暢與安全。",
+        "en": "On the first day of the New Year holiday, the High Speed Rail and Highway Bureau estimates that national highway traffic will reach 1.2 times the daily average, with southbound traffic potentially reaching 1.3 times. To manage the congestion, the Bureau is implementing several measures, including ramp closures, single-rate tolling, and opening road shoulders. Travelers on western national highways are advised to depart before 6:00 AM or after 12:00 PM, while those heading south on National Highway 5 should aim for before 5:00 AM or after 5:00 PM. The Bureau urges the public to check vehicle conditions, avoid fatigue, and utilize public transportation to ensure a smooth and safe journey."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=0b9ebed7-38a7-4d52-bcc6-3151e9550c45",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2026）〈116年元旦連續假期高速公路交通疏導新聞稿115年12月31日18時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2026）〈116年元旦連續假期高速公路交通疏導新聞稿115年12月31日18時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-8",
+      "sourceIndex": 13,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "英國非法移民政策調整屬於歐洲區域性事務，與台灣無直接關聯。",
+        "en": "The adjustment of UK illegal immigration policy is a regional European matter and has no direct link to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T21:33:16+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "2026年英國小船偷渡人數創6年新低",
+        "en": "Small Boat Arrivals in the UK Reach 6-Year Low in 2026"
+      },
+      "summary": {
+        "zh": "英國政府宣布2026年經由小船抵達的非法移民人數較2025年下降38%,創下6年來最低紀錄。",
+        "en": "The UK government reported a 38% decrease in small boat arrivals in 2026 compared to 2025, marking the lowest level in six years."
+      },
+      "content": {
+        "zh": "英國政府於2026年底發布數據顯示,2026年經由小船橫渡英吉利海峽抵達英國的非法移民人數，較2025年大幅下降了38%。這是自2020年以來，該數據首次出現顯著回落，並創下過去6年來的最低水平。英國內政大臣將此成果歸功於近期與法國合作採取的全新海上戰術單位，該單位有效強化了邊境監控與攔截能力。 儘管非法移民人數有所下降，英國政府表示將持續與歐洲夥伴合作，以應對非法移民帶來的社會與安全挑戰。此次數據的改善被視為英國邊境管理政策的一大轉折點，政府計畫在2027年進一步擴大海上巡邏範圍，並加強與國際執法機構的情報共享，以徹底打擊非法人口販運網絡，維護邊境安全與社會秩序。",
+        "en": "The UK government reported that the number of illegal migrants arriving in the UK via small boats fell by 38% in 2026 compared to 2025. This figure represents the lowest level of arrivals in six years. The Home Secretary attributed this decline to the implementation of new maritime tactics and the deployment of a specialized unit in collaboration with French authorities, which has significantly enhanced border surveillance and interception capabilities.\n\nWhile the reduction is significant, the government remains committed to working with European partners to address the broader challenges posed by illegal migration. Plans for 2027 include expanding maritime patrols and strengthening intelligence sharing with international law enforcement agencies to dismantle human trafficking networks and maintain border security."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+        "publishedAt": "2026-12-31T21:33:16+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈2026 wraps with the lowest small boat arrivals in 6 years〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈2026 wraps with the lowest small boat arrivals in 6 years〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-9",
+      "sourceIndex": 17,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國失業救濟金數據反映美國勞動力市場狀況，間接影響全球經濟景氣與台灣出口需求。",
+        "en": "U.S. unemployment insurance data reflects the state of the U.S. labor market, indirectly affecting global economic conditions and export demand for Taiwan.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-31T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國勞工部發布每週失業救濟金申請報告",
+        "en": "U.S. Department of Labor Weekly Unemployment Insurance Claims Report"
+      },
+      "summary": {
+        "zh": "美國勞工部報告顯示，截至12月26日當週，初次申請失業救濟金人數為18.8萬人，較前一週增加6,000人。",
+        "en": "The U.S. Department of Labor reported that initial seasonally adjusted unemployment claims for the week ending December 26 were 188,000, an increase of 6,000."
+      },
+      "content": {
+        "zh": "美國勞工部於2026年12月31日發布最新的每週失業救濟金申請報告。數據顯示，截至2026年12月26日當週，經季節性調整後的初次申請失業救濟金人數為18.8萬人，較前一週修正後的18.2萬人增加了6,000人。此外,4週移動平均數為18.625萬人，較前一週的18.45萬人微幅上升。 儘管申請人數有所增加，但整體勞動力市場仍保持相對穩定的狀態。經濟學家分析指出，目前的數據波動仍在預期範圍內，反映出美國勞動力市場在經歷年底假期後的正常調整。這份報告是評估美國經濟健康狀況的重要指標之一，市場將持續關注後續的就業數據，以判斷美國聯準會未來的貨幣政策走向，並評估其對全球金融市場的潛在影響。",
+        "en": "The U.S. Department of Labor released its weekly unemployment insurance claims report on December 31, 2026. For the week ending December 26, the seasonally adjusted figure for initial claims was 188,000, an increase of 6,000 from the previous week's revised level of 182,000. The 4-week moving average was 186,250, an increase of 1,750 from the previous week's average of 184,500.\n\nDespite the slight increase, the labor market remains relatively stable. Economists note that the current fluctuations are within expected ranges, reflecting normal post-holiday adjustments. This report serves as a key indicator of U.S. economic health, and markets will continue to monitor employment data to gauge future Federal Reserve monetary policy and its potential impact on global financial markets."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231",
+        "publishedAt": "2026-12-31T20:00:00+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-10",
+      "sourceIndex": 27,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/professor-francis-livens-honoured-with-cbe-by-his-majesty-the-king",
+      "zone": "international",
+      "importance": 1,
+      "impact": {
+        "kind": "none",
+        "zh": "英國教授獲頒大英帝國司令勳章屬於英國國內表揚活動，與台灣無直接關聯。",
+        "en": "The awarding of a CBE to a British professor is a domestic UK recognition event and has no direct link to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T19:10:44+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "利文斯教授獲英王頒授大英帝國司令勳章",
+        "en": "Professor Francis Livens Honoured with CBE by His Majesty the King"
+      },
+      "summary": {
+        "zh": "核能除役管理局董事會成員利文斯教授，因其在專業領域的貢獻，獲英王頒授大英帝國司令勳章(CBE)。",
+        "en": "NDA Board Member Professor Francis Livens has been appointed a Commander of the Order of the British Empire (CBE) in the New Year’s Honours List."
+      },
+      "content": {
+        "zh": "英國政府於2026年12月31日宣布，核能除役管理局(NDA)董事會成員弗朗西斯·利文斯(Francis Livens)教授，在新年授勳名單中獲英王頒授大英帝國司令勳章(CBE)。此項榮譽旨在表彰利文斯教授在科學研究、核能管理及公共服務領域的傑出貢獻。 利文斯教授長期致力於核能安全與環境保護研究，並在推動英國核能設施除役計畫中發揮了關鍵作用。此次授勳不僅是對其個人學術成就的肯定，也凸顯了英國政府對於科學界與公共行政領域專業人才的重視。利文斯教授表示，這份榮譽屬於所有與他共同致力於核能安全與環境永續發展的團隊成員，未來他將持續投入相關領域的政策諮詢與研究工作。",
+        "en": "The UK government announced on December 31, 2026, that Professor Francis Livens, a board member of the Nuclear Decommissioning Authority (NDA), has been appointed a Commander of the Order of the British Empire (CBE) in the New Year’s Honours List. This honour recognizes his outstanding contributions to scientific research, nuclear management, and public service.\n\nProfessor Livens has long been dedicated to nuclear safety and environmental protection research, playing a key role in advancing the UK's nuclear decommissioning programs. This award not only acknowledges his academic achievements but also highlights the government's commitment to recognizing expertise in science and public administration. Professor Livens expressed that the honour belongs to his entire team, and he remains committed to his work in policy consultation and research."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/professor-francis-livens-honoured-with-cbe-by-his-majesty-the-king",
+        "publishedAt": "2026-12-31T19:10:44+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈Professor Francis Livens honoured with CBE by His Majesty the King〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Professor Francis Livens honoured with CBE by His Majesty the King〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-11",
+      "sourceIndex": 12,
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Asia",
+      "country": "尼泊爾",
+      "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "尼泊爾文學文化的保存與國際推廣屬於當地人文藝術發展範疇，對台灣無直接經濟、科技或安全影響。",
+        "en": "The preservation and international promotion of Nepali literature pertain to local cultural development and bear no direct impact on Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T04:36:11+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "專訪尼泊爾資深作家普拉賽 探討傳統文學的保存與國際傳播",
+        "en": "Exploring Nepali Literature: An Interview with Narendra Raj Prasai"
+      },
+      "summary": {
+        "zh": "知名尼泊爾作家兼文化工作者納倫德拉·拉伊·普拉賽接受專訪，強調守護南亞在地文學與推動國際認可的重要性。",
+        "en": "A prominent Nepali writer and cultural organizer discusses the significance of preserving Nepal's literary heritage and gaining broader international recognition."
+      },
+      "content": {
+        "zh": "南亞文學界近期關注在地文化的數位典藏與跨國推廣。知名尼泊爾作家、傳記作家兼文化推廣者納倫德拉·拉伊·普拉賽在近期的一場專訪中，深入分享了他長期投入文學創作與文化資產保存的心路歷程。他指出，在全球化浪潮與數位媒介的衝擊下，如何留存珍貴的本土歷史記憶與文學作品，已成為南亞國家文化永續發展的關鍵課題。 普拉賽在訪談中呼吁政府與民間組織應加強合作，不僅要為國內年輕一代建立完善的閱讀環境，更應透過翻譯與國際交流，讓尼泊爾獨特的文學面貌走向世界舞台。這類文化保存倡議反映了非西方國家在維護自身敘事權與歷史認同方面的持續努力。",
+        "en": "Literary circles in South Asia are increasingly focusing on the preservation and international dissemination of indigenous cultural heritage. In a recent interview, prominent Nepali writer, biographer, and cultural organizer Narendra Raj Prasai shared insights into his lifelong dedication to promoting Nepal's literary traditions. He emphasized that safeguarding local historical memory amid modern global influences is vital for cultural sustainability.\n\nDuring the discussion, Prasai highlighted the need for stronger collaboration between public institutions and civil society to support young readers and translate local works for global audiences. Such cultural initiatives reflect ongoing efforts by nations to maintain their historical identity and narrative voice on the international stage."
+      },
+      "source": {
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+        "publishedAt": "2027-01-01T04:36:11+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "來源：Sangita Swechcha／Global Voices〈Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Sangita Swechcha／Global Voices〈Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature〉，CC BY 3.0，經摘要改寫",
+        "author": "Sangita Swechcha"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-13",
+      "sourceIndex": 15,
+      "sourceId": "fsa",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "",
+      "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "",
+        "en": "",
+        "relevant": false
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "科技與供應鏈國際消息（英國食品標準局）(2026-12-31)",
+        "en": "Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds"
+      },
+      "summary": {
+        "zh": "本則為降級版：人工智慧服務未回應，依英國食品標準局原文標題與摘要整理，詳情請看原文。",
+        "en": "Physical contamination with Abrus precatorius seeds which makes it unsafe to eat..Products: Chiquilin XL Mixed Peppercorns Grinder."
+      },
+      "content": {
+        "zh": "本則為降級版：人工智慧服務未回應，依英國食品標準局原文標題與摘要整理，詳情請看原文。",
+        "en": "Physical contamination with Abrus precatorius seeds which makes it unsafe to eat..Products: Chiquilin XL Mixed Peppercorns Grinder."
+      },
+      "source": {
+        "id": "fsa",
+        "name": "英國食品標準局",
+        "zh": "英國食品標準局",
+        "en": "Food Standards Agency",
+        "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+        "author": ""
+      },
+      "degraded": true,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-01T05:42:55+08:00",
+    "editionDate": "2027-01-01",
+    "slot": "07:00",
+    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-01-14",
+      "sourceIndex": 18,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "",
+        "en": "",
+        "relevant": false
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T23:38:20+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "科技與供應鏈國際消息（美國國家航空暨太空總署）(2026-12-31)",
+        "en": "Artemis III SLS Short Stack Rolls Out"
+      },
+      "summary": {
+        "zh": "本則為降級版：人工智慧服務未回應，依美國國家航空暨太空總署原文標題與摘要整理，詳情請看原文。",
+        "en": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec..28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida..The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]."
+      },
+      "content": {
+        "zh": "本則為降級版：人工智慧服務未回應，依美國國家航空暨太空總署原文標題與摘要整理，詳情請看原文。",
+        "en": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec..28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida..The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "美國國家航空暨太空總署",
+        "en": "National Aeronautics and Space Administration",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "publishedAt": "2026-12-31T23:38:20+08:00",
+        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "status": "verified",
+        "license": "Source: NASA〈Artemis III SLS Short Stack Rolls Out〉; summarised by TransBrief, not endorsed by NASA",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "Source: NASA〈Artemis III SLS Short Stack Rolls Out〉; summarised by TransBrief, not endorsed by NASA",
+        "author": "HQ Web Team"
+      },
+      "degraded": true,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
   }
 ]

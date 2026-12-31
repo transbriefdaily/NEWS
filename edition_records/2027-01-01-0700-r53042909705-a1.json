@@ -1,0 +1,166 @@
+{
+  "date": "2027-01-01",
+  "slot": "07:00",
+  "updatedAt": "2027-01-01T05:42:55+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 74.1,
+    "writing": 116.6,
+    "earlyCheckRescue": 0.0,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安事件行政院提三要求全面強化防護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院就MyData資安事件提三項要求 全面檢討防護與個資最小化",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安事件延燒 卓榮泰下令落實個資最小化與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑·門斯為政策規劃處處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿盧比歐與加拿大外長阿南德進行通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲3號火箭完成短堆疊組裝並移出",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命新政策規劃局長 調整對外戰略藍圖",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命新任政策規劃主任",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲3號火箭完成組裝並移至發射台",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長安南通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命政策規劃處新任處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長安南通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "美國回收Panta品牌成人床邊護欄",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "美國回收CHAOZI0品牌花朵絨毛玩具",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命新政策規劃局長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提斯特3號火箭完成短堆疊轉運",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國衛生安全局發布首波冬季冷健康警報",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "美國CPSC召回有夾擠與窒息風險的成人床欄",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "美國太空總署完成阿提米斯3號火箭短堆疊組裝",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長安南通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    }
+  ],
+  "lifecycleEvents": [],
+  "editionFailureCode": "VALIDATION_FAIL",
+  "outcome": "kept_previous",
+  "holdingRetrieveEnabled": false,
+  "mode": "prepare",
+  "runId": "53042909705",
+  "runAttempt": "1",
+  "publishResult": "pending",
+  "recordedAt": "2027-01-01T05:46:06+08:00"
+}
