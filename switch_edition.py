@@ -68,6 +68,9 @@ TZ_TPE = dt.timezone(dt.timedelta(hours=8))
 PENDING_DIR_NAME = "pending"
 # 與 prepare_edition.DATA_FILES 相同；push 競態檢查也以這組為準。
 DATA_FILE_NAMES = ("news.json", "news_archive.json", "stockpile.json")
+# 出刊紀錄目錄（2026-12-31 設計書 v2）：切換紀錄寫這裡，檔名加
+# -switch 後綴與出刊紀錄區隔；由 switch workflow 的保存步驟提交。
+EDITION_RECORDS_DIR_NAME = "edition_records"
 
 
 def sha256_file(path: Path) -> str:
@@ -104,6 +107,93 @@ def parse_instant(value: Any) -> dt.datetime | None:
 
 def manifest_slot(manifest: dict[str, Any]) -> str:
     return str(manifest.get("editionSlot") or manifest.get("slot") or "")
+
+
+def _atomic_write_json(path: Path, data: Any) -> None:
+    """原子寫入 JSON（寫進同目錄暫存檔再 os.replace，不留半截檔）。"""
+    import tempfile
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=".tmp_", suffix=".json",
+                                    dir=str(path.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        raise
+
+
+def _sanitize_run_part(value: str, fallback: str) -> str:
+    """run_id／attempt 淨化（與 update_news 同規則）：只准
+    [A-Za-z0-9-]，其餘字元視為無效、回退 fallback。"""
+    import re
+
+    text = str(value or "").strip()
+    return text if re.fullmatch(r"[A-Za-z0-9-]+", text) else fallback
+
+
+def switch_record_filename(date_str: str, slot: str) -> str:
+    """切換紀錄檔名（設計書 v2）：與出刊紀錄同規則，另加 -switch
+    後綴；本機缺 CI 環境變數時 run_id 記 local、attempt 記 1。"""
+    run_id = _sanitize_run_part(os.environ.get("GITHUB_RUN_ID", ""), "local")
+    attempt = _sanitize_run_part(os.environ.get("GITHUB_RUN_ATTEMPT", ""), "1")
+    slot_hhmm = str(slot).replace(":", "")
+    return f"{date_str}-{slot_hhmm}-r{run_id}-a{attempt}-switch.json"
+
+
+def write_switch_record(root: Path, *, date_str: str, slot: str,
+                        action: str, message: str, dry_run: bool,
+                        switched: bool,
+                        extra: dict[str, Any] | None = None) -> Path | None:
+    """寫一筆切換紀錄（設計書 v2：切換 workflow 每次執行都留）。
+
+    內容：是否有成品可切、是否實際切換、備份位置（慣例路徑存在
+    才記）、dry_run 與否、結果。紀錄寫入與切換成敗脫鉤：寫入
+    失敗只印警告、回傳 None，絕不影響切換的結束碼。
+    """
+    root = Path(root)
+    try:
+        backup_dir = root / BACKUP_DIR_NAME / backup_dir_name(date_str, slot)
+        record = {
+            "kind": "switch",
+            "date": date_str,
+            "slot": slot,
+            "recordedAt": dt.datetime.now(TZ_TPE).isoformat(
+                timespec="seconds"),
+            "runId": _sanitize_run_part(
+                os.environ.get("GITHUB_RUN_ID", ""), "local"),
+            "runAttempt": _sanitize_run_part(
+                os.environ.get("GITHUB_RUN_ATTEMPT", ""), "1"),
+            "hasProduct": (root / PENDING_DIR_NAME
+                           / "manifest.json").exists(),
+            "action": action,
+            "message": message,
+            "dryRun": bool(dry_run),
+            "switched": bool(switched),
+            # 沒切成就不給備份位置（外評 Claude 有條件接受偏離 7
+            # 的修正）：備份目錄存在不代表本 run 有切換成果，
+            # switched 為 False 時一律 null，避免下游誤讀。
+            "backupLocation": (str(backup_dir.relative_to(root))
+                               if switched and backup_dir.is_dir()
+                               else None),
+            "result": ("switched" if switched
+                       else "dry_run" if dry_run
+                       else "not_switched"),
+        }
+        if extra:
+            record.update(extra)
+        path = (root / EDITION_RECORDS_DIR_NAME
+                / switch_record_filename(date_str, slot))
+        _atomic_write_json(path, record)
+        print(f"INFO: 切換紀錄已寫入 {path}")
+        return path
+    except Exception as exc:  # 紀錄寫入失敗不影響切換結果（脫鉤）
+        print(f"WARN: 切換紀錄寫入失敗（不影響切換結果）：{exc}")
+        return None
 
 
 def present_files(manifest: dict[str, Any]) -> list[str]:
@@ -546,33 +636,73 @@ def run_switch(root: Path, date_str: str, slot: str, *,
     action, message = evaluate(root, date_str, slot)
     print(f"[{action}] {message}")
     if action == "reject":
+        write_switch_record(root, date_str=date_str, slot=slot,
+                            action="reject", message=message,
+                            dry_run=dry_run, switched=False)
         return 1
     if action == "skip":
+        write_switch_record(root, date_str=date_str, slot=slot,
+                            action="skip", message=message,
+                            dry_run=dry_run, switched=False)
         return 0
     manifest = load_json(root / PENDING_DIR_NAME / "manifest.json")
     if not isinstance(manifest, dict):  # evaluate 已確認存在，僅防競態
         print("[reject] manifest 在複驗後消失，拒絕切換。")
+        write_switch_record(root, date_str=date_str, slot=slot,
+                            action="reject",
+                            message="manifest 在複驗後消失，拒絕切換。",
+                            dry_run=dry_run, switched=False)
         return 1
     base_sha = None
     if push:
         head = _git(root, "rev-parse", "HEAD")
         if head.returncode != 0:
             print("[reject] 無法記錄起始版本（git rev-parse HEAD），拒絕推送。")
+            write_switch_record(root, date_str=date_str, slot=slot,
+                                action="reject",
+                                message="無法記錄起始版本，拒絕推送。",
+                                dry_run=dry_run, switched=False)
             return 1
         base_sha = head.stdout.strip()
     result = perform_switch(root, manifest, dry_run=dry_run)
+    push_outcome: str | None = None
+    rc = 0
+    committed = False
     if result == "switched" and commit:
         committed = git_commit_switch(root, manifest)
         if push:
             if not committed:
                 print("INFO: 沒有切換 commit，略過推送。")
-                return 0
-            branch_name = branch or os.environ.get("GITHUB_REF_NAME") or "main"
-            outcome, push_message = push_switch(
-                root, manifest, branch=branch_name, base_sha=base_sha or "")
-            print(f"[{outcome}] {push_message}")
-            return 0 if outcome in ("pushed", "superseded") else 1
-    return 0
+                push_outcome = "no_commit"
+            else:
+                branch_name = branch or os.environ.get(
+                    "GITHUB_REF_NAME") or "main"
+                outcome, push_message = push_switch(
+                    root, manifest, branch=branch_name,
+                    base_sha=base_sha or "")
+                print(f"[{outcome}] {push_message}")
+                push_outcome = outcome
+                rc = 0 if outcome in ("pushed", "superseded") else 1
+    # 紀錄的 switched 必須反映實際落地結果（外評 Claude P1）：
+    # 檔案在工作區換好不算切換成功——有要求 push 時以 push 結果
+    # 為準（pushed 才算；superseded＝遠端已換成更新版、本 commit
+    # 沒上去，不記 switched；failed／no_commit 同理）；只 commit
+    # 未 push 以 commit 成敗為準；commit／push 都沒要求（本機
+    # 純檔案切換）才以 perform_switch 結果為準。
+    if result != "switched":
+        actually_switched = False
+    elif push:
+        actually_switched = push_outcome == "pushed"
+    elif commit:
+        actually_switched = bool(committed)
+    else:
+        actually_switched = True
+    write_switch_record(root, date_str=date_str, slot=slot,
+                        action="switch", message=message,
+                        dry_run=dry_run,
+                        switched=actually_switched,
+                        extra={"pushOutcome": push_outcome})
+    return rc
 
 
 def main(argv: list[str] | None = None) -> int:
