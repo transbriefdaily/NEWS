@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-31",
+  "slot": "18:00",
+  "updatedAt": "2026-12-31T17:53:32+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 105.9,
+    "writing": 102.3,
+    "earlyCheckRescue": 0.0,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑·門斯為政策規劃處處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿盧比歐與加拿大外長阿南德通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA說明阿提米絲3號任務燃料加注測試倒數",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑·門斯為政策規劃處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲三號登月任務測試進度說明",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長阿南德通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿與加拿大外長通話討論區域安全",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長阿南德通話討論區域安全",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿盧比歐與加拿大外長阿南德進行外交對話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿與加拿大外長通話商討區域安全",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿與加拿大外長就區域安全通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    }
+  ],
+  "lifecycleEvents": [],
+  "editionFailureCode": "VALIDATION_FAIL",
+  "outcome": "kept_previous",
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "52943169015",
+  "runAttempt": "1",
+  "publishResult": "failed",
+  "recordedAt": "2026-12-31T17:57:01+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2026-12-31T17:57:19+08:00"
+}

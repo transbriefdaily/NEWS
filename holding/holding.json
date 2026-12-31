@@ -62,5 +62,901 @@
       }
     },
     "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-1",
+      "sourceIndex": 9,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/4e62dfd7-fa23-41f0-aa91-f56078641f6e",
+      "zone": "taiwan",
+      "importance": 5,
+      "impact": {
+        "kind": "local",
+        "zh": "行政院宣布2027年1月起實施0至18歲兒少成長津貼，每人每月補助5000元，家長與育兒家庭可留意申請時程與規定。",
+        "en": "The Executive Yuan announced the implementation of a child growth subsidy starting January 2027, providing NT$5,000 per month for individuals aged 0 to 18, and parents should pay attention to application schedules.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T14:07:38+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "行政院推動0至18歲兒少成長津貼 每月補助5000元減輕家庭負擔",
+        "en": "Executive Yuan Promotes Child Growth Subsidy to Ease Family Burdens"
+      },
+      "summary": {
+        "zh": "行政院宣布自2027年1月起推動0至18歲兒少成長津貼，每人每月補助5000元，全面減輕育兒家庭負擔。",
+        "en": "The Executive Yuan announced a new monthly NT$5,000 subsidy for children aged 0 to 18 starting January 2027."
+      },
+      "content": {
+        "zh": "為落實國家希望工程並減輕家庭育兒負擔，行政院宣布自2027年1月起正式推動0至18歲兒少成長津貼政策。符合資格的國民每人每月將可獲得5000元補助，預估受益人數將超過300萬人，全面提升台灣的家庭支持力度。 在具體發放方式上，未滿6歲者將全數發給現金並可與現行育兒津貼併領；滿6歲至18歲者則採現金與專戶儲蓄雙軌制，每月發放2500元現金，另2500元存入專戶以累積未來發展基金。政府將於1月4日起開放線上申請，協助家庭穩健育兒。",
+        "en": "To alleviate family burdens and invest in the future generation, the Executive Yuan announced the implementation of a child growth subsidy for individuals aged 0 to 18 starting January 2027. Eligible citizens will receive a monthly subsidy of NT$5,000, benefiting over 3 million people across the nation. For children under 6, the full amount will be distributed in cash alongside existing allowances, while those aged 6 to 18 will receive half in cash and the other half deposited into a specialized savings account. Online applications will open on January 4 to ensure smooth processing for all eligible families."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "Executive Yuan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/4e62dfd7-fa23-41f0-aa91-f56078641f6e",
+        "publishedAt": "2026-12-31T14:07:38+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：行政院（2026）〈「0至18歲成長津貼」明年1月上路 卓揆：每月5千元補助 有效減輕家庭負擔、投資孩子未來〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（2026）〈「0至18歲成長津貼」明年1月上路 卓揆：每月5千元補助 有效減輕家庭負擔、投資孩子未來〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-2",
+      "sourceIndex": 1,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124989",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "經濟部宣布2027年1月民生及工業用戶天然氣價格不予調漲，由台灣中油吸收，降低全台家庭與產業成本。",
+        "en": "The Ministry of Economic Affairs announced that domestic natural gas prices for household and industrial users will remain unchanged in January 2027, absorbed by CPC Corporation to reduce costs.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T17:10:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "配合穩定物價政策 經濟部宣布1月天然氣價格維持不調漲",
+        "en": "Ministry of Economic Affairs Keeps Natural Gas Prices Unchanged in January"
+      },
+      "summary": {
+        "zh": "經濟部表示考量整體經濟情勢及配合政府穩定物價政策,1月民生及工業用戶天然氣價格不予調漲。",
+        "en": "The Ministry of Economic Affairs announced that domestic natural gas prices will not increase in January to support price stability policies."
+      },
+      "content": {
+        "zh": "台灣中油公司宣布，國內民生及工業用戶天然氣平均售價遠低於成本，考量整體經濟情勢及配合政府穩定物價政策,1月天然氣價格不予調漲，全數由中油吸收，以照顧全台家庭及商業用戶，並降低產業成本負擔。 此外，依據政府核定之天然氣價格公式計算,1月電業用戶天然氣價格則調降11.38%。中油將持續掌握國際油氣市場動態，並滾動檢討價格政策，在兼顧能源供應與物價穩定下維護民眾權益。",
+        "en": "CPC Corporation announced that natural gas prices for domestic households and industrial users will remain unchanged in January, absorbing the cost difference to support government price stability policies and ease financial pressures on businesses and families. Meanwhile, based on price calculation formulas, natural gas prices for power generation users will be reduced by 11.38 percent. CPC will continue monitoring international energy markets and dynamically review price policies to ensure energy security and consumer welfare."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124989",
+        "publishedAt": "2026-12-31T17:10:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈台灣中油公司公布116年1月份國內天然氣價格〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈台灣中油公司公布116年1月份國內天然氣價格〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20123"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-3",
+      "sourceIndex": 4,
+      "sourceId": "moa",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10373",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "農業部宣布自2027年1月1日起全面禁止廚餘養豬，並同步啟動跨部會聯合稽查，養豬業者與相關從業人員應遵守規定。",
+        "en": "The Ministry of Agriculture announced a complete ban on feeding food waste to pigs starting January 1, 2027, launching joint inspections to ensure compliance.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "禁用廚餘養豬進入最後一哩路 元旦起全面啟動跨部會聯合稽查",
+        "en": "Taiwan Launches Joint Inspections as Ban on Food Waste for Pigs Takes Effect"
+      },
+      "summary": {
+        "zh": "農業部宣布自2027年1月1日起全面禁止廚餘養豬，並於元旦連假起同步啟動檢警環農聯合稽查，守護台灣養豬產業。",
+        "en": "The Ministry of Agriculture announced the full ban on feeding food waste to pigs starting January 1, accompanied by cross-agency joint inspections."
+      },
+      "content": {
+        "zh": "為守護台灣養豬產業並防杜疫情風險，農業部宣布自2027年1月1日起全面禁止廚餘養豬，政府將自元旦連假起全國同步啟動檢、警、環、農聯合稽查，優先針對高風險養豬場加強查核，確認是否仍有違法搬運或使用廚餘情形。 在養豬場轉型輔導方面，農業部持續推動相關補助措施，並要求業者於期限前完成蒸煮設備拆除或申請轉型。對於違規案件將依法嚴予裁處，首次違規最高可處100萬元罰鍰，呼籲業者務必配合政策以確保產業永續發展。",
+        "en": "To safeguard Taiwan's swine industry and prevent disease risks, the Ministry of Agriculture announced a comprehensive ban on feeding food waste to pigs starting January 1, 2027. Cross-agency joint inspections involving prosecutors, police, environmental, and agricultural authorities will be launched nationwide during the New Year holiday to target high-risk farms. The government continues to assist farms in transitioning and upgrading equipment, warning that violators will face severe penalties of up to NT$1 million for illegal practices."
+      },
+      "source": {
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "Ministry of Agriculture",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10373",
+        "publishedAt": "2026-12-31T00:00:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：農業部（2026）〈禁用廚餘養豬進入最後一哩路 116年元旦起全面啟動聯合稽查〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827",
+        "attribution": "資料來源：農業部（2026）〈禁用廚餘養豬進入最後一哩路 116年元旦起全面啟動聯合稽查〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20024"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-4",
+      "sourceIndex": 34,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "交通部高公局呼籲用路人元旦連假切勿於國道臨停賞煙火，違者將依法取締並加強巡邏。",
+        "en": "The Freeway Bureau urged drivers not to stop on national highways to watch fireworks during the New Year holiday, warning that law enforcement will strictly penalize violations.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "迎元旦跨年 高公局嚴禁國道臨停賞煙火違者最高罰6000元",
+        "en": "Freeway Bureau Warns Against Stopping on Highways to Watch New Year Fireworks"
+      },
+      "summary": {
+        "zh": "交通部高速公路局預估元旦連假湧現車潮，呼籲民眾行駛國道切勿為觀賞煙火放慢車速或路肩逗留，違者將依法重罰。",
+        "en": "The Freeway Bureau urged motorists not to slow down or park on highway shoulders to watch fireworks during New Year celebrations, warning of strict fines."
+      },
+      "content": {
+        "zh": "元旦連續假期即將到來，交通部高速公路局預估元旦當日及前夕各地將湧現跨年及迎曙光車潮。高公局特別提醒，跨年夜行駛國道時，請勿為觀賞跨年煙火而放慢車速或於路肩逗留，以免嚴重影響行車安全。 依據道路交通管理處罰條例規定，違規減速、臨時停車或未依規定使用路肩將處3000元以上6000元以下罰鍰。國道公路警察局將針對易壅塞路段加強巡邏並驅離取締違規車輛，呼籲用路人遵守交通規則，確保行車平安。",
+        "en": "As the New Year holiday approaches, the Freeway Bureau anticipates heavy traffic and urges motorists not to slow down or park on highway shoulders to watch fireworks. According to traffic regulations, illegal stopping or improper use of road shoulders will result in fines ranging from NT$3,000 to NT$6,000. Highway police will increase patrols along congestion-prone sections to crack down on violations and ensure public safety during the holiday celebrations."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2026）〈迎116元旦跨年！勿於國道臨停賞煙火〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2026）〈迎116元旦跨年！勿於國道臨停賞煙火〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-5",
+      "sourceIndex": 5,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "台灣",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=b0c08b0d-4826-4fe9-ada6-fb430a91ccfe",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "提供國內民眾新年節慶紀念郵品採購選擇，於全國各地郵局及網路發售。",
+        "en": "Provides local residents with festive commemorative postal products available at post offices nationwide and online platforms.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "中華郵政推出吉羊迎春紅包袋供民眾選購",
+        "en": "Chunghwa Post to Release Auspicious Goat Red Envelopes"
+      },
+      "summary": {
+        "zh": "中華郵政公司宣布將於一月五日起正式發售吉羊迎春紅包袋，傳遞新年祝福與活力。",
+        "en": "Chunghwa Post announced the upcoming release of festive red envelopes featuring goat designs starting January 5, spreading New Year blessings."
+      },
+      "content": {
+        "zh": "為迎接即將到來的農曆新年，中華郵政公司精心策劃並將於一月五日正式推出設計精美的吉羊迎春紅包袋。每組內含三入，包含金、紅兩款獨特圖案，分別融合了羊毛與雀躍小羊的意象，並搭配象徵圓融與活力的吉祥文字，祝福民眾在新年之際充滿希望與新氣象。 民眾可前往全國各地郵局現場購買，或透過網路至官方集郵平台進行訂購。這項應景的郵政商品不僅增添節慶氛圍，也為民眾在拜年送禮時提供充滿文化意涵與祝福的心意選擇，吸引許多喜愛收藏特色紀念品的民眾關注。",
+        "en": "To welcome the upcoming Lunar New Year, Chunghwa Post has designed and will officially release a set of festive red envelopes starting January 5. Each set includes three pieces featuring gold and red designs with playful goat motifs and auspicious greetings to inspire vitality for the new year. Citizens can purchase these items at post offices nationwide or order them online through the official platform. This seasonal offering adds a festive touch and provides a meaningful cultural option for people during the holiday season."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=b0c08b0d-4826-4fe9-ada6-fb430a91ccfe",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2026）〈「吉羊迎春紅包袋」116年1月5日正式發售〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2026）〈「吉羊迎春紅包袋」116年1月5日正式發售〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-6",
+      "sourceIndex": 6,
+      "sourceId": "cbc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "台灣",
+      "url": "https://www.cbc.gov.tw/tw/cp-302-198501-7f358-1.html",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內金融機構衍生性金融商品交易市場數據公布與市場動態掌握。",
+        "en": "Affects the release of market data regarding derivative financial transactions by domestic financial institutions.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "央行公布銀行衍生性金融商品交易量統計",
+        "en": "Central Bank Releases Bank Derivative Transaction Statistics"
+      },
+      "summary": {
+        "zh": "中央銀行發布最新銀行衍生性金融商品交易量統計數據，提供金融市場分析與參考。",
+        "en": "The Central Bank released the latest transaction statistics for derivative financial products among domestic banks, serving as a reference for financial markets."
+      },
+      "content": {
+        "zh": "中央銀行定期發布銀行衍生性金融商品交易量統計，提供國內外金融機構與市場分析師關鍵的總體經濟與金融數據。這項統計涵蓋了各類利率、匯率及權益證券相關衍生性商品的交易規模與變動情形，有助於外界全面評估國內金融體系的資金流向與風險避險活動。 隨著國際金融情勢瞬息萬變，國內銀行在衍生性商品市場的交易表現，直接反映出企業與投資人因應匯率波動及利率風險的管理需求。央行透過持續透明化公布相關統計資訊，維持金融市場的資訊公開與透明，進一步穩固國內金融秩序與經濟發展。",
+        "en": "The Central Bank regularly releases statistics on derivative financial transactions by domestic banks, providing key economic and financial data for institutions and analysts. This statistical release covers transaction volumes and changes across interest rate, exchange rate, and equity-related derivatives, helping stakeholders assess capital flows and hedging activities. As global financial markets shift, these transaction figures reflect how domestic enterprises and investors manage currency and interest rate risks."
+      },
+      "source": {
+        "id": "cbc",
+        "name": "中央銀行",
+        "zh": "中央銀行",
+        "en": "中央銀行",
+        "url": "https://www.cbc.gov.tw/tw/cp-302-198501-7f358-1.html",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：中央銀行（2026）〈115年11月銀行衍生性金融商品交易量統計〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：中央銀行（2026）〈115年11月銀行衍生性金融商品交易量統計〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-7",
+      "sourceIndex": 8,
+      "sourceId": "boca",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "台灣",
+      "url": "https://www.boca.gov.tw/cp-56-8371-c6935-1.html",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響國內民眾在特定期間內無法使用線上申換護照服務，須改由本人親自或委任代理人臨櫃辦理。",
+        "en": "Affects local citizens who will be unable to use online passport renewal services during the maintenance period, requiring in-person or agent-assisted applications.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T17:25:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "內政部系統維護致外交部線上申換護照暫停",
+        "en": "MOFA Suspends Online Passport Renewal Due to System Maintenance"
+      },
+      "summary": {
+        "zh": "配合內政部戶政司系統維護，外交部有條件式線上申換護照服務自即日起暫停受理至二月一日。",
+        "en": "Due to household registration system maintenance by the Ministry of the Interior, the Ministry of Foreign Affairs temporarily suspended conditional online passport renewal services."
+      },
+      "content": {
+        "zh": "因應內政部戶政司進行系統例行維護作業，相關MyData平臺取用戶籍資料功能暫時停止服務。受此影響，外交部領事事務局宣布，「有條件式線上申換護照」服務將暫停受理。在此期間，若民眾有急需換發普通護照的需求，可選擇由本人親自前往辦公地點，或委任具合法資格的親屬、同事及旅行社代為臨櫃申請。 外交部表示，相關進度查詢與收據補發功能仍可正常運作，並將持續與數位發展部保持密切聯繫，若系統提前恢復正常運作將立即對外公告。建議民眾在規劃出國行程與換發護照時，先行確認相關申辦管道，以免因系統維護期程而影響個人既定行程。",
+        "en": "Due to scheduled system maintenance by the Ministry of the Interior's Department of Household Registration, access to personal household registration data via the MyData platform is temporarily unavailable. Consequently, the Ministry of Foreign Affairs has suspended its conditional online passport renewal service. During this maintenance period, citizens requiring passport renewals must apply in person or authorize a qualified representative to submit documents at the counter. The ministry will resume online services as soon as system operations are restored."
+      },
+      "source": {
+        "id": "boca",
+        "name": "外交部領事事務局",
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+        "url": "https://www.boca.gov.tw/cp-56-8371-c6935-1.html",
+        "publishedAt": "2026-12-31T17:25:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "資料來源：外交部領事事務局（2026）〈配合內政部戶政司進行系統維護作業，作業期間無法於MyData平臺取用相關戶籍資料，外交部「有條件式線上申換護照」服務將暫停受理〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：外交部領事事務局（2026）〈配合內政部戶政司進行系統維護作業，作業期間無法於MyData平臺取用相關戶籍資料，外交部「有條件式線上申換護照」服務將暫停受理〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-8",
+      "sourceIndex": 19,
+      "sourceId": "mlit",
+      "region": "JP",
+      "continent": "Asia",
+      "country": "Japan",
+      "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "日本國土交通省發布的大雪預警屬於日本國內防災資訊，對台灣無直接傳導路徑。",
+        "en": "The heavy snow warning issued by the Japanese Ministry of Land, Infrastructure, Transport and Tourism is domestic disaster information with no direct transmission path to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "日本國土交通省發布大雪預警",
+        "en": "MLIT Issues Heavy Snow Warning"
+      },
+      "summary": {
+        "zh": "日本國土交通省針對大雪天氣發布預警，提醒民眾注意交通安全與防災。",
+        "en": "The Japanese Ministry of Land, Infrastructure, Transport and Tourism has issued a warning regarding heavy snowfall, urging the public to prioritize safety and disaster prevention."
+      },
+      "content": {
+        "zh": "日本國土交通省於2026年12月31日發布了關於大雪的緊急預警。受冬季氣壓分佈影響，日本部分地區預計將迎來強降雪，可能對鐵路、公路及航空交通造成嚴重干擾。國土交通省呼籲民眾在出行前務必確認最新的交通狀況，並做好防寒與防災準備。 此次大雪預警旨在降低極端天氣對社會運作的衝擊。相關部門已加強除雪作業，並要求運輸業者採取必要的安全措施。隨著降雪量預計增加，國土交通省將持續發布相關資訊，並與地方政府密切合作，確保在惡劣天氣下能維持基礎設施的運作，保障民眾的生命財產安全。",
+        "en": "The Japanese Ministry of Land, Infrastructure, Transport and Tourism (MLIT) issued an emergency warning regarding heavy snowfall on December 31, 2026. Due to winter pressure patterns, significant snowfall is expected in parts of Japan, which may cause severe disruptions to rail, road, and air transportation. The Ministry has urged the public to check the latest traffic updates before traveling and to prepare for cold weather and potential emergencies.\n\nThis warning aims to mitigate the impact of extreme weather on social operations. Relevant departments have intensified snow removal efforts and required transport operators to implement necessary safety measures. As snowfall is expected to increase, the Ministry will continue to provide updates and work closely with local governments to maintain infrastructure operations and ensure public safety."
+      },
+      "source": {
+        "id": "mlit",
+        "name": "日本國土交通省",
+        "zh": "日本國土交通省",
+        "en": "Ministry of Land, Infrastructure, Transport and Tourism",
+        "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
+        "licenseUrl": "https://www.mlit.go.jp/link.html",
+        "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-9",
+      "sourceIndex": 25,
+      "sourceId": "fda",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "美國乳製品召回事件屬於當地食品安全管理範疇，未涉及台灣市場進口產品。",
+        "en": "The dairy recall in the U.S. is a matter of local food safety management and does not involve products imported into the Taiwan market.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T08:01:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國乳製品公司因李斯特菌風險召回軟熟乳酪",
+        "en": "Point Reyes Farmstead Cheese Company Recalls Soft-Ripened Cheese"
+      },
+      "summary": {
+        "zh": "美國Point Reyes乳酪公司因潛在李斯特菌污染，主動召回旗下所有軟熟乳酪產品。",
+        "en": "Point Reyes Farmstead Cheese Company is voluntarily recalling all soft-ripened cheese products due to potential Listeria monocytogenes contamination."
+      },
+      "content": {
+        "zh": "美國食品藥物管理局(FDA)於2026年12月31日發布公告，指出位於加州的Robert Giacomini Dairy公司（以Point Reyes Farmstead Cheese Company名義營運）正在主動召回其所有仍在保質期內的軟熟乳酪產品。此次召回的原因是這些產品存在受李斯特菌(Listeria monocytogenes)污染的風險。 李斯特菌是一種可能導致嚴重且有時致命感染的病原體，特別是對免疫力較弱的群體。該公司已採取預防性措施，將受影響產品從市場下架。FDA建議消費者檢查家中購買的乳酪產品，若屬於召回範圍，應立即停止食用並退回購買地點。目前尚未接獲相關病例報告，該公司正與衛生部門合作進行後續調查。",
+        "en": "The U.S. Food and Drug Administration (FDA) announced on December 31, 2026, that Robert Giacomini Dairy, Inc., operating as Point Reyes Farmstead Cheese Company, is voluntarily recalling all soft-ripened cheese products within their shelf-life. The recall was initiated due to the potential for contamination with Listeria monocytogenes.\n\nListeria monocytogenes is an organism that can cause serious and sometimes fatal infections, particularly in vulnerable populations. The company has taken precautionary measures to remove affected products from the market. The FDA advises consumers to check their cheese products and, if they fall within the recall scope, to stop consumption immediately and return them to the place of purchase. No illnesses have been reported, and the company is working with health authorities on further investigations."
+      },
+      "source": {
+        "id": "fda",
+        "name": "美國食品藥物管理局",
+        "zh": "美國食品藥物管理局",
+        "en": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+        "publishedAt": "2026-12-31T08:01:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: 美國食品藥物管理局〈Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "attribution": "Source: 美國食品藥物管理局〈Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "author": "FDA"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-10",
+      "sourceIndex": 28,
+      "sourceId": "fda",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "美國三明治產品因過敏原標示不實召回，屬於當地消費者保護範疇，對台灣無影響。",
+        "en": "The recall of sandwich products in the U.S. due to undeclared allergens is a matter of local consumer protection and has no impact on Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-30T00:35:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國三明治業者因未標示過敏原召回產品",
+        "en": "The Original Sandwich King Issues Voluntary Recall for Undeclared Allergens"
+      },
+      "summary": {
+        "zh": "美國Original Sandwich King因產品未標示芝麻與雞蛋過敏原，主動進行召回。",
+        "en": "The Original Sandwich King is voluntarily recalling wholesale subs and sandwiches due to undeclared sesame and egg allergens on the labels."
+      },
+      "content": {
+        "zh": "美國食品藥物管理局(FDA)於2026年12月30日發布消息，位於俄亥俄州的「Original Sandwich King」公司宣布主動召回其批發的三明治與潛艇堡產品。召回原因是產品標籤未正確標示芝麻與雞蛋這兩種常見過敏原，可能對過敏體質的消費者造成健康風險。 此次召回行動是基於食品安全法規，確保消費者能獲取準確的成分資訊。該公司表示，問題源於生產過程中的標籤疏失，目前已修正標示並加強品質控管。FDA提醒消費者，若對芝麻或雞蛋過敏，應避免食用相關產品。目前尚未接獲因食用該產品而引發過敏反應的報告，公司正與零售商合作回收受影響的庫存。",
+        "en": "The U.S. Food and Drug Administration (FDA) announced on December 30, 2026, that 'The Original Sandwich King' in Ohio is voluntarily recalling its wholesale subs and sandwiches. The recall was initiated because the ingredient labels failed to declare sesame and egg allergens, which could pose health risks to consumers with allergies.\n\nThis recall is based on food safety regulations to ensure consumers have access to accurate ingredient information. The company stated that the issue stemmed from a labeling error during production and has since corrected the labels and strengthened quality control. The FDA advises consumers with sesame or egg allergies to avoid these products. No allergic reactions have been reported, and the company is working with retailers to recover affected inventory."
+      },
+      "source": {
+        "id": "fda",
+        "name": "美國食品藥物管理局",
+        "zh": "美國食品藥物管理局",
+        "en": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+        "publishedAt": "2026-12-30T00:35:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: 美國食品藥物管理局〈The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "attribution": "Source: 美國食品藥物管理局〈The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "author": "FDA"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-11",
+      "sourceIndex": 16,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "美國",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國太空總署的載人登月計畫推進將帶動全球航太與高階精密零組件供應鏈需求，部分台灣半導體與精密機械供應商可能間接參與相關技術配套。",
+        "en": "NASA's advancement of crewed lunar missions drives global demand for aerospace and high-precision components, potentially creating indirect supply chain opportunities for Taiwanese tech manufacturers.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-31T03:21:39+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "美國太空總署說明阿提米絲三號測試倒數程序",
+        "en": "NASA Details Artemis III Short Stack Tanking Test Countdown"
+      },
+      "summary": {
+        "zh": "美國太空總署發布阿提米絲三號任務短期推進劑灌注測試的倒數細節，為後續載人登月與對接目標預作準備。",
+        "en": "NASA explained the countdown and objectives for the Artemis III short stack tanking test at Kennedy Space Center ahead of upcoming crewed lunar and orbital missions."
+      },
+      "content": {
+        "zh": "美國太空總署(NASA)近日針對阿提米絲三號(Artemis III)任務進行中的短堆疊推進劑灌注測試，對外詳細說明了其發射倒數程序與技術背景。此項測試旨在為未來的載人深空探測任務奠定穩固基礎，確保相關火箭系統與商業載人登陸系統在低地球軌道上執行對接與交會任務時的安全可靠性。 根據計畫安排，該任務未來將搭載多國太空人前往太空進行實地驗證。發射團隊目前正於位於佛羅里達州的甘迺迪太空中心進行各項地面整合與推進系統測試，確保各項關鍵硬體與軟體介面運作正常，以因應後續各階段的太空探索挑戰。",
+        "en": "NASA has released detailed information regarding the countdown and operational procedures for the Artemis III short stack tanking test. This testing phase is critical as the agency prepares for future crewed missions designed to test rendezvous and docking objectives in low Earth orbit utilizing commercial human landing systems. The launch team at Kennedy Space Center in Florida, alongside international partners, is closely evaluating integrated systems and propellant loading procedures to ensure mission readiness and technical reliability for upcoming deep space exploration milestones."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "美國國家航空暨太空總署",
+        "en": "National Aeronautics and Space Administration",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+        "publishedAt": "2026-12-31T03:21:39+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: NASA〈NASA’s Artemis III Short Stack Tanking Test Countdown Explained〉; summarised by TransBrief, not endorsed by NASA",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "Source: NASA〈NASA’s Artemis III Short Stack Tanking Test Countdown Explained〉; summarised by TransBrief, not endorsed by NASA",
+        "author": "Antonia Jaramillo"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-12",
+      "sourceIndex": 12,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "",
+      "url": "https://www.gov.uk/government/publications/edition-10-making-tax-digital-for-income-tax-software-developer-newsletter",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "",
+        "en": "",
+        "relevant": false
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T17:35:19+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "稅務相關消息（英國政府）:10",
+        "en": "Edition 10: Making Tax Digital for Income Tax — software developer newsletter"
+      },
+      "summary": {
+        "zh": "本則為降級版：人工智慧服務未回應，依英國政府原文標題與摘要整理，詳情請看原文。",
+        "en": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.."
+      },
+      "content": {
+        "zh": "本則為降級版：人工智慧服務未回應，依英國政府原文標題與摘要整理，詳情請看原文。",
+        "en": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/publications/edition-10-making-tax-digital-for-income-tax-software-developer-newsletter",
+        "publishedAt": "2026-12-31T17:35:19+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈Edition 10: Making Tax Digital for Income Tax — software developer newsletter〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Edition 10: Making Tax Digital for Income Tax — software developer newsletter〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "degraded": true,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-13",
+      "sourceIndex": 17,
+      "sourceId": "fda",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "",
+        "en": "",
+        "relevant": false
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:58:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "科技與供應鏈國際消息（美國食品藥物管理局）:70%",
+        "en": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol"
+      },
+      "summary": {
+        "zh": "本則為降級版：人工智慧服務未回應，依美國食品藥物管理局原文標題與摘要整理，詳情請看原文。",
+        "en": "PARA PUBLICACIÓN INMEDIATA – 30 de diciembre de 2026, Gurabo, Puerto Rico..Gascó Industrial Corp. retira voluntariamente, hasta el nivel del consumidor de lotes de GASCÓ Ethyl Alcohol 70% y de Great Value 70% Ethyl Alcohol Sanitizing Spray..Los productos contienen, o pueden contener, metanol.."
+      },
+      "content": {
+        "zh": "本則為降級版：人工智慧服務未回應，依美國食品藥物管理局原文標題與摘要整理，詳情請看原文。",
+        "en": "PARA PUBLICACIÓN INMEDIATA – 30 de diciembre de 2026, Gurabo, Puerto Rico..Gascó Industrial Corp. retira voluntariamente, hasta el nivel del consumidor de lotes de GASCÓ Ethyl Alcohol 70% y de Great Value 70% Ethyl Alcohol Sanitizing Spray..Los productos contienen, o pueden contener, metanol.."
+      },
+      "source": {
+        "id": "fda",
+        "name": "美國食品藥物管理局",
+        "zh": "美國食品藥物管理局",
+        "en": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+        "publishedAt": "2026-12-31T08:58:00+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "attribution": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "author": "FDA"
+      },
+      "degraded": true,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
+  },
+  {
+    "savedAt": "2026-12-31T17:53:32+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-14",
+      "sourceIndex": 21,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "",
+        "en": "",
+        "relevant": false
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T01:48:36+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "部長相關消息（美國國務院）(2026-12-31)",
+        "en": "Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand"
+      },
+      "summary": {
+        "zh": "本則為降級版：人工智慧服務未回應，依美國國務院原文標題與摘要整理，詳情請看原文。",
+        "en": "Office of the Spokesman Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand Readout December 30, 2026 Secretary of State Marco Rubio spoke today with Canadian Minister of Foreign Affairs Anita Anand about security, economic, and regional challenges in our hemisphere.."
+      },
+      "content": {
+        "zh": "本則為降級版：人工智慧服務未回應，依美國國務院原文標題與摘要整理，詳情請看原文。",
+        "en": "Office of the Spokesman Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand Readout December 30, 2026 Secretary of State Marco Rubio spoke today with Canadian Minister of Foreign Affairs Anita Anand about security, economic, and regional challenges in our hemisphere.."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
+        "publishedAt": "2026-12-31T01:48:36+08:00",
+        "accessedAt": "2026-12-31T17:53:32+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "degraded": true,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+      }
+    },
+    "reasonCode": "SRC_OVER"
   }
 ]
