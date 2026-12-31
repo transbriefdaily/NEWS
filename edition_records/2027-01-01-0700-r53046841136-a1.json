@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-01",
+  "slot": "07:00",
+  "updatedAt": "2027-01-01T06:14:43+08:00",
+  "sourceOk": 41,
+  "sourceTotal": 42,
+  "poolTaiwan": 21,
+  "poolInternational": 21,
+  "selectedTaiwan": 7,
+  "selectedInternational": 5,
+  "selectedTotal": 12,
+  "sevenPlusSeven": false,
+  "editionSize": "focused",
+  "generationMode": "normal",
+  "degradedCount": 0,
+  "fallbackCount": 0,
+  "geminiCalls": 6,
+  "gemini429": 0,
+  "gemini503": 0,
+  "durationSeconds": 168.3,
+  "duplicatesBlocked": 236,
+  "eventUpdates": 1,
+  "linksOk": 12,
+  "linksTotal": 12,
+  "summaryQuality": "未抽查",
+  "mobileChecked": "未驗證",
+  "voiceChecked": "未驗證",
+  "published": true,
+  "keptPrevious": false,
+  "problems": [],
+  "stockpileUsed": 0,
+  "stockpileStoryIds": [],
+  "stageTimings": {
+    "fetch": 105.6,
+    "writing": 62.7,
+    "earlyCheckRescue": 0.0,
+    "validation": 0.0,
+    "build": 0.0,
+    "publish": 0.1
+  },
+  "eliminations": [
+    {
+      "storyId": "2027-01-01-10",
+      "sourceId": "eu_commission",
+      "titleZh": "歐盟執委會發布保加利亞加入歐盟20週年紀念簡報",
+      "stage": "earlyCheckRescue",
+      "reasonCode": "ZERO_OVER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安事件行政院提三要求，內政部將個別通知當事人",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院要求全面檢討MyData資安事件 並落實個資最小化與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑·門斯擔任政策規劃處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長阿南德通話討論區域安全",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲3號SLS火箭完成短堆疊組裝並移出廠房",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑·門斯為政策規劃處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲3號火箭完成組裝並移至發射台",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "美國太空總署阿提米絲三號火箭完成短堆疊組合",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "美國消費品安全委員會宣布召回亞馬遜兒童塑膠園藝鞋",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    }
+  ],
+  "lifecycleEvents": [],
+  "editionFailureCode": null,
+  "outcome": "published",
+  "holdingRetrieveEnabled": false,
+  "mode": "prepare",
+  "runId": "53046841136",
+  "runAttempt": "1",
+  "publishResult": "pending",
+  "recordedAt": "2027-01-01T06:17:31+08:00"
+}
