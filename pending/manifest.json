@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-31",
+  "editionDate": "2027-01-01",
   "editionSlot": "07:00",
   "slot": "07:00",
-  "scheduledSwitchAt": "2026-12-31T07:00:00+08:00",
-  "scheduledPublishAt": "2026-12-31T07:00:00+08:00",
-  "preparedAt": "2026-12-31T07:36:31+08:00",
-  "prepareRun": "https://github.com/transbriefdaily/NEWS/actions/runs/52842016440",
-  "newsUpdatedAt": "2026-12-31T07:33:57+08:00",
+  "scheduledSwitchAt": "2027-01-01T07:00:00+08:00",
+  "scheduledPublishAt": "2027-01-01T07:00:00+08:00",
+  "preparedAt": "2027-01-01T06:17:31+08:00",
+  "prepareRun": "https://github.com/transbriefdaily/NEWS/actions/runs/53046841136",
+  "newsUpdatedAt": "2027-01-01T06:14:43+08:00",
   "baseHashes": {
-    "news.json": "f1c53940c23609f4a300990e6085e59836d233f599990227964038ed27efc70a",
-    "news_archive.json": "607c2000067e51db4fbc2f15429e1757d9f66ff6e6ac692babc0e48da6ab6b44",
+    "news.json": "ddef4b51bd4de9fce3ae386953d0bcf2f57480f73d554aaecf97d355189190f6",
+    "news_archive.json": "4cafa3bdf2c335bb35e9be9829a6ce51e45a3ce1559b3322b527bec626cfc961",
     "stockpile.json": null
   },
-  "baseUpdatedAt": "2026-12-31T07:00:00+08:00",
-  "previousFormalUpdatedAt": "2026-12-31T07:00:00+08:00",
+  "baseUpdatedAt": "2026-12-31T17:18:54+08:00",
+  "previousFormalUpdatedAt": "2026-12-31T17:18:54+08:00",
   "files": {
     "news.json": {
-      "sha256": "870734be5466a22ac1c0797c125f6580a268e861013456a3df0e386e985373e2",
-      "bytes": 94115,
+      "sha256": "f6c1e871511723ec5a89cedbaf667c9f431d21959158eb58c9a658db1f8214fd",
+      "bytes": 104356,
       "required": true,
-      "storyCount": 11,
+      "storyCount": 12,
       "selectedTaiwan": 7,
-      "selectedInternational": 4,
+      "selectedInternational": 5,
       "degradedUsed": false,
       "degradedCount": 0
     },
     "news_archive.json": {
-      "sha256": "ebd679afbaf9d0582e65478564f43013f6e85ac23cc4a0b2e90819244447ac62",
-      "bytes": 2680173,
+      "sha256": "3d311a5ec4c9efad612234a3656c42652ff316cb375447cdb924f49946e9fc94",
+      "bytes": 3033924,
       "required": true
     },
     "stockpile.json": {
-      "sha256": "cb120cdef32be94c8ddd16f03e147beec62d0faea0889b5a9c13d2badcf56363",
-      "bytes": 18518,
+      "sha256": "a1144eddf9f3b21befa1c39f41b9a55f728c11896e924da20ecf0036f93b90fc",
+      "bytes": 15746,
       "required": false
     }
   },
   "selectedTaiwan": 7,
-  "selectedInternational": 4,
+  "selectedInternational": 5,
   "editionSize": "focused",
   "generationMode": "normal",
   "degradedUsed": false,
