@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-31",
+  "slot": "18:00",
+  "updatedAt": "2026-12-31T17:18:54+08:00",
+  "sourceOk": 39,
+  "sourceTotal": 42,
+  "poolTaiwan": 23,
+  "poolInternational": 19,
+  "selectedTaiwan": 7,
+  "selectedInternational": 5,
+  "selectedTotal": 12,
+  "sevenPlusSeven": false,
+  "editionSize": "focused",
+  "generationMode": "normal",
+  "degradedCount": 0,
+  "fallbackCount": 0,
+  "geminiCalls": 10,
+  "gemini429": 0,
+  "gemini503": 0,
+  "durationSeconds": 211.9,
+  "duplicatesBlocked": 154,
+  "eventUpdates": 1,
+  "linksOk": 12,
+  "linksTotal": 12,
+  "summaryQuality": "未抽查",
+  "mobileChecked": "未驗證",
+  "voiceChecked": "未驗證",
+  "published": true,
+  "keptPrevious": false,
+  "problems": [],
+  "stockpileUsed": 0,
+  "stockpileStoryIds": [],
+  "stageTimings": {
+    "fetch": 101.2,
+    "writing": 110.7,
+    "earlyCheckRescue": 0.0,
+    "validation": 0.0,
+    "build": 0.0,
+    "publish": 0.0
+  },
+  "eliminations": [
+    {
+      "storyId": "2026-12-31-12",
+      "sourceId": "eu_commission",
+      "titleZh": "歐盟發布保加利亞加入歐盟20週年紀念簡報",
+      "stage": "earlyCheckRescue",
+      "reasonCode": "ZERO_OVER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部警示：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命政策規劃處新處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "dol",
+      "titleZh": "美國勞工部撥款助麻州廠房關閉失業潮",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "global_voices",
+      "titleZh": "葡萄牙鋰礦開採爭議居民利用社群串聯",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長通話討論區域安全",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與加拿大外長討論西半球安全挑戰",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑伊·門斯為政策規劃處處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命政策規劃處新處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    }
+  ],
+  "lifecycleEvents": [],
+  "editionFailureCode": null,
+  "outcome": "published",
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "52938318036",
+  "runAttempt": "1",
+  "publishResult": "success",
+  "recordedAt": "2026-12-31T17:22:26+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2026-12-31T17:22:52+08:00"
+}

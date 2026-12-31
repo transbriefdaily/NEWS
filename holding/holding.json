@@ -1,0 +1,66 @@
+[
+  {
+    "savedAt": "2026-12-31T17:18:54+08:00",
+    "editionDate": "2026-12-31",
+    "slot": "18:00",
+    "reason": "換選落選：國際區 0 分過多（原擋版原因：國際區無台灣影響 3 則超過上限2則，應改選與台灣有關新聞）",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2026-12-31-12",
+      "sourceIndex": 14,
+      "sourceId": "eu_commission",
+      "region": "EU",
+      "continent": "Europe",
+      "country": "Bulgaria",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "此為歐盟內部紀念活動，對台灣無直接經濟或安全影響。",
+        "en": "This is an internal EU commemorative event with no direct economic or security impact on Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-30T07:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "歐盟發布保加利亞加入歐盟20週年紀念簡報",
+        "en": "European Commission Factsheet on the 20th Anniversary of Bulgaria's EU Membership"
+      },
+      "summary": {
+        "zh": "歐盟執委會發布簡報，紀念保加利亞加入歐盟20週年，回顧其在歐洲整合中的發展。",
+        "en": "The European Commission released a factsheet commemorating the 20th anniversary of Bulgaria's accession to the European Union."
+      },
+      "content": {
+        "zh": "歐盟執委會於2026年12月30日發布了一份專題簡報，紀念保加利亞加入歐洲聯盟20週年。該簡報詳細回顧了保加利亞自2007年正式成為歐盟成員國以來，在經濟、政治及社會發展方面所取得的成就。保加利亞的加入不僅促進了該國的現代化進程，也強化了歐盟在東南歐的影響力。 簡報中強調，過去20年間，保加利亞在歐盟的支持下，於基礎建設、法治改革及區域合作等方面展現了顯著進步。歐盟執委會透過此紀念活動，重申了對成員國團結與共同發展的承諾。這份文件不僅是對過去成就的總結，也為保加利亞在歐盟框架下的未來發展方向提供了參考，展現了歐洲整合過程中的重要里程碑。",
+        "en": "The European Commission released a factsheet on December 30, 2026, commemorating the 20th anniversary of Bulgaria's membership in the European Union. The document reviews the progress and achievements of Bulgaria since its accession in 2007, highlighting its integration into the European economic and political landscape. Over the past two decades, Bulgaria has benefited from EU support in areas such as infrastructure development, judicial reform, and regional cooperation. The factsheet serves as a reflection on the milestones achieved and reaffirms the EU's commitment to the continued growth and stability of its member states. It underscores the significance of Bulgaria's role within the union and its ongoing contribution to European unity."
+      },
+      "source": {
+        "id": "eu_commission",
+        "name": "European Commission",
+        "zh": "歐盟執委會",
+        "en": "European Commission",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+        "publishedAt": "2026-12-30T07:00:00+08:00",
+        "accessedAt": "2026-12-31T17:18:54+08:00",
+        "status": "verified",
+        "license": "來源：European Commission〈Factsheet on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
+        "attribution": "來源：European Commission〈Factsheet on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  }
+]
