@@ -1,0 +1,16 @@
+{
+  "kind": "switch",
+  "date": "2027-01-01",
+  "slot": "07:00",
+  "recordedAt": "2027-01-01T06:55:05+08:00",
+  "runId": "53051625558",
+  "runAttempt": "1",
+  "hasProduct": false,
+  "action": "switch",
+  "message": "複驗全過，可以切換。",
+  "dryRun": false,
+  "switched": true,
+  "backupLocation": "backups/2027-01-01-0700",
+  "result": "switched",
+  "pushOutcome": "pushed"
+}
