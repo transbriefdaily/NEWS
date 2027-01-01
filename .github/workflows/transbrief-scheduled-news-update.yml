@@ -143,6 +143,7 @@ jobs:
       - name: 抓取、查證並產生七則雙語新聞
         if: steps.dedupe.outputs.skip != 'true'
         env:
+          TRANSBRIEF_AUDIT_DIR: ${{ github.workspace }}/audit_quarantine_out
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
         run: python3 update_news.py
@@ -194,6 +195,27 @@ jobs:
             fi
           fi
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      # 第 5 步留底分流（定案版設計三・3.7）：稽核隔離區 artifact
+      # （AUDIT_QUARANTINE 定案：edition-audit-quarantine、保留
+      # 90 天）。⚠️ 公開 repo 的 artifact 非私有儲存——加密或私有
+      # 儲存方案待站主最終整包裁決（第 1 步 A4 未決項）；快照只
+      # 含出錯片段、不含草稿全文。
+      # 第 5 步三方審查修正 V3：上傳預設關閉——repo variable
+      # TRANSBRIEF_AUDIT_UPLOAD 設為 'true' 才執行（未設＝不傳，
+      # 本機目錄寫入照常）；站主整包裁決後才決定是否開啟。名稱
+      # 帶 run_id＋run_attempt 防同名衝突；continue-on-error 保
+      # 證上傳失敗不讓出刊 job 變紅。上傳範圍＝整個稽核目錄
+      # （quarantine＋followup＋rewrite_ledger）。
+      - name: 上傳稽核隔離區（第 5 步留底分流）
+        if: ${{ always() && vars.TRANSBRIEF_AUDIT_UPLOAD == 'true' }}
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: edition-audit-quarantine-${{ github.run_id }}-${{ github.run_attempt }}
+          path: audit_quarantine_out/
+          if-no-files-found: ignore
+          retention-days: 90
 
       # 出刊紀錄保存（2026-12-31 設計書 v2）：把本 run 產生的紀錄檔、
       # 暫存區與試運日報打包，交給獨立的 save-records job 在乾淨
