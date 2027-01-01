@@ -110,7 +110,7 @@ class TestPrivacyImpactTitle(unittest.TestCase):
             s.pop("degraded", None)
         errors = publish_gate(stories)
         self.assertTrue(
-            any("國際區無台灣影響" in e and "超過上限2則" in e for e in errors),
+            any("國際區未證明與台灣有關" in e and "超過上限2則" in e for e in errors),
             errors)
 
     def test_none_needs_reason(self):

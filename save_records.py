@@ -22,8 +22,8 @@ git 操作（checkout／add／commit／push／rebase），合併語意全在這�
                      移除＋48 小時保留＋60 則上限）。
 
 holding 合併規則（與 update_news.py 的暫存語意對齊）：
-  * 故事鍵正規化與 update_news._story_key 完全一致：
-    (sourceId.strip(), url.strip())。
+  * 故事鍵正規化走 redesign_rules.story_key（唯一出處，
+    update_news._story_key 同源）：(sourceId.strip(), url.strip())。
   * union 去重：同鍵取 savedAt 較新者；savedAt 一律解析為 aware
     datetime 比較（不用字串比）；任一側無法解析或恰相等時保留
     先出現者，無法解析時另記告警。
@@ -45,6 +45,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
+
+from redesign_rules import story_key as _shared_story_key
 
 TZ_TPE = timezone(timedelta(hours=8))
 HOLDING_RETENTION_HOURS = 48
@@ -73,13 +75,9 @@ def parse_saved_at(value: Any) -> datetime | None:
 
 
 def story_key(story: Any) -> tuple[str, str]:
-    """與 update_news._story_key 對齊的故事鍵正規化。"""
-    if not isinstance(story, dict):
-        return ("", "")
-    return (
-        str(story.get("sourceId") or "").strip(),
-        str(story.get("url") or "").strip(),
-    )
+    """故事鍵正規化——委託 redesign_rules.story_key（唯一出處，
+    2027-01-01 地基步收斂；與 update_news._story_key 同源）。"""
+    return _shared_story_key(story)
 
 
 def entry_key(entry: Any) -> tuple[str, str]:

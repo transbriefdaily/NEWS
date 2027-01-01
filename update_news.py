@@ -7,6 +7,7 @@ import datetime as dt
 import copy
 import email.utils
 import gzip
+import heapq
 import html
 import itertools
 import json
@@ -24,12 +25,21 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
+import draft_repair
 import edition_ops
+import fact_gate
 import stockpile
 from redesign_rules import (MAX_PER_ZONE_CATEGORY, MAX_PER_ZONE_SOURCE,
+                            PUBLICATION_RULES,
+                            count_unproven_international,
                             impact_has_concrete_path as
                             shared_impact_has_concrete_path,
-                            normalize_zh_numbers, zone_concentration_errors)
+                            normalize_zh_numbers,
+                            story_id as shared_story_id,
+                            story_key as shared_story_key,
+                            taiwan_relation_score as
+                            shared_taiwan_relation_score,
+                            zone_concentration_errors)
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
 MAX_RETRIES = 2
@@ -185,6 +195,8 @@ _REASON_CODE_CLASS["EVIDENCE"] = HOLDING_CLASS_EVIDENCE
 EDITION_FAILURE_CODES = frozenset({
     "CONTINENT_FAIL", "COUNT_BELOW_FLOOR", "VALIDATION_FAIL",
     "EXCEPTION_ABORT", "PYTHON_NOT_STARTED", "RECORD_WRITE_FAILED",
+    # 系統性事實失敗整版停發（2027-01-01 定案版第 7 步補修）。
+    "SYSTEMIC_FACT_FAIL",
 })
 
 # 階段耗時鍵集合（設計書 v2 設計三）：固定六段，不增減。
@@ -199,16 +211,35 @@ HOLDING_LIFECYCLE_EVENTS: list[dict[str, Any]] = []
 # 寫稿層逐則攔截紀錄（_normalized_model_story 擋下時 append），
 # main() 收尾時收進該版紀錄的淘汰清單。
 WRITING_REJECTIONS: list[dict[str, Any]] = []
+# 最小事實關發現紀錄（定案版設計五）：擋下與只記錄的都收，
+# main() 收尾時收進該版紀錄的 factGateFindings／factGateSummary，
+# 供試跑期量測誤判率。
+FACT_GATE_FINDINGS: list[dict[str, Any]] = []
+# 寫稿淘汰明細（定案版設計三・第 5 步）：_normalized_model_story
+# 每次擋下時與 WRITING_REJECTIONS 同步 append 一筆含欄位／子類／
+# 證據的明細，供 collect_zone 的修復鏈（直修→影響判定→重寫→
+# 淘汰分流）認領；WRITING_REJECTIONS 原格式不變。
+DRAFT_REJECTION_DETAILS: list[dict[str, Any]] = []
+# 帶錯重寫修復事件（第 5 步）：修復階段 append，main() 收尾時
+# 切片彙總進該版紀錄的 draftRepairSummary。
+DRAFT_REPAIR_EVENTS: list[dict[str, Any]] = []
 
-# 國際區「與台灣關係 0 分」則數上限：validate_editorial_set 用 3
-# （站主定案維持 3）；redesign_rules.publish_gate 另有上限 2，
-# 換選修法以較嚴的 2 為換選目標，換完兩道門檻都要能過才算成功。
-MAX_NO_TAIWAN_RELATION = 3
-PUBLISH_GATE_MAX_NO_RELATION = 2
+# 國際區「未證明與台灣有關」則數上限：單一出處 =
+# redesign_rules.PUBLICATION_RULES["max_no_relation"]（2027-01-01
+# 定案版第 1 步收斂：舊制 validate 用 3、publish_gate 用 2 雙制
+# 並存，是 2027-01-01 早版整版被自家門檻殺掉的原因之一；定案
+# 統一為 2，計數走 count_unproven_international 單一函式）。
+MAX_NO_TAIWAN_RELATION = PUBLICATION_RULES["max_no_relation"]
+PUBLISH_GATE_MAX_NO_RELATION = PUBLICATION_RULES["max_no_relation"]
+# NASA 每版最多一則：單一出處 = PUBLICATION_RULES["max_nasa_per_edition"]
+# （2027-01-01 三方審查修正 A5 收斂：原散在組版預檢／早驗／救援／最終
+# 檢查四處寫死 >1，改讀本常數；池子層與寫稿提示的「累積時 >=1 就停」
+# 是選稿層節流、語意不同，不在此收斂範圍）。
+MAX_NASA_PER_EDITION = PUBLICATION_RULES["max_nasa_per_edition"]
 
 
 class ImpactCountError(RuntimeError):
-    """國際區與台灣關係 0 分則數超過上限（換選修法的觸發點）。"""
+    """國際區「未證明與台灣有關」則數超過上限（換選修法的觸發點）。"""
 
 # 連結網域白名單：只控制原文連結可指向哪些網域，不代表授權狀態。
 # 授權分級見 SOURCE_LICENSE_METADATA；紅燈來源已於 2026-12-24 移除
@@ -2300,11 +2331,11 @@ def _story_slot(src: dict[str, Any], item: dict[str, Any]) -> str:
         return cat
     return _TOPIC_ALIASES.get(cat, "culture")
 
-ZONE_STORY_TARGET = 7
-ZONE_STORY_MIN = 4  # 彈性門檻（2026-12-26 站主批准）：每區最低 4 則重點版，低於 4 則才不出刊
-MAX_SOURCE_PER_ZONE = 2
+ZONE_STORY_TARGET = PUBLICATION_RULES["zone_story_target"]
+ZONE_STORY_MIN = PUBLICATION_RULES["zone_story_min"]  # 彈性門檻（2026-12-26 站主批准）：每區最低 4 則重點版，低於 4 則才不出刊
+MAX_SOURCE_PER_ZONE = PUBLICATION_RULES["max_per_zone_source"]
 MAX_SOURCE_PER_EDITION = 3
-MAX_CATEGORY_PER_ZONE = 2  # 與出刊門檻一致（2026-12-26）：每區單一分類最多 2 則，選稿階段先擋，避免整版被門檻退回
+MAX_CATEGORY_PER_ZONE = PUBLICATION_RULES["max_per_zone_category"]  # 與出刊門檻一致（2026-12-26）：每區單一分類最多 2 則，選稿階段先擋，避免整版被門檻退回
 MAX_CATEGORY_PER_EDITION = 4
 GEMINI_ATTEMPTS_PER_ZONE = 8
 
@@ -2362,24 +2393,17 @@ def _valid_taiwan_score(value: object) -> bool:
 
 
 def taiwan_relation_score(story: dict[str, Any]) -> int | None:
-    """與台灣關係分數（0–3），「無台灣影響則數」的統一計算定義。
+    """與台灣關係分數（0–3）——委託 redesign_rules 的唯一出處
+    （2027-01-01 地基步收斂：原兩邊各有一份鏡像實作，定義以
+    redesign_rules.taiwan_relation_score 為準，本函式只轉呼叫，
+    禁止再複製第二份邏輯）。
 
-    優先用寫稿時同一次 Gemini 輸出帶的 ``taiwanScore`` 欄位：
-    0＝與台灣無關、1＝間接（同產業／同區域背景）、2＝明顯（影響台灣
-    市場／政策／供應鏈）、3＝直接（點名台灣或直接衝擊台灣民生）。
-    沒有此欄位的稿子（降級模板／常備庫存／歷史補位等非 Gemini 稿）
-    由 impact.kind 推導：none→0、indirect→1、direct→2。
-    台灣區稿子不適用（kind=local）回傳 None；分數欄位存在但不合法
-    （非 int 或超出 0–3）回傳 -1，讓驗證逐則擋下。
-    redesign_rules.taiwan_relation_score 是同一套定義的鏡像實作
-    （該模組不 import 本模組以免循環），改定義時兩邊要一起改。
+    定義摘要：優先用寫稿時同一次 Gemini 輸出帶的 ``taiwanScore``
+    欄位（0＝無關、1＝間接、2＝明顯、3＝直接）；沒有此欄位的稿子
+    由 impact.kind 推導：none→0、indirect→1、direct→2。台灣區稿子
+    不適用（kind=local）回傳 None；分數欄位不合法回傳 -1。
     """
-    if isinstance(story, dict) and story.get("taiwanScore") is not None:
-        value = story.get("taiwanScore")
-        return value if _valid_taiwan_score(value) else -1
-    impact = story.get("impact") if isinstance(story, dict) else None
-    kind = str((impact or {}).get("kind") or "").strip() if isinstance(impact, dict) else ""
-    return {"none": 0, "indirect": 1, "direct": 2}.get(kind)
+    return shared_taiwan_relation_score(story)
 
 
 def _impact_is_valid(impact: object, zone: str) -> bool:
@@ -2412,23 +2436,54 @@ def _normalized_model_story(
     story instead of being silently trusted or repaired.
     """
     derived_source_id = str(src.get("sourceId") or src.get("id") or "").strip()
-    if not derived_source_id or _derived_zone(src) != zone:
+
+    def _reject_draft(code: str, *, field: str = "", subkind: str = "",
+                      detail: str = "",
+                      fact_findings: list[dict[str, Any]] | None = None
+                      ) -> None:
+        """出生淘汰的單一出口（定案版設計三・第 5 步）：原
+        WRITING_REJECTIONS 紀錄呼叫一字不改，另 append 一筆含
+        欄位／子類／來源證據的明細（DRAFT_REJECTION_DETAILS），
+        供 collect_zone 修復鏈認領、四段式錯誤訊息組裝。"""
         _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "MODEL_FORMAT")
+                                str(item.get("title") or ""), code)
+        DRAFT_REJECTION_DETAILS.append({
+            "sourceIndex": src.get("sourceIndex"),
+            "sourceId": derived_source_id,
+            "zone": zone,
+            "code": code,
+            "field": field,
+            "subkind": subkind,
+            "detail": detail,
+            "factFindings": fact_findings or [],
+        })
+
+    if not derived_source_id or _derived_zone(src) != zone:
+        _reject_draft("MODEL_FORMAT", field="sourceIndex",
+                      subkind="structure",
+                      detail="候補來源缺失，或來源分區與本區不符")
         return None
     supplied_source_id = str(item.get("sourceId") or "").strip()
     if supplied_source_id and supplied_source_id != derived_source_id:
-        _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "MODEL_FORMAT")
+        _reject_draft(
+            "MODEL_FORMAT", field="sourceId", subkind="identity",
+            detail=(f"稿件 sourceId「{supplied_source_id}」與候補來源"
+                    f"「{derived_source_id}」不符"))
         return None
     supplied_zone = str(item.get("zone") or "").strip()
     if supplied_zone and supplied_zone != zone:
-        _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "MODEL_FORMAT")
+        _reject_draft(
+            "MODEL_FORMAT", field="zone", subkind="identity",
+            detail=f"稿件 zone「{supplied_zone}」與本區「{zone}」不符")
         return None
     if not _impact_is_valid(item.get("impact"), zone):
-        _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "EVIDENCE")
+        _imp = item.get("impact") if isinstance(item.get("impact"), dict) else {}
+        _reject_draft(
+            "EVIDENCE", field="impact", subkind="impact",
+            detail=(f"impact 結構或證據未過驗證（kind={_imp.get('kind')!r}、"
+                    f"relevant={_imp.get('relevant')!r}、"
+                    f"zh 有無={bool(str(_imp.get('zh') or '').strip())}、"
+                    f"en 有無={bool(str(_imp.get('en') or '').strip())}）"))
         return None
     # 與台灣關係分數（2026-12-28 站主定案）：國際稿寫稿當下必須由同
     # 一次 Gemini 輸出帶 taiwanScore（0–3），且須與 impact 一致
@@ -2438,22 +2493,24 @@ def _normalized_model_story(
     if zone == "international":
         score = item.get("taiwanScore")
         if not _valid_taiwan_score(score):
-            _note_writing_rejection(
-                derived_source_id, str(item.get("title") or ""),
-                "MODEL_FORMAT")
+            _reject_draft(
+                "MODEL_FORMAT", field="taiwanScore", subkind="score",
+                detail=f"taiwanScore 缺失或不在 0–3：{score!r}")
             return None
         impact_kind = str(item["impact"]["kind"]).strip()
         if (impact_kind == "none") != (score == 0):
-            _note_writing_rejection(
-                derived_source_id, str(item.get("title") or ""),
-                "MODEL_FORMAT")
+            _reject_draft(
+                "MODEL_FORMAT", field="taiwanScore", subkind="score",
+                detail=(f"taiwanScore={score} 與 impact kind={impact_kind} "
+                        "不一致（none 必須 0 分、direct/indirect 必須 1–3 分）"))
             return None
     for field in ("title", "summary", "enTitle", "enSummary", "zhContent", "enContent"):
         if not str(item.get(field) or "").strip():
-            _note_writing_rejection(
-                derived_source_id, str(item.get("title") or ""),
+            _reject_draft(
                 "ZH_FIELD" if field in ("title", "summary", "zhContent")
-                else "EN_FIELD")
+                else "EN_FIELD",
+                field=field, subkind="empty",
+                detail=f"欄位 {field} 空白")
             return None
     # 中文標題混英文字串（2026-12-30 站主核准 B 案）：與 publish_gate
     # 共用 redesign_rules.zh_title_latin_run 同一條規則，寫稿出生就
@@ -2468,18 +2525,53 @@ def _normalized_model_story(
             f"INFO: 寫稿攔截：來源 {derived_source_id} 中文標題混英文字串"
             f"「{_latin_run}」，本則不採用",
             flush=True)
-        _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "ZH_FIELD")
+        _reject_draft(
+            "ZH_FIELD", field="title", subkind="latin_title",
+            detail=f"中文標題混入未翻譯英文字串「{_latin_run}」")
         return None
     importance = item.get("importance")
     if isinstance(importance, bool) or not isinstance(importance, int):
-        _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "MODEL_FORMAT")
+        _reject_draft(
+            "MODEL_FORMAT", field="importance", subkind="importance",
+            detail=f"importance 必須是 1–5 的整數，收到 {importance!r}")
         return None
     if not 1 <= importance <= 5:
-        _note_writing_rejection(derived_source_id,
-                                str(item.get("title") or ""), "MODEL_FORMAT")
+        _reject_draft(
+            "MODEL_FORMAT", field="importance", subkind="importance",
+            detail=f"importance 超出 1–5：{importance}")
         return None
+
+    # 最小事實關（定案版設計五・第 2 步）：對來源標題＋摘要跑
+    # 譯名／數字／完成狀態比對。明確衝突（blocking）直接擋下、
+    # 記 FACT_* 原因碼；其餘發現只記錄不擋，收進出刊紀錄供
+    # 試跑期量測誤判率。零新增呼叫、純規則比對。
+    try:
+        _fact_findings = fact_gate.check_draft(
+            item,
+            f"{src.get('title') or ''}\n{src.get('description') or ''}")
+    except fact_gate.FactGateError:
+        raise
+    except Exception as exc:
+        # 事實關機制本身壞掉（W9）：不是這篇稿有問題，是把關
+        # 失效——包成 FactGateError 一路中止本版，不得被寫稿
+        # 迴圈的泛用 except 當成模型失敗吞掉。
+        raise fact_gate.FactGateError(
+            f"事實關執行失敗（來源 {derived_source_id}）：{exc!r}"
+        ) from exc
+    if _fact_findings:
+        _note_fact_gate_findings(
+            derived_source_id, str(item.get("title") or ""),
+            _fact_findings, "gate",
+            story_key=shared_story_id(src))
+        _blocking = [f for f in _fact_findings if f.get("blocking")]
+        if _blocking:
+            _reject_draft(
+                str(_blocking[0].get("type") or "FACT_GATE"),
+                field=str(_blocking[0].get("field") or ""),
+                subkind="fact",
+                detail=str(_blocking[0].get("detail") or ""),
+                fact_findings=_blocking)
+            return None
 
     normalized = dict(item)
     normalized["sourceId"] = derived_source_id
@@ -2495,6 +2587,172 @@ def _normalized_model_story(
         "relevant": item["impact"]["relevant"],
     }
     return normalized
+
+
+def _call_draft_rewrite(
+    zone: str, jobs: list[dict[str, Any]], today: str,
+) -> tuple[dict[str, dict[str, Any]], int, bool]:
+    """帶錯重寫的合批呼叫（定案版設計三・3.2/3.5・第 5 步）。
+
+    同區同輪的待修稿合併成一次呼叫；沿用寫稿的 Lite 模型清單與
+    輪替（discover_model_v1beta＋DISCOVERED_MODELS）、GEMINI_STATS
+    計數、HTTP 400 關閉 schema 重試——與 _call_english_field_repair
+    同一套機制，不新增模型、不繞過。每則 job 附四段式錯誤訊息＋
+    來源原文（標題＋摘要，每輪重附），只回傳被點名欄位的修正值；
+    impact 永遠不在 job 內（證據不足由程式判定，不呼叫模型）。
+    回傳 ({job key: {欄位: 修正值}}, 實際 HTTP 嘗試數, 是否成功
+    取得可用回應)。第三值是第 5 步三方審查修正 V5 的計次語意：
+    呼叫失敗（429／timeout／schema 失敗／全模型失敗）回
+    ok=False——呼叫端不得把失敗寫入快取、不得消耗故事的重寫
+    輪次；但合批呼叫次數（note_batch_call）照計，因為 HTTP 嘗
+    試確實發生、版本成本上限要擋的是嘗試量。任何失敗回傳空
+    dict，絕不丟例外擋出刊。
+    """
+    if not jobs:
+        return {}, 0, True
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        print("WARN: 帶錯重寫略過：未設定 GEMINI_API_KEY", flush=True)
+        return {}, 0, False
+    try:
+        first_model = discover_model_v1beta(api_key)
+    except Exception as exc:
+        print(f"WARN: 帶錯重寫略過：模型探索失敗：{exc}", flush=True)
+        return {}, 0, False
+    models = list(dict.fromkeys([first_model] + DISCOVERED_MODELS))
+    field_properties: dict[str, Any] = {
+        name: {"type": "STRING"}
+        for name in ("title", "summary", "enTitle", "enSummary",
+                     "zhContent", "enContent")
+    }
+    field_properties.update({
+        "taiwanScore": {"type": "INTEGER"},
+        "importance": {"type": "INTEGER"},
+    })
+    response_schema = {
+        "type": "OBJECT",
+        "properties": {
+            "fixes": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "key": {"type": "STRING"},
+                        "fields": {
+                            "type": "OBJECT",
+                            "properties": field_properties,
+                        },
+                    },
+                    "required": ["key", "fields"],
+                },
+            },
+        },
+        "required": ["fixes"],
+    }
+    prompt = {
+        "date": today,
+        "zone": zone,
+        "task": "draft_rewrite",
+        "promptVersion": draft_repair.PROMPT_VERSION,
+        "jobs": jobs,
+        "instructions": (
+            "這是帶錯重寫：每則 job 是一份被系統退稿的草稿，附四段式"
+            "錯誤訊息（類型／位置／來源證據／允許修正範圍）、來源原文"
+            "（sourceTitle＋sourceDescription）與被點名欄位的現值"
+            "（current）。只修正 allowedFields 列出的欄位，其他欄位"
+            "一律不要回傳、不要更動；impact 不在本次範圍內，不得輸出"
+            "impact。修正內容的事實、數字、日期、人名只能來自來源原文"
+            "與錯誤訊息的證據，不得新增來源原文沒有的內容。中文欄位"
+            "用繁體中文（人名與機構用正確中文譯名、英文縮寫展開）、"
+            "英文欄位用英文；數字一律用阿拉伯數字。taiwanScore 必須與"
+            "現稿 impact 一致：kind=none 給 0、indirect 給 1 或 2、"
+            "direct 給 2 或 3；importance 給 1 到 5 的整數。只回傳有"
+            "修正的 job。回傳純 JSON（不要加說明文字）："
+            "fixes[{key, fields{欄位: 修正值}}]，key 原樣複製輸入的 key。"
+        ),
+    }
+
+    def build_body(schema_enabled: bool) -> bytes:
+        generation_config: dict[str, Any] = {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 8192,
+            "temperature": 0.2,
+        }
+        if schema_enabled:
+            generation_config["responseSchema"] = response_schema
+        return json.dumps(
+            {
+                "contents": [{"parts": [{"text": json.dumps(prompt, ensure_ascii=False)}]}],
+                "generationConfig": generation_config,
+            },
+            ensure_ascii=False,
+        ).encode("utf-8")
+
+    schema_enabled = True
+    pointer = 0
+    attempts = 0
+    while attempts < 3 and pointer < len(models):
+        current_model = models[pointer]
+        endpoint = f"{GEMINI_BASE_URL}/v1beta/models/{current_model}:generateContent"
+        request = urllib.request.Request(
+            endpoint,
+            data=build_body(schema_enabled),
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "x-goog-api-key": api_key,
+            },
+        )
+        attempts += 1
+        try:
+            GEMINI_STATS["calls"] += 1
+            with urllib.request.urlopen(request, timeout=45) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            response_text = payload["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = extract_json_object(response_text)
+            fixes_value = parsed.get("fixes")
+            if not isinstance(fixes_value, list):
+                raise ValueError("fixes 不是清單")
+            out: dict[str, dict[str, Any]] = {}
+            for fix in fixes_value:
+                if (isinstance(fix, dict)
+                        and isinstance(fix.get("key"), str)
+                        and isinstance(fix.get("fields"), dict)):
+                    out[fix["key"]] = fix["fields"]
+            print(
+                f"INFO: 帶錯重寫：模型 {current_model} 第 {attempts} 次嘗試"
+                f"回傳 {len(out)} 則修正",
+                flush=True,
+            )
+            return out, attempts, True
+        except urllib.error.HTTPError as exc:
+            if exc.code in (429, 503):
+                GEMINI_STATS[str(exc.code)] += 1
+            if exc.code == 400 and schema_enabled:
+                schema_enabled = False
+                print(
+                    f"WARN: 帶錯重寫：模型 {current_model} 不支援結構化輸出"
+                    "（HTTP 400），關閉 responseSchema 後重試同模型",
+                    flush=True,
+                )
+                continue
+            print(
+                f"WARN: 帶錯重寫：模型 {current_model} 失敗"
+                f"（HTTP {exc.code}/{classify_http_error(exc.code)}），換下一個模型",
+                flush=True,
+            )
+            pointer += 1
+            continue
+        except Exception as exc:
+            if isinstance(exc, (KeyboardInterrupt, SystemExit)):
+                raise
+            print(
+                f"WARN: 帶錯重寫：模型 {current_model} 回應無法使用：{exc}，"
+                "換下一個模型",
+                flush=True,
+            )
+            pointer += 1
+            continue
+    return {}, attempts, False
 
 
 def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
@@ -2537,6 +2795,15 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         "global_source_counts": {},
         "global_category_counts": {},
     }
+    # 帶錯重寫 ledger（第 5 步）：本版單一實例，兩區共用計次與
+    # 每版呼叫上限；TRANSBRIEF_AUDIT_DIR 有明設時綁定檔案持久
+    # 化，同版重跑沿用計次與快取、不重複付費（見 draft_repair）。
+    _run_id, _run_attempt = _run_id_attempt()
+    rewrite_ledger = draft_repair.RewriteLedger(today, _run_id)
+    rewrite_ledger.bind_persistence(draft_repair.audit_root())
+    state["rewrite_ledger"] = rewrite_ledger
+    state["run_id"] = _run_id
+    state["run_attempt"] = _run_attempt
 
     def response_schema() -> dict[str, Any]:
         impact_schema = {
@@ -2672,6 +2939,117 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             spares.append(normalized)
             spare_indices.add(source_index)
 
+        # 寫稿出生淘汰的修復登記表（定案版設計三・第 5 步）：主
+        # 迴圈逐稿認領 DRAFT_REJECTION_DETAILS 中屬於該稿的明細，
+        # attempts 迴圈用盡仍缺額時由修復階段依固定順序處理。
+        # 以 sourceIndex 為鍵：同一候補多次淘汰合併成一筆（第 5
+        # 步三方審查修正 V1——保留全部錯誤代碼、主明細取最嚴重
+        # 者，不再只留最後一筆）。
+        repair_registry: dict[int, dict[str, Any]] = {}
+        # V12：出現過 blocking 事實錯誤的候補索引——後續 attempts
+        # 以 build_body 的 used_indices 排除機制不再讓模型重選
+        # （黏住的不只是修復鏈，連重選都排除）。
+        sticky_indices: set[int] = set()
+
+        def _write_quarantine_now(entry: dict[str, Any],
+                                  detail: dict[str, Any]) -> None:
+            """淘汰當下即時寫稽核快照（V2）：不等修復階段——本區
+            後來補滿、修復階段不啟動時，捏造稿也留得下快照。同
+            draft 重寫同一檔名＝更新 findings、不重複寫檔。寫入
+            失敗只 WARN、不擋出刊。"""
+            try:
+                entry["quarantine_path"] = (
+                    draft_repair.write_quarantine_snapshot(
+                        draft_repair.audit_root(),
+                        run_id=state["run_id"],
+                        run_attempt=state["run_attempt"],
+                        story_id=entry["story_id"],
+                        cluster=entry["cluster"],
+                        draft_id=(f"{detail.get('sourceId') or ''}:"
+                                  f"{entry['src'].get('sourceIndex')}"),
+                        attempt=state["rewrite_ledger"].rounds_used(
+                            entry["cluster"]) + 1,
+                        model=str(entry.get("model") or ""),
+                        detail=detail, item=entry["item"]))
+                entry["quarantine_written"] = True
+            except Exception as exc:
+                print(f"WARN: 稽核快照即時寫入失敗（不擋出刊）：{exc}",
+                      flush=True)
+
+        def _register_rejection(item: dict[str, Any],
+                                src: dict[str, Any], model_name: str,
+                                detail: dict[str, Any]) -> None:
+            """認領一筆出生淘汰進登記表：同候補合併（V1）、
+            blocking 事實錯誤黏住 cluster＋排除重選（V1/V12）、
+            並在淘汰當下寫稽核快照（V2）。"""
+            ledger = state["rewrite_ledger"]
+            source_index = int(src.get("sourceIndex"))
+            entry = repair_registry.get(source_index)
+            if entry is None:
+                entry = {
+                    "item": item, "src": src, "zone": zone,
+                    "model": model_name, "details": [],
+                    "cluster": ledger.cluster_for(src),
+                    "story_id": shared_story_id(src),
+                    "accepted": False, "routed": False,
+                    "quarantine_written": False,
+                }
+                repair_registry[source_index] = entry
+            entry["item"] = item
+            entry["model"] = model_name
+            entry["details"].append(detail)
+            entry["detail"] = draft_repair.primary_detail(
+                entry["details"])
+            entry["codes"] = [str(d.get("code") or "")
+                              for d in entry["details"]]
+            entry["sticky_major"] = any(
+                draft_repair.is_major_fact_error(d)
+                for d in entry["details"])
+            if draft_repair.is_major_fact_error(detail):
+                ledger.mark_sticky(entry["cluster"])
+                sticky_indices.add(source_index)
+                _write_quarantine_now(entry, detail)
+            elif ledger.is_sticky(entry["cluster"]):
+                # 同 cluster 的其他來源稿：cluster 已黏住，本稿
+                # 也排除重選（重寫排除在修復階段以 is_sticky 把關）。
+                sticky_indices.add(source_index)
+
+        def _mark_source_accepted(source_index: int) -> None:
+            """同來源後來產出合格稿（收錄或備選）→ 登記表舊稿
+            作廢：不進修復鏈、不計淘汰（其故事已出刊）。淘汰
+            當下已寫的稽核快照保留——那是壞稿本身的稽核軌跡。"""
+            entry = repair_registry.get(source_index)
+            if entry is not None:
+                entry["accepted"] = True
+
+        def accept_story(normalized: dict[str, Any],
+                         source_index: int) -> bool:
+            """收納一則已通過出生驗證的稿：目標／來源／分類上限
+            擋下 → 進備選池；否則收進 collected 並計數。主迴圈與
+            第 5 步修復階段共用同一套收納規則（原主迴圈邏輯抽出
+            、行為不變）。回傳 True 表示收進 collected。"""
+            sid = normalized["sourceId"]
+            category = normalized["category"]
+            if (len(collected) >= ZONE_STORY_TARGET
+                    or zone_source_counts.get(sid, 0) >= MAX_SOURCE_PER_ZONE
+                    or state["global_source_counts"].get(sid, 0) >= MAX_SOURCE_PER_EDITION
+                    or (sid == "nasa" and state["global_source_counts"].get(sid, 0) >= 1)
+                    or zone_category_counts.get(category, 0) >= MAX_CATEGORY_PER_ZONE
+                    or state["global_category_counts"].get(category, 0) >= MAX_CATEGORY_PER_EDITION):
+                offer_spare(normalized, source_index)
+                return False
+            collected.append(normalized)
+            collected_indices.add(source_index)
+            zone_source_counts[sid] = zone_source_counts.get(sid, 0) + 1
+            zone_category_counts[category] = zone_category_counts.get(category, 0) + 1
+            state["global_source_counts"][sid] = (
+                state["global_source_counts"].get(sid, 0) + 1
+            )
+            state["global_category_counts"][category] = (
+                state["global_category_counts"].get(category, 0) + 1
+            )
+            return True
+
         zone_source_counts: dict[str, int] = {}
         zone_category_counts: dict[str, int] = {}
         metadata: dict[str, Any] = {}
@@ -2702,7 +3080,11 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             endpoint = f"{GEMINI_BASE_URL}/{api_version}/models/{current_model}:generateContent"
             request = urllib.request.Request(
                 endpoint,
-                data=build_body(zone, zone_articles, collected_indices, len(collected)),
+                # V12：黏住的事實錯誤候補一併列入「不可使用」，
+                # 模型後續 attempts 不再重選同一候補同錯重犯。
+                data=build_body(zone, zone_articles,
+                                collected_indices | sticky_indices,
+                                len(collected)),
                 headers={
                     "Content-Type": "application/json; charset=utf-8",
                     "x-goog-api-key": api_key,
@@ -2738,33 +3120,22 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     src = source_map.get(source_index)
                     if not src or source_index in collected_indices or source_index in spare_indices:
                         continue
+                    _detail_mark = len(DRAFT_REJECTION_DETAILS)
                     normalized = _normalized_model_story(item, src, zone)
                     if normalized is None:
+                        # 出生淘汰：認領屬於本稿的淘汰明細，登記
+                        # 進修復鏈（第 5 步）；修復在 attempts 迴
+                        # 圈用盡仍缺額時才啟動，這裡只登記不處理
+                        # （重大事實錯誤的分流與黏住在登記當下就
+                        # 生效，見 _register_rejection）。
+                        if len(DRAFT_REJECTION_DETAILS) > _detail_mark:
+                            _register_rejection(
+                                item, src, current_model,
+                                DRAFT_REJECTION_DETAILS[-1])
                         continue
-                    sid = normalized["sourceId"]
-                    category = normalized["category"]
-                    if (len(collected) >= ZONE_STORY_TARGET
-                            or zone_source_counts.get(sid, 0) >= MAX_SOURCE_PER_ZONE
-                            or state["global_source_counts"].get(sid, 0) >= MAX_SOURCE_PER_EDITION
-                            or (sid == "nasa" and state["global_source_counts"].get(sid, 0) >= 1)
-                            or zone_category_counts.get(category, 0) >= MAX_CATEGORY_PER_ZONE
-                            or state["global_category_counts"].get(category, 0) >= MAX_CATEGORY_PER_EDITION):
-                        # 已寫好但未選入（目標已滿或上限擋下）：留作
-                        # 本版換選備選，不直接丟棄。
-                        offer_spare(normalized, source_index)
-                        continue
-
-                    collected.append(normalized)
-                    collected_indices.add(source_index)
-                    zone_source_counts[sid] = zone_source_counts.get(sid, 0) + 1
-                    zone_category_counts[category] = zone_category_counts.get(category, 0) + 1
-                    state["global_source_counts"][sid] = (
-                        state["global_source_counts"].get(sid, 0) + 1
-                    )
-                    state["global_category_counts"][category] = (
-                        state["global_category_counts"].get(category, 0) + 1
-                    )
-                    added_this_round += 1
+                    _mark_source_accepted(source_index)
+                    if accept_story(normalized, source_index):
+                        added_this_round += 1
 
                 last_detail = (
                     f"本次新增 {added_this_round} 則，{zone_label}累積 "
@@ -2839,6 +3210,10 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 )
                 state["backoff_step"] += 1
                 continue
+            except fact_gate.FactGateError:
+                # 事實關機制失效（W9）：不是模型回應失敗，換模型
+                # 重試也修不好——直接往上拋中止本版。
+                raise
             except Exception as exc:
                 if isinstance(exc, (KeyboardInterrupt, SystemExit)):
                     raise
@@ -2851,6 +3226,439 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     flush=True,
                 )
                 continue
+
+        # ── 第 5 步修復階段（定案版設計三）：attempts 迴圈用盡仍
+        # 缺額時才啟動。固定順序：程式直修 → impact 程式判定 →
+        # 合批帶錯重寫 → 淘汰分流。零呼叫的步驟先行，花錢的重寫
+        # 是最後手段；全程受每版呼叫上限（ledger）與本區截止時
+        # 間約束，到點未修完的稿直接淘汰、不拖出刊。
+        def _repair_event(kind: str, entry: dict[str, Any],
+                          **extra: Any) -> None:
+            detail = entry["detail"]
+            event = {
+                "kind": kind,
+                "zone": zone,
+                "cluster": entry.get("cluster", ""),
+                "storyId": entry.get("story_id", ""),
+                "sourceId": detail.get("sourceId", ""),
+                "code": detail.get("code", ""),
+                "field": detail.get("field", ""),
+                "signature": draft_repair.error_signature(detail),
+            }
+            event.update(extra)
+            DRAFT_REPAIR_EVENTS.append(event)
+
+        def _repair_revalidate(entry: dict[str, Any],
+                               candidate_item: dict[str, Any]
+                               ) -> dict[str, Any] | None:
+            """以原出生閘門重驗一份修過的稿（含事實關）：過了回
+            normalized；沒過回 None 並把新淘汰明細併入登記
+            （V1：全部代碼保留、主明細取最嚴重者）；重驗冒出新
+            的 blocking 事實錯誤 → cluster 立即黏住（V7：視同重
+            大錯誤，不進下一輪重寫），分流由淘汰步寫稽核區。"""
+            mark = len(DRAFT_REJECTION_DETAILS)
+            normalized = _normalized_model_story(
+                candidate_item, entry["src"], zone)
+            if normalized is None:
+                if len(DRAFT_REJECTION_DETAILS) > mark:
+                    new_detail = DRAFT_REJECTION_DETAILS[-1]
+                    entry["item"] = candidate_item
+                    entry.setdefault("details", []).append(new_detail)
+                    entry["detail"] = draft_repair.primary_detail(
+                        entry["details"])
+                    entry["codes"] = [str(d.get("code") or "")
+                                      for d in entry["details"]]
+                    if draft_repair.is_major_fact_error(new_detail):
+                        entry["sticky_major"] = True
+                        state["rewrite_ledger"].mark_sticky(
+                            entry.get("cluster", ""))
+                return None
+            return normalized
+
+        def _apply_rewrite_fields(item: dict[str, Any],
+                                  detail: dict[str, Any],
+                                  fields: dict[str, Any]
+                                  ) -> dict[str, Any] | None:
+            """把重寫回傳值併入稿件：只准動 allowedFields 內的欄
+            位，型別不符或空白的值丟棄；一個可用值都沒有 → None。
+            其他欄位（含 impact）一律原樣——欄位鎖定在此落實。"""
+            allowed = draft_repair.allowed_rewrite_fields(detail)
+            merged = dict(item)
+            applied = False
+            for field in allowed:
+                if field not in fields:
+                    continue
+                value = fields[field]
+                if field in ("taiwanScore", "importance"):
+                    if isinstance(value, bool) or not isinstance(value, int):
+                        continue
+                elif not isinstance(value, str) or not value.strip():
+                    continue
+                merged[field] = value
+                applied = True
+            return merged if applied else None
+
+        def _rewrite_rounds(pending: list[dict[str, Any]],
+                            ledger: draft_repair.RewriteLedger,
+                            phase_started: float
+                            ) -> list[dict[str, Any]]:
+            """合批帶錯重寫：同區同輪一次呼叫；每故事 ≤2 輪
+            （ledger 以 cluster 計次，換來源不重置）；同（日期,
+            cluster, 錯誤簽名, 來源內容 hash, 規則版本）先查快取，
+            命中不重複付費、命中後仍走完整出生閘門重驗（V5）。
+            cluster 黏住（曾出現 blocking 事實錯誤）者整批排除
+            重寫（V1）。呼叫失敗不消耗輪次、不寫快取（V5）。
+            回傳仍未修成的稿（交淘汰分流）。"""
+            pool: list[dict[str, Any]] = []
+            passthrough: list[dict[str, Any]] = []
+            for entry in pending:
+                if (draft_repair.allowed_rewrite_fields(entry["detail"])
+                        and not ledger.is_sticky(entry["cluster"])):
+                    pool.append(entry)
+                else:
+                    passthrough.append(entry)
+            for round_no in range(
+                    1, draft_repair.REWRITE_MAX_ROUNDS_PER_STORY + 1):
+                if not pool or len(collected) >= ZONE_STORY_TARGET:
+                    break
+                if (time.monotonic() > zone_deadline
+                        or time.monotonic() - phase_started
+                        > draft_repair.REWRITE_PHASE_MAX_SECONDS):
+                    print(
+                        f"INFO: 帶錯重寫：{zone_label}修復階段到達時間上限，"
+                        "未修完的稿直接淘汰",
+                        flush=True)
+                    break
+                if ledger.budget_left() <= 0:
+                    print(
+                        "INFO: 帶錯重寫：本版合批呼叫已達硬上限"
+                        f"（{draft_repair.REWRITE_MAX_BATCH_CALLS_PER_EDITION} 次），"
+                        "未修完的稿直接淘汰",
+                        flush=True)
+                    break
+                jobs: list[dict[str, Any]] = []
+                job_entries: dict[str, dict[str, Any]] = {}
+                for entry in list(pool):
+                    cluster = entry["cluster"]
+                    if (ledger.rounds_used(cluster)
+                            >= draft_repair.REWRITE_MAX_ROUNDS_PER_STORY):
+                        pool.remove(entry)
+                        passthrough.append(entry)
+                        continue
+                    detail = entry["detail"]
+                    signature = draft_repair.error_signature(detail)
+                    source_hash = draft_repair.source_content_hash(
+                        entry["src"])
+                    cached = ledger.cache_get(
+                        cluster, signature, source_hash)
+                    if cached is not None:
+                        merged = _apply_rewrite_fields(
+                            entry["item"], detail, cached)
+                        normalized = (
+                            _repair_revalidate(entry, merged)
+                            if merged is not None else None)
+                        if normalized is not None:
+                            entry["accepted"] = True
+                            accept_story(
+                                normalized,
+                                int(entry["src"]["sourceIndex"]))
+                            _repair_event(
+                                "rewrite_outcome", entry,
+                                outcome="accepted", cached=True,
+                                cacheHit=True, round=round_no,
+                                signatureBefore=signature,
+                                signatureAfter="accepted")
+                            pool.remove(entry)
+                            continue
+                        _repair_event(
+                            "rewrite_outcome", entry,
+                            outcome="cache_stale", cached=True,
+                            round=round_no, signatureBefore=signature,
+                            signatureAfter=draft_repair.error_signature(
+                                entry["detail"]))
+                        detail = entry["detail"]
+                        if not draft_repair.allowed_rewrite_fields(detail):
+                            # 快取重驗冒出不可重寫的新錯誤（例如
+                            # blocking 事實錯誤，V7）：不建 job、
+                            # 直接交淘汰分流。
+                            pool.remove(entry)
+                            passthrough.append(entry)
+                            continue
+                    feedback = draft_repair.build_error_feedback(
+                        detail, entry["item"], entry["src"])
+                    allowed = draft_repair.allowed_rewrite_fields(detail)
+                    key = (f"{cluster}#"
+                           f"{entry['src'].get('sourceIndex')}")
+                    jobs.append({
+                        "key": key,
+                        "error": {
+                            name: feedback[name]
+                            for name in ("type", "position",
+                                         "sourceEvidence", "allowedScope")
+                        },
+                        "sourceTitle": str(entry["src"].get("title") or ""),
+                        "sourceDescription": str(
+                            entry["src"].get("description") or ""),
+                        "allowedFields": allowed,
+                        "current": {
+                            name: entry["item"].get(name) for name in allowed
+                        },
+                    })
+                    job_entries[key] = entry
+                if not jobs:
+                    break
+                stats_before = GEMINI_STATS["calls"]
+                results, _attempts, call_ok = _call_draft_rewrite(
+                    zone, jobs, today)
+                actual_model_calls = GEMINI_STATS["calls"] - stats_before
+                ledger.note_batch_call()
+                DRAFT_REPAIR_EVENTS.append({
+                    "kind": "rewrite_call", "zone": zone,
+                    "jobs": len(jobs), "round": round_no,
+                    "actualModelCalls": actual_model_calls,
+                    "callOk": call_ok,
+                })
+                if not call_ok:
+                    # 呼叫層失敗（429/timeout/schema/全模型失敗）：
+                    # 不消耗任何故事的重寫輪次、不寫快取（V5）；
+                    # 本輪 job 全部視為「未判定」留待下一輪重試
+                    # （outcome 的 signatureAfter=None 不進重犯率
+                    # 分母）。合批呼叫次數照計（嘗試確實發生）。
+                    next_pool = []
+                    for entry in job_entries.values():
+                        _repair_event(
+                            "rewrite_outcome", entry,
+                            outcome="call_failed", cached=False,
+                            round=round_no,
+                            signatureBefore=draft_repair.error_signature(
+                                entry["detail"]),
+                            signatureAfter=None)
+                        next_pool.append(entry)
+                    pool = next_pool
+                    continue
+                # 計次以故事（cluster）為單位：同事件多稿同批
+                # 只算一輪，換來源不重置、也不雙計（定案 3.4）。
+                # 只有成功取得回應的呼叫才計輪次（V5）。
+                for _cluster in {entry["cluster"]
+                                 for entry in job_entries.values()}:
+                    ledger.note_round(_cluster)
+                next_pool: list[dict[str, Any]] = []
+                for key, entry in job_entries.items():
+                    cluster = entry["cluster"]
+                    signature_before = draft_repair.error_signature(
+                        entry["detail"])
+                    normalized = None
+                    fields = results.get(key)
+                    if fields:
+                        merged = _apply_rewrite_fields(
+                            entry["item"], entry["detail"], fields)
+                        if merged is not None:
+                            normalized = _repair_revalidate(entry, merged)
+                    if normalized is not None:
+                        allowed = draft_repair.allowed_rewrite_fields(
+                            entry["detail"])
+                        ledger.cache_put(
+                            cluster, signature_before,
+                            {name: merged[name] for name in allowed
+                             if name in merged},
+                            draft_repair.source_content_hash(
+                                entry["src"]))
+                        entry["accepted"] = True
+                        accept_story(
+                            normalized, int(entry["src"]["sourceIndex"]))
+                        _repair_event(
+                            "rewrite_outcome", entry, outcome="accepted",
+                            cached=False, round=round_no,
+                            signatureBefore=signature_before,
+                            signatureAfter="accepted")
+                    else:
+                        _repair_event(
+                            "rewrite_outcome", entry, outcome="failed",
+                            cached=False, round=round_no,
+                            signatureBefore=signature_before,
+                            signatureAfter=draft_repair.error_signature(
+                                entry["detail"]))
+                        if draft_repair.allowed_rewrite_fields(
+                                entry["detail"]):
+                            next_pool.append(entry)
+                        else:
+                            passthrough.append(entry)
+                # 本輪 job 內的稿：修成者已收納、未修成者在
+                # next_pool；job 外的稿在建 job 階段已全部分流
+                # （快取收納或輪次用盡），pool 直接換成 next_pool。
+                pool = next_pool
+            return passthrough + pool
+
+        def _route_eliminated(entry: dict[str, Any],
+                              ledger: draft_repair.RewriteLedger) -> None:
+            """淘汰分流（定案 3.7）：捏造/事實錯誤 → 隔離稽核區；
+            證據不足非捏造 → 留底待延續區；其餘只留紀錄統計。
+            寫入失敗只 WARN、不擋出刊。每筆登記只分流一次
+            （routed 旗標把關，V2 計數口徑：不重複計）。"""
+            if entry.get("routed"):
+                return
+            entry["routed"] = True
+            detail = entry["detail"]
+            route = draft_repair.elimination_route(detail)
+            extra: dict[str, Any] = {}
+            try:
+                if route == "quarantine":
+                    extra["storedAs"] = draft_repair.write_quarantine_snapshot(
+                        draft_repair.audit_root(),
+                        run_id=state["run_id"],
+                        run_attempt=state["run_attempt"],
+                        story_id=entry["story_id"],
+                        cluster=entry["cluster"],
+                        draft_id=(f"{detail.get('sourceId') or ''}:"
+                                  f"{entry['src'].get('sourceIndex')}"),
+                        attempt=ledger.rounds_used(entry["cluster"]) + 1,
+                        model=str(entry.get("model") or ""),
+                        detail=detail, item=entry["item"])
+                elif route == "followup":
+                    extra["storedAs"] = draft_repair.write_followup_entry(
+                        draft_repair.audit_root(),
+                        run_id=state["run_id"],
+                        story_id=entry["story_id"],
+                        cluster=entry["cluster"],
+                        src=entry["src"], item=entry["item"],
+                        detail=detail)
+            except Exception as exc:
+                print(f"WARN: 留底分流寫入失敗（不擋出刊）：{exc}",
+                      flush=True)
+            _repair_event("eliminated", entry, route=route, **extra)
+            print(
+                f"INFO: 帶錯重寫淘汰：{zone_label}來源 "
+                f"{detail.get('sourceId')} 代碼 {detail.get('code')} → {route}",
+                flush=True)
+
+        def repair_phase() -> None:
+            if len(collected) >= ZONE_STORY_TARGET or not repair_registry:
+                return
+            ledger = state["rewrite_ledger"]
+            phase_started = time.monotonic()
+            # 登記表已在認領當下以 sourceIndex 合併（V1）、
+            # cluster／story_id 也已在認領時算好，這裡只處理
+            # 尚未被合格稿頂替（accepted）、尚未分流（routed）
+            # 的登記稿。
+            remaining: list[dict[str, Any]] = []
+            # 階段 1：程式直修＋impact 程式判定（零呼叫）
+            for entry in repair_registry.values():
+                if entry["accepted"] or entry["routed"]:
+                    continue
+                detail = entry["detail"]
+                handled = False
+                if draft_repair.repair_route(detail) in (
+                        "direct_fix", "rewrite"):
+                    fixed, changed = draft_repair.apply_term_fixes(
+                        entry["item"],
+                        draft_repair.source_text_of(entry["src"]))
+                    if changed:
+                        normalized = _repair_revalidate(entry, fixed)
+                        if normalized is not None:
+                            entry["accepted"] = True
+                            accept_story(
+                                normalized,
+                                int(entry["src"]["sourceIndex"]))
+                            _repair_event("direct_fix", entry,
+                                          outcome="accepted")
+                            handled = True
+                        else:
+                            _repair_event("direct_fix", entry,
+                                          outcome="failed")
+                if handled:
+                    continue
+                if draft_repair.repair_route(
+                        entry["detail"]) == "impact_program":
+                    if zone == "international":
+                        if not fact_gate.source_anchor_sufficient(
+                                draft_repair.source_text_of(
+                                    entry["src"])):
+                            # 薄來源不准程式降級（2027-01-01 定案
+                            # 版第 7 步・部分收緊，補修驗收落差
+                            # #2）：來源錨點（標題＋摘要）薄到只有
+                            # 登陸頁程度時，程式「沒料可判」、不得
+                            # 代替模型判定無影響——不降級，稿件照
+                            # 原路徑進淘汰分流（EVIDENCE → 待延續
+                            # 區，證據不足非捏造）。注意：本收緊
+                            # 只擋「薄來源＋降級」組合；厚來源的
+                            # 內文未錨定主張（落差 #3）不在本步
+                            # 範圍、仍屬另案，不得解讀為已修復。
+                            _repair_event(
+                                "impact_downgrade", entry,
+                                outcome="skipped_thin_anchor")
+                            print(
+                                f"INFO: impact 程式降級略過：來源 "
+                                f"{detail.get('sourceId')} 錨點不足"
+                                f"（<{fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS}"
+                                " 字），不降級、進待延續區分流",
+                                flush=True)
+                        else:
+                            downgraded = (
+                                draft_repair.downgrade_impact_to_none(
+                                    entry["item"]))
+                            normalized = _repair_revalidate(
+                                entry, downgraded)
+                            if normalized is not None:
+                                entry["accepted"] = True
+                                accept_story(
+                                    normalized,
+                                    int(entry["src"]["sourceIndex"]))
+                                _repair_event(
+                                    "impact_downgrade", entry,
+                                    outcome="accepted")
+                                continue
+                            _repair_event(
+                                "impact_downgrade", entry,
+                                outcome="failed")
+                    # 台灣區 impact 不合格沒有程式判定路徑（台灣區
+                    # 必須 local）：直接進淘汰分流（待延續區）。
+                remaining.append(entry)
+            # 階段 2：合批帶錯重寫
+            remaining = _rewrite_rounds(remaining, ledger, phase_started)
+            # 階段 3：淘汰分流
+            for entry in remaining:
+                _route_eliminated(entry, ledger)
+
+        def _sweep_unrouted() -> None:
+            """區嘗試結束的留底收尾（第 5 步三方審查修正 V2）：
+            修復階段沒跑（本區已補滿）或未及處理的登記稿，在此
+            依最終主明細分流、各計一次 eliminated——quarantine
+            快照在淘汰當下已寫（未寫成的在此補寫）、followup 在
+            此寫入；已被合格稿頂替的來源（accepted）不計淘汰。
+            eliminated 計數口徑（V2 定版）：登記表內最終未被收
+            的稿，每筆恰計一次（修復鏈階段 3 或本收尾，routed
+            旗標防重複）。"""
+            ledger = state["rewrite_ledger"]
+            for entry in repair_registry.values():
+                if entry["accepted"] or entry["routed"]:
+                    continue
+                route = draft_repair.elimination_route(entry["detail"])
+                if route == "quarantine":
+                    if not entry["quarantine_written"]:
+                        _write_quarantine_now(entry, entry["detail"])
+                    _repair_event("eliminated", entry, route=route,
+                                  storedAs=entry.get("quarantine_path"))
+                elif route == "followup":
+                    stored = None
+                    try:
+                        stored = draft_repair.write_followup_entry(
+                            draft_repair.audit_root(),
+                            run_id=state["run_id"],
+                            story_id=entry["story_id"],
+                            cluster=entry["cluster"],
+                            src=entry["src"], item=entry["item"],
+                            detail=entry["detail"])
+                    except Exception as exc:
+                        print(f"WARN: 留底分流寫入失敗（不擋出刊）"
+                              f"：{exc}", flush=True)
+                    _repair_event("eliminated", entry, route=route,
+                                  storedAs=stored)
+                else:
+                    _repair_event("eliminated", entry, route=route)
+                entry["routed"] = True
+
+        repair_phase()
+        _sweep_unrouted()
 
         if len(collected) < ZONE_STORY_TARGET:
             print(
@@ -2885,6 +3693,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         f"不存在={sorted(state['dead_models'])}",
         flush=True,
     )
+    rewrite_ledger.save()
     return {
         "stories": stories,
         "spares": spares,
@@ -3008,14 +3817,15 @@ def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool =
             raise RuntimeError("地理驗證失敗：伊朗新聞必須歸入 Asia，不可標成 Europe")
         if re.search(r"古巴|cuba", text) and continent != "North America":
             raise RuntimeError("地理驗證失敗：古巴新聞必須歸入 North America")
-    # 「無台灣影響則數」以與台灣關係分數計算（2026-12-28 定案）：
-    # 分數 0 的國際稿才算無關係；無分數欄位的非 Gemini 稿（降級
-    # 模板／庫存／歷史）由 taiwan_relation_score 以 impact.kind 推導。
-    zero_n = sum(1 for s in stories if zone_of_story(s) == "international"
-                 and taiwan_relation_score(s) == 0)
+    # 「未證明與台灣有關」則數走單一計數函式（2027-01-01 地基步
+    # 收斂，定案版設計一・4）：count_unproven_international 計
+    # impact_state 的 none＋insufficient 兩態，上限讀
+    # PUBLICATION_RULES["max_no_relation"]（=MAX_NO_TAIWAN_RELATION），
+    # 與 publish_gate 同一把尺，禁止再自寫第二套計數。
+    zero_n = count_unproven_international(stories)
     if zero_n > MAX_NO_TAIWAN_RELATION and not allow_degraded:
-        raise ImpactCountError(f"國際區無台灣影響（與台灣關係 0 分）{zero_n} 則過多（上限{MAX_NO_TAIWAN_RELATION}），換選有傳導路徑的新聞，不硬湊模板")
-    if len(category_counts) < 5:
+        raise ImpactCountError(f"國際區未證明與台灣有關 {zero_n} 則過多（上限{MAX_NO_TAIWAN_RELATION}），換選有傳導路徑的新聞，不硬湊模板")
+    if len(category_counts) < PUBLICATION_RULES["min_categories"]:
         raise RuntimeError(f"主題太集中：14 則至少要涵蓋 5 個主題（{category_counts}）")
     # 單一來源／單一分類不得占滿一區（2026-12-26 站主規則）：每區每來源
     # 最多 2 則、每區每分類最多 2 則，與 publish_gate／check_build 共用
@@ -3024,7 +3834,7 @@ def validate_editorial_set(stories: list[dict[str, Any]], allow_degraded: bool =
     concentration_errors = zone_concentration_errors(stories)
     if concentration_errors:
         raise RuntimeError("；".join(concentration_errors))
-    if len(continents) < 3:
+    if len(continents) < PUBLICATION_RULES["min_continents"]:
         raise RuntimeError(f"來源地太集中：至少要來自 3 個洲（{sorted(continents)}）")
 
 def _category_zh(item: dict[str, Any]) -> str:
@@ -3412,7 +4222,7 @@ def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
             }
     # Claude P0：降級版翻譯/影響不套句硬填，影響空白隱藏。
     impact = {"kind": "none", "relevant": False, "zh": "", "en": ""}
-    return {
+    item_out = {
         "sourceIndex": src.get("sourceIndex"),
         "sourceId": sid,
         "zone": zone,
@@ -3422,25 +4232,95 @@ def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
         "importance": 3, "impact": impact,
         "_degraded": True,
     }
+    # 降級模板稿走同一套最小事實關（定案版設計五・3），但只記錄
+    # 不擋：模板稿是程式抽取式組裝、不是模型捏造，擋它只會打斷
+    # 降級梯次；發現收進紀錄供量測。
+    try:
+        _tpl_findings = fact_gate.check_draft(
+            item_out, f"{title}\n{desc}")
+    except fact_gate.FactGateError:
+        raise
+    except Exception as exc:
+        # 同寫稿門檻（W9）：事實關機制失效要中止本版，不得
+        # 因為模板稿只記錄不擋就把機制故障也吞掉。
+        raise fact_gate.FactGateError(
+            f"事實關執行失敗（模板稿，來源 {sid}）：{exc!r}"
+        ) from exc
+    if _tpl_findings:
+        _note_fact_gate_findings(sid, zh_title, _tpl_findings,
+                                 "template",
+                                 story_key=shared_story_id(src))
+    return item_out
 
 
 def template_fill_items(articles: list[dict[str, Any]],
                         existing: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """為未被 Gemini 選用的候選產生降級模板，依來源/主題多樣性排序。"""
-    used = {item.get("sourceIndex") for item in existing if isinstance(item, dict)}
+    """降級模板補位（2027-01-01 定案版設計一・第 4 步）：只補缺稿的
+    區、每區補到安全墊為止，廢止舊行為「未用候補全量轉模板」。
+
+    舊行為在 2027-01-01 早版出事：只差 1 則，卻把剩餘 29 則候補全
+    轉成模板稿，國際區未證明則數被衝爆上限、整版被自己的閘門殺掉。
+
+    缺口在函式內計算（諮詢定案：計算與執行同處，避免呼叫點計數與
+    函式實際資料不一致）：安全墊目標 = PUBLICATION_RULES 的
+    zone_story_min + 1（現行 5 則；合格 AI 稿不受此限、照常可到
+    zone_story_target）。existing 是已產出稿件（含先前補入的模板
+    稿——重複呼叫時它們照樣計入則數，gap 歸零，冪等不重複補）；
+    逐稿以 sourceIndex 對回候補、用 _derived_zone 判區（與
+    template_story_item 同一推導；對不回候補才退回 zone_of_story）。
+
+    國際區另受可行性公式限制（定案版設計一・2 寫死）：可出刊則數
+    ≤ proven 稿數 + max_no_relation。模板稿一律未證明
+    （impact_state = insufficient），故補位額度
+    allowance = max(0, proven 數 + max_no_relation − 國際區目前
+    總則數），實際補入 = min（缺口， allowance, 候補數）。公式以
+    總則數與 proven 數推導，AI 稿裡的未證明稿同樣佔額，不只數
+    模板稿。台灣區無此限制，allowance 即缺口本身。
+
+    候補挑選維持既有來源/主題多樣性排序，不新增任何評分或呼叫。
+    """
+    from redesign_rules import impact_state
+
+    target = PUBLICATION_RULES["zone_story_min"] + 1
+    by_index = {a.get("sourceIndex"): a for a in articles
+                if isinstance(a, dict)}
+    used: set[Any] = set()
+    zone_counts = {"taiwan": 0, "international": 0}
+    proven_intl = 0
+    for item in existing:
+        if not isinstance(item, dict):
+            continue
+        used.add(item.get("sourceIndex"))
+        src = by_index.get(item.get("sourceIndex"))
+        zone = (_derived_zone(src) if src is not None
+                else zone_of_story(item))
+        zone_counts[zone] += 1
+        if zone == "international" and impact_state(item) == "proven":
+            proven_intl += 1
+    gaps = {
+        "taiwan": max(0, target - zone_counts["taiwan"]),
+        "international": min(
+            max(0, target - zone_counts["international"]),
+            max(0, proven_intl + PUBLICATION_RULES["max_no_relation"]
+                - zone_counts["international"])),
+    }
     pool = [a for a in articles if a.get("sourceIndex") not in used]
     picked: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
     category_counts: dict[str, int] = {}
     remaining = list(pool)
-    while remaining:
+    while remaining and (gaps["taiwan"] > 0 or gaps["international"] > 0):
         def score(a: dict[str, Any]) -> tuple:
             cat = _story_slot(a, {})
             return (source_counts.get(str(a.get("sourceId")), 0),
                     category_counts.get(cat, 0))
         remaining.sort(key=score)
         chosen = remaining.pop(0)
+        zone = _derived_zone(chosen)
+        if gaps[zone] <= 0:
+            continue  # 該區已補到安全墊：跳過，不轉模板
         picked.append(template_story_item(chosen))
+        gaps[zone] -= 1
         sid = str(chosen.get("sourceId"))
         source_counts[sid] = source_counts.get(sid, 0) + 1
         cat = _story_slot(chosen, {})
@@ -3737,10 +4617,8 @@ def _published_story_keys() -> set[tuple[str, str]]:
 
 
 def _story_key(story: dict[str, Any]) -> tuple[str, str]:
-    return (
-        str(story.get("sourceId") or "").strip(),
-        str(story.get("url") or "").strip(),
-    )
+    # 委託 redesign_rules.story_key（唯一出處，2027-01-01 地基步收斂）。
+    return shared_story_key(story)
 
 
 def _parse_saved_at(entry: dict[str, Any]) -> dt.datetime | None:
@@ -3860,6 +4738,29 @@ def _note_writing_rejection(source_id: str, title_zh: str,
         "stage": "writing",
         "reasonCode": reason_code,
     })
+
+
+def _note_fact_gate_findings(source_id: str, title_zh: str,
+                             findings: list[dict[str, Any]],
+                             mode: str,
+                             story_key: str = "") -> None:
+    """最小事實關發現紀錄：每條 finding 一筆，mode 是 gate（寫稿
+    門檻）或 template（降級模板稿、只記錄不擋）。storyKey 是
+    候補的穩定故事身分（story_id，以來源 URL 為準；第 7 步審查
+    修正 W3）——系統性停發計數以它去重，同一候補重寫後改了
+    草稿標題也只計一則；titleZh 只是顯示用、會隨重寫變動。"""
+    for finding in findings:
+        FACT_GATE_FINDINGS.append({
+            "storyId": "",
+            "storyKey": str(story_key or ""),
+            "sourceId": str(source_id or ""),
+            "titleZh": str(title_zh or ""),
+            "type": str(finding.get("type") or ""),
+            "field": str(finding.get("field") or ""),
+            "detail": str(finding.get("detail") or ""),
+            "blocking": bool(finding.get("blocking")),
+            "mode": mode,
+        })
 
 
 def load_holding() -> list[dict[str, Any]]:
@@ -4167,7 +5068,7 @@ def reselect_for_impact(
             reason = str(gate_errors[0])
             fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
             continue
-        if sum(1 for s in candidate if s.get("sourceId") == "nasa") > 1:
+        if sum(1 for s in candidate if s.get("sourceId") == "nasa") > MAX_NASA_PER_EDITION:
             reason = "NASA 超過每版最多一則"
             fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
             continue
@@ -4191,6 +5092,518 @@ def reselect_for_impact(
             f"INFO: 換選搜尋：共試 {tried} 組，全部試完仍無組合通過預檢"
             f"（{reason_stats}）")
     return None
+
+
+def _constrained_story_stats(story: dict[str, Any]) -> tuple[int, int, int]:
+    """受約束重新選稿的單稿偏好統計：(AI 稿 1/0, 有影響證據 1/0,
+    關係分數)。有影響證據走第 1 步 impact_state 三態（proven 才算），
+    不另寫第二套判定；台灣區 impact_state 為 None → 0。"""
+    from redesign_rules import impact_state
+
+    is_ai = 0 if (story.get("_degraded") or story.get("degraded")) else 1
+    proven = 1 if impact_state(story) == "proven" else 0
+    return is_ai, proven, taiwan_relation_score(story) or 0
+
+
+def reselect_constrained(
+    stories: list[dict[str, Any]],
+    spares: list[dict[str, Any]],
+    *,
+    today_str: str,
+    max_precheck: int = 3000,
+    max_iterations: int = 20000,
+) -> tuple[dict[str, Any] | None, dict[str, Any]]:
+    """受約束重新選稿（定案版設計二・二級組版罰，2027-01-01 第 3 步）。
+
+    純函數：不呼叫 Gemini、不寫檔、不改輸入（候選一律深拷貝、比照
+    reselect_for_impact 重編 id）。組版因配比類問題（國際區未證明
+    超額、單一來源／類別集中）擋下時，把整版當組合問題：嫌疑稿
+    （未證明稿＋超限組內稿）與合格備選（spares，呼叫端給的備選池）
+    組成候選計劃，依偏好序（總則數多 → AI 稿多 → 有影響證據稿多
+    → 關係分數總和高）排序後逐組跑完整重驗（validate_editorial_set
+    ＋publish_gate＋NASA 上限，與終驗同一套），第一組全過者即偏好
+    序下的最優可行解。偏好鍵可由計劃描述直接算出（剔除／換入的
+    加減），故不需試完全部才知道最優。
+
+    剔除護欄：換入只能替換被剔除的位置（|換入| ≤ |剔除|，版面則
+    數只減不增）；純剔除計劃的結果則數必少於同剔除數的換入計劃，
+    偏好排序天然把替換排在剔除之前；且任何計劃都要通過完整重驗
+    （含每區則數下限、類別、洲數、未證明上限）才算可行——「剔除
+    後仍可行」由重驗本身保證。二級只准替換／剔除，不改稿件文字。
+
+    搜尋上限（防指數爆炸；2027-01-01 三方審查修正 S1/S2 改版）：
+    每區嫌疑 ≤7、每區備選 ≤6、每區剔除 ≤4（此三截斷會縮小搜尋
+    空間，發生時 diag["truncated"] 據實標記、searchComplete=False、
+    optimalityProven 不得宣稱）。每區計劃選項全數生成不截斷——
+    最壞值驗算：嫌疑 7、備選 6、剔除 0..4 時
+    Σ C(7,r)·Σ_{k≤r} C(6,k) = 1+49+462+1470+1995 = 3977 組／區。
+    全域計劃（兩區笛卡兒積，最壞 3977² ≈ 1580 萬組）不預先物化，
+    改以 heapq 惰性合併：兩區選項各自已依偏好鍵排序，合併鍵為
+    兩區 delta 的分量和（字典序單調），逐組產出描述子；逐組先以
+    描述子算兩區則數做預篩（不建候選、不計 precheck），過預篩才
+    深拷貝建候選＋完整重驗。迭代（描述子產出）≤max_iterations
+    （預設 20000：每組迭代只是 O(1) 算術＋heap 操作，20000 組
+    遠低於 1 秒，此上限是 heap 前沿的記憶體／時間護欄，約為
+    precheck 上限的 6.7 倍）、完整重驗 ≤max_precheck（預設
+    3000，與 reselect_for_impact 的 5000 組預檢同量級）。任一
+    上限達限 → diag["capped"]=True、searchComplete=False，原因
+    清單明示不排除搜尋範圍外有可行組合（不假裝無解）。
+
+    回傳 (result, diag)：result 成功為 {"stories", "removed",
+    "added"}（removed／added 為原始物件，stories 為深拷貝新清單）、
+    失敗為 None；diag = {"prechecks", "plans", "iterations",
+    "capped", "truncated", "searchComplete", "optimalityProven",
+    "failReasons", "reasons"}，失敗時 reasons 為無解原因清單
+    （_reselect_conflict_reasons，以未截斷的完整備選清單計算）。
+    """
+    from redesign_rules import is_unproven_international, publish_gate
+
+    diag: dict[str, Any] = {
+        "prechecks": 0, "plans": 0, "iterations": 0, "capped": False,
+        "truncated": {"suspects": False, "spares": False},
+        "searchComplete": True, "optimalityProven": False,
+        "failReasons": {}, "reasons": []}
+
+    original_errors: list[str] = []
+    try:
+        validate_editorial_set(stories, allow_degraded=False)
+    except RuntimeError as exc:
+        original_errors.append(str(exc))
+    try:
+        original_errors.extend(publish_gate(stories))
+    except Exception as exc:  # pragma: no cover
+        original_errors.append(f"發布門檻檢查失敗：{exc}")
+
+    # ---- 備選池：排除已在版內者、去重、分區排序；完整清單留給
+    # 無解原因分析（容量數字必須以未截斷資料計算，S2），搜尋用
+    # 池截斷 ≤6 並據實標記 truncated。排序鍵：有影響證據優先 →
+    # AI 稿優先（S5：避免模板備選在截斷時擠掉 AI 備選）→ 關係
+    # 分數高 → 重要度高 → 原索引。----
+    current_keys = {_story_key(s) for s in stories}
+    full_spare_by_zone: dict[str, list[tuple[int, dict[str, Any]]]] = {
+        "taiwan": [], "international": []}
+    seen_keys: set[str] = set()
+    for spare_index, spare in enumerate(spares):
+        if not isinstance(spare, dict):
+            continue
+        key = _story_key(spare)
+        if not key or key in current_keys or key in seen_keys:
+            continue
+        seen_keys.add(key)
+        full_spare_by_zone[zone_of_story(spare)].append(
+            (spare_index, spare))
+    spare_by_zone: dict[str, list[tuple[int, dict[str, Any]]]] = {}
+    for zone in full_spare_by_zone:
+        full_spare_by_zone[zone].sort(key=lambda entry: (
+            -_constrained_story_stats(entry[1])[1],
+            -_constrained_story_stats(entry[1])[0],
+            -_constrained_story_stats(entry[1])[2],
+            -int(entry[1].get("importance") or 3),
+            entry[0]))
+        if len(full_spare_by_zone[zone]) > 6:
+            diag["truncated"]["spares"] = True
+        spare_by_zone[zone] = full_spare_by_zone[zone][:6]
+
+    # ---- 嫌疑稿與每區剔除下限 ----
+    # 嫌疑 = 超限組（來源／類別）內全部稿；國際區未證明稿僅在未證明
+    # 本身超額時列入（未超額的未證明稿與觸發原因無關，不動它）。
+    # 未證明單稿判定走 redesign_rules.is_unproven_international
+    # （S6 共用化，與計數函式同一把尺）。
+    suspects_by_zone: dict[str, list[int]] = {"taiwan": [], "international": []}
+    membership: dict[int, int] = {}
+    lb_by_zone = {"taiwan": 0, "international": 0}
+    unproven_indices = [
+        index for index, story in enumerate(stories)
+        if is_unproven_international(story)]
+    unproven_excess = len(unproven_indices) - MAX_NO_TAIWAN_RELATION
+    if unproven_excess > 0:
+        lb_by_zone["international"] = unproven_excess
+        for index in unproven_indices:
+            suspects_by_zone["international"].append(index)
+            membership[index] = membership.get(index, 0) + 1
+    for zone in ("taiwan", "international"):
+        source_groups: dict[str, list[int]] = {}
+        category_groups: dict[str, list[int]] = {}
+        for index, story in enumerate(stories):
+            if zone_of_story(story) != zone:
+                continue
+            source_id = str(story.get("sourceId") or "").strip()
+            if source_id:
+                source_groups.setdefault(source_id, []).append(index)
+            category = _category_zh(story)
+            if category:
+                category_groups.setdefault(category, []).append(index)
+        for groups, cap in ((source_groups, MAX_PER_ZONE_SOURCE),
+                            (category_groups, MAX_PER_ZONE_CATEGORY)):
+            for members in groups.values():
+                if len(members) > cap:
+                    lb_by_zone[zone] = max(lb_by_zone[zone],
+                                           len(members) - cap)
+                    for index in members:
+                        if index not in suspects_by_zone[zone]:
+                            suspects_by_zone[zone].append(index)
+                        membership[index] = membership.get(index, 0) + 1
+    # NASA 每版上限是整版硬限制（與終驗同一套檢查的一部分），但
+    # NASA 稿未必落在任何超限組內：2 則 NASA 若類別互異、來源計數
+    # 又未破每區來源上限，就完全不在嫌疑內，搜尋永遠修不好
+    # （S4 盲點）。超限時 NASA 稿列入嫌疑、lb 納入其超額數（與
+    # 其他超限組取 max 的既有語意一致）。
+    nasa_indices = [
+        index for index, story in enumerate(stories)
+        if str(story.get("sourceId") or "").strip() == "nasa"]
+    nasa_excess = len(nasa_indices) - MAX_NASA_PER_EDITION
+    if nasa_excess > 0:
+        for index in nasa_indices:
+            zone = zone_of_story(stories[index])
+            lb_by_zone[zone] = max(lb_by_zone[zone], nasa_excess)
+            if index not in suspects_by_zone[zone]:
+                suspects_by_zone[zone].append(index)
+            membership[index] = membership.get(index, 0) + 1
+    for zone in suspects_by_zone:
+        suspects_by_zone[zone].sort(key=lambda index: (
+            -membership.get(index, 0),
+            taiwan_relation_score(stories[index]) or 0,
+            int(stories[index].get("importance") or 3),
+            index))
+        if len(suspects_by_zone[zone]) > 7:
+            diag["truncated"]["suspects"] = True
+        suspects_by_zone[zone] = suspects_by_zone[zone][:7]
+
+    if not any(suspects_by_zone[zone] for zone in suspects_by_zone):
+        diag["reasons"] = _reselect_conflict_reasons(
+            stories, full_spare_by_zone, original_errors, diag)
+        return None, diag
+
+    # ---- 每區計劃選項：(偏好 delta, 剔除的稿件索引組,
+    # 換入的備選池位置組)，全數生成不截斷（S1：舊版 ≤150 截斷會
+    # 把可行解整批擠掉——未證明嫌疑 4／超額 2／備選 6 時，不減
+    # 則數的替換計劃就有 185 組，150 截斷後連純剔除計劃都進不
+    # 來，實測驗算見 WORKLOG）。每區選項依局部偏好鍵排序，供
+    # 全域 heapq 惰性合併。----
+    def _zone_options(zone: str) -> list[tuple[tuple[int, int, int, int],
+                                               tuple[int, ...],
+                                               tuple[int, ...]]]:
+        suspects = suspects_by_zone[zone]
+        pool = spare_by_zone[zone]
+        if not suspects:
+            return [((0, 0, 0, 0), (), ())]
+        lb = lb_by_zone[zone]
+        max_removals = min(len(suspects), 4)
+        if lb > max_removals:
+            diag["capped"] = True
+            return []
+        options: list[tuple[tuple[int, int, int, int],
+                            tuple[int, ...], tuple[int, ...]]] = []
+        for removals_n in range(lb, max_removals + 1):
+            for removed in itertools.combinations(suspects, removals_n):
+                removed_stats = [_constrained_story_stats(stories[i])
+                                 for i in removed]
+                for additions_n in range(0, removals_n + 1):
+                    for added in itertools.combinations(
+                            range(len(pool)), additions_n):
+                        added_stats = [_constrained_story_stats(pool[p][1])
+                                       for p in added]
+                        delta = (
+                            additions_n - removals_n,
+                            sum(a[0] for a in added_stats)
+                            - sum(r[0] for r in removed_stats),
+                            sum(a[1] for a in added_stats)
+                            - sum(r[1] for r in removed_stats),
+                            sum(a[2] for a in added_stats)
+                            - sum(r[2] for r in removed_stats))
+                        options.append((delta, removed, added))
+        options.sort(key=lambda item: (
+            tuple(-value for value in item[0]),
+            len(item[1]) + len(item[2]), item[1], item[2]))
+        return options
+
+    zone_options = {zone: _zone_options(zone)
+                    for zone in ("taiwan", "international")}
+    if not all(zone_options[zone] for zone in zone_options):
+        diag["searchComplete"] = False
+        diag["reasons"] = _reselect_conflict_reasons(
+            stories, full_spare_by_zone, original_errors, diag)
+        diag["reasons"].append(
+            "搜尋未完成（達上限或截斷），不排除搜尋範圍外有可行組合")
+        return None, diag
+
+    # ---- 全域計劃：偏好鍵由描述直接算；兩區選項各自已排序，
+    # 合併鍵（兩區 delta 分量和）對任一區索引單調，heapq 惰性
+    # 合併逐組產出描述子（不物化笛卡兒積），第一組通過完整重驗
+    # 者即搜尋空間內偏好最優。----
+    base_total = len(stories)
+    base_ai = sum(_constrained_story_stats(s)[0] for s in stories)
+    base_proven = sum(_constrained_story_stats(s)[1] for s in stories)
+    base_score = sum(_constrained_story_stats(s)[2] for s in stories)
+    base_zone_counts = {
+        zone: sum(1 for s in stories if zone_of_story(s) == zone)
+        for zone in ("taiwan", "international")}
+    opt_tw = zone_options["taiwan"]
+    opt_intl = zone_options["international"]
+    diag["plans"] = len(opt_tw) * len(opt_intl)
+
+    def _combined_key(i: int, j: int) -> tuple:
+        d_tw = opt_tw[i][0]
+        d_in = opt_intl[j][0]
+        pref = (base_total + d_tw[0] + d_in[0],
+                base_ai + d_tw[1] + d_in[1],
+                base_proven + d_tw[2] + d_in[2],
+                base_score + d_tw[3] + d_in[3])
+        net_removed = (len(opt_tw[i][1]) - len(opt_tw[i][2])
+                       + len(opt_intl[j][1]) - len(opt_intl[j][2]))
+        changed = (len(opt_tw[i][1]) + len(opt_tw[i][2])
+                   + len(opt_intl[j][1]) + len(opt_intl[j][2]))
+        return (tuple(-value for value in pref), net_removed, changed,
+                i, j)
+
+    fail_reasons: dict[str, int] = {}
+    heap: list[tuple[tuple, int, int]] = [(_combined_key(0, 0), 0, 0)]
+    seen_pairs: set[tuple[int, int]] = {(0, 0)}
+    while heap:
+        if diag["iterations"] >= max_iterations:
+            diag["capped"] = True
+            break
+        _key, i, j = heapq.heappop(heap)
+        diag["iterations"] += 1
+        for ni, nj in ((i + 1, j), (i, j + 1)):
+            if (ni < len(opt_tw) and nj < len(opt_intl)
+                    and (ni, nj) not in seen_pairs):
+                seen_pairs.add((ni, nj))
+                heapq.heappush(heap, (_combined_key(ni, nj), ni, nj))
+        _d_tw, removed_tw, added_tw = opt_tw[i]
+        _d_in, removed_intl, added_intl = opt_intl[j]
+        removed = removed_tw + removed_intl
+        added_refs = (tuple(("taiwan", p) for p in added_tw)
+                      + tuple(("international", p) for p in added_intl))
+        # 快速預篩：分區則數由描述子直接算（不建候選、不計
+        # precheck），明顯不在範圍內的計劃不浪費完整重驗。
+        if not (ZONE_STORY_MIN
+                <= base_zone_counts["taiwan"] - len(removed_tw)
+                + len(added_tw) <= ZONE_STORY_TARGET
+                and ZONE_STORY_MIN
+                <= base_zone_counts["international"] - len(removed_intl)
+                + len(added_intl) <= ZONE_STORY_TARGET):
+            continue
+        if diag["prechecks"] >= max_precheck:
+            diag["capped"] = True
+            break
+        removed_set = set(removed)
+        # 換入配對：同區內，被剔除位置依原索引序、換入稿依備選偏好
+        # 序依序配對（|換入| ≤ |剔除|，換入必有位置）。
+        replacements: dict[int, dict[str, Any]] = {}
+        for zone in ("taiwan", "international"):
+            zone_removed = sorted(
+                i for i in removed if zone_of_story(stories[i]) == zone)
+            zone_added = [spare_by_zone[zone][pos][1]
+                          for ref_zone, pos in added_refs
+                          if ref_zone == zone]
+            for story_index, spare in zip(zone_removed, zone_added):
+                replacements[story_index] = spare
+        candidate: list[dict[str, Any]] = []
+        for index, story in enumerate(stories):
+            if index in removed_set:
+                if index in replacements:
+                    candidate.append(copy.deepcopy(replacements[index]))
+                continue
+            candidate.append(copy.deepcopy(story))
+        for new_index, story in enumerate(candidate, 1):
+            story["id"] = f"{today_str}-{new_index}"
+        diag["prechecks"] += 1
+        try:
+            validate_editorial_set(candidate, allow_degraded=False)
+        except RuntimeError as exc:
+            reason = str(exc)
+            fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
+            continue
+        gate_errors = publish_gate(candidate)
+        if gate_errors:
+            reason = str(gate_errors[0])
+            fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
+            continue
+        if sum(1 for s in candidate
+               if s.get("sourceId") == "nasa") > MAX_NASA_PER_EDITION:
+            reason = "NASA 超過每版最多一則"
+            fail_reasons[reason] = fail_reasons.get(reason, 0) + 1
+            continue
+        removed_stories = [stories[i] for i in removed]
+        added_stories = [spare_by_zone[zone][pos][1]
+                         for zone, pos in added_refs]
+        # 搜尋空間未被截斷（嫌疑／備選足額）且計劃依偏好序產出，
+        # 第一組通過者即全空間最優 → optimalityProven；空間被截
+        # 斷時只能宣稱「已試範圍內最優」，不得宣稱全空間最優。
+        diag["optimalityProven"] = not (
+            diag["truncated"]["suspects"] or diag["truncated"]["spares"])
+        diag["searchComplete"] = diag["optimalityProven"]
+        diag["failReasons"] = fail_reasons
+        print(
+            f"INFO: 受約束重新選稿搜尋：共試 {diag['prechecks']} 組"
+            f"（計劃 {diag['plans']} 組），勝出組合移除 "
+            f"{len(removed_stories)} 則、換入 {len(added_stories)} 則")
+        return {"stories": candidate, "removed": removed_stories,
+                "added": added_stories}, diag
+
+    diag["failReasons"] = fail_reasons
+    diag["searchComplete"] = not (
+        diag["capped"] or diag["truncated"]["suspects"]
+        or diag["truncated"]["spares"])
+    reason_stats = "、".join(
+        f"{reason}×{count}"
+        for reason, count in sorted(
+            fail_reasons.items(), key=lambda item: (-item[1], item[0])))
+    if diag["capped"]:
+        print(
+            f"INFO: 受約束重新選稿搜尋：達搜尋上限（預檢 "
+            f"{diag['prechecks']}/{max_precheck} 組、迭代 "
+            f"{diag['iterations']}/{max_iterations} 組；計劃 "
+            f"{diag['plans']} 組，未試完），無組合通過完整重驗"
+            f"（{reason_stats}）")
+    else:
+        print(
+            f"INFO: 受約束重新選稿搜尋：共試 {diag['prechecks']} 組，"
+            f"無組合通過完整重驗（{reason_stats}）")
+    diag["reasons"] = _reselect_conflict_reasons(
+        stories, full_spare_by_zone, original_errors, diag)
+    if not diag["searchComplete"]:
+        # 誠實標記（S2）：搜尋未完整時，原因清單不得假裝已證明
+        # 無解——明示不排除搜尋範圍外有可行組合。
+        diag["reasons"].append(
+            "搜尋未完成（達上限或截斷），不排除搜尋範圍外有可行組合")
+    return None, diag
+
+
+def _reselect_conflict_reasons(
+    stories: list[dict[str, Any]],
+    spare_by_zone: dict[str, list[tuple[int, dict[str, Any]]]],
+    original_errors: list[str],
+    diag: dict[str, Any],
+) -> list[str]:
+    """無解原因：逐項指出哪幾個硬限制互相打架（定案版設計二・二級）。
+
+    結構化可行性分析：對每條超限，算「理論最大可減少量」＝同區有
+    影響證據／不屬該組的合格備選數＋可淨移出而不破每區下限的空間；
+    理論上限都不足 → 該限制與則數下限／備選供給直接衝突，寫明數字。
+    未證明超額另做類別護欄分析：可安全移出的未證明稿（移出後類別
+    數不跌破下限、或有備選能補回該類別）不足額時，寫明是類別下限
+    擋住剔除。分析不出結構性衝突時給兜底原因（已試組數＋原始擋版
+    原因＋是否達搜尋上限），不假裝知道不存在的衝突。
+
+    輸入契約（S2）：spare_by_zone 必須是「未截斷的完整備選清單」
+    ——容量數字（有影響證據備選數、可補回類別）若以截斷後的搜尋
+    用池計算會系統性低估容量、高估差距。呼叫端另以 diag 的
+    searchComplete／truncated 標記搜尋完整性；本函數只做結構
+    分析，不宣稱搜尋層級的無解證明。
+
+    safe_capacity 方向註記（R5 核實）：類別護欄分支的 safe_drops
+    是「逐則獨立」檢查（移出該則一則時類別不破下限），多則同時
+    移出可能互相踩到（例：兩則各為一類別的次要持有者，單獨移
+    都安全、同時移出兩類一起跌破下限），故 safe_capacity 是真
+    實容量的「上界估計」——該分支寫出的「仍差 N 則」是差距的
+    下界（實際差距可能更大），且 safe_capacity 看似足額時可能
+    不出此原因（改由兜底原因交代）。方向是保守的（不會把有解
+    說成差很多），但數字不得讀成精確差距。
+    """
+    from redesign_rules import impact_state, is_unproven_international
+
+    rules = PUBLICATION_RULES
+    reasons: list[str] = []
+    all_spares = [spare for zone in spare_by_zone
+                  for _pos, spare in spare_by_zone[zone]]
+
+    zero_n = count_unproven_international(stories)
+    no_relation_cap = rules["max_no_relation"]
+    if zero_n > no_relation_cap:
+        excess = zero_n - no_relation_cap
+        intl_stories = [s for s in stories
+                        if zone_of_story(s) == "international"]
+        room = len(intl_stories) - rules["zone_story_min"]
+        proven_spares = sum(
+            1 for _pos, spare in spare_by_zone["international"]
+            if impact_state(spare) == "proven")
+        capacity = proven_spares + max(room, 0)
+        if capacity < excess:
+            reasons.append(
+                f"國際區未證明與台灣有關 {zero_n} 則超過上限 "
+                f"{no_relation_cap} 則，需減少 {excess} 則；合格備選中"
+                f"有影響證據的 {proven_spares} 則、國際區可淨移出而不破"
+                f"每區下限 {rules['zone_story_min']} 則的空間 "
+                f"{max(room, 0)} 則，合計最多減少 {capacity} 則，"
+                f"仍差 {excess - capacity} 則")
+        else:
+            # 數量上夠，但剔除可能被類別下限擋住：逐則檢查可安全
+            # 移出的未證明稿（移出後類別不破下限，或有備選補回）。
+            spare_categories = {_category_zh(s) for s in all_spares}
+            safe_drops = 0
+            for story in intl_stories:
+                if not is_unproven_international(story):
+                    continue
+                remaining = {_category_zh(s) for s in stories
+                             if s is not story}
+                remaining.discard("")
+                if (len(remaining) >= rules["min_categories"]
+                        or _category_zh(story) in spare_categories):
+                    safe_drops += 1
+            safe_capacity = proven_spares + min(safe_drops, max(room, 0))
+            if safe_capacity < excess:
+                reasons.append(
+                    f"國際區未證明與台灣有關 {zero_n} 則超過上限 "
+                    f"{no_relation_cap} 則，需減少 {excess} 則；有影響證據"
+                    f"備選 {proven_spares} 則、可安全移出（移出後類別數"
+                    f"不跌破下限 {rules['min_categories']} 類或有備選補回）"
+                    f"的未證明稿 {safe_drops} 則，合計最多減少 "
+                    f"{safe_capacity} 則，仍差 {excess - safe_capacity} 則"
+                    "——剔除被類別下限擋住")
+
+    for zone, label in (("taiwan", "台灣區"), ("international", "國際區")):
+        zone_stories = [s for s in stories if zone_of_story(s) == zone]
+        room = len(zone_stories) - rules["zone_story_min"]
+        zone_spares = [spare for _pos, spare in spare_by_zone[zone]]
+        for kind_label, cap, key_of in (
+                ("來源", MAX_PER_ZONE_SOURCE,
+                 lambda s: str(s.get("sourceId") or "").strip()),
+                ("類別", MAX_PER_ZONE_CATEGORY, _category_zh)):
+            counts: dict[str, int] = {}
+            for story in zone_stories:
+                key = key_of(story)
+                if key:
+                    counts[key] = counts.get(key, 0) + 1
+            for name, count in sorted(counts.items()):
+                if count <= cap:
+                    continue
+                excess = count - cap
+                alternatives = sum(1 for spare in zone_spares
+                                   if key_of(spare) != name)
+                capacity = alternatives + max(room, 0)
+                if capacity < excess:
+                    reasons.append(
+                        f"{label}{kind_label}「{name}」{count} 則超過每區"
+                        f"上限 {cap} 則，需減少 {excess} 則；同區合格備選"
+                        f"中不屬該{kind_label}的 {alternatives} 則、可淨"
+                        f"移出空間 {max(room, 0)} 則，合計最多減少 "
+                        f"{capacity} 則，仍差 {excess - capacity} 則")
+
+    all_categories = {_category_zh(s) for s in stories + all_spares}
+    all_categories.discard("")
+    if len(all_categories) < rules["min_categories"]:
+        reasons.append(
+            f"全部候選（含備選）僅涵蓋 {len(all_categories)} 個類別，"
+            f"低於類別下限 {rules['min_categories']} 類，無從組出合規組合")
+    all_continents = {str(s.get("continent") or "").strip()
+                      for s in stories + all_spares}
+    all_continents.discard("")
+    if len(all_continents) < rules["min_continents"]:
+        reasons.append(
+            f"全部候選（含備選）僅涵蓋 {len(all_continents)} 個洲，"
+            f"低於洲數下限 {rules['min_continents']} 個，無從組出合規組合")
+
+    if not reasons:
+        cap_note = ("（搜尋已達設計上限，未試完所有組合）"
+                    if diag.get("capped") else "")
+        tail = (f"；原始擋版原因：{'；'.join(original_errors)}"
+                if original_errors else "")
+        reasons.append(
+            f"組合搜尋共試 {diag.get('prechecks', 0)} 組，無一組同時"
+            f"通過全部硬限制{cap_note}{tail}")
+    return reasons
 
 
 def supplement_international(
@@ -4448,10 +5861,10 @@ def early_composition_check(
        early_evidence_hollow、類別 evidence_hollow），不進版面。
     2. 整批配比檢查：對剔除後的稿組跑本尊驗證 trio——
        validate_editorial_set＋publish_gate＋NASA 每版最多一則。
-       0 分上限以 publish_gate 的 2 為準（不是編輯驗證的 3）：
-       validate 單獨放行的 3 則 0 分，會被 publish_gate 在此擋下
-       判定組不起來。組不起來回傳 composition_errors，呼叫端在
-       早驗點就啟動既有救援鏈。
+       未證明則數上限兩道門檻共用 2（2027-01-01 地基步統一，
+       舊制 validate 3／publish_gate 2 雙制已廢止）：3 則未證明
+       會被兩道門檻擋下判定組不起來。組不起來回傳
+       composition_errors，呼叫端在早驗點就啟動既有救援鏈。
 
     檢查分工（v2 分工表）：本階段只跑資料已齊的檢查——分數、路徑
     具體性、洲別、類別、來源計數；未跑的檢查列在 skipped_checks，
@@ -4485,7 +5898,7 @@ def early_composition_check(
         composition_errors.extend(publish_gate(kept))
     except Exception as exc:  # pragma: no cover
         composition_errors.append(f"發布門檻檢查失敗：{exc}")
-    if sum(1 for s in kept if s.get("sourceId") == "nasa") > 1:
+    if sum(1 for s in kept if s.get("sourceId") == "nasa") > MAX_NASA_PER_EDITION:
         composition_errors.append("NASA 超過每版最多一則")
     return {
         "kept": kept,
@@ -5080,7 +6493,7 @@ def _attempt_rescue(
             if _rescue_errors:
                 raise RuntimeError("；".join(_rescue_errors))
             if sum(1 for s in candidate_set
-                   if s.get("sourceId") == "nasa") > 1:
+                   if s.get("sourceId") == "nasa") > MAX_NASA_PER_EDITION:
                 raise RuntimeError("NASA 超過每版最多一則")
         except RuntimeError as exc:
             print(f"INFO: 換選後仍未通過完整驗證：{exc}")
@@ -5250,7 +6663,7 @@ def _gate_defect_code(story: dict[str, Any]) -> str:
 _COMPOSITION_CODE_MARKERS = (
     ("分類集中度過高", "CAT_OVER"),
     ("來源集中度過高", "SRC_OVER"),
-    ("無台灣影響", "ZERO_OVER"),
+    ("未證明與台灣有關", "ZERO_OVER"),
 )
 
 
@@ -5339,10 +6752,51 @@ def _finalize_edition_record(ctx: dict[str, Any]) -> None:
         record["eliminations"] = (
             list(ctx["eliminations"])
             + WRITING_REJECTIONS[ctx["writingRejectionsStart"]:])
+        _fact_slice = FACT_GATE_FINDINGS[ctx["factGateStart"]:]
+        record["factGateFindings"] = list(_fact_slice)
+        record["factGateSummary"] = {
+            # B8：錨點範圍明示——比對的是來源標題＋摘要，不是全文
+            # 查核，避免紀錄被誤讀為全文事實查核。
+            "factGateScope": "title_summary",
+            "findings": len(_fact_slice),
+            "blocked": sum(1 for f in _fact_slice
+                           if f.get("blocking") and f.get("mode") == "gate"),
+            "recorded": sum(1 for f in _fact_slice
+                            if not (f.get("blocking")
+                                    and f.get("mode") == "gate")),
+            "byType": {
+                t: sum(1 for f in _fact_slice if f.get("type") == t)
+                for t in ("FACT_TERM", "FACT_NUMBER", "FACT_STATE")
+            },
+        }
+        # 第 5 步・帶錯重寫錯誤樣態彙總：分類規則見
+        # draft_repair.summarize（代碼對照表、不靠模型判斷）。
+        # 只放統計與識別資訊，不放草稿全文（稽核區隱私未決項）。
+        record["draftRepairSummary"] = draft_repair.summarize(
+            DRAFT_REPAIR_EVENTS[ctx.get("draftRepairStart", 0):],
+            WRITING_REJECTIONS[ctx["writingRejectionsStart"]:],
+            _fact_slice,
+            record["eliminations"])
         record["lifecycleEvents"] = list(
             HOLDING_LIFECYCLE_EVENTS[ctx["lifecycleEventsStart"]:])
         record["editionFailureCode"] = ctx.get("editionFailureCode")
         record["outcome"] = ctx.get("outcome")
+        # 第 3 步・受約束重新選稿紀錄：「本版經降量修復」是發布狀態
+        # 標記（degradedRepair），不是免責——門檻未因標記放寬；
+        # 無解時 unsolvableReasons 寫明哪幾個限制互相打架。
+        # 系統性事實失敗（第 7 步；W4／W6）：三態可分——未評估
+        # （沒走到任何評估點）為 None；已評估為 {evaluated,
+        # threshold, counting, typeCounts, triggers}，triggers
+        # 空清單＝評估未觸發、非空＝已觸發停發（附類型／簽名／
+        # 故事數／故事識別清單）。
+        record["systemicFactFail"] = ctx.get("systemicFactFail")
+        record["degradedRepair"] = bool(ctx.get("constrainedReselect"))
+        record["constrainedReselection"] = ctx.get("constrainedReselect")
+        record["unsolvableReasons"] = list(
+            ctx.get("unsolvableReasons") or [])
+        # 搜尋完整性（S2）：成功／失敗兩側都留——有沒有達上限或
+        # 被截斷、能不能宣稱最優，查紀錄就知道，不靠原因文字猜。
+        record["reselectionSearch"] = ctx.get("reselectionSearch")
         record["holdingRetrieveEnabled"] = bool(
             ctx["holdingRetrieveEnabled"])
         record["mode"] = "prepare" if _DATA_DIR_OVERRIDE else "direct"
@@ -5391,6 +6845,10 @@ def _main_impl(ctx: dict[str, Any]) -> int:
     else:
         try:
             generated = call_model(articles, today_str)
+        except fact_gate.FactGateError:
+            # 事實關機制失效（W9）：不得比照 Gemini 失敗走降級
+            # 補位照常出刊——往上拋給 main() 標 EXCEPTION_ABORT。
+            raise
         except Exception as exc:
             print(f"WARN: Gemini 本時段未能完成 14 則新聞：{exc}")
             generated = {}
@@ -5460,6 +6918,41 @@ def _main_impl(ctx: dict[str, Any]) -> int:
             "故意失敗測試（TRANSBRIEF_RECORDS_FAIL_TEST）："
             "寫稿完成後、驗證前強制中止")
 
+    # 系統性事實失敗評估（2027-01-01 定案版第 7 步；三方審查修正
+    # W4）：findings 在寫稿階段收齊後，每個整版出口前都要先評估
+    # 一次——則數不足、組版擋下等較早的出口若不先看，系統性觸發
+    # 會被它們遮蔽（原判定點只在終驗之後，排在前面的出口永遠輪
+    # 不到）。評估結果存 ctx["systemicFactFail"]，三態可分：未
+    # 評估＝None（kill switch／寫稿前例外等根本沒走到評估）、已
+    # 評估未觸發＝evaluated=True 且 triggers 為空、已觸發＝
+    # triggers 非空。每次呼叫都以當下完整的 findings 切片重算
+    # （救援補稿在驗證階段仍可能新增發現）。
+    def _evaluate_systemic() -> list[dict[str, Any]]:
+        evaluation = draft_repair.systemic_fact_evaluation(
+            FACT_GATE_FINDINGS[ctx["factGateStart"]:])
+        ctx["systemicFactFail"] = {"evaluated": True, **evaluation}
+        return evaluation["triggers"]
+
+    def _stop_systemic() -> int:
+        for _trigger in ctx["systemicFactFail"]["triggers"]:
+            print(
+                f"INFO: 系統性事實失敗：{_trigger['type']} 簽名 "
+                f"{_trigger['signature']} 命中 "
+                f"{_trigger['storyCount']} 個不同故事（門檻 "
+                f"{draft_repair.SYSTEMIC_SIGNATURE_MIN_STORIES}），"
+                "整版停發、保留上一版", flush=True)
+        save_to_holding(
+            enriched_stories,
+            reason="系統性事實失敗（同類事實錯誤多篇同版出現），"
+                   "整版停發、保留上一版",
+            reason_code=None,
+            today_str=today_str,
+            slot=edition_ops.slot_for_hour(now.hour), now=now)
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        ctx["outcome"] = "kept_previous"
+        ctx["editionFailureCode"] = "SYSTEMIC_FACT_FAIL"
+        return 1
+
     # 彈性門檻（2026-12-26 站主批准）：每區以本時段新稿判定，目標 7 則、
     # 最低 4 則（重點版）；任一區低於 4 則才保留上一版。不再以歷史舊稿
     # 補位湊數——有幾則合格新稿就出幾則，內容比數量重要。庫存補稿是
@@ -5472,6 +6965,10 @@ def _main_impl(ctx: dict[str, Any]) -> int:
     _tw_total = sum(1 for s in enriched_stories if zone_of_story(s) == "taiwan")
     _intl_total = len(enriched_stories) - _tw_total
     if _tw_total < ZONE_STORY_MIN or _intl_total < ZONE_STORY_MIN:
+        # 系統性觸發優先於則數不足（W4）：同版並存時以
+        # SYSTEMIC_FACT_FAIL 返回，原因才不會被誤讀成單純缺稿。
+        if _evaluate_systemic():
+            return _stop_systemic()
         print(
             f"WARN: 本時段新稿台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則"
             f"（含庫存補稿後 {_tw_total}/{_intl_total} 則），"
@@ -5645,7 +7142,7 @@ def _main_impl(ctx: dict[str, Any]) -> int:
         if gate_errors:
             validation_error = "；".join(gate_errors)
             impact_blocked = (not allow_degraded) and any(
-                "無台灣影響" in error for error in gate_errors)
+                "未證明與台灣有關" in error for error in gate_errors)
             print(f"WARN: 未通過發布門檻：{gate_errors}")
     if validation_error is not None:
         # 換選修法（2026-12-28 站主定案）：擋版原因是國際區 0 分過多
@@ -5762,7 +7259,139 @@ def _main_impl(ctx: dict[str, Any]) -> int:
                 print(
                     "INFO: 剔除降量統計：剔除後重驗仍未通過，"
                     "照原路徑保留上一版", flush=True)
+        if not rescued and not allow_degraded:
+            # 受約束重新選稿（定案版設計二・二級組版罰，2027-01-01
+            # 第 3 步）：配比類擋版（未證明超額／來源／類別集中）在
+            # 換選救援與剔除降量都無解時，對「已寫好的合格稿＋合格
+            # 備選」做組合枚舉＋完整重驗，替換優先、剔除為最後手
+            # 段；無可行組合 → 無解原因寫入出刊紀錄，照原路徑保留
+            # 上一版。零新增 Gemini 呼叫、不改任何稿件文字；成功
+            # 出刊記「本版經降量修復」狀態標記（門檻不因標記放寬）。
+            _comp_code = _composition_block_code(
+                validation_error, gate_errors)
+            if _comp_code is not None:
+                _c_result, _c_diag = reselect_constrained(
+                    enriched_stories, spare_pool, today_str=today_str)
+                _reselection_search = {
+                    "prechecks": _c_diag["prechecks"],
+                    "plans": _c_diag["plans"],
+                    "iterations": _c_diag["iterations"],
+                    "capped": _c_diag["capped"],
+                    "searchComplete": _c_diag["searchComplete"],
+                    "optimalityProven": _c_diag["optimalityProven"],
+                }
+                if _c_result is None:
+                    ctx["reselectionSearch"] = _reselection_search
+                    if _c_diag.get("reasons"):
+                        ctx["unsolvableReasons"] = _c_diag["reasons"]
+                        for _reason in _c_diag["reasons"]:
+                            print(
+                                f"INFO: 受約束重新選稿無解：{_reason}",
+                                flush=True)
+                else:
+                    # 換入的備選稿可能帶英文欄位缺陷：比照換選救援，
+                    # 只走確定性修補；捨棄後組不起來就視同未救回，
+                    # 原稿組不動、照原路徑保留上一版。
+                    _cand = _c_result["stories"]
+                    _pre_c = list(_cand)
+                    _cand, _c_repair = repair_english_fields(
+                        _cand, _source_titles, today_str=today_str,
+                        allow_model_call=False)
+                    _c_ok = True
+                    _c_fail_reason = ""
+                    if _c_repair["dropped"]:
+                        _kept_ids = {str(s.get("id") or "") for s in _cand}
+                        _extend_eliminations(ctx, (
+                            _elimination_entry(s, "validation", "EN_FIELD")
+                            for s in _pre_c
+                            if str(s.get("id") or "") not in _kept_ids))
+                        try:
+                            validate_editorial_set(
+                                _cand, allow_degraded=False)
+                            from redesign_rules import (
+                                publish_gate as _c_gate)
+                            _c_errors = _c_gate(_cand)
+                            if _c_errors:
+                                raise RuntimeError("；".join(_c_errors))
+                        except RuntimeError as exc:
+                            _c_ok = False
+                            _c_fail_reason = str(exc)
+                            print(
+                                f"INFO: 受約束重新選稿修補捨棄後未通過"
+                                f"重驗：{exc}", flush=True)
+                    if _c_ok:
+                        _removed = _c_result["removed"]
+                        save_to_holding(
+                            _removed,
+                            reason=(f"受約束重新選稿移除（原擋版原因："
+                                    f"{validation_error}）"),
+                            reason_code=_comp_code,
+                            today_str=today_str,
+                            slot=edition_ops.slot_for_hour(now.hour),
+                            now=now)
+                        _extend_eliminations(ctx, (
+                            _elimination_entry(s, "validation", _comp_code)
+                            for s in _removed))
+                        enriched_stories = _cand
+                        # 修補可能丟掉換入稿：added 以修補後最終稿
+                        # 組為準（S3 帳實一致）——被丟的換入稿已在
+                        # 上方以 EN_FIELD 記淘汰，不得再列 added，
+                        # 否則紀錄會宣稱換入了版面上不存在的稿。
+                        _final_keys = {_story_key(s) for s in _cand}
+                        _added_final = [
+                            s for s in _c_result["added"]
+                            if _story_key(s) in _final_keys]
+                        ctx["reselectionSearch"] = _reselection_search
+                        ctx["constrainedReselect"] = {
+                            "removed": [str(s.get("sourceId") or "")
+                                        for s in _removed],
+                            "added": [str(s.get("sourceId") or "")
+                                      for s in _added_final],
+                            "prechecks": _c_diag["prechecks"],
+                            "searchComplete":
+                                _c_diag["searchComplete"],
+                            "capped": _c_diag["capped"],
+                            "optimalityProven":
+                                _c_diag["optimalityProven"],
+                        }
+                        if reselect_record is None:
+                            reselect_record = {
+                                "swappedOut":
+                                    ctx["constrainedReselect"]["removed"],
+                                "swappedIn":
+                                    ctx["constrainedReselect"]["added"],
+                                "method": "constrained",
+                            }
+                        stock_used_stories = [
+                            s for s in enriched_stories
+                            if s.get("fromStockpile")]
+                        _stock_used_ids = [
+                            str(s.get("stockId") or "")
+                            for s in stock_used_stories]
+                        _tw_total = sum(
+                            1 for s in enriched_stories
+                            if zone_of_story(s) == "taiwan")
+                        _intl_total = len(enriched_stories) - _tw_total
+                        print(
+                            f"INFO: 受約束重新選稿成功：移除 "
+                            f"{len(_removed)} 則、換入 "
+                            f"{len(_added_final)} 則（搜尋 "
+                            f"{_c_diag['prechecks']} 組），"
+                            "本版經降量修復出刊", flush=True)
+                        rescued = True
+                    else:
+                        # 搜尋有解、但修補丟稿後重驗未過（S3）：
+                        # 原因必須留進出刊紀錄，不要靜默落回保留
+                        # 上一版（否則紀錄上看不出曾經差一步救回）。
+                        ctx["reselectionSearch"] = _reselection_search
+                        ctx["unsolvableReasons"] = [
+                            "受約束重新選稿找到組合，但換入稿英文"
+                            f"修補後重驗未通過：{_c_fail_reason}"]
         if not rescued:
+            # 系統性觸發優先於組版擋下（W4）：同版並存時以
+            # SYSTEMIC_FACT_FAIL 返回並完整記錄觸發資訊。
+            if _evaluate_systemic():
+                return _stop_systemic()
             save_to_holding(
                 enriched_stories,
                 reason=f"編輯驗證擋下：{validation_error}",
@@ -5782,6 +7411,20 @@ def _main_impl(ctx: dict[str, Any]) -> int:
             return 1
     ctx["stageMarks"]["validation"] = time.monotonic()
 
+    # 系統性事實失敗整版停發（2027-01-01 定案版第 7 步・補修驗收
+    # 落差 #1；定案設計二・三級罰）：本版寫稿／修復過程中，同一
+    # blocking 事實類型命中 ≥3 個不同故事（逐型計數 per-type-v1，
+    # 見 draft_repair），屬系統性事實失敗（多篇同類捏造／來源整
+    # 體錯位／事實關失效），不是逐則淘汰能了事的單篇錯誤——整版
+    # 停發、保留上一版。計數來源是事實關自己的 blocking 發現紀
+    # 錄，不讀模型自報；逐則淘汰與隔離分流已在寫稿／修復階段照
+    # 常發生，本閘是發布前的額外總閘（與下方 NASA 上限同層），
+    # 降級版不豁免（事實關紀錄對兩路徑同源）。則數不足與組版擋
+    # 下兩個較早的出口已先行評估（W4），此處以最新切片再評估
+    # 一次（含救援補稿階段新增的發現）。
+    if _evaluate_systemic():
+        return _stop_systemic()
+
     # 備稿餘裕警示（2026-12-29 早驗 v2 量測，只記錄、不擋版）：
     # 最終組版完成時備選池已無可用備稿——剛好湊滿，任一則出事
     # 就沒稿可換，留一行紀錄供日後評估是否要提前備稿。
@@ -5796,7 +7439,7 @@ def _main_impl(ctx: dict[str, Any]) -> int:
         1 for item in enriched_stories
         if item.get("sourceId") == "nasa"
     )
-    if nasa_count > 1:
+    if nasa_count > MAX_NASA_PER_EDITION:
         print("WARN: 本次新聞超過 NASA 每版最多一則的限制")
         save_to_holding(
             enriched_stories,
@@ -5996,6 +7639,7 @@ def _main_impl(ctx: dict[str, Any]) -> int:
         "reselectionUsed": bool(reselect_record),
         "reselectionSwappedOut": (reselect_record or {}).get("swappedOut", []),
         "reselectionSwappedIn": (reselect_record or {}).get("swappedIn", []),
+        "degradedRepair": bool(ctx.get("constrainedReselect")),
         "editionSize": (
             "full" if _tw_total == ZONE_STORY_TARGET and _intl_total == ZONE_STORY_TARGET
             else "focused"
@@ -6071,6 +7715,8 @@ def main() -> int:
         "holdingRetrieveEnabled": holding_retrieve_enabled(),
         "lifecycleEventsStart": len(HOLDING_LIFECYCLE_EVENTS),
         "writingRejectionsStart": len(WRITING_REJECTIONS),
+        "factGateStart": len(FACT_GATE_FINDINGS),
+        "draftRepairStart": len(DRAFT_REPAIR_EVENTS),
     }
     try:
         return _main_impl(ctx)

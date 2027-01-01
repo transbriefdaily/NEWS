@@ -578,10 +578,13 @@ class CompositionCodeWiringTests(MainRecordBase):
         codes = [e["reasonCode"] for e in record["eliminations"]]
         self.assertIn("ZERO_OVER", codes)
 
-    def test_cat_over_wired_at_blocked_save(self):
+    def test_cat_over_rescued_by_constrained_reselection(self):
+        # 第 3 步行為變更（定案版設計二・二級）：國際區 tech 分類
+        # 3 則（eu／nasa 改 tech，與 gv 湊滿）舊行為是救援無解 →
+        # 整批存入保留上一版；新行為是受約束重新選稿以備選（noaa
+        # security）換出超額稿 → 降量修復出刊，被換出稿以 CAT_OVER
+        # 存入暫存、淘汰紀錄帶 CAT_OVER、紀錄標 degradedRepair。
         articles, generated = clean_edition()
-        # 國際區 tech 分類 3 則（eu／nasa 改 tech，與 gv 湊滿）：
-        # 驗證以分類集中度擋下、救援無解 → 整批存入帶 CAT_OVER。
         articles[8] = cand(101, "eu_commission", "tech")
         articles[11] = cand(104, "nasa", "tech")
         generated["stories"][8] = model_item(
@@ -589,30 +592,147 @@ class CompositionCodeWiringTests(MainRecordBase):
         generated["stories"][11] = model_item(
             articles[11], score=2, kind="indirect")
         rc, _out = self.run_main(payload=(articles, generated))
-        self.assertEqual(rc, 1)
+        self.assertEqual(rc, 0)
         entries = self._holding_entries()
         self.assertTrue(entries)
         self.assertTrue(
             all(e.get("reasonCode") == "CAT_OVER" for e in entries),
             [e.get("reasonCode") for e in entries])
         record = self._only_record()
-        self.assertEqual(record["editionFailureCode"], "VALIDATION_FAIL")
+        self.assertIsNone(record["editionFailureCode"])
+        self.assertTrue(record["degradedRepair"])
+        self.assertTrue(record["constrainedReselection"]["removed"])
+        self.assertEqual(record["constrainedReselection"]["added"],
+                         ["noaa"])
+        codes = [e["reasonCode"] for e in record["eliminations"]]
+        self.assertIn("CAT_OVER", codes)
+        self.assertEqual(record["unsolvableReasons"], [])
+        # T5：救回後最終版面國際區該類別（科技與供應鏈）計數 ≤2
+        payload = json.loads(self.news_path.read_text(encoding="utf-8"))
+        tech_label = un.TOPIC_LABELS["tech"][0]
+        intl_tech = [s for s in payload["newsList"]
+                     if s.get("region") == "international"
+                     and s.get("category") == tech_label]
+        self.assertLessEqual(len(intl_tech), 2)
 
-    def test_src_over_wired_at_blocked_save(self):
+    def test_src_over_rescued_by_constrained_reselection(self):
+        # 第 3 步行為變更（同上）：台灣區 moea 同一來源 3 則（類別
+        # 互異）舊行為是整批存入保留上一版；新行為是受約束重新選
+        # 稿——無同區備選可換 → 模擬確認剔除後仍可行（台灣 7→6
+        # 則）才純剔除一則出刊，被剔除稿以 SRC_OVER 存入暫存。
         articles, generated = clean_edition()
-        # 台灣區 moea 同一來源 3 則（類別互異）：驗證以來源集中度
-        # 擋下 → 整批存入帶 SRC_OVER。
         for pos, idx in ((0, 0), (1, 1), (2, 2)):
             articles[pos] = cand(idx, "moea", TOPICS[idx])
             generated["stories"][pos] = model_item(
                 articles[pos], score=0, kind="local")
         rc, _out = self.run_main(payload=(articles, generated))
-        self.assertEqual(rc, 1)
+        self.assertEqual(rc, 0)
         entries = self._holding_entries()
         self.assertTrue(entries)
         self.assertTrue(
             all(e.get("reasonCode") == "SRC_OVER" for e in entries),
             [e.get("reasonCode") for e in entries])
+        record = self._only_record()
+        self.assertTrue(record["degradedRepair"])
+        self.assertEqual(record["constrainedReselection"]["removed"],
+                         ["moea"])
+        self.assertEqual(record["constrainedReselection"]["added"], [])
+        # T5：救回後最終版面台灣區 moea 來源計數 ≤2
+        payload = json.loads(self.news_path.read_text(encoding="utf-8"))
+        tw_moea = [s for s in payload["newsList"]
+                   if s.get("region") == "taiwan"
+                   and s.get("sourceId") == "moea"]
+        self.assertLessEqual(len(tw_moea), 2)
+
+    def _drop_noaa_on_deterministic_repair(self):
+        # 包裝 repair_english_fields：確定性修補（allow_model_call
+        # =False，只有受約束重新選稿路徑這樣呼叫）時，把換入的
+        # noaa 稿模擬成修補丟棄，驗 S3 的帳實一致與原因留存。
+        real_repair = un.repair_english_fields
+
+        def fake_repair(stories, source_titles, *, today_str,
+                        allow_model_call=True):
+            kept, stats = real_repair(
+                stories, source_titles, today_str=today_str,
+                allow_model_call=allow_model_call)
+            if not allow_model_call:
+                trimmed = [s for s in kept
+                           if s.get("sourceId") != "noaa"]
+                if len(trimmed) != len(kept):
+                    stats = dict(stats)
+                    stats["dropped"] = int(stats.get("dropped") or 0) \
+                        + (len(kept) - len(trimmed))
+                    return trimmed, stats
+            return kept, stats
+
+        return mock.patch.object(
+            un, "repair_english_fields", fake_repair)
+
+    def test_constrained_added_filtered_after_repair_drop(self):
+        # T3(a)：CAT_OVER 情境——受約束重新選稿換入 noaa，但修補
+        # 丟掉它；丟掉後重驗仍過 → 照常出刊，但紀錄的 added 不得
+        # 列被丟的稿（帳實一致），最終版面也不含 noaa。
+        articles, generated = clean_edition()
+        articles[8] = cand(101, "eu_commission", "tech")
+        articles[11] = cand(104, "nasa", "tech")
+        generated["stories"][8] = model_item(
+            articles[8], score=2, kind="indirect")
+        generated["stories"][11] = model_item(
+            articles[11], score=2, kind="indirect")
+        rc, _out = self.run_main(
+            payload=(articles, generated),
+            extra_patches=(self._drop_noaa_on_deterministic_repair(),))
+        self.assertEqual(rc, 0)
+        record = self._only_record()
+        self.assertTrue(record["degradedRepair"])
+        self.assertTrue(record["constrainedReselection"]["removed"])
+        self.assertEqual(record["constrainedReselection"]["added"], [])
+        codes = [e["reasonCode"] for e in record["eliminations"]]
+        self.assertIn("EN_FIELD", codes)
+        payload = json.loads(self.news_path.read_text(encoding="utf-8"))
+        self.assertNotIn(
+            "noaa", [s.get("sourceId") for s in payload["newsList"]])
+
+    def test_constrained_repair_drop_breaking_revalidation(self):
+        # T3(b)：全版洲別恰為 Asia／Europe／North America；國際
+        # 區 tech 超限組含北美唯一持有者 nasa。受約束重新選稿以
+        # noaa 換出 nasa 後，北美改由 noaa 持有；修補丟掉 noaa →
+        # 重驗因洲數不足未過 → 保留上一版，且 unsolvableReasons
+        # 必須留下「修補後重驗未通過」的原因（S3，不得靜默）。
+        articles, generated = clean_edition()
+        articles[8] = cand(101, "eu_commission", "tech")
+        articles[9] = cand(102, "beehive", "finance", continent="Europe")
+        articles[10] = cand(103, "global_voices", "tech",
+                           continent="Europe")
+        articles[11] = cand(104, "nasa", "tech")
+        articles[12] = cand(105, "state_dept", "climate",
+                            continent="Europe")
+        articles[13] = cand(106, "dol", "culture", continent="Europe")
+        generated["stories"][8] = model_item(
+            articles[8], score=2, kind="indirect")
+        generated["stories"][9] = model_item(
+            articles[9], score=3, kind="direct")
+        generated["stories"][10] = model_item(
+            articles[10], score=2, kind="indirect")
+        generated["stories"][11] = model_item(
+            articles[11], score=0, kind="none")
+        generated["stories"][12] = model_item(
+            articles[12], score=2, kind="indirect")
+        generated["stories"][13] = model_item(
+            articles[13], score=3, kind="direct")
+        rc, _out = self.run_main(
+            payload=(articles, generated),
+            extra_patches=(self._drop_noaa_on_deterministic_repair(),))
+        self.assertEqual(rc, 1)
+        record = self._only_record()
+        self.assertFalse(record["degradedRepair"])
+        self.assertIsNone(record["constrainedReselection"])
+        self.assertTrue(record["unsolvableReasons"])
+        self.assertIn("修補後重驗未通過",
+                      record["unsolvableReasons"][0])
+        self.assertIsNotNone(record["reselectionSearch"])
+        self.assertEqual(record["editionFailureCode"],
+                         "VALIDATION_FAIL")
 
     def test_composition_block_code_mapping(self):
         self.assertEqual(
@@ -623,7 +743,7 @@ class CompositionCodeWiringTests(MainRecordBase):
                 "", ["國際區來源集中度過高：nasa 共 3 則"]), "SRC_OVER")
         self.assertEqual(
             un._composition_block_code(
-                "國際區無台灣影響（與台灣關係 0 分）4 則過多"),
+                "國際區未證明與台灣有關 4 則過多"),
             "ZERO_OVER")
         # 多種並存依優先序（CAT_OVER 先於 SRC_OVER 先於 ZERO_OVER）
         self.assertEqual(
