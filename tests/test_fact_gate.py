@@ -11,6 +11,7 @@
   記 FACT_* 原因碼；只記錄的發現不擋稿；降級模板稿只記錄。
 """
 import unittest
+from unittest import mock
 
 import fact_gate
 import update_news as un
@@ -283,6 +284,83 @@ class WritingIntegrationTests(unittest.TestCase):
         self.assertIsNotNone(item)
         new = un.FACT_GATE_FINDINGS[before:]
         self.assertTrue(all(f["mode"] == "template" for f in new))
+
+    def test_findings_carry_stable_story_key(self):
+        # W3：同一候補兩次草稿（標題不同、都含譯名錯）→ findings
+        # 的 storyKey 必須相同且等於候補的 story_id（以來源 URL
+        # 為準），系統性計數只計一則——重寫改標題不得雙計。
+        import draft_repair
+        import redesign_rules
+        before = len(un.FACT_GATE_FINDINGS)
+        self.assertIsNone(un._normalized_model_story(
+            self._item("魯比歐與安南通話"), self.SRC, "international"))
+        self.assertIsNone(un._normalized_model_story(
+            self._item("安南出席魯比歐記者會"), self.SRC,
+            "international"))
+        new = [f for f in un.FACT_GATE_FINDINGS[before:]
+               if f["mode"] == "gate" and f["blocking"]]
+        self.assertTrue(new)
+        expected = redesign_rules.story_id(self.SRC)
+        self.assertTrue(expected)
+        self.assertTrue(all(f["storyKey"] == expected for f in new))
+        self.assertEqual(
+            draft_repair.systemic_fact_type_counts(new),
+            {"FACT_TERM": 1})
+
+    def test_check_draft_exception_becomes_fact_gate_error(self):
+        # W9：事實關拋例外＝機制失效，必須以 FactGateError 往上
+        # 拋（中止本版），不得被當成一般淘汰回 None 吞掉。
+        with mock.patch.object(
+                fact_gate, "check_draft",
+                side_effect=RuntimeError("gate internal boom")):
+            with self.assertRaises(fact_gate.FactGateError):
+                un._normalized_model_story(
+                    self._item("魯比歐與阿南德通話"), self.SRC,
+                    "international")
+            with self.assertRaises(fact_gate.FactGateError):
+                un.template_story_item(self.SRC)
+
+
+class DowngradeAnchorTests(unittest.TestCase):
+    """第 7 步・程式降級錨點門檻（部分收緊，補修落差 #2）：
+    門檻常數與邊界行為。實測錨點：UKHSA 型 77 字（擋）、
+    state_dept media note 531–681 字（放）。"""
+
+    def test_threshold_constant(self):
+        self.assertEqual(fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS, 200)
+
+    def test_ukhsa_like_anchor_insufficient(self):
+        text = ("UKHSA cold-health alerts winter 2026/27\n"
+                "Updates on latest cold health alerts.")
+        self.assertEqual(len(text), 77)
+        self.assertFalse(fact_gate.source_anchor_sufficient(text))
+
+    def test_mens_like_anchor_sufficient(self):
+        text = "Appointment of Jay Mens as Director of Policy Planning\n" \
+               + "x" * 557
+        self.assertGreaterEqual(len(text),
+                                fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS)
+        self.assertTrue(fact_gate.source_anchor_sufficient(text))
+
+    def test_boundary_exact(self):
+        limit = fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS
+        self.assertFalse(fact_gate.source_anchor_sufficient("x" * (limit - 1)))
+        self.assertTrue(fact_gate.source_anchor_sufficient("x" * limit))
+        self.assertTrue(fact_gate.source_anchor_sufficient("x" * (limit + 1)))
+
+    def test_empty_and_none(self):
+        self.assertFalse(fact_gate.source_anchor_sufficient(""))
+        self.assertFalse(fact_gate.source_anchor_sufficient(None))
+
+    def test_surrounding_whitespace_not_counted(self):
+        # W5(c)：前後空白不算厚度——199 字實文＋前後空白仍不足。
+        limit = fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS
+        padded = "   " + "x" * (limit - 1) + "\n  "
+        self.assertFalse(fact_gate.source_anchor_sufficient(padded))
+        self.assertTrue(fact_gate.source_anchor_sufficient(
+            "  " + "x" * limit + " "))
+        # 非字串不拋例外（str() 歸一）。
+        self.assertFalse(fact_gate.source_anchor_sufficient(12345))
 
 
 if __name__ == "__main__":

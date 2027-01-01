@@ -21,6 +21,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import draft_repair  # noqa: E402
+import fact_gate  # noqa: E402
 import redesign_rules  # noqa: E402
 import update_news as un  # noqa: E402
 
@@ -47,6 +48,20 @@ def candidate(index, zone, **overrides):
     }
     base.update(overrides)
     return base
+
+
+# Mens 型厚錨點（比照 state_dept media note）：標題＋摘要遠超
+# 第 7 步程式降級門檻（fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS）。
+THICK_DESCRIPTION = (
+    "The Department of State announced the appointment on Monday. "
+    "The new director will lead the policy planning staff, "
+    "coordinating long-range strategy reviews across regional "
+    "bureaus and representing the department in interagency "
+    "meetings. The announcement noted the director's prior service "
+    "in two administrations and academic work on alliance "
+    "management, and said the appointment takes effect at the end "
+    "of the month following a transition period with the acting "
+    "director, who will remain as deputy.")
 
 
 def model_story(article, impact=None, **overrides):
@@ -528,7 +543,11 @@ class Case3CrossSourceCountingTests(unittest.TestCase):
 class Case4ImpactDowngradeTests(unittest.TestCase):
     def test_no_evidence_downgraded_without_rewrite_call(self):
         taiwan = [candidate(i, "taiwan") for i in range(7)]
-        src = candidate(100, "international")
+        # 第 7 步起程式降級要求錨點充足：本案例驗的是「有錨點、
+        # impact 無證據 → 程式降級」，fixture 用 Mens 型厚摘要；
+        # 薄錨點的行為見 ThinAnchorDowngradeTests。
+        src = candidate(100, "international",
+                        description=THICK_DESCRIPTION)
         vague = model_story(src, impact={
             "kind": "direct", "relevant": True,
             "zh": "將影響全球市場走向", "en": "May affect global markets"})
@@ -548,6 +567,104 @@ class Case4ImpactDowngradeTests(unittest.TestCase):
                       if e.get("kind") == "impact_downgrade"]
         self.assertEqual(len(downgrades), 1)
         self.assertEqual(downgrades[0]["outcome"], "accepted")
+
+
+class ThinAnchorDowngradeTests(unittest.TestCase):
+    """第 7 步・薄來源不准程式降級（部分收緊，補修落差 #2）：
+    錨點（標題＋摘要）薄到登陸頁程度時，程式不代替模型判定
+    無影響——不降級、稿件進待延續區；錨點充足時降級照常。
+    本類只驗「薄來源＋降級」組合；厚來源內文錨定不在範圍。"""
+
+    VAGUE_IMPACT = {
+        "kind": "direct", "relevant": True,
+        "zh": "將影響全球市場走向", "en": "May affect global markets"}
+
+    def _run_one(self, src, tmp=None):
+        taiwan = [candidate(i, "taiwan") for i in range(7)]
+        vague = model_story(src, impact=dict(self.VAGUE_IMPACT))
+        handler = make_handler(
+            taiwan, [vague],
+            rewrite_fix=lambda job: {"enSummary": "should not be called"})
+        events_mark = len(un.DRAFT_REPAIR_EVENTS)
+        env = {"TRANSBRIEF_AUDIT_DIR": tmp} if tmp else None
+        result, prompts = run_call_model(
+            taiwan + [src], handler, extra_env=env)
+        events = un.DRAFT_REPAIR_EVENTS[events_mark:]
+        return result, prompts, events
+
+    def test_ukhsa_like_thin_source_not_downgraded_goes_followup(self):
+        # UKHSA 型：標題＋一行短描述（錨點 77 字，實測值）。
+        src = candidate(
+            100, "international",
+            title="UKHSA cold-health alerts winter 2026/27",
+            description="Updates on latest cold health alerts.")
+        with tempfile.TemporaryDirectory() as tmp:
+            # W5(b)：降級函式根本不得被呼叫（impact 欄位未被
+            # 改動的直接證據），不只是「呼叫了但沒成功」。
+            with mock.patch.object(
+                    draft_repair, "downgrade_impact_to_none",
+                    wraps=draft_repair.downgrade_impact_to_none) as spy:
+                result, prompts, events = self._run_one(src, tmp=tmp)
+            self.assertEqual(spy.call_count, 0)
+            # 不降級：沒有任何 impact_downgrade accepted。
+            downgrades = [e for e in events
+                          if e.get("kind") == "impact_downgrade"]
+            self.assertEqual(
+                [e["outcome"] for e in downgrades],
+                ["skipped_thin_anchor"])
+            # 稿件不進版、零重寫呼叫。
+            self.assertEqual(zone_stories(result, "international"), [])
+            self.assertEqual(
+                [p for kind, p in prompts if kind == "rewrite"], [])
+            # 分流進待延續區（followup），不進隔離稽核區。
+            eliminated = [e for e in events
+                          if e.get("kind") == "eliminated"]
+            self.assertEqual([e["route"] for e in eliminated],
+                             ["followup"])
+            followup_files = list(Path(tmp).glob("followup/*.json"))
+            self.assertEqual(len(followup_files), 1)
+            payload = json.loads(
+                followup_files[0].read_text(encoding="utf-8"))
+            self.assertEqual(payload["kind"], "followup_pending")
+            self.assertFalse(list(Path(tmp).glob("quarantine/*.json")))
+
+    def test_mens_like_thick_source_still_downgrades(self):
+        src = candidate(100, "international",
+                        description=THICK_DESCRIPTION)
+        result, _prompts, events = self._run_one(src)
+        downgrades = [e for e in events
+                      if e.get("kind") == "impact_downgrade"]
+        self.assertEqual([e["outcome"] for e in downgrades],
+                         ["accepted"])
+        intl = zone_stories(result, "international")
+        self.assertEqual(len(intl), 1)
+        self.assertEqual(intl[0]["impact"]["kind"], "none")
+
+    def test_anchor_exactly_at_threshold_downgrades(self):
+        # 錨點＝標題 13 字＋換行 1＋摘要 N 字；N=186 → 恰 200。
+        src = candidate(100, "international",
+                        description="x" * 186)
+        self.assertEqual(
+            len(draft_repair.source_text_of(src)),
+            fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS)
+        _result, _prompts, events = self._run_one(src)
+        downgrades = [e for e in events
+                      if e.get("kind") == "impact_downgrade"]
+        self.assertEqual([e["outcome"] for e in downgrades],
+                         ["accepted"])
+
+    def test_anchor_one_below_threshold_skips(self):
+        src = candidate(100, "international",
+                        description="x" * 185)
+        self.assertEqual(
+            len(draft_repair.source_text_of(src)),
+            fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS - 1)
+        result, _prompts, events = self._run_one(src)
+        downgrades = [e for e in events
+                      if e.get("kind") == "impact_downgrade"]
+        self.assertEqual([e["outcome"] for e in downgrades],
+                         ["skipped_thin_anchor"])
+        self.assertEqual(zone_stories(result, "international"), [])
 
 
 class Case8FactErrorQuarantineTests(unittest.TestCase):

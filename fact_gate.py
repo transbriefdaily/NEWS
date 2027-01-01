@@ -255,6 +255,41 @@ def _term_in_text(term: str, text: str) -> bool:
     return term in text
 
 
+# ── 程式降級的來源錨點門檻（2027-01-01 定案版第 7 步・部分收緊）──
+# 第 5 步的 impact 程式降級是「程式代替模型判定來源沒有可驗證的
+# 影響傳導路徑」——手邊的來源錨點（標題＋摘要）太薄時，這個判定
+# 不成立：只有標題＋一行短描述的登陸頁，程式其實「沒料可判」，
+# 誠實歸類應是證據不足（進待延續區），不是降級放行。2026-12-31
+# 早版 UKHSA 冷健康警報正是薄錨點（標題＋摘要僅 77 字）被降級
+# 放行、內文未錨定主張（「首波」）跟著進版（驗收落差 #2）。
+# 數字依據（2027-01-01 實測 9 份 pool 快照、n=1467 候補，長度
+# ＝標題＋摘要字元數）：UKHSA 型 77 字；state_dept media note
+# 531–681 字（Mens 任命 612）；全體中位數 221。門檻 200 約當
+# 中位數、UKHSA 的 2.6 倍、state_dept 最薄者的 0.38 倍：至少要
+# 有一段成段的來源文字，程式判定才有依據。可調常數（調整屬
+# 一級維護，但調整時須重跑第 7 步邊界測試）。
+MIN_DOWNGRADE_ANCHOR_CHARS = 200
+
+
+def source_anchor_sufficient(source_text: str) -> bool:
+    """來源錨點（標題＋摘要）是否厚到足以支撐程式降級判定。
+    只供 impact 程式降級的前置把關；事實關本身的比對不設此限
+    （薄錨點的事實關發現照常記錄、blocking 照常擋）。
+    長度以 strip 後計（第 7 步三方審查修正 W5：前後空白不算
+    厚度）；None／非字串以 str() 歸一後再量，不拋例外。"""
+    return len(str(source_text or "").strip()) >= MIN_DOWNGRADE_ANCHOR_CHARS
+
+
+class FactGateError(RuntimeError):
+    """事實關機制本身執行失敗（第 7 步三方審查修正 W9）。
+
+    check_draft 拋例外代表「把關機制壞了」，不是「這篇稿不好」：
+    呼叫端必須讓它一路中止本版（走 EXCEPTION_ABORT），不得被
+    寫稿迴圈的泛用 except 當成模型回應失敗吞掉、更不得在事實
+    關失效的狀態下照常出刊——定案三級罰把「事實關機制本身
+    失效」列為系統性事實失敗的一種。"""
+
+
 def check_draft(draft: dict[str, Any], source_text: str) -> list[dict[str, Any]]:
     """對一份草稿跑最小事實關。draft 用寫稿欄位形狀（title／
     summary／zhContent／enTitle／enSummary／enContent／impact）。

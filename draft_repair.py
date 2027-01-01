@@ -685,6 +685,129 @@ class RewriteLedger:
             pass  # best effort：寫入失敗不擋出刊
 
 
+# ── 系統性事實失敗判定（2027-01-01 定案版第 7 步・補修落差 #1）──
+# 定案設計二・三級罰：整版停發只保留給系統性事實失敗（多篇同類
+# 捏造、來源整體錯位、事實關機制本身失效）。第 6 步驗收證實
+# stats 的 systemicSignatures 只有標記、無人消費——本節函式是
+# 那個標記的消費者：計數改以事實關自己的 blocking 發現紀錄
+# （FACT_GATE_FINDINGS）為準，不讀修復事件、不讀模型自報。
+#
+# 計數口徑（第 7 步三方審查修正 W1／W2，標記 per-type-v1）：
+# 「逐類型分別計數」——每則故事對它擁有的每個 blocking 類型各
+# 計一次（故事內同型多筆仍只計一次），任一類型達 ≥
+# SYSTEMIC_SIGNATURE_MIN_STORIES 個不同故事即觸發。第 7 步原
+# 實作以「主型互斥＋完整簽名」分組：故事 A 有 NUMBER＋STATE、
+# B／C 只有 STATE 時，STATE 實有 3 則卻因 A 被歸進 NUMBER 簽名
+# 而湊不滿——逐型計數修掉這個漏觸發。簽名（error_signature＝
+# 類型｜欄位｜類型集合，不含任何數字／人名／欄位值）在停發判定
+# 中的角色也隨之改變：不再是聚合鍵，只作觸發類型的代表性描述
+# 標籤（取該型最常見欄位組裝）；聚合鍵就是類型本身。
+#
+# 與 stats 的 systemicSignatures 口徑不同、勿混讀：stats 是對
+# 修復事件的完整簽名（code｜欄位｜子型集合）分組計不同故事，
+# 用途是「系統性重複發生」的量測標記；本節是對事實關發現的逐
+# 型計數，用途是停發判定。兩者欄位名不同（systemicSignatures
+# vs systemicFactFail）、資料來源不同、口徑版本各自標記
+# （stats=draft-repair-stats-v2、本節=per-type-v1）。
+SYSTEMIC_COUNTING_VERSION = "per-type-v1"
+_FACT_TYPES = ("FACT_NUMBER", "FACT_TERM", "FACT_STATE")
+
+
+def _blocking_types_by_story(
+        findings: list[dict[str, Any]]
+) -> dict[str, dict[str, Any]]:
+    """事實關發現 → {故事鍵: {sourceId, titleZh, types:set}}。
+
+    只收 mode="gate" 且 blocking 的 FACT_* 發現。故事鍵優先用
+    finding 的 storyKey（第 7 步審查修正 W3：捕捉點寫入的
+    story_id，以來源 URL 為準，重寫改標題不變）；舊紀錄沒有
+    storyKey 時退回 (sourceId, titleZh) 組合鍵。同一故事鍵的
+    顯示用 sourceId／titleZh 取第一筆。"""
+    stories: dict[str, dict[str, Any]] = {}
+    for finding in findings:
+        if not isinstance(finding, dict):
+            continue
+        if finding.get("mode") != "gate" or not finding.get("blocking"):
+            continue
+        type_ = str(finding.get("type") or "")
+        if type_ not in _FACT_TYPES:
+            continue
+        source_id = str(finding.get("sourceId") or "")
+        title_zh = str(finding.get("titleZh") or "")
+        story_key = str(finding.get("storyKey") or "")
+        key = story_key or f"legacy:{source_id}|{title_zh}"
+        entry = stories.setdefault(key, {
+            "sourceId": source_id, "titleZh": title_zh, "types": set(),
+            "fields": []})
+        entry["types"].add(type_)
+        entry["fields"].append((type_, str(finding.get("field") or "")))
+    return stories
+
+
+def systemic_fact_type_counts(
+        findings: list[dict[str, Any]]) -> dict[str, int]:
+    """逐類型計數：{類型: 擁有該 blocking 類型的不同故事數}。
+    只列 ≥1 的類型（出刊紀錄的可追查性欄位，W6）。"""
+    counts: dict[str, int] = {}
+    for entry in _blocking_types_by_story(findings).values():
+        for type_ in entry["types"]:
+            counts[type_] = counts.get(type_, 0) + 1
+    return {t: counts[t] for t in _FACT_TYPES if counts.get(t)}
+
+
+def systemic_fact_triggers(
+        findings: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """本版事實關發現 → 系統性事實失敗觸發清單（per-type-v1）。
+
+    任一 blocking 類型（FACT_TERM／FACT_NUMBER／FACT_STATE）
+    命中 ≥ SYSTEMIC_SIGNATURE_MIN_STORIES 個不同故事即觸發
+    該類型；回傳全部觸發類型 [{type, signature, storyCount,
+    stories:[{sourceId, titleZh}]}]，依類型排序，未觸發回空
+    清單。signature 是描述標籤（該型最常見欄位組裝的
+    error_signature），不是聚合鍵——聚合鍵是類型本身（W2）。"""
+    by_type: dict[str, list[dict[str, Any]]] = {}
+    for entry in _blocking_types_by_story(findings).values():
+        for type_ in entry["types"]:
+            by_type.setdefault(type_, []).append(entry)
+    triggers: list[dict[str, Any]] = []
+    for type_ in _FACT_TYPES:
+        group = by_type.get(type_) or []
+        if len(group) < SYSTEMIC_SIGNATURE_MIN_STORIES:
+            continue
+        field_counts: dict[str, int] = {}
+        for entry in group:
+            for f_type, f_field in entry["fields"]:
+                if f_type == type_:
+                    field_counts[f_field] = field_counts.get(f_field, 0) + 1
+        modal_field = sorted(
+            field_counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        signature = error_signature({
+            "code": type_, "field": modal_field,
+            "factFindings": [{"type": type_}]})
+        triggers.append({
+            "type": type_,
+            "signature": signature,
+            "storyCount": len(group),
+            "stories": sorted(
+                ({"sourceId": e["sourceId"], "titleZh": e["titleZh"]}
+                 for e in group),
+                key=lambda s: (s["sourceId"], s["titleZh"])),
+        })
+    return triggers
+
+
+def systemic_fact_evaluation(
+        findings: list[dict[str, Any]]) -> dict[str, Any]:
+    """停發判定的一次完整評估（供出刊紀錄 systemicFactFail）：
+    門檻、計數口徑版本、逐類型計數與觸發清單一次給全（W6）。"""
+    return {
+        "threshold": SYSTEMIC_SIGNATURE_MIN_STORIES,
+        "counting": SYSTEMIC_COUNTING_VERSION,
+        "typeCounts": systemic_fact_type_counts(findings),
+        "triggers": systemic_fact_triggers(findings),
+    }
+
+
 # ── 錯誤樣態統計 ──
 
 def summarize(events: list[dict[str, Any]],

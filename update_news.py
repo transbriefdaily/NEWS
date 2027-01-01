@@ -195,6 +195,8 @@ _REASON_CODE_CLASS["EVIDENCE"] = HOLDING_CLASS_EVIDENCE
 EDITION_FAILURE_CODES = frozenset({
     "CONTINENT_FAIL", "COUNT_BELOW_FLOOR", "VALIDATION_FAIL",
     "EXCEPTION_ABORT", "PYTHON_NOT_STARTED", "RECORD_WRITE_FAILED",
+    # 系統性事實失敗整版停發（2027-01-01 定案版第 7 步補修）。
+    "SYSTEMIC_FACT_FAIL",
 })
 
 # 階段耗時鍵集合（設計書 v2 設計三）：固定六段，不增減。
@@ -2543,13 +2545,24 @@ def _normalized_model_story(
     # 譯名／數字／完成狀態比對。明確衝突（blocking）直接擋下、
     # 記 FACT_* 原因碼；其餘發現只記錄不擋，收進出刊紀錄供
     # 試跑期量測誤判率。零新增呼叫、純規則比對。
-    _fact_findings = fact_gate.check_draft(
-        item,
-        f"{src.get('title') or ''}\n{src.get('description') or ''}")
+    try:
+        _fact_findings = fact_gate.check_draft(
+            item,
+            f"{src.get('title') or ''}\n{src.get('description') or ''}")
+    except fact_gate.FactGateError:
+        raise
+    except Exception as exc:
+        # 事實關機制本身壞掉（W9）：不是這篇稿有問題，是把關
+        # 失效——包成 FactGateError 一路中止本版，不得被寫稿
+        # 迴圈的泛用 except 當成模型失敗吞掉。
+        raise fact_gate.FactGateError(
+            f"事實關執行失敗（來源 {derived_source_id}）：{exc!r}"
+        ) from exc
     if _fact_findings:
         _note_fact_gate_findings(
             derived_source_id, str(item.get("title") or ""),
-            _fact_findings, "gate")
+            _fact_findings, "gate",
+            story_key=shared_story_id(src))
         _blocking = [f for f in _fact_findings if f.get("blocking")]
         if _blocking:
             _reject_draft(
@@ -3197,6 +3210,10 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 )
                 state["backoff_step"] += 1
                 continue
+            except fact_gate.FactGateError:
+                # 事實關機制失效（W9）：不是模型回應失敗，換模型
+                # 重試也修不好——直接往上拋中止本版。
+                raise
             except Exception as exc:
                 if isinstance(exc, (KeyboardInterrupt, SystemExit)):
                     raise
@@ -3553,19 +3570,46 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 if draft_repair.repair_route(
                         entry["detail"]) == "impact_program":
                     if zone == "international":
-                        downgraded = draft_repair.downgrade_impact_to_none(
-                            entry["item"])
-                        normalized = _repair_revalidate(entry, downgraded)
-                        if normalized is not None:
-                            entry["accepted"] = True
-                            accept_story(
-                                normalized,
-                                int(entry["src"]["sourceIndex"]))
-                            _repair_event("impact_downgrade", entry,
-                                          outcome="accepted")
-                            continue
-                        _repair_event("impact_downgrade", entry,
-                                      outcome="failed")
+                        if not fact_gate.source_anchor_sufficient(
+                                draft_repair.source_text_of(
+                                    entry["src"])):
+                            # 薄來源不准程式降級（2027-01-01 定案
+                            # 版第 7 步・部分收緊，補修驗收落差
+                            # #2）：來源錨點（標題＋摘要）薄到只有
+                            # 登陸頁程度時，程式「沒料可判」、不得
+                            # 代替模型判定無影響——不降級，稿件照
+                            # 原路徑進淘汰分流（EVIDENCE → 待延續
+                            # 區，證據不足非捏造）。注意：本收緊
+                            # 只擋「薄來源＋降級」組合；厚來源的
+                            # 內文未錨定主張（落差 #3）不在本步
+                            # 範圍、仍屬另案，不得解讀為已修復。
+                            _repair_event(
+                                "impact_downgrade", entry,
+                                outcome="skipped_thin_anchor")
+                            print(
+                                f"INFO: impact 程式降級略過：來源 "
+                                f"{detail.get('sourceId')} 錨點不足"
+                                f"（<{fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS}"
+                                " 字），不降級、進待延續區分流",
+                                flush=True)
+                        else:
+                            downgraded = (
+                                draft_repair.downgrade_impact_to_none(
+                                    entry["item"]))
+                            normalized = _repair_revalidate(
+                                entry, downgraded)
+                            if normalized is not None:
+                                entry["accepted"] = True
+                                accept_story(
+                                    normalized,
+                                    int(entry["src"]["sourceIndex"]))
+                                _repair_event(
+                                    "impact_downgrade", entry,
+                                    outcome="accepted")
+                                continue
+                            _repair_event(
+                                "impact_downgrade", entry,
+                                outcome="failed")
                     # 台灣區 impact 不合格沒有程式判定路徑（台灣區
                     # 必須 local）：直接進淘汰分流（待延續區）。
                 remaining.append(entry)
@@ -4191,11 +4235,21 @@ def template_story_item(src: dict[str, Any]) -> dict[str, Any]:
     # 降級模板稿走同一套最小事實關（定案版設計五・3），但只記錄
     # 不擋：模板稿是程式抽取式組裝、不是模型捏造，擋它只會打斷
     # 降級梯次；發現收進紀錄供量測。
-    _tpl_findings = fact_gate.check_draft(
-        item_out, f"{title}\n{desc}")
+    try:
+        _tpl_findings = fact_gate.check_draft(
+            item_out, f"{title}\n{desc}")
+    except fact_gate.FactGateError:
+        raise
+    except Exception as exc:
+        # 同寫稿門檻（W9）：事實關機制失效要中止本版，不得
+        # 因為模板稿只記錄不擋就把機制故障也吞掉。
+        raise fact_gate.FactGateError(
+            f"事實關執行失敗（模板稿，來源 {sid}）：{exc!r}"
+        ) from exc
     if _tpl_findings:
         _note_fact_gate_findings(sid, zh_title, _tpl_findings,
-                                 "template")
+                                 "template",
+                                 story_key=shared_story_id(src))
     return item_out
 
 
@@ -4688,12 +4742,17 @@ def _note_writing_rejection(source_id: str, title_zh: str,
 
 def _note_fact_gate_findings(source_id: str, title_zh: str,
                              findings: list[dict[str, Any]],
-                             mode: str) -> None:
+                             mode: str,
+                             story_key: str = "") -> None:
     """最小事實關發現紀錄：每條 finding 一筆，mode 是 gate（寫稿
-    門檻）或 template（降級模板稿、只記錄不擋）。"""
+    門檻）或 template（降級模板稿、只記錄不擋）。storyKey 是
+    候補的穩定故事身分（story_id，以來源 URL 為準；第 7 步審查
+    修正 W3）——系統性停發計數以它去重，同一候補重寫後改了
+    草稿標題也只計一則；titleZh 只是顯示用、會隨重寫變動。"""
     for finding in findings:
         FACT_GATE_FINDINGS.append({
             "storyId": "",
+            "storyKey": str(story_key or ""),
             "sourceId": str(source_id or ""),
             "titleZh": str(title_zh or ""),
             "type": str(finding.get("type") or ""),
@@ -6725,6 +6784,12 @@ def _finalize_edition_record(ctx: dict[str, Any]) -> None:
         # 第 3 步・受約束重新選稿紀錄：「本版經降量修復」是發布狀態
         # 標記（degradedRepair），不是免責——門檻未因標記放寬；
         # 無解時 unsolvableReasons 寫明哪幾個限制互相打架。
+        # 系統性事實失敗（第 7 步；W4／W6）：三態可分——未評估
+        # （沒走到任何評估點）為 None；已評估為 {evaluated,
+        # threshold, counting, typeCounts, triggers}，triggers
+        # 空清單＝評估未觸發、非空＝已觸發停發（附類型／簽名／
+        # 故事數／故事識別清單）。
+        record["systemicFactFail"] = ctx.get("systemicFactFail")
         record["degradedRepair"] = bool(ctx.get("constrainedReselect"))
         record["constrainedReselection"] = ctx.get("constrainedReselect")
         record["unsolvableReasons"] = list(
@@ -6780,6 +6845,10 @@ def _main_impl(ctx: dict[str, Any]) -> int:
     else:
         try:
             generated = call_model(articles, today_str)
+        except fact_gate.FactGateError:
+            # 事實關機制失效（W9）：不得比照 Gemini 失敗走降級
+            # 補位照常出刊——往上拋給 main() 標 EXCEPTION_ABORT。
+            raise
         except Exception as exc:
             print(f"WARN: Gemini 本時段未能完成 14 則新聞：{exc}")
             generated = {}
@@ -6849,6 +6918,41 @@ def _main_impl(ctx: dict[str, Any]) -> int:
             "故意失敗測試（TRANSBRIEF_RECORDS_FAIL_TEST）："
             "寫稿完成後、驗證前強制中止")
 
+    # 系統性事實失敗評估（2027-01-01 定案版第 7 步；三方審查修正
+    # W4）：findings 在寫稿階段收齊後，每個整版出口前都要先評估
+    # 一次——則數不足、組版擋下等較早的出口若不先看，系統性觸發
+    # 會被它們遮蔽（原判定點只在終驗之後，排在前面的出口永遠輪
+    # 不到）。評估結果存 ctx["systemicFactFail"]，三態可分：未
+    # 評估＝None（kill switch／寫稿前例外等根本沒走到評估）、已
+    # 評估未觸發＝evaluated=True 且 triggers 為空、已觸發＝
+    # triggers 非空。每次呼叫都以當下完整的 findings 切片重算
+    # （救援補稿在驗證階段仍可能新增發現）。
+    def _evaluate_systemic() -> list[dict[str, Any]]:
+        evaluation = draft_repair.systemic_fact_evaluation(
+            FACT_GATE_FINDINGS[ctx["factGateStart"]:])
+        ctx["systemicFactFail"] = {"evaluated": True, **evaluation}
+        return evaluation["triggers"]
+
+    def _stop_systemic() -> int:
+        for _trigger in ctx["systemicFactFail"]["triggers"]:
+            print(
+                f"INFO: 系統性事實失敗：{_trigger['type']} 簽名 "
+                f"{_trigger['signature']} 命中 "
+                f"{_trigger['storyCount']} 個不同故事（門檻 "
+                f"{draft_repair.SYSTEMIC_SIGNATURE_MIN_STORIES}），"
+                "整版停發、保留上一版", flush=True)
+        save_to_holding(
+            enriched_stories,
+            reason="系統性事實失敗（同類事實錯誤多篇同版出現），"
+                   "整版停發、保留上一版",
+            reason_code=None,
+            today_str=today_str,
+            slot=edition_ops.slot_for_hour(now.hour), now=now)
+        print("INFO: 本時段保留上一版，等待下個時段重新嘗試。")
+        ctx["outcome"] = "kept_previous"
+        ctx["editionFailureCode"] = "SYSTEMIC_FACT_FAIL"
+        return 1
+
     # 彈性門檻（2026-12-26 站主批准）：每區以本時段新稿判定，目標 7 則、
     # 最低 4 則（重點版）；任一區低於 4 則才保留上一版。不再以歷史舊稿
     # 補位湊數——有幾則合格新稿就出幾則，內容比數量重要。庫存補稿是
@@ -6861,6 +6965,10 @@ def _main_impl(ctx: dict[str, Any]) -> int:
     _tw_total = sum(1 for s in enriched_stories if zone_of_story(s) == "taiwan")
     _intl_total = len(enriched_stories) - _tw_total
     if _tw_total < ZONE_STORY_MIN or _intl_total < ZONE_STORY_MIN:
+        # 系統性觸發優先於則數不足（W4）：同版並存時以
+        # SYSTEMIC_FACT_FAIL 返回，原因才不會被誤讀成單純缺稿。
+        if _evaluate_systemic():
+            return _stop_systemic()
         print(
             f"WARN: 本時段新稿台灣 {_tw_fresh} 則、國際 {_intl_fresh} 則"
             f"（含庫存補稿後 {_tw_total}/{_intl_total} 則），"
@@ -7280,6 +7388,10 @@ def _main_impl(ctx: dict[str, Any]) -> int:
                             "受約束重新選稿找到組合，但換入稿英文"
                             f"修補後重驗未通過：{_c_fail_reason}"]
         if not rescued:
+            # 系統性觸發優先於組版擋下（W4）：同版並存時以
+            # SYSTEMIC_FACT_FAIL 返回並完整記錄觸發資訊。
+            if _evaluate_systemic():
+                return _stop_systemic()
             save_to_holding(
                 enriched_stories,
                 reason=f"編輯驗證擋下：{validation_error}",
@@ -7298,6 +7410,20 @@ def _main_impl(ctx: dict[str, Any]) -> int:
                 else "VALIDATION_FAIL")
             return 1
     ctx["stageMarks"]["validation"] = time.monotonic()
+
+    # 系統性事實失敗整版停發（2027-01-01 定案版第 7 步・補修驗收
+    # 落差 #1；定案設計二・三級罰）：本版寫稿／修復過程中，同一
+    # blocking 事實類型命中 ≥3 個不同故事（逐型計數 per-type-v1，
+    # 見 draft_repair），屬系統性事實失敗（多篇同類捏造／來源整
+    # 體錯位／事實關失效），不是逐則淘汰能了事的單篇錯誤——整版
+    # 停發、保留上一版。計數來源是事實關自己的 blocking 發現紀
+    # 錄，不讀模型自報；逐則淘汰與隔離分流已在寫稿／修復階段照
+    # 常發生，本閘是發布前的額外總閘（與下方 NASA 上限同層），
+    # 降級版不豁免（事實關紀錄對兩路徑同源）。則數不足與組版擋
+    # 下兩個較早的出口已先行評估（W4），此處以最新切片再評估
+    # 一次（含救援補稿階段新增的發現）。
+    if _evaluate_systemic():
+        return _stop_systemic()
 
     # 備稿餘裕警示（2026-12-29 早驗 v2 量測，只記錄、不擋版）：
     # 最終組版完成時備選池已無可用備稿——剛好湊滿，任一則出事
