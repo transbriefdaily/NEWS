@@ -7,6 +7,1469 @@
       "12:00",
       "18:00"
     ],
+    "updatedAt": "2027-01-01T17:52:59+08:00",
+    "date": "2027-01-01",
+    "hook": "本版重點：健保元旦起擴大癌症與腦中風等重症給付；軍公教育兒實施方案元旦起每日減工時不扣薪；英國正式啟動無菸世代法案。",
+    "newsList": [
+      {
+        "id": "2027-01-01-1",
+        "sourceIndex": 11,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mohw.gov.tw/cp-16-88973-1.html",
+        "zone": "taiwan",
+        "importance": 5,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全台癌症、腦中風與重症患者，健保自2027年1月1日起擴大給付，病患可獲得更完善醫療資源與減輕經濟負擔。",
+          "en": "Affects cancer, stroke, and critical care patients across Taiwan as the NHI expands medical reimbursements starting January 1, 2027, reducing financial burdens.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T09:10:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "健保元旦起擴大癌症與腦中風等重症給付",
+          "en": "NHI Expands Reimbursements for Cancer and Stroke Treatments Starting New Year's Day"
+        },
+        "summary": {
+          "zh": "中央健康保險署自2027年1月1日起新增與調升多項重症醫療給付，優化癌症化療及腦中風治療黃金期量能。",
+          "en": "The National Health Insurance Administration expanded medical coverage for cancer chemotherapy, acute stroke treatments, and other critical care services starting January 1, 2027."
+        },
+        "content": {
+          "zh": "為讓民眾獲得更即時且適切的醫療服務，中央健康保險署配合醫療服務給付項目調整，自2027年1月1日起正式生效多項重症醫療給付調升與新增項目。本次調整涵蓋癌症化學治療、急性缺血性腦中風、重症肺炎檢測、複雜先天性心臟病檢查及嚴重脊椎側彎手術等，總計挹注約4億元經費。健保署希望藉此支持醫療院所投入專業人力，維持穩定醫療品質，並提升急重症病人在黃金救援時間內的救治量能，減輕病患與家屬的經濟壓力。",
+          "en": "To provide timelier and more appropriate medical services, the National Health Insurance Administration implemented various reimbursement adjustments and additions for critical care starting January 1, 2027. The updates cover cancer chemotherapy, acute ischemic stroke treatments, critical pneumonia testing, complex congenital heart disease examinations, and severe scoliosis surgeries, injecting approximately 400 million NT dollars. The administration aims to support medical institutions in deploying professional personnel, maintaining stable care quality, and enhancing treatment capacities for critical patients during golden rescue windows while easing economic pressures."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare",
+          "url": "https://www.mohw.gov.tw/cp-16-88973-1.html",
+          "publishedAt": "2027-01-01T09:10:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2027）〈健保116年元旦起再擴大癌症及腦中風等多項重症給付〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2027）〈健保116年元旦起再擴大癌症及腦中風等多項重症給付〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-2",
+        "sourceIndex": 9,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f425e4d4-9a18-43a5-b98b-fc2f1d08c6c2",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全台軍公教育兒家庭，自2027年1月1日起享有每日減少1小時工時且不扣薪之福利，減輕家庭照顧壓力。",
+          "en": "Affects civil servants and public school teachers with children under 12 in Taiwan, granting them one hour of reduced working hours daily without pay deduction starting January 1, 2027.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T14:08:37+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "軍公教育兒實施方案元旦起每日減工時不扣薪",
+          "en": "Public Servants with Children Receive Daily Reduced Hours Without Pay Cuts Starting January 1"
+        },
+        "summary": {
+          "zh": "行政院推動育兒支持方案，自2027年1月1日起撫育12歲以下子女之軍公教同仁可申請每日減少1小時工時且不扣薪。",
+          "en": "Under a new family support scheme, public servants and teachers raising children under 12 can apply for one hour of reduced daily work time without salary deductions starting January 1, 2027."
+        },
+        "content": {
+          "zh": "為落實台灣人口對策新戰略並支持家庭照顧，行政院於院會中通過人事行政總處規劃的育兒支持實施方案。自2027年1月1日起，所有中央與地方各機關學校撫育12歲以下子女的軍公教同仁，皆可申請每日減少1小時工時且不扣薪。各機關將依據業務性質與人力配置妥善規劃工作分配及職務代理配套，確保行政效能與為民服務品質不受影響，同時讓基層同仁能有更多時間陪伴孩子成長，充分感受政府對育兒家庭的實質支持。",
+          "en": "To implement Taiwan's new population strategy and support family care, the Executive Yuan approved a childcare support scheme proposed by the Directorate-General of Personnel Administration. Starting January 1, 2027, public servants and school personnel across central and local agencies raising children under 12 can apply for a one-hour reduction in daily work hours without salary deductions. Agencies will manage job assignments and backup arrangements to maintain administrative efficiency while giving employees more time to accompany their children, reflecting governmental support."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "Executive Yuan",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f425e4d4-9a18-43a5-b98b-fc2f1d08c6c2",
+          "publishedAt": "2026-12-31T14:08:37+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈卓揆：推動育兒支持實施方案 明年起軍公教育兒每日減1小時工時不扣薪〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈卓揆：推動育兒支持實施方案 明年起軍公教育兒每日減1小時工時不扣薪〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-3",
+        "sourceIndex": 6,
+        "sourceId": "moi",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344253",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全台民眾與公務體系防災應變能力，全台防災士人數已突破21萬人，有助提升社區與職場互助安全。",
+          "en": "Affects the public and Taiwan's disaster response capabilities as the total number of certified disaster relief personnel surpasses 210,000, boosting community and workplace resilience.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T08:00:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "全台防災士人數突破21萬內政部推動全民急救",
+          "en": "Taiwan's Certified Disaster Relief Personnel Surpass 210,000"
+        },
+        "summary": {
+          "zh": "內政部持續擴大推動防災士培訓，全台合格人數已達21萬人，並透過公務同仁帶頭示範推廣急救技能。",
+          "en": "The Ministry of the Interior continues to promote disaster relief training, with certified personnel reaching 210,000 nationwide while encouraging public acquisition of emergency skills."
+        },
+        "content": {
+          "zh": "內政部積極推動防災士培訓計畫，目前全台防災士人數已正式突破21萬人。為了強化公務體系防災應變能力，內政部高層也親自參與培訓課程，透過彈性訓練完成十五小時學科與術科測驗。課程內容涵蓋基礎防災知識、心肺復甦術、自動體外心臟電擊去顫器操作與傷口包紮等實作訓練。內政部希望藉由首長帶頭示範，鼓勵更多民間團體與各界人士加入，讓防災與急救技能融入日常生活，穩健厚植社會韌性。",
+          "en": "The Ministry of the Interior actively promotes disaster relief personnel training, with certified numbers nationwide surpassing 210,000. To strengthen disaster response within the civil service, ministry officials personally participated in training courses, completing fifteen hours of theoretical and practical exams. Training covers basic disaster knowledge, CPR, AED operation, and wound dressing. The ministry hopes that leadership demonstrations will encourage more private organizations and citizens to join, integrating disaster prevention into daily life and building societal resilience."
+        },
+        "source": {
+          "id": "moi",
+          "name": "內政部",
+          "zh": "內政部",
+          "en": "內政部",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344253",
+          "publishedAt": "2027-01-01T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：內政部（2027）〈全臺防災士人數突破21萬 鼓勵全民學習防災與急救技能〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：內政部（2027）〈全臺防災士人數突破21萬 鼓勵全民學習防災與急救技能〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20001"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-4",
+        "sourceIndex": 5,
+        "sourceId": "motc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=e7ac9c12-7611-498a-a9b9-0ed6f8133cce",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響元旦連假期間全台用路人，交通部高速公路局持續加強國道疏導與匝道管制措施以應對交通車潮。",
+          "en": "Affects drivers traveling during the New Year holiday as the Freeway Bureau implements traffic guidance and ramp controls to manage highway congestion.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T08:00:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "元旦連假首日國道交通順暢高公局持續疏導",
+          "en": "Freeway Bureau Manages Traffic as New Year's Day Holiday Travel Proceeds Smoothly"
+        },
+        "summary": {
+          "zh": "116年元旦連續假期首日國道交通量在預期範圍內，交通部高速公路局呼籲用路人注意行車安全。",
+          "en": "Traffic volumes on the first day of the New Year holiday remained within expected ranges, with the Freeway Bureau urging motorists to maintain safety."
+        },
+        "content": {
+          "zh": "元旦連續假期首日迎來出遊車潮，交通部高速公路局統計截至上午交通量符合預期範圍，部分重點路段出現局部壅塞與零星追撞事故，經相關單位迅速排除後恢復通行。高公局預判下午將有長時段及長路段壅塞情形，特別針對國道多處重點路段實施匝道封閉、單一費率與匝道儀控等疏導措施。交通部呼籲民眾出發前檢查車況並養足精神，開車切勿分心或過度依賴輔助駕駛系統，隨時注意路況並保持安全距離以維護行車平安。",
+          "en": "As travelers hit the road on the first day of the New Year holiday, traffic volumes remained within expected ranges, though localized congestion and minor collisions occurred on key freeway sections. Authorities cleared incidents promptly. The Freeway Bureau forecasted afternoon congestion and implemented ramp closures, flat-rate tolls, and traffic signals. The Ministry of Transport urged motorists to check vehicle conditions before departure, stay alert, avoid over-reliance on driver-assist systems, and maintain safe distances to ensure safe travels."
+        },
+        "source": {
+          "id": "motc",
+          "name": "交通部",
+          "zh": "交通部",
+          "en": "交通部",
+          "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=e7ac9c12-7611-498a-a9b9-0ed6f8133cce",
+          "publishedAt": "2027-01-01T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日12時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日12時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-5",
+        "sourceIndex": 3,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=43B9CBC2E5A7DC59",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "教育部國教署持續挹注經費改善偏鄉學校教師宿舍與設施設備，提升居住品質以協助偏遠地區學校留任優秀師資。",
+          "en": "The K-12 Education Administration continues to fund improvements for rural school teachers' dormitories, enhancing living standards to help remote schools retain quality educators.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T08:10:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部挹注經費改善偏鄉宿舍 打造優質環境助留才",
+          "en": "Ministry of Education Invests in Rural Dormitory Improvements to Retain Teachers"
+        },
+        "summary": {
+          "zh": "教育部國教署持續推動偏鄉學校宿舍改善計畫，透過修繕與設備汰換提供教師安定舒適的居住環境。",
+          "en": "The K-12 Education Administration continues its dormitory upgrade program, renovating facilities and equipment to provide comfortable living spaces for educators in remote areas."
+        },
+        "content": {
+          "zh": "為改善偏遠地區學校教師的住宿環境並解決偏鄉留才不易的問題，教育部國民及學前教育署長期推動國民中小學宿舍改善計畫。自計畫推動以來已累計投入超過十八億元，協助兩千多校次改善住宿設施。透過地坪修繕、牆面壁癌處理以及現代化家具的更新，偏鄉教師宿舍擺脫了過去老舊破損的狀況。教育部表示，優質且溫馨的居住空間能免除教師的後顧之憂，滿足個人休憩與生活需求，有助於各校順利延攬並留任優秀教育人才，確保偏鄉教學工作能夠穩定持續地發展下去。",
+          "en": "To improve housing conditions for teachers in remote areas and tackle educator retention challenges, the K-12 Education Administration under the Ministry of Education has persistently advanced its school dormitory improvement initiative. Having invested over NT$1.8 billion to assist more than 2,000 school projects, the program addresses issues like damaged flooring, wall dampness, and outdated furniture. The Ministry noted that comfortable and welcoming living spaces relieve teachers of daily burdens and support long-term recruitment efforts, ensuring the stable continuation of educational quality in remote regions."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=43B9CBC2E5A7DC59",
+          "publishedAt": "2027-01-01T08:10:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2027）〈改善偏鄉宿舍環境為偏鄉留才 國教署挹注經費提升教師住宿品質〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2027）〈改善偏鄉宿舍環境為偏鄉留才 國教署挹注經費提升教師住宿品質〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-6",
+        "sourceIndex": 7,
+        "sourceId": "cbc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.cbc.gov.tw/tw/cp-302-198497-3e0ce-1.html",
+        "zone": "taiwan",
+        "importance": 2,
+        "impact": {
+          "kind": "local",
+          "zh": "影響金融市場流動性，反映央行對市場資金的調節操作。",
+          "en": "Affects financial market liquidity, reflecting the Central Bank's operations to regulate market funds.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "中央銀行公布116年364天期定期存單開標結果",
+          "en": "Central Bank Announces Results of 364-Day Certificate of Deposit Auction for 2027"
+        },
+        "summary": {
+          "zh": "中央銀行完成364天期定期存單開標，持續進行市場資金調節。",
+          "en": "The Central Bank has completed the auction of 364-day certificates of deposit to continue regulating market liquidity."
+        },
+        "content": {
+          "zh": "中央銀行於2026年12月31日發布公告，完成2027年364天期定期存單的開標作業。此項操作為央行調節市場資金流動性的例行性政策工具，旨在透過發行定期存單，回收市場過剩資金，以維持金融體系的穩定與利率的合理水準。本次開標結果將影響金融機構的資金配置與市場利率走勢。央行將持續密切關注國內外經濟情勢，並視市場資金需求狀況，靈活調整貨幣政策工具，確保金融市場運作順暢，並為國內經濟發展提供穩定的金融環境。",
+          "en": "The Central Bank of the Republic of China (Taiwan) announced on December 31, 2026, the results of the auction for 364-day certificates of deposit for 2027. This operation is a routine policy tool used by the Central Bank to regulate market liquidity by absorbing excess funds, thereby maintaining financial stability and reasonable interest rate levels. The auction results will influence the capital allocation of financial institutions and market interest rate trends. The Central Bank will continue to monitor domestic and international economic conditions and flexibly adjust monetary policy tools to ensure smooth financial market operations and provide a stable financial environment for economic development."
+        },
+        "source": {
+          "id": "cbc",
+          "name": "中央銀行",
+          "zh": "中央銀行",
+          "en": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-198497-3e0ce-1.html",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：中央銀行（2026）〈116年1月364天期定期存單開標結果〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：中央銀行（2026）〈116年1月364天期定期存單開標結果〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-7",
+        "sourceIndex": 8,
+        "sourceId": "mof",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=5b794cfd16e14750bb884fd5201f11b7",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響辦理遺產及贈與稅申報的民眾與納稅義務人，財政部修正相關施行細則與減免標準以維護權益。",
+          "en": "Affects citizens and taxpayers filing estate and gift taxes, as the Ministry of Finance amends relevant enforcement rules and exemption standards to protect public rights.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "財政部修正遺產及贈與稅法施行細則維護民眾權益",
+          "en": "Ministry of Finance Amends Enforcement Rules for Estate and Gift Tax to Protect Rights"
+        },
+        "summary": {
+          "zh": "財政部發布修正遺產及贈與稅法施行細則部分條文與稅務違章案件減免處罰標準，以保障納稅人權益。",
+          "en": "The Ministry of Finance released amendments to parts of the enforcement rules for estate and gift taxes and penalty exemption standards to protect taxpayer rights."
+        },
+        "content": {
+          "zh": "為維護民眾合法權益並配合相關法規實務作業，財政部於日前正式修正發布「遺產及贈與稅法施行細則」部分條文，同時修正「稅務違章案件減免處罰標準」部分條文。此次修法主要旨在讓稅務稽徵實務更臻明確，並兼顧納稅義務人的合理權益，減少因法規不明確所產生的爭議。相關修正內容涵蓋遺產與贈與申報的細節規範，以及違章情節輕微得予減免處罰的具體標準，有助於提升稅務透明度。 財政部表示，稅政法規的持續檢討與完善是政府優化賦稅環境的重要工作。納稅義務人在辦理相關繼承或贈與申報時，應留意新規定的具體要求，以免因不熟悉細節而影響自身權益。各地國稅局也將加強宣導，協助民眾順利完成各項申報作業，確保賦稅公平與社會資源的合理配置。",
+          "en": "To protect citizens' legitimate rights and align with practical tax administration operations, the Ministry of Finance has officially issued amendments to parts of the enforcement rules for the Estate and Gift Tax Act, as well as standards for the reduction and exemption of penalties in tax violation cases. This amendment aims to clarify tax collection practices, safeguard reasonable taxpayer rights, and reduce disputes arising from regulatory ambiguities. The revisions cover detailed specifications for inheritance and gift declarations, as well as specific criteria for reducing or exempting penalties in minor violation cases, helping to enhance tax transparency and fairness."
+        },
+        "source": {
+          "id": "mof",
+          "name": "財政部",
+          "zh": "財政部",
+          "en": "財政部",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=5b794cfd16e14750bb884fd5201f11b7",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：財政部（2026）〈財政部修正發布「遺產及贈與稅法施行細則」部分條文及「稅務違章案件減免處罰標準」第13條、第14條，維護民眾權益〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：財政部（2026）〈財政部修正發布「遺產及贈與稅法施行細則」部分條文及「稅務違章案件減免處罰標準」第13條、第14條，維護民眾權益〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-8",
+        "sourceIndex": 12,
+        "sourceId": "govuk",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "none",
+          "zh": "此為英國國內公共衛生政策，對台灣無直接傳導路徑。",
+          "en": "This is a domestic public health policy in the UK with no direct transmission path to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2027-01-01T08:01:08+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國正式啟動無菸世代法案",
+          "en": "UK Implements Historic Smoke-Free Generation Law"
+        },
+        "summary": {
+          "zh": "英國於2027年1月1日正式實施禁菸新法，目標打造首個無菸世代。",
+          "en": "The UK launched its landmark smoke-free generation law on January 1, 2027."
+        },
+        "content": {
+          "zh": "英國政府於2027年1月1日正式實施一項歷史性的禁菸法案，旨在透過嚴格的法律規範，逐步減少並最終消除國內的吸菸人口。這項政策被視為英國公共衛生領域的重要里程碑，目標是創造該國歷史上第一個「無菸世代」。 根據新法規定，政府將採取一系列限制措施，包括限制菸草產品的銷售對象與管道。衛生部門表示，此舉將大幅降低未來因吸菸導致的慢性疾病負擔，並減輕國家醫療服務體系的長期財政壓力。政府將持續監控政策執行成效，並提供戒菸輔導資源。",
+          "en": "The UK government officially implemented a historic anti-smoking law on January 1, 2027, aimed at gradually reducing and eventually eliminating the smoking population. This policy is considered a major milestone in the UK's public health sector, with the goal of creating the country's first-ever smoke-free generation.\n\nUnder the new legislation, the government has introduced a series of restrictive measures, including limitations on the sale and distribution of tobacco products. Health authorities stated that this move will significantly reduce the burden of chronic diseases caused by smoking and alleviate long-term financial pressure on the National Health Service. The government will continue to monitor the policy's effectiveness and provide smoking cessation resources."
+        },
+        "source": {
+          "id": "govuk",
+          "name": "GOV.UK",
+          "zh": "英國政府",
+          "en": "United Kingdom Government",
+          "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+          "publishedAt": "2027-01-01T08:01:08+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: GOV.UK〈Historic day in fight against harms of smoking〉, Open Government Licence v3.0; summarised by TransBrief",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: GOV.UK〈Historic day in fight against harms of smoking〉, Open Government Licence v3.0; summarised by TransBrief",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-9",
+        "sourceIndex": 19,
+        "sourceId": "mlit",
+        "region": "JP",
+        "continent": "Asia",
+        "country": "日本",
+        "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "日本國土交通省針對大雪發布交通預警，可能間接影響台灣旅客赴日旅遊行程規劃與航班調度。",
+          "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism issued heavy snow traffic warnings, which may indirectly affect travel itineraries and flight schedules for Taiwanese tourists visiting Japan.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "日本國土交通省針對大雪災害發布因應警報",
+          "en": "Japan MLIT Issues Emergency Warnings for Heavy Snow"
+        },
+        "summary": {
+          "zh": "日本國土交通省針對近期強烈降雪發布跨部門防災警報，呼籲民眾防範交通癱瘓並加強道路除雪。",
+          "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism issued cross-departmental disaster warnings regarding heavy snowfall, urging caution against traffic paralysis."
+        },
+        "content": {
+          "zh": "日本國土交通省針對多地出現的強烈降雪天氣，正式發布全國性的防災應變警報。氣象與交通部門指出，大雪將對鐵公路運輸及航班起降造成嚴重干擾，多個地區的能見度顯著降低，路面結冰風險大幅增加。 相關單位已調派大量除雪機具進駐重點幹道與高速公路，並呼籲用路人非必要切勿駕車外出。地方政府也加強防範因積雪導致的電線損毀與房屋倒塌意外，確保冬季極端天氣下的公共安全與民生物資供應順暢。",
+          "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism issued nationwide disaster response warnings regarding heavy snowfall affecting multiple regions. Weather and transport authorities indicated that heavy snow severely disrupts railway and highway transport as well as flight operations, with visibility dropping and road icing risks increasing significantly.\n\nAuthorities deployed snow removal equipment to key arterial roads and highways, urging drivers to avoid non-essential travel. Local governments strengthened precautions against roof collapses and power line damage caused by accumulated snow to ensure public safety and supply chain continuity."
+        },
+        "source": {
+          "id": "mlit",
+          "name": "日本國土交通省",
+          "zh": "日本國土交通省",
+          "en": "Ministry of Land, Infrastructure, Transport and Tourism",
+          "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
+          "licenseUrl": "https://www.mlit.go.jp/link.html",
+          "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-10",
+        "sourceIndex": 20,
+        "sourceId": "mof_jp",
+        "region": "JP",
+        "continent": "Asia",
+        "country": "Japan",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "日本財務省外匯干預操作影響日圓匯率，進而影響台灣對日出口競爭力及進口成本。",
+          "en": "Foreign exchange intervention by the Japanese Ministry of Finance affects the JPY exchange rate, which in turn impacts Taiwan's export competitiveness to Japan and import costs.",
+          "relevant": true
+        },
+        "taiwanScore": 2,
+        "publishedAt": "2026-12-30T18:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "日本財務省公布近期外匯干預操作紀錄",
+          "en": "Japan Ministry of Finance Releases Foreign Exchange Intervention Data"
+        },
+        "summary": {
+          "zh": "日本財務省揭露2026年11月27日至12月28日期間的外匯市場干預數據。",
+          "en": "The Japanese Ministry of Finance disclosed foreign exchange intervention operations from November 27 to December 28, 2026."
+        },
+        "content": {
+          "zh": "日本財務省於2026年12月30日公布了最新的外匯市場干預操作紀錄，涵蓋期間為2026年11月27日至12月28日。此舉旨在增加貨幣政策的透明度，並向市場傳達政府對匯率穩定性的立場。外匯干預是日本政府應對日圓劇烈波動、維護經濟穩定的重要手段之一。 根據公布的數據，財務省詳細列出了干預的規模與頻率。市場分析師指出，這些數據對於評估日本未來的貨幣政策走向至關重要。隨著全球經濟環境的變化，日本政府將持續密切關注外匯市場動態，並在必要時採取適當措施，以確保國內經濟不受匯率異常波動的負面影響。",
+          "en": "The Japanese Ministry of Finance released the latest foreign exchange market intervention records on December 30, 2026, covering the period from November 27 to December 28, 2026. This move aims to increase the transparency of monetary policy and communicate the government's stance on exchange rate stability to the market. Foreign exchange intervention is one of the key tools used by the Japanese government to address sharp fluctuations in the yen and maintain economic stability.\n\nAccording to the released data, the Ministry of Finance detailed the scale and frequency of the interventions. Market analysts pointed out that this data is crucial for assessing the future direction of Japan's monetary policy. With changes in the global economic environment, the Japanese government will continue to closely monitor foreign exchange market dynamics and take appropriate measures when necessary to ensure the domestic economy is not negatively affected by abnormal exchange rate fluctuations."
+        },
+        "source": {
+          "id": "mof_jp",
+          "name": "日本財務省",
+          "zh": "日本財務省",
+          "en": "Ministry of Finance",
+          "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
+          "publishedAt": "2026-12-30T18:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: 日本財務省〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉; summarised by TransBrief, not endorsed by 日本財務省",
+          "licenseUrl": "https://www.mof.go.jp/english/notice.htm",
+          "attribution": "Source: 日本財務省〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉; summarised by TransBrief, not endorsed by 日本財務省",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-11",
+        "sourceIndex": 13,
+        "sourceId": "fsa",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "英國",
+        "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "none",
+          "zh": "英國食品標準局針對特定進口胡椒研磨器產品發布的回收警報，未輸出至台灣市場，與台灣無直接關聯。",
+          "en": "The UK Food Standards Agency's recall alert for a specific imported peppercorn grinder product was not distributed to Taiwan's market, having no direct link to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國食品標準局發布特定胡椒研磨器回收警報",
+          "en": "UK FSA Recalls Mixed Peppercorns Grinder Due to Contamination"
+        },
+        "summary": {
+          "zh": "英國食品標準局宣布召回一款混和胡椒研磨器，主因是檢出含有不安全植物種子物理汙染。",
+          "en": "The UK Food Standards Agency announced the recall of a mixed peppercorns grinder due to physical contamination with unsafe seeds."
+        },
+        "content": {
+          "zh": "英國食品標準局發布食品安全警報，針對特定品牌的一款混合胡椒研磨器產品實施預防性召回。調查顯示該批次產品受到相思子種子的物理汙染，食用後可能對消費者健康造成嚴重危害，因此主管機關要求業者立即將商品下架。 相關零售通路與經銷商已接獲通知，將配合召回已售出的問題商品並提供消費者退貨管道。食品安全監管機構呼籲民眾切勿食用該批次產品，若已購買應盡速交回購買地點，以防範潛在的中毒風險。",
+          "en": "The UK Food Standards Agency issued a food safety alert regarding the voluntary recall of a specific brand of mixed peppercorns grinder. Investigations showed the products were physically contaminated with Abrus precatorius seeds, making them unsafe for consumption and prompting regulatory demands for immediate removal.\n\nRetailers and distributors have been notified to assist in recalling the affected products and processing consumer refunds. Food safety authorities urged the public not to consume the affected batch and to return the items to ensure protection against potential poisoning risks."
+        },
+        "source": {
+          "id": "fsa",
+          "name": "英國食品標準局",
+          "zh": "英國食品標準局",
+          "en": "Food Standards Agency",
+          "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-12",
+        "sourceIndex": 15,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/news-release/nasa/",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國NASA授權法案推動太空與航太科技發展，可能間接影響全球太空產業供應鏈與技術合作，台灣相關高科技與航太零組件廠商可能獲得參與國際供應鏈之機會。",
+          "en": "The U.S. NASA Authorization Act advances space and aeronautics technology, indirectly affecting global space supply chains and technological cooperation, potentially creating opportunities for Taiwan's high-tech and aerospace components manufacturers.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2027-01-01T11:02:03+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國總統簽署新法案 授權並推動總署太空探索與航太技術",
+          "en": "U.S. President Signs Bipartisan Authorization Act to Advance Space Exploration and Technology"
+        },
+        "summary": {
+          "zh": "美國總統簽署雙黨通過的授權法案，提供聯邦機構2027會計年度經費與政策方向。",
+          "en": "The U.S. president signed the bipartisan authorization act into law, providing legislative direction and funding for the agency for fiscal year 2027."
+        },
+        "content": {
+          "zh": "美國總統正式簽署由國會兩黨通過的授權法案，為聯邦太空機構提供2027會計年度的法定資金與政策指導。此項立法旨在鞏固美國在太空探索、科學研究、航空學及太空技術領域的領先地位，並直接落實國家太空政策的優先事項。 該法案的頒布將確保相關太空計畫的持續推進，涵蓋科學任務與技術研發。相關部門正著手規劃後續執行細節，以符合國會設定的目標與時程。",
+          "en": "The U.S. president has officially signed the bipartisan authorization act into law, providing the federal space agency with statutory funding and policy guidance for fiscal year 2027. This legislation aims to solidify American leadership in space exploration, scientific research, aeronautics, and space technology, directly supporting national space policy priorities.\n\nThe enactment of this bill ensures the continuous advancement of related space missions, covering scientific endeavors and technological development. Relevant departments are currently planning subsequent execution details to meet the goals and timelines set by Congress."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "美國國家航空暨太空總署",
+          "en": "National Aeronautics and Space Administration",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "publishedAt": "2027-01-01T11:02:03+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: NASA〈NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act〉; summarised by TransBrief, not endorsed by NASA",
+          "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "attribution": "Source: NASA〈NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act〉; summarised by TransBrief, not endorsed by NASA",
+          "author": "Jennifer M. Dooren"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "2027-01-01-1",
+        "sourceIndex": 11,
+        "sourceId": "mohw",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mohw.gov.tw/cp-16-88973-1.html",
+        "zone": "taiwan",
+        "importance": 5,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全台癌症、腦中風與重症患者，健保自2027年1月1日起擴大給付，病患可獲得更完善醫療資源與減輕經濟負擔。",
+          "en": "Affects cancer, stroke, and critical care patients across Taiwan as the NHI expands medical reimbursements starting January 1, 2027, reducing financial burdens.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T09:10:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "健保元旦起擴大癌症與腦中風等重症給付",
+          "en": "NHI Expands Reimbursements for Cancer and Stroke Treatments Starting New Year's Day"
+        },
+        "summary": {
+          "zh": "中央健康保險署自2027年1月1日起新增與調升多項重症醫療給付，優化癌症化療及腦中風治療黃金期量能。",
+          "en": "The National Health Insurance Administration expanded medical coverage for cancer chemotherapy, acute stroke treatments, and other critical care services starting January 1, 2027."
+        },
+        "content": {
+          "zh": "為讓民眾獲得更即時且適切的醫療服務，中央健康保險署配合醫療服務給付項目調整，自2027年1月1日起正式生效多項重症醫療給付調升與新增項目。本次調整涵蓋癌症化學治療、急性缺血性腦中風、重症肺炎檢測、複雜先天性心臟病檢查及嚴重脊椎側彎手術等，總計挹注約4億元經費。健保署希望藉此支持醫療院所投入專業人力，維持穩定醫療品質，並提升急重症病人在黃金救援時間內的救治量能，減輕病患與家屬的經濟壓力。",
+          "en": "To provide timelier and more appropriate medical services, the National Health Insurance Administration implemented various reimbursement adjustments and additions for critical care starting January 1, 2027. The updates cover cancer chemotherapy, acute ischemic stroke treatments, critical pneumonia testing, complex congenital heart disease examinations, and severe scoliosis surgeries, injecting approximately 400 million NT dollars. The administration aims to support medical institutions in deploying professional personnel, maintaining stable care quality, and enhancing treatment capacities for critical patients during golden rescue windows while easing economic pressures."
+        },
+        "source": {
+          "id": "mohw",
+          "name": "衛生福利部",
+          "zh": "衛生福利部",
+          "en": "Ministry of Health and Welfare",
+          "url": "https://www.mohw.gov.tw/cp-16-88973-1.html",
+          "publishedAt": "2027-01-01T09:10:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：衛生福利部（2027）〈健保116年元旦起再擴大癌症及腦中風等多項重症給付〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：衛生福利部（2027）〈健保116年元旦起再擴大癌症及腦中風等多項重症給付〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-2",
+        "sourceIndex": 9,
+        "sourceId": "tw_ey",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f425e4d4-9a18-43a5-b98b-fc2f1d08c6c2",
+        "zone": "taiwan",
+        "importance": 4,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全台軍公教育兒家庭，自2027年1月1日起享有每日減少1小時工時且不扣薪之福利，減輕家庭照顧壓力。",
+          "en": "Affects civil servants and public school teachers with children under 12 in Taiwan, granting them one hour of reduced working hours daily without pay deduction starting January 1, 2027.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T14:08:37+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "軍公教育兒實施方案元旦起每日減工時不扣薪",
+          "en": "Public Servants with Children Receive Daily Reduced Hours Without Pay Cuts Starting January 1"
+        },
+        "summary": {
+          "zh": "行政院推動育兒支持方案，自2027年1月1日起撫育12歲以下子女之軍公教同仁可申請每日減少1小時工時且不扣薪。",
+          "en": "Under a new family support scheme, public servants and teachers raising children under 12 can apply for one hour of reduced daily work time without salary deductions starting January 1, 2027."
+        },
+        "content": {
+          "zh": "為落實台灣人口對策新戰略並支持家庭照顧，行政院於院會中通過人事行政總處規劃的育兒支持實施方案。自2027年1月1日起，所有中央與地方各機關學校撫育12歲以下子女的軍公教同仁，皆可申請每日減少1小時工時且不扣薪。各機關將依據業務性質與人力配置妥善規劃工作分配及職務代理配套，確保行政效能與為民服務品質不受影響，同時讓基層同仁能有更多時間陪伴孩子成長，充分感受政府對育兒家庭的實質支持。",
+          "en": "To implement Taiwan's new population strategy and support family care, the Executive Yuan approved a childcare support scheme proposed by the Directorate-General of Personnel Administration. Starting January 1, 2027, public servants and school personnel across central and local agencies raising children under 12 can apply for a one-hour reduction in daily work hours without salary deductions. Agencies will manage job assignments and backup arrangements to maintain administrative efficiency while giving employees more time to accompany their children, reflecting governmental support."
+        },
+        "source": {
+          "id": "tw_ey",
+          "name": "行政院",
+          "zh": "行政院",
+          "en": "Executive Yuan",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/f425e4d4-9a18-43a5-b98b-fc2f1d08c6c2",
+          "publishedAt": "2026-12-31T14:08:37+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：行政院（2026）〈卓揆：推動育兒支持實施方案 明年起軍公教育兒每日減1小時工時不扣薪〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：行政院（2026）〈卓揆：推動育兒支持實施方案 明年起軍公教育兒每日減1小時工時不扣薪〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "epaper@ey.gov.tw (行政院)"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-3",
+        "sourceIndex": 6,
+        "sourceId": "moi",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344253",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響全台民眾與公務體系防災應變能力，全台防災士人數已突破21萬人，有助提升社區與職場互助安全。",
+          "en": "Affects the public and Taiwan's disaster response capabilities as the total number of certified disaster relief personnel surpasses 210,000, boosting community and workplace resilience.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T08:00:00+08:00",
+        "category": {
+          "zh": "氣候與災害",
+          "en": "Climate & disasters"
+        },
+        "title": {
+          "zh": "全台防災士人數突破21萬內政部推動全民急救",
+          "en": "Taiwan's Certified Disaster Relief Personnel Surpass 210,000"
+        },
+        "summary": {
+          "zh": "內政部持續擴大推動防災士培訓，全台合格人數已達21萬人，並透過公務同仁帶頭示範推廣急救技能。",
+          "en": "The Ministry of the Interior continues to promote disaster relief training, with certified personnel reaching 210,000 nationwide while encouraging public acquisition of emergency skills."
+        },
+        "content": {
+          "zh": "內政部積極推動防災士培訓計畫，目前全台防災士人數已正式突破21萬人。為了強化公務體系防災應變能力，內政部高層也親自參與培訓課程，透過彈性訓練完成十五小時學科與術科測驗。課程內容涵蓋基礎防災知識、心肺復甦術、自動體外心臟電擊去顫器操作與傷口包紮等實作訓練。內政部希望藉由首長帶頭示範，鼓勵更多民間團體與各界人士加入，讓防災與急救技能融入日常生活，穩健厚植社會韌性。",
+          "en": "The Ministry of the Interior actively promotes disaster relief personnel training, with certified numbers nationwide surpassing 210,000. To strengthen disaster response within the civil service, ministry officials personally participated in training courses, completing fifteen hours of theoretical and practical exams. Training covers basic disaster knowledge, CPR, AED operation, and wound dressing. The ministry hopes that leadership demonstrations will encourage more private organizations and citizens to join, integrating disaster prevention into daily life and building societal resilience."
+        },
+        "source": {
+          "id": "moi",
+          "name": "內政部",
+          "zh": "內政部",
+          "en": "內政部",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344253",
+          "publishedAt": "2027-01-01T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：內政部（2027）〈全臺防災士人數突破21萬 鼓勵全民學習防災與急救技能〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：內政部（2027）〈全臺防災士人數突破21萬 鼓勵全民學習防災與急救技能〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003.20001"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-4",
+        "sourceIndex": 5,
+        "sourceId": "motc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=e7ac9c12-7611-498a-a9b9-0ed6f8133cce",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響元旦連假期間全台用路人，交通部高速公路局持續加強國道疏導與匝道管制措施以應對交通車潮。",
+          "en": "Affects drivers traveling during the New Year holiday as the Freeway Bureau implements traffic guidance and ramp controls to manage highway congestion.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T08:00:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "元旦連假首日國道交通順暢高公局持續疏導",
+          "en": "Freeway Bureau Manages Traffic as New Year's Day Holiday Travel Proceeds Smoothly"
+        },
+        "summary": {
+          "zh": "116年元旦連續假期首日國道交通量在預期範圍內，交通部高速公路局呼籲用路人注意行車安全。",
+          "en": "Traffic volumes on the first day of the New Year holiday remained within expected ranges, with the Freeway Bureau urging motorists to maintain safety."
+        },
+        "content": {
+          "zh": "元旦連續假期首日迎來出遊車潮，交通部高速公路局統計截至上午交通量符合預期範圍，部分重點路段出現局部壅塞與零星追撞事故，經相關單位迅速排除後恢復通行。高公局預判下午將有長時段及長路段壅塞情形，特別針對國道多處重點路段實施匝道封閉、單一費率與匝道儀控等疏導措施。交通部呼籲民眾出發前檢查車況並養足精神，開車切勿分心或過度依賴輔助駕駛系統，隨時注意路況並保持安全距離以維護行車平安。",
+          "en": "As travelers hit the road on the first day of the New Year holiday, traffic volumes remained within expected ranges, though localized congestion and minor collisions occurred on key freeway sections. Authorities cleared incidents promptly. The Freeway Bureau forecasted afternoon congestion and implemented ramp closures, flat-rate tolls, and traffic signals. The Ministry of Transport urged motorists to check vehicle conditions before departure, stay alert, avoid over-reliance on driver-assist systems, and maintain safe distances to ensure safe travels."
+        },
+        "source": {
+          "id": "motc",
+          "name": "交通部",
+          "zh": "交通部",
+          "en": "交通部",
+          "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=e7ac9c12-7611-498a-a9b9-0ed6f8133cce",
+          "publishedAt": "2027-01-01T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日12時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日12時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-5",
+        "sourceIndex": 3,
+        "sourceId": "moe",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=43B9CBC2E5A7DC59",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "教育部國教署持續挹注經費改善偏鄉學校教師宿舍與設施設備，提升居住品質以協助偏遠地區學校留任優秀師資。",
+          "en": "The K-12 Education Administration continues to fund improvements for rural school teachers' dormitories, enhancing living standards to help remote schools retain quality educators.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2027-01-01T08:10:00+08:00",
+        "category": {
+          "zh": "文化與生活",
+          "en": "Culture & life"
+        },
+        "title": {
+          "zh": "教育部挹注經費改善偏鄉宿舍 打造優質環境助留才",
+          "en": "Ministry of Education Invests in Rural Dormitory Improvements to Retain Teachers"
+        },
+        "summary": {
+          "zh": "教育部國教署持續推動偏鄉學校宿舍改善計畫，透過修繕與設備汰換提供教師安定舒適的居住環境。",
+          "en": "The K-12 Education Administration continues its dormitory upgrade program, renovating facilities and equipment to provide comfortable living spaces for educators in remote areas."
+        },
+        "content": {
+          "zh": "為改善偏遠地區學校教師的住宿環境並解決偏鄉留才不易的問題，教育部國民及學前教育署長期推動國民中小學宿舍改善計畫。自計畫推動以來已累計投入超過十八億元，協助兩千多校次改善住宿設施。透過地坪修繕、牆面壁癌處理以及現代化家具的更新，偏鄉教師宿舍擺脫了過去老舊破損的狀況。教育部表示，優質且溫馨的居住空間能免除教師的後顧之憂，滿足個人休憩與生活需求，有助於各校順利延攬並留任優秀教育人才，確保偏鄉教學工作能夠穩定持續地發展下去。",
+          "en": "To improve housing conditions for teachers in remote areas and tackle educator retention challenges, the K-12 Education Administration under the Ministry of Education has persistently advanced its school dormitory improvement initiative. Having invested over NT$1.8 billion to assist more than 2,000 school projects, the program addresses issues like damaged flooring, wall dampness, and outdated furniture. The Ministry noted that comfortable and welcoming living spaces relieve teachers of daily burdens and support long-term recruitment efforts, ensuring the stable continuation of educational quality in remote regions."
+        },
+        "source": {
+          "id": "moe",
+          "name": "教育部",
+          "zh": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=43B9CBC2E5A7DC59",
+          "publishedAt": "2027-01-01T08:10:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：教育部（2027）〈改善偏鄉宿舍環境為偏鄉留才 國教署挹注經費提升教師住宿品質〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：教育部（2027）〈改善偏鄉宿舍環境為偏鄉留才 國教署挹注經費提升教師住宿品質〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": "2.16.886.101.20003"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-6",
+        "sourceIndex": 7,
+        "sourceId": "cbc",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.cbc.gov.tw/tw/cp-302-198497-3e0ce-1.html",
+        "zone": "taiwan",
+        "importance": 2,
+        "impact": {
+          "kind": "local",
+          "zh": "影響金融市場流動性，反映央行對市場資金的調節操作。",
+          "en": "Affects financial market liquidity, reflecting the Central Bank's operations to regulate market funds.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "中央銀行公布116年364天期定期存單開標結果",
+          "en": "Central Bank Announces Results of 364-Day Certificate of Deposit Auction for 2027"
+        },
+        "summary": {
+          "zh": "中央銀行完成364天期定期存單開標，持續進行市場資金調節。",
+          "en": "The Central Bank has completed the auction of 364-day certificates of deposit to continue regulating market liquidity."
+        },
+        "content": {
+          "zh": "中央銀行於2026年12月31日發布公告，完成2027年364天期定期存單的開標作業。此項操作為央行調節市場資金流動性的例行性政策工具，旨在透過發行定期存單，回收市場過剩資金，以維持金融體系的穩定與利率的合理水準。本次開標結果將影響金融機構的資金配置與市場利率走勢。央行將持續密切關注國內外經濟情勢，並視市場資金需求狀況，靈活調整貨幣政策工具，確保金融市場運作順暢，並為國內經濟發展提供穩定的金融環境。",
+          "en": "The Central Bank of the Republic of China (Taiwan) announced on December 31, 2026, the results of the auction for 364-day certificates of deposit for 2027. This operation is a routine policy tool used by the Central Bank to regulate market liquidity by absorbing excess funds, thereby maintaining financial stability and reasonable interest rate levels. The auction results will influence the capital allocation of financial institutions and market interest rate trends. The Central Bank will continue to monitor domestic and international economic conditions and flexibly adjust monetary policy tools to ensure smooth financial market operations and provide a stable financial environment for economic development."
+        },
+        "source": {
+          "id": "cbc",
+          "name": "中央銀行",
+          "zh": "中央銀行",
+          "en": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-198497-3e0ce-1.html",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：中央銀行（2026）〈116年1月364天期定期存單開標結果〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：中央銀行（2026）〈116年1月364天期定期存單開標結果〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-7",
+        "sourceIndex": 8,
+        "sourceId": "mof",
+        "region": "TW",
+        "continent": "Asia",
+        "country": "Taiwan",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=5b794cfd16e14750bb884fd5201f11b7",
+        "zone": "taiwan",
+        "importance": 3,
+        "impact": {
+          "kind": "local",
+          "zh": "影響辦理遺產及贈與稅申報的民眾與納稅義務人，財政部修正相關施行細則與減免標準以維護權益。",
+          "en": "Affects citizens and taxpayers filing estate and gift taxes, as the Ministry of Finance amends relevant enforcement rules and exemption standards to protect public rights.",
+          "relevant": true
+        },
+        "taiwanScore": null,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "財政部修正遺產及贈與稅法施行細則維護民眾權益",
+          "en": "Ministry of Finance Amends Enforcement Rules for Estate and Gift Tax to Protect Rights"
+        },
+        "summary": {
+          "zh": "財政部發布修正遺產及贈與稅法施行細則部分條文與稅務違章案件減免處罰標準，以保障納稅人權益。",
+          "en": "The Ministry of Finance released amendments to parts of the enforcement rules for estate and gift taxes and penalty exemption standards to protect taxpayer rights."
+        },
+        "content": {
+          "zh": "為維護民眾合法權益並配合相關法規實務作業，財政部於日前正式修正發布「遺產及贈與稅法施行細則」部分條文，同時修正「稅務違章案件減免處罰標準」部分條文。此次修法主要旨在讓稅務稽徵實務更臻明確，並兼顧納稅義務人的合理權益，減少因法規不明確所產生的爭議。相關修正內容涵蓋遺產與贈與申報的細節規範，以及違章情節輕微得予減免處罰的具體標準，有助於提升稅務透明度。 財政部表示，稅政法規的持續檢討與完善是政府優化賦稅環境的重要工作。納稅義務人在辦理相關繼承或贈與申報時，應留意新規定的具體要求，以免因不熟悉細節而影響自身權益。各地國稅局也將加強宣導，協助民眾順利完成各項申報作業，確保賦稅公平與社會資源的合理配置。",
+          "en": "To protect citizens' legitimate rights and align with practical tax administration operations, the Ministry of Finance has officially issued amendments to parts of the enforcement rules for the Estate and Gift Tax Act, as well as standards for the reduction and exemption of penalties in tax violation cases. This amendment aims to clarify tax collection practices, safeguard reasonable taxpayer rights, and reduce disputes arising from regulatory ambiguities. The revisions cover detailed specifications for inheritance and gift declarations, as well as specific criteria for reducing or exempting penalties in minor violation cases, helping to enhance tax transparency and fairness."
+        },
+        "source": {
+          "id": "mof",
+          "name": "財政部",
+          "zh": "財政部",
+          "en": "財政部",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=5b794cfd16e14750bb884fd5201f11b7",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "資料來源：財政部（2026）〈財政部修正發布「遺產及贈與稅法施行細則」部分條文及「稅務違章案件減免處罰標準」第13條、第14條，維護民眾權益〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "licenseUrl": "https://data.gov.tw/license",
+          "attribution": "資料來源：財政部（2026）〈財政部修正發布「遺產及贈與稅法施行細則」部分條文及「稅務違章案件減免處罰標準」第13條、第14條，維護民眾權益〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-8",
+        "sourceIndex": 12,
+        "sourceId": "govuk",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "none",
+          "zh": "此為英國國內公共衛生政策，對台灣無直接傳導路徑。",
+          "en": "This is a domestic public health policy in the UK with no direct transmission path to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2027-01-01T08:01:08+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國正式啟動無菸世代法案",
+          "en": "UK Implements Historic Smoke-Free Generation Law"
+        },
+        "summary": {
+          "zh": "英國於2027年1月1日正式實施禁菸新法，目標打造首個無菸世代。",
+          "en": "The UK launched its landmark smoke-free generation law on January 1, 2027."
+        },
+        "content": {
+          "zh": "英國政府於2027年1月1日正式實施一項歷史性的禁菸法案，旨在透過嚴格的法律規範，逐步減少並最終消除國內的吸菸人口。這項政策被視為英國公共衛生領域的重要里程碑，目標是創造該國歷史上第一個「無菸世代」。 根據新法規定，政府將採取一系列限制措施，包括限制菸草產品的銷售對象與管道。衛生部門表示，此舉將大幅降低未來因吸菸導致的慢性疾病負擔，並減輕國家醫療服務體系的長期財政壓力。政府將持續監控政策執行成效，並提供戒菸輔導資源。",
+          "en": "The UK government officially implemented a historic anti-smoking law on January 1, 2027, aimed at gradually reducing and eventually eliminating the smoking population. This policy is considered a major milestone in the UK's public health sector, with the goal of creating the country's first-ever smoke-free generation.\n\nUnder the new legislation, the government has introduced a series of restrictive measures, including limitations on the sale and distribution of tobacco products. Health authorities stated that this move will significantly reduce the burden of chronic diseases caused by smoking and alleviate long-term financial pressure on the National Health Service. The government will continue to monitor the policy's effectiveness and provide smoking cessation resources."
+        },
+        "source": {
+          "id": "govuk",
+          "name": "GOV.UK",
+          "zh": "英國政府",
+          "en": "United Kingdom Government",
+          "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+          "publishedAt": "2027-01-01T08:01:08+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: GOV.UK〈Historic day in fight against harms of smoking〉, Open Government Licence v3.0; summarised by TransBrief",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: GOV.UK〈Historic day in fight against harms of smoking〉, Open Government Licence v3.0; summarised by TransBrief",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-9",
+        "sourceIndex": 19,
+        "sourceId": "mlit",
+        "region": "JP",
+        "continent": "Asia",
+        "country": "日本",
+        "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "日本國土交通省針對大雪發布交通預警，可能間接影響台灣旅客赴日旅遊行程規劃與航班調度。",
+          "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism issued heavy snow traffic warnings, which may indirectly affect travel itineraries and flight schedules for Taiwanese tourists visiting Japan.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "安全與外交",
+          "en": "Security & diplomacy"
+        },
+        "title": {
+          "zh": "日本國土交通省針對大雪災害發布因應警報",
+          "en": "Japan MLIT Issues Emergency Warnings for Heavy Snow"
+        },
+        "summary": {
+          "zh": "日本國土交通省針對近期強烈降雪發布跨部門防災警報，呼籲民眾防範交通癱瘓並加強道路除雪。",
+          "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism issued cross-departmental disaster warnings regarding heavy snowfall, urging caution against traffic paralysis."
+        },
+        "content": {
+          "zh": "日本國土交通省針對多地出現的強烈降雪天氣，正式發布全國性的防災應變警報。氣象與交通部門指出，大雪將對鐵公路運輸及航班起降造成嚴重干擾，多個地區的能見度顯著降低，路面結冰風險大幅增加。 相關單位已調派大量除雪機具進駐重點幹道與高速公路，並呼籲用路人非必要切勿駕車外出。地方政府也加強防範因積雪導致的電線損毀與房屋倒塌意外，確保冬季極端天氣下的公共安全與民生物資供應順暢。",
+          "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism issued nationwide disaster response warnings regarding heavy snowfall affecting multiple regions. Weather and transport authorities indicated that heavy snow severely disrupts railway and highway transport as well as flight operations, with visibility dropping and road icing risks increasing significantly.\n\nAuthorities deployed snow removal equipment to key arterial roads and highways, urging drivers to avoid non-essential travel. Local governments strengthened precautions against roof collapses and power line damage caused by accumulated snow to ensure public safety and supply chain continuity."
+        },
+        "source": {
+          "id": "mlit",
+          "name": "日本國土交通省",
+          "zh": "日本國土交通省",
+          "en": "Ministry of Land, Infrastructure, Transport and Tourism",
+          "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
+          "licenseUrl": "https://www.mlit.go.jp/link.html",
+          "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-10",
+        "sourceIndex": 20,
+        "sourceId": "mof_jp",
+        "region": "JP",
+        "continent": "Asia",
+        "country": "Japan",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "日本財務省外匯干預操作影響日圓匯率，進而影響台灣對日出口競爭力及進口成本。",
+          "en": "Foreign exchange intervention by the Japanese Ministry of Finance affects the JPY exchange rate, which in turn impacts Taiwan's export competitiveness to Japan and import costs.",
+          "relevant": true
+        },
+        "taiwanScore": 2,
+        "publishedAt": "2026-12-30T18:00:00+08:00",
+        "category": {
+          "zh": "金融與貿易",
+          "en": "Finance & trade"
+        },
+        "title": {
+          "zh": "日本財務省公布近期外匯干預操作紀錄",
+          "en": "Japan Ministry of Finance Releases Foreign Exchange Intervention Data"
+        },
+        "summary": {
+          "zh": "日本財務省揭露2026年11月27日至12月28日期間的外匯市場干預數據。",
+          "en": "The Japanese Ministry of Finance disclosed foreign exchange intervention operations from November 27 to December 28, 2026."
+        },
+        "content": {
+          "zh": "日本財務省於2026年12月30日公布了最新的外匯市場干預操作紀錄，涵蓋期間為2026年11月27日至12月28日。此舉旨在增加貨幣政策的透明度，並向市場傳達政府對匯率穩定性的立場。外匯干預是日本政府應對日圓劇烈波動、維護經濟穩定的重要手段之一。 根據公布的數據，財務省詳細列出了干預的規模與頻率。市場分析師指出，這些數據對於評估日本未來的貨幣政策走向至關重要。隨著全球經濟環境的變化，日本政府將持續密切關注外匯市場動態，並在必要時採取適當措施，以確保國內經濟不受匯率異常波動的負面影響。",
+          "en": "The Japanese Ministry of Finance released the latest foreign exchange market intervention records on December 30, 2026, covering the period from November 27 to December 28, 2026. This move aims to increase the transparency of monetary policy and communicate the government's stance on exchange rate stability to the market. Foreign exchange intervention is one of the key tools used by the Japanese government to address sharp fluctuations in the yen and maintain economic stability.\n\nAccording to the released data, the Ministry of Finance detailed the scale and frequency of the interventions. Market analysts pointed out that this data is crucial for assessing the future direction of Japan's monetary policy. With changes in the global economic environment, the Japanese government will continue to closely monitor foreign exchange market dynamics and take appropriate measures when necessary to ensure the domestic economy is not negatively affected by abnormal exchange rate fluctuations."
+        },
+        "source": {
+          "id": "mof_jp",
+          "name": "日本財務省",
+          "zh": "日本財務省",
+          "en": "Ministry of Finance",
+          "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html",
+          "publishedAt": "2026-12-30T18:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: 日本財務省〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉; summarised by TransBrief, not endorsed by 日本財務省",
+          "licenseUrl": "https://www.mof.go.jp/english/notice.htm",
+          "attribution": "Source: 日本財務省〈Foreign Exchange Intervention Operations (November 27, 2026 – December 28, 2026)〉; summarised by TransBrief, not endorsed by 日本財務省",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-11",
+        "sourceIndex": 13,
+        "sourceId": "fsa",
+        "region": "GB",
+        "continent": "Europe",
+        "country": "英國",
+        "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+        "zone": "international",
+        "importance": 3,
+        "impact": {
+          "kind": "none",
+          "zh": "英國食品標準局針對特定進口胡椒研磨器產品發布的回收警報，未輸出至台灣市場，與台灣無直接關聯。",
+          "en": "The UK Food Standards Agency's recall alert for a specific imported peppercorn grinder product was not distributed to Taiwan's market, having no direct link to Taiwan.",
+          "relevant": false
+        },
+        "taiwanScore": 0,
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "category": {
+          "zh": "健康與社會",
+          "en": "Health & society"
+        },
+        "title": {
+          "zh": "英國食品標準局發布特定胡椒研磨器回收警報",
+          "en": "UK FSA Recalls Mixed Peppercorns Grinder Due to Contamination"
+        },
+        "summary": {
+          "zh": "英國食品標準局宣布召回一款混和胡椒研磨器，主因是檢出含有不安全植物種子物理汙染。",
+          "en": "The UK Food Standards Agency announced the recall of a mixed peppercorns grinder due to physical contamination with unsafe seeds."
+        },
+        "content": {
+          "zh": "英國食品標準局發布食品安全警報，針對特定品牌的一款混合胡椒研磨器產品實施預防性召回。調查顯示該批次產品受到相思子種子的物理汙染，食用後可能對消費者健康造成嚴重危害，因此主管機關要求業者立即將商品下架。 相關零售通路與經銷商已接獲通知，將配合召回已售出的問題商品並提供消費者退貨管道。食品安全監管機構呼籲民眾切勿食用該批次產品，若已購買應盡速交回購買地點，以防範潛在的中毒風險。",
+          "en": "The UK Food Standards Agency issued a food safety alert regarding the voluntary recall of a specific brand of mixed peppercorns grinder. Investigations showed the products were physically contaminated with Abrus precatorius seeds, making them unsafe for consumption and prompting regulatory demands for immediate removal.\n\nRetailers and distributors have been notified to assist in recalling the affected products and processing consumer refunds. Food safety authorities urged the public not to consume the affected batch and to return the items to ensure protection against potential poisoning risks."
+        },
+        "source": {
+          "id": "fsa",
+          "name": "英國食品標準局",
+          "zh": "英國食品標準局",
+          "en": "Food Standards Agency",
+          "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+          "publishedAt": "2026-12-31T08:00:00+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+          "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "attribution": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+          "author": ""
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      },
+      {
+        "id": "2027-01-01-12",
+        "sourceIndex": 15,
+        "sourceId": "nasa",
+        "region": "US",
+        "continent": "North America",
+        "country": "United States",
+        "url": "https://www.nasa.gov/news-release/nasa/",
+        "zone": "international",
+        "importance": 4,
+        "impact": {
+          "kind": "indirect",
+          "zh": "美國NASA授權法案推動太空與航太科技發展，可能間接影響全球太空產業供應鏈與技術合作，台灣相關高科技與航太零組件廠商可能獲得參與國際供應鏈之機會。",
+          "en": "The U.S. NASA Authorization Act advances space and aeronautics technology, indirectly affecting global space supply chains and technological cooperation, potentially creating opportunities for Taiwan's high-tech and aerospace components manufacturers.",
+          "relevant": true
+        },
+        "taiwanScore": 1,
+        "publishedAt": "2027-01-01T11:02:03+08:00",
+        "category": {
+          "zh": "科技與供應鏈",
+          "en": "Tech & supply chains"
+        },
+        "title": {
+          "zh": "美國總統簽署新法案 授權並推動總署太空探索與航太技術",
+          "en": "U.S. President Signs Bipartisan Authorization Act to Advance Space Exploration and Technology"
+        },
+        "summary": {
+          "zh": "美國總統簽署雙黨通過的授權法案，提供聯邦機構2027會計年度經費與政策方向。",
+          "en": "The U.S. president signed the bipartisan authorization act into law, providing legislative direction and funding for the agency for fiscal year 2027."
+        },
+        "content": {
+          "zh": "美國總統正式簽署由國會兩黨通過的授權法案，為聯邦太空機構提供2027會計年度的法定資金與政策指導。此項立法旨在鞏固美國在太空探索、科學研究、航空學及太空技術領域的領先地位，並直接落實國家太空政策的優先事項。 該法案的頒布將確保相關太空計畫的持續推進，涵蓋科學任務與技術研發。相關部門正著手規劃後續執行細節，以符合國會設定的目標與時程。",
+          "en": "The U.S. president has officially signed the bipartisan authorization act into law, providing the federal space agency with statutory funding and policy guidance for fiscal year 2027. This legislation aims to solidify American leadership in space exploration, scientific research, aeronautics, and space technology, directly supporting national space policy priorities.\n\nThe enactment of this bill ensures the continuous advancement of related space missions, covering scientific endeavors and technological development. Relevant departments are currently planning subsequent execution details to meet the goals and timelines set by Congress."
+        },
+        "source": {
+          "id": "nasa",
+          "name": "NASA",
+          "zh": "美國國家航空暨太空總署",
+          "en": "National Aeronautics and Space Administration",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "publishedAt": "2027-01-01T11:02:03+08:00",
+          "accessedAt": "2027-01-01T17:52:59+08:00",
+          "status": "verified",
+          "license": "Source: NASA〈NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act〉; summarised by TransBrief, not endorsed by NASA",
+          "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "attribution": "Source: NASA〈NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act〉; summarised by TransBrief, not endorsed by NASA",
+          "author": "Jennifer M. Dooren"
+        },
+        "degraded": false,
+        "fromStockpile": false,
+        "stockId": "",
+        "editorial": {
+          "verified": true,
+          "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+        }
+      }
+    ],
+    "taiwanImpact": {
+      "security": "【間接影響】「日本國土交通省針對大雪災害發布因應警報」影響區域安全與供應鏈風險，（日本國土交通省針對近期強烈降雪發布跨部門防災警報，呼籲民眾防範交通癱瘓並加強道路除雪。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
+      "finance": "【間接影響】「中央銀行公布116年364天期定期存單開標結果」涉及貿易與市場動向，（中央銀行完成364天期定期存單開標，持續進行市場資金調節。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+      "tech": "【間接影響】美國通過NASA授權法案推進太空科技與航太發展，可能間接牽動全球太空供應鏈與相關高科技零組件的國際合作商機。",
+      "conclusion": "本日國際新聞多數為海外地方氣象、消費品安全召回與區域人道協議，對台灣無直接衝擊，僅美國太空法案提供航太產業潛在之間接參與機會。"
+    },
+    "taiwanImpactEn": {
+      "security": "[Indirect impact] This edition's story \"Japan MLIT Issues Emergency Warnings for Heavy Snow\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
+      "finance": "[Indirect impact] This edition's story \"Central Bank Announces Results of 364-Day Certificate of Deposit Auction for 2027\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+      "tech": "[Indirect impact] The U.S. passage of the NASA Authorization Act to advance space technology and aeronautics may indirectly influence global space supply chains and international cooperation opportunities for related high-tech components.",
+      "conclusion": "Today's international news primarily consists of overseas local weather events, consumer product safety recalls, and regional humanitarian agreements, exerting no direct shocks to Taiwan, with only the U.S. space act offering potential indirect engagement opportunities for the aerospace industry."
+    },
+    "degradedUsed": false,
+    "degradedCount": 0,
+    "degradedNote": "",
+    "editionRecord": {
+      "date": "2027-01-01",
+      "slot": "18:00",
+      "updatedAt": "2027-01-01T17:52:59+08:00",
+      "sourceOk": 40,
+      "sourceTotal": 42,
+      "poolTaiwan": 20,
+      "poolInternational": 20,
+      "selectedTaiwan": 7,
+      "selectedInternational": 5,
+      "selectedTotal": 12,
+      "sevenPlusSeven": false,
+      "editionSize": "focused",
+      "generationMode": "normal",
+      "degradedCount": 0,
+      "fallbackCount": 0,
+      "geminiCalls": 10,
+      "gemini429": 0,
+      "gemini503": 0,
+      "durationSeconds": 227.1,
+      "duplicatesBlocked": 168,
+      "eventUpdates": 2,
+      "linksOk": 12,
+      "linksTotal": 12,
+      "summaryQuality": "未抽查",
+      "mobileChecked": "未驗證",
+      "voiceChecked": "未驗證",
+      "published": true,
+      "keptPrevious": false,
+      "problems": [],
+      "stockpileUsed": 0,
+      "stockpileStoryIds": []
+    },
+    "distribution": {
+      "degraded": false,
+      "socialAutoPost": true,
+      "shortsAutoMake": true,
+      "reason": ""
+    },
+    "quota": {
+      "geminiCalls": 10,
+      "errors429": 0,
+      "errors503": 0,
+      "retryCapPerStory": 2,
+      "paidRisk": false
+    },
+    "scheduleSlots": [
+      {
+        "slot": "07:00",
+        "fetch": "06:13",
+        "retry": [
+          "07:17",
+          "07:47"
+        ]
+      },
+      {
+        "slot": "12:00",
+        "fetch": "11:13",
+        "retry": [
+          "12:17",
+          "12:47"
+        ]
+      },
+      {
+        "slot": "18:00",
+        "fetch": "17:13",
+        "retry": [
+          "18:17",
+          "18:47"
+        ]
+      }
+    ],
+    "fallbackUsed": false,
+    "fallbackCount": 0,
+    "editionPath": "reselected",
+    "reselectionUsed": true,
+    "reselectionSwappedOut": [
+      "govuk"
+    ],
+    "reselectionSwappedIn": [
+      "mlit"
+    ],
+    "editionSize": "focused",
+    "stockpileUsed": 0,
+    "stockpileStoryIds": [],
+    "fallbackNote": "本版 12 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。"
+  },
+  {
+    "editionDate": "2027-01-01",
+    "timezone": "Asia/Taipei",
+    "updateSchedule": [
+      "07:00",
+      "12:00",
+      "18:00"
+    ],
     "updatedAt": "2027-01-01T11:38:49+08:00",
     "date": "2027-01-01",
     "hook": "本版重點：0至18歲兒少成長津貼元旦上路 每月5000元補助減輕家庭負擔；禁用廚餘養豬元旦上路 全國啟動聯合稽查守護養豬產業；台灣中油公布1月天然氣價格 民生與工業用戶維持不調漲。",
