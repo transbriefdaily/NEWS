@@ -1,0 +1,152 @@
+{
+  "date": "2027-01-01",
+  "slot": "12:00",
+  "updatedAt": "2027-01-01T11:38:49+08:00",
+  "sourceOk": 0,
+  "sourceTotal": 0,
+  "poolTaiwan": 43,
+  "poolInternational": 102,
+  "selectedTaiwan": 7,
+  "selectedInternational": 5,
+  "selectedTotal": 12,
+  "sevenPlusSeven": false,
+  "editionSize": "focused",
+  "generationMode": "normal",
+  "degradedCount": 0,
+  "fallbackCount": 0,
+  "geminiCalls": 9,
+  "gemini429": 0,
+  "gemini503": 0,
+  "durationSeconds": 97.6,
+  "duplicatesBlocked": 0,
+  "eventUpdates": 0,
+  "linksOk": 12,
+  "linksTotal": 12,
+  "summaryQuality": "未抽查",
+  "mobileChecked": "未驗證",
+  "voiceChecked": "未驗證",
+  "published": true,
+  "keptPrevious": false,
+  "problems": [],
+  "stockpileUsed": 0,
+  "stockpileStoryIds": [],
+  "stageTimings": {
+    "fetch": 0.2,
+    "writing": 97.4,
+    "earlyCheckRescue": 0.0,
+    "validation": 0.0,
+    "build": 0.0,
+    "publish": 0.1
+  },
+  "eliminations": [
+    {
+      "storyId": "2027-01-01-10",
+      "sourceId": "eu_commission",
+      "titleZh": "歐盟執委會發布保加利亞加入歐盟20週年簡報",
+      "stage": "earlyCheckRescue",
+      "reasonCode": "ZERO_OVER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院因應MyData資安漏洞 卓揆提三要求落實零信任防護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓揆提全面檢討與個資保護要求",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData系統資安外洩，行政院要求全面檢討與個資保護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院任命傑伊·門斯為政策規劃處處長",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿盧比歐與韓國外長林雄淳通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲3號SLS火箭完成短堆疊組裝並移出",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "treasury",
+      "titleZh": "美國財政部與國稅局發布財政贊助安排報告新規草案",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院公布政策規劃主任最新任命案",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與南韓外長舉行雙邊通話",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "japan_mod",
+      "titleZh": "日本防衛省發布中國軍機在周邊空域活動通報",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院重申美韓同盟與三邊合作重要性",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務卿魯比歐與韓國外長討論強化同盟關係",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "NASA阿提米絲3號火箭完成組裝並移出廠房",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    }
+  ],
+  "lifecycleEvents": [],
+  "editionFailureCode": null,
+  "outcome": "published",
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "53083345823",
+  "runAttempt": "1",
+  "publishResult": "success",
+  "recordedAt": "2027-01-01T11:40:27+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2027-01-01T11:40:59+08:00"
+}
