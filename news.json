@@ -6,57 +6,57 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2027-01-01T06:14:43+08:00",
+  "updatedAt": "2027-01-01T11:38:49+08:00",
   "date": "2027-01-01",
-  "hook": "本版重點：衛福部推動0至18歲兒少成長津貼，元旦起開放線上申請；禁用廚餘養豬進入最後一哩路,1月1日起全面啟動聯合稽查；配合戶政司系統維護 外交部有條件式線上申換護照服務暫停受理。",
+  "hook": "本版重點：0至18歲兒少成長津貼元旦上路 每月5000元補助減輕家庭負擔；禁用廚餘養豬元旦上路 全國啟動聯合稽查守護養豬產業；台灣中油公布1月天然氣價格 民生與工業用戶維持不調漲。",
   "newsList": [
     {
       "id": "2027-01-01-1",
-      "sourceIndex": 10,
-      "sourceId": "mohw",
+      "sourceIndex": 2,
+      "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/4e62dfd7-fa23-41f0-aa91-f56078641f6e",
       "zone": "taiwan",
       "importance": 5,
       "impact": {
         "kind": "local",
-        "zh": "惠及全國逾300萬名0至18歲兒少與家庭，自1月4日起可透過官方網站線上申請每月5000元津貼。",
-        "en": "Benefiting over 3 million children and adolescents aged 0 to 18 across Taiwan, families can apply online starting January 4 for a monthly allowance of 5,000 New Taiwan Dollars.",
+        "zh": "惠及全台超過300萬名0至18歲兒童與少年及其育兒家庭，有效減輕養育經濟負擔。",
+        "en": "Benefits over 3 million children and adolescents aged 0 to 18 and their families across Taiwan, effectively reducing financial burdens of child-rearing.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T14:30:00+08:00",
+      "publishedAt": "2026-12-31T14:07:38+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "衛福部推動0至18歲兒少成長津貼，元旦起開放線上申請",
-        "en": "Ministry of Health and Welfare Launches Growth Allowance for Youth"
+        "zh": "0至18歲兒少成長津貼元旦上路 每月5000元補助減輕家庭負擔",
+        "en": "Child Growth Allowance for Ages 0-18 Launches with Monthly NT$5,000 Support"
       },
       "summary": {
-        "zh": "政府推出0至18歲兒少成長津貼，每人每月發放5000元，不排富且福利疊加，預計1月4日開放線上申請。",
-        "en": "The government is rolling out a monthly 5,000 New Taiwan Dollar growth allowance for children and adolescents aged 0 to 18, with online applications opening on January 4."
+        "zh": "政府推動台灣人口對策新戰略，自1月起發放每人每月5000元兒少成長津貼，結合現金與專戶儲蓄投資。",
+        "en": "The government launched the child growth allowance providing NT$5,000 per month for individuals aged 0 to 18 through cash and dedicated savings accounts."
       },
       "content": {
-        "zh": "為落實國家希望工程與家庭支持政策，衛生福利部推出0至18歲兒少成長津貼，符合資格者每人每月可獲得5000元補助。此政策不排富、不排擠現有育兒津貼，並採現金與專戶雙軌制，未滿6歲全數發給現金，滿6歲至18歲則半數發給現金、半數存入政府設立的專戶，協助累積未來經濟基礎。 該津貼預計於1月4日上午10時起開放線上申請，首週依身分證尾數進行分流,1月9日起全面開放。政府期望透過實質的財務支持，有效減輕家長養育負擔，並投資下一代的未來發展，預估受益人數將超過300萬人次。",
-        "en": "To implement family support policies under the national strategy, the Ministry of Health and Welfare introduced a growth allowance for individuals aged 0 to 18, providing 5,000 New Taiwan Dollars per month. The program does not exclude higher-income families and operates alongside existing childcare subsidies. For children under 6, the full amount is distributed in cash, while for those aged 6 to 18, half is provided in cash and the remainder is deposited into a government savings account. Online applications will begin on January 4, with initial staggering based on ID numbers, aiming to alleviate parenting burdens for over 3 million people."
+        "zh": "為落實國家希望工程並升級為公共支持式育兒，政府推動台灣人口對策新戰略中的家庭支持篇。自1月起，每位0至18歲國民符合資格者，將獲得每人每月5000元補助，預估受益人數超過300萬人。 該政策採現金與專戶雙軌並行，未滿6歲者全數發給現金並可與現行育兒津貼併領;6歲至18歲者則半數發給現金、半數提撥至專戶儲蓄投資，待滿18歲時本金可達36萬元。此舉不僅減輕養育負擔，也為孩子奠定未來經濟基礎。",
+        "en": "To fulfill the national hope project and upgrade to publicly supported childcare, the government rolled out a new family support strategy. Starting in January, eligible citizens aged 0 to 18 will receive a monthly allowance of NT$5,000, benefiting over 3 million children. The program adopts a dual-track system of cash and dedicated savings accounts. Children under six receive full cash, while those aged 6 to 18 receive half in cash and half deposited into savings accounts that will accumulate capital by adulthood. This measure aims to ease family financial burdens and establish economic foundations for the younger generation."
       },
       "source": {
-        "id": "mohw",
-        "name": "衛生福利部",
-        "zh": "衛生福利部",
-        "en": "Ministry of Health and Welfare",
-        "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
-        "publishedAt": "2026-12-31T14:30:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "Executive Yuan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/4e62dfd7-fa23-41f0-aa91-f56078641f6e",
+        "publishedAt": "2026-12-31T14:07:38+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：衛生福利部（2026）〈0-18歲兒少成長津貼1/4起可線上申請 首週依「身分證尾數」分流 1/9起全面開放〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：行政院（2026）〈「0至18歲成長津貼」明年1月上路 卓揆：每月5千元補助 有效減輕家庭負擔、投資孩子未來〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：衛生福利部（2026）〈0-18歲兒少成長津貼1/4起可線上申請 首週依「身分證尾數」分流 1/9起全面開放〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：行政院（2026）〈「0至18歲成長津貼」明年1月上路 卓揆：每月5千元補助 有效減輕家庭負擔、投資孩子未來〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -68,7 +68,7 @@
     },
     {
       "id": "2027-01-01-2",
-      "sourceIndex": 4,
+      "sourceIndex": 29,
       "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
@@ -78,8 +78,8 @@
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響全國養豬業者及飼料產業，自1月1日起全面禁止廚餘養豬並啟動跨部會聯合稽查。",
-        "en": "Affects nationwide pig farmers and feed industries as the ban on food waste for pig feed and cross-agency joint inspections take full effect on January 1.",
+        "zh": "影響全國養豬業者及飼料產業鏈，相關業者須配合於元旦起全面禁止廚餘養豬並接受聯合稽查。",
+        "en": "Affects nationwide pig farmers and the feed industry supply chain, requiring operators to comply with the nationwide ban on food waste in pig farming.",
         "relevant": true
       },
       "taiwanScore": null,
@@ -89,16 +89,16 @@
         "en": "Health & society"
       },
       "title": {
-        "zh": "禁用廚餘養豬進入最後一哩路,1月1日起全面啟動聯合稽查",
-        "en": "Taiwan Launches Nationwide Joint Inspections to Enforce Food Waste Ban"
+        "zh": "禁用廚餘養豬元旦上路 全國啟動聯合稽查守護養豬產業",
+        "en": "Nationwide Ban on Food Waste for Pig Farming Takes Effect with Joint Inspections"
       },
       "summary": {
-        "zh": "農業部宣布自1月1日起全面禁止廚餘養豬，跨部會聯合稽查小組將同步鎖定高風險養豬場嚴格查核違規行為。",
-        "en": "The Ministry of Agriculture announced that the ban on feeding food waste to pigs will take full effect on January 1, accompanied by strict joint cross-agency inspections."
+        "zh": "農業部宣布1月1日起全面禁止廚餘養豬，並同步展開跨部會聯合稽查，高風險場將成為首波查核重點。",
+        "en": "The Ministry of Agriculture announced the nationwide ban on feeding food waste to pigs starting January 1, accompanied by cross-agency joint inspections."
       },
       "content": {
-        "zh": "農業部在行政院會報告禁用廚餘養豬的轉型進度，宣布自1月1日起全面禁止廚餘養豬，並由檢、警、環、農四方合力啟動全國聯合稽查行動。首波行動將針對57場高風險養豬場加強查核，確認是否仍有違法搬運或使用廚餘情形，同時檢視蒸煮設備是否依規定拆除。 為了協助養豬產業順利轉型，農業部已推動多項補助與輔導機制，並擴增循環原料飼料工廠產能以維持飼料供應穩定。政府強調，對於違規使用廚餘的案件將依法嚴懲，首次違規最高可處100萬元罰鍰，期盼藉此徹底守護臺灣的養豬產業與防疫安全。",
-        "en": "The Ministry of Agriculture reported on the transition progress of banning food waste in pig farming, announcing that the ban will be fully enforced starting January 1. Joint inspections involving prosecutors, police, environmental, and agricultural authorities will target 57 high-risk pig farms to check for illegal food waste usage and verify the dismantling of cooking equipment. To assist the industry, the ministry provides subsidies and expands production capacities for recycled feed. Authorities stressed that violations will face severe penalties, with fines up to 1 million New Taiwan Dollars, aiming to safeguard Taiwan's livestock industry and disease prevention."
+        "zh": "為守護臺灣養豬產業並防杜疫情風險，農業部宣布自1月1日起全面禁止廚餘養豬，政府將自元旦連假起全國同步啟動檢警環農聯合稽查。稽查重點包含確認養豬場是否仍有違法搬運或使用廚餘情形，以及蒸煮設備是否依規定拆除。 農業部已針對57場高風險養豬場展開優先查核，並積極輔導業者申請第二階段轉型補助。同時推動循環原料飼料工廠設施補助，擴增合法飼料產能，協助產業順利完成最後一哩路的轉型升級。",
+        "en": "To safeguard Taiwan's swine industry and prevent disease risks, the Ministry of Agriculture announced a complete ban on feeding food waste to pigs starting January 1. Cross-agency joint inspections involving prosecutors, police, environmental, and agricultural authorities were launched during the New Year holiday. Inspections focus on verifying whether farms illegally transport or use food waste and ensuring cooking equipment is dismantled. The ministry prioritized audits on 57 high-risk pig farms while assisting operators with transition subsidies and expanding legal feed production capacity."
       },
       "source": {
         "id": "moa",
@@ -107,7 +107,7 @@
         "en": "Ministry of Agriculture",
         "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10373",
         "publishedAt": "2026-12-31T00:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "資料來源：農業部（2026）〈禁用廚餘養豬進入最後一哩路 116年元旦起全面啟動聯合稽查〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827",
@@ -124,18 +124,74 @@
     },
     {
       "id": "2027-01-01-3",
-      "sourceIndex": 5,
+      "sourceIndex": 27,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124989",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全台家庭、商業、服務業及工業用戶，1月份天然氣價格維持不調漲以穩定物價。",
+        "en": "Affects domestic households, commercial, service, and industrial users across Taiwan as natural gas prices remain unchanged in January to stabilize living costs.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T17:10:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台灣中油公布1月天然氣價格 民生與工業用戶維持不調漲",
+        "en": "CPC Taiwan Announces January Natural Gas Prices Will Remain Unchanged"
+      },
+      "summary": {
+        "zh": "台灣中油考量整體經濟情勢及配合穩定物價政策，宣布1月民生及工業用戶天然氣價格不予調漲。",
+        "en": "CPC Taiwan announced that domestic and industrial natural gas prices will remain stable in January to support economic stability and price control policies."
+      },
+      "content": {
+        "zh": "台灣中油公司宣布，國內民生及工業用戶平均售價遠低於成本，考量整體經濟情勢並配合政府穩定物價政策,1月民生及工業用戶天然氣價格不予調漲，全數由台灣中油吸收，藉此照顧全台家庭與商業用戶，並降低產業成本負擔。 此外，近期東北亞液化天然氣現貨需求偏低使亞洲現貨價格下跌，依規定計算下,1月電業用戶天然氣價格調降11.38%。中油將持續掌握國際油氣市場動態，滾動檢討價格方案。",
+        "en": "CPC Taiwan announced that average sales prices for domestic and industrial natural gas users remain well below cost. Considering overall economic conditions and government price stabilization policies, natural gas prices for households and industrial users will not be adjusted in January, with CPC absorbing the costs to ease financial burdens. Meanwhile, reflecting lower spot demand in Northeast Asia, power plant gas prices will be reduced by 11.38 percent. CPC will continue monitoring global energy markets and rolling reviews."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124989",
+        "publishedAt": "2026-12-31T17:10:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈台灣中油公司公布116年1月份國內天然氣價格〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈台灣中油公司公布116年1月份國內天然氣價格〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20123"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2027-01-01-4",
+      "sourceIndex": 44,
       "sourceId": "motc",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
       "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=9af79f6c-d4a1-47d2-90b0-df7ab0d1bff0",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響元旦連假期間搭機返鄉與出遊旅客，交通部已整備疏運計畫並呼籲留意天候狀況。",
-        "en": "Affects travelers returning home or vacationing during the New Year holiday, with the Ministry of Transport preparing contingency plans and urging attention to weather conditions.",
+        "zh": "影響元旦連假搭乘國內線航班與往返離島旅客，提醒留意天候與航班異動資訊。",
+        "en": "Affects domestic flight passengers and travelers heading to outlying islands during the New Year holiday, reminding them to monitor weather conditions and flight updates.",
         "relevant": true
       },
       "taiwanScore": null,
@@ -145,16 +201,16 @@
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "交通部次長林國顯視察元旦連假疏運，呼籲旅客留意天候行程",
-        "en": "MOTC Inspects New Year Transport Operations and Advises Travelers"
+        "zh": "交通部次長林國顯視察元旦連假疏運 呼籲旅客留意天候與航班動態",
+        "en": "MOTC Deputy Minister Inspects New Year Holiday Transport, Urges Travelers to Watch Weather"
       },
       "summary": {
-        "zh": "交通部次長林國顯前往松山機場關心元旦連假疏運，民航局已整備應變計畫並協調航空公司視狀況加開班機。",
-        "en": "MOTC Deputy Minister Lin Kuo-hsien inspected transport operations at Songshan Airport, while the Civil Aeronautics Administration prepared contingency plans for holiday travelers."
+        "zh": "交通部次長林國顯前往松山機場視察元旦連假疏運，呼籲民眾注意氣象與航班資訊並做好行程規劃。",
+        "en": "MOTC Deputy Minister Lin Kuo-shien inspected transport operations at Songshan Airport for the New Year holiday, urging travelers to monitor weather and flight updates."
       },
       "content": {
-        "zh": "元旦連續假期首日，交通部政務次長林國顯前往松山機場實地視察疏運狀況。面對假期湧現的返鄉與旅遊人潮，民航局已提前協調航空公司增班與放大機型，國內航線預計提供超過1100架次與8萬個座位。交通部並提醒旅客隨時留意氣象資訊與航班異動，注意隨身攜帶鋰電池與行動電源規範。 針對離島管制航線與部分受天候影響的航班，民航局已備妥應變計畫並與國防部及航港局保持密切聯繫，視情況啟動海空運疏運支援。交通部呼籲旅客善用退票分級制等規定，讓有限的空運資源獲得更有效利用，確保假期旅運平安順暢。",
-        "en": "On the first day of the New Year holiday, MOTC Deputy Minister Lin Kuo-hsien inspected transport operations at Songshan Airport. To manage increased passenger traffic, the Civil Aeronautics Administration coordinated with airlines to increase flights and aircraft sizes, providing over 1,100 domestic flights and 80,000 seats. Authorities reminded travelers to monitor weather conditions and flight updates, and to comply with lithium battery safety regulations. Contingency plans are ready for outlying island routes and weather-affected flights, ensuring smooth holiday travels across Taiwan."
+        "zh": "元旦連假疏運首日，交通部次長林國顯前往臺北松山機場實地關心疏運狀況，並要求民航局做好各項整備工作，必要時將啟動疏運應變計畫。由於連假期間旅客返鄉及出遊人潮湧現，航班可能受天候影響產生異動，民航局已協調航空公司在運能許可下視狀況機動加開班機或放大機型，並提供充足的座位數以滿足離島及本島的旅運需求。 民航局與松山機場提醒旅客密切注意天候狀況，並配合各項安全檢查與行動電源攜帶規定。同時，針對購買加註使用限制機票的旅客，航空公司將實施退票費用分級制以優化空運資源利用。旅客出行前應妥善規劃行程並查詢最新交通與航班資訊，確保連假旅程順暢平安。",
+        "en": "On the first day of the New Year transport period, MOTC Deputy Minister Lin Kuo-shien inspected operations at Songshan Airport, instructing the Civil Aeronautics Administration to prepare contingency plans. With heavy travel demand during the three-day holiday, flights may be subject to weather disruptions, prompting airlines to arrange extra flights and larger aircraft where possible. Authorities urged travelers to monitor weather forecasts closely, adhere to baggage and power bank regulations, and plan their itineraries in advance to ensure smooth holiday travels."
       },
       "source": {
         "id": "motc",
@@ -163,7 +219,7 @@
         "en": "交通部",
         "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=9af79f6c-d4a1-47d2-90b0-df7ab0d1bff0",
         "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "資料來源：交通部（2026）〈林國顯視察元旦連假疏運，籲旅客留意天候、妥善規劃行程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
@@ -179,108 +235,52 @@
       }
     },
     {
-      "id": "2027-01-01-4",
-      "sourceIndex": 38,
-      "sourceId": "motc",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
-      "zone": "taiwan",
-      "importance": 3,
-      "impact": {
-        "kind": "local",
-        "zh": "影響元旦連假期間行駛高速公路的用路人，高公局將嚴查違規臨時停車與放慢賞煙火行為。",
-        "en": "Affects motorists driving on national highways during the New Year holiday, with authorities strictly cracking down on illegal stopping and slowing down for fireworks.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-31T08:00:00+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "元旦連假國道疏運上路，高公局嚴禁車輛臨停觀賞跨年煙火",
-        "en": "Highways Bureau Bans Stopping on Freeways for New Year Fireworks"
-      },
-      "summary": {
-        "zh": "高速公路局預估元旦連假將湧現車潮，呼籲用路人切勿為觀賞跨年煙火在國道上減速或路肩逗留，違者將依法重罰。",
-        "en": "The Taiwan Area National Freeway Bureau urged motorists not to slow down or stop on highways to watch fireworks during New Year celebrations, warning of strict fines."
-      },
-      "content": {
-        "zh": "元旦連續假期即將到來，高速公路局預估各地將湧現跨年及迎曙光車潮。高公局特別發布警告，呼籲行駛國道的駕駛人切勿為了觀賞跨年煙火而放慢車速或於路肩逗留，以免嚴重影響行車安全並引發追撞事故。違規者將依道路交通管理處罰條例處以最高6000元罰鍰。 國道公路警察局也將在跨年夜針對車輛易壅塞與慢速的路段加強巡邏與驅離取締。高公局建議民眾參與夜間活動優先搭乘公共運輸，開車出發前務必養足精神並檢查車況，若感疲累應立即前往鄰近服務區休息，共同維護國道交通安全。",
-        "en": "As the New Year holiday approaches, the Taiwan Area National Freeway Bureau warned motorists not to slow down or stop on highways to watch fireworks. Such illegal behavior poses severe safety risks and will be penalized with fines up to 6,000 New Taiwan Dollars. Highway police will step up patrols and crackdowns on congestion-prone sections during New Year's Eve. Authorities advise citizens to use public transport for late-night celebrations, ensure good physical condition before driving, and rest at service areas if feeling fatigued."
-      },
-      "source": {
-        "id": "motc",
-        "name": "交通部",
-        "zh": "交通部",
-        "en": "交通部",
-        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
-        "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
-        "status": "verified",
-        "license": "資料來源：交通部（2026）〈迎116元旦跨年！勿於國道臨停賞煙火〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：交通部（2026）〈迎116元旦跨年！勿於國道臨停賞煙火〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
       "id": "2027-01-01-5",
-      "sourceIndex": 3,
-      "sourceId": "nstc",
+      "sourceIndex": 48,
+      "sourceId": "moi",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.nstc.gov.tw/folksonomy/detail/b07fbdb5-8748-493d-b8a4-4674cffb3282?l=CH&utm_source=rss",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "影響台灣學術界與研究人員參與國際合作方案的機會，國科會定期彙整駐外科技組資訊，便利國內學者規劃跨國提案。",
-        "en": "Affects Taiwanese researchers and academics planning international cooperation projects, as the NSTC regularly compiles overseas science division data to facilitate cross-border proposals.",
+        "zh": "影響全台地方政府都市計畫推動與民眾土地權益，內政部都委會審決案量較去年大幅成長。",
+        "en": "Affects urban planning initiatives and public land rights across local governments, with interior ministry urban planning committee decisions doubling compared to last year.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T18:00:00+08:00",
+      "publishedAt": "2026-12-29T12:35:00+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "國科會提供國際合作方案徵求資訊 鼓勵國內學人積極參與跨國研發",
-        "en": "NSTC Provides International Project Call Information to Encourage Cross-Border Research Collaboration"
+        "zh": "內政部都委會加速審議助地方發展 今年審決四百十三案較去年翻倍成長",
+        "en": "Interior Ministry Urban Planning Committee Approves 413 Cases, Doubling Last Year's Total"
       },
       "summary": {
-        "zh": "國科會透過駐外科技組定期蒐集並彙整國際合作方案徵案資訊，於網站提供最新彙整訊息，方便國內學人規劃提案與加入國外團隊。",
-        "en": "The NSTC regularly compiles international project call information collected by overseas science divisions to help domestic researchers plan proposals and join foreign teams."
+        "zh": "內政部都委會今年共審決四百十三起都市計畫案，較去年大幅增加，全力協助地方落實發展願景。",
+        "en": "The Interior Ministry's Urban Planning Committee reviewed and resolved 413 cases this year, doubling last year's figure to assist local government development."
       },
       "content": {
-        "zh": "為促進國內學術界與研究人員積極參與各項國際合作方案，國家科學及技術委員會透過駐外科技組協助蒐集轄區國家的國際徵案資訊。國科會定期於每季第一週在官方網站上提供彙整訊息，藉此便利國內學人參酌規劃，自行向國外受理機構遞案提出申請，或是尋求加入國外優秀研究團隊的機會。國科會特別說明，相關簡表資訊皆由駐外科技組彙整製表，申請人若需了解細節，可直接透過簡表內的連結洽詢國外徵案承辦窗口。 這項定期的資訊公開服務有助於推動台灣的科研國際化，讓國內學者能更早掌握全球各國的科學研究重點與補助動向。國科會鼓勵有志投入跨國合作的學研人員多加利用這些資訊，提前做好提案準備。透過與全球頂尖科研機構的交流合作，不僅能提升台灣在國際學術舞台上的能見度，也能為國內科技創新注入更多元的能量與視野。",
-        "en": "To promote domestic researchers' participation in international cooperation projects, the National Science and Technology Council periodically compiles and publishes funding call information gathered by overseas science divisions. Updated quarterly on its official website, this service allows Taiwanese academics to plan proposals, apply directly to foreign institutions, or join international research teams. The initiative aims to enhance Taiwan's global scientific visibility and foster cross-border academic exchanges."
+        "zh": "隨著全國二十二縣市首長就職，內政部積極協助地方落實都市發展與城鄉規劃願景。內政部國土管理署表示，內政部都市計畫委員會今年總計審決四百十三案，相較去年的一百九十案大幅增加二百二十三案，成長超過一倍。審議案件涵蓋彰化水五金田園生產聚落、淡海新市鎮民主教育園區及高雄新材料循環園區等重大建設，並完成全國一百三十七案公共設施通檢案。 內政部都委會今年透過多次專案小組會議與審議機制，充分討論並凝聚中央與地方處理共識，有效提升行政審查效率與品質。此舉不僅為整體市政發展奠定基礎，更積極推動地方產業升級並切實保障人民權益，展現中央與地方攜手合作推動城鄉永續發展的具體成果。",
+        "en": "Following the inauguration of local county magistrates and mayors, the Ministry of the Interior has actively assisted local authorities in advancing urban development. The National Land Management Agency announced that the Interior Ministry's Urban Planning Committee resolved 413 cases this year, more than doubling last year's 190 cases. Major projects included industrial parks and educational districts, alongside 137 public facility reviews. Through efficient review mechanisms and committee discussions, the ministry successfully enhanced administrative efficiency and supported local industrial growth."
       },
       "source": {
-        "id": "nstc",
-        "name": "國家科學及技術委員會",
-        "zh": "國家科學及技術委員會",
-        "en": "National Science and Technology Council",
-        "url": "https://www.nstc.gov.tw/folksonomy/detail/b07fbdb5-8748-493d-b8a4-4674cffb3282?l=CH&utm_source=rss",
-        "publishedAt": "2026-12-31T18:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "moi",
+        "name": "內政部",
+        "zh": "內政部",
+        "en": "內政部",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
+        "publishedAt": "2026-12-29T12:35:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：國家科學及技術委員會（2026）〈提供相關國家徵求國際合作方案(International Call for Projects) 資訊，歡迎參用。 115年12月31日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：國家科學及技術委員會（2026）〈提供相關國家徵求國際合作方案(International Call for Projects) 資訊，歡迎參用。 115年12月31日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": "2.16.886.101.20003.20068"
+        "attribution": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20001"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -292,51 +292,51 @@
     },
     {
       "id": "2027-01-01-6",
-      "sourceIndex": 6,
-      "sourceId": "cbc",
+      "sourceIndex": 28,
+      "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-198501-7f358-1.html",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124984",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響金融機構與市場參與者對國內外匯及衍生性金融商品交易動態的掌握，央行按月發布最新交易量統計供各界參考。",
-        "en": "Affects financial institutions and market participants monitoring foreign exchange and derivative transactions, as the central bank releases monthly trading volume statistics.",
+        "zh": "企業投資台灣熱潮持續，帶動半導體與高階製造產業發展。",
+        "en": "The investment boom in Taiwan continues, driving development in the semiconductor and high-end manufacturing sectors.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "publishedAt": "2026-12-31T15:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "中央銀行發布銀行衍生性金融商品交易量統計 掌握金融市場脈動",
-        "en": "Central Bank Releases Bank Derivatives Trading Volume Statistics to Track Market Dynamics"
+        "zh": "投資台灣三大方案累計突破3.1兆元，企業深耕布局未來",
+        "en": "Investment Taiwan Programs Exceed 3.1 Trillion NTD, Reflecting Strong Corporate Confidence"
       },
       "summary": {
-        "zh": "中央銀行公布最新銀行衍生性金融商品交易量統計數據，提供金融機構與市場分析師評估匯率與利率風險的重要參考依據。",
-        "en": "The Central Bank released its latest statistics on bank derivative transactions, providing essential reference data for financial institutions assessing exchange rate and interest rate risks."
+        "zh": "投資台灣三大方案年度成果豐碩，累計投資金額突破3.1兆元，展現企業對台灣投資環境的信心與深耕決心。",
+        "en": "The three major 'Investment Taiwan' programs have reached a cumulative investment of over 3.1 trillion NTD, showcasing corporate confidence in the local environment."
       },
       "content": {
-        "zh": "中央銀行發布了最新銀行衍生性金融商品交易量統計資料，透過按月統計與公布相關數據，幫助金融機構與市場參與者掌握國內外匯及利率衍生性商品的交易動向。衍生性金融商品在現代金融體系中扮演著規避風險與資產配置的重要角色，銀行透過這些工具協助企業客戶管理匯率波動與利率變動帶來的財務不確定性。央行持續追蹤並公開這些數據，有助於維持金融市場的透明度，並供經濟學者與政策制定者評估整體金融穩定狀況。 隨著國際金融情勢瞬息萬變，國內金融機構對衍生性商品的運用日益頻繁。央行的定期統計不僅反映了市場的活絡程度，也凸顯了台灣金融市場與國際資金流動的緊密連結。相關從業人員與投資人可透過這些數據進一步分析市場預期與資金流向，作為擬定避險策略與投資決策的重要參考依據，共同維護金融體系的穩健運行。",
-        "en": "The Central Bank released its monthly statistics on derivative transactions by domestic banks, providing transparent data for financial institutions and market participants to monitor foreign exchange and interest rate risk management. These instruments play a vital role in helping corporate clients hedge against currency and interest rate volatility. The publication of these trading volumes enhances market transparency and assists analysts in evaluating overall financial stability and capital flows in Taiwan's financial sector."
+        "zh": "2026年度「投資台灣三大方案」繳出亮眼成績單，全年新增投資金額達6,289億元，累計投資總額正式突破3.1兆元，達到3兆1,979億元。此數據反映企業對於台灣投資環境的持續看好，並以實際行動深耕台灣。近期審核通過的案件中，包含大東樹脂等企業，規劃投入半導體關鍵材料研發，並導入AI技術以提升生產效率與產品品質。這些投資案不僅創造了國內就業機會，更有效推動半導體關鍵材料的自主化，進一步強化台灣產業供應鏈的韌性與全球競爭力。",
+        "en": "The 'Investment Taiwan' programs achieved remarkable results in 2026, with 628.9 billion NTD in new investments, pushing the cumulative total past 3.1 trillion NTD to 3.1979 trillion NTD. This reflects strong corporate confidence in Taiwan's investment environment. Recent approvals include companies like Great Eastern Resins, which plans to invest in semiconductor material R&D and integrate AI to boost efficiency and quality. These investments not only create local jobs but also promote the localization of critical semiconductor materials, further strengthening the resilience and global competitiveness of Taiwan's industrial supply chain."
       },
       "source": {
-        "id": "cbc",
-        "name": "中央銀行",
-        "zh": "中央銀行",
-        "en": "中央銀行",
-        "url": "https://www.cbc.gov.tw/tw/cp-302-198501-7f358-1.html",
-        "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124984",
+        "publishedAt": "2026-12-31T15:00:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：中央銀行（2026）〈115年11月銀行衍生性金融商品交易量統計〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：經濟部（2026）〈投資熱潮持續升溫！「投資臺灣三大方案」累計投資突破3.1兆元 115年成果再創佳績〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：中央銀行（2026）〈115年11月銀行衍生性金融商品交易量統計〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：經濟部（2026）〈投資熱潮持續升溫！「投資臺灣三大方案」累計投資突破3.1兆元 115年成果再創佳績〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20142"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -348,50 +348,50 @@
     },
     {
       "id": "2027-01-01-7",
-      "sourceIndex": 8,
-      "sourceId": "boca",
+      "sourceIndex": 43,
+      "sourceId": "mohw",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.boca.gov.tw/cp-56-8371-c6935-1.html",
+      "url": "https://www.mohw.gov.tw/cp-16-88959-1.html",
       "zone": "taiwan",
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響需要線上申換護照的台灣民眾，因內政部戶政司系統維護無法取用MyData戶籍資料，外交部有條件式線上申換護照服務暫停受理。",
-        "en": "Affects Taiwanese citizens needing online passport renewals as the Ministry of Foreign Affairs temporarily suspends its conditional online passport renewal service due to household registration system maintenance.",
+        "zh": "冷氣團來襲，民眾參加跨年活動應注意保暖，避免心血管風險。",
+        "en": "Cold air mass approaching; citizens attending New Year's Eve events should stay warm to avoid cardiovascular risks.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T17:25:00+08:00",
+      "publishedAt": "2026-12-31T14:00:00+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "配合戶政司系統維護 外交部有條件式線上申換護照服務暫停受理",
-        "en": "MOFA Temporarily Suspends Online Passport Renewal Services Due to Household Registration System Maintenance"
+        "zh": "冷氣團低溫來襲，衛福部籲跨年活動注意保暖",
+        "en": "Cold Air Mass Approaching: Ministry Urges Warmth During New Year's Eve Events"
       },
       "summary": {
-        "zh": "因內政部戶政司進行系統維護,MyData平台暫無法取用戶籍資料，外交部宣布「有條件式線上申換護照」服務暫停受理。",
-        "en": "Due to system maintenance by the Department of Household Registration, MyData is temporarily unavailable, leading MOFA to suspend its conditional online passport renewal service."
+        "zh": "跨年期間冷氣團報到，衛福部提醒民眾參加戶外活動應加強保暖，並留意心血管疾病風險，落實暖心3招。",
+        "en": "With a cold air mass arriving during New Year's Eve, the Ministry urges citizens to stay warm during outdoor events and monitor cardiovascular risks."
       },
       "content": {
-        "zh": "外交部領事事務局發布重要公告指出，配合內政部戶政司進行系統維護作業，在作業期間系統將暫停服務，導致無法於MyData平台取用相關的個人戶籍資料。因此，外交部原有的「有條件式線上申換護照」服務將暫停受理。不過，民眾若需要查詢申辦進度，或是進行收據狀態查詢及補發，相關功能仍可正常運作。外交部也提醒，系統調整期間如有急需換發護照的國人，可改由本人親自到場或委任代理人代為提出申請。 外交部表示將持續與數位發展部及內政部保持聯繫，一旦相關戶政系統提早恢復服務，將會第一時間對外公告周知。對於造成民眾申辦護照的不便，領事事務局表達歉意，並呼籲有出國計畫的民眾提前留意護照效期與申辦方式，避免因系統維護而影響既定行程。民眾若需了解詳細的替代申請流程，可參考外交部官方網站的相關說明。",
-        "en": "The Bureau of Consular Affairs of the Ministry of Foreign Affairs announced that due to system maintenance by the Department of Household Registration, personal household data cannot be retrieved through the MyData platform. Consequently, MOFA's conditional online passport renewal service is temporarily suspended. However, progress tracking and receipt inquiries remain operational. Citizens needing urgent passport renewals during this period may apply in person or through authorized agents."
+        "zh": "氣象署預報顯示，跨年夜及元旦連假期間，冷氣團與降雨將接力報到，氣溫驟降易引發血管收縮，增加心肌梗塞與腦中風風險。衛福部國民健康署特別提出「暖心3招」：第一，戶外活動應加強頭頸部保暖，穿戴帽子、圍巾並隨身攜帶溫開水；第二，年末聚餐應拒絕飲酒過量，避免加重心臟負擔；第三，返家後應注意溫差，若出現胸悶、胸痛或中風徵兆，應立即撥打119求救。請民眾在歡慶佳節之餘，務必落實自我防護，並多關心家中長者與慢性病患者。",
+        "en": "The Central Weather Administration forecasts that a cold air mass and rain will arrive during New Year's Eve and the New Year holiday, causing temperatures to drop and increasing the risk of myocardial infarction and stroke due to blood vessel constriction. The Health Promotion Administration of the Ministry of Health and Welfare suggests three tips: First, stay warm during outdoor activities by wearing hats and scarves and carrying warm water. Second, avoid excessive alcohol consumption during year-end gatherings to prevent heart strain. Third, be aware of temperature differences when returning home, and call 119 immediately if symptoms like chest pain or stroke signs occur. Please prioritize self-protection and look after elderly family members."
       },
       "source": {
-        "id": "boca",
-        "name": "外交部領事事務局",
-        "zh": "外交部領事事務局",
-        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
-        "url": "https://www.boca.gov.tw/cp-56-8371-c6935-1.html",
-        "publishedAt": "2026-12-31T17:25:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88959-1.html",
+        "publishedAt": "2026-12-31T14:00:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：外交部領事事務局（2026）〈配合內政部戶政司進行系統維護作業，作業期間無法於MyData平臺取用相關戶籍資料，外交部「有條件式線上申換護照」服務將暫停受理〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：衛生福利部（2026）〈冷氣團低溫來襲 「暖心3招」備戰跨年元旦〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：外交部領事事務局（2026）〈配合內政部戶政司進行系統維護作業，作業期間無法於MyData平臺取用相關戶籍資料，外交部「有條件式線上申換護照」服務將暫停受理〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：衛生福利部（2026）〈冷氣團低溫來襲 「暖心3招」備戰跨年元旦〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -404,18 +404,74 @@
     },
     {
       "id": "2027-01-01-8",
-      "sourceIndex": 13,
+      "sourceIndex": 14,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.dol.gov/newsroom/releases/osec/osec20261228",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國推動保護白領工作免受離岸外包影響，可能導致跨國企業調整供應鏈與研發佈局，間接影響台灣科技業人才與投資。",
+        "en": "U.S. efforts to protect white-collar jobs from offshoring may lead multinational corporations to adjust their supply chains and R&D layouts, indirectly affecting Taiwan's tech talent and investment.",
+        "relevant": true
+      },
+      "taiwanScore": 2,
+      "publishedAt": "2026-12-28T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國勞工部支持總統川普保護美國白領工作免受離岸外包影響",
+        "en": "U.S. Department of Labor Applauds President Trump’s Action to Protect American White-Collar Jobs"
+      },
+      "summary": {
+        "zh": "美國總統川普簽署備忘錄，指示政府採取行動防止美國白領工作被外包至海外。",
+        "en": "President Trump signed a memorandum directing the administration to identify authorities to defend American white-collar jobs from offshoring."
+      },
+      "content": {
+        "zh": "美國勞工部於2026年12月28日發表聲明，對總統川普簽署的一項總統備忘錄表示支持。該備忘錄指示行政部門識別並運用現有總統權限，以保護美國白領工作免受企業離岸外包的威脅。 美國勞工部長凱斯·桑德林(Keith Sonderling)表示，長期以來美國工作機會流向海外，導致美國勞工受損。在川普政府領導下，勞工部將與商務部及經濟顧問委員會合作，審查企業外包行為，並運用所有可用工具終止此類做法，以確保美國本土就業市場的穩定與競爭力。",
+        "en": "The U.S. Department of Labor issued a statement on December 28, 2026, applauding a presidential memorandum signed by President Trump. The memorandum directs the administration to identify and utilize available presidential authorities to defend American white-collar jobs from corporate offshoring. U.S. Secretary of Labor Keith Sonderling stated that for too long, American jobs have been shipped overseas at the expense of American workers. Under the Trump administration, the Department of Labor, in partnership with the Department of Commerce and the Council of Economic Advisors, will examine corporate outsourcing practices and utilize all available tools to end this practice, aiming to ensure the stability and competitiveness of the domestic labor market."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/osec/osec20261228",
+        "publishedAt": "2026-12-28T20:00:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of Labor〈US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2027-01-01-9",
+      "sourceIndex": 15,
       "sourceId": "govuk",
       "region": "GB",
       "continent": "Europe",
-      "country": "United Kingdom",
+      "country": "GB",
       "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "none",
-        "zh": "英國非法移民管控措施屬於該國內政，與台灣無直接關聯。",
-        "en": "The UK's illegal immigration control measures are domestic affairs and have no direct link to Taiwan.",
+        "zh": "英國小船偷渡人數下降為國內移民政策議題，與台灣無直接關聯。",
+        "en": "The decline in small boat arrivals in the UK is a domestic immigration policy issue and has no direct link to Taiwan.",
         "relevant": false
       },
       "taiwanScore": 0,
@@ -425,16 +481,16 @@
         "en": "Health & society"
       },
       "title": {
-        "zh": "英國2026年小船偷渡人數降至6年來最低",
-        "en": "Small Boat Arrivals in the UK Hit 6-Year Low in 2026"
+        "zh": "2026年英國小船非法移民抵達人數創6年新低",
+        "en": "2026 Wraps with the Lowest Small Boat Arrivals in 6 Years"
       },
       "summary": {
-        "zh": "英國內政部數據顯示,2026年非法小船入境人數較2025年下降38%,創下6年來新低。",
-        "en": "UK Home Office data shows a 38% decrease in small boat arrivals in 2026 compared to 2025, marking the lowest level in six years."
+        "zh": "英國內政部數據顯示,2026年經由小船抵達英國的移民人數較2025年下降38%。",
+        "en": "UK Home Office data shows that migrant arrivals via small boats fell by 38% in 2026 compared to 2025, the lowest level in 6 years."
       },
       "content": {
-        "zh": "英國政府於2026年12月31日發布報告指出,2026年經由小船非法入境英國的移民人數，較2025年大幅下降38%。這是自2020年以來，該數據首次出現顯著回落，並創下過去6年來的最低紀錄。 英國內政大臣將此成果歸功於新成立的法英海上戰術小組，該單位透過加強邊境巡邏與情報共享，有效遏止了非法偷渡活動。政府表示，這項數據顯示邊境管控策略已見成效，未來將持續與法國合作，打擊人口販運網絡，並進一步強化英國邊境的安全防禦能力。",
-        "en": "The UK government reported on December 31, 2026, that the number of migrants arriving in the UK via small boats fell by 38% in 2026 compared to 2025. This marks the lowest level of small boat arrivals in six years. The Home Secretary attributed this success to the newly established French maritime tactics unit, which has enhanced border patrols and intelligence sharing to deter illegal crossings. The government stated that these figures demonstrate the effectiveness of current border control strategies. Moving forward, the UK intends to continue its collaboration with France to dismantle human trafficking networks and further strengthen the security of its borders."
+        "zh": "英國政府於2026年12月31日發布統計數據，指出2026年經由小船非法抵達英國的移民人數，較2025年大幅下降38%。這是過去6年來的最低紀錄，顯示英國政府在邊境管控與移民政策上的調整已見成效。 內政大臣同時宣布了一項新的法國海事戰術單位，旨在進一步加強英法兩國在英吉利海峽的合作，以打擊非法人口走私活動。該數據被視為英國政府在處理移民問題上的重要里程碑，並將持續作為未來邊境安全政策的參考依據。",
+        "en": "The UK government released statistics on December 31, 2026, indicating that the number of migrants arriving in the UK via small boats fell by 38% in 2026 compared to 2025. This represents the lowest level in 6 years, suggesting that the UK government's adjustments to border control and immigration policies have been effective. The Home Secretary also unveiled a new French maritime tactics unit, aimed at further strengthening cooperation between the UK and France in the English Channel to combat illegal human trafficking. These figures are considered a significant milestone for the UK government in addressing immigration issues and will serve as a reference for future border security policies."
       },
       "source": {
         "id": "govuk",
@@ -443,7 +499,7 @@
         "en": "United Kingdom Government",
         "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
         "publishedAt": "2026-12-31T21:33:16+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "Source: GOV.UK〈2026 wraps with the lowest small boat arrivals in 6 years〉, Open Government Licence v3.0; summarised by TransBrief",
         "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
@@ -459,108 +515,52 @@
       }
     },
     {
-      "id": "2027-01-01-9",
-      "sourceIndex": 17,
-      "sourceId": "dol",
+      "id": "2027-01-01-10",
+      "sourceIndex": 4,
+      "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
-      "country": "United States",
-      "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231",
-      "zone": "international",
-      "importance": 3,
-      "impact": {
-        "kind": "indirect",
-        "zh": "美國失業救濟金申請人數反映美國勞動力市場狀況，間接影響全球經濟景氣與台灣出口需求。",
-        "en": "U.S. unemployment insurance claims reflect the state of the U.S. labor market, indirectly affecting global economic conditions and Taiwan's export demand.",
-        "relevant": true
-      },
-      "taiwanScore": 1,
-      "publishedAt": "2026-12-31T20:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "美國勞工部發布最新失業救濟金申請報告",
-        "en": "U.S. Department of Labor Releases Weekly Unemployment Insurance Claims Report"
-      },
-      "summary": {
-        "zh": "美國截至12月26日當週，初次申請失業救濟金人數為18.8萬人，較前一週增加6,000人。",
-        "en": "For the week ending December 26, initial seasonally adjusted unemployment claims in the U.S. were 188,000, an increase of 6,000 from the previous week."
-      },
-      "content": {
-        "zh": "美國勞工部於2026年12月31日發布最新失業保險週報。數據顯示，截至12月26日當週，經季節性調整後的初次申請失業救濟金人數為18.8萬人，較前一週修正後的數據增加了6,000人。前一週的數據由原先的18.1萬人上修至18.2萬人。 此外,4週移動平均值為18.625萬人，較前一週未修正的平均值18.45萬人增加了1,750人。這份報告反映了美國勞動力市場在年底期間的波動情況，經濟學家將持續關注這些數據，以評估美國整體經濟的韌性與就業市場的穩定性。",
-        "en": "The U.S. Department of Labor released its weekly unemployment insurance report on December 31, 2026. For the week ending December 26, the seasonally adjusted figure for initial unemployment claims was 188,000, an increase of 6,000 from the previous week's revised level. The previous week's level was revised upward from 181,000 to 182,000. The 4-week moving average was 186,250, an increase of 1,750 from the previous week's unrevised average of 184,500. This report reflects fluctuations in the U.S. labor market toward the end of the year. Economists will continue to monitor these figures to assess the resilience of the U.S. economy and the stability of the labor market."
-      },
-      "source": {
-        "id": "dol",
-        "name": "U.S. Department of Labor",
-        "zh": "美國勞工部",
-        "en": "U.S. Department of Labor",
-        "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231",
-        "publishedAt": "2026-12-31T20:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
-        "status": "verified",
-        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
-        "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-        "author": ""
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2027-01-01-10",
-      "sourceIndex": 12,
-      "sourceId": "global_voices",
-      "region": "GLOBAL",
-      "continent": "Asia",
-      "country": "Nepal",
-      "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
       "zone": "international",
       "importance": 2,
       "impact": {
         "kind": "none",
-        "zh": "尼泊爾文學推廣與文化保存屬於該國文化發展，與台灣無直接關聯。",
-        "en": "The promotion of Nepali literature and cultural preservation is a matter of Nepal's cultural development and has no direct link to Taiwan.",
+        "zh": "此為美國國務院內部人事任命，不涉及對台政策變動或直接經濟影響。",
+        "en": "This is an internal personnel appointment within the U.S. State Department and does not involve changes to Taiwan policy or direct economic impact.",
         "relevant": false
       },
       "taiwanScore": 0,
-      "publishedAt": "2027-01-01T04:36:11+08:00",
+      "publishedAt": "2026-12-31T03:56:44+08:00",
       "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "尼泊爾作家普拉賽的文學傳承之旅",
-        "en": "Narendra Raj Prasai’s Journey Through Nepali Literature"
+        "zh": "美國國務院任命政策規劃主任",
+        "en": "Appointment of Jay Mens as Director of Policy Planning"
       },
       "summary": {
-        "zh": "專訪尼泊爾作家普拉賽，探討其在保存尼泊爾文學遺產與推動國際認可方面的努力。",
-        "en": "An interview with prominent Nepali writer Narendra Raj Prasai on his efforts to preserve Nepal's literary heritage and promote international recognition."
+        "zh": "美國國務院宣布任命傑·門斯為政策規劃主任，負責為國務卿提供政策分析與建議。",
+        "en": "The U.S. Department of State announced the appointment of Jay Mens as Director of Policy Planning to oversee policy analysis and advice."
       },
       "content": {
-        "zh": "全球之聲(Global Voices)於2027年1月1日刊登對尼泊爾著名作家、傳記作者及文化組織者納倫德拉·拉傑·普拉賽(Narendra Raj Prasai)的專訪。普拉賽長期致力於尼泊爾文學遺產的保存與推廣，並積極尋求提升尼泊爾文學在國際舞台上的能見度。 在訪談中，普拉賽分享了他對尼泊爾文化認同的看法，並強調文學在塑造國家未來與傳承歷史記憶中的關鍵作用。他認為，透過系統性的文化整理與國際交流，尼泊爾豐富的文學傳統能夠跨越國界，與全球讀者產生共鳴，進而促進不同文化間的理解與對話。",
-        "en": "Global Voices published an interview on January 1, 2027, with Narendra Raj Prasai, a prominent Nepali writer, biographer, and cultural organizer. Prasai has long been dedicated to the preservation and promotion of Nepal's literary heritage and is actively seeking to enhance the international visibility of Nepali literature. In the interview, Prasai shares his perspectives on Nepali cultural identity and emphasizes the critical role of literature in shaping the nation's future and preserving historical memory. He believes that through systematic cultural documentation and international exchange, Nepal's rich literary traditions can transcend borders, resonate with global readers, and foster understanding and dialogue between different cultures."
+        "zh": "美國國務院於2026年12月30日正式宣布，任命傑·門斯(Jay Mens)擔任政策規劃主任一職。門斯將負責領導政策規劃辦公室，該機構是國務卿進行外交政策分析與戰略規劃的核心智庫。門斯擁有豐富的私人企業與學術界背景，此前曾任職於政策規劃團隊，並擔任過國務院參事幕僚。 此次任命顯示國務院希望透過引入外部專業人才，強化外交政策的靈活性與前瞻性。門斯將協助國務卿制定應對全球挑戰的長期戰略，並確保美國外交政策在複雜的國際環境中保持連貫性與有效性。",
+        "en": "The U.S. Department of State announced on December 30, 2026, the appointment of Jay Mens as the Director of Policy Planning. In this capacity, Mens will lead the Office of Policy Planning, which serves as a primary source of strategic policy analysis and advice for the Secretary of State. Mens brings extensive experience from both the private sector and academia, having previously served on the Policy Planning staff and as a staffer to the Counselor of the Department. This appointment reflects the State Department's effort to integrate external expertise into its strategic framework, aiming to enhance the agility and foresight of U.S. foreign policy in addressing complex global challenges."
       },
       "source": {
-        "id": "global_voices",
-        "name": "Global Voices",
-        "zh": "全球之聲",
-        "en": "Global Voices",
-        "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
-        "publishedAt": "2027-01-01T04:36:11+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+        "publishedAt": "2026-12-31T03:56:44+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "來源：Sangita Swechcha／Global Voices〈Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature〉，CC BY 3.0，經摘要改寫",
-        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-        "attribution": "來源：Sangita Swechcha／Global Voices〈Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature〉，CC BY 3.0，經摘要改寫",
-        "author": "Sangita Swechcha"
+        "license": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -572,51 +572,51 @@
     },
     {
       "id": "2027-01-01-11",
-      "sourceIndex": 24,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
+      "sourceIndex": 23,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
       "zone": "international",
       "importance": 4,
       "impact": {
         "kind": "indirect",
-        "zh": "美國與加拿大討論區域安全與經濟挑戰，間接影響北美供應鏈穩定，台灣企業在北美布局需關注相關政策走向。",
-        "en": "U.S.-Canada discussions on regional security and economic challenges indirectly affect North American supply chain stability, requiring Taiwanese firms with North American operations to monitor policy shifts.",
+        "zh": "美國對紐西蘭羊肉加徵關稅，顯示美國貿易保護主義抬頭，可能間接影響台灣農產品出口美國的關稅談判環境。",
+        "en": "The U.S. imposition of tariffs on New Zealand lamb signals rising protectionism, which may indirectly affect the environment for Taiwan's agricultural exports to the U.S.",
         "relevant": true
       },
       "taiwanScore": 1,
-      "publishedAt": "2026-12-31T01:48:36+08:00",
+      "publishedAt": "2026-12-24T08:11:16+08:00",
       "category": {
         "zh": "金融與貿易",
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "美國國務卿魯比歐與加拿大外長安南通話",
-        "en": "Secretary of State Rubio Holds Call with Canadian Foreign Minister Anand"
+        "zh": "紐西蘭貿易部長對美國羊肉關稅表示失望",
+        "en": "New Zealand Trade Minister Expresses Disappointment Over U.S. Lamb Tariffs"
       },
       "summary": {
-        "zh": "美國國務卿魯比歐與加拿大外長安南進行通話，討論西半球的安全、經濟挑戰及古巴改革議題。",
-        "en": "Secretary of State Marco Rubio and Canadian Foreign Minister Anita Anand discussed hemispheric security and economic challenges."
+        "zh": "紐西蘭貿易部長麥克雷批評美國國際貿易委員會對紐西蘭羊肉加徵關稅的建議。",
+        "en": "Trade and Investment Minister Todd McClay criticized the U.S. International Trade Commission's recommendation to impose tariffs on New Zealand lamb."
       },
       "content": {
-        "zh": "美國國務卿魯比歐(Marco Rubio)於2026年12月30日與加拿大外交部長安南(Anita Anand)進行通話。雙方就西半球的安全、經濟及區域挑戰進行了深入討論。魯比歐在對話中強調，古巴必須進行立即且顯著的改革，並重申美國有義務保護國民免受直接國家安全威脅。 此次通話顯示美加兩國在區域安全議題上的緊密協調。作為北美最重要的戰略夥伴，美加雙方在經濟整合與安全防禦上的合作，對於維持西半球穩定至關重要。雙方同意持續就共同關切的議題保持溝通，以應對日益複雜的國際局勢與區域性經濟壓力。",
-        "en": "U.S. Secretary of State Marco Rubio held a call with Canadian Minister of Foreign Affairs Anita Anand on December 30, 2026. The two officials discussed security, economic, and regional challenges within the hemisphere. Secretary Rubio emphasized the need for immediate and significant reforms in Cuba and reaffirmed the U.S. obligation to protect Americans from direct national security threats.\n\nThis call highlights the close coordination between the U.S. and Canada on regional security issues. As key strategic partners in North America, their cooperation on economic integration and defense is vital for maintaining stability in the hemisphere. Both sides agreed to maintain ongoing communication regarding shared concerns to address complex international situations and regional economic pressures."
+        "zh": "紐西蘭貿易與投資部長麥克雷於2026年12月24日發表聲明，對美國國際貿易委員會建議對紐西蘭羊肉加徵關稅表示失望。麥克雷指出，紐西蘭在2025年向美國出口約30000噸羊肉，其中約三分之二的出口量不會受到影響，但其餘部分將面臨約9.5%的額外關稅，這是在現有12.5%關稅基礎上的進一步增加。他強調，紐西蘭的羊肉出口並未對美國本土產業造成損害，反而有助於提升美國市場對高品質羊肉的消費需求。麥克雷警告，提高關稅不僅會損害紐西蘭農民的利益，還會推高美國消費者的購買價格，呼籲美方重新評估此項貿易限制措施。",
+        "en": "New Zealand Minister for Trade and Investment Todd McClay issued a statement on December 24, 2026, expressing disappointment regarding the U.S. International Trade Commission's recommendation to impose tariffs on New Zealand lamb. McClay noted that while two-thirds of New Zealand's 30,000-tonne export volume to the U.S. in 2025 would remain unaffected, the remainder would face a 9.5% tariff increase on top of the existing 12.5% duty. He argued that New Zealand exports have successfully grown consumer demand for high-quality lamb in the U.S. market without harming domestic producers. McClay warned that these higher tariffs would negatively impact New Zealand farmers and increase costs for American shoppers, urging a reconsideration of the trade barriers."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "美國國務院",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
-        "publishedAt": "2026-12-31T01:48:36+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "紐西蘭政府",
+        "en": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+        "publishedAt": "2026-12-24T08:11:16+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-        "licenseUrl": "https://www.state.gov/copyright-information",
-        "attribution": "Source: U.S. Department of State〈Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-        "author": "Office of the Spokesman"
+        "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -628,51 +628,51 @@
     },
     {
       "id": "2027-01-01-12",
-      "sourceIndex": 16,
-      "sourceId": "state_dept",
+      "sourceIndex": 3,
+      "sourceId": "nasa",
       "region": "US",
       "continent": "North America",
       "country": "美國",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
       "zone": "international",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "indirect",
-        "zh": "美國國務院政策規劃處人事更迭將間接影響美中台三邊外交與印太安全戰略論述，透過外交政策報告與智庫對話管道傳導，對我國整體外交布局具參考價值。",
-        "en": "Changes in the leadership of the U.S. State Department's Policy Planning Staff will indirectly influence U.S.-China-Taiwan trilateral diplomatic and Indo-Pacific security strategy discourses, transmitted via policy reports and think-tank dialogues.",
+        "zh": "美國太空總署推進阿提米絲三號登月任務，有助於帶動全球太空科技與精密製造供應鏈的需求，台灣相關航太零組件供應商可能間接獲得技術合作或訂單機會。",
+        "en": "NASA advancing the Artemis III moon mission drives global demand for space technology and precision manufacturing, potentially providing indirect supply chain and partnership opportunities for Taiwanese aerospace component suppliers.",
         "relevant": true
       },
       "taiwanScore": 1,
-      "publishedAt": "2026-12-31T03:56:44+08:00",
+      "publishedAt": "2026-12-31T23:38:20+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "美國國務院任命政策規劃處新處長",
-        "en": "U.S. Department of State Appoints New Policy Planning Director"
+        "zh": "美國太空總署推進登月火箭總裝與發射整備",
+        "en": "NASA Rolls Out Artemis III Rocket for Moon Mission Preparations"
       },
       "summary": {
-        "zh": "美國國務院宣布由傑伊·門斯接任政策規劃處處長，該部門主要負責為國務卿提供核心政策分析與戰略建議。",
-        "en": "The U.S. State Department announced the appointment of Jay Mens as Director of Policy Planning to oversee strategic analysis for the Secretary of State."
+        "zh": "美國太空總署的阿提米絲三號載人登月任務火箭核心與固態推進器已完成組合，並自組裝大樓運往甘迺迪太空中心發射複合體。",
+        "en": "NASA has completed the short stack configuration of the Artemis III Space Launch System rocket, rolling it out to Launch Complex 39B at the Kennedy Space Center."
       },
       "content": {
-        "zh": "美國國務院於日前發布官方人事公告，正式任命傑伊·門斯(Jay Mens)擔任政策規劃處處長職務。此一重要職位負責監督政策規劃辦公室，主要任務在於為美國國務卿提供全方位的政策分析與長期戰略建議。新任處長門斯具備豐富的民間企業與學術背景，先前曾參與政策規劃幕僚工作並擔任國務院高級顧問幕僚，其上任預料將延續美國對外戰略布局。 外交觀察家指出，政策規劃處作為美國外交政策的智庫核心，其人事異動往往反映出美國政府在因應全球與區域安全挑戰時的優先次序。隨著印太地區地緣政治情勢持續演變，該部門未來的政策綱領與報告，將持續牽動美國對外同盟關係以及亞太地區的穩定走向，備受國際社會關注。",
-        "en": "The United States Department of State has officially announced the appointment of Jay Mens as the new Director of Policy Planning. In this capacity, Mens will oversee the policy planning office, which serves as a primary source of internal policy analysis and strategic advice for the Secretary of State. Mens brings extensive experience from both the private sector and academic fields, having previously served on the policy planning staff.\n\nObservers note that the Policy Planning Staff acts as an intellectual engine for American diplomacy. As global geopolitical challenges continue to evolve in the Indo-Pacific and other regions, the strategic assessments and policy recommendations generated by this office will remain critical in shaping United States foreign policy directions and international alliances in the coming years."
+        "zh": "美國太空總署(NASA)針對阿提米絲三號(Artemis III)載人登月任務進行實質硬體推進，其太空發射系統(SLS)火箭在佛羅里達州甘迺迪太空中心完成核心級與固態火箭推進器的短期堆疊配置。該火箭已順利由車輛組裝大樓運出，移至39B發射複合體進行後續測試與整備作業。此舉象徵美國重返月球計畫持續推進，將對全球航太技術研發與深空探測產生深遠影響，吸引國際社會高度關注。",
+        "en": "NASA has advanced its lunar exploration goals by rolling out the Artemis III Space Launch System rocket in its short stack configuration from the Vehicle Assembly Building to Launch Complex 39B at the Kennedy Space Center in Florida. The configuration comprises the core stage and twin solid rocket boosters, marking a critical milestone in preparations for upcoming crewed missions to the lunar surface. International space agencies and aerospace manufacturers are closely monitoring the progress as the program moves toward integrated testing."
       },
       "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "美國國務院",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
-        "publishedAt": "2026-12-31T03:56:44+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "美國國家航空暨太空總署",
+        "en": "National Aeronautics and Space Administration",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "publishedAt": "2026-12-31T23:38:20+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-        "licenseUrl": "https://www.state.gov/copyright-information",
-        "attribution": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-        "author": "Office of the Spokesman"
+        "license": "Source: NASA〈Artemis III SLS Short Stack Rolls Out〉; summarised by TransBrief, not endorsed by NASA",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "Source: NASA〈Artemis III SLS Short Stack Rolls Out〉; summarised by TransBrief, not endorsed by NASA",
+        "author": "HQ Web Team"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -686,51 +686,51 @@
   "stories": [
     {
       "id": "2027-01-01-1",
-      "sourceIndex": 10,
-      "sourceId": "mohw",
+      "sourceIndex": 2,
+      "sourceId": "tw_ey",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/4e62dfd7-fa23-41f0-aa91-f56078641f6e",
       "zone": "taiwan",
       "importance": 5,
       "impact": {
         "kind": "local",
-        "zh": "惠及全國逾300萬名0至18歲兒少與家庭，自1月4日起可透過官方網站線上申請每月5000元津貼。",
-        "en": "Benefiting over 3 million children and adolescents aged 0 to 18 across Taiwan, families can apply online starting January 4 for a monthly allowance of 5,000 New Taiwan Dollars.",
+        "zh": "惠及全台超過300萬名0至18歲兒童與少年及其育兒家庭，有效減輕養育經濟負擔。",
+        "en": "Benefits over 3 million children and adolescents aged 0 to 18 and their families across Taiwan, effectively reducing financial burdens of child-rearing.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T14:30:00+08:00",
+      "publishedAt": "2026-12-31T14:07:38+08:00",
       "category": {
         "zh": "健康與社會",
         "en": "Health & society"
       },
       "title": {
-        "zh": "衛福部推動0至18歲兒少成長津貼，元旦起開放線上申請",
-        "en": "Ministry of Health and Welfare Launches Growth Allowance for Youth"
+        "zh": "0至18歲兒少成長津貼元旦上路 每月5000元補助減輕家庭負擔",
+        "en": "Child Growth Allowance for Ages 0-18 Launches with Monthly NT$5,000 Support"
       },
       "summary": {
-        "zh": "政府推出0至18歲兒少成長津貼，每人每月發放5000元，不排富且福利疊加，預計1月4日開放線上申請。",
-        "en": "The government is rolling out a monthly 5,000 New Taiwan Dollar growth allowance for children and adolescents aged 0 to 18, with online applications opening on January 4."
+        "zh": "政府推動台灣人口對策新戰略，自1月起發放每人每月5000元兒少成長津貼，結合現金與專戶儲蓄投資。",
+        "en": "The government launched the child growth allowance providing NT$5,000 per month for individuals aged 0 to 18 through cash and dedicated savings accounts."
       },
       "content": {
-        "zh": "為落實國家希望工程與家庭支持政策，衛生福利部推出0至18歲兒少成長津貼，符合資格者每人每月可獲得5000元補助。此政策不排富、不排擠現有育兒津貼，並採現金與專戶雙軌制，未滿6歲全數發給現金，滿6歲至18歲則半數發給現金、半數存入政府設立的專戶，協助累積未來經濟基礎。 該津貼預計於1月4日上午10時起開放線上申請，首週依身分證尾數進行分流,1月9日起全面開放。政府期望透過實質的財務支持，有效減輕家長養育負擔，並投資下一代的未來發展，預估受益人數將超過300萬人次。",
-        "en": "To implement family support policies under the national strategy, the Ministry of Health and Welfare introduced a growth allowance for individuals aged 0 to 18, providing 5,000 New Taiwan Dollars per month. The program does not exclude higher-income families and operates alongside existing childcare subsidies. For children under 6, the full amount is distributed in cash, while for those aged 6 to 18, half is provided in cash and the remainder is deposited into a government savings account. Online applications will begin on January 4, with initial staggering based on ID numbers, aiming to alleviate parenting burdens for over 3 million people."
+        "zh": "為落實國家希望工程並升級為公共支持式育兒，政府推動台灣人口對策新戰略中的家庭支持篇。自1月起，每位0至18歲國民符合資格者，將獲得每人每月5000元補助，預估受益人數超過300萬人。 該政策採現金與專戶雙軌並行，未滿6歲者全數發給現金並可與現行育兒津貼併領;6歲至18歲者則半數發給現金、半數提撥至專戶儲蓄投資，待滿18歲時本金可達36萬元。此舉不僅減輕養育負擔，也為孩子奠定未來經濟基礎。",
+        "en": "To fulfill the national hope project and upgrade to publicly supported childcare, the government rolled out a new family support strategy. Starting in January, eligible citizens aged 0 to 18 will receive a monthly allowance of NT$5,000, benefiting over 3 million children. The program adopts a dual-track system of cash and dedicated savings accounts. Children under six receive full cash, while those aged 6 to 18 receive half in cash and half deposited into savings accounts that will accumulate capital by adulthood. This measure aims to ease family financial burdens and establish economic foundations for the younger generation."
       },
       "source": {
-        "id": "mohw",
-        "name": "衛生福利部",
-        "zh": "衛生福利部",
-        "en": "Ministry of Health and Welfare",
-        "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
-        "publishedAt": "2026-12-31T14:30:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "Executive Yuan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/4e62dfd7-fa23-41f0-aa91-f56078641f6e",
+        "publishedAt": "2026-12-31T14:07:38+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：衛生福利部（2026）〈0-18歲兒少成長津貼1/4起可線上申請 首週依「身分證尾數」分流 1/9起全面開放〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：行政院（2026）〈「0至18歲成長津貼」明年1月上路 卓揆：每月5千元補助 有效減輕家庭負擔、投資孩子未來〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：衛生福利部（2026）〈0-18歲兒少成長津貼1/4起可線上申請 首週依「身分證尾數」分流 1/9起全面開放〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：行政院（2026）〈「0至18歲成長津貼」明年1月上路 卓揆：每月5千元補助 有效減輕家庭負擔、投資孩子未來〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -742,7 +742,7 @@
     },
     {
       "id": "2027-01-01-2",
-      "sourceIndex": 4,
+      "sourceIndex": 29,
       "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
@@ -752,8 +752,8 @@
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響全國養豬業者及飼料產業，自1月1日起全面禁止廚餘養豬並啟動跨部會聯合稽查。",
-        "en": "Affects nationwide pig farmers and feed industries as the ban on food waste for pig feed and cross-agency joint inspections take full effect on January 1.",
+        "zh": "影響全國養豬業者及飼料產業鏈，相關業者須配合於元旦起全面禁止廚餘養豬並接受聯合稽查。",
+        "en": "Affects nationwide pig farmers and the feed industry supply chain, requiring operators to comply with the nationwide ban on food waste in pig farming.",
         "relevant": true
       },
       "taiwanScore": null,
@@ -763,16 +763,16 @@
         "en": "Health & society"
       },
       "title": {
-        "zh": "禁用廚餘養豬進入最後一哩路,1月1日起全面啟動聯合稽查",
-        "en": "Taiwan Launches Nationwide Joint Inspections to Enforce Food Waste Ban"
+        "zh": "禁用廚餘養豬元旦上路 全國啟動聯合稽查守護養豬產業",
+        "en": "Nationwide Ban on Food Waste for Pig Farming Takes Effect with Joint Inspections"
       },
       "summary": {
-        "zh": "農業部宣布自1月1日起全面禁止廚餘養豬，跨部會聯合稽查小組將同步鎖定高風險養豬場嚴格查核違規行為。",
-        "en": "The Ministry of Agriculture announced that the ban on feeding food waste to pigs will take full effect on January 1, accompanied by strict joint cross-agency inspections."
+        "zh": "農業部宣布1月1日起全面禁止廚餘養豬，並同步展開跨部會聯合稽查，高風險場將成為首波查核重點。",
+        "en": "The Ministry of Agriculture announced the nationwide ban on feeding food waste to pigs starting January 1, accompanied by cross-agency joint inspections."
       },
       "content": {
-        "zh": "農業部在行政院會報告禁用廚餘養豬的轉型進度，宣布自1月1日起全面禁止廚餘養豬，並由檢、警、環、農四方合力啟動全國聯合稽查行動。首波行動將針對57場高風險養豬場加強查核，確認是否仍有違法搬運或使用廚餘情形，同時檢視蒸煮設備是否依規定拆除。 為了協助養豬產業順利轉型，農業部已推動多項補助與輔導機制，並擴增循環原料飼料工廠產能以維持飼料供應穩定。政府強調，對於違規使用廚餘的案件將依法嚴懲，首次違規最高可處100萬元罰鍰，期盼藉此徹底守護臺灣的養豬產業與防疫安全。",
-        "en": "The Ministry of Agriculture reported on the transition progress of banning food waste in pig farming, announcing that the ban will be fully enforced starting January 1. Joint inspections involving prosecutors, police, environmental, and agricultural authorities will target 57 high-risk pig farms to check for illegal food waste usage and verify the dismantling of cooking equipment. To assist the industry, the ministry provides subsidies and expands production capacities for recycled feed. Authorities stressed that violations will face severe penalties, with fines up to 1 million New Taiwan Dollars, aiming to safeguard Taiwan's livestock industry and disease prevention."
+        "zh": "為守護臺灣養豬產業並防杜疫情風險，農業部宣布自1月1日起全面禁止廚餘養豬，政府將自元旦連假起全國同步啟動檢警環農聯合稽查。稽查重點包含確認養豬場是否仍有違法搬運或使用廚餘情形，以及蒸煮設備是否依規定拆除。 農業部已針對57場高風險養豬場展開優先查核，並積極輔導業者申請第二階段轉型補助。同時推動循環原料飼料工廠設施補助，擴增合法飼料產能，協助產業順利完成最後一哩路的轉型升級。",
+        "en": "To safeguard Taiwan's swine industry and prevent disease risks, the Ministry of Agriculture announced a complete ban on feeding food waste to pigs starting January 1. Cross-agency joint inspections involving prosecutors, police, environmental, and agricultural authorities were launched during the New Year holiday. Inspections focus on verifying whether farms illegally transport or use food waste and ensuring cooking equipment is dismantled. The ministry prioritized audits on 57 high-risk pig farms while assisting operators with transition subsidies and expanding legal feed production capacity."
       },
       "source": {
         "id": "moa",
@@ -781,7 +781,7 @@
         "en": "Ministry of Agriculture",
         "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10373",
         "publishedAt": "2026-12-31T00:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "資料來源：農業部（2026）〈禁用廚餘養豬進入最後一哩路 116年元旦起全面啟動聯合稽查〉，依農業部網站資料開放宣告利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://www.moa.gov.tw/ws.php?id=2446827",
@@ -798,18 +798,74 @@
     },
     {
       "id": "2027-01-01-3",
-      "sourceIndex": 5,
+      "sourceIndex": 27,
+      "sourceId": "moea",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124989",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全台家庭、商業、服務業及工業用戶，1月份天然氣價格維持不調漲以穩定物價。",
+        "en": "Affects domestic households, commercial, service, and industrial users across Taiwan as natural gas prices remain unchanged in January to stabilize living costs.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T17:10:00+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "台灣中油公布1月天然氣價格 民生與工業用戶維持不調漲",
+        "en": "CPC Taiwan Announces January Natural Gas Prices Will Remain Unchanged"
+      },
+      "summary": {
+        "zh": "台灣中油考量整體經濟情勢及配合穩定物價政策，宣布1月民生及工業用戶天然氣價格不予調漲。",
+        "en": "CPC Taiwan announced that domestic and industrial natural gas prices will remain stable in January to support economic stability and price control policies."
+      },
+      "content": {
+        "zh": "台灣中油公司宣布，國內民生及工業用戶平均售價遠低於成本，考量整體經濟情勢並配合政府穩定物價政策,1月民生及工業用戶天然氣價格不予調漲，全數由台灣中油吸收，藉此照顧全台家庭與商業用戶，並降低產業成本負擔。 此外，近期東北亞液化天然氣現貨需求偏低使亞洲現貨價格下跌，依規定計算下,1月電業用戶天然氣價格調降11.38%。中油將持續掌握國際油氣市場動態，滾動檢討價格方案。",
+        "en": "CPC Taiwan announced that average sales prices for domestic and industrial natural gas users remain well below cost. Considering overall economic conditions and government price stabilization policies, natural gas prices for households and industrial users will not be adjusted in January, with CPC absorbing the costs to ease financial burdens. Meanwhile, reflecting lower spot demand in Northeast Asia, power plant gas prices will be reduced by 11.38 percent. CPC will continue monitoring global energy markets and rolling reviews."
+      },
+      "source": {
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124989",
+        "publishedAt": "2026-12-31T17:10:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
+        "status": "verified",
+        "license": "資料來源：經濟部（2026）〈台灣中油公司公布116年1月份國內天然氣價格〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：經濟部（2026）〈台灣中油公司公布116年1月份國內天然氣價格〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20123"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2027-01-01-4",
+      "sourceIndex": 44,
       "sourceId": "motc",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
       "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=9af79f6c-d4a1-47d2-90b0-df7ab0d1bff0",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響元旦連假期間搭機返鄉與出遊旅客，交通部已整備疏運計畫並呼籲留意天候狀況。",
-        "en": "Affects travelers returning home or vacationing during the New Year holiday, with the Ministry of Transport preparing contingency plans and urging attention to weather conditions.",
+        "zh": "影響元旦連假搭乘國內線航班與往返離島旅客，提醒留意天候與航班異動資訊。",
+        "en": "Affects domestic flight passengers and travelers heading to outlying islands during the New Year holiday, reminding them to monitor weather conditions and flight updates.",
         "relevant": true
       },
       "taiwanScore": null,
@@ -819,16 +875,16 @@
         "en": "Finance & trade"
       },
       "title": {
-        "zh": "交通部次長林國顯視察元旦連假疏運，呼籲旅客留意天候行程",
-        "en": "MOTC Inspects New Year Transport Operations and Advises Travelers"
+        "zh": "交通部次長林國顯視察元旦連假疏運 呼籲旅客留意天候與航班動態",
+        "en": "MOTC Deputy Minister Inspects New Year Holiday Transport, Urges Travelers to Watch Weather"
       },
       "summary": {
-        "zh": "交通部次長林國顯前往松山機場關心元旦連假疏運，民航局已整備應變計畫並協調航空公司視狀況加開班機。",
-        "en": "MOTC Deputy Minister Lin Kuo-hsien inspected transport operations at Songshan Airport, while the Civil Aeronautics Administration prepared contingency plans for holiday travelers."
+        "zh": "交通部次長林國顯前往松山機場視察元旦連假疏運，呼籲民眾注意氣象與航班資訊並做好行程規劃。",
+        "en": "MOTC Deputy Minister Lin Kuo-shien inspected transport operations at Songshan Airport for the New Year holiday, urging travelers to monitor weather and flight updates."
       },
       "content": {
-        "zh": "元旦連續假期首日，交通部政務次長林國顯前往松山機場實地視察疏運狀況。面對假期湧現的返鄉與旅遊人潮，民航局已提前協調航空公司增班與放大機型，國內航線預計提供超過1100架次與8萬個座位。交通部並提醒旅客隨時留意氣象資訊與航班異動，注意隨身攜帶鋰電池與行動電源規範。 針對離島管制航線與部分受天候影響的航班，民航局已備妥應變計畫並與國防部及航港局保持密切聯繫，視情況啟動海空運疏運支援。交通部呼籲旅客善用退票分級制等規定，讓有限的空運資源獲得更有效利用，確保假期旅運平安順暢。",
-        "en": "On the first day of the New Year holiday, MOTC Deputy Minister Lin Kuo-hsien inspected transport operations at Songshan Airport. To manage increased passenger traffic, the Civil Aeronautics Administration coordinated with airlines to increase flights and aircraft sizes, providing over 1,100 domestic flights and 80,000 seats. Authorities reminded travelers to monitor weather conditions and flight updates, and to comply with lithium battery safety regulations. Contingency plans are ready for outlying island routes and weather-affected flights, ensuring smooth holiday travels across Taiwan."
+        "zh": "元旦連假疏運首日，交通部次長林國顯前往臺北松山機場實地關心疏運狀況，並要求民航局做好各項整備工作，必要時將啟動疏運應變計畫。由於連假期間旅客返鄉及出遊人潮湧現，航班可能受天候影響產生異動，民航局已協調航空公司在運能許可下視狀況機動加開班機或放大機型，並提供充足的座位數以滿足離島及本島的旅運需求。 民航局與松山機場提醒旅客密切注意天候狀況，並配合各項安全檢查與行動電源攜帶規定。同時，針對購買加註使用限制機票的旅客，航空公司將實施退票費用分級制以優化空運資源利用。旅客出行前應妥善規劃行程並查詢最新交通與航班資訊，確保連假旅程順暢平安。",
+        "en": "On the first day of the New Year transport period, MOTC Deputy Minister Lin Kuo-shien inspected operations at Songshan Airport, instructing the Civil Aeronautics Administration to prepare contingency plans. With heavy travel demand during the three-day holiday, flights may be subject to weather disruptions, prompting airlines to arrange extra flights and larger aircraft where possible. Authorities urged travelers to monitor weather forecasts closely, adhere to baggage and power bank regulations, and plan their itineraries in advance to ensure smooth holiday travels."
       },
       "source": {
         "id": "motc",
@@ -837,7 +893,7 @@
         "en": "交通部",
         "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=9af79f6c-d4a1-47d2-90b0-df7ab0d1bff0",
         "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "資料來源：交通部（2026）〈林國顯視察元旦連假疏運，籲旅客留意天候、妥善規劃行程〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
@@ -853,108 +909,52 @@
       }
     },
     {
-      "id": "2027-01-01-4",
-      "sourceIndex": 38,
-      "sourceId": "motc",
-      "region": "TW",
-      "continent": "Asia",
-      "country": "Taiwan",
-      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
-      "zone": "taiwan",
-      "importance": 3,
-      "impact": {
-        "kind": "local",
-        "zh": "影響元旦連假期間行駛高速公路的用路人，高公局將嚴查違規臨時停車與放慢賞煙火行為。",
-        "en": "Affects motorists driving on national highways during the New Year holiday, with authorities strictly cracking down on illegal stopping and slowing down for fireworks.",
-        "relevant": true
-      },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-31T08:00:00+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "元旦連假國道疏運上路，高公局嚴禁車輛臨停觀賞跨年煙火",
-        "en": "Highways Bureau Bans Stopping on Freeways for New Year Fireworks"
-      },
-      "summary": {
-        "zh": "高速公路局預估元旦連假將湧現車潮，呼籲用路人切勿為觀賞跨年煙火在國道上減速或路肩逗留，違者將依法重罰。",
-        "en": "The Taiwan Area National Freeway Bureau urged motorists not to slow down or stop on highways to watch fireworks during New Year celebrations, warning of strict fines."
-      },
-      "content": {
-        "zh": "元旦連續假期即將到來，高速公路局預估各地將湧現跨年及迎曙光車潮。高公局特別發布警告，呼籲行駛國道的駕駛人切勿為了觀賞跨年煙火而放慢車速或於路肩逗留，以免嚴重影響行車安全並引發追撞事故。違規者將依道路交通管理處罰條例處以最高6000元罰鍰。 國道公路警察局也將在跨年夜針對車輛易壅塞與慢速的路段加強巡邏與驅離取締。高公局建議民眾參與夜間活動優先搭乘公共運輸，開車出發前務必養足精神並檢查車況，若感疲累應立即前往鄰近服務區休息，共同維護國道交通安全。",
-        "en": "As the New Year holiday approaches, the Taiwan Area National Freeway Bureau warned motorists not to slow down or stop on highways to watch fireworks. Such illegal behavior poses severe safety risks and will be penalized with fines up to 6,000 New Taiwan Dollars. Highway police will step up patrols and crackdowns on congestion-prone sections during New Year's Eve. Authorities advise citizens to use public transport for late-night celebrations, ensure good physical condition before driving, and rest at service areas if feeling fatigued."
-      },
-      "source": {
-        "id": "motc",
-        "name": "交通部",
-        "zh": "交通部",
-        "en": "交通部",
-        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
-        "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
-        "status": "verified",
-        "license": "資料來源：交通部（2026）〈迎116元旦跨年！勿於國道臨停賞煙火〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：交通部（2026）〈迎116元旦跨年！勿於國道臨停賞煙火〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
       "id": "2027-01-01-5",
-      "sourceIndex": 3,
-      "sourceId": "nstc",
+      "sourceIndex": 48,
+      "sourceId": "moi",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.nstc.gov.tw/folksonomy/detail/b07fbdb5-8748-493d-b8a4-4674cffb3282?l=CH&utm_source=rss",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "影響台灣學術界與研究人員參與國際合作方案的機會，國科會定期彙整駐外科技組資訊，便利國內學者規劃跨國提案。",
-        "en": "Affects Taiwanese researchers and academics planning international cooperation projects, as the NSTC regularly compiles overseas science division data to facilitate cross-border proposals.",
+        "zh": "影響全台地方政府都市計畫推動與民眾土地權益，內政部都委會審決案量較去年大幅成長。",
+        "en": "Affects urban planning initiatives and public land rights across local governments, with interior ministry urban planning committee decisions doubling compared to last year.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T18:00:00+08:00",
+      "publishedAt": "2026-12-29T12:35:00+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "國科會提供國際合作方案徵求資訊 鼓勵國內學人積極參與跨國研發",
-        "en": "NSTC Provides International Project Call Information to Encourage Cross-Border Research Collaboration"
+        "zh": "內政部都委會加速審議助地方發展 今年審決四百十三案較去年翻倍成長",
+        "en": "Interior Ministry Urban Planning Committee Approves 413 Cases, Doubling Last Year's Total"
       },
       "summary": {
-        "zh": "國科會透過駐外科技組定期蒐集並彙整國際合作方案徵案資訊，於網站提供最新彙整訊息，方便國內學人規劃提案與加入國外團隊。",
-        "en": "The NSTC regularly compiles international project call information collected by overseas science divisions to help domestic researchers plan proposals and join foreign teams."
+        "zh": "內政部都委會今年共審決四百十三起都市計畫案，較去年大幅增加，全力協助地方落實發展願景。",
+        "en": "The Interior Ministry's Urban Planning Committee reviewed and resolved 413 cases this year, doubling last year's figure to assist local government development."
       },
       "content": {
-        "zh": "為促進國內學術界與研究人員積極參與各項國際合作方案，國家科學及技術委員會透過駐外科技組協助蒐集轄區國家的國際徵案資訊。國科會定期於每季第一週在官方網站上提供彙整訊息，藉此便利國內學人參酌規劃，自行向國外受理機構遞案提出申請，或是尋求加入國外優秀研究團隊的機會。國科會特別說明，相關簡表資訊皆由駐外科技組彙整製表，申請人若需了解細節，可直接透過簡表內的連結洽詢國外徵案承辦窗口。 這項定期的資訊公開服務有助於推動台灣的科研國際化，讓國內學者能更早掌握全球各國的科學研究重點與補助動向。國科會鼓勵有志投入跨國合作的學研人員多加利用這些資訊，提前做好提案準備。透過與全球頂尖科研機構的交流合作，不僅能提升台灣在國際學術舞台上的能見度，也能為國內科技創新注入更多元的能量與視野。",
-        "en": "To promote domestic researchers' participation in international cooperation projects, the National Science and Technology Council periodically compiles and publishes funding call information gathered by overseas science divisions. Updated quarterly on its official website, this service allows Taiwanese academics to plan proposals, apply directly to foreign institutions, or join international research teams. The initiative aims to enhance Taiwan's global scientific visibility and foster cross-border academic exchanges."
+        "zh": "隨著全國二十二縣市首長就職，內政部積極協助地方落實都市發展與城鄉規劃願景。內政部國土管理署表示，內政部都市計畫委員會今年總計審決四百十三案，相較去年的一百九十案大幅增加二百二十三案，成長超過一倍。審議案件涵蓋彰化水五金田園生產聚落、淡海新市鎮民主教育園區及高雄新材料循環園區等重大建設，並完成全國一百三十七案公共設施通檢案。 內政部都委會今年透過多次專案小組會議與審議機制，充分討論並凝聚中央與地方處理共識，有效提升行政審查效率與品質。此舉不僅為整體市政發展奠定基礎，更積極推動地方產業升級並切實保障人民權益，展現中央與地方攜手合作推動城鄉永續發展的具體成果。",
+        "en": "Following the inauguration of local county magistrates and mayors, the Ministry of the Interior has actively assisted local authorities in advancing urban development. The National Land Management Agency announced that the Interior Ministry's Urban Planning Committee resolved 413 cases this year, more than doubling last year's 190 cases. Major projects included industrial parks and educational districts, alongside 137 public facility reviews. Through efficient review mechanisms and committee discussions, the ministry successfully enhanced administrative efficiency and supported local industrial growth."
       },
       "source": {
-        "id": "nstc",
-        "name": "國家科學及技術委員會",
-        "zh": "國家科學及技術委員會",
-        "en": "National Science and Technology Council",
-        "url": "https://www.nstc.gov.tw/folksonomy/detail/b07fbdb5-8748-493d-b8a4-4674cffb3282?l=CH&utm_source=rss",
-        "publishedAt": "2026-12-31T18:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "moi",
+        "name": "內政部",
+        "zh": "內政部",
+        "en": "內政部",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344187",
+        "publishedAt": "2026-12-29T12:35:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：國家科學及技術委員會（2026）〈提供相關國家徵求國際合作方案(International Call for Projects) 資訊，歡迎參用。 115年12月31日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：國家科學及技術委員會（2026）〈提供相關國家徵求國際合作方案(International Call for Projects) 資訊，歡迎參用。 115年12月31日〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": "2.16.886.101.20003.20068"
+        "attribution": "資料來源：內政部（2026）〈內政部攜手地方優化審議兼顧市政發展願景 115年內政部都委會審決413案 較114年翻倍成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20001"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -966,51 +966,51 @@
     },
     {
       "id": "2027-01-01-6",
-      "sourceIndex": 6,
-      "sourceId": "cbc",
+      "sourceIndex": 28,
+      "sourceId": "moea",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-198501-7f358-1.html",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124984",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響金融機構與市場參與者對國內外匯及衍生性金融商品交易動態的掌握，央行按月發布最新交易量統計供各界參考。",
-        "en": "Affects financial institutions and market participants monitoring foreign exchange and derivative transactions, as the central bank releases monthly trading volume statistics.",
+        "zh": "企業投資台灣熱潮持續，帶動半導體與高階製造產業發展。",
+        "en": "The investment boom in Taiwan continues, driving development in the semiconductor and high-end manufacturing sectors.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "publishedAt": "2026-12-31T15:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "中央銀行發布銀行衍生性金融商品交易量統計 掌握金融市場脈動",
-        "en": "Central Bank Releases Bank Derivatives Trading Volume Statistics to Track Market Dynamics"
+        "zh": "投資台灣三大方案累計突破3.1兆元，企業深耕布局未來",
+        "en": "Investment Taiwan Programs Exceed 3.1 Trillion NTD, Reflecting Strong Corporate Confidence"
       },
       "summary": {
-        "zh": "中央銀行公布最新銀行衍生性金融商品交易量統計數據，提供金融機構與市場分析師評估匯率與利率風險的重要參考依據。",
-        "en": "The Central Bank released its latest statistics on bank derivative transactions, providing essential reference data for financial institutions assessing exchange rate and interest rate risks."
+        "zh": "投資台灣三大方案年度成果豐碩，累計投資金額突破3.1兆元，展現企業對台灣投資環境的信心與深耕決心。",
+        "en": "The three major 'Investment Taiwan' programs have reached a cumulative investment of over 3.1 trillion NTD, showcasing corporate confidence in the local environment."
       },
       "content": {
-        "zh": "中央銀行發布了最新銀行衍生性金融商品交易量統計資料，透過按月統計與公布相關數據，幫助金融機構與市場參與者掌握國內外匯及利率衍生性商品的交易動向。衍生性金融商品在現代金融體系中扮演著規避風險與資產配置的重要角色，銀行透過這些工具協助企業客戶管理匯率波動與利率變動帶來的財務不確定性。央行持續追蹤並公開這些數據，有助於維持金融市場的透明度，並供經濟學者與政策制定者評估整體金融穩定狀況。 隨著國際金融情勢瞬息萬變，國內金融機構對衍生性商品的運用日益頻繁。央行的定期統計不僅反映了市場的活絡程度，也凸顯了台灣金融市場與國際資金流動的緊密連結。相關從業人員與投資人可透過這些數據進一步分析市場預期與資金流向，作為擬定避險策略與投資決策的重要參考依據，共同維護金融體系的穩健運行。",
-        "en": "The Central Bank released its monthly statistics on derivative transactions by domestic banks, providing transparent data for financial institutions and market participants to monitor foreign exchange and interest rate risk management. These instruments play a vital role in helping corporate clients hedge against currency and interest rate volatility. The publication of these trading volumes enhances market transparency and assists analysts in evaluating overall financial stability and capital flows in Taiwan's financial sector."
+        "zh": "2026年度「投資台灣三大方案」繳出亮眼成績單，全年新增投資金額達6,289億元，累計投資總額正式突破3.1兆元，達到3兆1,979億元。此數據反映企業對於台灣投資環境的持續看好，並以實際行動深耕台灣。近期審核通過的案件中，包含大東樹脂等企業，規劃投入半導體關鍵材料研發，並導入AI技術以提升生產效率與產品品質。這些投資案不僅創造了國內就業機會，更有效推動半導體關鍵材料的自主化，進一步強化台灣產業供應鏈的韌性與全球競爭力。",
+        "en": "The 'Investment Taiwan' programs achieved remarkable results in 2026, with 628.9 billion NTD in new investments, pushing the cumulative total past 3.1 trillion NTD to 3.1979 trillion NTD. This reflects strong corporate confidence in Taiwan's investment environment. Recent approvals include companies like Great Eastern Resins, which plans to invest in semiconductor material R&D and integrate AI to boost efficiency and quality. These investments not only create local jobs but also promote the localization of critical semiconductor materials, further strengthening the resilience and global competitiveness of Taiwan's industrial supply chain."
       },
       "source": {
-        "id": "cbc",
-        "name": "中央銀行",
-        "zh": "中央銀行",
-        "en": "中央銀行",
-        "url": "https://www.cbc.gov.tw/tw/cp-302-198501-7f358-1.html",
-        "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "moea",
+        "name": "經濟部",
+        "zh": "經濟部",
+        "en": "Ministry of Economic Affairs",
+        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124984",
+        "publishedAt": "2026-12-31T15:00:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：中央銀行（2026）〈115年11月銀行衍生性金融商品交易量統計〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：經濟部（2026）〈投資熱潮持續升溫！「投資臺灣三大方案」累計投資突破3.1兆元 115年成果再創佳績〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：中央銀行（2026）〈115年11月銀行衍生性金融商品交易量統計〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
-        "author": ""
+        "attribution": "資料來源：經濟部（2026）〈投資熱潮持續升溫！「投資臺灣三大方案」累計投資突破3.1兆元 115年成果再創佳績〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003.20007.20142"
       },
       "degraded": false,
       "fromStockpile": false,
@@ -1022,50 +1022,50 @@
     },
     {
       "id": "2027-01-01-7",
-      "sourceIndex": 8,
-      "sourceId": "boca",
+      "sourceIndex": 43,
+      "sourceId": "mohw",
       "region": "TW",
       "continent": "Asia",
       "country": "Taiwan",
-      "url": "https://www.boca.gov.tw/cp-56-8371-c6935-1.html",
+      "url": "https://www.mohw.gov.tw/cp-16-88959-1.html",
       "zone": "taiwan",
       "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "影響需要線上申換護照的台灣民眾，因內政部戶政司系統維護無法取用MyData戶籍資料，外交部有條件式線上申換護照服務暫停受理。",
-        "en": "Affects Taiwanese citizens needing online passport renewals as the Ministry of Foreign Affairs temporarily suspends its conditional online passport renewal service due to household registration system maintenance.",
+        "zh": "冷氣團來襲，民眾參加跨年活動應注意保暖，避免心血管風險。",
+        "en": "Cold air mass approaching; citizens attending New Year's Eve events should stay warm to avoid cardiovascular risks.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T17:25:00+08:00",
+      "publishedAt": "2026-12-31T14:00:00+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "配合戶政司系統維護 外交部有條件式線上申換護照服務暫停受理",
-        "en": "MOFA Temporarily Suspends Online Passport Renewal Services Due to Household Registration System Maintenance"
+        "zh": "冷氣團低溫來襲，衛福部籲跨年活動注意保暖",
+        "en": "Cold Air Mass Approaching: Ministry Urges Warmth During New Year's Eve Events"
       },
       "summary": {
-        "zh": "因內政部戶政司進行系統維護,MyData平台暫無法取用戶籍資料，外交部宣布「有條件式線上申換護照」服務暫停受理。",
-        "en": "Due to system maintenance by the Department of Household Registration, MyData is temporarily unavailable, leading MOFA to suspend its conditional online passport renewal service."
+        "zh": "跨年期間冷氣團報到，衛福部提醒民眾參加戶外活動應加強保暖，並留意心血管疾病風險，落實暖心3招。",
+        "en": "With a cold air mass arriving during New Year's Eve, the Ministry urges citizens to stay warm during outdoor events and monitor cardiovascular risks."
       },
       "content": {
-        "zh": "外交部領事事務局發布重要公告指出，配合內政部戶政司進行系統維護作業，在作業期間系統將暫停服務，導致無法於MyData平台取用相關的個人戶籍資料。因此，外交部原有的「有條件式線上申換護照」服務將暫停受理。不過，民眾若需要查詢申辦進度，或是進行收據狀態查詢及補發，相關功能仍可正常運作。外交部也提醒，系統調整期間如有急需換發護照的國人，可改由本人親自到場或委任代理人代為提出申請。 外交部表示將持續與數位發展部及內政部保持聯繫，一旦相關戶政系統提早恢復服務，將會第一時間對外公告周知。對於造成民眾申辦護照的不便，領事事務局表達歉意，並呼籲有出國計畫的民眾提前留意護照效期與申辦方式，避免因系統維護而影響既定行程。民眾若需了解詳細的替代申請流程，可參考外交部官方網站的相關說明。",
-        "en": "The Bureau of Consular Affairs of the Ministry of Foreign Affairs announced that due to system maintenance by the Department of Household Registration, personal household data cannot be retrieved through the MyData platform. Consequently, MOFA's conditional online passport renewal service is temporarily suspended. However, progress tracking and receipt inquiries remain operational. Citizens needing urgent passport renewals during this period may apply in person or through authorized agents."
+        "zh": "氣象署預報顯示，跨年夜及元旦連假期間，冷氣團與降雨將接力報到，氣溫驟降易引發血管收縮，增加心肌梗塞與腦中風風險。衛福部國民健康署特別提出「暖心3招」：第一，戶外活動應加強頭頸部保暖，穿戴帽子、圍巾並隨身攜帶溫開水；第二，年末聚餐應拒絕飲酒過量，避免加重心臟負擔；第三，返家後應注意溫差，若出現胸悶、胸痛或中風徵兆，應立即撥打119求救。請民眾在歡慶佳節之餘，務必落實自我防護，並多關心家中長者與慢性病患者。",
+        "en": "The Central Weather Administration forecasts that a cold air mass and rain will arrive during New Year's Eve and the New Year holiday, causing temperatures to drop and increasing the risk of myocardial infarction and stroke due to blood vessel constriction. The Health Promotion Administration of the Ministry of Health and Welfare suggests three tips: First, stay warm during outdoor activities by wearing hats and scarves and carrying warm water. Second, avoid excessive alcohol consumption during year-end gatherings to prevent heart strain. Third, be aware of temperature differences when returning home, and call 119 immediately if symptoms like chest pain or stroke signs occur. Please prioritize self-protection and look after elderly family members."
       },
       "source": {
-        "id": "boca",
-        "name": "外交部領事事務局",
-        "zh": "外交部領事事務局",
-        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
-        "url": "https://www.boca.gov.tw/cp-56-8371-c6935-1.html",
-        "publishedAt": "2026-12-31T17:25:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88959-1.html",
+        "publishedAt": "2026-12-31T14:00:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
-        "license": "資料來源：外交部領事事務局（2026）〈配合內政部戶政司進行系統維護作業，作業期間無法於MyData平臺取用相關戶籍資料，外交部「有條件式線上申換護照」服務將暫停受理〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：衛生福利部（2026）〈冷氣團低溫來襲 「暖心3招」備戰跨年元旦〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：外交部領事事務局（2026）〈配合內政部戶政司進行系統維護作業，作業期間無法於MyData平臺取用相關戶籍資料，外交部「有條件式線上申換護照」服務將暫停受理〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：衛生福利部（2026）〈冷氣團低溫來襲 「暖心3招」備戰跨年元旦〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1078,18 +1078,74 @@
     },
     {
       "id": "2027-01-01-8",
-      "sourceIndex": 13,
+      "sourceIndex": 14,
+      "sourceId": "dol",
+      "region": "US",
+      "continent": "North America",
+      "country": "US",
+      "url": "https://www.dol.gov/newsroom/releases/osec/osec20261228",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國推動保護白領工作免受離岸外包影響，可能導致跨國企業調整供應鏈與研發佈局，間接影響台灣科技業人才與投資。",
+        "en": "U.S. efforts to protect white-collar jobs from offshoring may lead multinational corporations to adjust their supply chains and R&D layouts, indirectly affecting Taiwan's tech talent and investment.",
+        "relevant": true
+      },
+      "taiwanScore": 2,
+      "publishedAt": "2026-12-28T20:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國勞工部支持總統川普保護美國白領工作免受離岸外包影響",
+        "en": "U.S. Department of Labor Applauds President Trump’s Action to Protect American White-Collar Jobs"
+      },
+      "summary": {
+        "zh": "美國總統川普簽署備忘錄，指示政府採取行動防止美國白領工作被外包至海外。",
+        "en": "President Trump signed a memorandum directing the administration to identify authorities to defend American white-collar jobs from offshoring."
+      },
+      "content": {
+        "zh": "美國勞工部於2026年12月28日發表聲明，對總統川普簽署的一項總統備忘錄表示支持。該備忘錄指示行政部門識別並運用現有總統權限，以保護美國白領工作免受企業離岸外包的威脅。 美國勞工部長凱斯·桑德林(Keith Sonderling)表示，長期以來美國工作機會流向海外，導致美國勞工受損。在川普政府領導下，勞工部將與商務部及經濟顧問委員會合作，審查企業外包行為，並運用所有可用工具終止此類做法，以確保美國本土就業市場的穩定與競爭力。",
+        "en": "The U.S. Department of Labor issued a statement on December 28, 2026, applauding a presidential memorandum signed by President Trump. The memorandum directs the administration to identify and utilize available presidential authorities to defend American white-collar jobs from corporate offshoring. U.S. Secretary of Labor Keith Sonderling stated that for too long, American jobs have been shipped overseas at the expense of American workers. Under the Trump administration, the Department of Labor, in partnership with the Department of Commerce and the Council of Economic Advisors, will examine corporate outsourcing practices and utilize all available tools to end this practice, aiming to ensure the stability and competitiveness of the domestic labor market."
+      },
+      "source": {
+        "id": "dol",
+        "name": "U.S. Department of Labor",
+        "zh": "美國勞工部",
+        "en": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/newsroom/releases/osec/osec20261228",
+        "publishedAt": "2026-12-28T20:00:00+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of Labor〈US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
+        "attribution": "Source: U.S. Department of Labor〈US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2027-01-01-9",
+      "sourceIndex": 15,
       "sourceId": "govuk",
       "region": "GB",
       "continent": "Europe",
-      "country": "United Kingdom",
+      "country": "GB",
       "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "none",
-        "zh": "英國非法移民管控措施屬於該國內政，與台灣無直接關聯。",
-        "en": "The UK's illegal immigration control measures are domestic affairs and have no direct link to Taiwan.",
+        "zh": "英國小船偷渡人數下降為國內移民政策議題，與台灣無直接關聯。",
+        "en": "The decline in small boat arrivals in the UK is a domestic immigration policy issue and has no direct link to Taiwan.",
         "relevant": false
       },
       "taiwanScore": 0,
@@ -1099,16 +1155,16 @@
         "en": "Health & society"
       },
       "title": {
-        "zh": "英國2026年小船偷渡人數降至6年來最低",
-        "en": "Small Boat Arrivals in the UK Hit 6-Year Low in 2026"
+        "zh": "2026年英國小船非法移民抵達人數創6年新低",
+        "en": "2026 Wraps with the Lowest Small Boat Arrivals in 6 Years"
       },
       "summary": {
-        "zh": "英國內政部數據顯示,2026年非法小船入境人數較2025年下降38%,創下6年來新低。",
-        "en": "UK Home Office data shows a 38% decrease in small boat arrivals in 2026 compared to 2025, marking the lowest level in six years."
+        "zh": "英國內政部數據顯示,2026年經由小船抵達英國的移民人數較2025年下降38%。",
+        "en": "UK Home Office data shows that migrant arrivals via small boats fell by 38% in 2026 compared to 2025, the lowest level in 6 years."
       },
       "content": {
-        "zh": "英國政府於2026年12月31日發布報告指出,2026年經由小船非法入境英國的移民人數，較2025年大幅下降38%。這是自2020年以來，該數據首次出現顯著回落，並創下過去6年來的最低紀錄。 英國內政大臣將此成果歸功於新成立的法英海上戰術小組，該單位透過加強邊境巡邏與情報共享，有效遏止了非法偷渡活動。政府表示，這項數據顯示邊境管控策略已見成效，未來將持續與法國合作，打擊人口販運網絡，並進一步強化英國邊境的安全防禦能力。",
-        "en": "The UK government reported on December 31, 2026, that the number of migrants arriving in the UK via small boats fell by 38% in 2026 compared to 2025. This marks the lowest level of small boat arrivals in six years. The Home Secretary attributed this success to the newly established French maritime tactics unit, which has enhanced border patrols and intelligence sharing to deter illegal crossings. The government stated that these figures demonstrate the effectiveness of current border control strategies. Moving forward, the UK intends to continue its collaboration with France to dismantle human trafficking networks and further strengthen the security of its borders."
+        "zh": "英國政府於2026年12月31日發布統計數據，指出2026年經由小船非法抵達英國的移民人數，較2025年大幅下降38%。這是過去6年來的最低紀錄，顯示英國政府在邊境管控與移民政策上的調整已見成效。 內政大臣同時宣布了一項新的法國海事戰術單位，旨在進一步加強英法兩國在英吉利海峽的合作，以打擊非法人口走私活動。該數據被視為英國政府在處理移民問題上的重要里程碑，並將持續作為未來邊境安全政策的參考依據。",
+        "en": "The UK government released statistics on December 31, 2026, indicating that the number of migrants arriving in the UK via small boats fell by 38% in 2026 compared to 2025. This represents the lowest level in 6 years, suggesting that the UK government's adjustments to border control and immigration policies have been effective. The Home Secretary also unveiled a new French maritime tactics unit, aimed at further strengthening cooperation between the UK and France in the English Channel to combat illegal human trafficking. These figures are considered a significant milestone for the UK government in addressing immigration issues and will serve as a reference for future border security policies."
       },
       "source": {
         "id": "govuk",
@@ -1117,7 +1173,7 @@
         "en": "United Kingdom Government",
         "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
         "publishedAt": "2026-12-31T21:33:16+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "Source: GOV.UK〈2026 wraps with the lowest small boat arrivals in 6 years〉, Open Government Licence v3.0; summarised by TransBrief",
         "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
@@ -1133,206 +1189,38 @@
       }
     },
     {
-      "id": "2027-01-01-9",
-      "sourceIndex": 17,
-      "sourceId": "dol",
+      "id": "2027-01-01-10",
+      "sourceIndex": 4,
+      "sourceId": "state_dept",
       "region": "US",
       "continent": "North America",
-      "country": "United States",
-      "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231",
-      "zone": "international",
-      "importance": 3,
-      "impact": {
-        "kind": "indirect",
-        "zh": "美國失業救濟金申請人數反映美國勞動力市場狀況，間接影響全球經濟景氣與台灣出口需求。",
-        "en": "U.S. unemployment insurance claims reflect the state of the U.S. labor market, indirectly affecting global economic conditions and Taiwan's export demand.",
-        "relevant": true
-      },
-      "taiwanScore": 1,
-      "publishedAt": "2026-12-31T20:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "美國勞工部發布最新失業救濟金申請報告",
-        "en": "U.S. Department of Labor Releases Weekly Unemployment Insurance Claims Report"
-      },
-      "summary": {
-        "zh": "美國截至12月26日當週，初次申請失業救濟金人數為18.8萬人，較前一週增加6,000人。",
-        "en": "For the week ending December 26, initial seasonally adjusted unemployment claims in the U.S. were 188,000, an increase of 6,000 from the previous week."
-      },
-      "content": {
-        "zh": "美國勞工部於2026年12月31日發布最新失業保險週報。數據顯示，截至12月26日當週，經季節性調整後的初次申請失業救濟金人數為18.8萬人，較前一週修正後的數據增加了6,000人。前一週的數據由原先的18.1萬人上修至18.2萬人。 此外,4週移動平均值為18.625萬人，較前一週未修正的平均值18.45萬人增加了1,750人。這份報告反映了美國勞動力市場在年底期間的波動情況，經濟學家將持續關注這些數據，以評估美國整體經濟的韌性與就業市場的穩定性。",
-        "en": "The U.S. Department of Labor released its weekly unemployment insurance report on December 31, 2026. For the week ending December 26, the seasonally adjusted figure for initial unemployment claims was 188,000, an increase of 6,000 from the previous week's revised level. The previous week's level was revised upward from 181,000 to 182,000. The 4-week moving average was 186,250, an increase of 1,750 from the previous week's unrevised average of 184,500. This report reflects fluctuations in the U.S. labor market toward the end of the year. Economists will continue to monitor these figures to assess the resilience of the U.S. economy and the stability of the labor market."
-      },
-      "source": {
-        "id": "dol",
-        "name": "U.S. Department of Labor",
-        "zh": "美國勞工部",
-        "en": "U.S. Department of Labor",
-        "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231",
-        "publishedAt": "2026-12-31T20:00:00+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
-        "status": "verified",
-        "license": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-        "licenseUrl": "https://www.dol.gov/general/aboutdol/copyright",
-        "attribution": "Source: U.S. Department of Labor〈Unemployment Insurance Weekly Claims Report〉; summarised by TransBrief, not endorsed by U.S. Department of Labor",
-        "author": ""
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2027-01-01-10",
-      "sourceIndex": 12,
-      "sourceId": "global_voices",
-      "region": "GLOBAL",
-      "continent": "Asia",
-      "country": "Nepal",
-      "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+      "country": "US",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
       "zone": "international",
       "importance": 2,
       "impact": {
         "kind": "none",
-        "zh": "尼泊爾文學推廣與文化保存屬於該國文化發展，與台灣無直接關聯。",
-        "en": "The promotion of Nepali literature and cultural preservation is a matter of Nepal's cultural development and has no direct link to Taiwan.",
+        "zh": "此為美國國務院內部人事任命，不涉及對台政策變動或直接經濟影響。",
+        "en": "This is an internal personnel appointment within the U.S. State Department and does not involve changes to Taiwan policy or direct economic impact.",
         "relevant": false
       },
       "taiwanScore": 0,
-      "publishedAt": "2027-01-01T04:36:11+08:00",
-      "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
-      },
-      "title": {
-        "zh": "尼泊爾作家普拉賽的文學傳承之旅",
-        "en": "Narendra Raj Prasai’s Journey Through Nepali Literature"
-      },
-      "summary": {
-        "zh": "專訪尼泊爾作家普拉賽，探討其在保存尼泊爾文學遺產與推動國際認可方面的努力。",
-        "en": "An interview with prominent Nepali writer Narendra Raj Prasai on his efforts to preserve Nepal's literary heritage and promote international recognition."
-      },
-      "content": {
-        "zh": "全球之聲(Global Voices)於2027年1月1日刊登對尼泊爾著名作家、傳記作者及文化組織者納倫德拉·拉傑·普拉賽(Narendra Raj Prasai)的專訪。普拉賽長期致力於尼泊爾文學遺產的保存與推廣，並積極尋求提升尼泊爾文學在國際舞台上的能見度。 在訪談中，普拉賽分享了他對尼泊爾文化認同的看法，並強調文學在塑造國家未來與傳承歷史記憶中的關鍵作用。他認為，透過系統性的文化整理與國際交流，尼泊爾豐富的文學傳統能夠跨越國界，與全球讀者產生共鳴，進而促進不同文化間的理解與對話。",
-        "en": "Global Voices published an interview on January 1, 2027, with Narendra Raj Prasai, a prominent Nepali writer, biographer, and cultural organizer. Prasai has long been dedicated to the preservation and promotion of Nepal's literary heritage and is actively seeking to enhance the international visibility of Nepali literature. In the interview, Prasai shares his perspectives on Nepali cultural identity and emphasizes the critical role of literature in shaping the nation's future and preserving historical memory. He believes that through systematic cultural documentation and international exchange, Nepal's rich literary traditions can transcend borders, resonate with global readers, and foster understanding and dialogue between different cultures."
-      },
-      "source": {
-        "id": "global_voices",
-        "name": "Global Voices",
-        "zh": "全球之聲",
-        "en": "Global Voices",
-        "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
-        "publishedAt": "2027-01-01T04:36:11+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
-        "status": "verified",
-        "license": "來源：Sangita Swechcha／Global Voices〈Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature〉，CC BY 3.0，經摘要改寫",
-        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-        "attribution": "來源：Sangita Swechcha／Global Voices〈Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature〉，CC BY 3.0，經摘要改寫",
-        "author": "Sangita Swechcha"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2027-01-01-11",
-      "sourceIndex": 24,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
-      "zone": "international",
-      "importance": 4,
-      "impact": {
-        "kind": "indirect",
-        "zh": "美國與加拿大討論區域安全與經濟挑戰，間接影響北美供應鏈穩定，台灣企業在北美布局需關注相關政策走向。",
-        "en": "U.S.-Canada discussions on regional security and economic challenges indirectly affect North American supply chain stability, requiring Taiwanese firms with North American operations to monitor policy shifts.",
-        "relevant": true
-      },
-      "taiwanScore": 1,
-      "publishedAt": "2026-12-31T01:48:36+08:00",
-      "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
-      },
-      "title": {
-        "zh": "美國國務卿魯比歐與加拿大外長安南通話",
-        "en": "Secretary of State Rubio Holds Call with Canadian Foreign Minister Anand"
-      },
-      "summary": {
-        "zh": "美國國務卿魯比歐與加拿大外長安南進行通話，討論西半球的安全、經濟挑戰及古巴改革議題。",
-        "en": "Secretary of State Marco Rubio and Canadian Foreign Minister Anita Anand discussed hemispheric security and economic challenges."
-      },
-      "content": {
-        "zh": "美國國務卿魯比歐(Marco Rubio)於2026年12月30日與加拿大外交部長安南(Anita Anand)進行通話。雙方就西半球的安全、經濟及區域挑戰進行了深入討論。魯比歐在對話中強調，古巴必須進行立即且顯著的改革，並重申美國有義務保護國民免受直接國家安全威脅。 此次通話顯示美加兩國在區域安全議題上的緊密協調。作為北美最重要的戰略夥伴，美加雙方在經濟整合與安全防禦上的合作，對於維持西半球穩定至關重要。雙方同意持續就共同關切的議題保持溝通，以應對日益複雜的國際局勢與區域性經濟壓力。",
-        "en": "U.S. Secretary of State Marco Rubio held a call with Canadian Minister of Foreign Affairs Anita Anand on December 30, 2026. The two officials discussed security, economic, and regional challenges within the hemisphere. Secretary Rubio emphasized the need for immediate and significant reforms in Cuba and reaffirmed the U.S. obligation to protect Americans from direct national security threats.\n\nThis call highlights the close coordination between the U.S. and Canada on regional security issues. As key strategic partners in North America, their cooperation on economic integration and defense is vital for maintaining stability in the hemisphere. Both sides agreed to maintain ongoing communication regarding shared concerns to address complex international situations and regional economic pressures."
-      },
-      "source": {
-        "id": "state_dept",
-        "name": "U.S. Department of State",
-        "zh": "美國國務院",
-        "en": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
-        "publishedAt": "2026-12-31T01:48:36+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
-        "status": "verified",
-        "license": "Source: U.S. Department of State〈Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-        "licenseUrl": "https://www.state.gov/copyright-information",
-        "attribution": "Source: U.S. Department of State〈Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand〉; summarised by TransBrief, not endorsed by U.S. Department of State",
-        "author": "Office of the Spokesman"
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    {
-      "id": "2027-01-01-12",
-      "sourceIndex": 16,
-      "sourceId": "state_dept",
-      "region": "US",
-      "continent": "North America",
-      "country": "美國",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
-      "zone": "international",
-      "importance": 3,
-      "impact": {
-        "kind": "indirect",
-        "zh": "美國國務院政策規劃處人事更迭將間接影響美中台三邊外交與印太安全戰略論述，透過外交政策報告與智庫對話管道傳導，對我國整體外交布局具參考價值。",
-        "en": "Changes in the leadership of the U.S. State Department's Policy Planning Staff will indirectly influence U.S.-China-Taiwan trilateral diplomatic and Indo-Pacific security strategy discourses, transmitted via policy reports and think-tank dialogues.",
-        "relevant": true
-      },
-      "taiwanScore": 1,
       "publishedAt": "2026-12-31T03:56:44+08:00",
       "category": {
         "zh": "安全與外交",
         "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國國務院任命政策規劃處新處長",
-        "en": "U.S. Department of State Appoints New Policy Planning Director"
+        "zh": "美國國務院任命政策規劃主任",
+        "en": "Appointment of Jay Mens as Director of Policy Planning"
       },
       "summary": {
-        "zh": "美國國務院宣布由傑伊·門斯接任政策規劃處處長，該部門主要負責為國務卿提供核心政策分析與戰略建議。",
-        "en": "The U.S. State Department announced the appointment of Jay Mens as Director of Policy Planning to oversee strategic analysis for the Secretary of State."
+        "zh": "美國國務院宣布任命傑·門斯為政策規劃主任，負責為國務卿提供政策分析與建議。",
+        "en": "The U.S. Department of State announced the appointment of Jay Mens as Director of Policy Planning to oversee policy analysis and advice."
       },
       "content": {
-        "zh": "美國國務院於日前發布官方人事公告，正式任命傑伊·門斯(Jay Mens)擔任政策規劃處處長職務。此一重要職位負責監督政策規劃辦公室，主要任務在於為美國國務卿提供全方位的政策分析與長期戰略建議。新任處長門斯具備豐富的民間企業與學術背景，先前曾參與政策規劃幕僚工作並擔任國務院高級顧問幕僚，其上任預料將延續美國對外戰略布局。 外交觀察家指出，政策規劃處作為美國外交政策的智庫核心，其人事異動往往反映出美國政府在因應全球與區域安全挑戰時的優先次序。隨著印太地區地緣政治情勢持續演變，該部門未來的政策綱領與報告，將持續牽動美國對外同盟關係以及亞太地區的穩定走向，備受國際社會關注。",
-        "en": "The United States Department of State has officially announced the appointment of Jay Mens as the new Director of Policy Planning. In this capacity, Mens will oversee the policy planning office, which serves as a primary source of internal policy analysis and strategic advice for the Secretary of State. Mens brings extensive experience from both the private sector and academic fields, having previously served on the policy planning staff.\n\nObservers note that the Policy Planning Staff acts as an intellectual engine for American diplomacy. As global geopolitical challenges continue to evolve in the Indo-Pacific and other regions, the strategic assessments and policy recommendations generated by this office will remain critical in shaping United States foreign policy directions and international alliances in the coming years."
+        "zh": "美國國務院於2026年12月30日正式宣布，任命傑·門斯(Jay Mens)擔任政策規劃主任一職。門斯將負責領導政策規劃辦公室，該機構是國務卿進行外交政策分析與戰略規劃的核心智庫。門斯擁有豐富的私人企業與學術界背景，此前曾任職於政策規劃團隊，並擔任過國務院參事幕僚。 此次任命顯示國務院希望透過引入外部專業人才，強化外交政策的靈活性與前瞻性。門斯將協助國務卿制定應對全球挑戰的長期戰略，並確保美國外交政策在複雜的國際環境中保持連貫性與有效性。",
+        "en": "The U.S. Department of State announced on December 30, 2026, the appointment of Jay Mens as the Director of Policy Planning. In this capacity, Mens will lead the Office of Policy Planning, which serves as a primary source of strategic policy analysis and advice for the Secretary of State. Mens brings extensive experience from both the private sector and academia, having previously served on the Policy Planning staff and as a staffer to the Counselor of the Department. This appointment reflects the State Department's effort to integrate external expertise into its strategic framework, aiming to enhance the agility and foresight of U.S. foreign policy in addressing complex global challenges."
       },
       "source": {
         "id": "state_dept",
@@ -1341,7 +1229,7 @@
         "en": "U.S. Department of State",
         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
         "publishedAt": "2026-12-31T03:56:44+08:00",
-        "accessedAt": "2027-01-01T06:14:43+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
         "status": "verified",
         "license": "Source: U.S. Department of State〈Appointment of Jay Mens as Director of Policy Planning〉; summarised by TransBrief, not endorsed by U.S. Department of State",
         "licenseUrl": "https://www.state.gov/copyright-information",
@@ -1355,33 +1243,145 @@
         "verified": true,
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
       }
+    },
+    {
+      "id": "2027-01-01-11",
+      "sourceIndex": 23,
+      "sourceId": "beehive",
+      "region": "NZ",
+      "continent": "Oceania",
+      "country": "NZ",
+      "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國對紐西蘭羊肉加徵關稅，顯示美國貿易保護主義抬頭，可能間接影響台灣農產品出口美國的關稅談判環境。",
+        "en": "The U.S. imposition of tariffs on New Zealand lamb signals rising protectionism, which may indirectly affect the environment for Taiwan's agricultural exports to the U.S.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-24T08:11:16+08:00",
+      "category": {
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
+      },
+      "title": {
+        "zh": "紐西蘭貿易部長對美國羊肉關稅表示失望",
+        "en": "New Zealand Trade Minister Expresses Disappointment Over U.S. Lamb Tariffs"
+      },
+      "summary": {
+        "zh": "紐西蘭貿易部長麥克雷批評美國國際貿易委員會對紐西蘭羊肉加徵關稅的建議。",
+        "en": "Trade and Investment Minister Todd McClay criticized the U.S. International Trade Commission's recommendation to impose tariffs on New Zealand lamb."
+      },
+      "content": {
+        "zh": "紐西蘭貿易與投資部長麥克雷於2026年12月24日發表聲明，對美國國際貿易委員會建議對紐西蘭羊肉加徵關稅表示失望。麥克雷指出，紐西蘭在2025年向美國出口約30000噸羊肉，其中約三分之二的出口量不會受到影響，但其餘部分將面臨約9.5%的額外關稅，這是在現有12.5%關稅基礎上的進一步增加。他強調，紐西蘭的羊肉出口並未對美國本土產業造成損害，反而有助於提升美國市場對高品質羊肉的消費需求。麥克雷警告，提高關稅不僅會損害紐西蘭農民的利益，還會推高美國消費者的購買價格，呼籲美方重新評估此項貿易限制措施。",
+        "en": "New Zealand Minister for Trade and Investment Todd McClay issued a statement on December 24, 2026, expressing disappointment regarding the U.S. International Trade Commission's recommendation to impose tariffs on New Zealand lamb. McClay noted that while two-thirds of New Zealand's 30,000-tonne export volume to the U.S. in 2025 would remain unaffected, the remainder would face a 9.5% tariff increase on top of the existing 12.5% duty. He argued that New Zealand exports have successfully grown consumer demand for high-quality lamb in the U.S. market without harming domestic producers. McClay warned that these higher tariffs would negatively impact New Zealand farmers and increase costs for American shoppers, urging a reconsideration of the trade barriers."
+      },
+      "source": {
+        "id": "beehive",
+        "name": "Beehive (New Zealand Government)",
+        "zh": "紐西蘭政府",
+        "en": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/statement-trade-and-investment-minister-todd-mcclay-us-lamb-tariffs",
+        "publishedAt": "2026-12-24T08:11:16+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
+        "status": "verified",
+        "license": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "licenseUrl": "https://www.beehive.govt.nz/copyright",
+        "attribution": "Source: Beehive, New Zealand Government〈Statement from Trade and Investment Minister Todd McClay on US lamb tariffs〉; summarised by TransBrief",
+        "author": "beehive.govt.nz"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    {
+      "id": "2027-01-01-12",
+      "sourceIndex": 3,
+      "sourceId": "nasa",
+      "region": "US",
+      "continent": "North America",
+      "country": "美國",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國太空總署推進阿提米絲三號登月任務，有助於帶動全球太空科技與精密製造供應鏈的需求，台灣相關航太零組件供應商可能間接獲得技術合作或訂單機會。",
+        "en": "NASA advancing the Artemis III moon mission drives global demand for space technology and precision manufacturing, potentially providing indirect supply chain and partnership opportunities for Taiwanese aerospace component suppliers.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-31T23:38:20+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "美國太空總署推進登月火箭總裝與發射整備",
+        "en": "NASA Rolls Out Artemis III Rocket for Moon Mission Preparations"
+      },
+      "summary": {
+        "zh": "美國太空總署的阿提米絲三號載人登月任務火箭核心與固態推進器已完成組合，並自組裝大樓運往甘迺迪太空中心發射複合體。",
+        "en": "NASA has completed the short stack configuration of the Artemis III Space Launch System rocket, rolling it out to Launch Complex 39B at the Kennedy Space Center."
+      },
+      "content": {
+        "zh": "美國太空總署(NASA)針對阿提米絲三號(Artemis III)載人登月任務進行實質硬體推進，其太空發射系統(SLS)火箭在佛羅里達州甘迺迪太空中心完成核心級與固態火箭推進器的短期堆疊配置。該火箭已順利由車輛組裝大樓運出，移至39B發射複合體進行後續測試與整備作業。此舉象徵美國重返月球計畫持續推進，將對全球航太技術研發與深空探測產生深遠影響，吸引國際社會高度關注。",
+        "en": "NASA has advanced its lunar exploration goals by rolling out the Artemis III Space Launch System rocket in its short stack configuration from the Vehicle Assembly Building to Launch Complex 39B at the Kennedy Space Center in Florida. The configuration comprises the core stage and twin solid rocket boosters, marking a critical milestone in preparations for upcoming crewed missions to the lunar surface. International space agencies and aerospace manufacturers are closely monitoring the progress as the program moves toward integrated testing."
+      },
+      "source": {
+        "id": "nasa",
+        "name": "NASA",
+        "zh": "美國國家航空暨太空總署",
+        "en": "National Aeronautics and Space Administration",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "publishedAt": "2026-12-31T23:38:20+08:00",
+        "accessedAt": "2027-01-01T11:38:49+08:00",
+        "status": "verified",
+        "license": "Source: NASA〈Artemis III SLS Short Stack Rolls Out〉; summarised by TransBrief, not endorsed by NASA",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "attribution": "Source: NASA〈Artemis III SLS Short Stack Rolls Out〉; summarised by TransBrief, not endorsed by NASA",
+        "author": "HQ Web Team"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】「元旦連假國道疏運上路，高公局嚴禁車輛臨停觀賞跨年煙火」影響區域安全與供應鏈風險，（高速公路局預估元旦連假將湧現車潮，呼籲用路人切勿為觀賞跨年煙火在國道上減速或路肩逗留，違者將依法重罰。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "energy": "【無直接關聯】本版沒有能源與物價主題新聞，因此沒有傳導路徑，對台灣無直接影響。",
-    "finance": "【間接影響】「交通部次長林國顯視察元旦連假疏運，呼籲旅客留意天候行程」涉及貿易與市場動向，（交通部次長林國顯前往松山機場關心元旦連假疏運，民航局已整備應變計畫並協調航空公司視狀況加開班機。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "tech": "【間接影響】「國科會提供國際合作方案徵求資訊 鼓勵國內學人積極參與跨國研發」關係到科技與供應鏈布局，（國科會透過駐外科技組定期蒐集並彙整國際合作方案徵案資訊，於網站提供最新彙整訊息，方便國內學人規劃提案與加入國外團隊。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
-    "conclusion": "綜合評估本日國際新聞，美國國務院人事與太空總署火箭進度透過外交與航太供應鏈對台灣產生間接外溢效果，其餘社會與歐洲地區新聞對我國無直接衝擊。"
+    "security": "【間接影響】「冷氣團低溫來襲，衛福部籲跨年活動注意保暖」影響區域安全與供應鏈風險，（跨年期間冷氣團報到，衛福部提醒民眾參加戶外活動應加強保暖，並留意心血管疾病風險，落實暖心3招。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "energy": "【間接影響】「台灣中油公布1月天然氣價格 民生與工業用戶維持不調漲」與能源供應和物價有關，（台灣中油考量整體經濟情勢及配合穩定物價政策，宣布1月民生及工業用戶天然氣價格不予調漲。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "finance": "【間接影響】「交通部次長林國顯視察元旦連假疏運 呼籲旅客留意天候與航班動態」涉及貿易與市場動向，（交通部次長林國顯前往松山機場視察元旦連假疏運，呼籲民眾注意氣象與航班資訊並做好行程規劃。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "tech": "【間接影響】「投資台灣三大方案累計突破3.1兆元，企業深耕布局未來」關係到科技與供應鏈布局，（投資台灣三大方案年度成果豐碩，累計投資金額突破3.1兆元，展現企業對台灣投資環境的信心與深耕決心。）後續可能透過國際市場與供應鏈傳導到台灣，實際影響程度請以原始來源的最新說明為準。",
+    "conclusion": "總結而言，今日國際新聞多屬美國與歐洲各國的常態性經濟數據公布、太空計畫推進以及區域食品與消費品安全行政監管，對台灣的實質影響主要集中於總體經濟環境與高科技供應鏈的間接連動。"
   },
   "taiwanImpactEn": {
-    "security": "[Indirect impact] This edition's story \"Highways Bureau Bans Stopping on Freeways for New Year Fireworks\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "energy": "[No direct link] This edition has no story on this topic, so there is no direct impact on Taiwan.",
-    "finance": "[Indirect impact] This edition's story \"MOTC Inspects New Year Transport Operations and Advises Travelers\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "tech": "[Indirect impact] This edition's story \"NSTC Provides International Project Call Information to Encourage Cross-Border Research Collaboration\" is the one to watch for Taiwan; follow the original source for the latest developments.",
-    "conclusion": "In summary, U.S. diplomatic personnel updates and aerospace developments generate indirect spillover effects on Taiwan via diplomatic and supply chain channels, while other international stories bear no direct impact."
+    "security": "[Indirect impact] This edition's story \"Cold Air Mass Approaching: Ministry Urges Warmth During New Year's Eve Events\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "energy": "[Indirect impact] This edition's story \"CPC Taiwan Announces January Natural Gas Prices Will Remain Unchanged\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "finance": "[Indirect impact] This edition's story \"MOTC Deputy Minister Inspects New Year Holiday Transport, Urges Travelers to Watch Weather\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "tech": "[Indirect impact] This edition's story \"Investment Taiwan Programs Exceed 3.1 Trillion NTD, Reflecting Strong Corporate Confidence\" is the one to watch for Taiwan; follow the original source for the latest developments.",
+    "conclusion": "In conclusion, current international reports primarily encompass U.S. macroeconomic indicators, space exploration milestones, and European administrative product safety recalls, generating limited indirect linkages to Taiwan's financial and technological sectors without direct disruptions."
   },
   "degradedUsed": false,
   "degradedCount": 0,
   "degradedNote": "",
   "editionRecord": {
     "date": "2027-01-01",
-    "slot": "07:00",
-    "updatedAt": "2027-01-01T06:14:43+08:00",
-    "sourceOk": 41,
-    "sourceTotal": 42,
-    "poolTaiwan": 21,
-    "poolInternational": 21,
+    "slot": "12:00",
+    "updatedAt": "2027-01-01T11:38:49+08:00",
+    "sourceOk": 0,
+    "sourceTotal": 0,
+    "poolTaiwan": 43,
+    "poolInternational": 102,
     "selectedTaiwan": 7,
     "selectedInternational": 5,
     "selectedTotal": 12,
@@ -1390,12 +1390,12 @@
     "generationMode": "normal",
     "degradedCount": 0,
     "fallbackCount": 0,
-    "geminiCalls": 6,
+    "geminiCalls": 9,
     "gemini429": 0,
     "gemini503": 0,
-    "durationSeconds": 168.3,
-    "duplicatesBlocked": 236,
-    "eventUpdates": 1,
+    "durationSeconds": 97.6,
+    "duplicatesBlocked": 0,
+    "eventUpdates": 0,
     "linksOk": 12,
     "linksTotal": 12,
     "summaryQuality": "未抽查",
@@ -1414,7 +1414,7 @@
     "reason": ""
   },
   "quota": {
-    "geminiCalls": 6,
+    "geminiCalls": 9,
     "errors429": 0,
     "errors503": 0,
     "retryCapPerStory": 2,
@@ -1458,5 +1458,5 @@
   "stockpileUsed": 0,
   "stockpileStoryIds": [],
   "fallbackNote": "本版 12 則新聞均為本次時段新抓取並通過完整驗證，未以歷史舊稿補位。",
-  "dailyTrialReport": "# TransBrief 試運日報 2027-01-01\n\n- 版次：1 版，成功發布 1 版，保留上一版 0 版\n- 生成模式：normal 1 版；降級則數合計 0\n- Gemini：呼叫 6 次，429 共 0 次，503 共 0 次\n- 跨版重複擋下 236 則，事件更新放行 1 則\n\n| 版次 | 來源成功 | 候選池 台/國 | 選出 台/國 | 模式 | 降級 | 連結 | 耗時秒 |\n|---|---|---|---|---|---|---|---|\n| 07:00 | 41/42 | 21/21 | 7/5 | normal | 0 | 12/12 | 168.3 |\n\n## 問題\n- 無記錄問題（品質/手機/語音抽查狀態見每版記錄）\n\n## 抽查狀態\n- 07:00：摘要品質 未抽查；手機版 未驗證；語音 未驗證\n"
+  "dailyTrialReport": "# TransBrief 試運日報 2027-01-01\n\n- 版次：2 版，成功發布 2 版，保留上一版 0 版\n- 生成模式：normal 2 版；降級則數合計 0\n- Gemini：呼叫 15 次，429 共 0 次，503 共 0 次\n- 跨版重複擋下 236 則，事件更新放行 1 則\n\n| 版次 | 來源成功 | 候選池 台/國 | 選出 台/國 | 模式 | 降級 | 連結 | 耗時秒 |\n|---|---|---|---|---|---|---|---|\n| 07:00 | 41/42 | 21/21 | 7/5 | normal | 0 | 12/12 | 168.3 |\n| 12:00 | 0/0 | 43/102 | 7/5 | normal | 0 | 12/12 | 97.6 |\n\n## 問題\n- 無記錄問題（品質/手機/語音抽查狀態見每版記錄）\n\n## 抽查狀態\n- 07:00：摘要品質 未抽查；手機版 未驗證；語音 未驗證\n- 12:00：摘要品質 未抽查；手機版 未驗證；語音 未驗證\n"
 }
