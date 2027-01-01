@@ -14,7 +14,9 @@
   安全與外交、氣候與災害不存：戰事進展與災害警報幾小時就過期。
 - 標題或摘要出現時效詞（今天/即時/快訊/警報/收盤…）一律不存，
   避免把「今天發生」的新聞過幾天當新消息出刊。
-- 保存期限 7 天（自抓取日算起）：到期自動淘汰，永不使用。
+- 保存期限 7 天（自原文發布日 publishedAt 算起，2026-12-31 定案改錨）：
+  到期自動淘汰，永不使用；無 publishedAt 的條目不入庫、已入庫者
+  視為不可信淘汰——避免重抓／沿用把舊聞的保存期洗白。
 - 庫存稿用過即標記 used，永不重複出刊；出刊前照常過跨版去重、
   每區來源/分類上限與全部發布門檻（呼叫端負責，本模組只選稿）。
 
@@ -23,12 +25,14 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import re
+from pathlib import Path
 from typing import Any, Callable
 
 import edition_ops
 
-MAX_AGE_DAYS = 7          # 庫存保存上限（天，自 fetchedAt 起算）
+MAX_AGE_DAYS = 7          # 庫存保存上限（天，自 publishedAt 起算）
 MAX_ENTRIES = 60          # 庫存總量上限，超過時先淘汰最舊的未用稿
 MAX_INJECT_PER_ZONE = 6   # 單版單區最多注入幾則庫存候選（避免無謂膨脹）
 
@@ -41,7 +45,10 @@ _TIME_SENSITIVE_RE = re.compile(
     r"即時|快訊|最新消息|警報|特報|警戒|發布.*?(?:颱風|地震|豪雨)|"
     r"收盤|盤中|開盤|"
     r"\btoday\b|\byesterday\b|\btomorrow\b|\bbreaking\b|\bjust in\b|"
-    r"\bthis week\b|\btonight\b",
+    r"\bthis week\b|\btonight\b|\bwarns?\b|\bwarned\b|\bwarnings?\b|"
+    # live 只擋直播/即時更新型態（live coverage、live updates、live:），
+    # 一般動詞用法（people live longer）不擋——三方審查 F9 收緊。
+    r"\blive\s+(?:updates?|blog|coverage|stream(?:ing)?)\b|\blive\s*:",
     re.I,
 )
 
@@ -111,19 +118,80 @@ def _parse_date(value: str):
 
 
 def purge_expired(entries: list[dict[str, Any]], today: str) -> list[dict[str, Any]]:
-    """淘汰抓取日超過 MAX_AGE_DAYS 天的條目（用過的也一併清掉）。"""
+    """淘汰原文發布日超過 MAX_AGE_DAYS 天的條目（用過的也一併清掉）。
+
+    保存期錨點是 publishedAt（2026-12-31 定案改錨）：重抓、沿用
+    （carried_over）或重新入庫都改不了原文發布日，洗不白保存期。
+    無 publishedAt 的條目視為不可信，淘汰。
+    """
     today_d = _parse_date(today)
     if today_d is None:
         return list(entries)
     kept = []
     for e in entries:
-        fetched = _parse_date(str(e.get("fetchedAt") or ""))
-        if fetched is None:
-            continue  # 無抓取日期的條目視為不可信，淘汰
-        if (today_d - fetched).days > MAX_AGE_DAYS:
+        published = _parse_date(str(e.get("publishedAt") or ""))
+        if published is None:
+            continue  # 無發布日期的條目視為不可信，淘汰
+        if (today_d - published).days > MAX_AGE_DAYS:
             continue
         kept.append(e)
     return kept
+
+
+def _unique_stamp() -> str:
+    """毫秒級時間戳（壞檔備份檔名用，避免同秒兩次改名相撞）。"""
+    import datetime as dt
+    now = dt.datetime.now()
+    return now.strftime("%Y%m%d-%H%M%S") + f"-{now.microsecond // 1000:03d}"
+
+
+def load_entries(path: str | Path, *, stamp: str = "") -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """讀庫存檔，回傳 (條目, 狀態)。
+
+    狀態：{"corrupt": bool, "io_error": bool, "backup": str}（三方審查
+    F1/F7 分級）：
+    - 檔案不存在（FileNotFoundError）：([], 全 False)——首次建檔由
+      呼叫端寫 [] 處理，屬正常。
+    - 其他 OSError（權限/IO）：([], io_error=True)——環境異常，呼叫端
+      比照壞檔中止本輪／跳過寫回，不可當成「庫存是空的」。
+    - 壞檔（解碼失敗含截斷多位元組字元的 UnicodeDecodeError、JSON
+      解析失敗、格式不是 list）：把原檔改名備份為
+      stockpile.corrupt-<時間戳>.json 留證，回傳 ([], corrupt=True)；
+      呼叫端必須中止本輪入庫、絕不可寫空檔覆蓋（2026-12-31 定案）。
+    """
+    p = Path(path)
+    status: dict[str, Any] = {"corrupt": False, "io_error": False, "backup": ""}
+    corrupt = False
+    data: Any = None
+    try:
+        raw = p.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return [], status
+    except UnicodeDecodeError:
+        # 檔案被截斷在多位元組字元中間等：解碼失敗視同壞檔留證，
+        # 不能讓它以 ValueError 之姿逃出壞檔流程（審查 F1）。
+        corrupt = True
+    except OSError:
+        status["io_error"] = True
+        return [], status
+    if not corrupt:
+        try:
+            data = json.loads(raw)
+            if not isinstance(data, list):
+                raise ValueError("stockpile root is not a list")
+        except (json.JSONDecodeError, ValueError):
+            corrupt = True
+    if corrupt:
+        ts = stamp or _unique_stamp()
+        backup = p.with_name(f"stockpile.corrupt-{ts}.json")
+        try:
+            p.replace(backup)
+            status["backup"] = str(backup)
+        except OSError:
+            status["backup"] = ""
+        status["corrupt"] = True
+        return [], status
+    return [e for e in data if isinstance(e, dict)], status
 
 
 def deposit(entries: list[dict[str, Any]],
@@ -145,22 +213,63 @@ def deposit(entries: list[dict[str, Any]],
         added += 1
     while len(out) > MAX_ENTRIES:
         # 先淘汰最舊的未用稿；全都用過才淘汰最舊的已用稿（僅作紀錄）。
+        # 「最舊」以解析後的 publishedAt 時刻判定（審查 F10）。
         unused = [e for e in out if not e.get("usedAt")]
-        victim = min(unused or out, key=lambda e: str(e.get("fetchedAt") or ""))
+        victim = min(unused or out,
+                     key=lambda e: (_fifo_key(e),
+                                    str(e.get("fetchedAt") or "")))
         out.remove(victim)
     return out, added
+
+
+def _published_dt(value: Any):
+    """把 publishedAt 解析成 aware datetime（審查 F10）：支援 Z 與
+    任意 UTC 偏移混用；無時區者視為台北時間；只有日期者取當日 00:00。
+    解析失敗回 None。"""
+    import datetime as dt
+    s = str(value or "").strip()
+    if not s:
+        return None
+    if s.endswith(("Z", "z")):
+        s = s[:-1] + "+00:00"
+    try:
+        parsed = dt.datetime.fromisoformat(s)
+    except ValueError:
+        d = _parse_date(s)
+        if d is None:
+            return None
+        parsed = dt.datetime(d.year, d.month, d.day)
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(
+            tzinfo=dt.timezone(dt.timedelta(hours=8)))
+    return parsed
+
+
+def _fifo_key(entry: dict[str, Any]) -> tuple[int, float]:
+    """FIFO 排序鍵：以解析後的發布時刻排序（不用字串比大小，避免
+    Z 與 +08:00 混用時字串序不等於時間序）；解析失敗者排最後
+    （實務上會先被 purge_expired 淘汰，此為防禦性排序）。"""
+    parsed = _published_dt(entry.get("publishedAt"))
+    if parsed is None:
+        return (1, 0.0)
+    return (0, parsed.timestamp())
 
 
 def eligible_entries(entries: list[dict[str, Any]], zone: str,
                      history: list[dict[str, Any]],
                      today: str) -> list[dict[str, Any]]:
-    """某區可注入的庫存稿：未用、未過期、與近 6 版已刊不重複。
+    """某區可注入的庫存稿：未用、未過期、與已刊歷史不重複。
 
-    history 為已刊故事（edition_ops.history_stories 的輸出形狀）；
-    重複判定沿用跨版去重的 duplicate_verdict（同網址、或標題高度
-    相似且無新進展，一律擋下；庫存稿不主張「事件更新」放行）。
+    history 為已刊故事（edition_ops.history_stories 的輸出形狀，
+    呼叫端現行傳近 30 版＋目前 news.json）；重複判定沿用跨版去重
+    的 duplicate_verdict（同網址、或標題高度相似且無新進展，一律
+    擋下；庫存稿不主張「事件更新」放行）。
+
+    消費順序 FIFO（2026-12-31 定案）：依 publishedAt 由舊到新，
+    先用最快到期的，降低過期浪費。
     """
     fresh = purge_expired(entries, today)
+    fresh.sort(key=_fifo_key)
     picked: list[dict[str, Any]] = []
     for e in fresh:
         if e.get("usedAt"):

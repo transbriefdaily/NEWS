@@ -20,18 +20,19 @@ TODAY = "2026-12-26"
 
 
 def candidate(title="新型晶片製程解說", url="https://www.nasa.gov/science/chip-explainer",
-              source_id="nasa", description="科學家解說新製程原理與應用。"):
+              source_id="nasa", description="科學家解說新製程原理與應用。",
+              published="2026-12-26T08:00:00+08:00"):
     return {
         "sourceIndex": 0, "sourceId": source_id, "sourceName": "NASA",
         "title": title, "description": description, "url": url,
-        "publishedAt": "2026-12-26T08:00:00+08:00", "region": "US",
+        "publishedAt": published, "region": "US",
         "continentHint": "", "category": "tech", "author": "",
     }
 
 
 def entry(**kw):
     c = candidate(**{k: v for k, v in kw.items()
-                     if k in ("title", "url", "source_id", "description")})
+                     if k in ("title", "url", "source_id", "description", "published")})
     e = stockpile.make_entry(c, kw.get("category_key", "tech"),
                              kw.get("zone", "international"),
                              kw.get("fetched", TODAY))
@@ -97,16 +98,49 @@ class DepositTest(unittest.TestCase):
 
 
 class ExpiryTest(unittest.TestCase):
+    # 保存期錨點 2026-12-31 定案改為 publishedAt（原文發布日）；
+    # fetchedAt 再新也洗不白。
     def test_expired_entries_purged(self):
-        old = entry(fetched="2026-12-18")   # 8 天前 -> 淘汰
+        old = entry(published="2026-12-18T08:00:00+08:00")   # 發布 8 天前 -> 淘汰
         edge = entry(title="另一則解說", url="https://www.nasa.gov/science/other",
-                     fetched="2026-12-19")  # 7 天 -> 保留
+                     published="2026-12-19T08:00:00+08:00")  # 發布 7 天 -> 保留
         kept = stockpile.purge_expired([old, edge], TODAY)
         self.assertEqual([e["stockId"] for e in kept], [edge["stockId"]])
 
+    def test_recent_fetch_does_not_launder_old_story(self):
+        # 今天才抓到、但原文 10 天前發布：照樣淘汰（反洗白）
+        old = entry(published="2026-12-16T08:00:00+08:00", fetched=TODAY)
+        self.assertEqual(stockpile.purge_expired([old], TODAY), [])
+
+    def test_missing_published_at_purged(self):
+        e = entry()
+        e["publishedAt"] = ""
+        self.assertEqual(stockpile.purge_expired([e], TODAY), [])
+
     def test_expired_not_eligible(self):
-        old = entry(fetched="2026-12-10")
+        old = entry(published="2026-12-10T08:00:00+08:00")
         self.assertEqual(stockpile.eligible_entries([old], "international", [], TODAY), [])
+
+    def test_eligible_fifo_oldest_published_first(self):
+        newer = entry(title="較新的解說", url="https://www.nasa.gov/science/newer",
+                      published="2026-12-25T08:00:00+08:00")
+        older = entry(title="較舊的解說", url="https://www.nasa.gov/science/older",
+                      published="2026-12-20T08:00:00+08:00")
+        picked = stockpile.eligible_entries([newer, older], "international", [], TODAY)
+        self.assertEqual([e["stockId"] for e in picked],
+                         [older["stockId"], newer["stockId"]])
+
+    def test_eligible_fifo_uses_real_time_across_timezones(self):
+        # A: 2026-12-25T00:30+08:00 ＝ 12-24T16:30Z；B: 2026-12-24T20:00Z。
+        # 字串排序會把 B 排前面，實際時刻 A 較早——FIFO 要照解析後
+        # 的時刻排（審查 F10），A 先。
+        a = entry(title="甲解說", url="https://www.nasa.gov/science/fifo-a",
+                  published="2026-12-25T00:30:00+08:00")
+        b = entry(title="乙解說", url="https://www.nasa.gov/science/fifo-b",
+                  published="2026-12-24T20:00:00Z")
+        picked = stockpile.eligible_entries([b, a], "international", [], TODAY)
+        self.assertEqual([e["stockId"] for e in picked],
+                         [a["stockId"], b["stockId"]])
 
 
 class FillSelectionTest(unittest.TestCase):
