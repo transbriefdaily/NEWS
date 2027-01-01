@@ -154,7 +154,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("guides", "guides.html", "民生指南"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
+    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("guides", "guides.html", "民生指南"), ("yesterday", "yesterday.html", "最新短片"), ("support", "support.html", "支持")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""
@@ -224,14 +224,15 @@ def source_button(item: dict) -> str:
     return f'<a class="source-button" href="{esc(url)}" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a>'
 
 
-YESTERDAY_LINK = '<a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 昨日短片</a>'
+YESTERDAY_LINK = '<a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 最新短片</a>'
 
-# 昨日短片頁嵌入的公開完整版短片（新到舊；更新短片時改這裡即可）
+# 最新短片頁嵌入的公開完整版短片（新到舊；頁面只顯示最新三部，站主 2027-01-01 定案，不用點擊率挑片）
+# 維護規矩：新片「實際公開可播放」後才加進來（不以排程時間為準），最新放最上、以 Video ID 去重；
+# 第一支標「最新完整版」、其餘標「完整版」。顯示上限由 yesterday_shorts_html 的切片保證，清單變長也不多放。
 YESTERDAY_SHORTS = (
     ("qzRLuAj0mD0", "批發業暴增47%", "最新完整版"),
     ("bKO4sTUqrYM", "關稅貸款229億", "完整版"),
     ("mnFTATeRemY", "核二再運轉", "完整版"),
-    ("1UdwUUKDS-o", "油價凍漲", "完整版"),
 )
 
 def yesterday_shorts_html() -> str:
@@ -242,7 +243,7 @@ def yesterday_shorts_html() -> str:
         f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
         f'<h2>{esc(title)}</h2><p>{esc(label)}</p>'
         f'<a class="hl-link" href="https://www.youtube.com/shorts/{vid}" target="_blank" rel="noopener noreferrer">在 YouTube 觀看 ↗</a></article>'
-        for vid, title, label in YESTERDAY_SHORTS
+        for vid, title, label in YESTERDAY_SHORTS[:3]
     )
     return f'<div class="shorts-grid">{cards}</div>'
 
@@ -473,8 +474,8 @@ def render_today(data: dict) -> str:
 
 
 def render_yesterday(data: dict) -> str:
-    body = f"""<section class="story-page story-page--wide"><p class="eyebrow page-title-eyebrow">昨日重點短片 · YESTERDAY SHORTS</p><h1 class="visually-hidden">昨日重點短片</h1><p>台灣區與國際區完整版短片，直接在這裡看。每天一分鐘，看懂新聞對台灣的影響。</p><div class="play-all"><a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a><a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 全部短片</a></div>{yesterday_shorts_html()}<p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
-    return page_shell("譯界簡報 TransBrief｜昨日重點短片", "昨日重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
+    body = f"""<section class="story-page story-page--wide"><p class="eyebrow page-title-eyebrow">最新重點短片 · LATEST SHORTS</p><h1 class="visually-hidden">最新重點短片</h1><p>台灣區與國際區完整版短片，直接在這裡看。每天一分鐘，看懂新聞對台灣的影響。</p><div class="play-all"><a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube 看每日短片</a><a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 全部短片</a></div>{yesterday_shorts_html()}<p>今日最新新聞請看<a class="hl-link" href="index.html">首頁</a>。</p></section>"""
+    return page_shell("譯界簡報 TransBrief｜最新重點短片", "最新重點短片：與台灣最相關的國際新聞一分鐘看懂。", body, "yesterday", "/yesterday.html", data["editionDate"])
 
 def render_support(data: dict) -> str:
     body = f'''<section class="page-kicker"><a href="index.html">首頁</a><span>／</span><span>支持譯界簡報 TransBrief</span></section><section class="story-page-head support-head"><p class="eyebrow">支持 · SUPPORT</p><h1>讓有來源依據的新聞整理，<em>繼續被看見。</em></h1><p class="story-lead">譯界簡報 TransBrief以繁體中文整理全球焦點，保留原始來源、授權資訊與台灣視角，讓讀者更容易讀懂正在發生的事。</p><div class="meta"><span>保留原始來源</span><span>中英文整理</span><span>每日更新三次</span></div></section><section class="support-panel"><div><p class="eyebrow">一點支持 · A SMALL WAY TO HELP</p><h2>如果這份簡報對你有幫助</h2><p>你可以透過 Portaly 支持譯界簡報 TransBrief的持續整理與維護。支持完全出於自願，不會影響網站內容的閱讀權限，也不代表任何新聞立場或投資建議。</p><a class="support-button" href="https://portaly.cc/transbriefdaily/support" target="_blank" rel="noopener noreferrer">前往 Portaly 支持譯界簡報 TransBrief ↗</a> <a class="yt-subscribe-big" href="https://www.youtube.com/@TransBriefDaily?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ 訂閱 YouTube</a><nav class="social-links social-links-small" aria-label="追蹤 譯界簡報 TransBrief"><a href="https://www.facebook.com/profile.php?id=61597968384284" target="_blank" rel="noopener noreferrer" aria-label="Facebook 粉專">f</a><a href="https://www.instagram.com/transbrief/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a><a href="https://transbriefdaily.substack.com" target="_blank" rel="noopener noreferrer">電子報</a></nav></div><div class="support-note"><strong>小提醒</strong><p>捐贈頁由 Portaly 提供。付款方式、個人資料與退款規則，請以 Portaly 頁面當下顯示的資訊為準。</p></div></section><nav class="page-pagination support-pagination" aria-label="支援頁導覽"><a href="index.html">← 回到首頁</a><span>支援頁</span><a href="news-1.html">開始閱讀第一則 →</a></nav>'''
@@ -1128,7 +1129,7 @@ def main() -> int:
         write_atomically(ROOT / "international.html", render_zone(data, "international"))
         write_atomically(ROOT / "sitemap.xml", render_sitemap(data))
         write_atomically(ROOT / "feed.xml", render_feed(data))
-        routes = {"routes": [{"path": "/", "title": "首頁"}, {"path": "/taiwan.html", "title": "台灣區"}, {"path": "/international.html", "title": "國際區"}, {"path": "/today.html", "title": "今日新聞"}, {"path": "/yesterday.html", "title": "昨日短片"}, {"path": "/support.html", "title": "支持"}, {"path": "/guides.html", "title": "民生指南"}]}
+        routes = {"routes": [{"path": "/", "title": "首頁"}, {"path": "/taiwan.html", "title": "台灣區"}, {"path": "/international.html", "title": "國際區"}, {"path": "/today.html", "title": "今日新聞"}, {"path": "/yesterday.html", "title": "最新短片"}, {"path": "/support.html", "title": "支持"}, {"path": "/guides.html", "title": "民生指南"}]}
         route_json = json.dumps(routes, ensure_ascii=False, separators=(",", ":"))
         write_atomically(ROOT / "manus-routes.json", route_json + "\n")
         write_atomically(ROOT / "public" / "manus-routes.json", route_json + "\n")

@@ -291,7 +291,7 @@ def check(
             errors.append("index.html 缺少正確 Instagram 連結 instagram.com/transbrief")
 
         if "yesterday.html" not in html_text:
-            errors.append("index.html 缺少昨日短片連結 yesterday.html")
+            errors.append("index.html 缺少最新短片連結 yesterday.html")
 
     # Voice is browser TTS: every playlist track must carry bilingual text
     # and no page may reference retired mp3 audio.
