@@ -1,0 +1,862 @@
+{
+  "date": "2027-01-02",
+  "slot": "07:00",
+  "updatedAt": "2027-01-02T06:13:00+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 85.2,
+    "writing": 173.3,
+    "earlyCheckRescue": 0.6,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓揆提三要求全面提升防護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mol",
+      "titleZh": "勞動部發布企業托育租稅優惠與經費補助雙軌方案",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "motc",
+      "titleZh": "元旦連假第二日高公局預估國道交通量並公布壅塞路段",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓揆提三要求全面提升防護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部發布警示 提防新型LINE木馬程式詐騙",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討並個別通知當事人",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓榮泰提出三項資安防護要求",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部呼籲提高警覺 防範新型LINE木馬詐騙手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData個資外洩事件 行政院要求全面檢討與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討與個資保護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙手法翻新",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院盤點二○二六年外交與安全成果",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院總結二○二六年施政成果並強調全球戰略行動",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "fda",
+      "titleZh": "美國FDA通報波多黎各企業自主回收含甲醇風險之消毒酒精產品",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "fda",
+      "titleZh": "美國FDA擴大發布含甲醇消毒酒精產品自願召回詳細資訊",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院總結2026年外交成就與安全行動",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "fda",
+      "titleZh": "美國Gascó公司召回含甲醇風險的酒精噴霧",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院總結2026年外交成果",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "fda",
+      "titleZh": "美國Gascó公司回收含甲醇風險的酒精產品",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國達成人道停火協議",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發表年度外交與安全成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反抗組織達成人道停火協議",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "fda",
+      "titleZh": "美國加州乳品公司因李斯特菌風險自願召回軟熟起司",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發表2026年度外交總結與西半球安全成效",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院回顧2026年外交成就與西半球安全行動",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布大雪警報",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發布2026年外交成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布高知縣強風注意報",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發布2026年外交成果報告",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    }
+  ],
+  "factGateFindings": [
+    {
+      "storyId": "",
+      "storyKey": "u:a9f8cc269a16f5fb",
+      "sourceId": "mol",
+      "titleZh": "勞動部發布企業托育租稅優惠與經費補助雙軌方案",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「200 percent」（正規化 200）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a9f8cc269a16f5fb",
+      "sourceId": "mol",
+      "titleZh": "勞動部發布企業托育租稅優惠與經費補助雙軌方案",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a9f8cc269a16f5fb",
+      "sourceId": "mol",
+      "titleZh": "勞動部發布企業托育租稅優惠與經費補助雙軌方案",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「200 percent」（正規化 200）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "元旦連假第二日高公局預估國道交通量並公布壅塞路段",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「104 million」（正規化 1.04e+08）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "元旦連假第二日高公局預估國道交通量並公布壅塞路段",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「104 million」（正規化 1.04e+08）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "元旦連假第二日高公局預估國道交通量並公布壅塞路段",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「54 million」（正規化 5.4e+07）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "元旦連假第二日高公局預估國道交通量並公布壅塞路段",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「104 million」（正規化 1.04e+08）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5\n」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注103億元 全面調升全國醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1 」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注103億元 全面調升全國醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1 」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國推出減輕家庭生活成本與交通補助新制",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1 」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:87b7c92a8dabd840",
+      "sourceId": "fda",
+      "titleZh": "美國食藥局宣布自願召回含甲醇風險之乙醇消毒噴霧",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「12」（正規化 12）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反抗組織達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反抗組織達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反抗組織達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027 」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ac541c3c08d290a7",
+      "sourceId": "fda",
+      "titleZh": "美國加州乳品公司因李斯特菌風險自願召回軟熟起司",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「2026」（正規化 2026）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ac541c3c08d290a7",
+      "sourceId": "fda",
+      "titleZh": "美國加州乳品公司因李斯特菌風險自願召回軟熟起司",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「12」（正規化 12）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ac541c3c08d290a7",
+      "sourceId": "fda",
+      "titleZh": "美國加州乳品公司因李斯特菌風險自願召回軟熟起司",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2026 」（正規化 2026）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f5c39cdb6d934f01",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2027年1月2日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f5c39cdb6d934f01",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2」（正規化 2）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f5c39cdb6d934f01",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:12c7bd2ad0a1508a",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布高知縣強風注意報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2027年1月2日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:12c7bd2ad0a1508a",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布高知縣強風注意報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2」（正規化 2）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:12c7bd2ad0a1508a",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布高知縣強風注意報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:20e63b97001a47c1",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發布2026年外交成果報告",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2027年1月1日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:20e63b97001a47c1",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發布2026年外交成果報告",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「1月3日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    }
+  ],
+  "factGateSummary": {
+    "factGateScope": "title_summary",
+    "findings": 42,
+    "blocked": 21,
+    "recorded": 21,
+    "byType": {
+      "FACT_TERM": 0,
+      "FACT_NUMBER": 42,
+      "FACT_STATE": 0
+    }
+  },
+  "draftRepairSummary": {
+    "countingRules": "draft-repair-stats-v2",
+    "repairEvents": 14,
+    "directFixSaved": 0,
+    "impactDowngraded": 0,
+    "rewriteBatchCalls": 2,
+    "rewriteActualModelCalls": 2,
+    "rewriteStories": 3,
+    "rewriteRoundsTotal": 3,
+    "avgRewriteRoundsPerStory": 1.0,
+    "repeatErrorNumerator": 0,
+    "repeatErrorDenominator": 3,
+    "repeatErrorRate": 0.0,
+    "cacheHits": 0,
+    "eliminated": {
+      "quarantine": 8,
+      "followup": 0,
+      "recordOnly": 0
+    },
+    "byReasonCode": {
+      "ZH_FIELD": 17,
+      "FACT_NUMBER": 9,
+      "EVIDENCE": 9
+    },
+    "bySourceCategory": {
+      "提示詞": 0,
+      "來源資料": 0,
+      "驗證器": 15,
+      "模型": 35,
+      "組版": 0
+    },
+    "systemicSignatures": [
+      {
+        "signature": "FACT_NUMBER|en|FACT_NUMBER",
+        "storyCount": 3,
+        "systemic": true
+      },
+      {
+        "signature": "FACT_NUMBER|zh|FACT_NUMBER",
+        "storyCount": 5,
+        "systemic": true
+      },
+      {
+        "signature": "ZH_FIELD|title|",
+        "storyCount": 3,
+        "systemic": true
+      }
+    ]
+  },
+  "lifecycleEvents": [],
+  "editionFailureCode": "SYSTEMIC_FACT_FAIL",
+  "outcome": "kept_previous",
+  "systemicFactFail": {
+    "evaluated": true,
+    "threshold": 3,
+    "counting": "per-type-v1",
+    "typeCounts": {
+      "FACT_NUMBER": 9
+    },
+    "triggers": [
+      {
+        "type": "FACT_NUMBER",
+        "signature": "FACT_NUMBER|en|FACT_NUMBER",
+        "storyCount": 9,
+        "stories": [
+          {
+            "sourceId": "fda",
+            "titleZh": "美國加州乳品公司因李斯特菌風險自願召回軟熟起司"
+          },
+          {
+            "sourceId": "jma",
+            "titleZh": "日本氣象廳對釧路與根室地區發布大雪警報"
+          },
+          {
+            "sourceId": "jma",
+            "titleZh": "日本氣象廳發布高知縣強風注意報"
+          },
+          {
+            "sourceId": "mohw",
+            "titleZh": "健保署一月一日起挹注百億元全面調升醫師診察費"
+          },
+          {
+            "sourceId": "mol",
+            "titleZh": "勞動部發布企業托育租稅優惠與經費補助雙軌方案"
+          },
+          {
+            "sourceId": "motc",
+            "titleZh": "中華郵政推出吉羊迎春紅包袋一月五日起發售"
+          },
+          {
+            "sourceId": "motc",
+            "titleZh": "元旦連假第二日高公局預估國道交通量並公布壅塞路段"
+          },
+          {
+            "sourceId": "state_dept",
+            "titleZh": "剛果民主共和國與反抗組織達成人道停火協議"
+          },
+          {
+            "sourceId": "state_dept",
+            "titleZh": "美國國務院發布2026年外交成果報告"
+          }
+        ]
+      }
+    ]
+  },
+  "degradedRepair": false,
+  "constrainedReselection": null,
+  "unsolvableReasons": [
+    "國際區未證明與台灣有關 4 則超過上限 2 則，需減少 2 則；合格備選中有影響證據的 1 則、國際區可淨移出而不破每區下限 4 則的空間 0 則，合計最多減少 1 則，仍差 1 則",
+    "全部候選（含備選）僅涵蓋 4 個類別，低於類別下限 5 類，無從組出合規組合"
+  ],
+  "reselectionSearch": {
+    "prechecks": 53,
+    "plans": 142,
+    "iterations": 142,
+    "capped": false,
+    "searchComplete": true,
+    "optimalityProven": false
+  },
+  "holdingRetrieveEnabled": false,
+  "mode": "prepare",
+  "runId": "53207554281",
+  "runAttempt": "1",
+  "publishResult": "pending",
+  "recordedAt": "2027-01-02T06:17:20+08:00"
+}

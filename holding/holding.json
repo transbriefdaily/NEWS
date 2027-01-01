@@ -1205,5 +1205,131 @@
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
       }
     }
+  },
+  {
+    "savedAt": "2027-01-02T06:13:00+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-3",
+      "sourceIndex": 7,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=fe06c85b-4c7d-4725-815c-e6746dc12be3",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "交通部發布元旦連假高速公路疏導重點，用路人應注意即時路況並提早規劃行程。",
+        "en": "The Ministry of Transport releases expressway traffic guidance for the New Year holiday, advising drivers to monitor conditions and plan ahead.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-01T08:00:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "交通部公布元旦連假疏導 呼籲用路人提前規劃",
+        "en": "MOTC Releases New Year Holiday Traffic Guidance"
+      },
+      "summary": {
+        "zh": "交通部高速公路局發布元旦連假首日交通狀況與次日疏導重點，提醒用路人避開尖峰時段。",
+        "en": "The freeway bureau published traffic conditions and congestion forecasts for the New Year holiday, advising optimal travel times."
+      },
+      "content": {
+        "zh": "元旦連續假期展開，交通部高速公路局持續監控全國各國道主線車流狀況。針對假期首日湧現的出遊與返鄉車潮，高公局即時發布路況資訊，並指出部分路段因事故與車流量大而出現回堵。交通部強調，相關匝道封閉、單一費率及開放路肩等疏導措施均已落實執行。 為維持假期交通順暢，高公局預判次日重點壅塞路段並建議用路人調整出發時間。西部國道南向用路人宜把握清晨或中午過後出發，國五南向則建議在清晨或傍晚後上路。駕駛人上路前務必檢查車況並養足精神，切勿過度依賴車輛輔助駕駛系統，以維護行車平安。",
+        "en": "As the New Year holiday gets underway, the freeway bureau continues to monitor traffic flows across national highways. Addressing the initial wave of travelers, authorities provided real-time updates and managed congestion caused by minor accidents. Various traffic control measures, including ramp closures and tailored toll rates, remain in effect. To ensure smoother journeys, officials advise motorists traveling south on western freeways to depart during early morning or afternoon hours, while urging drivers to check vehicle conditions and avoid over-relying on automated driving systems."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=fe06c85b-4c7d-4725-815c-e6746dc12be3",
+        "publishedAt": "2027-01-01T08:00:00+08:00",
+        "accessedAt": "2027-01-02T06:13:00+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日8時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日8時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T06:13:00+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-10",
+      "sourceIndex": 21,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "美國",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/haiti-national-day-2/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "美國國務卿發表海地獨立紀念日賀詞及安全情勢說明屬雙邊外交事務，與台灣無直接關聯。",
+        "en": "The U.S. Secretary of State's statement on Haiti's National Day is a matter of bilateral diplomacy with no direct link to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T22:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國國務卿發表海地獨立紀念日聲明並肯定安全進展",
+        "en": "U.S. Secretary of State Issues Statement on Haiti's National Day"
+      },
+      "summary": {
+        "zh": "美國國務卿馬可·盧比歐在海地獨立二百二十三周年之際發表賀詞，並肯定當地打擊幫派暴力的成效。",
+        "en": "U.S. Secretary of State Marco Rubio congratulated the people of Haiti on their independence anniversary while acknowledging security progress against gang violence."
+      },
+      "content": {
+        "zh": "美國國務卿馬可·盧比歐於一月一日代表美國政府，向海地人民致賀該國獨立二百二十三周年。聲明中指出，海地作為美洲第二個獲得獨立的國家，在西半球歷史中佔有重要地位。美國官方同時對過去一年中海地在恢復國家安全與穩定方面所取得的進展表示肯定，並特別提及當地安全部隊在國際夥伴及相關支援部隊協助下，打擊幫派暴力與保護社區的努力。 海地長年受嚴重的幫派衝突與政治動盪所苦，國際社會持續關注其重建與治安恢復進程。美國透過外交聲明重申對該國穩定與民主發展的支持，並強調將繼續與各方合作，協助海地維護國內秩序與長治久安。",
+        "en": "U.S. Secretary of State Marco Rubio issued a press statement congratulating the people of Haiti on 223 years of independence. Highlighting Haiti's historic role as the second independent nation in the Americas, the statement recognized meaningful progress made over the past year toward strengthening security and stability. Furthermore, the U.S. welcomed the efforts of local security forces, supported by international partners, to reestablish state authority and protect vulnerable communities from devastating gang violence."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/haiti-national-day-2/",
+        "publishedAt": "2027-01-01T22:00:00+08:00",
+        "accessedAt": "2027-01-02T06:13:00+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Haiti National Day〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Haiti National Day〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Marco Rubio, Secretary of State"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
   }
 ]
