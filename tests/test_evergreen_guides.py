@@ -34,6 +34,12 @@ class EvergreenGuides(unittest.TestCase):
                         html.index('href="yesterday.html">昨日短片<'))
         self.assertNotIn('href="support.html">支持<', html)
 
+    def test_support_page_paused_sponsorship(self):
+        # 站主 2027-01-01 核准：支持頁本身寫上「暫停接受贊助」，拿掉不能用的 Portaly 按鈕
+        html = build_site.render_support(self.data)
+        self.assertIn("暫停接受贊助", html)
+        self.assertNotIn("portaly.cc/transbriefdaily/support", html)
+
     def test_list_page_final_layout(self):
         html = self.list_html
         self.assertIn("民生指南 · ", html)
