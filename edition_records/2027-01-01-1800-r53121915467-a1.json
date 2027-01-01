@@ -1,0 +1,117 @@
+{
+  "date": "2027-01-01",
+  "slot": "18:00",
+  "updatedAt": "2027-01-01T17:52:59+08:00",
+  "sourceOk": 40,
+  "sourceTotal": 42,
+  "poolTaiwan": 20,
+  "poolInternational": 20,
+  "selectedTaiwan": 7,
+  "selectedInternational": 5,
+  "selectedTotal": 12,
+  "sevenPlusSeven": false,
+  "editionSize": "focused",
+  "generationMode": "normal",
+  "degradedCount": 0,
+  "fallbackCount": 0,
+  "geminiCalls": 10,
+  "gemini429": 0,
+  "gemini503": 0,
+  "durationSeconds": 227.1,
+  "duplicatesBlocked": 168,
+  "eventUpdates": 2,
+  "linksOk": 12,
+  "linksTotal": 12,
+  "summaryQuality": "未抽查",
+  "mobileChecked": "未驗證",
+  "voiceChecked": "未驗證",
+  "published": true,
+  "keptPrevious": false,
+  "problems": [],
+  "stockpileUsed": 0,
+  "stockpileStoryIds": [],
+  "stageTimings": {
+    "fetch": 115.2,
+    "writing": 111.8,
+    "earlyCheckRescue": 0.1,
+    "validation": 0.0,
+    "build": 0.0,
+    "publish": 0.1
+  },
+  "eliminations": [
+    {
+      "storyId": "2027-01-01-9",
+      "sourceId": "govuk",
+      "titleZh": "英國鐵路推出史上最大規模半價票促銷",
+      "stage": "earlyCheckRescue",
+      "reasonCode": "ZERO_OVER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院針對MyData資安事件提三要求全面檢討",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 卓榮泰提三要求全面檢討",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求落實個資最小化與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData系統資安外洩 行政院要求全面檢討與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院長卓榮泰因應MyData資安事件提三要求全面檢討",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "美國總統簽署2026年NASA授權法案",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "美國總統簽署2026年NASA授權法案",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "nasa",
+      "titleZh": "美國總統正式簽署兩黨支持的NASA授權法案",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    }
+  ],
+  "lifecycleEvents": [],
+  "editionFailureCode": null,
+  "outcome": "published",
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "53121915467",
+  "runAttempt": "1",
+  "publishResult": "success",
+  "recordedAt": "2027-01-01T17:56:46+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2027-01-01T17:57:06+08:00"
+}

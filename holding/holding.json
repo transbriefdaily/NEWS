@@ -134,70 +134,6 @@
     "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
     "reasonClass": "composition_overflow",
     "story": {
-      "id": "2026-12-31-8",
-      "sourceIndex": 19,
-      "sourceId": "mlit",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
-      "zone": "international",
-      "importance": 3,
-      "impact": {
-        "kind": "none",
-        "zh": "日本國土交通省發布的大雪預警屬於日本國內防災資訊，對台灣無直接傳導路徑。",
-        "en": "The heavy snow warning issued by the Japanese Ministry of Land, Infrastructure, Transport and Tourism is domestic disaster information with no direct transmission path to Taiwan.",
-        "relevant": false
-      },
-      "taiwanScore": 0,
-      "publishedAt": "2026-12-31T08:00:00+08:00",
-      "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
-      },
-      "title": {
-        "zh": "日本國土交通省發布大雪預警",
-        "en": "MLIT Issues Heavy Snow Warning"
-      },
-      "summary": {
-        "zh": "日本國土交通省針對大雪天氣發布預警，提醒民眾注意交通安全與防災。",
-        "en": "The Japanese Ministry of Land, Infrastructure, Transport and Tourism has issued a warning regarding heavy snowfall, urging the public to prioritize safety and disaster prevention."
-      },
-      "content": {
-        "zh": "日本國土交通省於2026年12月31日發布了關於大雪的緊急預警。受冬季氣壓分佈影響，日本部分地區預計將迎來強降雪，可能對鐵路、公路及航空交通造成嚴重干擾。國土交通省呼籲民眾在出行前務必確認最新的交通狀況，並做好防寒與防災準備。 此次大雪預警旨在降低極端天氣對社會運作的衝擊。相關部門已加強除雪作業，並要求運輸業者採取必要的安全措施。隨著降雪量預計增加，國土交通省將持續發布相關資訊，並與地方政府密切合作，確保在惡劣天氣下能維持基礎設施的運作，保障民眾的生命財產安全。",
-        "en": "The Japanese Ministry of Land, Infrastructure, Transport and Tourism (MLIT) issued an emergency warning regarding heavy snowfall on December 31, 2026. Due to winter pressure patterns, significant snowfall is expected in parts of Japan, which may cause severe disruptions to rail, road, and air transportation. The Ministry has urged the public to check the latest traffic updates before traveling and to prepare for cold weather and potential emergencies.\n\nThis warning aims to mitigate the impact of extreme weather on social operations. Relevant departments have intensified snow removal efforts and required transport operators to implement necessary safety measures. As snowfall is expected to increase, the Ministry will continue to provide updates and work closely with local governments to maintain infrastructure operations and ensure public safety."
-      },
-      "source": {
-        "id": "mlit",
-        "name": "日本國土交通省",
-        "zh": "日本國土交通省",
-        "en": "Ministry of Land, Infrastructure, Transport and Tourism",
-        "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
-        "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2026-12-31T17:53:32+08:00",
-        "status": "verified",
-        "license": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
-        "licenseUrl": "https://www.mlit.go.jp/link.html",
-        "attribution": "Source: 日本國土交通省〈大雪に対する国土交通省発表〉; summarised by TransBrief, not endorsed by 日本國土交通省",
-        "author": ""
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    "reasonCode": "SRC_OVER"
-  },
-  {
-    "savedAt": "2026-12-31T17:53:32+08:00",
-    "editionDate": "2026-12-31",
-    "slot": "18:00",
-    "reason": "編輯驗證擋下：國際區來源集中度過高：fda 共 3 則，每區單一來源最多 2 則",
-    "reasonClass": "composition_overflow",
-    "story": {
       "id": "2026-12-31-9",
       "sourceIndex": 25,
       "sourceId": "fda",
@@ -640,65 +576,65 @@
     "reasonCode": "ZERO_OVER"
   },
   {
-    "savedAt": "2027-01-01T05:42:55+08:00",
+    "savedAt": "2027-01-01T17:52:59+08:00",
     "editionDate": "2027-01-01",
-    "slot": "07:00",
-    "reason": "編輯驗證擋下：國際區無台灣影響 4 則超過上限2則，應改選與台灣有關新聞",
+    "slot": "18:00",
+    "reason": "換選落選：國際區 0 分過多（原擋版原因：國際區無台灣影響 3 則超過上限2則，應改選與台灣有關新聞）",
     "reasonClass": "composition_overflow",
     "story": {
-      "id": "2027-01-01-13",
-      "sourceIndex": 15,
-      "sourceId": "fsa",
+      "id": "2027-01-01-9",
+      "sourceIndex": 21,
+      "sourceId": "govuk",
       "region": "GB",
       "continent": "Europe",
-      "country": "",
-      "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "none",
-        "zh": "",
-        "en": "",
+        "zh": "英國鐵路票價促銷為國內商業活動，對台灣無直接影響。",
+        "en": "The UK rail ticket promotion is a domestic commercial activity with no direct impact on Taiwan.",
         "relevant": false
       },
-      "taiwanScore": null,
-      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T08:01:08+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "科技與供應鏈國際消息（英國食品標準局）(2026-12-31)",
-        "en": "Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds"
+        "zh": "英國鐵路推出史上最大規模半價票促銷",
+        "en": "UK Launches Largest Ever Half-Price Rail Ticket Sale"
       },
       "summary": {
-        "zh": "本則為降級版：人工智慧服務未回應，依英國食品標準局原文標題與摘要整理，詳情請看原文。",
-        "en": "Physical contamination with Abrus precatorius seeds which makes it unsafe to eat..Products: Chiquilin XL Mixed Peppercorns Grinder."
+        "zh": "英國政府宣布提供400萬張半價火車票，以落實10年交通計畫。",
+        "en": "The UK government announced 4 million half-price rail tickets as part of its 10-year transport plan."
       },
       "content": {
-        "zh": "本則為降級版：人工智慧服務未回應，依英國食品標準局原文標題與摘要整理，詳情請看原文。",
-        "en": "Physical contamination with Abrus precatorius seeds which makes it unsafe to eat..Products: Chiquilin XL Mixed Peppercorns Grinder."
+        "zh": "英國政府於2027年1月1日宣布，將推出史上最大規模的「大英鐵路特賣」，釋出高達400萬張半價火車票供民眾購買。此項優惠措施是英國首相推動的10年交通計畫的一部分，旨在鼓勵大眾運輸使用率，並減輕民眾的通勤負擔。 此前，政府已確認將長途火車票價上限設定為每英里60便士。透過此次大規模的票價折扣，政府希望在提升鐵路服務競爭力的同時，也能促進國內旅遊與經濟活動。相關鐵路營運商將配合此計畫，確保票務系統順暢運作，並鼓勵民眾提前規劃行程以享受優惠。",
+        "en": "The UK government announced on January 1, 2027, the launch of the largest-ever 'Great British Rail Sale,' offering 4 million half-price train tickets. This promotional measure is part of the Prime Minister's 10-year transport plan, aimed at encouraging public transport usage and reducing commuting costs for the public.\n\nPreviously, the government confirmed a cap on long-distance anytime fares at 60 pence per mile. Through this large-scale ticket discount, the government hopes to enhance the competitiveness of rail services while promoting domestic tourism and economic activity. Relevant rail operators will cooperate with this plan to ensure smooth ticketing system operations and encourage the public to plan their trips in advance to enjoy the discounts."
       },
       "source": {
-        "id": "fsa",
-        "name": "英國食品標準局",
-        "zh": "英國食品標準局",
-        "en": "Food Standards Agency",
-        "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
-        "publishedAt": "2026-12-31T08:00:00+08:00",
-        "accessedAt": "2027-01-01T05:42:55+08:00",
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
+        "publishedAt": "2027-01-01T08:01:08+08:00",
+        "accessedAt": "2027-01-01T17:52:59+08:00",
         "status": "verified",
-        "license": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+        "license": "Source: GOV.UK〈Biggest Great British Rail Sale yet: 4 million half-price tickets on offer〉, Open Government Licence v3.0; summarised by TransBrief",
         "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: 英國食品標準局〈Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds〉; summarised by TransBrief, not endorsed by 英國食品標準局",
+        "attribution": "Source: GOV.UK〈Biggest Great British Rail Sale yet: 4 million half-price tickets on offer〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
-      "degraded": true,
+      "degraded": false,
       "fromStockpile": false,
       "stockId": "",
       "editorial": {
         "verified": true,
-        "note": "降級版：人工智慧服務未回應，依來源原文標題與摘要照標準格式整理。"
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
       }
     },
     "reasonCode": "ZERO_OVER"
