@@ -265,6 +265,7 @@ body.has-player{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .eg-faq{margin:0 0 18px}
 .eg-faq .eg-q{margin:0 0 4px;color:var(--gold);font-weight:800}
 .eg-faq p{margin:0}
+.eg-article a{overflow-wrap:anywhere}
 .eg-sources{margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
 .eg-sources a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .eg-sources a:hover{color:#ffd978}
