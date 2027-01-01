@@ -126,6 +126,193 @@ def zone_of_story(story: dict) -> str:
     return "international"
 GEMINI_TIME_BUDGET_SECONDS = 12 * 60
 SOURCE_FETCH_BUDGET_SECONDS = 3 * 60
+
+
+# ── 精簡收斂（八項優化第 4 項・設計草案 v2.1 定版規格 5.A／5.E）──
+# 把「寫稿預算耗盡時管線的收斂行為」定版：任一區 deadline 到點
+# 且工作未完 → 該區進入精簡收斂（鎖定不解除）：不再發起新的模型
+# 呼叫（寫稿 attempts、修復階段 2 的新輪次、重寫內部重試的下一
+# 試），已在途呼叫的成果照常過出生閘門驗收，修復階段 1（零呼叫）
+# 照常做完。W 維持 720 秒、兩區切分（台灣 360／國際截止 720、
+# 台灣沒用完自動流給國際）不動；本物件是附加層，不取代既有檢查
+# （720 總預算、每區 attempts 上限、單次呼叫 45 秒、退避鉗制全
+# 部保留）。開關 TRANSBRIEF_SLIM_MODE 的值（strip+lower）在
+# {off,0,false,no} → 本案全部新行為停用（F1 統一語意，與
+# prepare_edition 同一套）；TRANSBRIEF_SLIM_WRITE_BUDGET_SECONDS
+# 可覆寫 W（僅開關開啟時生效，預設 720、上限夾制 720——只准
+# 收緊不准放寬，F11；累積觸發紀錄後再評估）。
+
+# 開關關閉值集合（F1・三方審查共識）：update_news 與
+# prepare_edition 兩支程式語意必須一致——值（strip+lower）在
+# 此集合 → 關閉；其餘（含未設定、空字串）→ 開啟。
+_SLIM_OFF_VALUES = frozenset({"off", "0", "false", "no"})
+
+
+def _slim_enabled() -> bool:
+    return os.environ.get(
+        "TRANSBRIEF_SLIM_MODE", "").strip().lower() not in (
+        _SLIM_OFF_VALUES)
+
+
+def _slim_write_budget_seconds() -> int:
+    raw = os.environ.get(
+        "TRANSBRIEF_SLIM_WRITE_BUDGET_SECONDS", "").strip()
+    if raw:
+        try:
+            value = int(raw)
+        except ValueError:
+            value = 0
+        if value > 0:
+            # 夾制（F11・Claude 建議）：本案設定只允許收緊、
+            # 不允許突破既有上限——大於 720 一律夾回 720，
+            # 避免設定誤植把寫稿預算放大到既有檢查之外。
+            return min(value, GEMINI_TIME_BUDGET_SECONDS)
+    return GEMINI_TIME_BUDGET_SECONDS
+
+
+class SlimDeadline:
+    """精簡收斂的單一 deadline 物件（規格 5.E）。
+
+    逐區鎖定：台灣區 deadline＝started＋W/2、國際區＝started＋W
+    （與既有切分同值）。check(zone, phase) 在該區到點時鎖定該區
+    收斂並記錄第一觸發（時間／階段／原因碼／當下兩區稿數快照）；
+    鎖定後不解除、副作用只執行一次。now == deadline 視同到點
+    （邊界取「不發」側，規格 5.H）。
+    slimMode 為真條件（規格 5.D）：任一區收斂且真的壓掉 ≥1 次
+    呼叫或 ≥1 則重寫（suppressed_calls／suppressed_rewrites）。
+    閘本身拋例外 → fail-open 一次：記 deadline_fallback 後本
+    run 餘下不再諮詢時鐘、以既有檢查為準；已鎖定的區不解鎖；
+    例外捕捉只限閘檢查本身，不吞業務例外。
+    """
+
+    def __init__(self, started: float, budget_seconds: int,
+                 *, enabled: bool = True,
+                 clock: Any = None) -> None:
+        self._clock = clock or time.monotonic
+        self.started = float(started)
+        self.budget_seconds = int(budget_seconds)
+        self.enabled = bool(enabled)
+        self.overall_deadline = self.started + self.budget_seconds
+        self.zone_deadlines = {
+            "taiwan": min(self.overall_deadline,
+                          self.started + self.budget_seconds / 2),
+            "international": self.overall_deadline,
+        }
+        self.zone_counts: dict[str, int] = {"taiwan": 0, "international": 0}
+        self.converged_zones: set[str] = set()
+        self.triggers: dict[str, dict[str, Any]] = {}
+        self.first_trigger: dict[str, Any] | None = None
+        self.fallback_used = False
+        self.fallback_error = ""
+        self.suppressed_calls = 0
+        self.suppressed_rewrites = 0
+        # 無進展停止（步驟 3 填）：{zone: {"triggered": bool,
+        # "finalStreak": int, "stoppedAtAttempt": int | None}}
+        self.no_progress: dict[str, dict[str, Any]] = {}
+
+    def zone_deadline(self, zone: str) -> float:
+        return self.zone_deadlines.get(zone, self.overall_deadline)
+
+    def converged_for(self, zone: str) -> bool:
+        return zone in self.converged_zones
+
+    @property
+    def converged(self) -> bool:
+        return bool(self.converged_zones)
+
+    def _fallback(self, exc: Exception) -> None:
+        """閘故障 fail-open（只觸發一次）：記一筆警告後，本 run
+        餘下以既有檢查為準，不再諮詢時鐘。"""
+        if self.fallback_used:
+            return
+        self.fallback_used = True
+        self.fallback_error = repr(exc)
+        print(f"WARN: 精簡收斂時間閘檢查失敗（{exc}），本 run 退回"
+              "既有預算檢查（deadline_fallback），不再諮詢時間閘",
+              flush=True)
+
+    def check(self, zone: str, phase: str) -> bool:
+        """該區是否已進入精簡收斂（到點則在此鎖定）。phase 為
+        "write"（寫稿）或 "repair"（修復），決定原因碼。"""
+        if zone in self.converged_zones:
+            return True
+        if not self.enabled or self.fallback_used:
+            return False
+        try:
+            now = float(self._clock())
+        except Exception as exc:
+            self._fallback(exc)
+            return False
+        if now < self.zone_deadline(zone):
+            return False
+        trigger = {
+            "zone": zone,
+            "phase": phase,
+            "reason": ("repair_deadline" if phase == "repair"
+                       else "write_deadline"),
+            "elapsedSeconds": round(now - self.started, 1),
+            "overshootSeconds": round(now - self.zone_deadline(zone), 1),
+            "zoneCounts": dict(self.zone_counts),
+        }
+        self.converged_zones.add(zone)
+        self.triggers[zone] = trigger
+        if self.first_trigger is None:
+            self.first_trigger = trigger
+        print(
+            f"INFO: 精簡收斂觸發：{zone} 區於 {phase} 階段到點"
+            f"（{trigger['reason']}，已啟動 "
+            f"{trigger['elapsedSeconds']} 秒），本區停止新的模型呼叫",
+            flush=True)
+        return True
+
+    def note_suppressed_call(self) -> None:
+        self.suppressed_calls += 1
+
+    def note_suppressed_rewrite(self, count: int = 1) -> None:
+        self.suppressed_rewrites += int(count)
+
+    def summary(self) -> dict[str, Any]:
+        """收斂觀測彙總（規格 5.G）：供 call_model 回傳與出刊
+        紀錄／news.json 旗標（步驟 4 接線）消費。slimMode 依
+        5.D 為真條件（收斂且真的壓掉呼叫或重寫）判定。"""
+        trigger = self.first_trigger or {}
+        overshoot = max(
+            (t["overshootSeconds"] for t in self.triggers.values()),
+            default=0.0)
+        return {
+            "enabled": self.enabled,
+            "budgetSeconds": self.budget_seconds,
+            "slimMode": bool(
+                self.converged_zones
+                and (self.suppressed_calls > 0
+                     or self.suppressed_rewrites > 0)),
+            "converged": self.converged,
+            "convergedZones": sorted(self.converged_zones),
+            "reason": trigger.get("reason"),
+            "phase": trigger.get("phase"),
+            "zone": trigger.get("zone"),
+            "triggeredElapsedSeconds": trigger.get("elapsedSeconds"),
+            "overshootSeconds": overshoot,
+            "zoneCountsAtTrigger": trigger.get("zoneCounts"),
+            "zoneCountsFinal": dict(self.zone_counts),
+            "suppressedCalls": self.suppressed_calls,
+            "suppressedRewrites": self.suppressed_rewrites,
+            "zoneTriggers": {
+                zone: {
+                    "reason": t["reason"], "phase": t["phase"],
+                    "elapsedSeconds": t["elapsedSeconds"],
+                    "overshootSeconds": t["overshootSeconds"],
+                    "zoneCounts": t["zoneCounts"],
+                }
+                for zone, t in self.triggers.items()
+            },
+            "noProgress": {
+                zone: dict(state)
+                for zone, state in self.no_progress.items()
+            },
+            "fallback": self.fallback_used,
+            "fallbackError": self.fallback_error,
+        }
 SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
 GEMINI_STATS = {"calls": 0, "429": 0, "503": 0}
 DEDUP_STATS = {"blocked": 0, "event_updates": 0}
@@ -2595,6 +2782,7 @@ def _normalized_model_story(
 
 def _call_draft_rewrite(
     zone: str, jobs: list[dict[str, Any]], today: str,
+    deadline_obj: Any = None, slim_zone: str | None = None,
 ) -> tuple[dict[str, dict[str, Any]], int, bool]:
     """帶錯重寫的合批呼叫（定案版設計三・3.2/3.5・第 5 步）。
 
@@ -2614,6 +2802,16 @@ def _call_draft_rewrite(
     """
     if not jobs:
         return {}, 0, True
+    # 精簡收斂（規格 5.A (a)）：本區已收斂 → 不發起本次呼叫，
+    # 計一次被壓掉的呼叫、回 ok=False（呼叫端照 call_failed 語
+    # 意處理：不耗輪次、不寫快取）。deadline_obj 為 None（開關
+    # 關閉）時完全不檢查、行為與現行一致。
+    if deadline_obj is not None and deadline_obj.check(
+            slim_zone or zone, "repair"):
+        deadline_obj.note_suppressed_call()
+        print(f"INFO: 帶錯重寫：{zone} 區已進入精簡收斂，"
+              "略過本次合批呼叫", flush=True)
+        return {}, 0, False
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         print("WARN: 帶錯重寫略過：未設定 GEMINI_API_KEY", flush=True)
@@ -2696,6 +2894,18 @@ def _call_draft_rewrite(
     pointer = 0
     attempts = 0
     while attempts < 3 and pointer < len(models):
+        # 精簡收斂補洞（規格 5.A 新行為 1）：內部重試的「下一
+        # 試」前先看 deadline——現行此迴圈無任何 deadline 檢查，
+        # 一輪在途最多超支 3×45 秒；補後回到單次呼叫約 45 秒
+        # 量級。第 1 試已在途／已發出者照常完成驗收（5.A (b)）。
+        if (deadline_obj is not None and attempts >= 1
+                and deadline_obj.check(slim_zone or zone, "repair")):
+            deadline_obj.note_suppressed_call()
+            print(
+                f"INFO: 帶錯重寫：{zone} 區修復 deadline 到點，"
+                f"停止內部重試（已嘗試 {attempts} 次）",
+                flush=True)
+            break
         current_model = models[pointer]
         endpoint = f"{GEMINI_BASE_URL}/v1beta/models/{current_model}:generateContent"
         request = urllib.request.Request(
@@ -2788,7 +2998,15 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             articles_by_zone[_derived_zone(article)].append(article)
 
     started = time.monotonic()
-    overall_deadline = started + GEMINI_TIME_BUDGET_SECONDS
+    # 精簡收斂 deadline 物件（規格 5.A／5.E）：附加層，不取代
+    # 既有檢查；W 預設 720（GEMINI_TIME_BUDGET_SECONDS），開關
+    # 關閉時 budget 恆為 720 且物件停用、行為與現行一致。
+    _slim_on = _slim_enabled()
+    budget_seconds = (
+        _slim_write_budget_seconds() if _slim_on
+        else GEMINI_TIME_BUDGET_SECONDS)
+    slim = SlimDeadline(started, budget_seconds, enabled=_slim_on)
+    overall_deadline = slim.overall_deadline
     state: dict[str, Any] = {
         "exhausted_models": set(),
         "dead_models": set(),
@@ -2803,6 +3021,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
     # 每版呼叫上限；TRANSBRIEF_AUDIT_DIR 有明設時綁定檔案持久
     # 化，同版重跑沿用計次與快取、不重複付費（見 draft_repair）。
     _run_id, _run_attempt = _run_id_attempt()
+    _repair_events_mark = len(DRAFT_REPAIR_EVENTS)
     rewrite_ledger = draft_repair.RewriteLedger(today, _run_id)
     rewrite_ledger.bind_persistence(draft_repair.audit_root())
     state["rewrite_ledger"] = rewrite_ledger
@@ -3059,6 +3278,14 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         metadata: dict[str, Any] = {}
         last_detail = ""
         overload_retried: set[str] = set()
+        # 無進展停止計數（規格 5.C・步驟 3）：本區連續「呼叫
+        # 成功但新增 0 則」的 attempt 次數。
+        zero_gain_streak = 0
+        if slim.enabled:
+            slim.no_progress[zone] = {
+                "triggered": False, "finalStreak": 0,
+                "stoppedAtAttempt": None,
+            }
 
         if not zone_articles:
             print(f"WARN: {zone_label}沒有候選新聞，保留另一區成果並交由補位判斷", flush=True)
@@ -3074,6 +3301,14 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
             ]
             if not available:
                 print(f"WARN: {zone_label}所有 Gemini 模型額度皆已耗盡或不存在，保留已累積 {len(collected)}/7", flush=True)
+                break
+            slim.zone_counts[zone] = len(collected)
+            if slim.check(zone, "write"):
+                # 精簡收斂（規格 5.A）：本區到點且未寫滿 → 壓掉
+                # 這一次（含之後）呼叫，計一次被壓掉的呼叫。
+                if len(collected) < ZONE_STORY_TARGET:
+                    slim.note_suppressed_call()
+                print(f"WARN: {zone_label} 寫稿預算到點，進入精簡收斂，保留已累積 {len(collected)}/7", flush=True)
                 break
             if time.monotonic() > zone_deadline:
                 print(f"WARN: {zone_label} Gemini 階段超過本區時間預算，保留已累積 {len(collected)}/7", flush=True)
@@ -3146,6 +3381,34 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     f"{len(collected)}/{ZONE_STORY_TARGET}"
                 )
                 print(f"INFO: 模型 {current_model} {last_detail}", flush=True)
+                # 無進展停止（規格 5.C・步驟 3）：走到這裡代表
+                # 本次呼叫成功（回應可解析且結構符合預期）——
+                # 去重後新增合格稿（收進 collected）0 則才累
+                # 加，連續 2 次停本區寫稿迴圈；有新增即歸零。
+                # 呼叫失敗（429／逾時／解析／格式失敗）走各
+                # except 路徑、不經此處：不累加、也不歸零。
+                # 修復呼叫不計（不在本迴圈）；重新選稿不重置
+                # （它不發新呼叫，已停的區不復活）。開關關閉
+                # 時不計數、行為與現行一致。
+                if slim.enabled:
+                    if added_this_round > 0:
+                        zero_gain_streak = 0
+                    else:
+                        zero_gain_streak += 1
+                    slim.no_progress[zone] = {
+                        "triggered": zero_gain_streak >= 2,
+                        "finalStreak": zero_gain_streak,
+                        "stoppedAtAttempt": (
+                            attempt + 1 if zero_gain_streak >= 2
+                            else None),
+                    }
+                    if zero_gain_streak >= 2:
+                        print(
+                            f"WARN: {zone_label}連續 2 次呼叫成功但"
+                            "新增 0 則，無進展停止本區寫稿迴圈"
+                            "（既有候選、修復與組版照常）",
+                            flush=True)
+                        break
                 continue
             except urllib.error.HTTPError as exc:
                 try:
@@ -3321,13 +3584,31 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     pool.append(entry)
                 else:
                     passthrough.append(entry)
+            # 迴圈離開原因（步驟 2 消費）：deadline＝時間到點
+            # （含精簡收斂鎖定）；phase_cap／budget＝既有上限，
+            # 語意與現行相同、不記 skipped_slim。
+            rounds_exit = ""
+            round_no = 0
             for round_no in range(
                     1, draft_repair.REWRITE_MAX_ROUNDS_PER_STORY + 1):
+                # 觀測新鮮度（F12・ChatGPT 建議）：每輪開頭同步
+                # 本區已收稿數，收斂觸發時的 zoneCounts 快照才
+                # 反映修復期間的進度（repair_phase 開頭只同步
+                # 過一次）。
+                slim.zone_counts[zone] = len(collected)
                 if not pool or len(collected) >= ZONE_STORY_TARGET:
                     break
-                if (time.monotonic() > zone_deadline
-                        or time.monotonic() - phase_started
+                if slim.check(zone, "repair") or (
+                        time.monotonic() > zone_deadline):
+                    rounds_exit = "deadline"
+                    print(
+                        f"INFO: 帶錯重寫：{zone_label}修復階段到達時間上限，"
+                        "未修完的稿直接淘汰",
+                        flush=True)
+                    break
+                if (time.monotonic() - phase_started
                         > draft_repair.REWRITE_PHASE_MAX_SECONDS):
+                    rounds_exit = "phase_cap"
                     print(
                         f"INFO: 帶錯重寫：{zone_label}修復階段到達時間上限，"
                         "未修完的稿直接淘汰",
@@ -3346,6 +3627,22 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                     cluster = entry["cluster"]
                     if (ledger.rounds_used(cluster)
                             >= draft_repair.REWRITE_MAX_ROUNDS_PER_STORY):
+                        # 輪次用盡的明確記帳（四態之一）：先前
+                        # 輪次可能來自同版重跑沿用的 ledger，
+                        # 本輪沒有事件可稽——在此補一筆 exhausted
+                        # 終態。獨立 kind（F6・Claude 必修 5）：
+                        # 不再寄生 rewrite_outcome＋cached=True
+                        # （那會在開關關閉時也寫入、且進
+                        # summarize 的 rewrite_outcome 母體污染
+                        # rewriteStories 等指標）；round 以
+                        # ledger 實際輪次標記（跨 run 正確）。
+                        _repair_event(
+                            "rewrite_exhausted", entry,
+                            outcome="exhausted",
+                            round=ledger.rounds_used(cluster),
+                            signatureBefore=draft_repair.error_signature(
+                                entry["detail"]),
+                            signatureAfter=None)
                         pool.remove(entry)
                         passthrough.append(entry)
                         continue
@@ -3369,7 +3666,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                             _repair_event(
                                 "rewrite_outcome", entry,
                                 outcome="accepted", cached=True,
-                                cacheHit=True, round=round_no,
+                                cacheHit=True,
+                                round=ledger.rounds_used(cluster),
                                 signatureBefore=signature,
                                 signatureAfter="accepted")
                             pool.remove(entry)
@@ -3377,7 +3675,8 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                         _repair_event(
                             "rewrite_outcome", entry,
                             outcome="cache_stale", cached=True,
-                            round=round_no, signatureBefore=signature,
+                            round=ledger.rounds_used(cluster),
+                            signatureBefore=signature,
                             signatureAfter=draft_repair.error_signature(
                                 entry["detail"]))
                         detail = entry["detail"]
@@ -3412,9 +3711,33 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 if not jobs:
                     break
                 stats_before = GEMINI_STATS["calls"]
+                suppressed_before = (
+                    slim.suppressed_calls if slim.enabled else 0)
                 results, _attempts, call_ok = _call_draft_rewrite(
-                    zone, jobs, today)
+                    zone, jobs, today,
+                    deadline_obj=slim if slim.enabled else None,
+                    slim_zone=zone)
                 actual_model_calls = GEMINI_STATS["calls"] - stats_before
+                if (slim.enabled and _attempts == 0
+                        and slim.suppressed_calls > suppressed_before):
+                    # 精簡收斂把呼叫整個壓掉（F3／F5・三方審查
+                    # 修正）：_call_draft_rewrite 入口檢查到本區
+                    # 已收斂、一次 HTTP 都沒發。舊行為有兩漏：
+                    # (1) rounds_exit 仍為空——尤其發生在最後
+                    # 一輪時，迴圈後 skipped_slim 記帳整段不觸
+                    # 發、被跳過的稿漏記終態；(2) 呼叫端仍無條
+                    # 件扣合批預算並寫 rewrite_call 事件，把
+                    # 「沒發生的呼叫」記成成本。修正：視同
+                    # deadline 到點離開迴圈（未處理稿仍留在
+                    # pool，迴圈後由 skipped_slim 記帳），不扣
+                    # 批次預算、不寫 rewrite_call 事件。
+                    rounds_exit = "deadline"
+                    print(
+                        f"INFO: 帶錯重寫：{zone_label}已進入精簡"
+                        "收斂，本輪合批呼叫被壓掉，未處理稿記"
+                        "skipped_slim",
+                        flush=True)
+                    break
                 ledger.note_batch_call()
                 DRAFT_REPAIR_EVENTS.append({
                     "kind": "rewrite_call", "zone": zone,
@@ -3433,7 +3756,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                         _repair_event(
                             "rewrite_outcome", entry,
                             outcome="call_failed", cached=False,
-                            round=round_no,
+                            round=ledger.rounds_used(entry["cluster"]),
                             signatureBefore=draft_repair.error_signature(
                                 entry["detail"]),
                             signatureAfter=None)
@@ -3472,13 +3795,21 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                             normalized, int(entry["src"]["sourceIndex"]))
                         _repair_event(
                             "rewrite_outcome", entry, outcome="accepted",
-                            cached=False, round=round_no,
+                            cached=False,
+                            round=ledger.rounds_used(cluster),
                             signatureBefore=signature_before,
                             signatureAfter="accepted")
                     else:
+                        # round 以 ledger 實際輪次標記（F6）：
+                        # rewrite_outcome_states 的 failed→
+                        # exhausted 判定看事件 round 欄位，本迴
+                        # 圈的 round_no 不是跨 run 累計值（同版
+                        # 重跑沿用 ledger 時會誤判），改記呼叫
+                        # 後的累計輪次才正確。
                         _repair_event(
                             "rewrite_outcome", entry, outcome="failed",
-                            cached=False, round=round_no,
+                            cached=False,
+                            round=ledger.rounds_used(cluster),
                             signatureBefore=signature_before,
                             signatureAfter=draft_repair.error_signature(
                                 entry["detail"]))
@@ -3491,6 +3822,61 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
                 # next_pool；job 外的稿在建 job 階段已全部分流
                 # （快取收納或輪次用盡），pool 直接換成 next_pool。
                 pool = next_pool
+            if rounds_exit == "deadline" and slim.converged_for(zone):
+                # skipped_slim 終態（規格 5.B・步驟 2）：因精簡
+                # 收斂沒被嘗試重寫的故事——不耗輪次、不記失敗
+                # ／用盡，獨立記帳（kind=rewrite_skipped，不污染
+                # 既有 rewrite_outcome 指標）；稿件本身照常進
+                # 階段 3 淘汰分流（重大錯誤隔離等原規則不變）。
+                # 逐筆先查輪次（F4・Claude 必修 4 前半）：pool
+                # 裡可能混著輪次早已用盡的稿（例如同版重跑沿
+                # 用 ledger、或收斂發生在建 job 之前）——整批
+                # 無差別記 skipped_slim 會蓋掉 exhausted 終態
+                # （四態優先序 skipped_slim＞exhausted），且灌
+                # 大 suppressed_rewrites 造成 slimMode 誤判。
+                # 已用盡者改記 exhausted 終態（F6 獨立 kind）、
+                # 不計 suppressed_rewrites；只有真的因收斂沒試
+                # 過的才記 skipped_slim。
+                for entry in pool:
+                    # detail 型別防呆（F10・Gemini）：非 dict
+                    # 視為 {}，不得讓記帳本身拋錯擋出刊。
+                    detail = entry.get("detail")
+                    if not isinstance(detail, dict):
+                        detail = {}
+                    cluster = entry.get("cluster", "")
+                    if (ledger.rounds_used(cluster)
+                            >= draft_repair.REWRITE_MAX_ROUNDS_PER_STORY):
+                        DRAFT_REPAIR_EVENTS.append({
+                            "kind": "rewrite_exhausted",
+                            "zone": zone,
+                            "cluster": cluster,
+                            "storyId": entry.get("story_id", ""),
+                            "sourceId": detail.get("sourceId", ""),
+                            "code": detail.get("code", ""),
+                            "field": detail.get("field", ""),
+                            "signature": draft_repair.error_signature(
+                                detail),
+                            "outcome": "exhausted",
+                            "round": ledger.rounds_used(cluster),
+                            "signatureBefore": draft_repair.error_signature(
+                                detail),
+                            "signatureAfter": None,
+                        })
+                        continue
+                    DRAFT_REPAIR_EVENTS.append({
+                        "kind": "rewrite_skipped",
+                        "zone": zone,
+                        "cluster": cluster,
+                        "storyId": entry.get("story_id", ""),
+                        "sourceId": detail.get("sourceId", ""),
+                        "code": detail.get("code", ""),
+                        "field": detail.get("field", ""),
+                        "signature": draft_repair.error_signature(
+                            detail),
+                        "outcome": "skipped_slim",
+                        "round": round_no,
+                    })
+                    slim.note_suppressed_rewrite()
             return passthrough + pool
 
         def _route_eliminated(entry: dict[str, Any],
@@ -3538,6 +3924,7 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         def repair_phase() -> None:
             if len(collected) >= ZONE_STORY_TARGET or not repair_registry:
                 return
+            slim.zone_counts[zone] = len(collected)
             ledger = state["rewrite_ledger"]
             phase_started = time.monotonic()
             # 登記表已在認領當下以 sourceIndex 合併（V1）、
@@ -3680,10 +4067,13 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
 
     taiwan_deadline = min(
         overall_deadline,
-        started + GEMINI_TIME_BUDGET_SECONDS / 2,
+        started + budget_seconds / 2,
     )
     taiwan_result = collect_zone("taiwan", taiwan_deadline)
+    slim.zone_counts["taiwan"] = len(taiwan_result["stories"])
     international_result = collect_zone("international", overall_deadline)
+    slim.zone_counts["international"] = len(
+        international_result["stories"])
 
     stories = taiwan_result["stories"] + international_result["stories"]
     spares = taiwan_result.get("spares", []) + international_result.get("spares", [])
@@ -3698,9 +4088,18 @@ def call_model(articles: list[dict[str, Any]], today: str) -> dict[str, Any]:
         flush=True,
     )
     rewrite_ledger.save()
+    _slim_summary = slim.summary()
+    # 重寫四態記帳（規格 5.B／5.G・步驟 2）：只計本 run 的事件
+    # 切片，與 draftRepairSummary 內的 rewriteOutcomeStates 同值。
+    _slim_summary["rewriteOutcomeStates"] = (
+        draft_repair.rewrite_outcome_states(
+            DRAFT_REPAIR_EVENTS[_repair_events_mark:]))
     return {
         "stories": stories,
         "spares": spares,
+        # 精簡收斂觀測彙總（規格 5.G）：步驟 4 接進出刊紀錄與
+        # news.json 頂層旗標；此處先隨結果回傳。
+        "slim": _slim_summary,
         "hook": taiwan_result.get("hook") or international_result.get("hook") or "",
         "taiwanImpact": {
             **(taiwan_result.get("taiwanImpact") or {}),
@@ -6837,6 +7236,18 @@ def _finalize_edition_record(ctx: dict[str, Any]) -> None:
             record["eliminations"])
         record["lifecycleEvents"] = list(
             HOLDING_LIFECYCLE_EVENTS[ctx["lifecycleEventsStart"]:])
+        # 精簡模式觀測（規格 5.G・步驟 4）：slimMode（5.D 為真
+        # 條件）＋ slimConvergence 完整彙總（原因碼 write_deadline
+        # ／repair_deadline／deadline_fallback、觸發 elapsed／階
+        # 段／區、觸發時與最終兩區則數、超支秒數、被壓掉的呼叫
+        # 與重寫數、四態記帳 rewriteOutcomeStates、無進展停止
+        # noProgress）。call_model 未跑（來源不足直接組版等）時
+        # slim 為 None：slimMode=False、彙總 None（誠實缺席）。
+        _slim_rec = ctx.get("slim")
+        record["slimMode"] = bool(
+            isinstance(_slim_rec, dict) and _slim_rec.get("slimMode"))
+        record["slimConvergence"] = (
+            _slim_rec if isinstance(_slim_rec, dict) else None)
         record["editionFailureCode"] = ctx.get("editionFailureCode")
         record["outcome"] = ctx.get("outcome")
         # 第 3 步・受約束重新選稿紀錄：「本版經降量修復」是發布狀態
@@ -6916,6 +7327,10 @@ def _main_impl(ctx: dict[str, Any]) -> int:
             if not isinstance(stories, list):
                 print("WARN: AI 回傳 stories 格式錯誤，改用歷史新聞補位")
                 stories = []
+    # 精簡收斂彙總（規格 5.G・步驟 4）：供 news.json 頂層旗標與
+    # 出刊紀錄使用；generated 非 dict（例外路徑）時為 None。
+    ctx["slim"] = (
+        generated.get("slim") if isinstance(generated, dict) else None)
     # 已寫好但未選入的備選稿（換選修法用）：與選入稿同批產生，
     # 不新增 Gemini 呼叫。Gemini 全滅時 generated 為 {} → 備選為空。
     spare_items: list[dict[str, Any]] = []
@@ -7652,6 +8067,13 @@ def _main_impl(ctx: dict[str, Any]) -> int:
         "degradedCount": sum(1 for s in enriched_stories if s.get("degraded")),
         "degradedNote": ("本版含降級版新聞：人工智慧服務未回應時，依來源資料照標準格式整理，詳情請看原文。"
                          if any(s.get("degraded") for s in enriched_stories) else ""),
+        # 精簡收斂旗標（規格 5.D／5.F・步驟 4）：與 degradedUsed
+        # 同一層；slimMode 只表示「本版寫稿有被收斂壓掉呼叫」，
+        # 不是發布判斷依據——社群／短片資格照逐則 degraded 旗
+        # 標判，絕不看這個旗標。
+        "slimMode": bool(
+            isinstance(ctx.get("slim"), dict)
+            and ctx["slim"].get("slimMode")),
         "editionRecord": edition_ops.edition_record(
             date=today_str, slot=edition_ops.slot_for_hour(now.hour),
             updated_at=now.isoformat(timespec="seconds"),

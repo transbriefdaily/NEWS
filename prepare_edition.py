@@ -144,6 +144,177 @@ def pending_product_ok(root: Path, date_str: str, slot: str) -> tuple[bool, str]
     return True, "已備妥"
 
 
+# 開關關閉值集合（F1・三方審查共識）：與 update_news.py 同一
+# 套語意——值（strip+lower）在 {off,0,false,no} → 關閉，其餘
+# （含未設定、空字串）→ 開啟。兩支程式曾各自實作、判定不一致
+# （update_news 只認 off），聯動回歸測試釘住不得再分歧。
+_SLIM_OFF_VALUES = frozenset({"off", "0", "false", "no"})
+
+
+def _slim_enabled() -> bool:
+    """精簡模式總開關（與 update_news 同語意；prepare 是獨立
+    行程，照本 repo 既有慣例各自讀 env）。關閉時取代矩陣整段
+    不啟用、prepare 行為與現行一致。"""
+    return os.environ.get(
+        "TRANSBRIEF_SLIM_MODE", "").strip().lower() not in (
+        _SLIM_OFF_VALUES)
+
+
+def _pending_slim(root: Path, manifest: Any) -> bool:
+    """待發成品是否精簡版：以 manifest 的 slimMode 為準
+    （F7・ChatGPT P1 定版保守判定）。manifest 缺此欄位 →
+    直接視為非精簡，不再退讀 pending/news.json——舊成品的
+    manifest 本就沒有這個欄位，退讀內文旗標會把「格式較舊」
+    誤判成精簡、誤觸取代路徑；缺欄位＝非精簡（規格 5.D）。"""
+    if isinstance(manifest, dict) and "slimMode" in manifest:
+        return bool(manifest.get("slimMode"))
+    return False
+
+
+def _pending_already_switched(root: Path, manifest: Any) -> bool:
+    """待發成品是否已被 switch 取用：正式檔案與 manifest 雜湊
+    全部相等（與 pending_slot_state 判 switched 同一比法）。
+    已取用的成品不可取代（規格 5.D）。"""
+    files = manifest.get("files") if isinstance(manifest, dict) else None
+    if not files:
+        return False
+    pending_dir = Path(root) / PENDING_DIR_NAME
+    checked = 0
+    for name, entry in files.items():
+        if not isinstance(entry, dict):
+            return False
+        digest = entry.get("sha256")
+        if digest is None:
+            continue
+        formal = Path(root) / name
+        staged = pending_dir / name
+        if (not formal.exists() or not staged.exists()
+                or sha256_file(staged) != digest
+                or sha256_file(formal) != digest):
+            return False
+        checked += 1
+    # 空雜湊防呆（F8・ChatGPT 建議）：至少一個有效 digest 驗
+    # 證通過才可能回 True；全部條目都缺 sha256 時舊行為會空
+    # 轉回 True（等於沒驗就宣稱已被取用），改回 False。
+    return checked > 0
+
+
+def replacement_decision(old: dict[str, Any],
+                         new: dict[str, Any]) -> tuple[bool, str]:
+    """取代矩陣（規格 5.D 定版）。old／new 皆為
+    {slim, taiwan, international, degraded}。只在 old 為精簡版
+    時由 run_prepare 呼叫；函式本身對所有組合給出判定：
+    - 新非精簡 vs 舊精簡：兩區則數皆不減且模板數不增才取代。
+    - 雙精簡：總則數不減且模板數不增才取代。
+    - 其餘（舊非精簡、新精簡對舊非精簡）：永不取代。"""
+    if old.get("slim") and not new.get("slim"):
+        if (new["taiwan"] >= old["taiwan"]
+                and new["international"] >= old["international"]
+                and new["degraded"] <= old["degraded"]):
+            return True, "新版非精簡，兩區則數不減、模板數不增"
+        return False, "新版非精簡，但則數或模板數條件不滿足"
+    if old.get("slim") and new.get("slim"):
+        if (new["taiwan"] + new["international"]
+                >= old["taiwan"] + old["international"]
+                and new["degraded"] <= old["degraded"]):
+            return True, "雙精簡，總則數不減、模板數不增"
+        return False, "雙精簡，但總則數或模板數條件不滿足"
+    return False, "舊版非精簡（或新版精簡對舊版非精簡），永不取代"
+
+
+def _snapshot_pending(pending_dir: Path) -> Path:
+    """覆寫待發區前先備份現有成品（原子替換的保險）：備份放
+    pending/.backup；回傳備份目錄。
+
+    先寫到 .backup.tmp 再 rename 成 .backup（F2(c)）：程序在
+    備份途中被殺時只會留下 .tmp 半成品，.backup 永遠是完整
+    一份，不會出現「備份本身寫一半」的假保險。"""
+    tmp_dir = pending_dir / ".backup.tmp"
+    backup_dir = pending_dir / ".backup"
+    if tmp_dir.exists():
+        shutil.rmtree(tmp_dir)
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    for name in list(DATA_FILES) + ["manifest.json"]:
+        source = pending_dir / name
+        if source.exists():
+            shutil.copy2(source, tmp_dir / name)
+    if backup_dir.exists():
+        shutil.rmtree(backup_dir)
+    os.replace(tmp_dir, backup_dir)
+    return backup_dir
+
+
+def _restore_pending(pending_dir: Path, backup_dir: Path) -> bool:
+    """把待發區還原成備份當時的狀態：備份有的複製回去、備份
+    沒有的（覆寫中途才生出的）刪掉。回傳是否還原成功——
+    呼叫端據此決定備份能不能刪（F2(b)：還原失敗必須保留
+    .backup 供人工救援，不得無條件刪掉最後一份好資料）。"""
+    try:
+        for name in list(DATA_FILES) + ["manifest.json"]:
+            target = pending_dir / name
+            source = backup_dir / name
+            if source.exists():
+                shutil.copy2(source, target)
+            elif target.exists():
+                target.unlink()
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARN: 待發區還原失敗：{exc}")
+        return False
+    return True
+
+
+def _recover_residual_backup(root: Path, pending_dir: Path) -> None:
+    """啟動時殘留備份恢復（F2(d)）：上一個 run 若在覆寫中途
+    被殺（或還原失敗保留了備份），pending/.backup 會殘留。
+    本檢查必須在任何新 snapshot 之前執行——否則新 snapshot
+    會先把殘留備份刪掉、混版的 pending 就再也救不回來。
+    - pending 本身完整（pending_product_ok 通過）：殘留備份
+      只是已提交成品的舊保險，清除即可。
+    - pending 不完整：先從 .backup 還原；還原成功才刪備份，
+      失敗保留備份並警告（不擋本次準備，還原後的狀態會由
+      後續槽位判定照常處理）。"""
+    backup_dir = pending_dir / ".backup"
+    if not backup_dir.is_dir():
+        return
+    manifest = load_json(pending_dir / "manifest.json")
+    ok = False
+    if isinstance(manifest, dict):
+        ok, _why = pending_product_ok(
+            root, str(manifest.get("editionDate") or ""),
+            manifest_slot(manifest))
+    if ok:
+        shutil.rmtree(backup_dir, ignore_errors=True)
+        print("INFO: 待發成品完整，清除上次殘留的備份。")
+        return
+    print("WARN: 偵測到殘留備份且待發成品不完整，"
+          "先從備份還原待發區。")
+    if _restore_pending(pending_dir, backup_dir):
+        shutil.rmtree(backup_dir, ignore_errors=True)
+        print("INFO: 已從殘留備份還原待發成品。")
+    else:
+        print("WARN: 殘留備份還原失敗，備份保留在 "
+              "pending/.backup，請人工處理。")
+
+
+def _annotate_manifest_decision(pending_dir: Path,
+                                info: dict[str, Any]) -> None:
+    """新產出被矩陣擋下時，把判定記在舊 manifest 上（觀測欄位，
+    規格 5.G「pending 是否被覆寫及原因」）。manifest 不在
+    pending_product_ok 的雜湊涵蓋內，補記不影響成品完整性；
+    寫入失敗只警告、不改變判定。"""
+    try:
+        manifest = load_json(pending_dir / "manifest.json")
+        if isinstance(manifest, dict):
+            manifest["lastReplacementDecision"] = info
+            atomic_write_json(pending_dir / "manifest.json", manifest)
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARN: 取代判定補記 manifest 失敗（不影響判定）：{exc}")
+
+
+class _PrepareCommitFail(Exception):
+    """待發區寫入段的預期失敗：訊息即原本要印的 FAIL 內容。"""
+
+
 def pending_slot_state(root: Path, date_str: str, slot: str) -> tuple[str, str]:
     """判斷 pending 槽位現況（必改 6）。
 
@@ -243,6 +414,9 @@ def build_manifest(*, date_str: str, slot: str, prepared_at: str,
         "generationMode": str(record.get("generationMode") or ""),
         "degradedUsed": bool(payload.get("degradedUsed")),
         "degradedCount": int(payload.get("degradedCount") or 0),
+        # 精簡旗標（規格 5.D・步驟 4）：與 degradedUsed 同一條
+        # 複製通道；舊 payload 無此欄位時為 False（非精簡）。
+        "slimMode": bool(payload.get("slimMode")),
     }
 
 
@@ -276,6 +450,12 @@ def run_prepare(root: Path, date_str: str, slot: str, *,
     root = Path(root)
     pending_dir = root / PENDING_DIR_NAME
 
+    # 殘留備份恢復（F2(d)）：上次覆寫中途被殺或還原失敗時
+    # pending/.backup 會殘留；必須在槽位判定與任何新 snapshot
+    # 之前先處理，否則混版 pending 會被誤判、新備份更會把最
+    # 後一份好資料覆掉。
+    _recover_residual_backup(root, pending_dir)
+
     # 槽位規則（必改 6）：先判槽位狀態，再決定略過／清除／中止。
     state, state_why = pending_slot_state(root, date_str, slot)
     if state == "blocked" and not force:
@@ -285,12 +465,31 @@ def run_prepare(root: Path, date_str: str, slot: str, *,
     if state in ("expired", "switched"):
         print(f"INFO: 清除待發槽位（{state_why}）後重產本版成品。")
         clear_pending(root)
-    elif state == "own" and not force:
+    replace_ctx: dict[str, Any] | None = None
+    if state == "own" and not force:
         ok, why = pending_product_ok(root, date_str, slot)
         if ok:
-            print(f"INFO: 待發區已有本版成品（{date_str} {slot}），準備補跑略過。")
-            return 0
-        print(f"INFO: 待發區本版成品不完整（{why}），重新準備。")
+            # 取代矩陣入口（規格 5.D・步驟 4）：只有「舊成品是
+            # 精簡版」且開關開啟時，才不直接略過、改走重新準
+            # 備＋矩陣判定；舊成品非精簡、或開關關閉，行為與
+            # 現行完全一致（直接略過）。已被 switch 取用的成
+            # 品（正式檔與 manifest 雜湊全等）不可取代，直接
+            # 略過。證據：prepare workflow 有 concurrency 群
+            # 組（同群組排隊、不並行），準備時段 05:13／05:43
+            # ／06:13 與切換 06:47／06:57 不重疊；此檢查再擋
+            # 「切換剛完成」的競態。
+            _old_manifest = load_json(pending_dir / "manifest.json")
+            if (not _pending_slim(root, _old_manifest)
+                    or not _slim_enabled()):
+                print(f"INFO: 待發區已有本版成品（{date_str} {slot}），準備補跑略過。")
+                return 0
+            if _pending_already_switched(root, _old_manifest):
+                print(f"INFO: 待發區本版精簡成品已被切換取用（{date_str} {slot}），不取代、略過。")
+                return 0
+            replace_ctx = {"manifest": _old_manifest}
+            print(f"INFO: 待發區本版成品為精簡版（{date_str} {slot}），重新準備，產出後依取代矩陣判定。")
+        else:
+            print(f"INFO: 待發區本版成品不完整（{why}），重新準備。")
     elif state == "blocked":  # force 人工強制：明示後照常進行
         print(f"WARN: --force 強制覆蓋被佔用的待發槽位（{state_why}）。")
 
@@ -351,47 +550,149 @@ def run_prepare(root: Path, date_str: str, slot: str, *,
                 print(f"- {error}")
             return 1
 
-        pending_dir.mkdir(parents=True, exist_ok=True)
-        file_entries: dict[str, Any] = {}
-        for name in DATA_FILES:
-            required = name in REQUIRED_FILES
-            source = staging / name
-            if not source.exists():
-                if required:
-                    print(f"FAIL: 管線未產出必要資料檔 {name}，待發區不更新。")
-                    return 1
-                # 可選檔未產出（例如 stockpile.json 尚不存在）：manifest
-                # 標 sha256=null，並清掉 pending 內的舊殘留（必改 5）。
-                (pending_dir / name).unlink(missing_ok=True)
-                file_entries[name] = _absent_entry(required=False)
-                continue
-            tmp_target = pending_dir / f".tmp_{name}"
-            shutil.copy2(source, tmp_target)
-            os.replace(tmp_target, pending_dir / name)
-            entry = _file_entry(pending_dir / name, required=required)
-            if name == "news.json":
-                stories = payload.get("newsList") or []
-                entry["storyCount"] = len(stories)
-                entry["selectedTaiwan"] = manifest_counts(payload)[0]
-                entry["selectedInternational"] = manifest_counts(payload)[1]
-                entry["degradedUsed"] = bool(payload.get("degradedUsed"))
-                entry["degradedCount"] = int(payload.get("degradedCount") or 0)
-            file_entries[name] = entry
+        # 取代矩陣判定（規格 5.D・步驟 4）：只有 replace_ctx 在
+        # （舊成品為精簡版且未被取用）才走這裡。新產出不合矩陣
+        # → 不取代：判定補記在舊 manifest 上（觀測欄位 5.G），
+        # 舊成品原封不動、函式直接結束。
+        replacement_info: dict[str, Any] | None = None
+        if replace_ctx is not None:
+            _old_payload = load_json(pending_dir / "news.json")
+            _old_manifest = replace_ctx["manifest"]
+            if isinstance(_old_payload, dict):
+                _o_tw, _o_intl = manifest_counts(_old_payload)
+                _o_deg = int(_old_payload.get("degradedCount") or 0)
+            else:
+                _o_tw = int(_old_manifest.get("selectedTaiwan") or 0)
+                _o_intl = int(_old_manifest.get("selectedInternational") or 0)
+                _o_deg = int(_old_manifest.get("degradedCount") or 0)
+            _n_tw, _n_intl = manifest_counts(payload)
+            _old_info = {"slim": True, "taiwan": _o_tw,
+                         "international": _o_intl, "degraded": _o_deg}
+            _new_info = {"slim": bool(payload.get("slimMode")),
+                         "taiwan": _n_tw, "international": _n_intl,
+                         "degraded": int(payload.get("degradedCount") or 0)}
+            _replace, _reason = replacement_decision(_old_info, _new_info)
+            replacement_info = {
+                "replaced": _replace, "reason": _reason,
+                "old": _old_info, "new": _new_info,
+                "decidedAt": (now or dt.datetime.now(TZ_TPE)).isoformat(
+                    timespec="seconds"),
+            }
+            if not _replace:
+                _annotate_manifest_decision(pending_dir, replacement_info)
+                print(f"INFO: 新產出未取代待發區精簡成品（{_reason}），保留舊版。")
+                return 0
 
-        prepared_at = (now or dt.datetime.now(TZ_TPE)).isoformat(timespec="seconds")
-        manifest = build_manifest(
-            date_str=date_str, slot=slot, prepared_at=prepared_at,
-            payload=payload, file_entries=file_entries,
-            previous_formal_updated_at=previous_formal_updated_at,
-            base_hashes=base_hashes,
-            prepare_run=prepare_run or detect_prepare_run())
-        # manifest 最後寫：它存在就代表成品完整（切換端以它為準）。
-        atomic_write_json(pending_dir / "manifest.json", manifest)
-        print(f"PASS: 待發成品已就緒：{date_str} {slot}"
-              f"（台灣 {manifest['selectedTaiwan']} 則、"
-              f"國際 {manifest['selectedInternational']} 則、"
-              f"降級 {manifest['degradedCount']} 則），等待切換。")
-        return 0
+        # 已切換保護複查（F9・Claude 必修 2）：取代路徑的產稿
+        # 可能耗時數分鐘，產稿前的「未被取用」檢查不足以保證
+        # 寫入當下仍未被取用——寫入段開始前（備份之前）再查
+        # 一次；已被 switch 取用 → 放棄取代、不動 pending、
+        # 回傳 0 並把原因補記在 manifest（觀測欄位）。
+        # 「已取用不可取代」的完整保證鏈：pending_slot_state
+        # 的 switched 判定（他版次已切換未清直接清槽）＋產稿
+        # 前 _pending_already_switched 檢查（本版次）＋此處寫
+        # 入前複查＋prepare workflow 的 concurrency 群組與準
+        # 備 05:13／05:43／06:13、切換 06:47／06:57 時段不重
+        # 疊（workflow 證據）。
+        if replace_ctx is not None:
+            _fresh_manifest = load_json(pending_dir / "manifest.json")
+            if _pending_already_switched(root, _fresh_manifest):
+                _annotate_manifest_decision(pending_dir, {
+                    "replaced": False,
+                    "reason": "產稿期間待發成品已被 switch 取用，"
+                              "放棄取代",
+                    "decidedAt": (now or dt.datetime.now(TZ_TPE)).isoformat(
+                        timespec="seconds"),
+                })
+                print("INFO: 待發區精簡成品在產稿期間已被切換取用，"
+                      "放棄取代、保留原成品。")
+                return 0
+
+        # 覆寫待發區前的保險（規格 5.D 原子替換）：state ==
+        # own（槽位已有本版成品，含不完整重產與矩陣核准的取
+        # 代）時先備份；寫入段中途失敗 → 還原，舊成品完整保留
+        # 且仍通過 pending_product_ok。其他 state 槽位本就沒
+        # 有本版成品（force 人工強制亦同），不備份、行為與現
+        # 行一致。
+        backup_dir: Path | None = None
+        if state == "own":
+            backup_dir = _snapshot_pending(pending_dir)
+        committed = False
+        restore_ok = True
+        try:
+            pending_dir.mkdir(parents=True, exist_ok=True)
+            file_entries: dict[str, Any] = {}
+            for name in DATA_FILES:
+                required = name in REQUIRED_FILES
+                source = staging / name
+                if not source.exists():
+                    if required:
+                        raise _PrepareCommitFail(
+                            f"管線未產出必要資料檔 {name}，待發區不更新")
+                    # 可選檔未產出（例如 stockpile.json 尚不存在）：manifest
+                    # 標 sha256=null，並清掉 pending 內的舊殘留（必改 5）。
+                    (pending_dir / name).unlink(missing_ok=True)
+                    file_entries[name] = _absent_entry(required=False)
+                    continue
+                tmp_target = pending_dir / f".tmp_{name}"
+                shutil.copy2(source, tmp_target)
+                os.replace(tmp_target, pending_dir / name)
+                entry = _file_entry(pending_dir / name, required=required)
+                if name == "news.json":
+                    stories = payload.get("newsList") or []
+                    entry["storyCount"] = len(stories)
+                    entry["selectedTaiwan"] = manifest_counts(payload)[0]
+                    entry["selectedInternational"] = manifest_counts(payload)[1]
+                    entry["degradedUsed"] = bool(payload.get("degradedUsed"))
+                    entry["degradedCount"] = int(payload.get("degradedCount") or 0)
+                file_entries[name] = entry
+
+            prepared_at = (now or dt.datetime.now(TZ_TPE)).isoformat(timespec="seconds")
+            manifest = build_manifest(
+                date_str=date_str, slot=slot, prepared_at=prepared_at,
+                payload=payload, file_entries=file_entries,
+                previous_formal_updated_at=previous_formal_updated_at,
+                base_hashes=base_hashes,
+                prepare_run=prepare_run or detect_prepare_run())
+            if replacement_info is not None:
+                # 取代成立：判定與新舊摘要記進新 manifest（5.G）。
+                manifest["replacement"] = replacement_info
+            # manifest 最後寫：它存在就代表成品完整（切換端以它為準）。
+            atomic_write_json(pending_dir / "manifest.json", manifest)
+            print(f"PASS: 待發成品已就緒：{date_str} {slot}"
+                  f"（台灣 {manifest['selectedTaiwan']} 則、"
+                  f"國際 {manifest['selectedInternational']} 則、"
+                  f"降級 {manifest['degradedCount']} 則），等待切換。")
+            committed = True
+            return 0
+        except _PrepareCommitFail as exc:
+            if backup_dir is not None:
+                restore_ok = _restore_pending(pending_dir, backup_dir)
+                if restore_ok:
+                    print(f"FAIL: {exc}；待發區已還原為覆寫前的成品。")
+                else:
+                    print(f"FAIL: {exc}；待發區還原失敗，"
+                          "備份保留在 pending/.backup。")
+            else:
+                print(f"FAIL: {exc}")
+            return 1
+        except BaseException:
+            # F2(a)：KeyboardInterrupt／SystemExit 也要先還原
+            # 再拋——舊行為只接 Exception，這兩種中斷會留下混
+            # 版 pending 且 finally 還把備份刪掉。
+            if backup_dir is not None:
+                restore_ok = _restore_pending(pending_dir, backup_dir)
+            raise
+        finally:
+            # F2(b)：備份只在「提交成功」或「還原成功」後才
+            # 刪；還原失敗 → 保留 .backup 並醒目警告，那是待
+            # 發區最後一份完整資料。
+            if backup_dir is not None:
+                if committed or restore_ok:
+                    shutil.rmtree(backup_dir, ignore_errors=True)
+                else:
+                    print("WARN: 待發區還原失敗，備份保留在 "
+                          "pending/.backup，請勿刪除、請人工處理。")
     finally:
         # 暫存區狀態寫回（不論本輪成功或失敗都要保留：稿件被擋下
         # 正是最需要留住暫存的時刻）。暫存區版本沒變就不寫回。
