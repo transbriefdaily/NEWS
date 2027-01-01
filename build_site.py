@@ -226,12 +226,13 @@ def source_button(item: dict) -> str:
 
 YESTERDAY_LINK = '<a class="yesterday-button" href="https://www.youtube.com/@TransBriefDaily/shorts" target="_blank" rel="noopener noreferrer">🎬 昨日短片</a>'
 
-# 昨日短片頁嵌入的公開完整版短片（新到舊；更新短片時改這裡即可）
+# 昨日短片頁嵌入的公開完整版短片（新到舊；頁面只顯示最新三部，站主 2027-01-01 定案，不用點擊率挑片）
+# 維護規矩：新片「實際公開可播放」後才加進來（不以排程時間為準），最新放最上、以 Video ID 去重；
+# 第一支標「最新完整版」、其餘標「完整版」。顯示上限由 yesterday_shorts_html 的切片保證，清單變長也不多放。
 YESTERDAY_SHORTS = (
     ("qzRLuAj0mD0", "批發業暴增47%", "最新完整版"),
     ("bKO4sTUqrYM", "關稅貸款229億", "完整版"),
     ("mnFTATeRemY", "核二再運轉", "完整版"),
-    ("1UdwUUKDS-o", "油價凍漲", "完整版"),
 )
 
 def yesterday_shorts_html() -> str:
@@ -242,7 +243,7 @@ def yesterday_shorts_html() -> str:
         f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
         f'<h2>{esc(title)}</h2><p>{esc(label)}</p>'
         f'<a class="hl-link" href="https://www.youtube.com/shorts/{vid}" target="_blank" rel="noopener noreferrer">在 YouTube 觀看 ↗</a></article>'
-        for vid, title, label in YESTERDAY_SHORTS
+        for vid, title, label in YESTERDAY_SHORTS[:3]
     )
     return f'<div class="shorts-grid">{cards}</div>'
 
