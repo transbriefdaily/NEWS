@@ -129,6 +129,10 @@ ARCHIVE_JSON_PATH = (
 STOCKPILE_JSON_PATH = (
     (PUBLIC_DIR / "stockpile.json") if (PUBLIC_DIR / "stockpile.json").exists() else (ROOT_DIR / "stockpile.json")
 )
+# 本輪庫存讀取是否失敗（壞檔／IO 錯誤）：_load_stockpile 設定。
+# 為 True 時結算段必須跳過 stockpile.json 寫回——讀到的 [] 不是真的
+# 空庫存，寫回去會把原檔蓋掉（備份已改名留證）。三方審查 F4/F7。
+STOCKPILE_LOAD_FAILED = False
 
 # 預排發布「準備模式」（2026-12-27）：環境變數 TRANSBRIEF_DATA_DIR 指定時，
 # 三個資料檔改讀寫該目錄——成品先在暫存區產生並驗證，通過後才由
@@ -3449,11 +3453,65 @@ def template_fill_items(articles: list[dict[str, Any]],
 
 
 def _load_stockpile() -> list[dict[str, Any]]:
+    # 壞檔不再靜默吞掉：改名備份 stockpile.corrupt-<時間戳>.json 留證
+    # 後回空清單（2026-12-31 定案，stockpile.load_entries）；入庫端
+    # （pool_fetch）讀到 corrupt 旗標會中止本輪，絕不寫空檔覆蓋。
+    # 讀取失敗（壞檔／IO）時另設模組旗標 STOCKPILE_LOAD_FAILED，
+    # 結算段據此跳過寫回，避免把 [] 蓋回原檔（審查 F4/F7）。
+    global STOCKPILE_LOAD_FAILED
+    now = dt.datetime.now()
+    stamp = now.strftime("%Y%m%d-%H%M%S") \
+        + f"-{now.microsecond // 1000:03d}"
+    entries, status = stockpile.load_entries(STOCKPILE_JSON_PATH, stamp=stamp)
+    STOCKPILE_LOAD_FAILED = bool(
+        status.get("corrupt") or status.get("io_error"))
+    if status.get("corrupt"):
+        print(f"ERROR: 常備庫存檔損壞，已備份為 {status.get('backup') or '（改名失敗）'}"
+              "，本輪視為無庫存、結算不寫回", flush=True)
+    elif status.get("io_error"):
+        print("ERROR: 常備庫存檔讀取失敗（IO），本輪視為無庫存、"
+              "結算不寫回", flush=True)
+    return entries
+
+
+def _settle_stockpile(stock_entries: list[dict[str, Any]],
+                      used_ids: list[str], edition_id: str,
+                      used_at: str, today_str: str) -> bool:
+    """出刊後庫存結算：標記用過＋清過期＋寫回 stockpile.json。
+
+    本輪讀取曾失敗（STOCKPILE_LOAD_FAILED，壞檔／IO）時跳過寫回
+    並回 False——手上的清單是讀失敗後的 []，寫回去會把原檔蓋成
+    空庫存（審查 F4）。寫檔本身失敗不擋出刊（穩定優先），回 False。
+    """
+    if STOCKPILE_LOAD_FAILED:
+        print("ERROR: 本輪庫存讀取失敗（壞檔/IO），跳過庫存結算寫回，"
+              "避免以空清單覆蓋原檔", flush=True)
+        return False
+    stock_entries = stockpile.mark_used(
+        stock_entries, used_ids, edition_id, used_at)
+    stock_entries = stockpile.purge_expired(stock_entries, today_str)
     try:
-        data = json.loads(STOCKPILE_JSON_PATH.read_text(encoding="utf-8"))
-        return data if isinstance(data, list) else []
+        atomic_write_json(STOCKPILE_JSON_PATH, stock_entries)
+        print(f"INFO: 常備庫存結算：本版用 {len(used_ids)} 則、"
+              f"庫存共 {len(stock_entries)} 則（入庫由池子層執行）")
+        return True
+    except Exception as exc:  # 庫存寫入失敗不擋出刊（穩定優先）
+        print(f"WARN: 常備庫存存檔失敗（不影響出刊）：{exc}")
+        return False
+
+
+def _load_current_news_stories() -> list[dict[str, Any]]:
+    """目前 news.json 的故事清單（取用端去重用）：人工上傳版次不會
+    寫 news_archive.json，庫存取用時要把目前版的網址一併排除，
+    否則可能與目前版重複出刊（2026-12-31 定案）。"""
+    try:
+        data = json.loads(NEWS_JSON_PATH.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return []
+    if not isinstance(data, dict):
+        return []
+    return [s for s in (data.get("newsList") or data.get("stories") or [])
+            if isinstance(s, dict)]
 
 
 def _load_history_stories(editions: int = 6) -> list[dict[str, Any]]:
@@ -5420,7 +5478,9 @@ def _main_impl(ctx: dict[str, Any]) -> int:
     # 先把合格庫存稿注入候選尾端（新稿優先），出刊前再修剪到
     # 「只補到每區最低則數」；本版沒用到的庫存稿不標記用過。
     stock_entries = _load_stockpile()
-    _history = _load_history_stories(editions=6)
+    # 取用端去重窗口擴大為近 30 版（約 10 天），並排除目前 news.json
+    # 的故事（人工版次不寫 archive 的盲點）——2026-12-31 定案第 4 點。
+    _history = _load_history_stories(editions=30) + _load_current_news_stories()
     _next_index = max((int(a.get("sourceIndex") or 0) for a in articles),
                       default=-1) + 1
     _stock_candidates, _stock_items = _stockpile_injection(
@@ -5924,32 +5984,15 @@ def _main_impl(ctx: dict[str, Any]) -> int:
     generated["hook"] = "本版重點：" + "；".join(
         s["title"]["zh"].rstrip("。") for s in hook_stories) + "。"
 
-    # 常備庫存結算（出刊確定後才做）：用掉的庫存稿標記用過永不再出；
-    # 本時段選稿後沒用上的不易過期新稿入庫，供日後缺稿時補版。
-    stock_entries = stockpile.mark_used(
+    # 常備庫存結算（出刊確定後才做）：用掉的庫存稿標記用過永不再出，
+    # 並清掉已過期條目。入庫已改由池子層（pool_fetch）統一執行
+    # （2026-12-31 定案：入庫單一寫入者收斂到池子層；本端只保留
+    # mark_used 與 purge_expired 兩個出刊端必要寫入）。結算收進
+    # _settle_stockpile：本輪讀取失敗（壞檔/IO）時跳過寫回（F4）。
+    _settle_stockpile(
         stock_entries, _stock_used_ids,
         f"{today_str}-{edition_ops.slot_for_hour(now.hour)}",
-        now.isoformat(timespec="seconds"))
-    _deposit: list[dict[str, Any]] = []
-    for a in articles:
-        if int(a.get("sourceIndex") or 0) in used_indices:
-            continue
-        _cat_key = _story_slot(a, {})
-        if not stockpile.is_evergreen(a, _cat_key, license_tier(str(a.get("sourceId") or ""))):
-            continue
-        _lic_text, _lic_url = source_license(a)
-        _entry_src = dict(a)
-        _entry_src["_license"] = {"text": _lic_text, "url": _lic_url}
-        _deposit.append(stockpile.make_entry(
-            _entry_src, _cat_key, zone_of_story(a), today_str))
-    stock_entries, _stock_added = stockpile.deposit(stock_entries, _deposit)
-    stock_entries = stockpile.purge_expired(stock_entries, today_str)
-    try:
-        atomic_write_json(STOCKPILE_JSON_PATH, stock_entries)
-        print(f"INFO: 常備庫存結算：本版用 {len(_stock_used_ids)} 則、"
-              f"新入庫 {_stock_added} 則、庫存共 {len(stock_entries)} 則")
-    except Exception as exc:  # 庫存寫入失敗不擋出刊（穩定優先）
-        print(f"WARN: 常備庫存存檔失敗（不影響出刊）：{exc}")
+        now.isoformat(timespec="seconds"), today_str)
 
     news_payload = {
         "editionDate": today_str,

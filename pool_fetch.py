@@ -28,6 +28,7 @@ from pathlib import Path
 from typing import Any
 
 import edition_ops
+import stockpile
 import update_news as un
 
 ROOT_DIR = Path(__file__).resolve().parent
@@ -238,6 +239,13 @@ def build_snapshot(slot: str, *, now: dt.datetime | None = None) -> dict[str, An
             "duplicates_blocked": duplicates_blocked,
             "history_blocked": history_blocked,
             "stockpile_note": stockpile_note,
+            "stockpile_deposit": {
+                "eligible": 0, "new": 0, "dup_blocked": 0,
+                "ledger_blocked": 0, "archive_blocked": 0,
+                "expired_skipped": 0,
+                "corrupt": False, "inventory_total": len(inventory),
+                "note": "pending",
+            },
             "capacity_warnings": _capacity_warnings(candidates),
         },
         "summary": {
@@ -300,12 +308,253 @@ def publish_snapshot(snapshot: dict[str, Any], *, keep: int = 9) -> Path:
     return target
 
 
+def _ledger_blocked_sets(ledger_path: Path) -> tuple[set[str], set[str], str]:
+    """30 天總帳「只讀」檢查（定案第 4 點）：直接讀 pool/ledger.json，
+    status=published 或 reserved 的 fingerprint／URL 集合。
+
+    嚴禁用 pool_ledger.claim()／is_available()——它們會寫檔、取租約，
+    反而擋住該稿日後正常使用。
+
+    回傳 (fingerprints, urls, 讀取狀態)；狀態分級（審查 F5）：
+    "missing"＝檔案不存在（可接受，回空集合照常入庫）；"ok"＝讀到且
+    結構正確；"error"＝檔案存在但讀不到／解析失敗／結構不合（異常，
+    呼叫端中止本輪入庫，不再 fail-open 靜默漏擋）。
+    """
+    try:
+        raw = ledger_path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return set(), set(), "missing"
+    except (OSError, UnicodeDecodeError):
+        return set(), set(), "error"
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        return set(), set(), "error"
+    entries = data.get("entries") if isinstance(data, dict) else None
+    if not isinstance(entries, dict):
+        return set(), set(), "error"
+    fingerprints: set[str] = set()
+    urls: set[str] = set()
+    for fp, entry in entries.items():
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("status") not in ("published", "reserved"):
+            continue
+        fingerprints.add(str(fp))
+        url = str(entry.get("url") or "").strip().lower().rstrip("/")
+        if url:
+            urls.add(url)
+    return fingerprints, urls, "ok"
+
+
+def _archive_url_set(archive_path: Path) -> tuple[set[str], str]:
+    """全量 news_archive.json 的已刊 URL 集（定案第 4 點）。
+
+    回傳 (urls, 讀取狀態)，分級同 _ledger_blocked_sets（審查 F5）：
+    "missing"／"ok"／"error"（存在但解析失敗或根不是 list）。
+    """
+    try:
+        raw = archive_path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return set(), "missing"
+    except (OSError, UnicodeDecodeError):
+        return set(), "error"
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        return set(), "error"
+    if not isinstance(data, list):
+        return set(), "error"
+    urls: set[str] = set()
+    for edition in data:
+        if not isinstance(edition, dict):
+            continue
+        for story in (edition.get("newsList") or edition.get("stories") or []):
+            if isinstance(story, dict):
+                url = str(story.get("url") or story.get("sourceUrl") or "") \
+                    .strip().lower().rstrip("/")
+                if url:
+                    urls.add(url)
+    return urls, "ok"
+
+
+def deposit_pass(snapshot: dict[str, Any], *,
+                 stockpile_path: Path | None = None,
+                 ledger_path: Path | None = None,
+                 archive_path: Path | None = None,
+                 ) -> dict[str, Any]:
+    """常青庫存入庫（定案第 1–7、9 點）：publish_snapshot 之後、同一
+    支程式內執行。只收本輪 fresh candidates（carried_over 跳過）、
+    逐來源健康把關（該來源本輪 status=ok 才收）、分類用
+    update_news._story_slot 實算、無 publishedAt 不收。
+
+    去重三層：stockpile 自身 dedupe、30 天總帳只讀檢查、全量
+    news_archive URL 集。壞檔／庫存 IO 錯誤／帳本或 archive 存在但
+    讀不到 → 本輪中止、絕不寫檔覆蓋（審查 F5/F7）。入庫順序：先清
+    既有過期條目再 deposit、deposit 後再清一次（審查 F6）；候選在
+    intake 就已過期者不計 eligible、另記 expired_skipped。
+    每輪結束都落盤（0 新增且檔案不存在時寫 [] 建檔）。
+    回傳 health 的 stockpile_deposit 區塊。
+    """
+    stockpile_path = stockpile_path or un.STOCKPILE_JSON_PATH
+    ledger_path = ledger_path or (POOL_DIR / "ledger.json")
+    archive_path = archive_path or un.ARCHIVE_JSON_PATH
+    today = str(snapshot.get("date") or "")
+    stats: dict[str, Any] = {
+        "eligible": 0, "new": 0, "dup_blocked": 0,
+        "ledger_blocked": 0, "archive_blocked": 0,
+        "expired_skipped": 0,
+        "corrupt": False, "inventory_total": 0, "note": "",
+    }
+    now_tpe = dt.datetime.now(TZ_TPE)
+    stamp = now_tpe.strftime("%Y%m%d-%H%M%S") \
+        + f"-{now_tpe.microsecond // 1000:03d}"
+    entries, load_status = stockpile.load_entries(stockpile_path, stamp=stamp)
+    if load_status.get("corrupt"):
+        # 壞檔：停＋留證（load_entries 已改名備份），本輪不入庫、
+        # 不寫任何檔案覆蓋。
+        stats["corrupt"] = True
+        stats["note"] = f"corrupt_backup:{load_status.get('backup') or ''}"
+        print(f"ERROR: 常青庫存檔損壞，本輪入庫中止（備份："
+              f"{load_status.get('backup') or '改名失敗'}）", flush=True)
+        return stats
+    if load_status.get("io_error"):
+        # 庫存檔讀取 IO 錯誤（權限等）：環境異常，比照壞檔中止，
+        # 不可把「讀不到」當成「庫存是空的」繼續寫覆蓋（審查 F7）。
+        stats["note"] = f"io_error:{stockpile_path}"
+        print(f"ERROR: 常青庫存檔讀取失敗（IO），本輪入庫中止："
+              f"{stockpile_path}", flush=True)
+        return stats
+
+    health_by_source = {
+        str(h.get("source_id") or ""): str(h.get("status") or "")
+        for h in snapshot.get("health", {}).get("sources", [])
+        if isinstance(h, dict)
+    }
+    ledger_fps, ledger_urls, ledger_status = _ledger_blocked_sets(ledger_path)
+    archive_urls, archive_status = _archive_url_set(archive_path)
+    if ledger_status == "error" or archive_status == "error":
+        # 去重來源「存在但讀不到」＝異常：中止本輪，不 fail-open
+        # 靜默漏擋（審查 F5）。檔案單純不存在（missing）照常入庫。
+        stats["note"] = (f"blocked_source_error:ledger={ledger_status},"
+                          f"archive={archive_status}")
+        stats["inventory_total"] = len(entries)
+        print(f"ERROR: 去重來源讀取異常，本輪入庫中止"
+              f"（ledger={ledger_status}, archive={archive_status}）",
+              flush=True)
+        return stats
+
+    # 先清既有過期條目再入庫：過期稿先釋放上限空間，新稿才不會被
+    # 死稿誤擠（審查 F6）；deposit 後新進條目再清一次（intake 已擋
+    # 過期候選，此為雙保險）。
+    entries = stockpile.purge_expired(entries, today)
+
+    new_entries: list[dict[str, Any]] = []
+    for cand in snapshot.get("candidates", []):
+        if not isinstance(cand, dict) or cand.get("carried_over"):
+            continue  # 沿用稿保存期由 publishedAt 錨點處理，不重複入庫
+        sid = str(cand.get("sourceId") or "")
+        if health_by_source.get(sid) != "ok":
+            continue  # 逐來源把關：本輪沒抓成功的來源不收
+        if not str(cand.get("publishedAt") or "").strip():
+            continue  # 無 publishedAt 不收（保存期錨點缺失）
+        category_key = un._story_slot(cand, {})
+        if not stockpile.is_evergreen(
+                cand, category_key, un.license_tier(sid)):
+            continue
+        # intake 就已過期（publishedAt 超過保存期）：不算合格入庫
+        # 候選，另記 expired_skipped，不進 new_entries（審查 F6）。
+        pub_d = stockpile._parse_date(str(cand.get("publishedAt") or ""))
+        today_d = stockpile._parse_date(today)
+        if pub_d is not None and today_d is not None \
+                and (today_d - pub_d).days > stockpile.MAX_AGE_DAYS:
+            stats["expired_skipped"] += 1
+            continue
+        stats["eligible"] += 1
+        fingerprint = str(cand.get("fingerprint") or "") or _candidate_key(cand)
+        url_key = str(cand.get("url") or "").strip().lower().rstrip("/")
+        if fingerprint in ledger_fps or (url_key and url_key in ledger_urls):
+            stats["ledger_blocked"] += 1
+            continue
+        if url_key and url_key in archive_urls:
+            stats["archive_blocked"] += 1
+            continue
+        lic_text, lic_url = un.source_license(cand)
+        entry_src = dict(cand)
+        entry_src["_license"] = {"text": lic_text, "url": lic_url}
+        zone = str(cand.get("zone") or (
+            "taiwan" if sid in un.TAIWAN_SOURCE_IDS else "international"))
+        new_entries.append(stockpile.make_entry(
+            entry_src, category_key, zone, today))
+
+    merged, added = stockpile.deposit(entries, new_entries)
+    stats["new"] = added
+    # added 是 deposit 的「實際插入計數」（逐筆 append 時累加，非長度
+    # 差），故 eligible − ledger − archive − added ＝被 stockpile 自身
+    # dedupe 擋下的筆數（審查 R5 核實）；max(0, …) 為防禦，避免口徑
+    # 異常時出現負數污染觀測。
+    stats["dup_blocked"] = max(
+        0, stats["eligible"] - stats["ledger_blocked"]
+        - stats["archive_blocked"] - added)
+    merged = stockpile.purge_expired(merged, today)
+    stats["inventory_total"] = len(merged)
+    # 每輪落盤：0 新增且檔案不存在也要寫出（至少 []），讓 workflow
+    # 的 git add 永遠找得到檔案（壞檔中止已在上方 return，不到這裡）。
+    tmp = stockpile_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(merged, ensure_ascii=False, indent=1),
+                   encoding="utf-8")
+    tmp.replace(stockpile_path)
+    return stats
+
+
+def _atomic_write_text(path: Path, payload: str) -> None:
+    """同目錄暫存檔＋replace 原子寫入（審查 F10）：寫一半被中斷時
+    原檔不會留下半截內容。"""
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(payload, encoding="utf-8")
+    tmp.replace(path)
+
+
+def _persist_snapshot_file(snapshot: dict[str, Any], path: Path) -> None:
+    """deposit 後把含 stockpile_deposit 區塊的快照內容回寫原檔
+    （accepted 時 latest 一併回寫）；不做滾動清理（publish_snapshot
+    已做過）。"""
+    payload = json.dumps(snapshot, ensure_ascii=False, indent=1)
+    _atomic_write_text(path, payload)
+    if snapshot.get("accepted"):
+        _atomic_write_text(LATEST_PATH, payload)
+
+
+def _run_deposit_isolated(snapshot: dict[str, Any]) -> dict[str, Any]:
+    """deposit_pass 的例外隔離包裝（審查 F2）：入庫是附屬功能，
+    任何未預期例外都不能拖垮整輪快照——記 note=error:<類型> 後
+    照常回傳統計區塊，快照流程繼續。"""
+    try:
+        return deposit_pass(snapshot)
+    except Exception as exc:  # 入庫失敗不擋快照（附屬功能隔離）
+        print(f"ERROR: 常青庫存入庫未預期失敗（不影響快照）：{exc!r}",
+              flush=True)
+        return {
+            "eligible": 0, "new": 0, "dup_blocked": 0,
+            "ledger_blocked": 0, "archive_blocked": 0,
+            "expired_skipped": 0,
+            "corrupt": False, "inventory_total": 0,
+            "note": f"error:{type(exc).__name__}",
+        }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="共用池子層：抓料＋快照")
     parser.add_argument("--slot", required=True, choices=sorted(SLOT_ORDER))
     args = parser.parse_args(argv)
     snapshot = build_snapshot(args.slot)
     path = publish_snapshot(snapshot)
+    # 入庫改到池子層（定案第 1 點）：快照寫完後同一支程式內入庫，
+    # 結果寫回快照 health 區塊並回寫檔案（第 9 點觀測）。入庫經
+    # 例外隔離包裝：入庫崩潰不拖垮整輪快照（審查 F2）。
+    deposit_stats = _run_deposit_isolated(snapshot)
+    snapshot["health"]["stockpile_deposit"] = deposit_stats
+    _persist_snapshot_file(snapshot, path)
     summary = snapshot["summary"]
     print(
         f"POOL slot={args.slot} total={summary['total']} "
@@ -315,6 +564,14 @@ def main(argv: list[str] | None = None) -> int:
         f"accepted={snapshot['accepted']} -> {path}")
     if not snapshot["accepted"]:
         print(f"POOL 沿用上一份合格快照，原因：{'；'.join(snapshot['accept_reasons'])}")
+    print(
+        f"STOCKPILE eligible={deposit_stats['eligible']} "
+        f"new={deposit_stats['new']} dup={deposit_stats['dup_blocked']} "
+        f"ledger={deposit_stats['ledger_blocked']} "
+        f"archive={deposit_stats['archive_blocked']} "
+        f"expired={deposit_stats.get('expired_skipped', 0)} "
+        f"corrupt={deposit_stats['corrupt']} "
+        f"total={deposit_stats['inventory_total']}")
     return 0
 
 
