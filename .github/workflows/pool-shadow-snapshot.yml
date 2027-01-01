@@ -103,7 +103,10 @@ jobs:
           echo "accepted=${ACCEPTED}" >> "$GITHUB_OUTPUT"
           echo "快照 accepted=${ACCEPTED}"
 
-      - name: 提交快照回 main
+      # 持久化分段提交（2026-12-31 定案第 7 點）：先 pool/、後
+      # stockpile.json（＋壞檔備份），兩段各自獨立容錯——庫存推送
+      # 衝突不連累快照，快照段失敗也不擋庫存段（if: always）。
+      - name: 提交快照回 main（第一段：pool/）
         env:
           SLOT: ${{ steps.slot.outputs.slot }}
           ACCEPTED: ${{ steps.pool.outputs.accepted }}
@@ -123,10 +126,74 @@ jobs:
           git fetch origin "${GITHUB_REF_NAME}"
           REMOTE_SHA=$(git rev-parse "origin/${GITHUB_REF_NAME}")
           if [ "$REMOTE_SHA" != "$BASE_SHA" ]; then
+            # 三方審查 F3（本地 git 實測）：deposit_pass 已改寫工作區
+            # 的 stockpile.json（未暫存，屬第二段的提交範圍），一般
+            # rebase 會被未暫存變更擋下（cannot rebase: You have
+            # unstaged changes）。作法：rebase 前把庫存相關檔案移到
+            # RUNNER_TEMP 暫存並還原工作區，rebase 後原樣移回。
+            # 不用 --autostash：遠端也改了 stockpile.json 時，
+            # autostash 還原會留下衝突標記弄壞第二段（實測）；整檔
+            # 移回不產生衝突標記，真正的雙寫衝突留給第二段自己的
+            # rebase 去擋（定案第 8 點已知取捨）。
+            mkdir -p "${RUNNER_TEMP}/stockpile-aside"
+            for f in stockpile.json stockpile.corrupt-*.json; do
+              [ -e "${f}" ] && cp "${f}" "${RUNNER_TEMP}/stockpile-aside/"
+            done
+            git checkout -- stockpile.json 2>/dev/null || true
+            rm -f stockpile.corrupt-*.json
             if ! git rebase "origin/${GITHUB_REF_NAME}"; then
               git rebase --abort || true
+              cp "${RUNNER_TEMP}/stockpile-aside"/* ./ 2>/dev/null || true
               echo "rebase 衝突，停止推送"
               exit 1
             fi
+            cp "${RUNNER_TEMP}/stockpile-aside"/* ./ 2>/dev/null || true
+          fi
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: 提交常青庫存回 main（第二段：stockpile.json）
+        if: always()
+        env:
+          SLOT: ${{ steps.slot.outputs.slot }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # deposit 每輪都會落盤 stockpile.json（不存在時寫 [] 建檔）；
+          # 壞檔備份 stockpile.corrupt-*.json 若有也要同批留證。
+          # 先檢查檔案存在再 add；add 真失敗要出錯，不再 || true
+          # 全吞（三方審查 F8a）。
+          if [ -f stockpile.json ]; then
+            git add stockpile.json
+          fi
+          shopt -s nullglob
+          CORRUPT_FILES=(stockpile.corrupt-*.json)
+          if [ "${#CORRUPT_FILES[@]}" -gt 0 ]; then
+            git add "${CORRUPT_FILES[@]}"
+          fi
+          shopt -u nullglob
+
+          if git diff --cached --quiet; then
+            echo "stockpile 本次沒有變更，不建立空提交。"
+            exit 0
+          fi
+
+          # staged 清單只准 stockpile.json 與壞檔備份；混入其他路徑
+          # （第一段殘留等）就停下，不順手提交（三方審查 F8b）。
+          STAGED_LIST="$(git diff --cached --name-only)"
+          echo "第二段 staged 清單："
+          printf '%s\n' "${STAGED_LIST}"
+          if printf '%s\n' "${STAGED_LIST}" | grep -vE '^stockpile\.json$|^stockpile\.corrupt-[^/]+\.json$' | grep -q .; then
+            echo "::error::第二段 staged 混入非庫存檔案，停止提交"
+            exit 1
+          fi
+
+          git commit -m "chore(stockpile): pool deposit slot=${SLOT}"
+          git fetch origin "${GITHUB_REF_NAME}"
+          if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+            git rebase --abort || true
+            echo "stockpile rebase 衝突，停止推送（不影響已推送的快照段）"
+            exit 1
           fi
           git push origin "HEAD:${GITHUB_REF_NAME}"
