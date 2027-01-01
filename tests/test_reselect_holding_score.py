@@ -231,8 +231,17 @@ class ValidateScoreCountTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             un.validate_editorial_set(stories)
 
-    def test_three_zero_scores_pass(self):
+    def test_three_zero_scores_rejected_after_unification(self):
+        # 2027-01-01 地基步：未證明上限兩道門檻統一為 2（定案版），
+        # 舊制「validate 上限 3 放行 3 則」已廢止——3 則 0 分現在
+        # 在 validate 就擋下，與 publish_gate 同一把尺。
         stories = edition(intl_specs=((0, "none"),) * 3 + ((2, "indirect"),) * 2)
+        with self.assertRaises(un.ImpactCountError) as ctx:
+            un.validate_editorial_set(stories)
+        self.assertIn("上限2", str(ctx.exception))
+
+    def test_two_zero_scores_pass(self):
+        stories = edition(intl_specs=((0, "none"),) * 2 + ((2, "indirect"),) * 3)
         un.validate_editorial_set(stories)  # 不應拋出
 
     def test_legacy_kind_none_derivation_still_counts(self):

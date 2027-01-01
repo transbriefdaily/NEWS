@@ -377,8 +377,9 @@ class EarlyRescueTests(MainFlowBase):
         rc, supp, reselect_spy, _save, out, payload = self.run_main(
             articles=articles, generated=generated)
         self.assertEqual(rc, 0)
-        # 3 則 0 分：編輯驗證（上限 3）會放行、出刊關卡（上限 2）
-        # 才擋——早驗判定組不起來並提早換選，正是用的嚴格那套。
+        # 3 則 0 分：未證明上限已統一為 2（2027-01-01 地基步，
+        # 舊制 validate 3／gate 2 雙制廢止），兩道門檻都會擋——
+        # 早驗判定組不起來並提早換選。
         self.assertEqual(reselect_spy.call_count, 1)  # 只在早驗跑一次
         supp.assert_not_called()  # 換選就解，不必補稿
         stats = [line for line in out.splitlines() if "早驗統計" in line]

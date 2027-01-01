@@ -1,12 +1,53 @@
 #!/usr/bin/env python3
 """redesign-v2 純邏輯：分區、排序、鉤子、2+1、影響隱藏、發布門檻。"""
 from __future__ import annotations
+import hashlib
 import re
+import unicodedata
 from datetime import datetime, timezone, timedelta
+from types import MappingProxyType
+from urllib.parse import urlsplit, urlunsplit
 
 CATEGORIES = ["安全與外交","能源與物價","金融與貿易","科技與供應鏈","氣候與災害","健康與社會","文化與生活"]
-ZONE_STORY_TARGET = 7  # 每區目標則數（完整版）
-ZONE_STORY_MIN = 4     # 彈性門檻（2026-12-26 站主批准）：每區最低則數，低於此不出刊、不拿舊稿湊數
+
+# ── 出刊硬限制・單一設定來源（2027-01-01 定案版第 1 步・地基）──
+# 所有硬限制只留這一份：選稿、組版、發布驗證共讀同一份設定、同一個
+# 計數函式，任何模組不得自寫第二套數值或計數。歷史教訓：無影響上限
+# 曾經 validate 用 3、publish_gate 用 2 雙制並存（2027-01-01 早版
+# 因此整版被殺），定案統一為 2，並把數值收進這裡單一出處。
+PUBLICATION_RULES = MappingProxyType({
+    "zone_story_target": 7,      # 每區目標則數（完整版）
+    "zone_story_min": 4,         # 彈性門檻（2026-12-26 站主批准）：每區最低則數，低於此不出刊、不拿舊稿湊數
+    "max_no_relation": 2,        # 國際區「未證明與台灣有關」上限：無明確影響＋證據不足兩態都計入（計數走 count_unproven_international）
+    "max_per_zone_source": 2,    # 每區單一來源上限（2026-12-26 站主規則）
+    "max_per_zone_category": 2,  # 每區單一分類上限（2026-12-26 站主規則）
+    "min_categories": 5,         # 整版至少涵蓋的分類數
+    "min_continents": 3,         # 整版至少來自的洲數
+    "max_nasa_per_edition": 1,   # NASA 每版最多一則（站主規則；原散在 update_news 組版／最終檢查多處寫死 >1，三方審查後收斂至此，update_news 以 MAX_NASA_PER_EDITION 讀取）
+})
+# MappingProxyType 防誤改（2027-01-01 三方審查修正 A5）：執行期任何
+# 對 PUBLICATION_RULES 的賦值都會 TypeError；要改數值只能改這裡的
+# 定義（＝改版需經審查），不得在其他模組 monkeypatch。
+ZONE_STORY_TARGET = PUBLICATION_RULES["zone_story_target"]
+ZONE_STORY_MIN = PUBLICATION_RULES["zone_story_min"]
+
+# ── 隔離稽核區・存放位置定案（2027-01-01 定案版設計三・7）──
+# 捏造／事實錯誤被擋的稿只進這裡：repo 是公開的，任何進 git 的位置
+# 都等於公開，所以稽核區必須在 repo 外。
+# ⚠️ 未決項（2027-01-01 三方審查修正 A4）：原註解稱 GitHub Actions
+# artifact「私有、只有協作者可下載」是錯誤前提——公開 repo 的
+# artifact 並非私有儲存（任何能看到該 run 的人皆可下載）。因此在
+# 第 5 步實際寫入之前，必須先定案加密或私有儲存方案（例如加密後
+# 上傳、或改用私有儲存），此點留待第 5 步＋站主最終核准時裁決；
+# 在定案前不得把 artifact 當私有儲存直接寫入敏感草稿內容。
+# 本機／自架 runner 用環境變數 TRANSBRIEF_AUDIT_DIR 指到 repo 外
+# 的目錄。本步只記錄位置候選與未決項，實際寫入在第 5 步施工。
+AUDIT_QUARANTINE = {
+    "kind": "github_actions_artifact",
+    "artifact_name": "edition-audit-quarantine",
+    "retention_days": 90,
+    "local_dir_env": "TRANSBRIEF_AUDIT_DIR",
+}
 TAIWAN_SOURCE_IDS = {"tw_ey","moea","nstc","moa","mol","mohw","moe","motc","moi","fsc","cbc","cdc","mof","cwa","boca"}
 CATEGORY_KEYWORDS = {
  "安全與外交": r"外交|國防|軍事|戰|安全|聯合國|使館|台海|飛彈|演習|緝毒|毒品|summit|diplomat|military|security|war|drug|narcotic",
@@ -87,16 +128,72 @@ def importance(story):
     try: return max(1,min(5,int(story.get("importance") or 3)))
     except Exception: return 3
 def taiwan_relation_score(story):
-    """與台灣關係分數（0–3）：與 update_news.taiwan_relation_score
-    同一套定義的鏡像實作（本模組不 import update_news 以免循環，
-    改定義時兩邊要一起改）。taiwanScore 欄位優先；無欄位時由
-    impact.kind 推導 none→0、indirect→1、direct→2；欄位不合法
+    """與台灣關係分數（0–3）——全系統唯一出處（2027-01-01 地基步收斂：
+    原與 update_news 各有一份鏡像實作，現以本函式為準，update_news
+    改為委託呼叫，禁止再複製第二份）。taiwanScore 欄位優先；無欄位
+    時由 impact.kind 推導 none→0、indirect→1、direct→2；欄位不合法
     （非 int 或超出 0–3）回 -1；台灣區（local）回 None。"""
-    if story.get("taiwanScore") is not None:
+    if isinstance(story, dict) and story.get("taiwanScore") is not None:
         v=story.get("taiwanScore")
         return v if (isinstance(v,int) and not isinstance(v,bool) and 0<=v<=3) else -1
-    kind=str((story.get("impact") or {}).get("kind") or "").strip()
+    impact = story.get("impact") if isinstance(story, dict) else None
+    kind = str((impact or {}).get("kind") or "").strip() if isinstance(impact, dict) else ""
     return {"none":0,"indirect":1,"direct":2}.get(kind)
+def impact_state(story):
+    """影響三態（2027-01-01 定案版・資料模型）：回傳
+    "proven"（有影響證據）／"none"（無明確影響）／"insufficient"
+    （證據不足）／None（台灣區不適用）。三態分開存、不共用布林值。
+
+    判定：與台灣關係分數 ≥1（有 impact 主張且分數成立）→ proven；
+    分數 0 且非降級稿（模型已評估、明確無影響）→ none；降級模板稿
+    （未經模型評估，impact 是誠實空白）、分數欄位不合法、或無從
+    判定 → insufficient。上限計數口徑（定案）：none 與 insufficient
+    都算「未證明與台灣有關」，只有 proven 不計入。"""
+    if not isinstance(story, dict): return "insufficient"
+    if zone_of(story)=="taiwan": return None
+    if story.get("_degraded") or story.get("degraded"): return "insufficient"
+    score=taiwan_relation_score(story)
+    if score is not None and score>=1: return "proven"
+    if score==0: return "none"
+    return "insufficient"
+def _known_zone(story):
+    """分區判定（計數專用嚴格版）：有明確出處證據才下判定，無證據
+    回 None（未知），不像 zone_of 那樣預設國際區。判定順序與
+    zone_of 一致：台灣來源／region=TW → taiwan；region 非空 →
+    international；zone 欄位合法值 → 該值；其餘 → None。"""
+    if not isinstance(story, dict): return None
+    _src=story.get("source")
+    source_id=str(story.get("sourceId") or (_src.get("id") if isinstance(_src, dict) else "") or "").strip()
+    region=str(story.get("region") or "").strip().upper()
+    if source_id in TAIWAN_SOURCE_IDS or region=="TW": return "taiwan"
+    if region: return "international"
+    if story.get("zone") in ("taiwan","international"): return story["zone"]
+    return None
+def is_unproven_international(story):
+    """單稿「國際區未證明與台灣有關」判定——全系統唯一出處
+    （2027-01-01 第 3 步三方審查修正 S6）：能嚴格判定為國際區
+    （_known_zone）且 impact_state 屬 none／insufficient 兩態。
+    count_unproven_international 與 update_news 的受約束重新選稿
+    （嫌疑稿／無解原因分析）共用本函式，禁止再自寫
+    「zone==international and impact_state in (...)」的第二套判定。
+    分區無證據（未知）的稿回 False——與計數函式 A1 口徑一致，
+    不默默當國際區未證明稿處理。"""
+    return (_known_zone(story)=="international"
+            and impact_state(story) in ("none","insufficient"))
+def count_unproven_international(stories):
+    """國際區「未證明與台灣有關」則數——全系統唯一計數函式
+    （2027-01-01 地基步）：validate_editorial_set 與 publish_gate
+    共用本函式與 PUBLICATION_RULES["max_no_relation"]，禁止任何
+    模組自寫第二套計數。計入 impact_state 的 none＋insufficient
+    兩態（降級模板稿計入——模板稿一律未證明，補再多也突破不了
+    上限，見定案版設計一・2 可行性公式）。
+
+    輸入契約（2027-01-01 三方審查修正 A1）：呼叫端傳入的集合不一
+    （validate 傳全集、publish_gate 傳國際區子集），本函式自己
+    以 _known_zone 明確過濾——只有能判定為國際區的稿才計；台灣區
+    稿不計；分區無證據（未知）的稿不默默計入。單稿判定走
+    is_unproven_international（S6 共用化，行為不變）。"""
+    return sum(1 for s in stories if is_unproven_international(s))
 def impact_score(story):
     imp=story.get("impact") or {}
     kind=str(imp.get("kind") or "")
@@ -170,8 +267,63 @@ def dedupe(candidates, previous_urls=()):
         if title: seen.add(title)
         out.append(c)
     return out
-MAX_PER_ZONE_SOURCE = 2    # 每區單一來源上限（2026-12-26 站主規則）
-MAX_PER_ZONE_CATEGORY = 2  # 每區單一分類上限（2026-12-26 站主規則）
+MAX_PER_ZONE_SOURCE = PUBLICATION_RULES["max_per_zone_source"]
+MAX_PER_ZONE_CATEGORY = PUBLICATION_RULES["max_per_zone_category"]
+def story_key(story):
+    """故事鍵 (sourceId, url)——全系統唯一出處（2027-01-01 地基步
+    收斂：原 update_news._story_key 與 save_records.story_key 各有
+    一份鏡像，現以本函式為準，兩邊改為委託呼叫）。"""
+    if not isinstance(story, dict): return ("","")
+    return (
+        str(story.get("sourceId") or "").strip(),
+        str(story.get("url") or "").strip(),
+    )
+def _normalize_story_url(raw_url):
+    """story_id 用的 URL 正規化（2027-01-01 三方審查修正 A2）：
+    只把 scheme 與 host 轉小寫（這兩段本來就不分大小寫）；path 與
+    query 保留原大小寫（伺服器可能分大小寫，整串 lower 會讓不同
+    文章撞成同一 ID）；移除 fragment（#… 是同頁錨點、不是另一篇）；
+    path 尾斜線去除（/a/ 與 /a 視為同一篇，沿用舊行為）。"""
+    url=str(raw_url or "").strip()
+    if not url: return ""
+    try:
+        parts=urlsplit(url)
+    except ValueError:
+        return url
+    if not parts.scheme and not parts.netloc:
+        return url.rstrip("/")
+    path=parts.path
+    if len(path)>1: path=path.rstrip("/")
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(),
+                       path, parts.query, ""))
+def story_id(story):
+    """故事的穩定字串身分（2027-01-01 定案版・story_id 識別）：
+    有原文網址 → 以正規化網址（見 _normalize_story_url：只正規化
+    scheme／host、保留 path／query 大小寫、去 fragment）算 sha1
+    短碼，前綴 u:；無網址才退回標題（中→英→來源標題；strip＋
+    Unicode NFC 正規化），前綴 t:；兩者皆無回傳空字串。同一來源
+    稿件跨版、跨草稿重寫都得到同一 ID，供出刊紀錄與第 5 步的
+    重寫計次當鍵。
+
+    界線講明：跨來源的「同一事件」合併是相似度判定（走
+    edition_ops.duplicate_verdict 的成對比對），不是任何 ID 能
+    單獨斷定的——本函式只定「實例身分」，事件層合併在第 5 步
+    以本 ID 為基礎疊加判定，不在本步假裝已解決。"""
+    if not isinstance(story, dict): return ""
+    _src=story.get("source")
+    url=_normalize_story_url(
+        story.get("url") or (_src.get("url") if isinstance(_src, dict) else "") or "")
+    if url:
+        return "u:"+hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
+    title_obj=story.get("title")
+    if isinstance(title_obj, dict):
+        title=str(title_obj.get("zh") or title_obj.get("en") or "")
+    else:
+        title=str(title_obj or "")
+    title=unicodedata.normalize("NFC", title).strip()
+    if title:
+        return "t:"+hashlib.sha1(title.encode("utf-8")).hexdigest()[:16]
+    return ""
 def _story_source_id(story):
     source = story.get("source")
     return str(story.get("sourceId") or (source.get("id") if isinstance(source, dict) else "") or "").strip()
@@ -241,12 +393,14 @@ def publish_gate(stories, strict_impact_path=True):
         if "\ufffd" in str(s): errors.append(f"第{i}則亂碼")
         if not urls[i-1].startswith("https://"): errors.append(f"第{i}則原文網址無效")
     if strict_impact_path:
-        # 「無台灣影響則數」以與台灣關係分數計算（2026-12-28 定案，
-        # 與 update_news 的換選修法共用定義）：分數 0 才算無關係；
-        # 無分數欄位的舊稿／模板稿由 taiwan_relation_score 以
-        # impact.kind 推導。降級稿不計（同舊規則）。
-        none_count=sum(1 for s in intl if taiwan_relation_score(s)==0 and not s.get("degraded"))
-        if none_count>2:
-            errors.append(f"國際區無台灣影響 {none_count} 則超過上限2則，應改選與台灣有關新聞")
+        # 「未證明與台灣有關」則數走單一計數函式（2027-01-01 地基
+        # 步收斂，定案版設計一・4）：count_unproven_international
+        # 計 impact_state 的 none＋insufficient 兩態（含降級模板
+        # 稿——舊寫法另排 degraded 且與 validate 口徑不一致，是
+        # 2027-01-01 早版計數對不上的原因之一），上限讀
+        # PUBLICATION_RULES["max_no_relation"]，與 validate 共用。
+        none_count=count_unproven_international(intl)
+        if none_count>PUBLICATION_RULES["max_no_relation"]:
+            errors.append(f"國際區未證明與台灣有關 {none_count} 則超過上限{PUBLICATION_RULES['max_no_relation']}則，應改選與台灣有關新聞")
     errors.extend(zone_concentration_errors(stories))
     return errors

@@ -67,15 +67,20 @@ class DegradedTemplateTests(unittest.TestCase):
         for i in items:
             self.assertEqual(i["impact"]["zh"], "")
 
-    def test_fill_skips_used_and_covers_zones(self):
+    def test_fill_skips_used_and_caps_per_zone(self):
+        # 行為變更（2027-01-01 定案版第 4 步・預期）：舊行為把未用候補
+        # 全量轉模板（本情境會回 13 則）；新行為只補到每區安全墊 5
+        # 則、國際區另受可行性公式限額。情境：已用 1 則台灣（idx 0）
+        # → 台灣缺口 4；國際已用 0、proven 0 → 額度 = 0+2-0 = 2，
+        # 缺口 min(5, 2) = 2。故回 6 則（台 4＋國際 2）。
         articles = ([cand(i, "tw_ey", "TW", f"台灣新聞標題第{i}則說明") for i in range(7)]
                     + [cand(10 + i, "govuk", "GB", f"World story number {i}") for i in range(7)])
         items = un.template_fill_items(articles, [{"sourceIndex": 0}])
-        self.assertEqual(len(items), 13)
+        self.assertEqual(len(items), 6)
         self.assertNotIn(0, [i["sourceIndex"] for i in items])
         zones = [i["zone"] for i in items]
-        self.assertEqual(zones.count("taiwan"), 6)
-        self.assertEqual(zones.count("international"), 7)
+        self.assertEqual(zones.count("taiwan"), 4)
+        self.assertEqual(zones.count("international"), 2)
 
     def test_degraded_validate_allows_none_over_cap(self):
         stories = []
