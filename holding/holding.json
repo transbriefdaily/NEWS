@@ -1331,5 +1331,195 @@
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
       }
     }
+  },
+  {
+    "savedAt": "2027-01-02T06:39:59+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "換選落選：國際區 0 分過多（原擋版原因：國際區未證明與台灣有關 3 則過多（上限2），換選有傳導路徑的新聞，不硬湊模板；國際區未證明與台灣有關 3 則超過上限2則，應改選與台灣有關新聞）",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-11",
+      "sourceIndex": 20,
+      "sourceId": "fda",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "美國波多黎各企業自願召回可能含甲醇的酒精產品，屬於地區性消費品安全回收，未對台灣市場或供應鏈產生直接數據或傳導路徑。",
+        "en": "A voluntary recall of alcohol products in Puerto Rico due to potential methanol presence is a regional consumer safety recall with no direct supply chain link to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2026-12-31T08:23:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "美國波多黎各企業自願召回問題酒精產品",
+        "en": "Puerto Rican Firm Voluntarily Recalls Ethyl Alcohol Products"
+      },
+      "summary": {
+        "zh": "波多黎各 Gasco Industrial 公司自願召回五批次可能含有甲醇的七成濃度乙醇產品。",
+        "en": "Gascó Industrial Corp. in Puerto Rico is voluntarily recalling five lots of 70 percent ethyl alcohol products due to potential methanol contamination."
+      },
+      "content": {
+        "zh": "位於美國波多黎各古拉博的 Gasco Industrial 公司發布緊急公告，宣布自願在消費者層級召回五個批次的七成濃度乙醇消毒噴霧產品。受影響的產品包含該公司自有品牌以及部分通路品牌。經檢測發現，這些產品可能含有或確實含有未符合安全標準的甲醇成分。甲醇若經由皮膚吸收或誤食，可能對人體健康造成嚴重危害，因此主管機關與企業決定採取預防性召回措施，以將潛在的健康風險降到最低。 此次召回凸顯出醫療與清潔用品在製造及變性酒精處理環節中的品質管控重要性。美國食品藥物管理局已介入監督整個回收流程，要求通路商與消費者立即停止使用並妥善處理相關批次商品。公衛專家呼籲，消費者應仔細核對手中消毒液的批號與產品名稱，若發現符合召回清單應儘速退回購買點。這類事件也再次敲響全球化學原料供應鏈在精細分裝與變性過程中，必須落實嚴格檢驗機制的警鐘。",
+        "en": "A manufacturing company based in Gurabo, Puerto Rico, has issued a voluntary recall at the consumer level for five lots of 70 percent ethyl alcohol sanitizing spray products. The affected items may contain methanol, a hazardous substance that poses severe health risks if absorbed through the skin or ingested. Regulatory agencies and the firm initiated this precautionary recall to minimize consumer exposure. This incident highlights the critical importance of strict quality control in the manufacturing and denaturing processes of medical and cleansing supplies. Authorities are supervising the recall process, urging distributors and consumers to immediately stop using and return the flagged products. Public health experts stress that stringent testing mechanisms are vital throughout the global chemical supply chain."
+      },
+      "source": {
+        "id": "fda",
+        "name": "美國食品藥物管理局",
+        "zh": "美國食品藥物管理局",
+        "en": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+        "publishedAt": "2026-12-31T08:23:00+08:00",
+        "accessedAt": "2027-01-02T06:39:59+08:00",
+        "status": "verified",
+        "license": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "attribution": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "author": "FDA"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    },
+    "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-02T06:39:59+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-1",
+      "sourceIndex": 6,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "台灣",
+      "url": "https://www.mohw.gov.tw/cp-16-88972-1.html",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響全國各醫院與基層診所的醫師診察費收入及醫療服務品質，健保署挹注逾百億元經費。",
+        "en": "Affects physician consultation fee revenues and medical service quality across hospitals and primary clinics nationwide, with the NHIA injecting over 10 billion NTD.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-01T09:10:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "健保署挹注一百零三億元全面調升醫師診察費",
+        "en": "NHIA Injects 10.3 Billion NTD to Increase Physician Consultation Fees"
+      },
+      "summary": {
+        "zh": "衛生福利部中央健康保險署配合不同工不同酬精神，自一月一日起全面調升醫院住院與門診診察費及基層專科醫師加成。",
+        "en": "Aligned with the principle of different pay for different work, the National Health Insurance Administration raised hospital and clinic consultation fees starting January 1."
+      },
+      "content": {
+        "zh": "為合理反應醫療成本並體恤臨床醫事人員辛勞，中央健康保險署持續推動不同工不同酬精神，針對醫事人力為主及人力流失科別進行支付標準調整。繼115年挹注百億元改善急重症與護理費後，自116年一月一日起再度大規模挹注一百零二點六億元，全面調升全國醫師診察費。在醫院部分，各類病床住院診察費與門診診察費全面調升，大幅提升醫學中心與各級醫院的給付點數。在西醫基層方面，則針對內、外、婦、兒及家庭醫學科等專科醫師加成率進行調升。健保署期盼透過持續的資源挹注，優化醫療團隊執業環境，並確保民眾獲得高品質的醫療照護服務。",
+        "en": "To reasonably reflect medical costs and recognize the hard work of clinical staff, the National Health Insurance Administration continues to adjust payment standards for critical and high-attrition medical departments. Following an injection of 10 billion NTD in the previous year, the NHIA allocated an additional 10.26 billion NTD starting January 1 to comprehensively increase physician consultation fees nationwide. For hospitals, inpatient consultation fees across various bed types and outpatient consultation fees have been raised, significantly increasing reimbursement points for medical centers. In primary care, specialist consultation surcharges for internal medicine, surgery, obstetrics, pediatrics, and family medicine have also been elevated. The NHIA aims to optimize the practice environment and ensure high-quality care."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88972-1.html",
+        "publishedAt": "2027-01-01T09:10:00+08:00",
+        "accessedAt": "2027-01-02T06:39:59+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2027）〈健保挹注103億調升醫師診察費〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2027）〈健保挹注103億調升醫師診察費〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T06:39:59+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-10",
+      "sourceIndex": 16,
+      "sourceId": "cpsc",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "indirect",
+        "zh": "美國消費品安全委員會宣布特定兒童園藝鞋召回，跨境電商平台上若有台灣消費者購入同款商品，可能面臨潛在窒息風險並需留意退貨指引。",
+        "en": "The US Consumer Product Safety Commission announced a recall of specific children's garden clogs. If Taiwanese consumers purchased the same items via cross-border e-commerce platforms, they may face potential choking risks and need to check return guidelines.",
+        "relevant": true
+      },
+      "taiwanScore": 1,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "美國消委會宣布特定兒童塑料洞洞鞋召回",
+        "en": "US CPSC Recalls Childrens Garden Clogs Due to Choking Hazard"
+      },
+      "summary": {
+        "zh": "美國消費品安全委員會針對某網路熱銷品牌的幼童塑料園藝鞋發布召回，因鞋面鉚釘存在嚴重窒息危險。",
+        "en": "The US Consumer Product Safety Commission issued a recall for a popular brand of toddler plastic garden clogs because plastic rivets on the strap pose a serious choking hazard."
+      },
+      "content": {
+        "zh": "美國消費品安全委員會發布了一項針對兒童用品的重大召回通知，涉及某知名網路零售通路品牌所販售的中性嬰幼兒塑膠園藝鞋。調查顯示，該款鞋類產品的鞋帶固定塑料鉚釘存在脫落風險，可能對幼童造成嚴重的誤吞與窒息危害。相關主管機關已要求業者立即停止銷售並向消費者提供退貨與補償方案，以防範任何不幸事故的發生。 這類童鞋產品多透過全球化供應鏈與網路平台進行跨境販售，因此召回消息一出，也引起全球各地海關與消費者保護團體的關注。家長受促檢查家中幼童是否持有同款特定型號與尺碼的鞋款，並配合官方指示妥善處理，以確保兒童居家與日常生活的安全無虞。",
+        "en": "The United States Consumer Product Safety Commission has announced a safety recall for a specific line of unisex infants and toddlers garden clogs sold through major online retail channels. The footwear features plastic molded construction with rivets attached to the strap that can detach, presenting a severe choking hazard to young children. The distributor is offering refunds to purchasers while urging immediate cessation of use and proper disposal or return of the affected products."
+      },
+      "source": {
+        "id": "cpsc",
+        "name": "美國消費品安全委員會",
+        "zh": "美國消費品安全委員會",
+        "en": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-02T06:39:59+08:00",
+        "status": "verified",
+        "license": "Source: 美國消費品安全委員會〈Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard〉; summarised by TransBrief, not endorsed by 美國消費品安全委員會",
+        "licenseUrl": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
+        "attribution": "Source: 美國消費品安全委員會〈Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard〉; summarised by TransBrief, not endorsed by 美國消費品安全委員會",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
   }
 ]

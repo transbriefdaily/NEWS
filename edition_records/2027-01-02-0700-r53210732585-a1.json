@@ -1,0 +1,484 @@
+{
+  "date": "2027-01-02",
+  "slot": "07:00",
+  "updatedAt": "2027-01-02T06:39:59+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 106.6,
+    "writing": 142.8,
+    "earlyCheckRescue": 0.1,
+    "validation": 0.0,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "2027-01-02-11",
+      "sourceId": "fda",
+      "titleZh": "美國波多黎各企業自願召回問題酒精產品",
+      "stage": "earlyCheckRescue",
+      "reasonCode": "ZERO_OVER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓榮泰提三項強化防護要求",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mol",
+      "titleZh": "勞動部推動企業托育雙軌支持 租稅優惠與補助同步上路",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院全面檢討MyData資安漏洞要求個別通知受害當事人",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部發布警示提醒民眾小心LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院要求數發部強化MyData資安防護並落實個資通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部提醒：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院啟動MyData資安補救，要求落實個資最小化與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法，請民眾提高警覺",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院長卓榮泰要求全面檢討MyData資安事件並落實個資防護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部呼籲民眾提高警覺防範LINE木馬程式詐騙",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData個資外洩事件 行政院要求全面檢討資安與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國推動無菸世代新法正式上路",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反對派達成人道停火協議",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反對派達成人道停火協議",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    }
+  ],
+  "factGateFindings": [
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1 」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a9f8cc269a16f5fb",
+      "sourceId": "mol",
+      "titleZh": "勞動部推動企業托育雙軌支持 租稅優惠與補助同步上路",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「200 percent」（正規化 200）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "交通部高公局發布元旦連假第二天重點壅塞路段與疏導",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1.04 」（正規化 1.04）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "交通部高公局發布元旦連假第二天重點壅塞路段與疏導",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「00 」（正規化 0）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "交通部高公局發布元旦連假第二天重點壅塞路段與疏導",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「00 」（正規化 0）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "交通部高公局發布元旦連假第二天重點壅塞路段與疏導",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「00 」（正規化 0）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:ad973537551aafd3",
+      "sourceId": "motc",
+      "titleZh": "交通部高公局發布元旦連假第二天重點壅塞路段與疏導",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「00 」（正規化 0）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋 一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5\n」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋 一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5 」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋 一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:8659421b25f5d5c7",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：通訊軟體木馬程式詐騙新手法",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「165」（正規化 165）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:8659421b25f5d5c7",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：通訊軟體木馬程式詐騙新手法",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「165 」（正規化 165）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:298a3c7dc8b33a64",
+      "sourceId": "govuk",
+      "titleZh": "英國推動無菸世代新法正式上路",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2009年1月1日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:298a3c7dc8b33a64",
+      "sourceId": "govuk",
+      "titleZh": "英國推動無菸世代新法正式上路",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2009年1月1日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反對派達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2026年12月31日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反對派達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2026年12月24日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    }
+  ],
+  "factGateSummary": {
+    "factGateScope": "title_summary",
+    "findings": 23,
+    "blocked": 5,
+    "recorded": 18,
+    "byType": {
+      "FACT_TERM": 0,
+      "FACT_NUMBER": 23,
+      "FACT_STATE": 0
+    }
+  },
+  "draftRepairSummary": {
+    "countingRules": "draft-repair-stats-v2",
+    "repairEvents": 6,
+    "directFixSaved": 0,
+    "impactDowngraded": 0,
+    "rewriteBatchCalls": 1,
+    "rewriteActualModelCalls": 1,
+    "rewriteStories": 2,
+    "rewriteRoundsTotal": 2,
+    "avgRewriteRoundsPerStory": 1.0,
+    "repeatErrorNumerator": 0,
+    "repeatErrorDenominator": 2,
+    "repeatErrorRate": 0.0,
+    "cacheHits": 0,
+    "eliminated": {
+      "quarantine": 3,
+      "followup": 0,
+      "recordOnly": 0
+    },
+    "byReasonCode": {
+      "ZH_FIELD": 13,
+      "FACT_NUMBER": 3,
+      "EVIDENCE": 1
+    },
+    "bySourceCategory": {
+      "提示詞": 0,
+      "來源資料": 0,
+      "驗證器": 12,
+      "模型": 17,
+      "組版": 1
+    },
+    "systemicSignatures": []
+  },
+  "lifecycleEvents": [],
+  "editionFailureCode": "SYSTEMIC_FACT_FAIL",
+  "outcome": "kept_previous",
+  "systemicFactFail": {
+    "evaluated": true,
+    "threshold": 3,
+    "counting": "per-type-v1",
+    "typeCounts": {
+      "FACT_NUMBER": 3
+    },
+    "triggers": [
+      {
+        "type": "FACT_NUMBER",
+        "signature": "FACT_NUMBER|zh|FACT_NUMBER",
+        "storyCount": 3,
+        "stories": [
+          {
+            "sourceId": "govuk",
+            "titleZh": "英國推動無菸世代新法正式上路"
+          },
+          {
+            "sourceId": "mol",
+            "titleZh": "勞動部推動企業托育雙軌支持 租稅優惠與補助同步上路"
+          },
+          {
+            "sourceId": "state_dept",
+            "titleZh": "剛果民主共和國與反對派達成人道停火協議"
+          }
+        ]
+      }
+    ]
+  },
+  "degradedRepair": false,
+  "constrainedReselection": null,
+  "unsolvableReasons": [],
+  "reselectionSearch": null,
+  "holdingRetrieveEnabled": false,
+  "mode": "prepare",
+  "runId": "53210732585",
+  "runAttempt": "1",
+  "publishResult": "pending",
+  "recordedAt": "2027-01-02T06:44:08+08:00"
+}
