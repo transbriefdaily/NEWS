@@ -638,5 +638,572 @@
       }
     },
     "reasonCode": "ZERO_OVER"
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-1",
+      "sourceIndex": 2,
+      "sourceId": "mohw",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mohw.gov.tw/cp-16-88974-1.html",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響三十五歲以下年輕族群與學生，可至全國一百一十三家合約院所享有匿名免費梅毒快速篩檢服務。",
+        "en": "Affects young adults and students aged 35 and below, offering anonymous free rapid syphilis screening services at 113 contracted medical institutions nationwide.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-01T11:00:00+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "疾管署自一月一日起擴大辦理年輕族群免費梅毒快篩服務",
+        "en": "CDC Expands Free Rapid Syphilis Screening Services for Young Adults Starting January 1"
+      },
+      "summary": {
+        "zh": "為因應年輕族群梅毒疫情上升，疾病管制署自2027年一月一日起，將匿名免費梅毒快篩對象擴大至三十五歲以下。",
+        "en": "To address rising syphilis rates among youth, the Taiwan CDC expands anonymous free rapid syphilis screening to individuals aged 35 and under starting January 1, 2027."
+      },
+      "content": {
+        "zh": "鑑於國內年輕族群梅毒疫情持續上升且初期症狀不明顯，疾病管制署宣布自2027年一月一日起，將原本針對二十四歲以下民眾的匿名免費梅毒快篩服務，擴大推廣至三十五歲含以下之年輕族群與學生。合作提供服務的醫療院所也從原本八十家增加至一百一十三家，讓民眾能夠更方便就近接受檢查。 疾管署指出，民眾篩檢後在短時間內即可得知結果，若初步篩檢呈陽性，政府更補助當次轉介就醫的部分負擔及掛號費，協助患者儘速確診與治療，避免引發嚴重併發症並降低社區傳播風險。民眾可透過疾管署指定專區查詢服務院所名單。",
+        "en": "Given rising syphilis rates and subtle early symptoms among young demographics, the Taiwan CDC announced that starting January 1, 2027, the anonymous free rapid syphilis screening service will be expanded from individuals aged 24 and under to those aged 35 and below. Participating medical institutions increased from 80 to 113, improving accessibility.\n\nThe CDC noted that results are available rapidly, and subsidies for referral medical fees are provided for positive preliminary tests to ensure prompt treatment and lower transmission risks."
+      },
+      "source": {
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "Ministry of Health and Welfare",
+        "url": "https://www.mohw.gov.tw/cp-16-88974-1.html",
+        "publishedAt": "2027-01-01T11:00:00+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "資料來源：衛生福利部（2027）〈2027年1月1日起匿名免費梅毒快篩服務擴大推廣至35歲(含)以下年輕族群〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：衛生福利部（2027）〈2027年1月1日起匿名免費梅毒快篩服務擴大推廣至35歲(含)以下年輕族群〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-2",
+      "sourceIndex": 5,
+      "sourceId": "mol",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/103000/",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響求職者與企業人力資源規劃，反映我國工業及服務業最新職缺數與勞動市場人力需求狀況。",
+        "en": "Affects job seekers and corporate human resource planning, reflecting the latest job vacancy counts and labor market demand in Taiwan's industrial and service sectors.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T18:00:19+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "勞動部發布九月底職位空缺統計工業及服務業職缺達二十九萬四千個",
+        "en": "Ministry of Labor Releases Job Vacancy Statistics for September, Showing 294,000 Vacancies in Industry and Services"
+      },
+      "summary": {
+        "zh": "勞動部公布最新職位空缺概況調查，工業及服務業職缺數為二十九萬四千個，職缺率3.3%,人力需求保持穩健。",
+        "en": "The Ministry of Labor released its job vacancy survey results, indicating 294,000 job openings in industrial and service sectors with a vacancy rate of 3.3%."
+      },
+      "content": {
+        "zh": "勞動部定期實施職位空缺概況調查，公布最新統計結果。數據顯示，工業及服務業的職缺數達到二十九萬四千個，職缺率為3.3%,全時職缺平均對外招募時間為三點二個月。與前一年同期相比，職缺數增加三萬五千個，職缺率增加零點4個百分點，顯示勞動市場需求持續成長。 勞動部特別說明，職缺數不等同於缺工現象，而是代表整體經濟運行中的勞動力需求動態。隨著人工智慧等新興科技發展，相關產業人才需求殷切，整體人力進用與留用狀況保持相對穩健，有助於求職者與企業評估市場趨勢與招募策略。",
+        "en": "The Ministry of Labor released its regular job vacancy survey statistics. The data shows that job openings in industrial and service sectors reached 294,000, with a vacancy rate of 3.3% and an average recruitment duration of 3.2 months. Compared to the same period last year, vacancies increased by 35,000, reflecting growing labor demand.\n\nThe Ministry clarified that job vacancies differ from labor shortages, representing overall labor demand dynamics in economic operation. With emerging technologies driving demand, recruitment remains relatively stable."
+      },
+      "source": {
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "Ministry of Labor",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/103000/",
+        "publishedAt": "2026-12-31T18:00:19+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "資料來源：勞動部（2026）〈115年9月底職位空缺概況調查統計結果〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（2026）〈115年9月底職位空缺概況調查統計結果〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-4",
+      "sourceIndex": 3,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=2806e550-0a70-409e-8f99-503bae350ca3",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響元旦連假期間用路人的行程規劃與國道交通疏導狀況。",
+        "en": "Affects commuters' travel planning and national highway traffic management during the New Year holiday period.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-01T08:00:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "交通部公路局發布元旦連假國道疏導重點與交通量預報",
+        "en": "MOTC Releases Traffic Guidance and Congestion Forecasts for New Year's Day Long Weekend"
+      },
+      "summary": {
+        "zh": "交通部針對元旦連續假期發布交通疏導新聞稿，預估國道交通量並公布重點壅塞路段與建議出發時間。",
+        "en": "The Ministry of Transportation and Communications released traffic guidance for the New Year holiday, forecasting traffic volumes and highlighting major congestion points and departure recommendations."
+      },
+      "content": {
+        "zh": "元旦連續假期陸續展開，交通部高速公路局持續監控全國國道交通狀況，並定期發布疏導新聞稿。針對連假期間的大量出遊與返鄉車潮，高公局精準預估每日交通量，並點出東西向各主要壅塞路段，提醒用路人多加留意。同時，交通部也實施單一費率、特定時段匝道封閉與暫停收費等措施，引導車流分流。 為了確保行車安全，相關單位呼籲民眾出發前務必檢查車況並養足精神，切勿過度依賴駕駛輔助系統。面對部分地區可能出現的天候變化，駕駛人更應放慢車速並保持安全距離。透過完善的交通資訊公開與疏導策略，期能有效降低突發事故與嚴重回堵，維護連假期間的整體道路順暢。",
+        "en": "As the New Year's Day long weekend unfolds, the Taiwan Area National Freeway Bureau continues to monitor highway traffic conditions and release periodic updates. To manage the surge of holiday travelers, transportation authorities have projected daily traffic volumes and identified key congestion hotspots on major routes, offering motorists timely advice. Measures such as single-rate tolling, ramp closures during specific hours, and suspension of tolls overnight are implemented to encourage traffic dispersion. Authorities urge drivers to inspect their vehicles and remain alert, avoiding over-reliance on driver-assistance systems. By providing transparent traffic forecasts and active management, the government aims to mitigate severe gridlock and ensure road safety."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=2806e550-0a70-409e-8f99-503bae350ca3",
+        "publishedAt": "2027-01-01T08:00:00+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日18時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月1日18時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-5",
+      "sourceIndex": 0,
+      "sourceId": "tw_ey",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/58a12669-14a5-4ff4-afac-9edda9b431d8",
+      "zone": "taiwan",
+      "importance": 5,
+      "impact": {
+        "kind": "local",
+        "zh": "受影響的45萬戶民眾需留意政府後續的個別通知，並配合進行必要的資安防護措施。",
+        "en": "The 450,000 affected households should watch for individual notifications from the government and follow necessary cybersecurity protection measures.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T18:01:30+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "個人化資料自主運用系統資安外洩事件 行政院要求數發部落實個資保護與通知",
+        "en": "Executive Yuan Demands Cybersecurity Review and Notification After MyData Breach"
+      },
+      "summary": {
+        "zh": "行政院針對MyData系統個資外洩事件，要求數發部全面檢討資安並個別通知受影響的45萬戶民眾。",
+        "en": "The Executive Yuan has ordered the Ministry of Digital Affairs to conduct a comprehensive security review and notify the 450,000 affected users following a data breach in the MyData system."
+      },
+      "content": {
+        "zh": "針對近日發生的個人化資料自主運用(MyData)系統資安事件，行政院長卓榮泰於行政院會中提出三項嚴格要求。首先，要求相關單位針對系統安全性進行全面檢視，落實零信任架構，並實施個資最小化原則。其次，針對受影響的45萬戶民眾，行政院指示內政部協助數發部，必須採取最安全且直接的方式進行個別通知，而非僅止於公告，以確保當事人能及時採取防護措施。最後，國安系統已介入調查事件成因，以防範風險持續擴大。 此次事件雖非戶政系統遭駭，但駭客利用AI工具繞過身分驗證程式，導致大量個資外洩，引發社會高度關注。數發部已對此深切檢討並向國人致歉。行政院強調，政府將持續提升國家整體資安防護量能，並要求相關單位在處理後續資安系統要求時，必須更加審慎，以維護民眾的個人資料安全與權益。",
+        "en": "Following the recent cybersecurity incident involving the MyData system, Premier Cho Jung-tai has issued three strict directives. First, the government must conduct a comprehensive security review, implement a zero-trust architecture, and strictly follow the principle of data minimization. Second, the Ministry of the Interior must assist the Ministry of Digital Affairs in notifying the 450,000 affected households individually rather than relying on public announcements, ensuring they can take protective measures. Finally, national security agencies are investigating the root cause to prevent further risks.\n\nAlthough the household registration system was not breached, hackers used AI tools to bypass identity verification. The government has apologized and pledged to enhance national cybersecurity capabilities to protect citizens' data privacy and rights."
+      },
+      "source": {
+        "id": "tw_ey",
+        "name": "行政院",
+        "zh": "行政院",
+        "en": "Executive Yuan",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/58a12669-14a5-4ff4-afac-9edda9b431d8",
+        "publishedAt": "2026-12-31T18:01:30+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "資料來源：行政院（2026）〈因應MyData資安事件 卓揆提三要求：全面檢討資安保護、個別通知當事人、落實個資最小化原則〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：行政院（2026）〈因應MyData資安事件 卓揆提三要求：全面檢討資安保護、個別通知當事人、落實個資最小化原則〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "epaper@ey.gov.tw (行政院)"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-6",
+      "sourceIndex": 4,
+      "sourceId": "mof",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0b4ba4eb951c4c4a8af55c0209975dea",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "民眾應提高警覺，避免點擊不明LINE連結，以防遭木馬程式詐騙導致財產損失。",
+        "en": "Citizens should remain vigilant and avoid clicking suspicious LINE links to prevent falling victim to Trojan horse scams and financial loss.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2026-12-31T08:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "財政部示警：通訊軟體木馬程式詐騙新手法",
+        "en": "Ministry of Finance Warns of New LINE Trojan Horse Scam"
+      },
+      "summary": {
+        "zh": "財政部提醒民眾警惕LINE木馬程式詐騙，切勿點擊不明連結，以保護個人財產安全。",
+        "en": "The Ministry of Finance warns the public to be cautious of new LINE Trojan horse scams and advises against clicking unknown links to protect financial assets."
+      },
+      "content": {
+        "zh": "財政部近期發布重要警示，提醒民眾注意針對通訊軟體LINE的新型態木馬程式詐騙手法。詐騙集團常透過偽裝成官方訊息或親友連結，誘騙使用者點擊含有惡意程式的網址，一旦點擊，手機或電腦可能遭植入木馬程式，導致個人帳號密碼、金融資訊遭竊，甚至造成財產損失。財政部呼籲，民眾在收到任何要求點擊連結的訊息時，務必提高警覺，確認訊息來源的真實性。 此外，財政部強調，政府機關不會透過LINE發送要求民眾點擊不明連結的通知，若民眾接獲類似訊息，應立即刪除並封鎖該帳號。若不慎點擊連結，建議儘速更換密碼並檢查裝置是否有異常活動。透過加強資安意識與正確的防詐觀念，民眾能有效降低受騙風險，保障個人資訊與資產安全。",
+        "en": "The Ministry of Finance has issued an urgent warning regarding a new Trojan horse scam targeting the LINE messaging app. Scammers often disguise malicious links as official messages or messages from friends to trick users. Once clicked, these links can install malware that steals account passwords, financial information, and leads to financial loss. The Ministry urges the public to be vigilant and verify the authenticity of any message requesting a link click.\n\nFurthermore, the Ministry emphasizes that government agencies will never send notifications via LINE that require clicking suspicious links. If such messages are received, they should be deleted and the sender blocked. If a link is clicked, users should immediately change passwords and check for suspicious activity."
+      },
+      "source": {
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0b4ba4eb951c4c4a8af55c0209975dea",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "資料來源：財政部（2026）〈小心！LINE木馬程式詐騙新手法，請提高警覺！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：財政部（2026）〈小心！LINE木馬程式詐騙新手法，請提高警覺！〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-7",
+      "sourceIndex": 15,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "North America",
+      "country": "美國",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/state-department-delivers-historic-victories-for-the-american-people-in-2026/",
+      "zone": "international",
+      "importance": 4,
+      "impact": {
+        "kind": "none",
+        "zh": "美國國務院總結二○二六年對西半球政策與美洲安全之行動，未涉及台灣外交、經貿或半導體供應鏈，因此對台灣無直接影響。",
+        "en": "The U.S. Department of State reviewed its 2026 Western Hemisphere policies and security operations, with no mention of Taiwan's diplomacy, economy, or tech supply chains, resulting in no direct impact on Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T22:12:52+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "美國國務院公布2026年外交重大成果",
+        "en": "U.S. Department of State Highlights 2026 Achievements"
+      },
+      "summary": {
+        "zh": "美國國務院發表2026年終回顧，強調在西半球與各國的安全合作及外交表現。",
+        "en": "The U.S. Department of State released its year-end review highlighting diplomatic and security milestones in 2026."
+      },
+      "content": {
+        "zh": "美國國務院於一月一日發表年終總結報告，細數2026年期間在川普總統與國務卿盧比歐領導下，美國外交與安全體系所取得的多項重大成果。報告中特別強調西半球的戰略安全與合作，並回顧針對區域內各項威脅採取的維安與打擊跨國犯罪行動。美國官方表示，相關政策有效提升了美國在美洲地區的領導地位，並為國家安全奠定穩固基礎。 除了美洲事務，該報告也涵蓋全球多項外交交涉與人道救援進展。國務院重申未來將持續深化與盟友的夥伴關係，以因應複雜多變的國際地緣政治挑戰。各界普遍解讀此報告為美國現屆政府在外交路線上的階段性總結，並為新年度的外交方針定調。",
+        "en": "The United States Department of State released a year-end review on January 1 detailing major diplomatic and security achievements accomplished in 2026 under the administration. The report emphasized strategic security and cooperation within the Western Hemisphere, reviewing actions taken to counter transnational threats and bolster regional stability. U.S. officials stated that these policies successfully reinforced American leadership and secured national interests across the Americas.\n\nBeyond hemispheric affairs, the summary also addressed global diplomatic engagements and humanitarian milestones. The department reiterated its commitment to deepening alliances with international partners to navigate complex geopolitical challenges. Observers view the report as a strategic blueprint summarizing the administration's foreign policy trajectory and setting the stage for upcoming international initiatives."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/state-department-delivers-historic-victories-for-the-american-people-in-2026/",
+        "publishedAt": "2027-01-01T22:12:52+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈State Department Delivers Historic Victories for the American People in 2026〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈State Department Delivers Historic Victories for the American People in 2026〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-8",
+      "sourceIndex": 13,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "英國",
+      "url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "英國推動禁止販售菸品予二○○九年後出生者的無菸世代立法，屬於英國國內公衛政策，未對台灣菸害防制法規或相關產業造成直接跨國傳導。",
+        "en": "The UK's implementation of landmark legislation creating a smoke-free generation for individuals born from 2009 onward is a domestic public health policy with no direct cross-border transmission to Taiwan's tobacco control regulations or related industries.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T19:02:03+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "英國落實無菸世代政策保障國民健康",
+        "en": "UK Implements Landmark Smoke-Free Generation Policy"
+      },
+      "summary": {
+        "zh": "英國正式推動標誌性法案，禁止向2009年一月一日以後出生的年輕世代合法販售菸品。",
+        "en": "The UK has introduced landmark legislation ensuring that individuals born from 2009 onward can never legally purchase tobacco."
+      },
+      "content": {
+        "zh": "英國政府於元旦正式迎來一項深具歷史意義的公共衛生政策，旨在打造全然的無菸世代。根據最新生效的法案規定，任何在2009年一月一日或之後出生的國民，在其一生中都將無法合法購得任何菸草產品。衛生部門官員透過媒體專文指出，這項開創性的法規是多年來公共衛生改革的重要里程碑，期望能從根本上斷絕新一代對尼古丁的依賴。 此項政策獲得當地醫療界與多數民眾的高度關注與支持。專家預估，隨著這項長期禁令的推進，未來數十年內與吸菸相關的醫療負擔將顯著下降。英國政府同時也搭配提供更多戒菸支援與衛教宣導，確保民眾在落實新法的過程中獲得足夠資源，進一步提升整體國民的健康福祉。",
+        "en": "The UK government ushered in a historic public health policy aimed at establishing a smoke-free generation. Under the landmark legislation, anyone born on or after January 1, 2009, can never legally be sold tobacco products throughout their lifetime. Public health officials emphasized through media publications that this pioneering regulation represents a major milestone in long-term health reforms, aiming to fundamentally eradicate nicotine dependency among youth.\n\nThe policy has garnered widespread attention and support from the medical community and the general public. Experts project that as this long-term ban progresses, smoking-related healthcare burdens will decline significantly over the coming decades. The British government is also pairing the legislation with enhanced smoking cessation support and public health campaigns to ensure citizens receive adequate resources during the transition."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+        "publishedAt": "2027-01-01T19:02:03+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈A very hopeful day- a smoke-free generation〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈A very hopeful day- a smoke-free generation〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-9",
+      "sourceIndex": 20,
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "英國",
+      "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "英國實施大眾運輸票價優惠與能源補助措施，屬於英國國內財政補貼與民生紓困政策，與台灣的交通與能源市場無直接關聯。",
+        "en": "The UK's implementation of public transport fare discounts and energy subsidies is a domestic fiscal and livelihood relief policy with no direct link to Taiwan's transportation and energy markets.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T18:22:54+08:00",
+      "category": {
+        "zh": "能源與物價",
+        "en": "Energy & prices"
+      },
+      "title": {
+        "zh": "英國推出大眾運輸優惠與能源補貼方案",
+        "en": "UK Introduces Transport Fare Reductions and Energy Relief"
+      },
+      "summary": {
+        "zh": "英國政府實施多項減輕家庭負擔的經濟措施，涵蓋油價、公車票價減免及能源成本補貼。",
+        "en": "Millions in the UK benefit from pump savings, cheaper bus travel, and energy cost assistance as new family relief measures take effect."
+      },
+      "content": {
+        "zh": "為減輕民眾日益沈重的日常生活開銷，英國政府於元旦正式落實多項減壓新政。數以百萬計的民眾將直接受惠於油價補貼、更便宜的公車票價，以及針對飆漲能源成本提供的實質財務協助。政府官員表示，這些新措施旨在緩解家庭經濟壓力，讓民眾在面對經濟波動時能獲得更多的喘息空間。 除了交通與能源方面的直接補貼，相關政策也包含促進區域交通便利性的配套方案。執政團隊希望透過降低通勤與民生基本開銷，刺激國內消費並提升基層勞工的生活品質。各界正密切關注這些補助在實際執行後，對於抑制通膨與改善民眾可支配所得的實際成效。",
+        "en": "To alleviate mounting everyday living costs, the UK government officially implemented several economic relief measures on New Year's Day. Millions of citizens will directly benefit from fuel pump savings, cheaper bus travel, and substantial financial assistance addressing surging energy expenses. Government officials stated these initiatives are designed to ease household economic pressures and provide breathing space amid economic fluctuations.\n\nAlongside direct transport and energy subsidies, the policies include complementary schemes to boost regional transit accessibility. The administration hopes that by lowering commuting and basic living expenses, domestic consumption will be stimulated and the quality of life for working families enhanced. Observers are closely monitoring the actual impact of these subsidies on curbing inflation and improving disposable incomes."
+      },
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+        "publishedAt": "2027-01-01T18:22:54+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "Source: GOV.UK〈Support to give millions breathing space comes into force〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Support to give millions breathing space comes into force〉, Open Government Licence v3.0; summarised by TransBrief",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T05:42:27+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-10",
+      "sourceIndex": 19,
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Europe",
+      "country": "北馬其頓",
+      "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "北馬其頓共和國因殺害女性事件引發社會抗議與政治爭議，屬於該國國內人權與立法改革議題，與台灣無直接連結。",
+        "en": "Protests and political controversies surrounding femicides in North Macedonia are domestic human rights and legislative reform issues with no direct connection to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T16:04:41+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "北馬其頓爆發反性別暴力抗議與體制改革呼聲",
+        "en": "Protests Erupt in North Macedonia Over Femicides and Institutional Failures"
+      },
+      "summary": {
+        "zh": "面對多起女性遭殺害事件與體制疏漏，北馬其頓民眾走上街頭抗議，並質疑執政黨推動的爭議修法。",
+        "en": "Following multiple femicides in 2026, protesters in North Macedonia demand justice and stronger protections against gender-based violence."
+      },
+      "content": {
+        "zh": "北馬其頓共和國在經歷去年度多起震驚社會的女性遇害事件後，民間抗議浪潮持續升溫。大批民眾與人權團體走上街頭，強烈要求司法徹底究責，並指責現行體制在保護女性免受性別暴力侵害方面的嚴重失職。然而，正當民間持續施壓要求加強立法防護之際，執政黨議員所提出的部分爭議性修法草案卻遭到外界批評，認為反而削弱了原有的改革進度。 這場社會運動凸顯了當地長期存在的司法漏洞與性別平權困境。人權組織呼籲國際社會關注當地婦女面臨的生存威脅，並敦促政府撤回爭議修正案，重新建立能真正發揮嚇阻與保護功能的法律框架。隨著抗議活動擴大，該國政壇正面臨嚴峻的人權治理壓力。",
+        "en": "Following a series of shocking femicides throughout the past year, public protests in North Macedonia have intensified. Large numbers of citizens and human rights groups took to the streets demanding thorough judicial accountability and denouncing institutional failures in protecting women from gender-based violence. However, while demonstrations grew, controversial legal amendments proposed by ruling-party lawmakers have faced sharp criticism for derailing necessary legislative reforms.\n\nThe social movement highlights long-standing judicial loopholes and gender equality challenges within the country. Human rights organizations are urging international attention toward the threats faced by women and calling on the government to withdraw the controversial amendments to establish robust protective legal frameworks. As protests expand, the nation's political leadership faces severe pressure regarding human rights governance."
+      },
+      "source": {
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+        "publishedAt": "2027-01-01T16:04:41+08:00",
+        "accessedAt": "2027-01-02T05:42:27+08:00",
+        "status": "verified",
+        "license": "來源：Kristina Hadzi-Vasileva／Global Voices〈Women in North Macedonia demand justice as femicides expose institutional failures〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Kristina Hadzi-Vasileva／Global Voices〈Women in North Macedonia demand justice as femicides expose institutional failures〉，CC BY 3.0，經摘要改寫",
+        "author": "Kristina Hadzi-Vasileva"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
   }
 ]

@@ -1,0 +1,467 @@
+{
+  "date": "2027-01-02",
+  "slot": "07:00",
+  "updatedAt": "2027-01-02T05:42:27+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 62.3,
+    "writing": 171.5,
+    "earlyCheckRescue": 0.7,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院長卓榮泰要求全面檢討MyData資安事件並落實個資保護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mol",
+      "titleZh": "勞動部推動企業托育雙軌支持新制提供補助與租稅優惠",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院長卓榮泰要求全面檢討MyData資安事件與落實個資最小化",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部呼籲民眾提高警覺防範LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討與個資通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警 LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData個資外洩事件 行政院要求全面檢討與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓榮泰提出三項防護要求",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部發布警示防範LINE木馬程式詐騙",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求落實個資最小化與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求數發部落實個資保護與通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "mof",
+      "titleZh": "財政部示警：LINE木馬程式詐騙新手法",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "美國消費品安全委員會召回不符防火標準兒童睡衣",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反政府武裝達成人道停火",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "Autex Direct召回Panta成人床邊扶手，存在夾傷與窒息風險",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "奧泰克斯直銷公司召回Panta成人床邊扶手，存在夾傷與窒息風險",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "cpsc",
+      "titleZh": "奧泰克斯直銷公司召回成人床邊扶手，存在夾傷與窒息風險",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    }
+  ],
+  "factGateFindings": [
+    {
+      "storyId": "",
+      "storyKey": "u:a9f8cc269a16f5fb",
+      "sourceId": "mol",
+      "titleZh": "勞動部推動企業托育雙軌支持新制提供補助與租稅優惠",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a9f8cc269a16f5fb",
+      "sourceId": "mol",
+      "titleZh": "勞動部推動企業托育雙軌支持新制提供補助與租稅優惠",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1\n」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5\n」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「5」（正規化 5）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:28a3b1b5ecf473e7",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反政府武裝達成人道停火",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2026年12月24日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e4a23cbaf9f2aad3",
+      "sourceId": "cpsc",
+      "titleZh": "奧泰克斯直銷公司召回成人床邊扶手，存在夾傷與窒息風險",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2026年12月31日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e4a23cbaf9f2aad3",
+      "sourceId": "cpsc",
+      "titleZh": "奧泰克斯直銷公司召回成人床邊扶手，存在夾傷與窒息風險",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「31」（正規化 31）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e4a23cbaf9f2aad3",
+      "sourceId": "cpsc",
+      "titleZh": "奧泰克斯直銷公司召回成人床邊扶手，存在夾傷與窒息風險",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2026」（正規化 2026）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:196e899421fddf02",
+      "sourceId": "fsa",
+      "titleZh": "健康與社會國際消息（英國食品標準局）（2026-12-30）",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2026-12-30」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "template"
+    }
+  ],
+  "factGateSummary": {
+    "factGateScope": "title_summary",
+    "findings": 17,
+    "blocked": 9,
+    "recorded": 8,
+    "byType": {
+      "FACT_TERM": 0,
+      "FACT_NUMBER": 17,
+      "FACT_STATE": 0
+    }
+  },
+  "draftRepairSummary": {
+    "countingRules": "draft-repair-stats-v2",
+    "repairEvents": 12,
+    "directFixSaved": 0,
+    "impactDowngraded": 0,
+    "rewriteBatchCalls": 3,
+    "rewriteActualModelCalls": 3,
+    "rewriteStories": 3,
+    "rewriteRoundsTotal": 4,
+    "avgRewriteRoundsPerStory": 1.33,
+    "repeatErrorNumerator": 1,
+    "repeatErrorDenominator": 3,
+    "repeatErrorRate": 0.33,
+    "cacheHits": 0,
+    "eliminated": {
+      "quarantine": 5,
+      "followup": 0,
+      "recordOnly": 0
+    },
+    "byReasonCode": {
+      "ZH_FIELD": 15,
+      "FACT_NUMBER": 5,
+      "EVIDENCE": 1
+    },
+    "bySourceCategory": {
+      "提示詞": 0,
+      "來源資料": 0,
+      "驗證器": 7,
+      "模型": 21,
+      "組版": 0
+    },
+    "systemicSignatures": [
+      {
+        "signature": "FACT_NUMBER|en|FACT_NUMBER",
+        "storyCount": 3,
+        "systemic": true
+      },
+      {
+        "signature": "ZH_FIELD|title|",
+        "storyCount": 3,
+        "systemic": true
+      }
+    ]
+  },
+  "lifecycleEvents": [],
+  "editionFailureCode": "SYSTEMIC_FACT_FAIL",
+  "outcome": "kept_previous",
+  "systemicFactFail": {
+    "evaluated": true,
+    "threshold": 3,
+    "counting": "per-type-v1",
+    "typeCounts": {
+      "FACT_NUMBER": 5
+    },
+    "triggers": [
+      {
+        "type": "FACT_NUMBER",
+        "signature": "FACT_NUMBER|en|FACT_NUMBER",
+        "storyCount": 5,
+        "stories": [
+          {
+            "sourceId": "cpsc",
+            "titleZh": "奧泰克斯直銷公司召回成人床邊扶手，存在夾傷與窒息風險"
+          },
+          {
+            "sourceId": "mohw",
+            "titleZh": "健保署挹注一百零三億元自一月一日起全面調升醫師診察費"
+          },
+          {
+            "sourceId": "mol",
+            "titleZh": "勞動部推動企業托育雙軌支持新制提供補助與租稅優惠"
+          },
+          {
+            "sourceId": "motc",
+            "titleZh": "中華郵政推出吉羊迎春紅包袋自一月五日起正式發售"
+          },
+          {
+            "sourceId": "state_dept",
+            "titleZh": "剛果民主共和國與反政府武裝達成人道停火"
+          }
+        ]
+      }
+    ]
+  },
+  "degradedRepair": false,
+  "constrainedReselection": null,
+  "unsolvableReasons": [
+    "國際區未證明與台灣有關 4 則超過上限 2 則，需減少 2 則；合格備選中有影響證據的 1 則、國際區可淨移出而不破每區下限 4 則的空間 0 則，合計最多減少 1 則，仍差 1 則"
+  ],
+  "reselectionSearch": {
+    "prechecks": 105,
+    "plans": 231,
+    "iterations": 231,
+    "capped": false,
+    "searchComplete": true,
+    "optimalityProven": false
+  },
+  "holdingRetrieveEnabled": false,
+  "mode": "prepare",
+  "runId": "53203918902",
+  "runAttempt": "1",
+  "publishResult": "pending",
+  "recordedAt": "2027-01-02T05:46:22+08:00"
+}
