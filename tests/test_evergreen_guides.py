@@ -32,8 +32,7 @@ class EvergreenGuides(unittest.TestCase):
                         html.index('href="guides.html">民生指南<'))
         self.assertLess(html.index('href="guides.html">民生指南<'),
                         html.index('href="yesterday.html">昨日短片<'))
-        self.assertLess(html.index('href="yesterday.html">昨日短片<'),
-                        html.index('href="support.html">支持<'))
+        self.assertNotIn('href="support.html">支持<', html)
 
     def test_list_page_final_layout(self):
         html = self.list_html

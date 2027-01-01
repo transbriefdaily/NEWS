@@ -154,7 +154,7 @@ def format_taipei_time(value: object) -> str:
 
 
 def nav(active: str) -> str:
-    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("guides", "guides.html", "民生指南"), ("yesterday", "yesterday.html", "昨日短片"), ("support", "support.html", "支持")]
+    items = [("home", "index.html", "首頁"), ("taiwan", "taiwan.html", "台灣區"), ("international", "international.html", "國際區"), ("today", "today.html", "今日新聞"), ("guides", "guides.html", "民生指南"), ("yesterday", "yesterday.html", "昨日短片")]
     links = []
     for key, href, label in items:
         current = ' aria-current="page"' if active == key else ""
@@ -715,7 +715,7 @@ def render_guides(data: dict) -> str:
 {lic}<p class="row-actions"><span class="source-name">{esc(GUIDE_SOURCE_NAME)}</span></p>
 </div></article>
 </section>
-<nav class="page-pagination" aria-label="民生指南導覽"><a href="support.html">← 支持</a><span>民生指南</span><a href="index.html">回到首頁</a></nav>"""
+<nav class="page-pagination" aria-label="民生指南導覽"><a href="yesterday.html">← 昨日短片</a><span>民生指南</span><a href="index.html">回到首頁</a></nav>"""
     return page_shell("民生指南｜譯界簡報 TransBrief", GUIDE_LIST_DESCRIPTION, body, "guides", "/guides.html", data["editionDate"])
 
 
