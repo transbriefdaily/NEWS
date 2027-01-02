@@ -6,10 +6,7 @@
 - 案例 3：同故事多來源 → 重寫計數不被換 source 重置。
 - 案例 4：impact 找不到證據 → 程式降級誠實 none、零重寫呼叫。
 - 案例 8：重大事實錯誤（譯名＋數字矛盾）→ 不重寫、淘汰進稽核
-  區，缺額由合格備選頂上。（2027-01-02 退回包：事實閘門退回後
-  本案例前提不存在，Case8 與同前提的 StickyCluster／ZoneFull
-  重大事實錯誤／RewriteNewFactError 首案已隨退回移除；明細層
-  的 FACT_* 分類邏輯單位測試保留。）
+  區，缺額由合格備選頂上。
 - 案例 10：同版重跑 → 快取命中、不重複付費呼叫。
 全部 mock，不真呼叫 Gemini、不碰網路。
 """
@@ -24,6 +21,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import draft_repair  # noqa: E402
+import fact_gate  # noqa: E402
 import redesign_rules  # noqa: E402
 import update_news as un  # noqa: E402
 
@@ -53,8 +51,7 @@ def candidate(index, zone, **overrides):
 
 
 # Mens 型厚錨點（比照 state_dept media note）：標題＋摘要遠超
-# 第 7 步程式降級門檻（draft_repair.MIN_DOWNGRADE_ANCHOR_CHARS；
-# 2027-01-02 退回包：常數隨修復鏈搬入 draft_repair）。
+# 第 7 步程式降級門檻（fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS）。
 THICK_DESCRIPTION = (
     "The Department of State announced the appointment on Monday. "
     "The new director will lead the policy planning staff, "
@@ -649,7 +646,7 @@ class ThinAnchorDowngradeTests(unittest.TestCase):
                         description="x" * 186)
         self.assertEqual(
             len(draft_repair.source_text_of(src)),
-            draft_repair.MIN_DOWNGRADE_ANCHOR_CHARS)
+            fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS)
         _result, _prompts, events = self._run_one(src)
         downgrades = [e for e in events
                       if e.get("kind") == "impact_downgrade"]
@@ -661,13 +658,53 @@ class ThinAnchorDowngradeTests(unittest.TestCase):
                         description="x" * 185)
         self.assertEqual(
             len(draft_repair.source_text_of(src)),
-            draft_repair.MIN_DOWNGRADE_ANCHOR_CHARS - 1)
+            fact_gate.MIN_DOWNGRADE_ANCHOR_CHARS - 1)
         result, _prompts, events = self._run_one(src)
         downgrades = [e for e in events
                       if e.get("kind") == "impact_downgrade"]
         self.assertEqual([e["outcome"] for e in downgrades],
                          ["skipped_thin_anchor"])
         self.assertEqual(zone_stories(result, "international"), [])
+
+
+class Case8FactErrorQuarantineTests(unittest.TestCase):
+    def test_term_and_number_error_no_rewrite_quarantined_spare_fills(self):
+        taiwan = [candidate(i, "taiwan") for i in range(7)]
+        src_bad = candidate(
+            100, "international",
+            title="Anand outlines new trade plan",
+            # 2027-01-02 修法包：錨點補可比對證據（100 million），
+            # 稿子「500億元」才是已確認矛盾（CONFLICT）；錨點無
+            # 證據的型態改判證據不足，見 test_fact_gate_v2。
+            description="Anand said the plan covers many goods "
+                        "worth 100 million dollars.")
+        bad_story = model_story(
+            src_bad,
+            title="安南宣布新貿易計畫",
+            zhContent="將斥資500億元擴建廠房，創造就業機會。")
+        src_good = candidate(101, "international")
+        good_story = model_story(src_good)
+        handler = make_handler(
+            taiwan, [bad_story, good_story],
+            rewrite_fix=lambda job: {"enSummary": "should not be called"})
+        with tempfile.TemporaryDirectory() as tmp:
+            result, prompts = run_call_model(
+                taiwan + [src_bad, src_good], handler,
+                extra_env={"TRANSBRIEF_AUDIT_DIR": tmp})
+            rewrite_prompts = [p for kind, p in prompts if kind == "rewrite"]
+            self.assertEqual(rewrite_prompts, [])  # 事實錯誤不給重寫
+            intl = zone_stories(result, "international")
+            # 壞稿淘汰、合格備選頂上。
+            self.assertEqual([s["sourceId"] for s in intl],
+                             [src_good["sourceId"]])
+            quarantine_files = list(Path(tmp).glob("quarantine/*.json"))
+            self.assertEqual(len(quarantine_files), 1)
+            payload = json.loads(
+                quarantine_files[0].read_text(encoding="utf-8"))
+            self.assertEqual(payload["kind"], "audit_quarantine")
+            self.assertEqual(payload["reasonCode"], "FACT_NUMBER")
+            self.assertTrue(payload["storyId"].startswith("u:"))
+            self.assertFalse(list(Path(tmp).glob("followup/*.json")))
 
 
 class Case10RerunCacheTests(unittest.TestCase):
@@ -799,7 +836,111 @@ class AuditRootGuardTests(unittest.TestCase):
             draft_repair._assert_audit_root_safe(Path(tmp))
 
 
+class StickyClusterTests(unittest.TestCase):
+    def test_cluster_mate_major_blocks_rewrite(self):
+        # V1：同事件兩來源——其一出現數字矛盾（blocking），整個
+        # cluster 黏住：另一稿的形式錯誤也不得進重寫鏈。
+        taiwan = [candidate(i, "taiwan") for i in range(7)]
+        # 2027-01-02 修法包：錨點補金額證據（500 million），
+        # 「999億元」為已確認矛盾、黏性語意不變；無證據型
+        # 見 test_fact_gate_v2 的 UnverifiableClusterTests。
+        src_a = candidate(100, "international",
+                          title="Meridian summit reaches trade deal",
+                          description="The deal covers 40 percent of "
+                                      "goods and will cost 500 "
+                                      "million dollars.")
+        src_b = candidate(101, "international",
+                          url="https://example.com/other",
+                          title="Meridian summit reaches trade deal",
+                          description="The deal covers 40 percent of "
+                                      "goods and will cost 500 "
+                                      "million dollars.")
+        bad_number = model_story(src_a, zhContent="將斥資999億元擴建廠房。")
+        bad_form = model_story(src_b, enSummary="")
+        handler = make_handler(
+            taiwan, [bad_number, bad_form],
+            rewrite_fix=lambda job: {"enSummary": "should not be called"})
+        with tempfile.TemporaryDirectory() as tmp:
+            events_mark = len(un.DRAFT_REPAIR_EVENTS)
+            result, prompts = run_call_model(
+                taiwan + [src_a, src_b], handler,
+                extra_env={"TRANSBRIEF_AUDIT_DIR": tmp})
+            rewrite_prompts = [p for kind, p in prompts if kind == "rewrite"]
+            self.assertEqual(rewrite_prompts, [])
+            self.assertEqual(zone_stories(result, "international"), [])
+            quarantine_files = list(Path(tmp).glob("quarantine/*.json"))
+            self.assertEqual(len(quarantine_files), 1)
+            payload = json.loads(
+                quarantine_files[0].read_text(encoding="utf-8"))
+            self.assertEqual(payload["reasonCode"], "FACT_NUMBER")
+            events = un.DRAFT_REPAIR_EVENTS[events_mark:]
+            outcomes = [e for e in events
+                        if e.get("kind") == "rewrite_outcome"]
+            self.assertEqual(outcomes, [])
+
+    def test_same_source_major_then_form_error(self):
+        # V1+V2+V12：同候補先數字矛盾、後形式錯誤——合併後以
+        # 最嚴重者為準：不重寫、淘汰當下已進稽核區、後續寫稿
+        # prompt 把該候補列入不可使用清單。
+        taiwan = [candidate(i, "taiwan") for i in range(7)]
+        src = candidate(100, "international",
+                        title="Harbor city approves port expansion",
+                        # 修法包：錨點補金額證據（3 billion），
+                        # 「999億元」為已確認矛盾（同 Case8 註）。
+                        description="The plan will cost 3 billion "
+                                    "dollars and was approved on "
+                                    "Tuesday.")
+        bad_number = model_story(src, zhContent="將斥資999億元擴建廠房。")
+        bad_form = model_story(src, enSummary="")
+        handler = sequence_handler(taiwan, [[bad_number], [bad_form]])
+        with tempfile.TemporaryDirectory() as tmp:
+            result, prompts = run_call_model(
+                taiwan + [src], handler,
+                extra_env={"TRANSBRIEF_AUDIT_DIR": tmp})
+            rewrite_prompts = [p for kind, p in prompts if kind == "rewrite"]
+            self.assertEqual(rewrite_prompts, [])
+            self.assertEqual(zone_stories(result, "international"), [])
+            quarantine_files = list(Path(tmp).glob("quarantine/*.json"))
+            self.assertEqual(len(quarantine_files), 1)
+            payload = json.loads(
+                quarantine_files[0].read_text(encoding="utf-8"))
+            self.assertEqual(payload["reasonCode"], "FACT_NUMBER")
+            intl_writes = [p for kind, p in prompts
+                           if kind == "write"
+                           and p["zone"] == "international"]
+            self.assertGreaterEqual(len(intl_writes), 2)
+            used_segment = intl_writes[1]["instructions"].split(
+                "不可使用已選用的 sourceIndex：")[1].split("。")[0]
+            self.assertIn("100", used_segment)
+
+
 class ZoneFullDiversionTests(unittest.TestCase):
+    def test_major_error_quarantined_even_when_zone_fills(self):
+        # V2：本區補滿、修復階段不啟動，重大事實錯誤稿仍有快照。
+        taiwan = [candidate(i, "taiwan") for i in range(7)]
+        goods = [candidate(100 + i, "international") for i in range(7)]
+        bad_src = candidate(107, "international",
+                            title="Harbor city approves port expansion",
+                            # 修法包：錨點補金額證據（3 billion），
+                            # 「999億元」為已確認矛盾（同 Case8 註）。
+                            description="The 3 billion dollar plan "
+                                        "was approved on Tuesday.")
+        stories = [model_story(a) for a in goods]
+        stories.append(model_story(bad_src, zhContent="將斥資999億元擴建。"))
+        handler = make_handler(
+            taiwan, stories,
+            rewrite_fix=lambda job: {"enSummary": "should not be called"})
+        with tempfile.TemporaryDirectory() as tmp:
+            result, prompts = run_call_model(
+                taiwan + goods + [bad_src], handler,
+                extra_env={"TRANSBRIEF_AUDIT_DIR": tmp})
+            self.assertEqual(len(zone_stories(result, "international")), 7)
+            quarantine_files = list(Path(tmp).glob("quarantine/*.json"))
+            self.assertEqual(len(quarantine_files), 1)
+            payload = json.loads(
+                quarantine_files[0].read_text(encoding="utf-8"))
+            self.assertEqual(payload["reasonCode"], "FACT_NUMBER")
+
     def test_evidence_story_followup_when_zone_fills(self):
         # V2：證據不足稿在本區嘗試結束時寫入待延續區（即使本區
         # 已補滿、修復階段未啟動）。
@@ -827,6 +968,35 @@ class ZoneFullDiversionTests(unittest.TestCase):
 
 
 class RewriteNewFactErrorTests(unittest.TestCase):
+    def test_rewrite_introducing_fact_error_eliminated_no_round_two(self):
+        # V7：重寫在被點名欄位引入新的數字矛盾 → 重驗以 FACT_*
+        # 擋下、立即淘汰進稽核區，不進第 2 輪。
+        taiwan = [candidate(i, "taiwan") for i in range(7)]
+        src = candidate(100, "international",
+                        title="Harbor city approves port expansion",
+                        # 修法包：錨點補金額證據（2 billion），
+                        # 重寫引入的 999 billion 為已確認矛盾。
+                        description="The plan will cost 2 billion "
+                                    "dollars and was approved on "
+                                    "Tuesday.")
+        bad = model_story(src, enSummary="")
+        handler = make_handler(
+            taiwan, [bad],
+            rewrite_fix=lambda job: {
+                "enSummary": "The project will cost 999 billion dollars."})
+        with tempfile.TemporaryDirectory() as tmp:
+            result, prompts = run_call_model(
+                taiwan + [src], handler,
+                extra_env={"TRANSBRIEF_AUDIT_DIR": tmp})
+            rewrite_prompts = [p for kind, p in prompts if kind == "rewrite"]
+            self.assertEqual(len(rewrite_prompts), 1)
+            self.assertEqual(zone_stories(result, "international"), [])
+            quarantine_files = list(Path(tmp).glob("quarantine/*.json"))
+            self.assertEqual(len(quarantine_files), 1)
+            payload = json.loads(
+                quarantine_files[0].read_text(encoding="utf-8"))
+            self.assertEqual(payload["reasonCode"], "FACT_NUMBER")
+
     def test_rewrite_wrong_field_counts_as_failure(self):
         # V7：模型回傳未被點名的欄位（被點名欄位缺漏）→ 視為
         # 修復失敗，兩輪後淘汰（record_only）。
