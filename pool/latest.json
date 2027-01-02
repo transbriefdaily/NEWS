@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T12:05:59.422274+08:00",
+ "generated_at": "2027-01-02T17:57:32.766042+08:00",
  "date": "2027-01-02",
- "slot": "1200",
+ "slot": "1800",
  "accepted": true,
  "accept_reasons": [],
  "candidates": [
@@ -301,6 +301,23 @@
    "category": "world",
    "region": "GLOBAL",
    "continentHint": "Global",
+   "title": "‘If we lose humanity, we are done’: The militarization of tech in the age of AI",
+   "url": "https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai/",
+   "description": "Technology can only support peace when governance is inclusive and when it reflects the languages, experiences, and realities of the people who use it.",
+   "author": "Forus",
+   "publishedAt": "2027-01-02T14:59:22+08:00",
+   "fingerprint": "url:https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai",
+   "is_update": false,
+   "zone": "international",
+   "category_hint": "world",
+   "overflow": false
+  },
+  {
+   "sourceId": "global_voices",
+   "sourceName": "Global Voices",
+   "category": "world",
+   "region": "GLOBAL",
+   "continentHint": "Global",
    "title": "South African journalist Paula Slier discusses gender-based harassment and online abuse",
    "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
    "description": "A 2020 survey by UNESCO and the International Center for Journalists (ICFJ) found that nearly one in five women journalists surveyed said they'd received threats of sexual violence.",
@@ -327,7 +344,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false
+   "overflow": true
   },
   {
    "sourceId": "beehive",
@@ -386,6 +403,23 @@
    "category": "economy",
    "region": "TW",
    "continentHint": "Asia",
+   "title": "中油汽、柴油吸收4.5元及4.2元 1/4-1/10汽、柴油價格維持不調整",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124992",
+   "description": "台灣中油公司今(2)日宣布，自下週一(4日)凌晨零時起至1月10日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。 115年底美國商業原油庫存較預期增加，惟昨（1）日中東地區爆發大規模戰事，國際油價波動上揚。為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，1月4日至1月10日台灣中油公司各再加碼吸收0.8元及2.1元，合計汽、柴油各共吸收4.5元及4.2元 (附表1)，國內汽、柴油價格維持不調整。台灣中油公司115年2月28日至116年1月3日執行專案平穩各項措施，汽、柴油合計擴大吸收約389.8億元。 台灣中油將持續掌握國際政經情勢及油品市場供需變化，同時配合政府穩定物價政策滾動檢討。1月4日至1月10日各式油品參考零售價格調幅及調整金額如附件，國內汽、柴油零售價格為亞鄰國家最低價(詳附表2)，實際零售價格以各營業點公告為準。(亞鄰油價資訊請參考全球資訊網https://www.cpc.com.tw產品與服務--產品價格與資訊--亞鄰各國比較表) 台灣中油股份有限公司 發言人：林副總經理 聯絡電話：02-87258125、0921-855-697 新聞聯絡人：蔡新聞秘書 聯絡",
+   "author": "2.16.886.101.20003.20007.20123",
+   "publishedAt": "2027-01-02T17:00:00+08:00",
+   "fingerprint": "url:https://www.moea.gov.tw/mns/populace/news/news.aspx?kind=1&menu_id=40&news_id=124992",
+   "is_update": false,
+   "zone": "taiwan",
+   "category_hint": "economy",
+   "overflow": false
+  },
+  {
+   "sourceId": "moea",
+   "sourceName": "經濟部",
+   "category": "economy",
+   "region": "TW",
+   "continentHint": "Asia",
    "title": "116年1月份液化石油氣價格不調整",
    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124991",
    "description": "台灣中油公司宣布自明（2）日凌晨零時起，1月份家庭用液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷及車用液化石油氣價格皆不調整。 台灣中油說明，中東能源設施與油輪遇襲事件頻傳，油氣進口成本高檔震盪。考量台灣中油115年液化石油氣產品累計吸收金額預估逾184億元，且售價仍低於成本，故116年1月份液化石油氣價格不調整，其他未調足部分持續由台灣中油吸收，並仍維持亞鄰最低價。 台灣中油將持續掌握國際油氣市場動態、滾動檢討；有關各項液化石油氣產品價格，請詳參台灣中油全球資訊網產品價格及資訊公告之液化石油氣參考牌價表。 台灣中油股份有限公司 發言人：林副總經理 聯絡電話：02-87258125、0921-855-697 新聞聯絡人：蔡新聞秘書 聯絡電話：02-87258534、0932-205-375 其他相關業務詢問請洽本公司1912客服專線",
@@ -412,7 +446,7 @@
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "economy",
-   "overflow": false
+   "overflow": true
   },
   {
    "sourceId": "moa",
@@ -709,6 +743,40 @@
    "category": "taiwan",
    "region": "TW",
    "continentHint": "Asia",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日18時",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a4c19f40-5b9e-4469-9334-1236b269caa9",
+   "description": "今日（1/2）為元旦連續假期第2日，下午國道壅塞路段為國5北向頭城-坪林、國6西向東草屯-霧峰系統及國10西向仁武-鼎金系統(事故)，其餘路段大致正常。截至17時，國道交通量為64.3百萬車公里，預估今日交通量為104百萬車公里，仍在預期範圍。 另查今日至17時共發生22件事故，如下午15時38分於國1北向197公里處發生4輛小客車追撞事故，造成後方車流回堵3公里(詳附圖1) ；16時31分於國1南向164.8公里處發生3輛小客車追撞事故，造成後方車流回堵4公里(詳附圖2) ；16時41分於國1北向96.3公里處發生2輛小客車追撞事故，造成後方車流回堵4公里(詳附圖3)，均已排除，惟仍導致車輛回堵影響整體車流。 明日(1/3)為元旦連續假期收假日，預估國道交通量為105百萬車公里，為平日年平均(93百萬車公里)的1.1倍，其中北向交通量可達56百萬車公里，為平日年平均的1.2倍。 高公局預判明日重點壅塞路段為國1北向西螺-埔鹽系統、南屯-后里、苗栗-湖口；國3北向竹山-中興、草屯-霧峰、大山-香山、關西-大溪；國5北向宜蘭-坪林；國4西向潭子系統-豐勢；國6西向東草屯-霧峰系統；國10西向仁武-左營端等路段。 西部國道北向用路人，建議南部地區於9時前出發，中部地區於12時前出發，國5北向用路人建議於9時前出發，以節省寶貴時間，詳細路況預報圖如附圖4。 明日國道相關疏導措施包括：12",
+   "author": "",
+   "publishedAt": "2027-01-02T08:00:00+08:00",
+   "fingerprint": "url:https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a4c19f40-5b9e-4469-9334-1236b269caa9",
+   "is_update": false,
+   "zone": "taiwan",
+   "category_hint": "taiwan",
+   "overflow": false
+  },
+  {
+   "sourceId": "motc",
+   "sourceName": "交通部",
+   "category": "taiwan",
+   "region": "TW",
+   "continentHint": "Asia",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日12時",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=30ca04de-1a30-4d73-844f-0f8bf25c95b9",
+   "description": "今日（1/2）為元旦連續假期第2日，截至上午11時，國道全線交通量為25.9百萬車公里，預估今日交通量為104百萬車公里，仍在預期流量之範圍內。上午國道各路段大致行車順暢。 另查今日至11時共發生6件事故，如上午10時48分於國1高架南向70.3公里處發生3輛小客車追撞事故，已在18分鐘內排除，惟造成後方車流回堵3公里(詳附圖1)。 預判今日下午重點壅塞路段國1北向西螺-埔鹽系統、苗栗-湖口、圓山-大華系統；國3北向草屯-霧峰、大山-香山、關西-大溪；國5南向南港系統-頭城、北向宜蘭-坪林；國4西向潭子系統-豐勢；國6西向東草屯-霧峰系統；國10西向仁武-左營端等路段 (詳附圖2)。建議用路人透過本局高速公路1968網站及App並於行駛途中收聽警廣掌握即時路況資訊，避開國道壅塞路段及時段。 高公局呼籲民眾開車時需繫妥安全帶，手握方向盤、切勿分心，並需保持足夠之行車安全間距，隨時注意前方動態，避免頻繁變換車道，以確保行車安全(如附圖3)。高公局祝元旦假期行車平安。 聯絡單位：&nbsp; 高速公路局(查詢國道交通疏導措施內容請撥免付費24小時客服專線 1968)&nbsp; 交通管理組副組長 &nbsp; &nbsp;張則斌(02)2909-6141&nbsp; 交通管理組科長 &nbsp; &nbsp; &nbsp; &nbsp;林佩玲 (02)2909-6141#2562",
+   "author": "",
+   "publishedAt": "2027-01-02T08:00:00+08:00",
+   "fingerprint": "url:https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=30ca04de-1a30-4d73-844f-0f8bf25c95b9",
+   "is_update": false,
+   "zone": "taiwan",
+   "category_hint": "taiwan",
+   "overflow": false
+  },
+  {
+   "sourceId": "motc",
+   "sourceName": "交通部",
+   "category": "taiwan",
+   "region": "TW",
+   "continentHint": "Asia",
    "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日8時",
    "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
    "description": "今日（1/2）為元旦連續假期第2日，昨日(1/1)全日交通量為 103.4百萬車公里，為平日年平均 (93百萬車公里)之1.1倍，國5交通量為3.3百萬車公里，為平日年平均(2.6百萬車公里)之1.3倍，昨日路況除國6西向東草屯休息站至霧峰系統於19時、國5北向宜蘭至坪林路段於22時逐漸紓解外，其餘路段行車大致順暢。至於今日0-5時平均交通量為4.1百萬車公里，為平日年平均(4.0百萬車公里)之1.02倍；預估今日交通量為104百萬車公里。 目前全國道路況皆大致正常，截止上午7時，交通量為7.2百萬車公里，今日相關疏導措施包括： 5-12時封閉國5石碇及坪林南向入口；12-21時封閉國1虎尾北向入口；13-18時國5蘇澳、羅東、宜蘭及頭城之北向入口高乘載管制；單一費率、國3新竹系統至燕巢系統採單一費率再8折收費、開放路肩、替代道路、匝道儀控&hellip;等。(如附圖1)。 預判今日上午重點壅塞路段為國1南向楊梅-頭份、彰化系統-埔鹽系統，北向圓山-大華系統；國3南向土城-關西、快官-霧峰；國5南向南港系統-頭城；國10東向鼎金系統-燕巢系統等路段。 建議西部國道南向用路人儘量於12時後出發，國5南向用路人建議於17時後出發；另西部國道北向用路人，建議南部地區於9時前出發，中部地區於12時前出發，國5北向用路人建議於9時前出發，節省寶貴時間，詳細路況預報圖如附圖2。 高公局呼籲民眾",
@@ -718,7 +786,7 @@
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
-   "overflow": false
+   "overflow": true
   },
   {
    "sourceId": "motc",
@@ -732,23 +800,6 @@
    "author": "",
    "publishedAt": "2027-01-01T08:00:00+08:00",
    "fingerprint": "url:https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=2806e550-0a70-409e-8f99-503bae350ca3",
-   "is_update": false,
-   "zone": "taiwan",
-   "category_hint": "taiwan",
-   "overflow": false
-  },
-  {
-   "sourceId": "motc",
-   "sourceName": "交通部",
-   "category": "taiwan",
-   "region": "TW",
-   "continentHint": "Asia",
-   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月1日8時",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=fe06c85b-4c7d-4725-815c-e6746dc12be3",
-   "description": "今日（1/1）為元旦連續假期首日，昨日(12/31)全日交通量為110.6百萬車公里，為平日年平均 (93百萬車公里)之1.2倍，國5交通量為3.2百萬車公里，為平日年平均(2.6百萬車公里)之1.2倍，昨日車多路段包括國1雙向台北至圓山、高架堤頂至環北；國3南向安坑至土城；國5南向南港至坪林，車流於20時陸續紓解，其餘路段大致正常。預估今日交通量為111百萬車公里。 目前國道路段大致正常，截至上午7時，交通量為14.3百萬車公里，今日相關疏導措施包括： 0-12時國5石碇、坪林及5-12時國1平鎮系統、埔鹽系統南入匝道封閉，單一費率、國3新竹系統至燕巢系統採單一費率再8折收費、開放路肩、替代道路、匝道儀控等(如附圖1)。 預判今日上午將有長時段及長路段壅塞情形，重點壅塞路段為國1南向高架機場系統-楊梅端、楊梅-頭份、彰化系統-埔鹽系統，北向圓山-大華系統；國3南向中和-關西、快官-霧峰、草屯-名間；國5南向南港系統-頭城；國10東向鼎金系統-燕巢系統等路段。建議西部國道南向用路人儘量於12時後出發，國5南向用路人建議於17時後出發，節省寶貴時間，詳細路況預報圖(如附圖2)。 高公局呼籲民眾出門務必檢查好車況並養足精神，開車時需繫妥安全帶並手握方向盤，勿過度倚賴輔助駕駛系統，隨時注意前方動態。另今日部分地區有下雨及低溫情形，行車務必開亮頭燈，適度放慢車速並拉長與前車距離，避免任意變",
-   "author": "",
-   "publishedAt": "2027-01-01T08:00:00+08:00",
-   "fingerprint": "url:https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=fe06c85b-4c7d-4725-815c-e6746dc12be3",
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
@@ -1053,7 +1104,7 @@
    "url": "https://www.mod.go.jp/js/pdf/2027/p20270100_01e.pdf",
    "description": "",
    "author": "",
-   "publishedAt": "2027-01-02T12:06:40.110631+08:00",
+   "publishedAt": "2027-01-02T17:58:13.569794+08:00",
    "fingerprint": "url:https://www.mod.go.jp/js/pdf/2027/p20270100_01e.pdf",
    "is_update": false,
    "zone": "international",
@@ -1185,12 +1236,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：愛知県気象警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102040444_0_VPWW53_230000.xml",
-   "description": "【愛知県気象警報・注意報】愛知県では、強風に注意してください。東部では、高波に注意してください。",
+   "title": "日本氣象廳發布：渡島・檜山地方気象警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102093618_0_VPWW53_017000.xml",
+   "description": "【渡島・檜山地方気象警報・注意報】渡島・檜山地方では、風雪や高波に注意してください。渡島地方では、大雪やなだれに注意してください。",
    "author": "",
-   "publishedAt": "2027-01-02T12:04:42+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102040444_0_vpww53_230000.xml",
+   "publishedAt": "2027-01-02T17:36:16+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102093618_0_vpww53_017000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1202,12 +1253,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：福島県気象警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102035533_0_VPWW53_070000.xml",
-   "description": "【福島県気象警報・注意報】会津では、大雪に警戒してください。",
+   "title": "日本氣象廳發布：釧路・根室地方気象警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102093206_0_VPWW53_014100.xml",
+   "description": "【釧路・根室地方気象警報・注意報】根室地方では、暴風雪や高波に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T11:55:31+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102035533_0_vpww53_070000.xml",
+   "publishedAt": "2027-01-02T17:32:05+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102093206_0_vpww53_014100.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1219,12 +1270,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：福島県大雪警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_VPWW60_070000.xml",
-   "description": "【福島県大雪警報・注意報】会津では、大雪に警戒してください。",
+   "title": "日本氣象廳發布：釧路・根室地方暴風（雪）警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102093153_0_VPWW58_014100.xml",
+   "description": "【釧路・根室地方暴風（雪）警報・注意報】根室地方では、暴風雪に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T11:55:24+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_vpww60_070000.xml",
+   "publishedAt": "2027-01-02T17:31:53+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102093153_0_vpww58_014100.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1236,12 +1287,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：福島県なだれ・着雪注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_VPWW61_070000.xml",
-   "description": "【福島県なだれ・着雪注意報】会津では、なだれや電線等への着雪に注意してください。",
+   "title": "日本氣象廳發布：網走・北見・紋別地方気象警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102091242_0_VPWW53_013000.xml",
+   "description": "【網走・北見・紋別地方気象警報・注意報】網走、紋別地方では、高波に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T11:55:24+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_vpww61_070000.xml",
+   "publishedAt": "2027-01-02T17:12:41+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102091242_0_vpww53_013000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1253,12 +1304,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：石川県気象警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102033735_0_VPWW53_170000.xml",
-   "description": "【石川県気象警報・注意報】石川県では、高波に警戒してください。",
+   "title": "日本氣象廳發布：石狩・空知・後志地方気象警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102083346_0_VPWW53_016000.xml",
+   "description": "【石狩・空知・後志地方気象警報・注意報】石狩地方では、暴風雪に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T11:37:34+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102033735_0_vpww53_170000.xml",
+   "publishedAt": "2027-01-02T16:33:44+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102083346_0_vpww53_016000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -2333,8 +2384,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false,
-   "carried_over": true
+   "overflow": false
   },
   {
    "sourceId": "jp_sports",
@@ -2351,8 +2401,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false,
-   "carried_over": true
+   "overflow": false
   },
   {
    "sourceId": "bunka",
@@ -2369,8 +2418,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false,
-   "carried_over": true
+   "overflow": false
   },
   {
    "sourceId": "bunka",
@@ -2387,8 +2435,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false,
-   "carried_over": true
+   "overflow": false
   },
   {
    "sourceId": "bunka",
@@ -2405,8 +2452,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": true,
-   "carried_over": true
+   "overflow": true
   },
   {
    "sourceId": "bunka",
@@ -2423,8 +2469,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": true,
-   "carried_over": true
+   "overflow": true
   },
   {
    "sourceId": "bunka",
@@ -2441,8 +2486,24 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": true,
-   "carried_over": true
+   "overflow": true
+  },
+  {
+   "sourceId": "bpa",
+   "sourceName": "德國聯邦政府",
+   "category": "diplomacy",
+   "region": "DE",
+   "continentHint": "Europe",
+   "title": "Erklärung zu den Militärschlägen der USA und Israel",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/erklaerung-zu-den-militaerschlaegen-der-usa-und-israel-2467950",
+   "description": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:",
+   "author": "",
+   "publishedAt": "2027-01-02T17:45:09+08:00",
+   "fingerprint": "url:https://www.bundesregierung.de/breg-de/aktuelles/erklaerung-zu-den-militaerschlaegen-der-usa-und-israel-2467950",
+   "is_update": false,
+   "zone": "international",
+   "category_hint": "diplomacy",
+   "overflow": false
   },
   {
    "sourceId": "bpa",
@@ -2476,7 +2537,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "diplomacy",
-   "overflow": false
+   "overflow": true
   }
  ],
  "inventory": [
@@ -2695,6 +2756,18 @@
    "title": "第3期文化施設部会 博物館ワーキンググループ（第6回）を開催いたします",
    "category": "world",
    "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "教育家人物典範 品行比能力更重要 石城國小周昆佑教師以體育陪伴孩子成長",
+   "category": "taiwan",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "日本氣象廳發布：福島県なだれ・着雪注意報",
+   "category": "science",
+   "zone": "international"
   }
  ],
  "health": {
@@ -2703,7 +2776,7 @@
     "source_id": "tw_ey",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1381,
+    "latency_ms": 1771,
     "latest_published_at": "2026-12-31T18:01:30+08:00",
     "error": "",
     "stale": false
@@ -2711,8 +2784,8 @@
    {
     "source_id": "nasa",
     "status": "ok",
-    "count": 2,
-    "latency_ms": 442,
+    "count": 1,
+    "latency_ms": 298,
     "latest_published_at": "2027-01-01T11:02:03+08:00",
     "error": "",
     "stale": false
@@ -2721,7 +2794,7 @@
     "source_id": "state_dept",
     "status": "ok",
     "count": 5,
-    "latency_ms": 116,
+    "latency_ms": 157,
     "latest_published_at": "2027-01-01T22:12:52+08:00",
     "error": "",
     "stale": false
@@ -2730,7 +2803,7 @@
     "source_id": "noaa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 172,
+    "latency_ms": 181,
     "latest_published_at": "2026-12-30T00:26:57+08:00",
     "error": "",
     "stale": true
@@ -2739,7 +2812,7 @@
     "source_id": "dol",
     "status": "ok",
     "count": 5,
-    "latency_ms": 102,
+    "latency_ms": 134,
     "latest_published_at": "2026-12-31T20:00:00+08:00",
     "error": "",
     "stale": false
@@ -2748,7 +2821,7 @@
     "source_id": "govuk",
     "status": "ok",
     "count": 5,
-    "latency_ms": 568,
+    "latency_ms": 160,
     "latest_published_at": "2027-01-02T07:06:08+08:00",
     "error": "",
     "stale": false
@@ -2757,7 +2830,7 @@
     "source_id": "eu_commission",
     "status": "ok",
     "count": 5,
-    "latency_ms": 806,
+    "latency_ms": 527,
     "latest_published_at": "2027-01-01T07:00:00+08:00",
     "error": "",
     "stale": false
@@ -2766,8 +2839,8 @@
     "source_id": "global_voices",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1455,
-    "latest_published_at": "2027-01-02T04:51:15+08:00",
+    "latency_ms": 1185,
+    "latest_published_at": "2027-01-02T14:59:22+08:00",
     "error": "",
     "stale": false
    },
@@ -2775,7 +2848,7 @@
     "source_id": "beehive",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1572,
+    "latency_ms": 1359,
     "latest_published_at": "2026-12-30T23:59:05+08:00",
     "error": "",
     "stale": false
@@ -2784,8 +2857,8 @@
     "source_id": "moea",
     "status": "ok",
     "count": 5,
-    "latency_ms": 57,
-    "latest_published_at": "2027-01-01T16:00:00+08:00",
+    "latency_ms": 555,
+    "latest_published_at": "2027-01-02T17:00:00+08:00",
     "error": "",
     "stale": false
    },
@@ -2793,7 +2866,7 @@
     "source_id": "moa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1153,
+    "latency_ms": 2053,
     "latest_published_at": "2026-12-31T00:00:00+08:00",
     "error": "",
     "stale": false
@@ -2802,7 +2875,7 @@
     "source_id": "nstc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1973,
+    "latency_ms": 2264,
     "latest_published_at": "2026-12-31T18:00:00+08:00",
     "error": "",
     "stale": false
@@ -2811,7 +2884,7 @@
     "source_id": "mol",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1208,
+    "latency_ms": 1703,
     "latest_published_at": "2027-01-01T17:58:39+08:00",
     "error": "",
     "stale": false
@@ -2820,7 +2893,7 @@
     "source_id": "mohw",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1196,
+    "latency_ms": 1959,
     "latest_published_at": "2027-01-01T11:00:00+08:00",
     "error": "",
     "stale": false
@@ -2829,7 +2902,7 @@
     "source_id": "moe",
     "status": "ok",
     "count": 5,
-    "latency_ms": 4256,
+    "latency_ms": 5093,
     "latest_published_at": "2027-01-02T08:59:00+08:00",
     "error": "",
     "stale": false
@@ -2838,7 +2911,7 @@
     "source_id": "motc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 8997,
+    "latency_ms": 5252,
     "latest_published_at": "2027-01-02T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2847,7 +2920,7 @@
     "source_id": "moi",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1571,
+    "latency_ms": 1449,
     "latest_published_at": "2027-01-02T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2856,7 +2929,7 @@
     "source_id": "fsc",
     "status": "empty",
     "count": 0,
-    "latency_ms": 1113,
+    "latency_ms": 1121,
     "latest_published_at": "",
     "error": "",
     "stale": false
@@ -2865,7 +2938,7 @@
     "source_id": "cbc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1654,
+    "latency_ms": 1814,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2874,7 +2947,7 @@
     "source_id": "cdc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2373,
+    "latency_ms": 2639,
     "latest_published_at": "2027-01-01T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2883,7 +2956,7 @@
     "source_id": "mof",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1097,
+    "latency_ms": 1851,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2892,7 +2965,7 @@
     "source_id": "cwa",
     "status": "ok",
     "count": 3,
-    "latency_ms": 7126,
+    "latency_ms": 6830,
     "latest_published_at": "2026-12-31T05:41:19+08:00",
     "error": "",
     "stale": false
@@ -2901,8 +2974,8 @@
     "source_id": "japan_mod",
     "status": "ok",
     "count": 5,
-    "latency_ms": 184,
-    "latest_published_at": "2027-01-02T12:06:40.110631+08:00",
+    "latency_ms": 358,
+    "latest_published_at": "2027-01-02T17:58:13.569794+08:00",
     "error": "",
     "stale": false
    },
@@ -2910,7 +2983,7 @@
     "source_id": "boca",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1633,
+    "latency_ms": 1516,
     "latest_published_at": "2026-12-31T17:25:00+08:00",
     "error": "",
     "stale": false
@@ -2919,8 +2992,8 @@
     "source_id": "jma",
     "status": "ok",
     "count": 5,
-    "latency_ms": 451,
-    "latest_published_at": "2027-01-02T12:04:42+08:00",
+    "latency_ms": 956,
+    "latest_published_at": "2027-01-02T17:36:16+08:00",
     "error": "",
     "stale": false
    },
@@ -2928,7 +3001,7 @@
     "source_id": "mlit",
     "status": "ok",
     "count": 5,
-    "latency_ms": 421,
+    "latency_ms": 954,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2937,7 +3010,7 @@
     "source_id": "mhlw",
     "status": "ok",
     "count": 5,
-    "latency_ms": 214,
+    "latency_ms": 520,
     "latest_published_at": "2026-12-28T14:30:00+08:00",
     "error": "",
     "stale": true
@@ -2946,7 +3019,7 @@
     "source_id": "caa_jp",
     "status": "ok",
     "count": 5,
-    "latency_ms": 813,
+    "latency_ms": 1183,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -2955,7 +3028,7 @@
     "source_id": "ecdc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 554,
+    "latency_ms": 332,
     "latest_published_at": "2026-12-17T00:59:42+08:00",
     "error": "",
     "stale": true
@@ -2964,7 +3037,7 @@
     "source_id": "fda",
     "status": "ok",
     "count": 5,
-    "latency_ms": 159,
+    "latency_ms": 164,
     "latest_published_at": "2026-12-31T08:58:00+08:00",
     "error": "",
     "stale": false
@@ -2973,7 +3046,7 @@
     "source_id": "cpsc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 78,
+    "latency_ms": 139,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2982,7 +3055,7 @@
     "source_id": "fsa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 771,
+    "latency_ms": 645,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2991,7 +3064,7 @@
     "source_id": "treasury",
     "status": "ok",
     "count": 5,
-    "latency_ms": 111,
+    "latency_ms": 146,
     "latest_published_at": "2026-12-30T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -3000,7 +3073,7 @@
     "source_id": "mof_jp",
     "status": "ok",
     "count": 5,
-    "latency_ms": 618,
+    "latency_ms": 721,
     "latest_published_at": "2026-12-30T18:00:00+08:00",
     "error": "",
     "stale": false
@@ -3009,7 +3082,7 @@
     "source_id": "ecb",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1043,
+    "latency_ms": 696,
     "latest_published_at": "2026-12-24T15:00:00+08:00",
     "error": "",
     "stale": true
@@ -3018,7 +3091,7 @@
     "source_id": "eea",
     "status": "ok",
     "count": 5,
-    "latency_ms": 903,
+    "latency_ms": 723,
     "latest_published_at": "2026-12-18T17:00:00+08:00",
     "error": "",
     "stale": true
@@ -3027,7 +3100,7 @@
     "source_id": "dfe",
     "status": "ok",
     "count": 5,
-    "latency_ms": 299,
+    "latency_ms": 260,
     "latest_published_at": "2026-12-23T00:42:57+08:00",
     "error": "",
     "stale": true
@@ -3036,7 +3109,7 @@
     "source_id": "dcms",
     "status": "ok",
     "count": 4,
-    "latency_ms": 265,
+    "latency_ms": 36,
     "latest_published_at": "2026-08-10T19:00:07+08:00",
     "error": "",
     "stale": true
@@ -3045,33 +3118,35 @@
     "source_id": "nsf",
     "status": "ok",
     "count": 5,
-    "latency_ms": 103,
+    "latency_ms": 155,
     "latest_published_at": "2026-12-11T08:00:00+08:00",
     "error": "",
     "stale": true
    },
    {
     "source_id": "jp_sports",
-    "status": "carried_over",
+    "status": "ok",
     "count": 2,
-    "latency_ms": 0,
+    "latency_ms": 498,
     "latest_published_at": "2026-12-17T08:00:00+08:00",
-    "error": ""
+    "error": "",
+    "stale": true
    },
    {
     "source_id": "bunka",
-    "status": "carried_over",
+    "status": "ok",
     "count": 5,
-    "latency_ms": 0,
+    "latency_ms": 905,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
-    "error": ""
+    "error": "",
+    "stale": true
    },
    {
     "source_id": "bpa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 829,
-    "latest_published_at": "2027-01-01T22:00:00+08:00",
+    "latency_ms": 835,
+    "latest_published_at": "2027-01-02T17:45:09+08:00",
     "error": "",
     "stale": false
    }
@@ -3079,38 +3154,38 @@
   "sources_ok": 41,
   "sources_total": 42,
   "duplicates_blocked": 0,
-  "history_blocked": 51,
+  "history_blocked": 46,
   "stockpile_note": "",
   "stockpile_deposit": {
-   "eligible": 35,
-   "new": 2,
-   "dup_blocked": 27,
+   "eligible": 36,
+   "new": 1,
+   "dup_blocked": 29,
    "ledger_blocked": 0,
    "archive_blocked": 6,
-   "expired_skipped": 24,
+   "expired_skipped": 25,
    "corrupt": false,
-   "inventory_total": 38,
+   "inventory_total": 39,
    "note": ""
   },
   "capacity_warnings": []
  },
  "summary": {
-  "total": 145,
-  "taiwan": 43,
-  "international": 102,
+  "total": 149,
+  "taiwan": 45,
+  "international": 104,
   "by_category": {
-   "taiwan": 31,
-   "diplomacy": 10,
+   "taiwan": 32,
+   "diplomacy": 11,
    "science": 39,
    "europe": 8,
-   "world": 32,
+   "world": 33,
    "oceania": 3,
-   "economy": 22
+   "economy": 23
   },
   "missing_categories": [
    "space"
   ],
-  "inventory_total": 36,
-  "freshest_published_at": "2027-01-02T12:06:40.110631+08:00"
+  "inventory_total": 38,
+  "freshest_published_at": "2027-01-02T17:58:13.569794+08:00"
  }
 }
