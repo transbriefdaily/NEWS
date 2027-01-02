@@ -1,0 +1,709 @@
+{
+  "date": "2027-01-02",
+  "slot": "18:00",
+  "updatedAt": "2027-01-02T18:41:45+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 90.2,
+    "writing": 90.4,
+    "earlyCheckRescue": 0.8,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發表年度外交與安全成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英美領袖元旦通話商討雙邊與國際局勢",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福島縣發布大雪警報與注意報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福井縣發布大雪與高波警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國逮捕委內瑞拉前總統馬杜洛",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "bpa",
+      "titleZh": "德國總理梅爾茨祝賀瑞士總統卡西斯就任",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國推行無菸世代法案",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國實施家庭能源與交通補貼",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布大雪警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本福井縣發布大雪與高波警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布雪崩與著雪注意報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國逮捕委內瑞拉前領導人馬杜洛",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "bpa",
+      "titleZh": "德國總理梅爾茨致賀瑞士聯邦總統卡西斯",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布大雪警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本福井縣發布大雪與高波警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    }
+  ],
+  "factGateFindings": [
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福島縣發布大雪警報與注意報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福島縣發布大雪警報與注意報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福島縣發布大雪警報與注意報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福島縣發布大雪警報與注意報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e5f2ca1e63637b8c",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福井縣發布大雪與高波警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e5f2ca1e63637b8c",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳針對福井縣發布大雪與高波警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:00892dc07fb23c45",
+      "sourceId": "bpa",
+      "titleZh": "德國總理梅爾茨祝賀瑞士總統卡西斯就任",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月1日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:00892dc07fb23c45",
+      "sourceId": "bpa",
+      "titleZh": "德國總理梅爾茨祝賀瑞士總統卡西斯就任",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 1, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:298a3c7dc8b33a64",
+      "sourceId": "govuk",
+      "titleZh": "英國推行無菸世代法案",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2027年1月1日」在來源找不到相同日期",
+      "blocking": true,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:298a3c7dc8b33a64",
+      "sourceId": "govuk",
+      "titleZh": "英國推行無菸世代法案",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期對不上：草稿「January 1, 2027」在來源找不到相同日期",
+      "blocking": true,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國實施家庭能源與交通補貼",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月1日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國實施家庭能源與交通補貼",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月1日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國實施家庭能源與交通補貼",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 1, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國實施家庭能源與交通補貼",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 1, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e5f2ca1e63637b8c",
+      "sourceId": "jma",
+      "titleZh": "日本福井縣發布大雪與高波警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e5f2ca1e63637b8c",
+      "sourceId": "jma",
+      "titleZh": "日本福井縣發布大雪與高波警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:b29b8eb53e18c3ac",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布雪崩與著雪注意報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:b29b8eb53e18c3ac",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布雪崩與著雪注意報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:00892dc07fb23c45",
+      "sourceId": "bpa",
+      "titleZh": "德國總理梅爾茨致賀瑞士聯邦總統卡西斯",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「1月1日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:00892dc07fb23c45",
+      "sourceId": "bpa",
+      "titleZh": "德國總理梅爾茨致賀瑞士聯邦總統卡西斯",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 1」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:653c3acbe864b2c1",
+      "sourceId": "jma",
+      "titleZh": "日本福島縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e5f2ca1e63637b8c",
+      "sourceId": "jma",
+      "titleZh": "日本福井縣發布大雪與高波警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:e5f2ca1e63637b8c",
+      "sourceId": "jma",
+      "titleZh": "日本福井縣發布大雪與高波警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:98eed046ce166290",
+      "sourceId": "mof_jp",
+      "titleZh": "金融與貿易國際消息（日本財務省）：8,、2027",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「8」（正規化 8）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:657f98a153ce2f55",
+      "sourceId": "mof_jp",
+      "titleZh": "金融與貿易國際消息（日本財務省）：7,、2027",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「7」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    }
+  ],
+  "factGateSummary": {
+    "factGateScope": "title_summary",
+    "findings": 31,
+    "blocked": 2,
+    "recorded": 29,
+    "byType": {
+      "FACT_TERM": 0,
+      "FACT_NUMBER": 31,
+      "FACT_STATE": 0
+    }
+  },
+  "draftRepairSummary": {
+    "countingRules": "draft-repair-stats-v2",
+    "repairEvents": 9,
+    "directFixSaved": 0,
+    "impactDowngraded": 1,
+    "rewriteBatchCalls": 0,
+    "rewriteActualModelCalls": 0,
+    "rewriteStories": 0,
+    "rewriteOutcomeStates": {
+      "accepted": 0,
+      "failed": 0,
+      "skippedSlim": 0,
+      "exhausted": 0
+    },
+    "rewriteRoundsTotal": 0,
+    "avgRewriteRoundsPerStory": 0,
+    "repeatErrorNumerator": 0,
+    "repeatErrorDenominator": 0,
+    "repeatErrorRate": null,
+    "cacheHits": 0,
+    "eliminated": {
+      "quarantine": 1,
+      "followup": 6,
+      "recordOnly": 0
+    },
+    "byReasonCode": {
+      "EVIDENCE": 4,
+      "FACT_UNVERIFIABLE": 10,
+      "FACT_NUMBER": 1
+    },
+    "bySourceCategory": {
+      "提示詞": 0,
+      "來源資料": 0,
+      "驗證器": 34,
+      "模型": 5,
+      "組版": 0
+    },
+    "systemicSignatures": [
+      {
+        "signature": "FACT_UNVERIFIABLE|zh|FACT_NUMBER",
+        "storyCount": 3,
+        "systemic": true
+      }
+    ]
+  },
+  "lifecycleEvents": [
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-5",
+      "sourceId": "motc",
+      "titleZh": "中華郵政推出吉羊迎春紅包袋供民眾選購",
+      "savedAt": "2026-12-31T17:53:32+08:00",
+      "expiredAt": "2027-01-02T18:41:45+08:00"
+    },
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-9",
+      "sourceId": "fda",
+      "titleZh": "美國乳製品公司因李斯特菌風險召回軟熟乳酪",
+      "savedAt": "2026-12-31T17:53:32+08:00",
+      "expiredAt": "2027-01-02T18:41:45+08:00"
+    },
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-10",
+      "sourceId": "fda",
+      "titleZh": "美國三明治業者因未標示過敏原召回產品",
+      "savedAt": "2026-12-31T17:53:32+08:00",
+      "expiredAt": "2027-01-02T18:41:45+08:00"
+    },
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-11",
+      "sourceId": "nasa",
+      "titleZh": "美國太空總署說明阿提米絲三號測試倒數程序",
+      "savedAt": "2026-12-31T17:53:32+08:00",
+      "expiredAt": "2027-01-02T18:41:45+08:00"
+    },
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-12",
+      "sourceId": "govuk",
+      "titleZh": "稅務相關消息（英國政府）:10",
+      "savedAt": "2026-12-31T17:53:32+08:00",
+      "expiredAt": "2027-01-02T18:41:45+08:00"
+    },
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-13",
+      "sourceId": "fda",
+      "titleZh": "科技與供應鏈國際消息（美國食品藥物管理局）:70%",
+      "savedAt": "2026-12-31T17:53:32+08:00",
+      "expiredAt": "2027-01-02T18:41:45+08:00"
+    }
+  ],
+  "slimMode": false,
+  "slimConvergence": {
+    "enabled": true,
+    "budgetSeconds": 720,
+    "slimMode": false,
+    "converged": false,
+    "convergedZones": [],
+    "reason": null,
+    "phase": null,
+    "zone": null,
+    "triggeredElapsedSeconds": null,
+    "overshootSeconds": 0.0,
+    "zoneCountsAtTrigger": null,
+    "zoneCountsFinal": {
+      "taiwan": 5,
+      "international": 4
+    },
+    "suppressedCalls": 0,
+    "suppressedRewrites": 0,
+    "zoneTriggers": {},
+    "noProgress": {
+      "taiwan": {
+        "triggered": true,
+        "finalStreak": 2,
+        "stoppedAtAttempt": 4
+      },
+      "international": {
+        "triggered": true,
+        "finalStreak": 2,
+        "stoppedAtAttempt": 4
+      }
+    },
+    "fallback": false,
+    "fallbackError": "",
+    "rewriteOutcomeStates": {
+      "accepted": 0,
+      "failed": 0,
+      "skippedSlim": 0,
+      "exhausted": 0
+    }
+  },
+  "editionFailureCode": "VALIDATION_FAIL",
+  "outcome": "kept_previous",
+  "systemicFactFail": {
+    "evaluated": true,
+    "threshold": 3,
+    "counting": "per-type-v1",
+    "typeCounts": {
+      "FACT_NUMBER": 1
+    },
+    "triggers": [],
+    "stopMode": "record_only",
+    "stopSuppressed": false
+  },
+  "degradedRepair": false,
+  "constrainedReselection": null,
+  "unsolvableReasons": [
+    "國際區未證明與台灣有關 4 則超過上限 2 則，需減少 2 則；合格備選中有影響證據的 0 則、國際區可淨移出而不破每區下限 4 則的空間 0 則，合計最多減少 0 則，仍差 2 則",
+    "全部候選（含備選）僅涵蓋 3 個類別，低於類別下限 5 類，無從組出合規組合"
+  ],
+  "reselectionSearch": {
+    "prechecks": 0,
+    "plans": 11,
+    "iterations": 11,
+    "capped": false,
+    "searchComplete": true,
+    "optimalityProven": false
+  },
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "53286060372",
+  "runAttempt": "1",
+  "publishResult": "failed",
+  "recordedAt": "2027-01-02T18:44:47+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2027-01-02T18:45:20+08:00"
+}
