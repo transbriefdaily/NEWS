@@ -2,8 +2,8 @@
 - deadline 邊界 −1 秒／+1 秒、預算起點不受抓料耗時影響
 - 國際區下限：台灣燒滿自己的一半，國際仍有完整下限（牆鐘交棒）
 - 台灣省下的時間流給國際（國際可用超過自己名目的一半）
-- 精簡收斂下整版停發（則數不足）時 slim 彙總照記（2027-01-02
-  退回包：原系統性事實停發案例隨事實閘門退回改寫觸發源）
+- 精簡收斂下系統性事實停發照常觸發
+- 精簡收斂下整版停發（則數不足）時 slim 彙總照記（退回包改寫案例，移植時並存保留）
 - gate 時鐘持續異常：只 fallback 一次、check 不外拋、已鎖定不解鎖
 - 精簡 prepare 失敗後，下一次 prepare 照常（不鎖死）
 - slimMode 不改變逐則 degraded（社群／短片資格的判讀依據）
@@ -35,6 +35,7 @@ def _load_sibling(name):
 tsp = _load_sibling("test_staged_publish")
 tsl = _load_sibling("test_slim_prepare")
 ter = _load_sibling("test_edition_records")
+import draft_repair  # noqa: E402
 import prepare_edition as prep  # noqa: E402
 
 
@@ -125,7 +126,51 @@ class IntlFloorTests(unittest.TestCase):
         self.assertEqual(len(intl_stories), 7)
 
 
+def _finding(source_id, title):
+    return {
+        "storyId": "", "storyKey": "", "sourceId": source_id,
+        "titleZh": title, "type": "FACT_NUMBER", "field": "zh",
+        "detail": "數字對不上：草稿「900億元」在來源找不到對應",
+        "blocking": True, "mode": "gate",
+    }
+
+
+class SystemicStopUnderSlimTests(ter.MainRecordBase):
+    def test_systemic_stop_fires_when_slim_converged(self):
+        articles, generated = ter.clean_edition()
+        generated = dict(generated)
+        generated["slim"] = dict(tsl.SlimFlagChannelRecordTests
+                                 .SLIM_SUMMARY)
+        findings = [_finding(f"src{i}", f"捏造標題{i}")
+                    for i in range(3)]
+
+        def _call_model(*args, **kwargs):
+            un.FACT_GATE_FINDINGS.extend(copy.deepcopy(findings))
+            return copy.deepcopy(generated)
+
+        # 本測試驗 enforce 模式的停發行為（2027-01-02 修法包
+        # PR-1 起預設 record_only 止血，雙模式對照見
+        # test_systemic_stop_mode）。
+        rc, _out = self.run_main(
+            payload=(articles, generated),
+            extra_patches=(
+                mock.patch.object(un, "call_model",
+                                  side_effect=_call_model),
+                mock.patch.object(draft_repair, "SYSTEMIC_STOP_MODE",
+                                  "enforce"),))
+        self.assertEqual(rc, 1)
+        self.assertFalse(self.news_path.exists())  # 保留上一版
+        record = json.loads(
+            self.record_files()[0].read_text(encoding="utf-8"))
+        self.assertEqual(record["editionFailureCode"],
+                         "SYSTEMIC_FACT_FAIL")
+        self.assertTrue(record["slimMode"])  # 精簡與停發並存照記
+
+
 class EditionStopUnderSlimTests(ter.MainRecordBase):
+    # 移植保留（2027-01-02）：本類是退回包在閘門不存在時改寫的
+    # 案例，驗「停發時 slim 彙總照記」——與上方系統性停發案例
+    # 驗同一性質、不同觸發源，兩者並存。
     def test_below_floor_stop_still_records_slim_summary(self):
         # 2027-01-02 退回包改寫：原案例以系統性事實停發為觸發源，
         # 事實閘門退回後該停發路徑不存在；改以「國際區則數不足」

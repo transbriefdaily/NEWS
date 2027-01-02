@@ -403,6 +403,7 @@ class RecordFieldTests(unittest.TestCase):
             "stageMarks": {}, "startedMonotonic": 0.0,
             "eliminations": [],
             "writingRejectionsStart": len(un.WRITING_REJECTIONS),
+            "factGateStart": len(un.FACT_GATE_FINDINGS),
             "lifecycleEventsStart": len(un.HOLDING_LIFECYCLE_EVENTS),
             "editionFailureCode": "VALIDATION_FAIL",
             "outcome": "kept_previous",
