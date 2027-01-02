@@ -142,12 +142,18 @@ class PublishGateUnifiedCapTest(unittest.TestCase):
         errors = self._gate_errors(intl)
         self.assertFalse(any("超過上限" in e for e in errors), errors)
 
-    def test_degraded_counts_toward_cap(self):
+    def test_degraded_not_counted_toward_cap(self):
+        # 2027-01-02 退回包：publish_gate 計數還原 #82 合併前
+        # 公式——降級稿不計（舊規則）；2 則 none 恰在上限內。
+        # 註：publish_gate 收到的是 enrich 後的稿，降級標記在該
+        # 階段的欄位名是 "degraded"（_intl 的 _degraded 是寫稿形狀）。
+        eu = _intl("eu", "none", degraded=True)
+        eu["degraded"] = True
         intl = [_intl("nasa", "direct", 2), _intl("state_dept", "indirect"),
                 _intl("govuk", "none"), _intl("dol", "none"),
-                _intl("eu", "none", degraded=True)]
+                eu]
         errors = self._gate_errors(intl)
-        self.assertTrue(any("超過上限2則" in e for e in errors), errors)
+        self.assertFalse(any("超過上限" in e for e in errors), errors)
 
 
 class ValidateUnifiedCapTest(unittest.TestCase):
@@ -296,7 +302,7 @@ class CrossGateSameScaleTest(unittest.TestCase):
                     un.validate_editorial_set(edition, allow_degraded=False)
             gate_errors = rr.publish_gate(edition)
             cap_errors = [e for e in gate_errors
-                          if "未證明與台灣有關" in e and "超過上限" in e]
+                          if "無台灣影響" in e and "超過上限" in e]
             if zero_count <= 2:
                 self.assertFalse(cap_errors, (zero_count, gate_errors))
             else:

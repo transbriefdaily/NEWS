@@ -2,7 +2,8 @@
 - deadline 邊界 −1 秒／+1 秒、預算起點不受抓料耗時影響
 - 國際區下限：台灣燒滿自己的一半，國際仍有完整下限（牆鐘交棒）
 - 台灣省下的時間流給國際（國際可用超過自己名目的一半）
-- 精簡收斂下系統性事實停發照常觸發
+- 精簡收斂下整版停發（則數不足）時 slim 彙總照記（2027-01-02
+  退回包：原系統性事實停發案例隨事實閘門退回改寫觸發源）
 - gate 時鐘持續異常：只 fallback 一次、check 不外拋、已鎖定不解鎖
 - 精簡 prepare 失敗後，下一次 prepare 照常（不鎖死）
 - slimMode 不改變逐則 degraded（社群／短片資格的判讀依據）
@@ -124,26 +125,29 @@ class IntlFloorTests(unittest.TestCase):
         self.assertEqual(len(intl_stories), 7)
 
 
-def _finding(source_id, title):
-    return {
-        "storyId": "", "storyKey": "", "sourceId": source_id,
-        "titleZh": title, "type": "FACT_NUMBER", "field": "zh",
-        "detail": "數字對不上：草稿「900億元」在來源找不到對應",
-        "blocking": True, "mode": "gate",
-    }
-
-
-class SystemicStopUnderSlimTests(ter.MainRecordBase):
-    def test_systemic_stop_fires_when_slim_converged(self):
+class EditionStopUnderSlimTests(ter.MainRecordBase):
+    def test_below_floor_stop_still_records_slim_summary(self):
+        # 2027-01-02 退回包改寫：原案例以系統性事實停發為觸發源，
+        # 事實閘門退回後該停發路徑不存在；改以「國際區則數不足」
+        # （COUNT_BELOW_FLOOR）觸發整版停發，被驗性質不變——停發
+        # 時 slim 彙總照記、出刊紀錄帶 editionFailureCode、保留
+        # 上一版。候補全數用罄（無備選、無模板補位空間）才會
+        # 真的跌破下限：文章只給實際用到的 10 則（台 7＋國際 3）。
         articles, generated = ter.clean_edition()
+        intl_stories = [s for s in generated["stories"]
+                        if s["zone"] == "international"][:3]
+        kept = [s for s in generated["stories"]
+                if s["zone"] == "taiwan"] + intl_stories
+        used_idx = {s["sourceIndex"] for s in kept}
+        articles = [a for a in articles
+                    if a["sourceIndex"] in used_idx]
         generated = dict(generated)
+        generated["stories"] = kept
+        generated["spares"] = []
         generated["slim"] = dict(tsl.SlimFlagChannelRecordTests
                                  .SLIM_SUMMARY)
-        findings = [_finding(f"src{i}", f"捏造標題{i}")
-                    for i in range(3)]
 
         def _call_model(*args, **kwargs):
-            un.FACT_GATE_FINDINGS.extend(copy.deepcopy(findings))
             return copy.deepcopy(generated)
 
         rc, _out = self.run_main(
@@ -156,7 +160,7 @@ class SystemicStopUnderSlimTests(ter.MainRecordBase):
         record = json.loads(
             self.record_files()[0].read_text(encoding="utf-8"))
         self.assertEqual(record["editionFailureCode"],
-                         "SYSTEMIC_FACT_FAIL")
+                         "COUNT_BELOW_FLOOR")
         self.assertTrue(record["slimMode"])  # 精簡與停發並存照記
 
 

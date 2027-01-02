@@ -393,14 +393,15 @@ def publish_gate(stories, strict_impact_path=True):
         if "\ufffd" in str(s): errors.append(f"第{i}則亂碼")
         if not urls[i-1].startswith("https://"): errors.append(f"第{i}則原文網址無效")
     if strict_impact_path:
-        # 「未證明與台灣有關」則數走單一計數函式（2027-01-01 地基
-        # 步收斂，定案版設計一・4）：count_unproven_international
-        # 計 impact_state 的 none＋insufficient 兩態（含降級模板
-        # 稿——舊寫法另排 degraded 且與 validate 口徑不一致，是
-        # 2027-01-01 早版計數對不上的原因之一），上限讀
-        # PUBLICATION_RULES["max_no_relation"]，與 validate 共用。
-        none_count=count_unproven_international(intl)
-        if none_count>PUBLICATION_RULES["max_no_relation"]:
-            errors.append(f"國際區未證明與台灣有關 {none_count} 則超過上限{PUBLICATION_RULES['max_no_relation']}則，應改選與台灣有關新聞")
+        # 「無台灣影響則數」以與台灣關係分數計算（2026-12-28 定案，
+        # 與 update_news 的換選修法共用定義）：分數 0 才算無關係；
+        # 無分數欄位的舊稿／模板稿由 taiwan_relation_score 以
+        # impact.kind 推導。降級稿不計（同舊規則）。
+        # （2027-01-02 退回包：本閘計數還原 #82 合併前公式；
+        # count_unproven_international 保留供 update_news 內部
+        # 選稿／補位計算使用，不再供本閘計數。）
+        none_count=sum(1 for s in intl if taiwan_relation_score(s)==0 and not s.get("degraded"))
+        if none_count>2:
+            errors.append(f"國際區無台灣影響 {none_count} 則超過上限2則，應改選與台灣有關新聞")
     errors.extend(zone_concentration_errors(stories))
     return errors

@@ -14,7 +14,7 @@ update_news（沿用既有 Lite 清單機制，本模組不呼叫任何模型）
   呼叫模型重寫、永不誘導模型升級影響；重寫 job 永不含 impact。
 - 重寫計數以故事 cluster 計（story_id 為實例身分，跨來源同事件
   以 edition_ops.duplicate_verdict 疊加合併），每故事上限 2 輪；
-  fact_gate blocking 錯誤（譯名／數字明確矛盾）不給重寫。
+  事實類 blocking 錯誤（譯名／數字明確矛盾，FACT_* 明細）不給重寫。
 - 留底分流兩區嚴格分開：捏造/事實錯誤 → 隔離稽核區（只存出錯
   片段、不存草稿全文）；證據不足非捏造 → 留底待延續區（只存
   不撈）。稽核區內容絕不進 holding／延續池／任何模型 prompt。
@@ -35,7 +35,6 @@ from pathlib import Path
 from typing import Any
 
 import edition_ops
-import fact_gate
 import redesign_rules
 
 TZ_TAIPEI = timezone(timedelta(hours=8))
@@ -60,7 +59,7 @@ FRAGMENT_MAX_CHARS = 300
 # 來源證據節錄長度上限（四段式訊息與重寫 prompt 的錨點）。
 SOURCE_EVIDENCE_MAX_CHARS = 400
 
-# 中文欄位（譯名直修的作用範圍，與 fact_gate._ZH_FIELDS＋impact.zh 同步）
+# 中文欄位（譯名直修的作用範圍；impact.zh 在函式內另行處理）
 _ZH_TEXT_FIELDS = ("title", "summary", "zhContent")
 
 # impact 程式降級的誠實理由文字（第 5 步三方審查修正 V4）：語意
@@ -293,12 +292,55 @@ def build_error_feedback(detail: dict[str, Any], item: dict[str, Any],
     return feedback
 
 
+# ── 譯名表與錨點門檻（2027-01-02 退回包搬遷）──
+# 原置於 fact_gate.py；事實閘門退回後，修復鏈的「程式直修」仍需
+# 譯名表（確定性字串替換、不做事實判定），且 impact 程式降級的
+# 薄錨點守衛（第 7 步落差 #2）只限制程式代替模型判定、不擋出刊，
+# 兩者隨修復鏈保留、搬入本模組。數值與原 fact_gate 完全一致。
+TERM_TABLE: list[dict[str, Any]] = [{'source_terms': ['Anand'],
+  'correct_zh': '阿南德',
+  'wrong_zh': ['安南'],
+  'latin_block': True},
+ {'source_terms': ['NASA'],
+  'correct_zh': '美國太空總署',
+  'wrong_zh': [],
+  'latin_block': True},
+ {'source_terms': ['North Atlantic Treaty Organization', 'NATO'],
+  'correct_zh': '北約',
+  'wrong_zh': [],
+  'latin_block': False}]
+
+# 程式降級的來源錨點門檻：錨點（標題＋摘要）短於此字數時，程式
+# 「沒料可判」、不得代替模型判定無影響（稿件改走淘汰分流）。
+MIN_DOWNGRADE_ANCHOR_CHARS = 200
+
+
+def anchor_sufficient_for_downgrade(source_text: str) -> bool:
+    """來源錨點是否厚到足以支撐 impact 程式降級判定（長度以
+    strip 後計；None／非字串以 str() 歸一後量測）。"""
+    return len(str(source_text or "").strip()) >= \
+        MIN_DOWNGRADE_ANCHOR_CHARS
+
+
+def _term_in_text(term: str, text: str) -> bool:
+    """術語出現判定（B5）：拉丁詞用不分大小寫＋拉丁字母邊界
+    （前後不得是拉丁字母：避免 senator 誤中 NATO、也避免 nasa
+    小寫漏擋）。不用 \\b——中文字符在 Unicode 裡算 \\w，
+    「NASA公布」裡 A 與公之間沒有 \\b，\\b 會漏擋；以
+    (?<![A-Za-z])／(?![A-Za-z]) 表達「拉丁詞邊界」才正確。"""
+    if re.search(r"[A-Za-z]", term):
+        return bool(re.search(
+            rf"(?<![A-Za-z]){re.escape(term)}(?![A-Za-z])",
+            text, re.IGNORECASE))
+    return term in text
+
+
 def apply_term_fixes(item: dict[str, Any],
                      source_text: str) -> tuple[dict[str, Any], bool]:
     """程式直修（定案 3.1 第一順位）：譯名表的確定性修正——
     wrong_zh→correct_zh、latin_block 詞的原文→correct_zh，只動
     中文欄位（title／summary／zhContent／impact.zh）。來源未出現
-    該詞的條目不啟動（與 fact_gate 啟動條件一致）。回傳
+    該詞的條目不啟動（與原事實關的啟動條件一致）。回傳
     (新稿, 是否有任何替換)；不改原稿。"""
     out = dict(item)
     changed = False
@@ -306,9 +348,9 @@ def apply_term_fixes(item: dict[str, Any],
     def fix_text(value: Any) -> tuple[str, bool]:
         text = str(value or "")
         new = text
-        for entry in fact_gate.TERM_TABLE:
+        for entry in TERM_TABLE:
             hit = next((t for t in entry["source_terms"]
-                        if fact_gate._term_in_text(t, source_text)), None)
+                        if _term_in_text(t, source_text)), None)
             if not hit:
                 continue
             for wrong in entry.get("wrong_zh") or []:
@@ -683,129 +725,6 @@ class RewriteLedger:
             })
         except Exception:
             pass  # best effort：寫入失敗不擋出刊
-
-
-# ── 系統性事實失敗判定（2027-01-01 定案版第 7 步・補修落差 #1）──
-# 定案設計二・三級罰：整版停發只保留給系統性事實失敗（多篇同類
-# 捏造、來源整體錯位、事實關機制本身失效）。第 6 步驗收證實
-# stats 的 systemicSignatures 只有標記、無人消費——本節函式是
-# 那個標記的消費者：計數改以事實關自己的 blocking 發現紀錄
-# （FACT_GATE_FINDINGS）為準，不讀修復事件、不讀模型自報。
-#
-# 計數口徑（第 7 步三方審查修正 W1／W2，標記 per-type-v1）：
-# 「逐類型分別計數」——每則故事對它擁有的每個 blocking 類型各
-# 計一次（故事內同型多筆仍只計一次），任一類型達 ≥
-# SYSTEMIC_SIGNATURE_MIN_STORIES 個不同故事即觸發。第 7 步原
-# 實作以「主型互斥＋完整簽名」分組：故事 A 有 NUMBER＋STATE、
-# B／C 只有 STATE 時，STATE 實有 3 則卻因 A 被歸進 NUMBER 簽名
-# 而湊不滿——逐型計數修掉這個漏觸發。簽名（error_signature＝
-# 類型｜欄位｜類型集合，不含任何數字／人名／欄位值）在停發判定
-# 中的角色也隨之改變：不再是聚合鍵，只作觸發類型的代表性描述
-# 標籤（取該型最常見欄位組裝）；聚合鍵就是類型本身。
-#
-# 與 stats 的 systemicSignatures 口徑不同、勿混讀：stats 是對
-# 修復事件的完整簽名（code｜欄位｜子型集合）分組計不同故事，
-# 用途是「系統性重複發生」的量測標記；本節是對事實關發現的逐
-# 型計數，用途是停發判定。兩者欄位名不同（systemicSignatures
-# vs systemicFactFail）、資料來源不同、口徑版本各自標記
-# （stats=draft-repair-stats-v2、本節=per-type-v1）。
-SYSTEMIC_COUNTING_VERSION = "per-type-v1"
-_FACT_TYPES = ("FACT_NUMBER", "FACT_TERM", "FACT_STATE")
-
-
-def _blocking_types_by_story(
-        findings: list[dict[str, Any]]
-) -> dict[str, dict[str, Any]]:
-    """事實關發現 → {故事鍵: {sourceId, titleZh, types:set}}。
-
-    只收 mode="gate" 且 blocking 的 FACT_* 發現。故事鍵優先用
-    finding 的 storyKey（第 7 步審查修正 W3：捕捉點寫入的
-    story_id，以來源 URL 為準，重寫改標題不變）；舊紀錄沒有
-    storyKey 時退回 (sourceId, titleZh) 組合鍵。同一故事鍵的
-    顯示用 sourceId／titleZh 取第一筆。"""
-    stories: dict[str, dict[str, Any]] = {}
-    for finding in findings:
-        if not isinstance(finding, dict):
-            continue
-        if finding.get("mode") != "gate" or not finding.get("blocking"):
-            continue
-        type_ = str(finding.get("type") or "")
-        if type_ not in _FACT_TYPES:
-            continue
-        source_id = str(finding.get("sourceId") or "")
-        title_zh = str(finding.get("titleZh") or "")
-        story_key = str(finding.get("storyKey") or "")
-        key = story_key or f"legacy:{source_id}|{title_zh}"
-        entry = stories.setdefault(key, {
-            "sourceId": source_id, "titleZh": title_zh, "types": set(),
-            "fields": []})
-        entry["types"].add(type_)
-        entry["fields"].append((type_, str(finding.get("field") or "")))
-    return stories
-
-
-def systemic_fact_type_counts(
-        findings: list[dict[str, Any]]) -> dict[str, int]:
-    """逐類型計數：{類型: 擁有該 blocking 類型的不同故事數}。
-    只列 ≥1 的類型（出刊紀錄的可追查性欄位，W6）。"""
-    counts: dict[str, int] = {}
-    for entry in _blocking_types_by_story(findings).values():
-        for type_ in entry["types"]:
-            counts[type_] = counts.get(type_, 0) + 1
-    return {t: counts[t] for t in _FACT_TYPES if counts.get(t)}
-
-
-def systemic_fact_triggers(
-        findings: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """本版事實關發現 → 系統性事實失敗觸發清單（per-type-v1）。
-
-    任一 blocking 類型（FACT_TERM／FACT_NUMBER／FACT_STATE）
-    命中 ≥ SYSTEMIC_SIGNATURE_MIN_STORIES 個不同故事即觸發
-    該類型；回傳全部觸發類型 [{type, signature, storyCount,
-    stories:[{sourceId, titleZh}]}]，依類型排序，未觸發回空
-    清單。signature 是描述標籤（該型最常見欄位組裝的
-    error_signature），不是聚合鍵——聚合鍵是類型本身（W2）。"""
-    by_type: dict[str, list[dict[str, Any]]] = {}
-    for entry in _blocking_types_by_story(findings).values():
-        for type_ in entry["types"]:
-            by_type.setdefault(type_, []).append(entry)
-    triggers: list[dict[str, Any]] = []
-    for type_ in _FACT_TYPES:
-        group = by_type.get(type_) or []
-        if len(group) < SYSTEMIC_SIGNATURE_MIN_STORIES:
-            continue
-        field_counts: dict[str, int] = {}
-        for entry in group:
-            for f_type, f_field in entry["fields"]:
-                if f_type == type_:
-                    field_counts[f_field] = field_counts.get(f_field, 0) + 1
-        modal_field = sorted(
-            field_counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
-        signature = error_signature({
-            "code": type_, "field": modal_field,
-            "factFindings": [{"type": type_}]})
-        triggers.append({
-            "type": type_,
-            "signature": signature,
-            "storyCount": len(group),
-            "stories": sorted(
-                ({"sourceId": e["sourceId"], "titleZh": e["titleZh"]}
-                 for e in group),
-                key=lambda s: (s["sourceId"], s["titleZh"])),
-        })
-    return triggers
-
-
-def systemic_fact_evaluation(
-        findings: list[dict[str, Any]]) -> dict[str, Any]:
-    """停發判定的一次完整評估（供出刊紀錄 systemicFactFail）：
-    門檻、計數口徑版本、逐類型計數與觸發清單一次給全（W6）。"""
-    return {
-        "threshold": SYSTEMIC_SIGNATURE_MIN_STORIES,
-        "counting": SYSTEMIC_COUNTING_VERSION,
-        "typeCounts": systemic_fact_type_counts(findings),
-        "triggers": systemic_fact_triggers(findings),
-    }
 
 
 # ── 重寫結果四態記帳（八項優化第 4 項・規格 5.B／5.G）──
