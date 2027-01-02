@@ -91,6 +91,9 @@ ERROR_SOURCE_BY_CODE: dict[str, str] = {
     "EVIDENCE": "模型",
     "MODEL_FORMAT": "模型",
     "FACT_SOURCE_MISSING": "來源資料",
+    # 證據不足隔離（2027-01-02 修法包・方式三）：問題在把關
+    # 證據面、不是模型捏造，歸「驗證器」類（與捏造分開統計）。
+    "FACT_UNVERIFIABLE": "驗證器",
 }
 # 組版層淘汰代碼（出刊紀錄 eliminations 中屬配比淘汰者計「組版」）
 COMPOSITION_CODES = {
@@ -198,6 +201,10 @@ def repair_route(detail: dict[str, Any]) -> str:
     subkind = str(detail.get("subkind") or "")
     if "FACT_NUMBER" in blocking_fact_types(detail):
         return "eliminate"
+    if code == "FACT_UNVERIFIABLE":
+        # 證據不足隔離：重寫修不了錨點問題（刪數字過關正是要
+        # 避免的傷害）→ 不修、直接淘汰，留底走 followup。
+        return "eliminate"
     if code == "FACT_TERM":
         return "direct_fix"
     if code == "FACT_NUMBER":
@@ -239,10 +246,15 @@ def allowed_rewrite_fields(detail: dict[str, Any]) -> list[str]:
 def elimination_route(detail: dict[str, Any]) -> str:
     """淘汰稿的留底分流（以最終淘汰代碼判定，兩區嚴格分開）：
     quarantine＝捏造/事實錯誤（譯名、數字矛盾、身分偽造）；
-    followup＝證據不足非捏造（impact 證據類）；
+    followup＝證據不足非捏造（impact 證據類、事實關證據不足
+    隔離 FACT_UNVERIFIABLE）；
     record_only＝其餘形式錯誤（只留出刊紀錄統計，不進兩區）。"""
     code = str(detail.get("code") or "")
     subkind = str(detail.get("subkind") or "")
+    if code == "FACT_UNVERIFIABLE":
+        # 證據不足、非捏造：與 EVIDENCE 同區（待複核／待延續），
+        # 不進捏造隔離區（2027-01-02 修法包・方式三）。
+        return "followup"
     if code in ("FACT_TERM", "FACT_NUMBER") or blocking_fact_types(detail):
         return "quarantine"
     if code == "MODEL_FORMAT" and subkind in ("identity", "structure"):
@@ -712,6 +724,30 @@ class RewriteLedger:
 SYSTEMIC_COUNTING_VERSION = "per-type-v1"
 _FACT_TYPES = ("FACT_NUMBER", "FACT_TERM", "FACT_STATE")
 
+# ── 系統性停發模式開關（2027-01-02 事實閘門修法包・站主核准）──
+# 2027-01-02 07:00 版四支 run 全數被 FACT_NUMBER 系統性停發：
+# 診斷證實主因是事實關規格覆蓋缺口（民國年、英文月份日期、百萬
+# 量級、中文數字錨點等格式無法解析）被「同型 ≥3 則」門檻放大，
+# 不是寫稿端系統性捏造。
+#
+# 兩段式上線（定版規格 G2 節）：新閘門（三態判定＋解析器）先以
+# record_only 隨包上線——系統性評估照常計算、照常寫入出刊紀錄
+# （typeCounts／triggers 全保留＋stopMode／stopSuppressed 標記），
+# 但下游不得據此整版停發（影子期）；待重放（壞狀態基線）與移植
+# 後的影子量測通過、且經站主核准，再由後續一步改回 "enforce"
+# 武裝。逐則 blocking、補稿、受限重選、組版檢查全部不受影響。
+#
+# 本模式作用於整個判定點、三型（FACT_NUMBER／FACT_TERM／
+# FACT_STATE）一致：三者共用 systemic_fact_evaluation 一條路，
+# 不為拆分而大改（取捨理由見定版規格 2027-01-02・G2 節）。
+# FACT_STATE 發現從來不是 blocking（B7），實務上不觸發。
+SYSTEMIC_STOP_MODE = "record_only"
+
+
+def systemic_stop_enforced() -> bool:
+    """系統性停發是否生效（G2 模式開關的單一讀法）。"""
+    return SYSTEMIC_STOP_MODE == "enforce"
+
 
 def _blocking_types_by_story(
         findings: list[dict[str, Any]]
@@ -728,6 +764,12 @@ def _blocking_types_by_story(
         if not isinstance(finding, dict):
             continue
         if finding.get("mode") != "gate" or not finding.get("blocking"):
+            continue
+        # 系統性計數只計 CONFLICT（2027-01-02 修法包 G1）：證據
+        # 不足（verdict=unverifiable）的發現在 fact_gate 端本來
+        # 就不是 blocking，這裡再加一道明確過濾當雙保險——未來
+        # 誰改動 blocking 語意，計數口徑也不會跟著漂移。
+        if finding.get("verdict") == "unverifiable":
             continue
         type_ = str(finding.get("type") or "")
         if type_ not in _FACT_TYPES:
@@ -799,12 +841,18 @@ def systemic_fact_triggers(
 def systemic_fact_evaluation(
         findings: list[dict[str, Any]]) -> dict[str, Any]:
     """停發判定的一次完整評估（供出刊紀錄 systemicFactFail）：
-    門檻、計數口徑版本、逐類型計數與觸發清單一次給全（W6）。"""
+    門檻、計數口徑版本、逐類型計數與觸發清單一次給全（W6）。
+    G2 影子期：另附 stopMode 與 stopSuppressed——
+    record_only 模式下 triggers 照常計算與紀錄，但下游不得據此
+    停發；stopSuppressed=True 表示「本應觸發而未停發」。"""
+    triggers = systemic_fact_triggers(findings)
     return {
         "threshold": SYSTEMIC_SIGNATURE_MIN_STORIES,
         "counting": SYSTEMIC_COUNTING_VERSION,
         "typeCounts": systemic_fact_type_counts(findings),
-        "triggers": systemic_fact_triggers(findings),
+        "triggers": triggers,
+        "stopMode": SYSTEMIC_STOP_MODE,
+        "stopSuppressed": bool(triggers) and not systemic_stop_enforced(),
     }
 
 

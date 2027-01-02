@@ -673,7 +673,11 @@ class Case8FactErrorQuarantineTests(unittest.TestCase):
         src_bad = candidate(
             100, "international",
             title="Anand outlines new trade plan",
-            description="Anand said the plan covers many goods.")
+            # 2027-01-02 修法包：錨點補可比對證據（100 million），
+            # 稿子「500億元」才是已確認矛盾（CONFLICT）；錨點無
+            # 證據的型態改判證據不足，見 test_fact_gate_v2。
+            description="Anand said the plan covers many goods "
+                        "worth 100 million dollars.")
         bad_story = model_story(
             src_bad,
             title="安南宣布新貿易計畫",
@@ -837,13 +841,20 @@ class StickyClusterTests(unittest.TestCase):
         # V1：同事件兩來源——其一出現數字矛盾（blocking），整個
         # cluster 黏住：另一稿的形式錯誤也不得進重寫鏈。
         taiwan = [candidate(i, "taiwan") for i in range(7)]
+        # 2027-01-02 修法包：錨點補金額證據（500 million），
+        # 「999億元」為已確認矛盾、黏性語意不變；無證據型
+        # 見 test_fact_gate_v2 的 UnverifiableClusterTests。
         src_a = candidate(100, "international",
                           title="Meridian summit reaches trade deal",
-                          description="The deal covers 40 percent of goods.")
+                          description="The deal covers 40 percent of "
+                                      "goods and will cost 500 "
+                                      "million dollars.")
         src_b = candidate(101, "international",
                           url="https://example.com/other",
                           title="Meridian summit reaches trade deal",
-                          description="The deal covers 40 percent of goods.")
+                          description="The deal covers 40 percent of "
+                                      "goods and will cost 500 "
+                                      "million dollars.")
         bad_number = model_story(src_a, zhContent="將斥資999億元擴建廠房。")
         bad_form = model_story(src_b, enSummary="")
         handler = make_handler(
@@ -874,7 +885,11 @@ class StickyClusterTests(unittest.TestCase):
         taiwan = [candidate(i, "taiwan") for i in range(7)]
         src = candidate(100, "international",
                         title="Harbor city approves port expansion",
-                        description="The plan was approved on Tuesday.")
+                        # 修法包：錨點補金額證據（3 billion），
+                        # 「999億元」為已確認矛盾（同 Case8 註）。
+                        description="The plan will cost 3 billion "
+                                    "dollars and was approved on "
+                                    "Tuesday.")
         bad_number = model_story(src, zhContent="將斥資999億元擴建廠房。")
         bad_form = model_story(src, enSummary="")
         handler = sequence_handler(taiwan, [[bad_number], [bad_form]])
@@ -906,7 +921,10 @@ class ZoneFullDiversionTests(unittest.TestCase):
         goods = [candidate(100 + i, "international") for i in range(7)]
         bad_src = candidate(107, "international",
                             title="Harbor city approves port expansion",
-                            description="The plan was approved on Tuesday.")
+                            # 修法包：錨點補金額證據（3 billion），
+                            # 「999億元」為已確認矛盾（同 Case8 註）。
+                            description="The 3 billion dollar plan "
+                                        "was approved on Tuesday.")
         stories = [model_story(a) for a in goods]
         stories.append(model_story(bad_src, zhContent="將斥資999億元擴建。"))
         handler = make_handler(
@@ -956,7 +974,11 @@ class RewriteNewFactErrorTests(unittest.TestCase):
         taiwan = [candidate(i, "taiwan") for i in range(7)]
         src = candidate(100, "international",
                         title="Harbor city approves port expansion",
-                        description="The plan was approved on Tuesday.")
+                        # 修法包：錨點補金額證據（2 billion），
+                        # 重寫引入的 999 billion 為已確認矛盾。
+                        description="The plan will cost 2 billion "
+                                    "dollars and was approved on "
+                                    "Tuesday.")
         bad = model_story(src, enSummary="")
         handler = make_handler(
             taiwan, [bad],

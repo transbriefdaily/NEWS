@@ -2763,6 +2763,22 @@ def _normalized_model_story(
                 detail=str(_blocking[0].get("detail") or ""),
                 fact_findings=_blocking)
             return None
+        # 隔離（2027-01-02 修法包・方式三）：證據不足（verdict=
+        # unverifiable）且重大的發現不擋、不進補稿重寫——重寫
+        # 修不了錨點問題，刪數字過關正是要避免的傷害。整篇以
+        # 專屬代碼 FACT_UNVERIFIABLE 隔離（補稿鏈處置 followup、
+        # 不進版面），問題點已逐項寫入出刊紀錄（verdict=
+        # unverifiable、quarantine=True）標示待複核；其餘故事
+        # 照常組版出刊，不再因一篇無法判定就整版停發。
+        _quarantine = [f for f in _fact_findings if f.get("quarantine")]
+        if _quarantine:
+            _reject_draft(
+                "FACT_UNVERIFIABLE",
+                field=str(_quarantine[0].get("field") or ""),
+                subkind="unverifiable",
+                detail=str(_quarantine[0].get("detail") or ""),
+                fact_findings=_quarantine)
+            return None
 
     normalized = dict(item)
     normalized["sourceId"] = derived_source_id
@@ -5216,6 +5232,11 @@ def _note_fact_gate_findings(source_id: str, title_zh: str,
             "field": str(finding.get("field") or ""),
             "detail": str(finding.get("detail") or ""),
             "blocking": bool(finding.get("blocking")),
+            # 三態判定（2027-01-02 修法包 G1）：verdict＝
+            # conflict／unverifiable／""（無判定，如 FACT_STATE）；
+            # quarantine＝證據不足待複核的隔離標記（方式三）。
+            "verdict": str(finding.get("verdict") or ""),
+            "quarantine": bool(finding.get("quarantine")),
             "mode": mode,
         })
 
@@ -7406,6 +7427,19 @@ def _main_impl(ctx: dict[str, Any]) -> int:
         evaluation = draft_repair.systemic_fact_evaluation(
             FACT_GATE_FINDINGS[ctx["factGateStart"]:])
         ctx["systemicFactFail"] = {"evaluated": True, **evaluation}
+        if not draft_repair.systemic_stop_enforced():
+            # G2 影子期（2027-01-02 修法包）：評估照常計算與
+            # 紀錄，但 record_only 模式不得據此停發——回傳空清單，
+            # 三個呼叫點的停發分支自然不進入，其餘出口（則數、
+            # 組版）照常判定。恢復條件見 draft_repair 的
+            # SYSTEMIC_STOP_MODE 註解（PR-2 重放通過後改回）。
+            if evaluation["triggers"]:
+                print(
+                    "INFO: 系統性事實失敗評估有觸發"
+                    f"（{[t['type'] for t in evaluation['triggers']]}），"
+                    "但目前為 record_only 影子模式：只記錄、未停發，"
+                    "本版照常判定", flush=True)
+            return []
         return evaluation["triggers"]
 
     def _stop_systemic() -> int:
