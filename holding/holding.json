@@ -1521,5 +1521,257 @@
         "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
       }
     }
+  },
+  {
+    "savedAt": "2027-01-02T08:37:30+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-1",
+      "sourceIndex": 1,
+      "sourceId": "mol",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "台灣",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/103009/",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "勞動部自一月一日起施行托兒設施與措施加成減除辦法，提供雙軌經費補助與租稅優惠，減輕企業育兒負擔。",
+        "en": "The Ministry of Labor implemented new tax deductions and financial subsidies starting January 1 to encourage enterprises to establish family-friendly childcare facilities and measures.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-01T17:58:39+08:00",
+      "category": {
+        "zh": "健康與社會",
+        "en": "Health & society"
+      },
+      "title": {
+        "zh": "勞動部推企業托育雙軌支持 租稅優惠與補助同步上路",
+        "en": "Ministry of Labor Launches Dual Support System for Corporate Childcare"
+      },
+      "summary": {
+        "zh": "勞動部配合性別平等工作法推動托育租稅優惠與經費補助，鼓勵企業設置托兒設施以營造友善職場。",
+        "en": "To promote family-friendly workplaces, the Ministry of Labor introduced tax incentives and subsidy programs starting January 1, enabling employers to deduct childcare expenses."
+      },
+      "content": {
+        "zh": "為營造友善育兒職場環境並鼓勵企業投入托育資源，勞動部配合性別平等工作法增訂條文，會同財政部訂定發布托兒設施或托兒措施支出加成減除辦法。新制自一月一日起正式施行，提供企業經費補助與租稅優惠的雙軌支持，讓雇主在提供托育服務時享有更多實質協助，減輕營運成本並讓員工安心就業。 根據新規定，企業提供托兒設施或措施之相關支出，得在200%限度內自當年度所得額中減除。適用對象涵蓋各類營利事業、機構及醫療院所，項目包含設備採購、教保與托育人員薪資，以及實際給付員工的育兒津貼。勞動部期望透過雙軌並行政策，吸引更多企業共同分擔育兒責任，打造完善的職場托育網。",
+        "en": "To foster family-friendly workplaces and encourage corporate investment in childcare resources, the Ministry of Labor implemented new regulations allowing employers to claim tax deductions up to two hundred percent for childcare expenses. Starting January 1, businesses can benefit from both financial subsidies and tax incentives.\n\nApplicable expenses include the purchase of childcare facilities, staff salaries, and direct childcare allowances provided to employees. The Ministry aims to encourage more organizations to share childcare responsibilities and help employees balance work and family life."
+      },
+      "source": {
+        "id": "mol",
+        "name": "勞動部",
+        "zh": "勞動部",
+        "en": "Ministry of Labor",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/103009/",
+        "publishedAt": "2027-01-01T17:58:39+08:00",
+        "accessedAt": "2027-01-02T08:37:30+08:00",
+        "status": "verified",
+        "license": "資料來源：勞動部（2027）〈新年快樂！勞動部挺企業打造育兒友善職場，訂定發布「托兒設施或托兒措施支出加成減除辦法」及修正發布「哺集乳室與托兒設施措施設置標準及經費補助辦法」，租稅優惠及加碼補助〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：勞動部（2027）〈新年快樂！勞動部挺企業打造育兒友善職場，訂定發布「托兒設施或托兒措施支出加成減除辦法」及修正發布「哺集乳室與托兒設施措施設置標準及經費補助辦法」，租稅優惠及加碼補助〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T08:37:30+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-3",
+      "sourceIndex": 3,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "台灣",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "交通部高公局針對元旦連假第二日實施匝道封閉與高乘載管制，預判多處國道路段將出現車多壅塞。",
+        "en": "The freeway bureau implemented ramp closures and high-occupancy vehicle controls on January 2 to manage traffic during the New Year holiday.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-02T08:00:00+08:00",
+      "category": {
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
+      },
+      "title": {
+        "zh": "元旦連假第二日交通疏導 高公局預判重點壅塞路段",
+        "en": "Highways Bureau Manages Traffic Flow on Second Day of New Year Holiday"
+      },
+      "summary": {
+        "zh": "交通部高公局公布元旦連假第二日國道疏導措施，實施多項匝道封閉與高乘載管制以應對返鄉與旅遊車潮。",
+        "en": "The Taiwan Area National Freeway Bureau enforced ramp closures and traffic controls on January 2, urging motorists to plan travel times around expected congestion."
+      },
+      "content": {
+        "zh": "元旦連續假期來到第二日，交通部高速公路局持續針對全國國道實施各項交通疏導措施。今日相關措施包含封閉部分南向與北向入口匝道、實施高乘載管制、單一費率再八折收費以及開放路肩與匝道儀控。高公局預估今日全日交通量將維持高檔，西部國道與國道五號部分路段將出現明顯車多情形。 高公局提醒用路人，西部國道南向用路人建議於中午十二時後出發，國道五號南向則建議於傍晚十七時後出發；北向用路人也應提早規劃行程。駕駛人上路前務必檢查車況並養足精神，切勿過度依賴輔助駕駛系統，隨時注意前方路況，配合各項疏導管制以確保行車安全。",
+        "en": "On the second day of the New Year holiday, the Taiwan Area National Freeway Bureau implemented traffic management measures including ramp closures, high-occupancy vehicle controls, and toll discounts. Traffic volume remained high as travelers ventured out for holiday trips.\n\nThe bureau advised motorists traveling southbound on western freeways to depart after noon and those heading north to plan ahead. Drivers are reminded to check vehicle conditions and stay alert to ensure road safety throughout the holiday period."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
+        "publishedAt": "2027-01-02T08:00:00+08:00",
+        "accessedAt": "2027-01-02T08:37:30+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月2日8時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月2日8時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T08:37:30+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-9",
+      "sourceIndex": 12,
+      "sourceId": "bpa",
+      "region": "DE",
+      "continent": "Europe",
+      "country": "Germany",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-bundespraesidenten-der-schweizerischen-eidgenossenschaft-ignazio-cassis-2467948",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "德國總理與瑞士聯邦主席的賀電交流與雙邊合作屬於歐洲內部事務，對台灣無直接傳導路徑。",
+        "en": "The congratulatory exchange and bilateral cooperation between the leaders of Germany and Switzerland are internal European affairs with no direct transmission path to Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T22:00:00+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "德國總理向瑞士新任聯邦主席致賀電",
+        "en": "German Chancellor Congratulates New Swiss Federal President"
+      },
+      "summary": {
+        "zh": "德國總理致函瑞士新任聯邦主席，表達深化德瑞兩國長期友好關係與經貿合作的期盼。",
+        "en": "German Chancellor sent a congratulatory message to the newly inaugurated Swiss Federal President, emphasizing bilateral ties and cooperation."
+      },
+      "content": {
+        "zh": "德國聯邦總理正式向瑞士聯邦共和國新任聯邦主席發出賀電，表達最誠摯的上任祝賀。德方在信函中指出，德國與瑞士不僅共享深厚的歷史情誼，更在經濟發展與區域經貿上維持高度整合與緊密連結。面對當前錯綜複雜的國際局勢，德瑞兩國保持密切的政策協調與良性互動具有極高價值。 兩國領導人皆期待在未來的新年度中，進一步深化雙邊各領域的合作機制，共同因應跨國境的各項挑戰。此項外交致意展現歐洲主要鄰國之間穩定且互信的傳統外交模式，也為雙邊長遠的經貿與社會發展奠定良好基礎。",
+        "en": "The Chancellor of the Federal Republic of Germany officially sent a congratulatory message to the newly appointed Federal President of the Swiss Confederation. In the letter, the German leader highlighted the deep-rooted friendship, close economic integration, and reliable neighborhood cooperation shared between the two nations. Emphasizing the importance of close coordination amidst various international challenges, the German leader expressed enthusiasm for deepening constructive partnerships in the upcoming year.\n\nThe exchange underscores the stable and trusted diplomatic relations between the two European neighbors, reinforcing their commitment to mutual cooperation in economic and political spheres for the benefit of their citizens."
+      },
+      "source": {
+        "id": "bpa",
+        "name": "德國聯邦政府",
+        "zh": "德國聯邦政府",
+        "en": "Federal Government of Germany",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-bundespraesidenten-der-schweizerischen-eidgenossenschaft-ignazio-cassis-2467948",
+        "publishedAt": "2027-01-01T22:00:00+08:00",
+        "accessedAt": "2027-01-02T08:37:30+08:00",
+        "status": "verified",
+        "license": "Source: 德國聯邦政府〈Bundeskanzler Merz gratuliert dem Bundespräsidenten der Schweizerischen Eidgenossenschaft, Ignazio Cassis〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "licenseUrl": "https://www.bundesregierung.de/breg-de/mediathek/nutzungsbedingungen-2293262",
+        "attribution": "Source: 德國聯邦政府〈Bundeskanzler Merz gratuliert dem Bundespräsidenten der Schweizerischen Eidgenossenschaft, Ignazio Cassis〉; summarised by TransBrief, not endorsed by 德國聯邦政府",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T08:37:30+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "07:00",
+    "reason": "系統性事實失敗（同類事實錯誤多篇同版出現），整版停發、保留上一版",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-11",
+      "sourceIndex": 10,
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Africa",
+      "country": "South Africa",
+      "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+      "zone": "international",
+      "importance": 2,
+      "impact": {
+        "kind": "none",
+        "zh": "南非記者討論網路性別暴力與新聞從業人員安全，屬於全球媒體職場權益與人權議題，對台灣無直接傳導路徑。",
+        "en": "Discussions on gender-based online harassment against journalists in South Africa represent global media rights issues without a direct impact on Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-02T04:51:15+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "南非資深記者探討新聞界女性面臨的網路騷擾與威脅",
+        "en": "South African Journalist Paula Slier Discusses Gender-Based Online Harassment"
+      },
+      "summary": {
+        "zh": "南非記者寶拉·斯里爾透過國際調查數據指出，女性新聞工作者在數位時代面臨嚴峻的網路暴力與性別威脅。",
+        "en": "Journalist Paula Slier highlights international survey data showing widespread online threats and gender-based harassment faced by women reporters."
+      },
+      "content": {
+        "zh": "南非知名記者寶拉·斯里爾近日針對女性新聞工作者在數位空間面臨的騷擾與安全威脅發表深入看法。她引述國際組織與研究機構的調查數據指出，相當比例的女性記者在工作過程中曾遭受性暴力威脅或惡意網路霸凌。隨著社群媒體與數位工具的普及，這類針對從業人員的網路攻擊不僅侵害個人心理健康，也對新聞自由與職場平權構成深遠挑戰，呼籲業界建立更完善的保護機制。",
+        "en": "South African journalist Paula Slier recently discussed the growing threat of gender-based harassment and online abuse targeting women reporters. Citing international surveys showing that a significant portion of female journalists face threats of online violence, she emphasized that such digital harassment undermines media freedom and personal safety, calling for stronger institutional protections across the industry."
+      },
+      "source": {
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+        "publishedAt": "2027-01-02T04:51:15+08:00",
+        "accessedAt": "2027-01-02T08:37:30+08:00",
+        "status": "verified",
+        "license": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
+        "author": "Guest Contributor"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
   }
 ]

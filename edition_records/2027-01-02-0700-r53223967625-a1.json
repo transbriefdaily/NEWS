@@ -1,0 +1,589 @@
+{
+  "date": "2027-01-02",
+  "slot": "07:00",
+  "updatedAt": "2027-01-02T08:37:30+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 69.9,
+    "writing": 159.2,
+    "earlyCheckRescue": 0.7,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安漏洞 卓榮泰提出三項防護與檢討要求",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院要求全面檢討MyData資安漏洞落實個資保護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討與個資通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院啟動MyData資安補救，落實個資最小化與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓榮泰提三項強化要求",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩事件 行政院要求全面檢討與個資通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData資安外洩案：行政院要求全面檢討與個別通知",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國首相與美國總統通話商討跨大西洋合作",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發表二○二六年外交與安全重大成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國與反對派達成人道主義停火協議",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發表2026年外交與安全回顧報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國達成人道停火協議",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本東京發布強風與乾燥警報",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本岐阜縣發布大雪警報",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "global_voices",
+      "titleZh": "南非記者揭露女性媒體工作者面臨的網路霸凌與性暴力威脅",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發布2026年度外交成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "stage": "writing",
+      "reasonCode": "FACT_NUMBER"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院盤點2026年外交安全成果",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院公布2026年度外交與安全成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    }
+  ],
+  "factGateFindings": [
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署落實不同工不同酬 元旦起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1\n」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署落實不同工不同酬 元旦起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署落實不同工不同酬 元旦起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:a493401306d9f093",
+      "sourceId": "mohw",
+      "titleZh": "健保署落實不同工不同酬 元旦起全面調升醫師診察費",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:97f9b6cd4e45111e",
+      "sourceId": "mohw",
+      "titleZh": "元旦連假期間 衛福部呼籲落實分級就醫",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「28」（正規化 28）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:97f9b6cd4e45111e",
+      "sourceId": "mohw",
+      "titleZh": "元旦連假期間 衛福部呼籲落實分級就醫",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「28 」（正規化 28）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f448aef09c2c1cda",
+      "sourceId": "global_voices",
+      "titleZh": "北馬其頓女性抗議性別暴力與體制失能",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「7」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f448aef09c2c1cda",
+      "sourceId": "global_voices",
+      "titleZh": "北馬其頓女性抗議性別暴力與體制失能",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「7」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f448aef09c2c1cda",
+      "sourceId": "global_voices",
+      "titleZh": "北馬其頓女性抗議性別暴力與體制失能",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「7 」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f448aef09c2c1cda",
+      "sourceId": "global_voices",
+      "titleZh": "北馬其頓女性抗議性別暴力與體制失能",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「7 」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2026年12月31日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「12月24日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:81eac710b129a402",
+      "sourceId": "jma",
+      "titleZh": "日本岐阜縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2027年1月2日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:81eac710b129a402",
+      "sourceId": "jma",
+      "titleZh": "日本岐阜縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2」（正規化 2）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:81eac710b129a402",
+      "sourceId": "jma",
+      "titleZh": "日本岐阜縣發布大雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3b2d65b48cdde0fe",
+      "sourceId": "global_voices",
+      "titleZh": "南非記者揭露女性媒體工作者面臨的網路霸凌與性暴力威脅",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「20%」（正規化 20）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3b2d65b48cdde0fe",
+      "sourceId": "global_voices",
+      "titleZh": "南非記者揭露女性媒體工作者面臨的網路霸凌與性暴力威脅",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「20%」（正規化 20）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期對不上：草稿「2027年1月2日」在來源找不到相同日期",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「8」（正規化 8）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「18」（正規化 18）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「8」（正規化 8）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「18 」（正規化 18）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2」（正規化 2）在來源找不到對應",
+      "blocking": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:cd31bccc4308b341",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對東京都發布強風與乾燥警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「2027」（正規化 2027）在來源找不到對應",
+      "blocking": true,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "mode": "template"
+    }
+  ],
+  "factGateSummary": {
+    "factGateScope": "title_summary",
+    "findings": 30,
+    "blocked": 8,
+    "recorded": 22,
+    "byType": {
+      "FACT_TERM": 0,
+      "FACT_NUMBER": 30,
+      "FACT_STATE": 0
+    }
+  },
+  "draftRepairSummary": {
+    "countingRules": "draft-repair-stats-v2",
+    "repairEvents": 6,
+    "directFixSaved": 0,
+    "impactDowngraded": 0,
+    "rewriteBatchCalls": 1,
+    "rewriteActualModelCalls": 1,
+    "rewriteStories": 1,
+    "rewriteRoundsTotal": 1,
+    "avgRewriteRoundsPerStory": 1.0,
+    "repeatErrorNumerator": 0,
+    "repeatErrorDenominator": 1,
+    "repeatErrorRate": 0.0,
+    "cacheHits": 0,
+    "eliminated": {
+      "quarantine": 3,
+      "followup": 1,
+      "recordOnly": 0
+    },
+    "byReasonCode": {
+      "ZH_FIELD": 7,
+      "EVIDENCE": 8,
+      "FACT_NUMBER": 4
+    },
+    "bySourceCategory": {
+      "提示詞": 0,
+      "來源資料": 0,
+      "驗證器": 16,
+      "模型": 19,
+      "組版": 0
+    },
+    "systemicSignatures": [
+      {
+        "signature": "FACT_NUMBER|zh|FACT_NUMBER",
+        "storyCount": 3,
+        "systemic": true
+      }
+    ]
+  },
+  "lifecycleEvents": [],
+  "editionFailureCode": "SYSTEMIC_FACT_FAIL",
+  "outcome": "kept_previous",
+  "systemicFactFail": {
+    "evaluated": true,
+    "threshold": 3,
+    "counting": "per-type-v1",
+    "typeCounts": {
+      "FACT_NUMBER": 4
+    },
+    "triggers": [
+      {
+        "type": "FACT_NUMBER",
+        "signature": "FACT_NUMBER|zh|FACT_NUMBER",
+        "storyCount": 4,
+        "stories": [
+          {
+            "sourceId": "global_voices",
+            "titleZh": "南非記者揭露女性媒體工作者面臨的網路霸凌與性暴力威脅"
+          },
+          {
+            "sourceId": "jma",
+            "titleZh": "日本岐阜縣發布大雪警報"
+          },
+          {
+            "sourceId": "jma",
+            "titleZh": "日本氣象廳對東京都發布強風與乾燥警報"
+          },
+          {
+            "sourceId": "state_dept",
+            "titleZh": "剛果民主共和國達成人道停火協議"
+          }
+        ]
+      }
+    ]
+  },
+  "degradedRepair": false,
+  "constrainedReselection": null,
+  "unsolvableReasons": [
+    "國際區未證明與台灣有關 6 則超過上限 2 則，需減少 4 則；合格備選中有影響證據的 0 則、國際區可淨移出而不破每區下限 4 則的空間 2 則，合計最多減少 2 則，仍差 2 則"
+  ],
+  "reselectionSearch": {
+    "prechecks": 15,
+    "plans": 60,
+    "iterations": 60,
+    "capped": false,
+    "searchComplete": true,
+    "optimalityProven": false
+  },
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "53223967625",
+  "runAttempt": "1",
+  "publishResult": "failed",
+  "recordedAt": "2027-01-02T08:41:20+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2027-01-02T08:41:31+08:00"
+}
