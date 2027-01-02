@@ -6,56 +6,56 @@
     "12:00",
     "18:00"
   ],
-  "updatedAt": "2027-01-02T09:37:07+08:00",
+  "updatedAt": "2027-01-02T11:21:30+08:00",
   "date": "2027-01-02",
-  "hook": "本版重點：強烈冷氣團南下，氣象署對9縣市發布低溫特報；MyData個資外洩，行政院啟動三大緊急應變；歐盟與印尼貿易協定元旦起暫時適用，歐商年省逾6億歐元。",
+  "hook": "本版重點：元旦連假第二天國道預估車流量104百萬車公里，下午國5北向實施高乘載管制；健保元旦起挹注102.6億元調升醫師診察費；日本福島會津6小時降雪近40公分，氣象廳籲嚴防大規模交通受阻。",
   "newsList": [
     {
       "id": "2027-01-02-1",
       "sourceIndex": 1,
-      "sourceId": "cwa",
+      "sourceId": "motc",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/FIFOWS.html",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
       "zone": "taiwan",
-      "importance": 5,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】低溫直接影響台灣民眾的健康與日常作息，年長者與心血管疾病患者需特別注意保暖，農漁業也需防範寒害。",
-        "en": "Local impact: The cold directly affects health and daily routines in Taiwan. Older people and those with cardiovascular conditions should take extra care to stay warm, and farms and fisheries should guard against cold damage.",
+        "zh": "【在地影響】今天是連假第二天，國道車流仍高於平日，出遊與返鄉民眾出發前應先查詢即時路況，避開封閉匝道與高乘載管制時段。",
+        "en": "Local impact: On the second day of the New Year holiday, freeway traffic remains above weekday levels. Travellers should check live road conditions before setting out and avoid closed ramps and high-occupancy control hours.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T06:29:00+08:00",
+      "publishedAt": "2027-01-02T08:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "強烈冷氣團南下 氣象署發布9縣市低溫特報",
-        "en": "Strong Cold Air Mass Brings Low-Temperature Advisory for 9 Counties and Cities"
+        "zh": "元旦連假第二天 國道預估車流量104百萬車公里",
+        "en": "Second Day of New Year Holiday: Freeway Traffic Forecast at 104 Million Vehicle-Kilometres"
       },
       "summary": {
-        "zh": "中央氣象署發布低溫特報，新北、臺北、桃園、新竹縣、宜蘭亮橙色燈號，基隆、苗栗、嘉義市、金門為黃色燈號；今晨新北石碇測得9.1度，提醒民眾注意保暖。",
-        "en": "The Central Weather Administration has issued a low-temperature advisory: New Taipei, Taipei, Taoyuan, Hsinchu County and Yilan are under an orange alert, while Keelung, Miaoli, Chiayi City and Kinmen are under a yellow alert. Shiding in New Taipei recorded 9.1°C this morning, and the public is reminded to keep warm."
+        "zh": "交通部高速公路局表示，昨日（1月1日）全日交通量為103.4百萬車公里，為平日年平均的1.1倍；今日預估交通量104百萬車公里，國5石碇、坪林南向入口上午封閉，下午國5北向入口實施高乘載管制。",
+        "en": "The Freeway Bureau said total traffic volume on January 1 reached 103.4 million vehicle-kilometres, 1.1 times the weekday annual average, and forecast 104 million vehicle-kilometres for today. The southbound entrances at Shiding and Pinglin on National Freeway No. 5 are closed this morning, and high-occupancy controls apply to northbound entrances of Freeway No. 5 this afternoon."
       },
       "content": {
-        "zh": "受強烈大陸冷氣團影響，中央氣象署1月2日發布低溫特報。新北市、臺北市、桃園市、新竹縣與宜蘭縣亮起橙色燈號，有持續10度左右或以下氣溫發生的機率；基隆市、苗栗縣、嘉義市與金門縣為黃色燈號，有10度以下氣溫發生的機率，特報有效至今日晚間。今晨最低溫出現在新北市石碇，凌晨3時測得9.1度，連江縣（馬祖）為8.7度。氣象署並提醒，1月6日至8日將有另一波更強的冷空氣南下，7日、8日最冷，不排除達到寒流等級，民眾可提前準備禦寒衣物與保暖設備。",
-        "en": "Under the influence of a strong continental cold air mass, the Central Weather Administration issued a low-temperature advisory on January 2. New Taipei City, Taipei City, Taoyuan City, Hsinchu County and Yilan County are under an orange alert, meaning temperatures of around 10°C or below may persist; Keelung City, Miaoli County, Chiayi City and Kinmen County are under a yellow alert for temperatures below 10°C. The advisory remains in effect through tonight. The lowest temperature this morning was 9.1°C, recorded in Shiding, New Taipei, at 3 a.m.; Lienchiang County (Matsu) recorded 8.7°C. The administration also noted that another, stronger wave of cold air will move south from January 6 to 8, with the coldest weather on January 7 and 8, possibly reaching cold-wave level, and advised the public to prepare warm clothing and heating equipment in advance."
+        "zh": "交通部高速公路局發布元旦連續假期疏導新聞稿指出，昨日全日交通量為103.4百萬車公里，為平日年平均93百萬車公里的1.1倍，其中國道5號交通量3.3百萬車公里，為平日年平均2.6百萬車公里的1.3倍；昨日除國道6號西向東草屯休息站至霧峰系統、國道5號北向宜蘭至坪林路段分別於19時、22時紓解外，其餘路段行車大致順暢。今日凌晨0至5時平均交通量為4.1百萬車公里，截至上午7時交通量為7.2百萬車公里，預估今日交通量為104百萬車公里。今日疏導措施包括：5至12時封閉國5石碇及坪林南向入口、12至21時封閉國1虎尾北向入口、13至18時國5蘇澳、羅東、宜蘭及頭城北向入口高乘載管制，另有單一費率、國3新竹系統至燕巢系統單一費率再8折收費、開放路肩與匝道儀控等措施。",
+        "en": "The Freeway Bureau reported that total traffic on January 1 was 103.4 million vehicle-kilometres, 1.1 times the weekday annual average of 93 million, while National Freeway No. 5 carried 3.3 million vehicle-kilometres, 1.3 times its weekday average of 2.6 million. Apart from congestion on Freeway No. 6 west-to-east between the Caotun rest area and the Wufeng system, which eased at 7 p.m., and on the northbound Yilan–Pinglin section of Freeway No. 5, which eased at 10 p.m., traffic flowed smoothly elsewhere. Average volume between midnight and 5 a.m. today was 4.1 million vehicle-kilometres, volume had reached 7.2 million vehicle-kilometres by 7 a.m., and the day's total is forecast at 104 million vehicle-kilometres. Today's measures include closing the Shiding and Pinglin southbound entrances on Freeway No. 5 from 5 a.m. to noon, closing the Huwei northbound entrance on Freeway No. 1 from noon to 9 p.m., high-occupancy controls at the Su'ao, Luodong, Yilan and Toucheng northbound entrances of Freeway No. 5 from 1 p.m. to 6 p.m., a flat toll rate, a further 20% discount on the flat rate between the Hsinchu and Yanchao systems on Freeway No. 3, open shoulders and ramp metering."
       },
       "source": {
-        "id": "cwa",
-        "name": "中央氣象署",
-        "zh": "中央氣象署",
-        "en": "中央氣象署",
-        "url": "https://www.cwa.gov.tw/V8/C/P/Warning/FIFOWS.html",
-        "publishedAt": "2027-01-02T06:29:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
+        "publishedAt": "2027-01-02T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：中央氣象署（2027）〈低溫特報〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿（116年1月2日8時）〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：中央氣象署（2027）〈低溫特報〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿（116年1月2日8時）〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -69,49 +69,49 @@
     {
       "id": "2027-01-02-2",
       "sourceIndex": 2,
-      "sourceId": "cwa",
+      "sourceId": "mohw",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/imgslimit/2027010204493149",
+      "url": "https://www.mohw.gov.tw/cp-16-88972-1.html",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】震度雖小，但提醒民眾平時備妥防災用品，並確認家中大型家具固定與緊急避難路線。",
-        "en": "Local impact: Although the shaking was minor, it is a reminder to keep emergency supplies ready, secure large furniture at home, and know the nearest evacuation routes.",
+        "zh": "【在地影響】診察費調升攸關醫院與診所的醫師人力留任，影響民眾就醫的可近性與等候時間，是全民健保財務分配的直接變化。",
+        "en": "Local impact: Higher consultation fees affect hospitals' and clinics' ability to retain physicians, which bears directly on how easily people in Taiwan can see a doctor and how long they wait.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T04:49:31+08:00",
+      "publishedAt": "2027-01-01T09:10:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "花蓮外海清晨規模4.9地震 最大震度2級",
-        "en": "Magnitude 4.9 Earthquake off Hualien Before Dawn, Maximum Intensity 2"
+        "zh": "健保元旦起挹注102.6億元 調升全國醫師診察費",
+        "en": "NHI Adds NT$10.26 Billion to Raise Physicians' Consultation Fees from January 1"
       },
       "summary": {
-        "zh": "1月2日凌晨4時49分，花蓮縣政府東北東方90.7公里的臺灣東部海域發生芮氏規模4.9地震，深度47.1公里，全臺13縣市有感，最大震度2級。",
-        "en": "At 4:49 a.m. on January 2, a magnitude 4.9 earthquake struck the sea off eastern Taiwan, 90.7 km east-northeast of the Hualien County Hall, at a depth of 47.1 km. It was felt in 13 counties and cities, with a maximum intensity of 2."
+        "zh": "衛生福利部中央健康保險署表示，自2027年1月1日起挹注102.6億元，調升全國醫師診察費；2026年已先調整六大面向、共挹注100億元，盼合理反映醫療成本與臨床人員辛勞。",
+        "en": "The National Health Insurance Administration said that from January 1, 2027 it is adding NT$10.26 billion to raise physicians' consultation fees nationwide. In 2026 it had already adjusted payments across six major areas totalling NT$10 billion, aiming to reflect medical costs and the workload of clinical staff more fairly."
       },
       "content": {
-        "zh": "中央氣象署地震測報中心報告，這起編號001號顯著有感地震發生於1月2日凌晨4時49分31秒，震央位於北緯24.19度、東經122.49度，即花蓮縣政府東北東方90.7公里的臺灣東部海域，地震深度47.1公里，芮氏規模4.9。各地最大震度：花蓮縣鹽寮、西寶與雲林縣斗六為2級，臺東縣、宜蘭縣、新北市、桃園市、臺中市、南投縣、彰化縣、嘉義縣、嘉義市、臺南市與高雄市為1級。目前未傳出災情。",
-        "en": "The Central Weather Administration's Seismological Center reported that the earthquake, catalogued as report No. 001, occurred at 4:49:31 a.m. on January 2. Its epicenter was at 24.19°N, 122.49°E — in the sea off eastern Taiwan, 90.7 km east-northeast of the Hualien County Hall — at a depth of 47.1 km, with a magnitude of 4.9. The maximum recorded intensities were 2 in Yanliao and Xibao in Hualien County and in Douliu, Yunlin County, and 1 in Taitung County, Yilan County, New Taipei City, Taoyuan City, Taichung City, Nantou County, Changhua County, Chiayi County, Chiayi City, Tainan City and Kaohsiung City. No damage has been reported."
+        "zh": "健保署表示，為合理反映醫療成本及臨床人員辛勞，循「不同工不同酬」精神，逐步調整以醫事人力為主、人力流失科別的支付標準。2026年已調整六大面向共挹注100億元，包括提升胸腔重症等內科系支付11.5億元、重大手術等外科系24.5億元、急重症支付19.5億元、生產支付17.7億元、兒童重症4.9億元及住院護理費21.4億元；以相對複雜的Whipple氏胰十二指腸切除術為例，支付點數由105,371點調升為206,610至268,593點，調升2至2.5倍。2027年1月1日起再挹注102.6億元，全面調升醫師診察費。",
+        "en": "The NHIA said that, following the principle of different pay for different work, it has been adjusting payment standards for labour-intensive services and specialties losing staff, so as to reflect medical costs and clinical workload more fairly. In 2026 it adjusted six major areas with NT$10 billion in total: NT$1.15 billion for internal-medicine services such as thoracic critical care, NT$2.45 billion for major surgery and other surgical services, NT$1.95 billion for emergency and critical care, NT$1.77 billion for childbirth, NT$0.49 billion for paediatric critical care, and NT$2.14 billion for inpatient nursing fees. For the complex Whipple pancreaticoduodenectomy, for example, the payment rose from 105,371 points to between 206,610 and 268,593 points, an increase of two to two-and-a-half times. From January 1, 2027, a further NT$10.26 billion raises physicians' consultation fees across the board."
       },
       "source": {
-        "id": "cwa",
-        "name": "中央氣象署",
-        "zh": "中央氣象署",
-        "en": "中央氣象署",
-        "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/imgslimit/2027010204493149",
-        "publishedAt": "2027-01-02T04:49:31+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "衛生福利部",
+        "url": "https://www.mohw.gov.tw/cp-16-88972-1.html",
+        "publishedAt": "2027-01-01T09:10:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：中央氣象署（2027）〈第001號顯著有感地震報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：衛生福利部（2027）〈健保挹注103億調升醫師診察費〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：中央氣象署（2027）〈第001號顯著有感地震報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：衛生福利部（2027）〈健保挹注103億調升醫師診察費〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -125,49 +125,49 @@
     {
       "id": "2027-01-02-3",
       "sourceIndex": 3,
-      "sourceId": "tw_ey",
+      "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/58a12669-14a5-4ff4-afac-9edda9b431d8",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10372",
       "zone": "taiwan",
-      "importance": 4,
+      "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】MyData串連多項政府服務，個資外洩可能被用於詐騙，民眾應留意自稱政府機關的來電與訊息，並可主動查詢個人資料使用紀錄。",
-        "en": "Local impact: MyData connects many government services, and leaked personal data can be used for fraud. Be wary of calls and messages claiming to be from government agencies, and consider checking your own data-access records.",
+        "zh": "【在地影響】老農津貼差額已直接匯入老年農民的原請領帳戶，家中長輩若符合資格，刷存摺即可確認，不必另外申請。",
+        "en": "Local impact: The allowance top-up has been deposited directly into eligible older farmers' original payment accounts. Families can simply check the passbook to confirm; no separate application is needed.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T18:01:00+08:00",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "MyData驗證遭AI工具繞過釀個資外洩 行政院啟動三大緊急應變",
-        "en": "Hackers Used AI Tools to Bypass MyData Verification; Executive Yuan Launches Emergency Response"
+        "zh": "老農津貼5個月調增差額已入帳 每筆1,890元",
+        "en": "Five Months of Elderly Farmers' Allowance Top-Up Deposited, NT$1,890 per Month"
       },
       "summary": {
-        "zh": "行政院表示，駭客運用AI工具繞過MyData平臺身分驗證機制，造成大量民眾個資外洩，戶政系統本身未遭駭入；數位發展部已公開致歉，行政院啟動損害控制、依法通知當事人與國安單位協助調查三大緊急應變作為。",
-        "en": "The Executive Yuan said hackers used AI tools to bypass the identity verification mechanism of the MyData platform, resulting in a large-scale leak of personal data. The household-registration system itself was not hacked. The Ministry of Digital Affairs has apologised publicly, and the Executive Yuan has launched three emergency measures: damage control, notifying affected parties as required by law, and assistance from national-security agencies in the investigation."
+        "zh": "農業部表示，老農津貼自2026年7月起調增發放額度至每月1萬元，7月至11月共5個月的調增差額，已由勞保局於12月28日至30日分批按月逐筆撥入原請領帳戶，全數撥付完成，每筆1,890元、合計9,450元。",
+        "en": "The Ministry of Agriculture said the elderly farmers' allowance was raised to NT$10,000 per month from July 2026, and the top-up difference for the five months from July to November has been fully deposited by the Bureau of Labor Insurance into recipients' original accounts in monthly instalments between December 28 and 30, at NT$1,890 per month, totalling NT$9,450."
       },
       "content": {
-        "zh": "行政院2026年12月31日說明，近期駭客運用AI工具繞過MyData平臺的身分驗證機制，取得大量民眾個人資料。政府澄清，戶政系統本身並未遭到駭入，數位發展部已就此事公開致歉。行政院提出三大緊急應變作為：第一，損害控制，防堵外洩範圍擴大；第二，依個人資料保護法第12條規定通知當事人；第三，請國安單位協助調查。院長卓榮泰並提出三項要求：全面檢視各機關資安防護、導入零信任架構；以最安全的方式通知受影響民眾，內政部將協助數位發展部通知45萬戶受影響家戶；落實資料最小化原則，非必要不蒐集、不留存民眾個資。",
-        "en": "The Executive Yuan explained on December 31, 2026, that hackers had recently used AI tools to bypass the identity verification mechanism of the MyData platform and obtain a large amount of citizens' personal data. The government clarified that the household-registration system itself had not been hacked, and the Ministry of Digital Affairs has apologised publicly. The Executive Yuan announced three emergency measures: first, damage control to stop the leak from spreading; second, notifying the parties concerned in accordance with Article 12 of the Personal Data Protection Act; and third, asking national-security agencies to assist with the investigation. Premier Cho Jung-tai also set out three requirements: a full review of government agencies' information-security defences with a zero-trust architecture; notifying affected citizens by the safest means, with the Ministry of the Interior assisting the Ministry of Digital Affairs to notify 450,000 affected households; and enforcing data minimisation, so that personal data is not collected or retained unless necessary."
+        "zh": "農業部表示，為落實照顧老年農民生活、保障其經濟安全，老農津貼自2026年7月起調增發放額度至1萬元。針對2026年7月至11月共5個月的調增差額，勞動部勞工保險局已於12月28日至30日分3日、按月逐筆撥入老年農民原請領帳戶，目前已全數撥付完成：7月、8月差額於12月28日入帳，9月、10月差額於12月29日入帳，11月差額於12月30日入帳，每筆1,890元，5個月合計9,450元，實際入帳金額與筆數依各月份符合請領資格情形而定。凡符合請領資格者，款項均直接匯入原請領津貼的金融機構帳戶，毋須另外提出申請；農業部也提醒農民朋友刷存摺確認入帳，近日氣溫偏低，外出時務必做好保暖。",
+        "en": "The Ministry of Agriculture said that to support older farmers' livelihoods and economic security, the elderly farmers' allowance was raised to NT$10,000 per month from July 2026. For the five months from July to November 2026, the Bureau of Labor Insurance deposited the top-up difference into recipients' original accounts month by month over three days, December 28 to 30, and payment is now complete: the July and August differences arrived on December 28, September and October on December 29, and November on December 30, at NT$1,890 per month and NT$9,450 in total, with the actual amounts depending on eligibility in each month. Eligible recipients receive the money directly in the account used for the allowance, with no separate application required. The ministry reminded farmers to check their passbooks to confirm the deposits and to keep warm when going out in the current cold weather."
       },
       "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "Executive Yuan",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/58a12669-14a5-4ff4-afac-9edda9b431d8",
-        "publishedAt": "2026-12-31T18:01:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "農業部",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10372",
+        "publishedAt": "2026-12-31T00:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：行政院（2026）〈行政院會通過「因應MyData資料外洩事件」報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：農業部（2026）〈老農津貼115年7至11月調增差額已入帳〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：行政院（2026）〈行政院會通過「因應MyData資料外洩事件」報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：農業部（2026）〈老農津貼115年7至11月調增差額已入帳〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -181,49 +181,49 @@
     {
       "id": "2027-01-02-4",
       "sourceIndex": 4,
-      "sourceId": "mol",
+      "sourceId": "mof",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mol.gov.tw/1607/1632/1633/103009/",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】新制降低企業辦理托育的成本，有助增加職場托兒供給，家有幼兒的上班族父母可留意任職企業是否申請。",
-        "en": "Local impact: The scheme lowers the cost for companies to provide childcare, which should increase workplace childcare supply. Working parents of young children can check whether their employer applies.",
+        "zh": "【在地影響】在新加坡經商、提供服務或投資的台灣企業與個人，自今年起適用新約的減免與認定規則，申報前應確認常設機構與稅額扣抵的新門檻。",
+        "en": "Local impact: Taiwanese companies and individuals doing business, providing services or investing in Singapore are subject to the new treaty's relief and recognition rules from this year, and should check the new permanent-establishment and tax-credit thresholds before filing.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "publishedAt": "2026-12-30T08:00:00+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "企業辦托兒費用可加倍減稅 勞動部加碼補助元旦上路",
-        "en": "Employers Get a 200% Tax Deduction for Childcare Spending as Labor Ministry Raises Subsidies"
+        "zh": "臺星租稅協定新約元旦起適用 增訂服務常設機構規定",
+        "en": "New Taiwan–Singapore Tax Treaty Applies from January 1, Adding Service Permanent Establishment Rules"
       },
       "summary": {
-        "zh": "勞動部宣布，雇主設置托兒設施或提供托兒措施的支出，可按200%自所得額減除；托兒設施補助上限提高至每年150萬元，托育人員補助每人每月最高6,000元，新制自2027年1月1日起實施。",
-        "en": "The Ministry of Labor announced that employers' spending on childcare facilities or childcare measures can be deducted from taxable income at 200% of the amount spent. The annual subsidy cap for childcare facilities rises to NT$1.5 million, and the subsidy for childcare staff rises to up to NT$6,000 per person per month. The new scheme took effect on January 1, 2027."
+        "zh": "財政部表示，我國與新加坡所得稅協定新約已於2026年2月13日生效，自2027年1月1日起適用，取代1981年簽署的舊約；新約修正工程常設機構門檻並增訂服務常設機構規定，間接稅額扣抵僅適用2027至2029年度申報案件。",
+        "en": "The Ministry of Finance said the new income tax agreement between Taiwan and Singapore entered into force on February 13, 2026 and applies from January 1, 2027, replacing the agreement signed in 1981. The new treaty revises the construction permanent-establishment threshold, adds service permanent-establishment rules, and limits the indirect tax credit and deemed-paid credit to filings for the 2027–2029 tax years."
       },
       "content": {
-        "zh": "勞動部表示，依性別平等工作法第23條之1，雇主設置員工托兒設施或提供適當托兒措施的費用，在減除政府補助後，可按支出金額的200%自當年度所得額中減除，但不得與其他租稅優惠重複適用。補助同步加碼：托兒設施補助每年最高150萬元；托育人員人事費補助每人每月最高6,000元、每年最高7萬2,000元，最多補助10人；新增專任護理、廚工與行政人員補助，每人每月6,000元、每年最高7萬2,000元，每類最多1人、合計最多3人。2027年第一期受理申請期間為1月1日至3月31日，新制自2027年1月1日起實施。",
-        "en": "The Ministry of Labor said that under Article 23-1 of the Act of Gender Equality in Employment, the cost to an employer of setting up employee childcare facilities or providing suitable childcare measures may, after subtracting government subsidies, be deducted from that year's taxable income at 200% of the amount spent, and cannot be combined with other tax incentives. Subsidies are also increased: facility subsidies of up to NT$1.5 million per year; personnel subsidies for childcare staff of up to NT$6,000 per person per month and NT$72,000 per year, for up to 10 people; and a new subsidy for dedicated nursing, kitchen and administrative staff of NT$6,000 per person per month and up to NT$72,000 per year, for at most one person per type and three people in total. The first application window in 2027 runs from January 1 to March 31, and the new scheme took effect on January 1, 2027."
+        "zh": "財政部表示，為接軌國際租稅制度並因應臺星經貿關係發展，我國與新加坡所得稅協定新約於2026年2月13日生效，自2027年1月1日起適用，舊約就新約涵蓋案件不再適用；2027年1月1日以後的所得，納稅義務人得依新約申請減免。新約修正第5條常設機構規定，調整工程常設機構門檻並增訂服務常設機構：新加坡企業在我國境內從事工程或提供服務、跨越新舊約適用期間者，放寬以全部工程或服務期間依新約門檻認定是否構成常設機構。第8條增訂新加坡企業從事國際海空運輸的利潤、包括與營運資金有關的利息得併同免稅；現行海運最低營運資金為新臺幣1,200萬元、空運為0元。第23條的間接稅額扣抵與視同已納稅額扣抵，僅適用於2027年度至2029年度所得稅申報案件，我國營利事業適用受控外國企業（CFC）制度者亦同。",
+        "en": "The Ministry of Finance said that to align with international tax practice and reflect growing Taiwan–Singapore economic ties, the new income tax agreement with Singapore entered into force on February 13, 2026 and applies from January 1, 2027; the old agreement no longer applies to matters covered by the new one, and income arising on or after January 1, 2027 may claim relief under the new treaty. Article 5 on permanent establishments was revised: the construction threshold was adjusted and service permanent establishments were added, and for Singapore enterprises carrying out construction or services in Taiwan spanning the changeover, the entire project or service period may be assessed against the new thresholds. Under Article 8, profits of a Singapore enterprise from international shipping and air transport, including interest on related operating funds, are exempt; the current minimum operating capital is NT$12 million for shipping and zero for aviation. The indirect tax credit and deemed-paid credit under Article 23 apply only to income tax filings for 2027 to 2029, including Taiwanese companies under the controlled foreign company (CFC) rules."
       },
       "source": {
-        "id": "mol",
-        "name": "勞動部",
-        "zh": "勞動部",
-        "en": "Ministry of Labor",
-        "url": "https://www.mol.gov.tw/1607/1632/1633/103009/",
-        "publishedAt": "2027-01-01T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：勞動部（2027）〈企業設置員工托兒設施或提供托兒措施 申報綜所稅費用加倍減除 勞動部並加碼補助〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：勞動部（2027）〈企業設置員工托兒設施或提供托兒措施 申報綜所稅費用加倍減除 勞動部並加碼補助〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -237,49 +237,49 @@
     {
       "id": "2027-01-02-5",
       "sourceIndex": 5,
-      "sourceId": "cdc",
+      "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.cdc.gov.tw/Bulletin/Detail/M9YlK0mFInqXR3PLsxOxUw?typeid=9",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10370",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】35歲以下民眾可多利用免費匿名篩檢，早期發現、早期治療，也能避免傳染給伴侶。",
-        "en": "Local impact: People aged 35 and under can make use of free anonymous screening: early detection means early treatment and prevents transmission to partners.",
+        "zh": "【在地影響】水稻收入保險穩定稻農收入與稻米供給，基本型免繳保費、申報種稻即完成投保，稻農只需在3月底前確認加強型是否加保。",
+        "en": "Local impact: Rice income insurance stabilises farm income and rice supply. The basic plan is premium-free and enrolment is completed when farmers file their rice-planting declaration; farmers only need to decide by the end of March whether to add the enhanced plan.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "免費匿名梅毒快篩擴大至35歲以下 全臺113家院所提供",
-        "en": "Free Anonymous Syphilis Rapid Screening Expanded to Age 35 and Under at 113 Sites"
+        "zh": "水稻收入保險116年1期作開賣 累計理賠約27.6億元",
+        "en": "Rice Income Insurance for the First 2027 Crop Opens; NT$2.76 Billion Paid Out So Far"
       },
       "summary": {
-        "zh": "疾病管制署宣布，2027年1月1日起免費匿名梅毒快速篩檢對象由24歲以下擴大至35歲以下（或學生），服務院所由80家增至113家，30分鐘可知結果，初步陽性者另有部分負擔與掛號費補助。",
-        "en": "The Taiwan Centers for Disease Control announced that from January 1, 2027, free anonymous syphilis rapid screening is expanded from people aged 24 and under to those aged 35 and under (or students). Service sites increase from 80 to 113, results are available within 30 minutes, and people with a preliminary positive result receive subsidies for the referral copayment and registration fee."
+        "zh": "農業部表示，116年1期作水稻收入保險投保期間自2027年1月1日至3月31日；自2022年開辦以來，累計已有15.1萬位農民獲理賠約27.6億元，基本型由農業部全額補助保費，農民申報種稻即完成投保。",
+        "en": "The Ministry of Agriculture said enrolment for rice income insurance for the first crop of 2027 runs from January 1 to March 31, 2027. Since the scheme began in 2022, about 151,000 farmers have received payouts totalling roughly NT$2.76 billion. Premiums for the basic plan are fully subsidised by the ministry, and farmers are enrolled when they file their rice-planting declaration."
       },
       "content": {
-        "zh": "疾管署統計，2026年1至11月全國梅毒新增通報9,208例，較2025年同期9,078例增加1.4%；愛滋感染新增815例，較2025年同期810例增加0.6%。梅毒感染者中約46%為35歲以下族群。為鼓勵年輕族群篩檢，疾管署自2027年1月1日起將免費匿名梅毒快速篩檢對象擴大至35歲以下（或學生），提供服務的院所由80家增加至113家，檢驗約30分鐘可得知結果；若初步篩檢為陽性，接受轉介確診者可獲部分負擔及掛號費補助。全臺並有13家醫院提供匿名性傳染病諮詢服務。",
-        "en": "According to the Taiwan Centers for Disease Control, 9,208 new syphilis cases were reported nationwide from January to November 2026, up 1.4% from 9,078 in the same period of 2025, while new HIV infections numbered 815, up 0.6% from 810. About 46% of syphilis infections are in the group aged 35 and under. To encourage screening among younger people, the agency expanded free anonymous syphilis rapid screening from January 1, 2027, to those aged 35 and under (or students), increased service sites from 80 to 113, and provides results in about 30 minutes; people whose preliminary screening is positive and who accept referral for confirmatory testing receive subsidies for the copayment and registration fee. Thirteen hospitals nationwide also offer anonymous consultation services for sexually transmitted infections."
+        "zh": "農業部表示，為提高稻米產業競爭力、穩定農民收入，水稻收入保險自2022年開辦，保障範圍涵蓋天災、疫病及蟲害；面對極端氣候加劇與稻熱病等病蟲害挑戰，自開辦至2026年1期作，累計已有15.1萬位農民獲理賠約27.6億元。116年1期作投保期間為2027年1月1日至3月31日。水稻收入保險分為基本型與加強型：基本型為全面納保項目，農民無須繳納保險費、由農業部全額補助，理賠金額與農業天然災害救助辦法的稻米救助額度一致，農民於申報種稻時填繳申報書即完成投保；加強型則於鄉鎮產量減產超過5%（1期作）時啟動理賠。農業部請農友把握時間投保，詳情可向當地農會洽詢。",
+        "en": "The Ministry of Agriculture said rice income insurance, launched in 2022 to raise the competitiveness of the rice industry and stabilise farm income, covers natural disasters, crop diseases and pests. Amid intensifying extreme weather and outbreaks such as rice blast, about 151,000 farmers had received payouts totalling roughly NT$2.76 billion from the scheme's launch through the first crop of 2026. Enrolment for the first crop of 2027 runs from January 1 to March 31, 2027. The insurance has two tiers: the basic plan covers all rice farmers, requires no premium from farmers as the ministry pays it in full, pays out at the same level as rice relief under the agricultural natural disaster relief rules, and enrolment is completed when farmers submit their rice-planting declaration; the enhanced plan pays out when a township's yield falls by more than 5 percent for the first crop. The ministry urged farmers to enrol in time and to contact their local farmers' associations for details."
       },
       "source": {
-        "id": "cdc",
-        "name": "疾病管制署",
-        "zh": "疾病管制署",
-        "en": "疾病管制署",
-        "url": "https://www.cdc.gov.tw/Bulletin/Detail/M9YlK0mFInqXR3PLsxOxUw?typeid=9",
-        "publishedAt": "2027-01-01T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "農業部",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10370",
+        "publishedAt": "2026-12-29T00:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：疾病管制署（2027）〈115年起梅毒快速篩檢服務對象擴大至35歲以下，服務院所增至113家〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：農業部（2026）〈116年1期水稻收入保險開始銷售〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：疾病管制署（2027）〈115年起梅毒快速篩檢服務對象擴大至35歲以下，服務院所增至113家〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：農業部（2026）〈116年1期水稻收入保險開始銷售〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -293,49 +293,49 @@
     {
       "id": "2027-01-02-6",
       "sourceIndex": 6,
-      "sourceId": "moea",
+      "sourceId": "mof",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124991",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=771078564ad146b3a4cff50e48367189",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】桶裝瓦斯是許多家庭與小吃店的主要燃料，價格凍漲有助穩定民生開銷。",
-        "en": "Local impact: Bottled gas is the main fuel for many households and small food stalls, so holding its price steady helps keep everyday living costs stable.",
+        "zh": "【在地影響】非洲豬瘟一旦入侵，將直接衝擊國內養豬產業與豬肉價格；連假出國返台的民眾切勿攜帶肉製品，首次違規即罰20萬元。",
+        "en": "Local impact: An incursion of African swine fever would directly hit Taiwan's pig industry and pork prices. Travellers returning from holiday trips must not bring meat products back; a first offence draws a NT$200,000 fine.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "publishedAt": "2026-12-31T08:00:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "1月桶裝瓦斯不調價 中油累計吸收金額逾184億元",
-        "en": "January LPG Prices Unchanged; CPC's Cumulative Absorption Tops NT$18.4 Billion"
+        "zh": "臺北關去年查獲255件違規豬肉製品 約9成來自疫區",
+        "en": "Taipei Customs Seized 255 Illegal Pork Shipments Last Year, About 90% from ASF-Affected Areas"
       },
       "summary": {
-        "zh": "經濟部表示，中油自1月2日零時起，1月份家用液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷及車用液化石油氣價格皆不調整。",
-        "en": "The Ministry of Economic Affairs said that from midnight on January 2, CPC Corporation will leave January prices unchanged for household liquefied petroleum gas (bottled gas), industrial propane, butane, mixed propane-butane and vehicle LPG."
+        "zh": "財政部關務署臺北關統計，2026年1月至10月在桃園國際機場查獲入境旅客違規攜帶豬肉製品255件、總重量約212公斤，約9成來自非洲豬瘟疫區、主要來源國為中國大陸；自疫區違規攜帶者首次查獲罰20萬元、再犯罰100萬元。",
+        "en": "Taipei Customs reported that from January to October 2026 it seized 255 cases of pork products illegally carried by arriving passengers at Taoyuan International Airport, totalling about 212 kilograms. About 90 percent came from African swine fever-affected areas, mainly China. Carrying pork products from an affected area draws a fine of NT$200,000 for a first offence and NT$1 million for a repeat offence."
       },
       "content": {
-        "zh": "經濟部轉述中油說明，液化石油氣價格每月檢討調整，本次因價格未達調整標準，1月份家用液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷與車用液化石油氣價格皆不調整，自1月2日零時起實施。中油為配合政府穩定物價，長期吸收液化石油氣成本，115年度累計吸收金額預估超過新臺幣184億元，目前國內液化石油氣價格仍低於成本，也維持亞洲鄰近國家最低價，吸收差額由中油負擔。",
-        "en": "The ministry relayed CPC's explanation that LPG prices are reviewed monthly, and that this time the price did not reach the adjustment threshold, so January prices for household LPG (bottled gas), industrial propane, butane, mixed propane-butane and vehicle LPG all remain unchanged, effective from midnight on January 2. To support the government's price-stability policy, CPC has long absorbed LPG costs; its cumulative absorption for ROC year 115 is estimated at over NT$18.4 billion. Domestic LPG prices remain below cost and the lowest among neighbouring Asian countries, with the shortfall borne by CPC."
+        "zh": "財政部關務署表示，為防範非洲豬瘟經由旅客違規攜帶豬肉製品傳入國內，臺北關持續加強入境旅客行李查驗，運用風險管理機制，結合X光儀檢設備與人工查驗，並與農業部動植物防疫檢疫署密切合作。依臺北關統計，2026年1月至10月，桃園國際機場共查獲入境旅客違規攜帶豬肉製品255件、總重量約212公斤，其中來自非洲豬瘟疫區案件約占9成，主要來源國為中國大陸。常見違規肉製品包括肉乾、肉腸、火腿、肉鬆蛋捲、含肉糕餅及各類可能含有豬肉成分的加工食品。旅客若自非洲豬瘟疫區違規攜帶豬肉製品入境，首次查獲處新臺幣20萬元罰鍰，再次違規提高至100萬元；海關提醒旅客選購伴手禮時留意食品成分與檢疫規定，入境前如持有不得攜帶的肉製品，應於通關前主動丟棄至農畜產品棄置箱。",
+        "en": "The Customs Administration said that to keep African swine fever out of Taiwan, Taipei Customs has stepped up inspections of arriving passengers' luggage at Taoyuan International Airport, using risk-management screening, X-ray equipment and manual checks in close cooperation with the Animal and Plant Health Inspection Agency. From January to October 2026, officers seized 255 cases of illegally carried pork products weighing about 212 kilograms in total; about 90 percent came from ASF-affected areas, mainly China. Common items include dried meat, sausages, ham, pork-floss egg rolls, pastries containing meat and other processed foods that may contain pork. Travellers who illegally bring pork products from an affected area face a fine of NT$200,000 for a first offence and NT$1 million for a repeat offence. Customs reminded travellers to check food ingredients and quarantine rules when buying souvenirs, and to discard prohibited meat products in the disposal bins before clearing customs."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "Ministry of Economic Affairs",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124991",
-        "publishedAt": "2027-01-02T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=771078564ad146b3a4cff50e48367189",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：經濟部（2027）〈中油公司宣布115年1月份國內液化石油氣價格不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：財政部（2026）〈臺北關加強邊境查驗，防堵非洲豬瘟入侵〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：經濟部（2027）〈中油公司宣布115年1月份國內液化石油氣價格不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：財政部（2026）〈臺北關加強邊境查驗，防堵非洲豬瘟入侵〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -349,49 +349,49 @@
     {
       "id": "2027-01-02-7",
       "sourceIndex": 7,
-      "sourceId": "mof",
+      "sourceId": "nstc",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0b4ba4eb951c4c4a8af55c0209975dea",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 2,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】適逢報稅季前夕，假稅務訊息容易取信民眾，收到要求下載附件的稅務通知，先打165或0800-000321查證最安全。",
-        "en": "Local impact: With tax season approaching, fake tax messages can look convincing. If a tax notice asks you to download an attachment, calling 165 or 0800-000321 to verify is the safest move.",
+        "zh": "【在地影響】臺加雙邊研究計畫讓台灣研究團隊與加拿大機構共同執行計畫，是台灣科研國際合作的常態管道之一，補助結果影響相關領域團隊的研究布局。",
+        "en": "Local impact: The Taiwan–Canada bilateral research programme lets Taiwanese research teams run joint projects with Canadian institutions and is one of the standing channels for Taiwan's international research collaboration, so its awards shape research planning in the fields involved.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "LINE假稅務通告夾帶木馬 財政部提醒切勿下載附件",
-        "en": "Fake Tax Notice Circulating on LINE Carries Trojan, Finance Ministry Warns"
+        "zh": "國科會與加拿大NSERC共同補助5件臺加研究計畫",
+        "en": "NSTC and Canada's NSERC to Jointly Fund Five Taiwan–Canada Research Projects"
       },
       "summary": {
-        "zh": "財政部北區國稅局提醒，近日LINE流傳假冒稅務機關的審查通告，附件「2027年最新稅務審查通告，請電腦查閱.zip」可能夾帶木馬程式，稅務機關不會透過LINE寄送zip檔案，民眾切勿點擊下載。",
-        "en": "The National Taxation Bureau of the Northern Area under the Ministry of Finance warned that a fake tax-review notice is circulating on LINE. Its attachment, a zip file whose Chinese filename translates as “2027 Latest Tax Review Notice — please open on a computer”, may carry trojan malware. Tax offices never send zip files via LINE, and the public should not click or download it."
+        "zh": "國家科學及技術委員會公告，本年度與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件臺加雙邊協議國際研究計畫，核定補助名單已公布，補助經費將另行核定後函復申請單位。",
+        "en": "The National Science and Technology Council announced that this year it and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five Taiwan–Canada bilateral-agreement international research projects. The list of approved projects has been published, and funding amounts will be confirmed separately and notified to the applicant institutions."
       },
       "content": {
-        "zh": "財政部北區國稅局表示，近日有不肖人士透過LINE散布假冒稅務審查通告，誘使民眾下載名為「2027年最新稅務審查通告，請電腦查閱.zip」的附件，檔案可能夾帶木馬程式，竊取個人資料。國稅局強調，稅務機關不會透過LINE寄送zip壓縮檔，民眾收到可疑訊息應把握防詐三步驟：不點擊連結或附件、先向官方管道查證、透過165反詐騙專線或稅務機關服務專線0800-000321確認。",
-        "en": "The National Taxation Bureau of the Northern Area said fraudsters have recently used LINE to spread a fake tax-review notice, luring people into downloading an attachment — a zip file whose Chinese filename translates as “2027 Latest Tax Review Notice — please open on a computer” — that may contain trojan malware designed to steal personal data. The bureau stressed that tax offices never send zip archives via LINE. Anyone receiving a suspicious message should follow three anti-fraud steps: do not click links or attachments, verify through official channels first, and confirm via the 165 anti-fraud hotline or the tax offices' service line 0800-000321."
+        "zh": "國科會科教發展及國際合作處公告臺加（NSTC-NSERC）雙邊協議國際研究計畫核定補助名單：本年度國科會與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件計畫，核定補助名單如公告附檔；補助經費另行核定後，再函復各申請單位。",
+        "en": "The NSTC's Department of International Cooperation and Science Education published the approved list under the Taiwan–Canada (NSTC–NSERC) bilateral agreement: this year the NSTC and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five projects, with the approved list attached to the announcement. Funding amounts will be determined separately and then notified to each applicant institution."
       },
       "source": {
-        "id": "mof",
-        "name": "財政部",
-        "zh": "財政部",
-        "en": "Ministry of Finance",
-        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0b4ba4eb951c4c4a8af55c0209975dea",
-        "publishedAt": "2026-12-31T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "nstc",
+        "name": "國家科學及技術委員會",
+        "zh": "國家科學及技術委員會",
+        "en": "國家科學及技術委員會",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+        "publishedAt": "2026-12-22T00:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：財政部（2026）〈北區國稅局提醒：LINE流傳假稅務通告夾帶木馬程式 切勿點擊下載〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC)雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：財政部（2026）〈北區國稅局提醒：LINE流傳假稅務通告夾帶木馬程式 切勿點擊下載〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC)雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -405,49 +405,49 @@
     {
       "id": "2027-01-02-8",
       "sourceIndex": 8,
-      "sourceId": "eu_commission",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Belgium",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
+      "sourceId": "jma",
+      "region": "JP",
+      "continent": "Asia",
+      "country": "Japan",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20270102025144_0_VPFJ50_070000.xml",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】印尼是台灣重要的貿易夥伴與台商投資地，歐盟產品在印尼降稅後競爭力提升，台製產品在印尼市場將面對更強競爭；在印尼設廠的台商也可望受惠於當地供應鏈與歐盟市場連結加深。",
-        "en": "Indirect impact: Indonesia is an important trading partner and investment base for Taiwanese businesses. As EU goods become cheaper in Indonesia, Taiwan-made products will face stronger competition there, while Taiwanese factories in Indonesia may benefit from deeper links between the local supply chain and the EU market.",
+        "zh": "【間接影響】冬季是台灣民眾赴日旅遊旺季，福島會津是東北熱門旅遊地區，大雪可能造成當地鐵路、巴士停駛或延誤，近日前往的旅客應預留行程彈性並留意交通資訊。",
+        "en": "Indirect impact: Winter is peak season for Taiwanese travel to Japan, and Fukushima's Aizu area is a popular destination in the Tōhoku region. Heavy snow may suspend or delay local trains and buses, so travellers heading there in the coming days should keep itineraries flexible and monitor transport updates.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+01:00",
+      "publishedAt": "2027-01-02T11:51:00+09:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "歐盟印尼全面經濟夥伴協定元旦起暫時適用 歐商年省逾6億歐元",
-        "en": "EU–Indonesia Trade Deal Enters Provisional Application, Saving EU Exporters Over €600 Million a Year"
+        "zh": "福島會津6小時降雪近40公分 日本氣象廳籲嚴防交通受阻",
+        "en": "Nearly 40 cm of Snow in Six Hours in Fukushima's Aizu; JMA Warns of Major Transport Disruption"
       },
       "summary": {
-        "zh": "歐盟執委會宣布，歐盟與印尼的全面經濟夥伴協定（CEPA）及投資保護協定自2027年1月1日起暫時適用，印尼立即開放80%的關稅稅則項目，歐盟出口商每年可省下超過6億歐元關稅。",
-        "en": "The European Commission announced that the EU–Indonesia Comprehensive Economic Partnership Agreement (CEPA) and the Investment Protection Agreement entered into provisional application on January 1, 2027. Indonesia liberalised 80% of its tariff lines immediately, and EU exporters will save over €600 million in duties every year."
+        "zh": "日本氣象廳福島地方氣象台發布大雪解說情報：截至1月2日上午9時（日本時間）的6小時內，會津地區西會津降雪37公分、金山39公分，籲請民眾至3日清晨嚴加警戒大雪造成的大規模交通障礙、屋頂落雪與建物損害。",
+        "en": "The Fukushima Local Meteorological Observatory of the Japan Meteorological Agency reported that in the six hours to 9 a.m. Japan time on January 2, Nishiaizu in the Aizu region recorded 37 cm of snow and Kaneyama 39 cm. It urged strict vigilance through the morning of January 3 against large-scale transport disruption, snow sliding off roofs, and damage to buildings and farm facilities."
       },
       "content": {
-        "zh": "歐盟執委會表示，歐盟與印尼2026年11月21日在布魯塞爾簽署全面經濟夥伴協定（CEPA）與投資保護協定，歐洲議會已於12月16日同意，兩項協定自2027年1月1日起暫時適用。生效首日，印尼即開放80%的關稅稅則項目自由化；機械、電機設備、多數化學品與藥品立即免關稅，多數加工食品（原關稅最高30%）、乳製品（最高10%）與肉品（最高20%）的關稅也取消。長期而言，98.5%的稅則項目將免除關稅，歐盟出口商每年省下超過6億歐元，協定並保護221項歐盟地理標示，預估15年內歐盟對印尼出口可成長約40%。此舉也銜接印尼2026年12月31日自歐盟普遍化優惠關稅（GSP）畢業的時程，避免貿易待遇出現空窗。",
-        "en": "The European Commission said the EU and Indonesia signed the Comprehensive Economic Partnership Agreement (CEPA) and the Investment Protection Agreement in Brussels on November 21, 2026, the European Parliament gave its consent on December 16, and the two agreements entered into provisional application on January 1, 2027. From day one, Indonesia liberalised 80% of its tariff lines: machinery, electrical equipment, most chemicals and pharmaceuticals became duty-free immediately, and tariffs were also eliminated on most processed foods (previously up to 30%), dairy products (up to 10%) and meat (up to 20%). In the long term, duties will be removed on 98.5% of tariff lines, EU exporters will save over €600 million a year, the agreement protects 221 EU geographical indications, and EU exports to Indonesia are projected to grow by about 40% within 15 years. The timing also follows Indonesia's graduation from the EU's Generalised Scheme of Preferences (GSP) on December 31, 2026, avoiding a gap in trade treatment."
+        "zh": "日本氣象廳福島地方氣象台1月2日發布氣象解說情報指出，受強烈冬型氣壓配置影響，截至當日上午9時的6小時內，會津地區出現顯著降雪，西會津觀測到37公分、金山觀測到39公分。氣象台呼籲，會津地區至3日清晨須嚴加警戒大雪可能造成的大規模交通障礙、屋頂落雪，以及建物與農業設施的損害，並注意積雪與雪崩。這是繼清晨會津地區大雪警報發布後，日本官方對東北冬季天候的最新警戒資訊。",
+        "en": "In weather commentary issued on January 2, the Fukushima Local Meteorological Observatory said that under a strong winter pressure pattern, the Aizu region saw remarkable snowfall in the six hours to 9 a.m., with 37 cm recorded in Nishiaizu and 39 cm in Kaneyama. It called for strict vigilance in the Aizu region through the morning of January 3 against large-scale transport disruption caused by heavy snow, snow falling from roofs, and damage to buildings and agricultural facilities, and urged caution over snow accretion and avalanches. The commentary is the latest official winter-weather alert for Japan's Tōhoku region, following the heavy snow warning issued for Aizu earlier this morning."
       },
       "source": {
-        "id": "eu_commission",
-        "name": "European Commission",
-        "zh": "歐盟執委會",
-        "en": "European Commission",
-        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
-        "publishedAt": "2027-01-01T00:00:00+01:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "jma",
+        "name": "日本氣象廳",
+        "zh": "日本氣象廳",
+        "en": "Japan Meteorological Agency",
+        "url": "https://www.data.jma.go.jp/developer/xml/data/20270102025144_0_VPFJ50_070000.xml",
+        "publishedAt": "2027-01-02T11:51:00+09:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "來源：European Commission 新聞稿 IP/26/2912〈EU-Indonesia trade agreements enter into provisional application〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-        "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
-        "attribution": "來源：European Commission 新聞稿 IP/26/2912〈EU-Indonesia trade agreements enter into provisional application〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "license": "資料來源：日本氣象廳（2027）〈福島縣氣象解說情報（大雪）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://www.jma.go.jp/jma/en/copyright.html",
+        "attribution": "資料來源：日本氣象廳（2027）〈福島縣氣象解說情報（大雪）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -461,49 +461,49 @@
     {
       "id": "2027-01-02-9",
       "sourceIndex": 9,
-      "sourceId": "japan_mod",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
+      "sourceId": "treasury",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://home.treasury.gov/news/press-releases/sb0721/",
       "zone": "international",
-      "importance": 4,
+      "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】東海與台海周邊空域情勢連動，共軍機艦在第一島鏈的活動是台灣研判區域安全的重要參照，周邊國家公布的監控紀錄有助掌握整體態勢。",
-        "en": "Indirect impact: Air activity over the East China Sea is linked to the situation around the Taiwan Strait. Chinese military activity along the first island chain is an important reference for Taiwan's regional security assessment, and monitoring records published by neighbouring countries help build the overall picture.",
+        "zh": "【間接影響】美元穩定幣在台灣也有不少持有與使用者，美國聯邦與州兩軌並行的監管框架定案後，發行商的合規與儲備規範將更明確，影響穩定幣的信用與流通環境。",
+        "en": "Indirect impact: Dollar stablecoins also have many holders and users in Taiwan. With the US federal–state dual regulatory framework now finalised, issuers' compliance and reserve rules become clearer, affecting the credit standing and circulation environment of stablecoins.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "publishedAt": "2026-12-23T08:00:00+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "共軍Y-9情報機飛越東海 日本航空自衛隊緊急升空監控",
-        "en": "Chinese Y-9 Intelligence Aircraft Flies over East China Sea; Japan Scrambles Fighters"
+        "zh": "美國財政部發布GENIUS法案最終規則 州級穩定幣監管路徑定案",
+        "en": "US Treasury Issues GENIUS Act Final Rule, Settling the State Pathway for Stablecoin Regulation"
       },
       "summary": {
-        "zh": "日本防衛省統合幕僚監部發布，2026年12月25日下午，中國軍機Y-9情報蒐集機1架飛越東海，日本航空自衛隊戰機緊急升空應對監控。",
-        "en": "Japan's Joint Staff announced that on the afternoon of December 25, 2026, one Chinese Y-9 intelligence-gathering aircraft flew over the East China Sea, and Japan Air Self-Defense Force fighters were scrambled to monitor it."
+        "zh": "美國財政部2026年12月23日發布《GENIUS法案》最終規則，訂定判斷各州穩定幣監管制度是否與聯邦框架「實質相似」的原則；流通量不逾100億美元的發行商得選擇州級監管路徑，既有州級持牌發行商可在認證程序進行期間繼續營運最長12個月。",
+        "en": "On December 23, 2026, the US Department of the Treasury published a final rule under the GENIUS Act setting out principles for determining whether state stablecoin regulatory regimes are 'substantially similar' to the federal framework. Issuers with up to US$10 billion in outstanding issuance may opt for a state regulatory pathway, and existing state-licensed issuers may continue operating for up to twelve months while the certification process moves forward."
       },
       "content": {
-        "zh": "日本防衛省統合幕僚監部2026年12月28日發布消息指出，12月25日下午，中國人民解放軍Y-9情報蒐集機1架在東海上空飛行，航空自衛隊戰鬥機緊急升空，全程監控應對。防衛省定期公布中國軍機在日本周邊空域的動態，這次公布的是Y-9情報蒐集機的單機飛行。",
-        "en": "In a release dated December 28, 2026, the Joint Staff of Japan's Ministry of Defense stated that on the afternoon of December 25, one People's Liberation Army Y-9 intelligence-gathering aircraft flew over the East China Sea, and Air Self-Defense Force fighters were scrambled to monitor and respond. The ministry regularly publishes Chinese military aircraft activity in the airspace around Japan; this release concerned a single Y-9 intelligence-gathering aircraft."
+        "zh": "美國財政部表示，這項最終規則推進《GENIUS法案》讓穩定幣發行商可在聯邦或州兩種監管路徑中選擇的目標，並確保既有業者的平順過渡。依該法案，支付型穩定幣發行商的流通發行總量在100億美元以下者，若所在州的監管制度與聯邦框架「實質相似」，得選擇州級監管；各州須依財政部訂定的原則檢視自身制度，再向穩定幣認證審查委員會提交認證。最終規則同時設有過渡性安全港：既有州級持牌發行商在認證程序進行期間，得繼續營運不中斷，最長12個月。財政部將另行宣布委員會開始受理認證的時間。",
+        "en": "The Treasury said the final rule advances the GENIUS Act's goal of letting stablecoin issuers choose a federal or state regulatory pathway while ensuring a smooth transition for existing businesses. Under the Act, payment stablecoin issuers with consolidated outstanding issuance of up to US$10 billion may opt for regulation under a state regime if that regime is 'substantially similar' to the federal framework. States review their regimes against the principles finalised by the Treasury and then submit a certification to the Stablecoin Certification Review Committee. The final rule also provides a transitional safe harbor: existing state-licensed issuers may keep operating without disruption for up to twelve months while the certification process moves forward. The Treasury will announce when the committee begins accepting certifications."
       },
       "source": {
-        "id": "japan_mod",
-        "name": "日本防衛省",
-        "zh": "日本防衛省",
-        "en": "Japan Ministry of Defense",
-        "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
-        "publishedAt": "2026-12-28T00:00:00+09:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "treasury",
+        "name": "美國財政部",
+        "zh": "美國財政部",
+        "en": "U.S. Department of the Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+        "publishedAt": "2026-12-23T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "來源：日本防衛省統合幕僚監部 2026年12月28日發布〈中國軍機Y-9動向〉，依日本政府標準利用規約第2.0版利用，經摘要改寫",
-        "licenseUrl": "https://www.mod.go.jp/en/notice.html",
-        "attribution": "來源：日本防衛省統合幕僚監部 2026年12月28日發布〈中國軍機Y-9動向〉，依日本政府標準利用規約第2.0版利用，經摘要改寫",
+        "license": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉; summarised by TransBrief, not endorsed by U.S. Department of the Treasury",
+        "licenseUrl": "https://www.usa.gov/government-works",
+        "attribution": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉; summarised by TransBrief, not endorsed by U.S. Department of the Treasury",
         "author": ""
       },
       "degraded": false,
@@ -517,49 +517,49 @@
     {
       "id": "2027-01-02-10",
       "sourceIndex": 10,
-      "sourceId": "govuk",
-      "region": "GB",
-      "continent": "Europe",
-      "country": "United Kingdom",
-      "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+      "sourceId": "fda",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】全球進口能源成本仍高，各國以凍結燃油稅、交通票價上限與直接補助穩定民生；台灣同樣面對油電價格壓力，英國的做法可作為民生政策的參照。",
-        "en": "Indirect impact: Imported energy costs remain high worldwide, and governments are stabilising living costs with fuel-duty freezes, fare caps and direct payments. Taiwan faces the same oil and electricity price pressures, so the UK approach is a useful policy reference.",
+        "zh": "【間接影響】涉案產品在美國大型通路販售，透過跨境電商或代購取得美國酒精消毒產品的台灣消費者，應核對品牌與批號，避免使用可能含甲醇的產品。",
+        "en": "Indirect impact: The products were sold through major US retail channels. Taiwanese consumers who bought US alcohol sanitising products through cross-border e-commerce or buying agents should check the brand and lot numbers and avoid products that may contain methanol.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+00:00",
+      "publishedAt": "2026-12-31T08:23:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "英國生活成本方案元旦上路 燃油稅凍漲、公車票價封頂",
-        "en": "UK Cost-of-Living Package Takes Effect: Fuel Duty Cut Extended, Bus Fares Capped"
+        "zh": "美國Gascó酒精產品疑含甲醇 自願回收5批號",
+        "en": "Gascó Voluntarily Recalls Five Lots of Ethyl Alcohol Products over Possible Methanol"
       },
       "summary": {
-        "zh": "英國政府宣布生活成本支援方案自1月1日生效：燃油稅每公升5便士減稅延長半年、英格蘭（倫敦以外）公車票價2英鎊上限延續至年底、約2,000萬戶家庭獲100英鎊能源補助。",
-        "en": "The UK government announced that its cost-of-living support package took effect on January 1: the 5p fuel-duty cut is extended for a further six months, the £2 bus fare cap in England outside London continues for the rest of the year, and about 20 million households receive a £100 Household Energy Payment."
+        "zh": "美國食品藥物管理局公告，波多黎各Gascó Industrial Corp.自願回收5個批號的70%乙醇產品，包括自有品牌與沃爾瑪Great Value品牌的70%乙醇消毒噴霧，回收至消費者層級，原因是產品可能含有甲醇。",
+        "en": "The US Food and Drug Administration announced that Gascó Industrial Corp. of Gurabo, Puerto Rico, is voluntarily recalling five lots of its 70% ethyl alcohol products — including its own brand and Walmart's Great Value 70% Ethyl Alcohol Sanitizing Spray — to the consumer level, because the products may contain methanol."
       },
       "content": {
-        "zh": "英國政府表示，自2027年1月1日起，多項生活成本支援措施生效：燃油稅每公升5便士的減稅再延長6個月；英格蘭地區（倫敦以外）單程公車票價2英鎊上限延續至今年底；市政稅A至D級、約2,000萬戶家庭（約占英格蘭家戶八成）獲得100英鎊的家庭能源補助；電費的增值稅減免延長至2027年6月30日，可讓年度價格上限減少50英鎊。英國政府估計，本屆國會期間的燃油稅決策可為一般汽車駕駛省下超過240英鎊、廂型車超過450英鎊、重型貨車超過4,000英鎊；先前的2英鎊票價上限在10個月內估計帶來約3,000萬趟額外公車旅次。",
-        "en": "The UK government said several cost-of-living measures took effect on January 1, 2027: the 5p-per-litre fuel-duty cut is extended for another six months; the £2 cap on single bus fares in England outside London continues until the end of the year; about 20 million households in Council Tax bands A to D — around 80% of households in England — receive a £100 Household Energy Payment; and the VAT cut on electricity bills is extended to June 30, 2027, worth £50 off the annual price cap. The government estimates that fuel-duty decisions across this Parliament will save the average car driver over £240, van drivers over £450 and HGV drivers over £4,000, and that the previous £2 fare cap generated an estimated 30 million additional bus journeys in 10 months."
+        "zh": "美國食品藥物管理局2026年12月30日公告，位於波多黎各古拉沃的Gascó Industrial Corp.自願回收效期內的5個批號70%乙醇產品至消費者層級，產品包括GASCÓ Ethyl Alcohol 70%與沃爾瑪通路品牌Great Value 70% Ethyl Alcohol Sanitizing Spray。回收原因是這些產品含有、或可能含有甲醇。甲醇並非酒精消毒產品的可接受成分，誤用或誤食可能造成健康危害，消費者應立即停用涉案批號產品並依公告方式處理。",
+        "en": "In a notice dated December 30, 2026, the US Food and Drug Administration said Gascó Industrial Corp. of Gurabo, Puerto Rico, is voluntarily recalling five lots, covering all units within expiry, of its 70% ethyl alcohol products to the consumer level. The products are GASCÓ Ethyl Alcohol 70% and the Walmart store-brand Great Value 70% Ethyl Alcohol Sanitizing Spray. The recall is because the products contain, or may contain, methanol, which is not an acceptable ingredient in alcohol-based sanitisers and can pose health risks if misused or ingested. Consumers should stop using the affected lots and follow the instructions in the notice."
       },
       "source": {
-        "id": "govuk",
-        "name": "GOV.UK",
-        "zh": "英國政府",
-        "en": "United Kingdom Government",
-        "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
-        "publishedAt": "2027-01-01T00:00:00+00:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "fda",
+        "name": "美國食品藥物管理局",
+        "zh": "美國食品藥物管理局",
+        "en": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+        "publishedAt": "2026-12-31T08:23:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "Source: GOV.UK〈Support to give millions breathing space comes into force〉, Open Government Licence v3.0; summarised by TransBrief",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: GOV.UK〈Support to give millions breathing space comes into force〉, Open Government Licence v3.0; summarised by TransBrief",
+        "license": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "attribution": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
         "author": ""
       },
       "degraded": false,
@@ -573,49 +573,49 @@
     {
       "id": "2027-01-02-11",
       "sourceIndex": 11,
-      "sourceId": "jma",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.data.jma.go.jp/developer/xml/data/20270101214311_0_VPWW60_070000.xml",
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Europe",
+      "country": "North Macedonia",
+      "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
       "zone": "international",
-      "importance": 3,
+      "importance": 2,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】冬季是台灣民眾赴日旅遊旺季，會津若松一帶是東北熱門景點，計畫前往福島的旅客應留意當地鐵路與巴士可能延誤或停駛，並預留行程彈性。",
-        "en": "Indirect impact: Winter is peak season for Taiwanese travel to Japan, and the Aizuwakamatsu area is a popular destination in the Tōhoku region. Travellers heading to Fukushima should watch for possible delays or suspensions of local trains and buses and keep their itineraries flexible.",
+        "zh": "【間接影響】北馬其頓的爭議焦點在於保護令執行、加害人羈押與修法攻防，與台灣近年討論的家暴防治與跟蹤騷擾防治有相同的制度課題，可作為政策辯論的對照案例。",
+        "en": "Indirect impact: The North Macedonian dispute centres on enforcement of protection orders, detention of perpetrators and legislative battles — the same institutional issues Taiwan has debated in domestic-violence and stalking prevention, making it a useful comparison case for policy discussion.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T06:43:00+09:00",
+      "publishedAt": "2027-01-01T16:04:41+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "日本氣象廳發布福島縣大雪警報 會津地區防範交通受阻",
-        "en": "JMA Issues Heavy Snow Warning for Fukushima's Aizu Region"
+        "zh": "北馬其頓一年7起女性殺害案 民眾上街要求司法改革",
+        "en": "Seven Femicides in a Year Spur Street Protests and Demands for Justice in North Macedonia"
       },
       "summary": {
-        "zh": "日本氣象廳福島地方氣象台1月2日清晨將福島縣會津地區的大雪注意報升級為大雪警報，提醒民眾警戒降雪造成的交通障礙，中通等地則維持大雪注意報。",
-        "en": "On the morning of January 2, the Fukushima Local Meteorological Observatory of the Japan Meteorological Agency upgraded the heavy snow advisory for the Aizu region of Fukushima Prefecture to a heavy snow warning, urging vigilance against traffic disruption from snowfall, while areas such as Nakadōri remained under a heavy snow advisory."
+        "zh": "北馬其頓2026年前11個月發生7起女性殺害案，較前一年的6起增加；「一個都不能再少」倡議網絡發起抗議，要求修法強化保護，但執政黨議員提出的爭議修正案使改革法案擱置，2026年家暴通報案件則較前一年增加逾七成。",
+        "en": "Seven femicides occurred in North Macedonia in the first eleven months of 2026, up from six the previous year. The 'Not One More' network organised protests demanding stronger legal protection, but controversial amendments from ruling-party lawmakers stalled the reform bill, while reported domestic-violence incidents in 2026 rose by more than 70 percent year on year."
       },
       "content": {
-        "zh": "日本氣象廳福島地方氣象台於當地時間1月2日上午6時43分發布氣象資訊，將福島縣會津地區（會津若松、會津坂下、湯川、柳津、三島、金山、昭和、會津美里）的大雪注意報升級為大雪警報，呼籲警戒降雪可能造成的交通障礙；中通地區與縣內其他地區維持大雪注意報。這是繼日本國土交通省日前針對強烈降雪發布跨部門因應警報後，日本官方再次對冬季天候發布警戒。",
-        "en": "At 6:43 a.m. local time on January 2, the Fukushima Local Meteorological Observatory issued weather information upgrading the heavy snow advisory for the Aizu region of Fukushima Prefecture (Aizuwakamatsu, Aizubange, Yugawa, Yanaizu, Mishima, Kaneyama, Shōwa and Aizumisato) to a heavy snow warning, calling for vigilance against traffic disruption caused by snowfall. The Nakadōri region and other parts of the prefecture remained under a heavy snow advisory. It is the latest official winter-weather alert from Japan, following the cross-agency response warning on heavy snow issued by the Ministry of Land, Infrastructure, Transport and Tourism days earlier."
+        "zh": "Global Voices報導，人口約180萬的北馬其頓在2026年前11個月發生7起女性殺害案，較前一年的6起增加，加上多起殘酷的伴侶暴力案件，引發民眾憤怒。由女性團結網絡「一個都不能再少」（Not One More）發起的抗議於2026年11月25日在首都史高比耶舉行，抗議者向政府提出六項訴求，包括盡速通過強化防治暴力修法、在2027年預算中編列2億馬其頓代納爾（約347萬美元）保護受害者。然而，執政黨議員於12月10日提出11項被批評為倒退的修正案，在野黨最終撤回改革提案，修法未能通過。內政部數據顯示，2026年1月至10月共登記1,897起家暴相關案件，較前一年增加逾70%，家暴羈押令達163件，較2025年的44件大幅上升。",
+        "en": "Global Voices reported that North Macedonia, a country of about 1.8 million people, recorded seven femicides in the first eleven months of 2026, up from six the previous year, and that several brutal cases of partner violence fuelled public anger. Protests organised by the women's solidarity network 'Not One More' took place in the capital, Skopje, on November 25, 2026, presenting the government with six demands, including swift adoption of stronger anti-violence legislation and an allocation of 200 million Macedonian denars (about US$3.47 million) in the 2027 budget to protect victims. On December 10, however, ruling-party lawmakers submitted eleven amendments criticised as regressive, the opposition withdrew its reform proposal, and the legislation was not adopted. Interior Ministry figures show 1,897 domestic-violence incidents were registered from January to October 2026, an increase of over 70 percent on the previous year, and detention orders in domestic-violence cases reached 163, up sharply from 44 in 2025."
       },
       "source": {
-        "id": "jma",
-        "name": "日本氣象廳",
-        "zh": "日本氣象廳",
-        "en": "Japan Meteorological Agency",
-        "url": "https://www.data.jma.go.jp/developer/xml/data/20270101214311_0_VPWW60_070000.xml",
-        "publishedAt": "2027-01-02T06:43:00+09:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+        "publishedAt": "2027-01-01T16:04:41+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：日本氣象廳（2027）〈福島縣氣象警報・注意報（會津地方大雪警報）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
-        "licenseUrl": "https://www.jma.go.jp/jma/en/copyright.html",
-        "attribution": "資料來源：日本氣象廳（2027）〈福島縣氣象警報・注意報（會津地方大雪警報）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
+        "license": "來源：Global Voices〈Women in North Macedonia demand justice as femicides expose institutional failures〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Global Voices〈Women in North Macedonia demand justice as femicides expose institutional failures〉，CC BY 3.0，經摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -629,49 +629,49 @@
     {
       "id": "2027-01-02-12",
       "sourceIndex": 12,
-      "sourceId": "fda",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】該品牌產品有直接出貨給消費者的銷售方式，台灣民眾若曾透過美國購物網站或代購取得同批號起司，應核對批號並停止食用。",
-        "en": "Indirect impact: The brand ships directly to consumers, so anyone in Taiwan who bought these cheeses through U.S. shopping sites or a purchasing agent should check the batch codes and stop eating affected products.",
+        "zh": "【間接影響】年初計畫赴英國旅遊或探親的台灣民眾，可在1月5日至11日的特賣期間購買1月中至3月下旬的半價車票，直接省下在英交通支出。",
+        "en": "Indirect impact: Taiwanese travellers planning trips to the UK early this year can buy half-price tickets during the January 5–11 sale for travel from mid-January to late March, directly cutting their transport costs in Britain.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T00:00:00-05:00",
+      "publishedAt": "2027-01-01T00:01:08+00:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "能源與物價",
+        "en": "Energy & prices"
       },
       "title": {
-        "zh": "美國Point Reyes起司驗出李斯特菌 全系列軟質起司回收",
-        "en": "Point Reyes Recalls All Soft-Ripened Cheeses over Listeria Concerns in the US"
+        "zh": "英國鐵路史上最大特賣 400萬張半價票1月5日開搶",
+        "en": "Britain's Biggest Rail Sale: 4 Million Half-Price Tickets from January 5"
       },
       "summary": {
-        "zh": "美國食品藥物管理局公布，Robert Giacomini Dairy公司旗下Point Reyes Farmstead Cheese Company回收所有保存期限內的軟質熟成起司（Brie、Truffle Brie、Quinta），因產品可能受李斯特菌污染，兩件FDA採樣檢體驗出陽性。",
-        "en": "The U.S. Food and Drug Administration announced that Robert Giacomini Dairy, Inc., doing business as Point Reyes Farmstead Cheese Company, is recalling all of its soft-ripened cheese products still within shelf life (Brie, Truffle Brie and Quinta) because they may be contaminated with Listeria; two samples collected by the FDA tested positive."
+        "zh": "英國政府宣布，歷來最大規模的「英國鐵路特賣」將於1月5日至11日舉行，400萬張車票以五折或更低價格出售，適用1月12日至3月24日的旅程；長途票價另將自2027年底起設每英里60便士上限。",
+        "en": "The UK government announced that its biggest-ever Great British Rail Sale will run from January 5 to 11, with 4 million tickets on offer at half price or less for travel between January 12 and March 24. Separately, long-distance fares will be capped at 60p per mile from late 2027."
       },
       "content": {
-        "zh": "美國食品藥物管理局（FDA）表示，位於加州Petaluma的Robert Giacomini Dairy, Inc.（營業名稱Point Reyes Farmstead Cheese Company）主動回收所有仍在保存期限內的軟質熟成起司產品，包括Brie、松露Brie（Truffle Brie）與Quinta，主因是產品可能受單核細胞增多性李斯特菌污染；FDA採集的兩件樣本檢驗呈陽性。回收批號範圍：Brie為B04826至B06626、Truffle Brie為T06726至T08426、Quinta為Q05126至Q08926。產品在美國全國銷售，並直接出貨給消費者。李斯特菌可能對孕婦、年長者與免疫力低下者造成嚴重感染，消費者應停止食用並依業者公告處理。",
-        "en": "The U.S. Food and Drug Administration (FDA) said Robert Giacomini Dairy, Inc. of Petaluma, California, doing business as Point Reyes Farmstead Cheese Company, is voluntarily recalling all of its soft-ripened cheese products still within shelf life — Brie, Truffle Brie and Quinta — because they may be contaminated with Listeria monocytogenes; two samples collected by the FDA tested positive. The recalled batch ranges are B04826 to B06626 for Brie, T06726 to T08426 for Truffle Brie, and Q05126 to Q08926 for Quinta. The products were distributed nationwide in the United States and shipped directly to consumers. Listeria can cause serious infection in pregnant women, older adults and people with weakened immune systems, and consumers should stop eating the products and follow the company's instructions."
+        "zh": "英國政府表示，為期一週的鐵路特賣自1月5日起跑，精選預售票與離峰票至少五折，幾乎全英所有營運商都參加，包括蘇格蘭鐵路與威爾斯交通局。特賣範例包括倫敦至艾克希特12英鎊（省71%）、利物浦至曼徹斯特3.40英鎊、伯明罕至倫敦4.50英鎊。去年特賣平均省下48%、售出逾110萬張票。此外，英國鐵路公司（GBR）預定2027年底成立後，長途Anytime票價將設每英里60便士上限，政府估計每年約500萬趟旅程受惠。交通大臣海蒂・亞歷山大表示，這次特賣有400萬張半價或更便宜的車票，是歷來規模最大的一次。",
+        "en": "The UK government said the week-long rail sale starts on January 5, with at least 50 percent off selected Advance and Off-Peak tickets and nearly all train operators taking part, including ScotRail and Transport for Wales. Example fares include London to Exeter at £12 (a 71 percent saving), Liverpool to Manchester at £3.40, and Birmingham to London at £4.50. Last year's sale saved passengers an average of 48 percent and sold over 1.1 million tickets. In addition, once Great British Railways (GBR) is established in late 2027, long-distance Anytime fares will be capped at 60p per mile, which the government estimates will benefit around 5 million journeys a year. Transport Secretary Heidi Alexander said the sale offers 4 million tickets at half price or less, the biggest ever."
       },
       "source": {
-        "id": "fda",
-        "name": "美國食品藥物管理局",
-        "zh": "美國食品藥物管理局",
-        "en": "U.S. Food and Drug Administration",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-        "publishedAt": "2026-12-30T00:00:00-05:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
+        "publishedAt": "2027-01-01T00:01:08+00:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "Source: 美國食品藥物管理局〈Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
-        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
-        "attribution": "Source: 美國食品藥物管理局〈Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "license": "Source: GOV.UK〈Biggest Great British Rail Sale yet: 4 million half-price tickets on offer〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Biggest Great British Rail Sale yet: 4 million half-price tickets on offer〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
       "degraded": false,
@@ -685,50 +685,50 @@
     {
       "id": "2027-01-02-13",
       "sourceIndex": 13,
-      "sourceId": "global_voices",
-      "region": "GLOBAL",
-      "continent": "Africa",
-      "country": "South Africa",
-      "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+      "sourceId": "nsf",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
       "zone": "international",
-      "importance": 2,
+      "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】線上騷擾與寒蟬效應並非南非獨有，台灣的新聞工作者與公眾人物同樣面對網路攻擊，如何保障發聲空間是各國共同課題。",
-        "en": "Indirect impact: Online harassment and its chilling effect are not unique to South Africa. Journalists and public figures in Taiwan face online attacks too, and protecting space for people to speak is a shared challenge.",
+        "zh": "【間接影響】量子運算的應用競賽攸關未來運算硬體與演算法的技術路線，台灣半導體與資通訊供應鏈長期參與全球運算產業，美國以獎金競賽加速量子應用落地，值得台灣科技產業追蹤。",
+        "en": "Indirect impact: The race to apply quantum computing will shape future computing hardware and algorithm roadmaps. Taiwan's semiconductor and ICT supply chains are deeply embedded in the global computing industry, so the US move to accelerate quantum applications through a prize competition is worth close attention from Taiwan's tech sector.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T01:22:05+08:00",
+      "publishedAt": "2026-12-08T11:00:06-05:00",
       "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "南非資深記者談線上性別騷擾 近半女性記者曾因網路暴力自我審查",
-        "en": "South African Journalist Paula Slier on Online Abuse; Nearly Half of Women Journalists Self-Censor"
+        "zh": "美國NSF推3,300萬美元量子運算大挑戰 聚焦能源、生技、金融應用",
+        "en": "NSF Launches US$33 Million Quantum+X Challenge Targeting Energy, Biotech and Finance"
       },
       "summary": {
-        "zh": "南非記者Paula Slier接受Global Voices專訪，談女性新聞工作者面對的線上性別騷擾與威脅；2026年一份報告指出，45%受訪女性記者與媒體工作者曾因網路暴力在社群媒體上自我審查，高於2020年的30%。",
-        "en": "South African journalist Paula Slier spoke to Global Voices about the gender-based online harassment and threats faced by women journalists. A 2026 report found that 45% of women journalists and media workers surveyed had self-censored on social media because of online violence, up from 30% in 2020."
+        "zh": "美國國家科學基金會（NSF）啟動為期三年、總獎金3,300萬美元的「Quantum+X大研究挑戰」，與8家產業夥伴合作，邀請研究團隊開發能突破古典運算限制的量子演算法，聚焦能源、生物科技與金融服務三大領域，第一階段提案2027年4月截止。",
+        "en": "The US National Science Foundation (NSF) has launched the Quantum+X Grand Research Challenge, a three-year, US$33 million prize competition developed with eight industry partners. It invites research teams to create quantum algorithms that overcome classical computing barriers in three sectors — energy, biotechnology, and financial services and payments — with Phase 1 submissions closing in April 2027."
       },
       "content": {
-        "zh": "擁有超過35年經驗的南非記者Paula Slier在專訪中表示，她2014年在烏克蘭東部拍攝的一張照片曾引來強暴與謀殺威脅，線上騷擾已成為女性記者日常工作的一部分。報導引述聯合國教科文組織與國際記者中心2020年的調查指出，受訪女性記者中近五分之一曾收到性暴力威脅；聯合國婦女署與上述機構2026年的報告則顯示，45%的受訪女性記者與媒體工作者曾因網路暴力在社群媒體上自我審查，比例高於2020年的30%，超過五分之一表示也曾在工作中自我審查。",
-        "en": "Paula Slier, a South African journalist with more than 35 years of experience, said in the interview that a photograph she took in eastern Ukraine in 2014 drew threats of rape and murder, and that online harassment has become part of women journalists' everyday work. The report cited a 2020 survey by UNESCO and the International Center for Journalists in which nearly one in five women journalists surveyed had received threats of sexual violence. A 2026 report by UN Women with UNESCO and the ICFJ found that 45% of women journalists and media workers surveyed had self-censored on social media because of online violence, up from 30% in 2020, and more than one in five reported self-censorship at work."
+        "zh": "NSF表示，Quantum+X旨在縮小量子運算硬體快速進步、與演算法和應用落後之間的落差。競賽分三階段：第一階段選出至多40支團隊、各獲5萬美元，提出針對三大領域的新量子演算法概念；第二階段至多30支團隊各獲20萬美元、再選至多20支團隊各獲50萬美元開發應用；第三階段總額1,500萬美元，首獎一隊500萬美元、二獎三隊各200萬美元、三獎四隊各100萬美元。8家產業夥伴包括生技業的AbbVie與Moderna、能源業的bp與SLB，以及金融業的花旗、摩根大通、Mastercard與Visa，負責協助定義題目與評審標準。競賽已於2026年12月8日開放報名，是NSF「Project Triad」計畫的一環。",
+        "en": "The NSF said Quantum+X is designed to close the gap between rapidly advancing quantum hardware and the algorithms and applications needed to make it useful. The competition has three phases: Phase 1 awards up to 40 teams US$50,000 each for novel quantum algorithm concepts in the three sectors; Phase 2 awards up to 30 teams US$200,000 each, then up to 20 teams US$500,000 each to develop applications; and Phase 3 is a US$15 million final round with one first prize of US$5 million, three second prizes of US$2 million and four third prizes of US$1 million. The eight industry partners — AbbVie and Moderna in biotechnology, bp and SLB in energy, and Citi, JPMorganChase, Mastercard and Visa in financial services and payments — helped define the challenges and will help frame the judging criteria. Registration opened on December 8, 2026, and the challenge forms part of the NSF's Project Triad initiative."
       },
       "source": {
-        "id": "global_voices",
-        "name": "Global Voices",
-        "zh": "全球之聲",
-        "en": "Global Voices",
-        "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
-        "publishedAt": "2027-01-02T01:22:05+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "nsf",
+        "name": "美國國家科學基金會",
+        "zh": "美國國家科學基金會",
+        "en": "U.S. National Science Foundation",
+        "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+        "publishedAt": "2026-12-08T11:00:06-05:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
-        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-        "attribution": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
-        "author": "Guest Contributor"
+        "license": "Source: U.S. National Science Foundation〈NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work〉; summarised by TransBrief, not endorsed by U.S. National Science Foundation",
+        "licenseUrl": "https://www.usa.gov/government-works",
+        "attribution": "Source: U.S. National Science Foundation〈NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work〉; summarised by TransBrief, not endorsed by U.S. National Science Foundation",
+        "author": ""
       },
       "degraded": false,
       "fromStockpile": false,
@@ -741,49 +741,49 @@
     {
       "id": "2027-01-02-14",
       "sourceIndex": 14,
-      "sourceId": "cpsc",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】台灣家長常透過Amazon等跨境電商購買兒童用品，若買到同款睡衣應立即停用並依公告辦理退費；選購兒童睡衣時也可留意是否有阻燃標準標示。",
-        "en": "Indirect impact: Parents in Taiwan often buy children's goods through cross-border platforms such as Amazon. Anyone who bought these pajama sets should stop using them and claim the refund as instructed; when buying children's sleepwear, check for flammability-standard labelling.",
+        "zh": "【間接影響】中東局勢牽動國際油價與航運，台灣能源高度仰賴進口，若區域衝突升高，將透過油價與運價影響台灣物價，英美領袖的外交斡旋動向值得留意。",
+        "en": "Indirect impact: The Middle East situation drives international oil prices and shipping. Taiwan relies heavily on imported energy, so any escalation would feed into domestic prices through oil and freight costs, making UK–US diplomatic moves worth watching.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T00:00:00-05:00",
+      "publishedAt": "2027-01-02T00:00:00+00:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國回收約2,195套Jimonda兒童睡衣 不符阻燃標準有燒傷風險",
-        "en": "US Recalls About 2,195 Jimonda Children's Pajama Sets over Burn Hazard"
+        "zh": "英國首相與川普通話 籲中東避免軍事行動、伊朗重返外交",
+        "en": "UK Prime Minister Speaks with Trump, Urging Alternatives to Military Action in the Middle East"
       },
       "summary": {
-        "zh": "美國消費品安全委員會公布，Jimonda兒童睡衣套裝約2,195套因違反兒童睡衣強制易燃性標準、具燒傷風險而回收；產品於Amazon網站以約15美元販售，消費者應立即停用並聯繫業者全額退費。",
-        "en": "The U.S. Consumer Product Safety Commission announced the recall of about 2,195 Jimonda children's pajama sets because they violate mandatory flammability standards for children's sleepwear and pose a burn hazard. The sets were sold on Amazon for about US$15, and consumers should stop using them and contact the company for a full refund."
+        "zh": "英國首相安迪・伯納姆1月1日晚間與美國總統川普通話，討論中東局勢；伯納姆主張應考慮軍事行動之外的一切替代方案，重申伊朗須進行實質外交，並強調各方保持克制，兩位領袖同意保持密切聯繫。",
+        "en": "Prime Minister Andy Burnham spoke with US President Donald Trump on the evening of January 1 about the situation in the Middle East. Burnham pressed for all alternatives to military action in the region to be considered, reiterated the need for Iran to engage in meaningful diplomacy, and underlined the need for restraint on all sides; the leaders agreed to stay in close touch."
       },
       "content": {
-        "zh": "美國消費品安全委員會（CPSC）2026年12月31日公布回收編號27-164：Jimonda品牌兒童睡衣套裝（長袖上衣與長褲）約2,195套，顏色有粉紅、藍、綠、棕四色，尺寸為7/8歲至12/13歲，領口標籤印有Jimonda字樣與尺寸。該產品違反美國兒童睡衣強制易燃性安全標準，可能造成兒童燒傷甚至死亡的風險，目前尚無受傷通報。產品於2026年5月至11月在Amazon.com販售，售價約15美元，業者為中國泉州King Go服飾有限公司（營業名稱Jimonda）。消費者應立即停止讓兒童穿著，將睡衣剪成兩半並拍照寄至業者信箱Jimonda-Pajamas-recall@outlook.com，即可獲得全額退費。",
-        "en": "The U.S. Consumer Product Safety Commission (CPSC) announced recall 27-164 on December 31, 2026, covering about 2,195 Jimonda children's pajama sets (a long-sleeve top with matching pants) in pink, blue, green and brown, in sizes 7/8 through 12/13 years, with “Jimonda” and the size printed on the neck label. The products violate the mandatory U.S. flammability safety standards for children's sleepwear, posing a risk of serious injury or death to children from burns; no injuries have been reported. They were sold on Amazon.com from May through November 2026 for about US$15 by Quan Zhou King Go Apparels Co., Ltd. of China, doing business as Jimonda. Consumers should stop dressing children in the pajamas immediately, cut the sets in half, and email a photo of the destroyed set to Jimonda-Pajamas-recall@outlook.com to receive a full refund."
+        "zh": "英國唐寧街表示，首相安迪・伯納姆1月1日晚間與美國總統川普通話，討論中東局勢。伯納姆在通話中主張，應考慮以軍事行動之外的一切替代方案處理區域情勢，並重申伊朗必須進行實質外交；他也說明持續衝突對當地與英國國內民眾的影響，強調各方保持克制的必要性。兩位領袖同意就此保持密切聯繫。",
+        "en": "Downing Street said Prime Minister Andy Burnham spoke with US President Donald Trump on the evening of January 1 to discuss the situation in the Middle East. During the call, Burnham pressed for all alternatives to military action in the region to be considered and reiterated the need for Iran to engage in meaningful diplomacy. He also outlined how the ongoing conflict is affecting people both in the region and at home, and underlined the need for restraint on all sides. The two leaders agreed to stay in close touch."
       },
       "source": {
-        "id": "cpsc",
-        "name": "美國消費品安全委員會",
-        "zh": "美國消費品安全委員會",
-        "en": "U.S. Consumer Product Safety Commission",
-        "url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
-        "publishedAt": "2026-12-31T00:00:00-05:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+        "publishedAt": "2027-01-02T00:00:00+00:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "Source: U.S. Consumer Product Safety Commission〈Jimonda Recalls Children's Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children's Sleepwear〉(Recall 27-164); summarised by TransBrief",
-        "licenseUrl": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
-        "attribution": "Source: U.S. Consumer Product Safety Commission〈Jimonda Recalls Children's Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children's Sleepwear〉(Recall 27-164); summarised by TransBrief",
+        "license": "Source: GOV.UK〈PM call with President Trump of the United States: 1 January 2027〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈PM call with President Trump of the United States: 1 January 2027〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
       "degraded": false,
@@ -799,49 +799,49 @@
     {
       "id": "2027-01-02-1",
       "sourceIndex": 1,
-      "sourceId": "cwa",
+      "sourceId": "motc",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/FIFOWS.html",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
       "zone": "taiwan",
-      "importance": 5,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】低溫直接影響台灣民眾的健康與日常作息，年長者與心血管疾病患者需特別注意保暖，農漁業也需防範寒害。",
-        "en": "Local impact: The cold directly affects health and daily routines in Taiwan. Older people and those with cardiovascular conditions should take extra care to stay warm, and farms and fisheries should guard against cold damage.",
+        "zh": "【在地影響】今天是連假第二天，國道車流仍高於平日，出遊與返鄉民眾出發前應先查詢即時路況，避開封閉匝道與高乘載管制時段。",
+        "en": "Local impact: On the second day of the New Year holiday, freeway traffic remains above weekday levels. Travellers should check live road conditions before setting out and avoid closed ramps and high-occupancy control hours.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T06:29:00+08:00",
+      "publishedAt": "2027-01-02T08:00:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "強烈冷氣團南下 氣象署發布9縣市低溫特報",
-        "en": "Strong Cold Air Mass Brings Low-Temperature Advisory for 9 Counties and Cities"
+        "zh": "元旦連假第二天 國道預估車流量104百萬車公里",
+        "en": "Second Day of New Year Holiday: Freeway Traffic Forecast at 104 Million Vehicle-Kilometres"
       },
       "summary": {
-        "zh": "中央氣象署發布低溫特報，新北、臺北、桃園、新竹縣、宜蘭亮橙色燈號，基隆、苗栗、嘉義市、金門為黃色燈號；今晨新北石碇測得9.1度，提醒民眾注意保暖。",
-        "en": "The Central Weather Administration has issued a low-temperature advisory: New Taipei, Taipei, Taoyuan, Hsinchu County and Yilan are under an orange alert, while Keelung, Miaoli, Chiayi City and Kinmen are under a yellow alert. Shiding in New Taipei recorded 9.1°C this morning, and the public is reminded to keep warm."
+        "zh": "交通部高速公路局表示，昨日（1月1日）全日交通量為103.4百萬車公里，為平日年平均的1.1倍；今日預估交通量104百萬車公里，國5石碇、坪林南向入口上午封閉，下午國5北向入口實施高乘載管制。",
+        "en": "The Freeway Bureau said total traffic volume on January 1 reached 103.4 million vehicle-kilometres, 1.1 times the weekday annual average, and forecast 104 million vehicle-kilometres for today. The southbound entrances at Shiding and Pinglin on National Freeway No. 5 are closed this morning, and high-occupancy controls apply to northbound entrances of Freeway No. 5 this afternoon."
       },
       "content": {
-        "zh": "受強烈大陸冷氣團影響，中央氣象署1月2日發布低溫特報。新北市、臺北市、桃園市、新竹縣與宜蘭縣亮起橙色燈號，有持續10度左右或以下氣溫發生的機率；基隆市、苗栗縣、嘉義市與金門縣為黃色燈號，有10度以下氣溫發生的機率，特報有效至今日晚間。今晨最低溫出現在新北市石碇，凌晨3時測得9.1度，連江縣（馬祖）為8.7度。氣象署並提醒，1月6日至8日將有另一波更強的冷空氣南下，7日、8日最冷，不排除達到寒流等級，民眾可提前準備禦寒衣物與保暖設備。",
-        "en": "Under the influence of a strong continental cold air mass, the Central Weather Administration issued a low-temperature advisory on January 2. New Taipei City, Taipei City, Taoyuan City, Hsinchu County and Yilan County are under an orange alert, meaning temperatures of around 10°C or below may persist; Keelung City, Miaoli County, Chiayi City and Kinmen County are under a yellow alert for temperatures below 10°C. The advisory remains in effect through tonight. The lowest temperature this morning was 9.1°C, recorded in Shiding, New Taipei, at 3 a.m.; Lienchiang County (Matsu) recorded 8.7°C. The administration also noted that another, stronger wave of cold air will move south from January 6 to 8, with the coldest weather on January 7 and 8, possibly reaching cold-wave level, and advised the public to prepare warm clothing and heating equipment in advance."
+        "zh": "交通部高速公路局發布元旦連續假期疏導新聞稿指出，昨日全日交通量為103.4百萬車公里，為平日年平均93百萬車公里的1.1倍，其中國道5號交通量3.3百萬車公里，為平日年平均2.6百萬車公里的1.3倍；昨日除國道6號西向東草屯休息站至霧峰系統、國道5號北向宜蘭至坪林路段分別於19時、22時紓解外，其餘路段行車大致順暢。今日凌晨0至5時平均交通量為4.1百萬車公里，截至上午7時交通量為7.2百萬車公里，預估今日交通量為104百萬車公里。今日疏導措施包括：5至12時封閉國5石碇及坪林南向入口、12至21時封閉國1虎尾北向入口、13至18時國5蘇澳、羅東、宜蘭及頭城北向入口高乘載管制，另有單一費率、國3新竹系統至燕巢系統單一費率再8折收費、開放路肩與匝道儀控等措施。",
+        "en": "The Freeway Bureau reported that total traffic on January 1 was 103.4 million vehicle-kilometres, 1.1 times the weekday annual average of 93 million, while National Freeway No. 5 carried 3.3 million vehicle-kilometres, 1.3 times its weekday average of 2.6 million. Apart from congestion on Freeway No. 6 west-to-east between the Caotun rest area and the Wufeng system, which eased at 7 p.m., and on the northbound Yilan–Pinglin section of Freeway No. 5, which eased at 10 p.m., traffic flowed smoothly elsewhere. Average volume between midnight and 5 a.m. today was 4.1 million vehicle-kilometres, volume had reached 7.2 million vehicle-kilometres by 7 a.m., and the day's total is forecast at 104 million vehicle-kilometres. Today's measures include closing the Shiding and Pinglin southbound entrances on Freeway No. 5 from 5 a.m. to noon, closing the Huwei northbound entrance on Freeway No. 1 from noon to 9 p.m., high-occupancy controls at the Su'ao, Luodong, Yilan and Toucheng northbound entrances of Freeway No. 5 from 1 p.m. to 6 p.m., a flat toll rate, a further 20% discount on the flat rate between the Hsinchu and Yanchao systems on Freeway No. 3, open shoulders and ramp metering."
       },
       "source": {
-        "id": "cwa",
-        "name": "中央氣象署",
-        "zh": "中央氣象署",
-        "en": "中央氣象署",
-        "url": "https://www.cwa.gov.tw/V8/C/P/Warning/FIFOWS.html",
-        "publishedAt": "2027-01-02T06:29:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
+        "publishedAt": "2027-01-02T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：中央氣象署（2027）〈低溫特報〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿（116年1月2日8時）〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：中央氣象署（2027）〈低溫特報〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿（116年1月2日8時）〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -855,49 +855,49 @@
     {
       "id": "2027-01-02-2",
       "sourceIndex": 2,
-      "sourceId": "cwa",
+      "sourceId": "mohw",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/imgslimit/2027010204493149",
+      "url": "https://www.mohw.gov.tw/cp-16-88972-1.html",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】震度雖小，但提醒民眾平時備妥防災用品，並確認家中大型家具固定與緊急避難路線。",
-        "en": "Local impact: Although the shaking was minor, it is a reminder to keep emergency supplies ready, secure large furniture at home, and know the nearest evacuation routes.",
+        "zh": "【在地影響】診察費調升攸關醫院與診所的醫師人力留任，影響民眾就醫的可近性與等候時間，是全民健保財務分配的直接變化。",
+        "en": "Local impact: Higher consultation fees affect hospitals' and clinics' ability to retain physicians, which bears directly on how easily people in Taiwan can see a doctor and how long they wait.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T04:49:31+08:00",
+      "publishedAt": "2027-01-01T09:10:00+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "花蓮外海清晨規模4.9地震 最大震度2級",
-        "en": "Magnitude 4.9 Earthquake off Hualien Before Dawn, Maximum Intensity 2"
+        "zh": "健保元旦起挹注102.6億元 調升全國醫師診察費",
+        "en": "NHI Adds NT$10.26 Billion to Raise Physicians' Consultation Fees from January 1"
       },
       "summary": {
-        "zh": "1月2日凌晨4時49分，花蓮縣政府東北東方90.7公里的臺灣東部海域發生芮氏規模4.9地震，深度47.1公里，全臺13縣市有感，最大震度2級。",
-        "en": "At 4:49 a.m. on January 2, a magnitude 4.9 earthquake struck the sea off eastern Taiwan, 90.7 km east-northeast of the Hualien County Hall, at a depth of 47.1 km. It was felt in 13 counties and cities, with a maximum intensity of 2."
+        "zh": "衛生福利部中央健康保險署表示，自2027年1月1日起挹注102.6億元，調升全國醫師診察費；2026年已先調整六大面向、共挹注100億元，盼合理反映醫療成本與臨床人員辛勞。",
+        "en": "The National Health Insurance Administration said that from January 1, 2027 it is adding NT$10.26 billion to raise physicians' consultation fees nationwide. In 2026 it had already adjusted payments across six major areas totalling NT$10 billion, aiming to reflect medical costs and the workload of clinical staff more fairly."
       },
       "content": {
-        "zh": "中央氣象署地震測報中心報告，這起編號001號顯著有感地震發生於1月2日凌晨4時49分31秒，震央位於北緯24.19度、東經122.49度，即花蓮縣政府東北東方90.7公里的臺灣東部海域，地震深度47.1公里，芮氏規模4.9。各地最大震度：花蓮縣鹽寮、西寶與雲林縣斗六為2級，臺東縣、宜蘭縣、新北市、桃園市、臺中市、南投縣、彰化縣、嘉義縣、嘉義市、臺南市與高雄市為1級。目前未傳出災情。",
-        "en": "The Central Weather Administration's Seismological Center reported that the earthquake, catalogued as report No. 001, occurred at 4:49:31 a.m. on January 2. Its epicenter was at 24.19°N, 122.49°E — in the sea off eastern Taiwan, 90.7 km east-northeast of the Hualien County Hall — at a depth of 47.1 km, with a magnitude of 4.9. The maximum recorded intensities were 2 in Yanliao and Xibao in Hualien County and in Douliu, Yunlin County, and 1 in Taitung County, Yilan County, New Taipei City, Taoyuan City, Taichung City, Nantou County, Changhua County, Chiayi County, Chiayi City, Tainan City and Kaohsiung City. No damage has been reported."
+        "zh": "健保署表示，為合理反映醫療成本及臨床人員辛勞，循「不同工不同酬」精神，逐步調整以醫事人力為主、人力流失科別的支付標準。2026年已調整六大面向共挹注100億元，包括提升胸腔重症等內科系支付11.5億元、重大手術等外科系24.5億元、急重症支付19.5億元、生產支付17.7億元、兒童重症4.9億元及住院護理費21.4億元；以相對複雜的Whipple氏胰十二指腸切除術為例，支付點數由105,371點調升為206,610至268,593點，調升2至2.5倍。2027年1月1日起再挹注102.6億元，全面調升醫師診察費。",
+        "en": "The NHIA said that, following the principle of different pay for different work, it has been adjusting payment standards for labour-intensive services and specialties losing staff, so as to reflect medical costs and clinical workload more fairly. In 2026 it adjusted six major areas with NT$10 billion in total: NT$1.15 billion for internal-medicine services such as thoracic critical care, NT$2.45 billion for major surgery and other surgical services, NT$1.95 billion for emergency and critical care, NT$1.77 billion for childbirth, NT$0.49 billion for paediatric critical care, and NT$2.14 billion for inpatient nursing fees. For the complex Whipple pancreaticoduodenectomy, for example, the payment rose from 105,371 points to between 206,610 and 268,593 points, an increase of two to two-and-a-half times. From January 1, 2027, a further NT$10.26 billion raises physicians' consultation fees across the board."
       },
       "source": {
-        "id": "cwa",
-        "name": "中央氣象署",
-        "zh": "中央氣象署",
-        "en": "中央氣象署",
-        "url": "https://scweb.cwa.gov.tw/zh-tw/earthquake/imgslimit/2027010204493149",
-        "publishedAt": "2027-01-02T04:49:31+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "mohw",
+        "name": "衛生福利部",
+        "zh": "衛生福利部",
+        "en": "衛生福利部",
+        "url": "https://www.mohw.gov.tw/cp-16-88972-1.html",
+        "publishedAt": "2027-01-01T09:10:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：中央氣象署（2027）〈第001號顯著有感地震報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：衛生福利部（2027）〈健保挹注103億調升醫師診察費〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：中央氣象署（2027）〈第001號顯著有感地震報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：衛生福利部（2027）〈健保挹注103億調升醫師診察費〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -911,49 +911,49 @@
     {
       "id": "2027-01-02-3",
       "sourceIndex": 3,
-      "sourceId": "tw_ey",
+      "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/58a12669-14a5-4ff4-afac-9edda9b431d8",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10372",
       "zone": "taiwan",
-      "importance": 4,
+      "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】MyData串連多項政府服務，個資外洩可能被用於詐騙，民眾應留意自稱政府機關的來電與訊息，並可主動查詢個人資料使用紀錄。",
-        "en": "Local impact: MyData connects many government services, and leaked personal data can be used for fraud. Be wary of calls and messages claiming to be from government agencies, and consider checking your own data-access records.",
+        "zh": "【在地影響】老農津貼差額已直接匯入老年農民的原請領帳戶，家中長輩若符合資格，刷存摺即可確認，不必另外申請。",
+        "en": "Local impact: The allowance top-up has been deposited directly into eligible older farmers' original payment accounts. Families can simply check the passbook to confirm; no separate application is needed.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T18:01:00+08:00",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
       "category": {
-        "zh": "科技與供應鏈",
-        "en": "Tech & supply chains"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "MyData驗證遭AI工具繞過釀個資外洩 行政院啟動三大緊急應變",
-        "en": "Hackers Used AI Tools to Bypass MyData Verification; Executive Yuan Launches Emergency Response"
+        "zh": "老農津貼5個月調增差額已入帳 每筆1,890元",
+        "en": "Five Months of Elderly Farmers' Allowance Top-Up Deposited, NT$1,890 per Month"
       },
       "summary": {
-        "zh": "行政院表示，駭客運用AI工具繞過MyData平臺身分驗證機制，造成大量民眾個資外洩，戶政系統本身未遭駭入；數位發展部已公開致歉，行政院啟動損害控制、依法通知當事人與國安單位協助調查三大緊急應變作為。",
-        "en": "The Executive Yuan said hackers used AI tools to bypass the identity verification mechanism of the MyData platform, resulting in a large-scale leak of personal data. The household-registration system itself was not hacked. The Ministry of Digital Affairs has apologised publicly, and the Executive Yuan has launched three emergency measures: damage control, notifying affected parties as required by law, and assistance from national-security agencies in the investigation."
+        "zh": "農業部表示，老農津貼自2026年7月起調增發放額度至每月1萬元，7月至11月共5個月的調增差額，已由勞保局於12月28日至30日分批按月逐筆撥入原請領帳戶，全數撥付完成，每筆1,890元、合計9,450元。",
+        "en": "The Ministry of Agriculture said the elderly farmers' allowance was raised to NT$10,000 per month from July 2026, and the top-up difference for the five months from July to November has been fully deposited by the Bureau of Labor Insurance into recipients' original accounts in monthly instalments between December 28 and 30, at NT$1,890 per month, totalling NT$9,450."
       },
       "content": {
-        "zh": "行政院2026年12月31日說明，近期駭客運用AI工具繞過MyData平臺的身分驗證機制，取得大量民眾個人資料。政府澄清，戶政系統本身並未遭到駭入，數位發展部已就此事公開致歉。行政院提出三大緊急應變作為：第一，損害控制，防堵外洩範圍擴大；第二，依個人資料保護法第12條規定通知當事人；第三，請國安單位協助調查。院長卓榮泰並提出三項要求：全面檢視各機關資安防護、導入零信任架構；以最安全的方式通知受影響民眾，內政部將協助數位發展部通知45萬戶受影響家戶；落實資料最小化原則，非必要不蒐集、不留存民眾個資。",
-        "en": "The Executive Yuan explained on December 31, 2026, that hackers had recently used AI tools to bypass the identity verification mechanism of the MyData platform and obtain a large amount of citizens' personal data. The government clarified that the household-registration system itself had not been hacked, and the Ministry of Digital Affairs has apologised publicly. The Executive Yuan announced three emergency measures: first, damage control to stop the leak from spreading; second, notifying the parties concerned in accordance with Article 12 of the Personal Data Protection Act; and third, asking national-security agencies to assist with the investigation. Premier Cho Jung-tai also set out three requirements: a full review of government agencies' information-security defences with a zero-trust architecture; notifying affected citizens by the safest means, with the Ministry of the Interior assisting the Ministry of Digital Affairs to notify 450,000 affected households; and enforcing data minimisation, so that personal data is not collected or retained unless necessary."
+        "zh": "農業部表示，為落實照顧老年農民生活、保障其經濟安全，老農津貼自2026年7月起調增發放額度至1萬元。針對2026年7月至11月共5個月的調增差額，勞動部勞工保險局已於12月28日至30日分3日、按月逐筆撥入老年農民原請領帳戶，目前已全數撥付完成：7月、8月差額於12月28日入帳，9月、10月差額於12月29日入帳，11月差額於12月30日入帳，每筆1,890元，5個月合計9,450元，實際入帳金額與筆數依各月份符合請領資格情形而定。凡符合請領資格者，款項均直接匯入原請領津貼的金融機構帳戶，毋須另外提出申請；農業部也提醒農民朋友刷存摺確認入帳，近日氣溫偏低，外出時務必做好保暖。",
+        "en": "The Ministry of Agriculture said that to support older farmers' livelihoods and economic security, the elderly farmers' allowance was raised to NT$10,000 per month from July 2026. For the five months from July to November 2026, the Bureau of Labor Insurance deposited the top-up difference into recipients' original accounts month by month over three days, December 28 to 30, and payment is now complete: the July and August differences arrived on December 28, September and October on December 29, and November on December 30, at NT$1,890 per month and NT$9,450 in total, with the actual amounts depending on eligibility in each month. Eligible recipients receive the money directly in the account used for the allowance, with no separate application required. The ministry reminded farmers to check their passbooks to confirm the deposits and to keep warm when going out in the current cold weather."
       },
       "source": {
-        "id": "tw_ey",
-        "name": "行政院",
-        "zh": "行政院",
-        "en": "Executive Yuan",
-        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/58a12669-14a5-4ff4-afac-9edda9b431d8",
-        "publishedAt": "2026-12-31T18:01:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "農業部",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10372",
+        "publishedAt": "2026-12-31T00:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：行政院（2026）〈行政院會通過「因應MyData資料外洩事件」報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：農業部（2026）〈老農津貼115年7至11月調增差額已入帳〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：行政院（2026）〈行政院會通過「因應MyData資料外洩事件」報告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：農業部（2026）〈老農津貼115年7至11月調增差額已入帳〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -967,49 +967,49 @@
     {
       "id": "2027-01-02-4",
       "sourceIndex": 4,
-      "sourceId": "mol",
+      "sourceId": "mof",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mol.gov.tw/1607/1632/1633/103009/",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】新制降低企業辦理托育的成本，有助增加職場托兒供給，家有幼兒的上班族父母可留意任職企業是否申請。",
-        "en": "Local impact: The scheme lowers the cost for companies to provide childcare, which should increase workplace childcare supply. Working parents of young children can check whether their employer applies.",
+        "zh": "【在地影響】在新加坡經商、提供服務或投資的台灣企業與個人，自今年起適用新約的減免與認定規則，申報前應確認常設機構與稅額扣抵的新門檻。",
+        "en": "Local impact: Taiwanese companies and individuals doing business, providing services or investing in Singapore are subject to the new treaty's relief and recognition rules from this year, and should check the new permanent-establishment and tax-credit thresholds before filing.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "publishedAt": "2026-12-30T08:00:00+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "企業辦托兒費用可加倍減稅 勞動部加碼補助元旦上路",
-        "en": "Employers Get a 200% Tax Deduction for Childcare Spending as Labor Ministry Raises Subsidies"
+        "zh": "臺星租稅協定新約元旦起適用 增訂服務常設機構規定",
+        "en": "New Taiwan–Singapore Tax Treaty Applies from January 1, Adding Service Permanent Establishment Rules"
       },
       "summary": {
-        "zh": "勞動部宣布，雇主設置托兒設施或提供托兒措施的支出，可按200%自所得額減除；托兒設施補助上限提高至每年150萬元，托育人員補助每人每月最高6,000元，新制自2027年1月1日起實施。",
-        "en": "The Ministry of Labor announced that employers' spending on childcare facilities or childcare measures can be deducted from taxable income at 200% of the amount spent. The annual subsidy cap for childcare facilities rises to NT$1.5 million, and the subsidy for childcare staff rises to up to NT$6,000 per person per month. The new scheme took effect on January 1, 2027."
+        "zh": "財政部表示，我國與新加坡所得稅協定新約已於2026年2月13日生效，自2027年1月1日起適用，取代1981年簽署的舊約；新約修正工程常設機構門檻並增訂服務常設機構規定，間接稅額扣抵僅適用2027至2029年度申報案件。",
+        "en": "The Ministry of Finance said the new income tax agreement between Taiwan and Singapore entered into force on February 13, 2026 and applies from January 1, 2027, replacing the agreement signed in 1981. The new treaty revises the construction permanent-establishment threshold, adds service permanent-establishment rules, and limits the indirect tax credit and deemed-paid credit to filings for the 2027–2029 tax years."
       },
       "content": {
-        "zh": "勞動部表示，依性別平等工作法第23條之1，雇主設置員工托兒設施或提供適當托兒措施的費用，在減除政府補助後，可按支出金額的200%自當年度所得額中減除，但不得與其他租稅優惠重複適用。補助同步加碼：托兒設施補助每年最高150萬元；托育人員人事費補助每人每月最高6,000元、每年最高7萬2,000元，最多補助10人；新增專任護理、廚工與行政人員補助，每人每月6,000元、每年最高7萬2,000元，每類最多1人、合計最多3人。2027年第一期受理申請期間為1月1日至3月31日，新制自2027年1月1日起實施。",
-        "en": "The Ministry of Labor said that under Article 23-1 of the Act of Gender Equality in Employment, the cost to an employer of setting up employee childcare facilities or providing suitable childcare measures may, after subtracting government subsidies, be deducted from that year's taxable income at 200% of the amount spent, and cannot be combined with other tax incentives. Subsidies are also increased: facility subsidies of up to NT$1.5 million per year; personnel subsidies for childcare staff of up to NT$6,000 per person per month and NT$72,000 per year, for up to 10 people; and a new subsidy for dedicated nursing, kitchen and administrative staff of NT$6,000 per person per month and up to NT$72,000 per year, for at most one person per type and three people in total. The first application window in 2027 runs from January 1 to March 31, and the new scheme took effect on January 1, 2027."
+        "zh": "財政部表示，為接軌國際租稅制度並因應臺星經貿關係發展，我國與新加坡所得稅協定新約於2026年2月13日生效，自2027年1月1日起適用，舊約就新約涵蓋案件不再適用；2027年1月1日以後的所得，納稅義務人得依新約申請減免。新約修正第5條常設機構規定，調整工程常設機構門檻並增訂服務常設機構：新加坡企業在我國境內從事工程或提供服務、跨越新舊約適用期間者，放寬以全部工程或服務期間依新約門檻認定是否構成常設機構。第8條增訂新加坡企業從事國際海空運輸的利潤、包括與營運資金有關的利息得併同免稅；現行海運最低營運資金為新臺幣1,200萬元、空運為0元。第23條的間接稅額扣抵與視同已納稅額扣抵，僅適用於2027年度至2029年度所得稅申報案件，我國營利事業適用受控外國企業（CFC）制度者亦同。",
+        "en": "The Ministry of Finance said that to align with international tax practice and reflect growing Taiwan–Singapore economic ties, the new income tax agreement with Singapore entered into force on February 13, 2026 and applies from January 1, 2027; the old agreement no longer applies to matters covered by the new one, and income arising on or after January 1, 2027 may claim relief under the new treaty. Article 5 on permanent establishments was revised: the construction threshold was adjusted and service permanent establishments were added, and for Singapore enterprises carrying out construction or services in Taiwan spanning the changeover, the entire project or service period may be assessed against the new thresholds. Under Article 8, profits of a Singapore enterprise from international shipping and air transport, including interest on related operating funds, are exempt; the current minimum operating capital is NT$12 million for shipping and zero for aviation. The indirect tax credit and deemed-paid credit under Article 23 apply only to income tax filings for 2027 to 2029, including Taiwanese companies under the controlled foreign company (CFC) rules."
       },
       "source": {
-        "id": "mol",
-        "name": "勞動部",
-        "zh": "勞動部",
-        "en": "Ministry of Labor",
-        "url": "https://www.mol.gov.tw/1607/1632/1633/103009/",
-        "publishedAt": "2027-01-01T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=feca44a12d294e32bd94cfd071fb92ad",
+        "publishedAt": "2026-12-30T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：勞動部（2027）〈企業設置員工托兒設施或提供托兒措施 申報綜所稅費用加倍減除 勞動部並加碼補助〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：勞動部（2027）〈企業設置員工托兒設施或提供托兒措施 申報綜所稅費用加倍減除 勞動部並加碼補助〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：財政部（2026）〈臺新租稅協定新約將自116年1月1日起適用〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1023,49 +1023,49 @@
     {
       "id": "2027-01-02-5",
       "sourceIndex": 5,
-      "sourceId": "cdc",
+      "sourceId": "moa",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.cdc.gov.tw/Bulletin/Detail/M9YlK0mFInqXR3PLsxOxUw?typeid=9",
+      "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10370",
       "zone": "taiwan",
       "importance": 3,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】35歲以下民眾可多利用免費匿名篩檢，早期發現、早期治療，也能避免傳染給伴侶。",
-        "en": "Local impact: People aged 35 and under can make use of free anonymous screening: early detection means early treatment and prevents transmission to partners.",
+        "zh": "【在地影響】水稻收入保險穩定稻農收入與稻米供給，基本型免繳保費、申報種稻即完成投保，稻農只需在3月底前確認加強型是否加保。",
+        "en": "Local impact: Rice income insurance stabilises farm income and rice supply. The basic plan is premium-free and enrolment is completed when farmers file their rice-planting declaration; farmers only need to decide by the end of March whether to add the enhanced plan.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "免費匿名梅毒快篩擴大至35歲以下 全臺113家院所提供",
-        "en": "Free Anonymous Syphilis Rapid Screening Expanded to Age 35 and Under at 113 Sites"
+        "zh": "水稻收入保險116年1期作開賣 累計理賠約27.6億元",
+        "en": "Rice Income Insurance for the First 2027 Crop Opens; NT$2.76 Billion Paid Out So Far"
       },
       "summary": {
-        "zh": "疾病管制署宣布，2027年1月1日起免費匿名梅毒快速篩檢對象由24歲以下擴大至35歲以下（或學生），服務院所由80家增至113家，30分鐘可知結果，初步陽性者另有部分負擔與掛號費補助。",
-        "en": "The Taiwan Centers for Disease Control announced that from January 1, 2027, free anonymous syphilis rapid screening is expanded from people aged 24 and under to those aged 35 and under (or students). Service sites increase from 80 to 113, results are available within 30 minutes, and people with a preliminary positive result receive subsidies for the referral copayment and registration fee."
+        "zh": "農業部表示，116年1期作水稻收入保險投保期間自2027年1月1日至3月31日；自2022年開辦以來，累計已有15.1萬位農民獲理賠約27.6億元，基本型由農業部全額補助保費，農民申報種稻即完成投保。",
+        "en": "The Ministry of Agriculture said enrolment for rice income insurance for the first crop of 2027 runs from January 1 to March 31, 2027. Since the scheme began in 2022, about 151,000 farmers have received payouts totalling roughly NT$2.76 billion. Premiums for the basic plan are fully subsidised by the ministry, and farmers are enrolled when they file their rice-planting declaration."
       },
       "content": {
-        "zh": "疾管署統計，2026年1至11月全國梅毒新增通報9,208例，較2025年同期9,078例增加1.4%；愛滋感染新增815例，較2025年同期810例增加0.6%。梅毒感染者中約46%為35歲以下族群。為鼓勵年輕族群篩檢，疾管署自2027年1月1日起將免費匿名梅毒快速篩檢對象擴大至35歲以下（或學生），提供服務的院所由80家增加至113家，檢驗約30分鐘可得知結果；若初步篩檢為陽性，接受轉介確診者可獲部分負擔及掛號費補助。全臺並有13家醫院提供匿名性傳染病諮詢服務。",
-        "en": "According to the Taiwan Centers for Disease Control, 9,208 new syphilis cases were reported nationwide from January to November 2026, up 1.4% from 9,078 in the same period of 2025, while new HIV infections numbered 815, up 0.6% from 810. About 46% of syphilis infections are in the group aged 35 and under. To encourage screening among younger people, the agency expanded free anonymous syphilis rapid screening from January 1, 2027, to those aged 35 and under (or students), increased service sites from 80 to 113, and provides results in about 30 minutes; people whose preliminary screening is positive and who accept referral for confirmatory testing receive subsidies for the copayment and registration fee. Thirteen hospitals nationwide also offer anonymous consultation services for sexually transmitted infections."
+        "zh": "農業部表示，為提高稻米產業競爭力、穩定農民收入，水稻收入保險自2022年開辦，保障範圍涵蓋天災、疫病及蟲害；面對極端氣候加劇與稻熱病等病蟲害挑戰，自開辦至2026年1期作，累計已有15.1萬位農民獲理賠約27.6億元。116年1期作投保期間為2027年1月1日至3月31日。水稻收入保險分為基本型與加強型：基本型為全面納保項目，農民無須繳納保險費、由農業部全額補助，理賠金額與農業天然災害救助辦法的稻米救助額度一致，農民於申報種稻時填繳申報書即完成投保；加強型則於鄉鎮產量減產超過5%（1期作）時啟動理賠。農業部請農友把握時間投保，詳情可向當地農會洽詢。",
+        "en": "The Ministry of Agriculture said rice income insurance, launched in 2022 to raise the competitiveness of the rice industry and stabilise farm income, covers natural disasters, crop diseases and pests. Amid intensifying extreme weather and outbreaks such as rice blast, about 151,000 farmers had received payouts totalling roughly NT$2.76 billion from the scheme's launch through the first crop of 2026. Enrolment for the first crop of 2027 runs from January 1 to March 31, 2027. The insurance has two tiers: the basic plan covers all rice farmers, requires no premium from farmers as the ministry pays it in full, pays out at the same level as rice relief under the agricultural natural disaster relief rules, and enrolment is completed when farmers submit their rice-planting declaration; the enhanced plan pays out when a township's yield falls by more than 5 percent for the first crop. The ministry urged farmers to enrol in time and to contact their local farmers' associations for details."
       },
       "source": {
-        "id": "cdc",
-        "name": "疾病管制署",
-        "zh": "疾病管制署",
-        "en": "疾病管制署",
-        "url": "https://www.cdc.gov.tw/Bulletin/Detail/M9YlK0mFInqXR3PLsxOxUw?typeid=9",
-        "publishedAt": "2027-01-01T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "moa",
+        "name": "農業部",
+        "zh": "農業部",
+        "en": "農業部",
+        "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10370",
+        "publishedAt": "2026-12-29T00:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：疾病管制署（2027）〈115年起梅毒快速篩檢服務對象擴大至35歲以下，服務院所增至113家〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：農業部（2026）〈116年1期水稻收入保險開始銷售〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：疾病管制署（2027）〈115年起梅毒快速篩檢服務對象擴大至35歲以下，服務院所增至113家〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：農業部（2026）〈116年1期水稻收入保險開始銷售〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1079,49 +1079,49 @@
     {
       "id": "2027-01-02-6",
       "sourceIndex": 6,
-      "sourceId": "moea",
+      "sourceId": "mof",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124991",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=771078564ad146b3a4cff50e48367189",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 4,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】桶裝瓦斯是許多家庭與小吃店的主要燃料，價格凍漲有助穩定民生開銷。",
-        "en": "Local impact: Bottled gas is the main fuel for many households and small food stalls, so holding its price steady helps keep everyday living costs stable.",
+        "zh": "【在地影響】非洲豬瘟一旦入侵，將直接衝擊國內養豬產業與豬肉價格；連假出國返台的民眾切勿攜帶肉製品，首次違規即罰20萬元。",
+        "en": "Local impact: An incursion of African swine fever would directly hit Taiwan's pig industry and pork prices. Travellers returning from holiday trips must not bring meat products back; a first offence draws a NT$200,000 fine.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "publishedAt": "2026-12-31T08:00:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "1月桶裝瓦斯不調價 中油累計吸收金額逾184億元",
-        "en": "January LPG Prices Unchanged; CPC's Cumulative Absorption Tops NT$18.4 Billion"
+        "zh": "臺北關去年查獲255件違規豬肉製品 約9成來自疫區",
+        "en": "Taipei Customs Seized 255 Illegal Pork Shipments Last Year, About 90% from ASF-Affected Areas"
       },
       "summary": {
-        "zh": "經濟部表示，中油自1月2日零時起，1月份家用液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷及車用液化石油氣價格皆不調整。",
-        "en": "The Ministry of Economic Affairs said that from midnight on January 2, CPC Corporation will leave January prices unchanged for household liquefied petroleum gas (bottled gas), industrial propane, butane, mixed propane-butane and vehicle LPG."
+        "zh": "財政部關務署臺北關統計，2026年1月至10月在桃園國際機場查獲入境旅客違規攜帶豬肉製品255件、總重量約212公斤，約9成來自非洲豬瘟疫區、主要來源國為中國大陸；自疫區違規攜帶者首次查獲罰20萬元、再犯罰100萬元。",
+        "en": "Taipei Customs reported that from January to October 2026 it seized 255 cases of pork products illegally carried by arriving passengers at Taoyuan International Airport, totalling about 212 kilograms. About 90 percent came from African swine fever-affected areas, mainly China. Carrying pork products from an affected area draws a fine of NT$200,000 for a first offence and NT$1 million for a repeat offence."
       },
       "content": {
-        "zh": "經濟部轉述中油說明，液化石油氣價格每月檢討調整，本次因價格未達調整標準，1月份家用液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷與車用液化石油氣價格皆不調整，自1月2日零時起實施。中油為配合政府穩定物價，長期吸收液化石油氣成本，115年度累計吸收金額預估超過新臺幣184億元，目前國內液化石油氣價格仍低於成本，也維持亞洲鄰近國家最低價，吸收差額由中油負擔。",
-        "en": "The ministry relayed CPC's explanation that LPG prices are reviewed monthly, and that this time the price did not reach the adjustment threshold, so January prices for household LPG (bottled gas), industrial propane, butane, mixed propane-butane and vehicle LPG all remain unchanged, effective from midnight on January 2. To support the government's price-stability policy, CPC has long absorbed LPG costs; its cumulative absorption for ROC year 115 is estimated at over NT$18.4 billion. Domestic LPG prices remain below cost and the lowest among neighbouring Asian countries, with the shortfall borne by CPC."
+        "zh": "財政部關務署表示，為防範非洲豬瘟經由旅客違規攜帶豬肉製品傳入國內，臺北關持續加強入境旅客行李查驗，運用風險管理機制，結合X光儀檢設備與人工查驗，並與農業部動植物防疫檢疫署密切合作。依臺北關統計，2026年1月至10月，桃園國際機場共查獲入境旅客違規攜帶豬肉製品255件、總重量約212公斤，其中來自非洲豬瘟疫區案件約占9成，主要來源國為中國大陸。常見違規肉製品包括肉乾、肉腸、火腿、肉鬆蛋捲、含肉糕餅及各類可能含有豬肉成分的加工食品。旅客若自非洲豬瘟疫區違規攜帶豬肉製品入境，首次查獲處新臺幣20萬元罰鍰，再次違規提高至100萬元；海關提醒旅客選購伴手禮時留意食品成分與檢疫規定，入境前如持有不得攜帶的肉製品，應於通關前主動丟棄至農畜產品棄置箱。",
+        "en": "The Customs Administration said that to keep African swine fever out of Taiwan, Taipei Customs has stepped up inspections of arriving passengers' luggage at Taoyuan International Airport, using risk-management screening, X-ray equipment and manual checks in close cooperation with the Animal and Plant Health Inspection Agency. From January to October 2026, officers seized 255 cases of illegally carried pork products weighing about 212 kilograms in total; about 90 percent came from ASF-affected areas, mainly China. Common items include dried meat, sausages, ham, pork-floss egg rolls, pastries containing meat and other processed foods that may contain pork. Travellers who illegally bring pork products from an affected area face a fine of NT$200,000 for a first offence and NT$1 million for a repeat offence. Customs reminded travellers to check food ingredients and quarantine rules when buying souvenirs, and to discard prohibited meat products in the disposal bins before clearing customs."
       },
       "source": {
-        "id": "moea",
-        "name": "經濟部",
-        "zh": "經濟部",
-        "en": "Ministry of Economic Affairs",
-        "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124991",
-        "publishedAt": "2027-01-02T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "mof",
+        "name": "財政部",
+        "zh": "財政部",
+        "en": "財政部",
+        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=771078564ad146b3a4cff50e48367189",
+        "publishedAt": "2026-12-31T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：經濟部（2027）〈中油公司宣布115年1月份國內液化石油氣價格不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：財政部（2026）〈臺北關加強邊境查驗，防堵非洲豬瘟入侵〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：經濟部（2027）〈中油公司宣布115年1月份國內液化石油氣價格不調整〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：財政部（2026）〈臺北關加強邊境查驗，防堵非洲豬瘟入侵〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1135,49 +1135,49 @@
     {
       "id": "2027-01-02-7",
       "sourceIndex": 7,
-      "sourceId": "mof",
+      "sourceId": "nstc",
       "region": "TW",
       "continent": "Asia",
       "country": "臺灣",
-      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0b4ba4eb951c4c4a8af55c0209975dea",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
       "zone": "taiwan",
-      "importance": 3,
+      "importance": 2,
       "impact": {
         "kind": "local",
-        "zh": "【在地影響】適逢報稅季前夕，假稅務訊息容易取信民眾，收到要求下載附件的稅務通知，先打165或0800-000321查證最安全。",
-        "en": "Local impact: With tax season approaching, fake tax messages can look convincing. If a tax notice asks you to download an attachment, calling 165 or 0800-000321 to verify is the safest move.",
+        "zh": "【在地影響】臺加雙邊研究計畫讓台灣研究團隊與加拿大機構共同執行計畫，是台灣科研國際合作的常態管道之一，補助結果影響相關領域團隊的研究布局。",
+        "en": "Local impact: The Taiwan–Canada bilateral research programme lets Taiwanese research teams run joint projects with Canadian institutions and is one of the standing channels for Taiwan's international research collaboration, so its awards shape research planning in the fields involved.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "LINE假稅務通告夾帶木馬 財政部提醒切勿下載附件",
-        "en": "Fake Tax Notice Circulating on LINE Carries Trojan, Finance Ministry Warns"
+        "zh": "國科會與加拿大NSERC共同補助5件臺加研究計畫",
+        "en": "NSTC and Canada's NSERC to Jointly Fund Five Taiwan–Canada Research Projects"
       },
       "summary": {
-        "zh": "財政部北區國稅局提醒，近日LINE流傳假冒稅務機關的審查通告，附件「2027年最新稅務審查通告，請電腦查閱.zip」可能夾帶木馬程式，稅務機關不會透過LINE寄送zip檔案，民眾切勿點擊下載。",
-        "en": "The National Taxation Bureau of the Northern Area under the Ministry of Finance warned that a fake tax-review notice is circulating on LINE. Its attachment, a zip file whose Chinese filename translates as “2027 Latest Tax Review Notice — please open on a computer”, may carry trojan malware. Tax offices never send zip files via LINE, and the public should not click or download it."
+        "zh": "國家科學及技術委員會公告，本年度與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件臺加雙邊協議國際研究計畫，核定補助名單已公布，補助經費將另行核定後函復申請單位。",
+        "en": "The National Science and Technology Council announced that this year it and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five Taiwan–Canada bilateral-agreement international research projects. The list of approved projects has been published, and funding amounts will be confirmed separately and notified to the applicant institutions."
       },
       "content": {
-        "zh": "財政部北區國稅局表示，近日有不肖人士透過LINE散布假冒稅務審查通告，誘使民眾下載名為「2027年最新稅務審查通告，請電腦查閱.zip」的附件，檔案可能夾帶木馬程式，竊取個人資料。國稅局強調，稅務機關不會透過LINE寄送zip壓縮檔，民眾收到可疑訊息應把握防詐三步驟：不點擊連結或附件、先向官方管道查證、透過165反詐騙專線或稅務機關服務專線0800-000321確認。",
-        "en": "The National Taxation Bureau of the Northern Area said fraudsters have recently used LINE to spread a fake tax-review notice, luring people into downloading an attachment — a zip file whose Chinese filename translates as “2027 Latest Tax Review Notice — please open on a computer” — that may contain trojan malware designed to steal personal data. The bureau stressed that tax offices never send zip archives via LINE. Anyone receiving a suspicious message should follow three anti-fraud steps: do not click links or attachments, verify through official channels first, and confirm via the 165 anti-fraud hotline or the tax offices' service line 0800-000321."
+        "zh": "國科會科教發展及國際合作處公告臺加（NSTC-NSERC）雙邊協議國際研究計畫核定補助名單：本年度國科會與加拿大自然科學暨工程研究委員會（NSERC）將共同補助5件計畫，核定補助名單如公告附檔；補助經費另行核定後，再函復各申請單位。",
+        "en": "The NSTC's Department of International Cooperation and Science Education published the approved list under the Taiwan–Canada (NSTC–NSERC) bilateral agreement: this year the NSTC and Canada's Natural Sciences and Engineering Research Council (NSERC) will jointly fund five projects, with the approved list attached to the announcement. Funding amounts will be determined separately and then notified to each applicant institution."
       },
       "source": {
-        "id": "mof",
-        "name": "財政部",
-        "zh": "財政部",
-        "en": "Ministry of Finance",
-        "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0b4ba4eb951c4c4a8af55c0209975dea",
-        "publishedAt": "2026-12-31T00:00:00+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "nstc",
+        "name": "國家科學及技術委員會",
+        "zh": "國家科學及技術委員會",
+        "en": "國家科學及技術委員會",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/d6636120-2657-4c8f-9f33-6414cbe79c2b?l=CH&utm_source=rss",
+        "publishedAt": "2026-12-22T00:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：財政部（2026）〈北區國稅局提醒：LINE流傳假稅務通告夾帶木馬程式 切勿點擊下載〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "license": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC)雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "licenseUrl": "https://data.gov.tw/license",
-        "attribution": "資料來源：財政部（2026）〈北區國稅局提醒：LINE流傳假稅務通告夾帶木馬程式 切勿點擊下載〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "attribution": "資料來源：國家科學及技術委員會（2026）〈臺加(NSTC-NSERC)雙邊協議國際研究研究計畫核定補助名單公告〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1191,49 +1191,49 @@
     {
       "id": "2027-01-02-8",
       "sourceIndex": 8,
-      "sourceId": "eu_commission",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Belgium",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
+      "sourceId": "jma",
+      "region": "JP",
+      "continent": "Asia",
+      "country": "Japan",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20270102025144_0_VPFJ50_070000.xml",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】印尼是台灣重要的貿易夥伴與台商投資地，歐盟產品在印尼降稅後競爭力提升，台製產品在印尼市場將面對更強競爭；在印尼設廠的台商也可望受惠於當地供應鏈與歐盟市場連結加深。",
-        "en": "Indirect impact: Indonesia is an important trading partner and investment base for Taiwanese businesses. As EU goods become cheaper in Indonesia, Taiwan-made products will face stronger competition there, while Taiwanese factories in Indonesia may benefit from deeper links between the local supply chain and the EU market.",
+        "zh": "【間接影響】冬季是台灣民眾赴日旅遊旺季，福島會津是東北熱門旅遊地區，大雪可能造成當地鐵路、巴士停駛或延誤，近日前往的旅客應預留行程彈性並留意交通資訊。",
+        "en": "Indirect impact: Winter is peak season for Taiwanese travel to Japan, and Fukushima's Aizu area is a popular destination in the Tōhoku region. Heavy snow may suspend or delay local trains and buses, so travellers heading there in the coming days should keep itineraries flexible and monitor transport updates.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+01:00",
+      "publishedAt": "2027-01-02T11:51:00+09:00",
       "category": {
-        "zh": "金融與貿易",
-        "en": "Finance & trade"
+        "zh": "氣候與災害",
+        "en": "Climate & disasters"
       },
       "title": {
-        "zh": "歐盟印尼全面經濟夥伴協定元旦起暫時適用 歐商年省逾6億歐元",
-        "en": "EU–Indonesia Trade Deal Enters Provisional Application, Saving EU Exporters Over €600 Million a Year"
+        "zh": "福島會津6小時降雪近40公分 日本氣象廳籲嚴防交通受阻",
+        "en": "Nearly 40 cm of Snow in Six Hours in Fukushima's Aizu; JMA Warns of Major Transport Disruption"
       },
       "summary": {
-        "zh": "歐盟執委會宣布，歐盟與印尼的全面經濟夥伴協定（CEPA）及投資保護協定自2027年1月1日起暫時適用，印尼立即開放80%的關稅稅則項目，歐盟出口商每年可省下超過6億歐元關稅。",
-        "en": "The European Commission announced that the EU–Indonesia Comprehensive Economic Partnership Agreement (CEPA) and the Investment Protection Agreement entered into provisional application on January 1, 2027. Indonesia liberalised 80% of its tariff lines immediately, and EU exporters will save over €600 million in duties every year."
+        "zh": "日本氣象廳福島地方氣象台發布大雪解說情報：截至1月2日上午9時（日本時間）的6小時內，會津地區西會津降雪37公分、金山39公分，籲請民眾至3日清晨嚴加警戒大雪造成的大規模交通障礙、屋頂落雪與建物損害。",
+        "en": "The Fukushima Local Meteorological Observatory of the Japan Meteorological Agency reported that in the six hours to 9 a.m. Japan time on January 2, Nishiaizu in the Aizu region recorded 37 cm of snow and Kaneyama 39 cm. It urged strict vigilance through the morning of January 3 against large-scale transport disruption, snow sliding off roofs, and damage to buildings and farm facilities."
       },
       "content": {
-        "zh": "歐盟執委會表示，歐盟與印尼2026年11月21日在布魯塞爾簽署全面經濟夥伴協定（CEPA）與投資保護協定，歐洲議會已於12月16日同意，兩項協定自2027年1月1日起暫時適用。生效首日，印尼即開放80%的關稅稅則項目自由化；機械、電機設備、多數化學品與藥品立即免關稅，多數加工食品（原關稅最高30%）、乳製品（最高10%）與肉品（最高20%）的關稅也取消。長期而言，98.5%的稅則項目將免除關稅，歐盟出口商每年省下超過6億歐元，協定並保護221項歐盟地理標示，預估15年內歐盟對印尼出口可成長約40%。此舉也銜接印尼2026年12月31日自歐盟普遍化優惠關稅（GSP）畢業的時程，避免貿易待遇出現空窗。",
-        "en": "The European Commission said the EU and Indonesia signed the Comprehensive Economic Partnership Agreement (CEPA) and the Investment Protection Agreement in Brussels on November 21, 2026, the European Parliament gave its consent on December 16, and the two agreements entered into provisional application on January 1, 2027. From day one, Indonesia liberalised 80% of its tariff lines: machinery, electrical equipment, most chemicals and pharmaceuticals became duty-free immediately, and tariffs were also eliminated on most processed foods (previously up to 30%), dairy products (up to 10%) and meat (up to 20%). In the long term, duties will be removed on 98.5% of tariff lines, EU exporters will save over €600 million a year, the agreement protects 221 EU geographical indications, and EU exports to Indonesia are projected to grow by about 40% within 15 years. The timing also follows Indonesia's graduation from the EU's Generalised Scheme of Preferences (GSP) on December 31, 2026, avoiding a gap in trade treatment."
+        "zh": "日本氣象廳福島地方氣象台1月2日發布氣象解說情報指出，受強烈冬型氣壓配置影響，截至當日上午9時的6小時內，會津地區出現顯著降雪，西會津觀測到37公分、金山觀測到39公分。氣象台呼籲，會津地區至3日清晨須嚴加警戒大雪可能造成的大規模交通障礙、屋頂落雪，以及建物與農業設施的損害，並注意積雪與雪崩。這是繼清晨會津地區大雪警報發布後，日本官方對東北冬季天候的最新警戒資訊。",
+        "en": "In weather commentary issued on January 2, the Fukushima Local Meteorological Observatory said that under a strong winter pressure pattern, the Aizu region saw remarkable snowfall in the six hours to 9 a.m., with 37 cm recorded in Nishiaizu and 39 cm in Kaneyama. It called for strict vigilance in the Aizu region through the morning of January 3 against large-scale transport disruption caused by heavy snow, snow falling from roofs, and damage to buildings and agricultural facilities, and urged caution over snow accretion and avalanches. The commentary is the latest official winter-weather alert for Japan's Tōhoku region, following the heavy snow warning issued for Aizu earlier this morning."
       },
       "source": {
-        "id": "eu_commission",
-        "name": "European Commission",
-        "zh": "歐盟執委會",
-        "en": "European Commission",
-        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
-        "publishedAt": "2027-01-01T00:00:00+01:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "jma",
+        "name": "日本氣象廳",
+        "zh": "日本氣象廳",
+        "en": "Japan Meteorological Agency",
+        "url": "https://www.data.jma.go.jp/developer/xml/data/20270102025144_0_VPFJ50_070000.xml",
+        "publishedAt": "2027-01-02T11:51:00+09:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "來源：European Commission 新聞稿 IP/26/2912〈EU-Indonesia trade agreements enter into provisional application〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-        "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
-        "attribution": "來源：European Commission 新聞稿 IP/26/2912〈EU-Indonesia trade agreements enter into provisional application〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
+        "license": "資料來源：日本氣象廳（2027）〈福島縣氣象解說情報（大雪）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://www.jma.go.jp/jma/en/copyright.html",
+        "attribution": "資料來源：日本氣象廳（2027）〈福島縣氣象解說情報（大雪）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1247,49 +1247,49 @@
     {
       "id": "2027-01-02-9",
       "sourceIndex": 9,
-      "sourceId": "japan_mod",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
+      "sourceId": "treasury",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://home.treasury.gov/news/press-releases/sb0721/",
       "zone": "international",
-      "importance": 4,
+      "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】東海與台海周邊空域情勢連動，共軍機艦在第一島鏈的活動是台灣研判區域安全的重要參照，周邊國家公布的監控紀錄有助掌握整體態勢。",
-        "en": "Indirect impact: Air activity over the East China Sea is linked to the situation around the Taiwan Strait. Chinese military activity along the first island chain is an important reference for Taiwan's regional security assessment, and monitoring records published by neighbouring countries help build the overall picture.",
+        "zh": "【間接影響】美元穩定幣在台灣也有不少持有與使用者，美國聯邦與州兩軌並行的監管框架定案後，發行商的合規與儲備規範將更明確，影響穩定幣的信用與流通環境。",
+        "en": "Indirect impact: Dollar stablecoins also have many holders and users in Taiwan. With the US federal–state dual regulatory framework now finalised, issuers' compliance and reserve rules become clearer, affecting the credit standing and circulation environment of stablecoins.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "publishedAt": "2026-12-23T08:00:00+08:00",
       "category": {
-        "zh": "安全與外交",
-        "en": "Security & diplomacy"
+        "zh": "金融與貿易",
+        "en": "Finance & trade"
       },
       "title": {
-        "zh": "共軍Y-9情報機飛越東海 日本航空自衛隊緊急升空監控",
-        "en": "Chinese Y-9 Intelligence Aircraft Flies over East China Sea; Japan Scrambles Fighters"
+        "zh": "美國財政部發布GENIUS法案最終規則 州級穩定幣監管路徑定案",
+        "en": "US Treasury Issues GENIUS Act Final Rule, Settling the State Pathway for Stablecoin Regulation"
       },
       "summary": {
-        "zh": "日本防衛省統合幕僚監部發布，2026年12月25日下午，中國軍機Y-9情報蒐集機1架飛越東海，日本航空自衛隊戰機緊急升空應對監控。",
-        "en": "Japan's Joint Staff announced that on the afternoon of December 25, 2026, one Chinese Y-9 intelligence-gathering aircraft flew over the East China Sea, and Japan Air Self-Defense Force fighters were scrambled to monitor it."
+        "zh": "美國財政部2026年12月23日發布《GENIUS法案》最終規則，訂定判斷各州穩定幣監管制度是否與聯邦框架「實質相似」的原則；流通量不逾100億美元的發行商得選擇州級監管路徑，既有州級持牌發行商可在認證程序進行期間繼續營運最長12個月。",
+        "en": "On December 23, 2026, the US Department of the Treasury published a final rule under the GENIUS Act setting out principles for determining whether state stablecoin regulatory regimes are 'substantially similar' to the federal framework. Issuers with up to US$10 billion in outstanding issuance may opt for a state regulatory pathway, and existing state-licensed issuers may continue operating for up to twelve months while the certification process moves forward."
       },
       "content": {
-        "zh": "日本防衛省統合幕僚監部2026年12月28日發布消息指出，12月25日下午，中國人民解放軍Y-9情報蒐集機1架在東海上空飛行，航空自衛隊戰鬥機緊急升空，全程監控應對。防衛省定期公布中國軍機在日本周邊空域的動態，這次公布的是Y-9情報蒐集機的單機飛行。",
-        "en": "In a release dated December 28, 2026, the Joint Staff of Japan's Ministry of Defense stated that on the afternoon of December 25, one People's Liberation Army Y-9 intelligence-gathering aircraft flew over the East China Sea, and Air Self-Defense Force fighters were scrambled to monitor and respond. The ministry regularly publishes Chinese military aircraft activity in the airspace around Japan; this release concerned a single Y-9 intelligence-gathering aircraft."
+        "zh": "美國財政部表示，這項最終規則推進《GENIUS法案》讓穩定幣發行商可在聯邦或州兩種監管路徑中選擇的目標，並確保既有業者的平順過渡。依該法案，支付型穩定幣發行商的流通發行總量在100億美元以下者，若所在州的監管制度與聯邦框架「實質相似」，得選擇州級監管；各州須依財政部訂定的原則檢視自身制度，再向穩定幣認證審查委員會提交認證。最終規則同時設有過渡性安全港：既有州級持牌發行商在認證程序進行期間，得繼續營運不中斷，最長12個月。財政部將另行宣布委員會開始受理認證的時間。",
+        "en": "The Treasury said the final rule advances the GENIUS Act's goal of letting stablecoin issuers choose a federal or state regulatory pathway while ensuring a smooth transition for existing businesses. Under the Act, payment stablecoin issuers with consolidated outstanding issuance of up to US$10 billion may opt for regulation under a state regime if that regime is 'substantially similar' to the federal framework. States review their regimes against the principles finalised by the Treasury and then submit a certification to the Stablecoin Certification Review Committee. The final rule also provides a transitional safe harbor: existing state-licensed issuers may keep operating without disruption for up to twelve months while the certification process moves forward. The Treasury will announce when the committee begins accepting certifications."
       },
       "source": {
-        "id": "japan_mod",
-        "name": "日本防衛省",
-        "zh": "日本防衛省",
-        "en": "Japan Ministry of Defense",
-        "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_01e.pdf",
-        "publishedAt": "2026-12-28T00:00:00+09:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "treasury",
+        "name": "美國財政部",
+        "zh": "美國財政部",
+        "en": "U.S. Department of the Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+        "publishedAt": "2026-12-23T08:00:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "來源：日本防衛省統合幕僚監部 2026年12月28日發布〈中國軍機Y-9動向〉，依日本政府標準利用規約第2.0版利用，經摘要改寫",
-        "licenseUrl": "https://www.mod.go.jp/en/notice.html",
-        "attribution": "來源：日本防衛省統合幕僚監部 2026年12月28日發布〈中國軍機Y-9動向〉，依日本政府標準利用規約第2.0版利用，經摘要改寫",
+        "license": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉; summarised by TransBrief, not endorsed by U.S. Department of the Treasury",
+        "licenseUrl": "https://www.usa.gov/government-works",
+        "attribution": "Source: U.S. Department of the Treasury〈Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor〉; summarised by TransBrief, not endorsed by U.S. Department of the Treasury",
         "author": ""
       },
       "degraded": false,
@@ -1303,49 +1303,49 @@
     {
       "id": "2027-01-02-10",
       "sourceIndex": 10,
-      "sourceId": "govuk",
-      "region": "GB",
-      "continent": "Europe",
-      "country": "United Kingdom",
-      "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+      "sourceId": "fda",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】全球進口能源成本仍高，各國以凍結燃油稅、交通票價上限與直接補助穩定民生；台灣同樣面對油電價格壓力，英國的做法可作為民生政策的參照。",
-        "en": "Indirect impact: Imported energy costs remain high worldwide, and governments are stabilising living costs with fuel-duty freezes, fare caps and direct payments. Taiwan faces the same oil and electricity price pressures, so the UK approach is a useful policy reference.",
+        "zh": "【間接影響】涉案產品在美國大型通路販售，透過跨境電商或代購取得美國酒精消毒產品的台灣消費者，應核對品牌與批號，避免使用可能含甲醇的產品。",
+        "en": "Indirect impact: The products were sold through major US retail channels. Taiwanese consumers who bought US alcohol sanitising products through cross-border e-commerce or buying agents should check the brand and lot numbers and avoid products that may contain methanol.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-01T00:00:00+00:00",
+      "publishedAt": "2026-12-31T08:23:00+08:00",
       "category": {
-        "zh": "能源與物價",
-        "en": "Energy & prices"
+        "zh": "健康與社會",
+        "en": "Health & society"
       },
       "title": {
-        "zh": "英國生活成本方案元旦上路 燃油稅凍漲、公車票價封頂",
-        "en": "UK Cost-of-Living Package Takes Effect: Fuel Duty Cut Extended, Bus Fares Capped"
+        "zh": "美國Gascó酒精產品疑含甲醇 自願回收5批號",
+        "en": "Gascó Voluntarily Recalls Five Lots of Ethyl Alcohol Products over Possible Methanol"
       },
       "summary": {
-        "zh": "英國政府宣布生活成本支援方案自1月1日生效：燃油稅每公升5便士減稅延長半年、英格蘭（倫敦以外）公車票價2英鎊上限延續至年底、約2,000萬戶家庭獲100英鎊能源補助。",
-        "en": "The UK government announced that its cost-of-living support package took effect on January 1: the 5p fuel-duty cut is extended for a further six months, the £2 bus fare cap in England outside London continues for the rest of the year, and about 20 million households receive a £100 Household Energy Payment."
+        "zh": "美國食品藥物管理局公告，波多黎各Gascó Industrial Corp.自願回收5個批號的70%乙醇產品，包括自有品牌與沃爾瑪Great Value品牌的70%乙醇消毒噴霧，回收至消費者層級，原因是產品可能含有甲醇。",
+        "en": "The US Food and Drug Administration announced that Gascó Industrial Corp. of Gurabo, Puerto Rico, is voluntarily recalling five lots of its 70% ethyl alcohol products — including its own brand and Walmart's Great Value 70% Ethyl Alcohol Sanitizing Spray — to the consumer level, because the products may contain methanol."
       },
       "content": {
-        "zh": "英國政府表示，自2027年1月1日起，多項生活成本支援措施生效：燃油稅每公升5便士的減稅再延長6個月；英格蘭地區（倫敦以外）單程公車票價2英鎊上限延續至今年底；市政稅A至D級、約2,000萬戶家庭（約占英格蘭家戶八成）獲得100英鎊的家庭能源補助；電費的增值稅減免延長至2027年6月30日，可讓年度價格上限減少50英鎊。英國政府估計，本屆國會期間的燃油稅決策可為一般汽車駕駛省下超過240英鎊、廂型車超過450英鎊、重型貨車超過4,000英鎊；先前的2英鎊票價上限在10個月內估計帶來約3,000萬趟額外公車旅次。",
-        "en": "The UK government said several cost-of-living measures took effect on January 1, 2027: the 5p-per-litre fuel-duty cut is extended for another six months; the £2 cap on single bus fares in England outside London continues until the end of the year; about 20 million households in Council Tax bands A to D — around 80% of households in England — receive a £100 Household Energy Payment; and the VAT cut on electricity bills is extended to June 30, 2027, worth £50 off the annual price cap. The government estimates that fuel-duty decisions across this Parliament will save the average car driver over £240, van drivers over £450 and HGV drivers over £4,000, and that the previous £2 fare cap generated an estimated 30 million additional bus journeys in 10 months."
+        "zh": "美國食品藥物管理局2026年12月30日公告，位於波多黎各古拉沃的Gascó Industrial Corp.自願回收效期內的5個批號70%乙醇產品至消費者層級，產品包括GASCÓ Ethyl Alcohol 70%與沃爾瑪通路品牌Great Value 70% Ethyl Alcohol Sanitizing Spray。回收原因是這些產品含有、或可能含有甲醇。甲醇並非酒精消毒產品的可接受成分，誤用或誤食可能造成健康危害，消費者應立即停用涉案批號產品並依公告方式處理。",
+        "en": "In a notice dated December 30, 2026, the US Food and Drug Administration said Gascó Industrial Corp. of Gurabo, Puerto Rico, is voluntarily recalling five lots, covering all units within expiry, of its 70% ethyl alcohol products to the consumer level. The products are GASCÓ Ethyl Alcohol 70% and the Walmart store-brand Great Value 70% Ethyl Alcohol Sanitizing Spray. The recall is because the products contain, or may contain, methanol, which is not an acceptable ingredient in alcohol-based sanitisers and can pose health risks if misused or ingested. Consumers should stop using the affected lots and follow the instructions in the notice."
       },
       "source": {
-        "id": "govuk",
-        "name": "GOV.UK",
-        "zh": "英國政府",
-        "en": "United Kingdom Government",
-        "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
-        "publishedAt": "2027-01-01T00:00:00+00:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "fda",
+        "name": "美國食品藥物管理局",
+        "zh": "美國食品藥物管理局",
+        "en": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+        "publishedAt": "2026-12-31T08:23:00+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "Source: GOV.UK〈Support to give millions breathing space comes into force〉, Open Government Licence v3.0; summarised by TransBrief",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "attribution": "Source: GOV.UK〈Support to give millions breathing space comes into force〉, Open Government Licence v3.0; summarised by TransBrief",
+        "license": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "attribution": "Source: 美國食品藥物管理局〈Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
         "author": ""
       },
       "degraded": false,
@@ -1359,49 +1359,49 @@
     {
       "id": "2027-01-02-11",
       "sourceIndex": 11,
-      "sourceId": "jma",
-      "region": "JP",
-      "continent": "Asia",
-      "country": "Japan",
-      "url": "https://www.data.jma.go.jp/developer/xml/data/20270101214311_0_VPWW60_070000.xml",
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Europe",
+      "country": "North Macedonia",
+      "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
       "zone": "international",
-      "importance": 3,
+      "importance": 2,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】冬季是台灣民眾赴日旅遊旺季，會津若松一帶是東北熱門景點，計畫前往福島的旅客應留意當地鐵路與巴士可能延誤或停駛，並預留行程彈性。",
-        "en": "Indirect impact: Winter is peak season for Taiwanese travel to Japan, and the Aizuwakamatsu area is a popular destination in the Tōhoku region. Travellers heading to Fukushima should watch for possible delays or suspensions of local trains and buses and keep their itineraries flexible.",
+        "zh": "【間接影響】北馬其頓的爭議焦點在於保護令執行、加害人羈押與修法攻防，與台灣近年討論的家暴防治與跟蹤騷擾防治有相同的制度課題，可作為政策辯論的對照案例。",
+        "en": "Indirect impact: The North Macedonian dispute centres on enforcement of protection orders, detention of perpetrators and legislative battles — the same institutional issues Taiwan has debated in domestic-violence and stalking prevention, making it a useful comparison case for policy discussion.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T06:43:00+09:00",
+      "publishedAt": "2027-01-01T16:04:41+08:00",
       "category": {
-        "zh": "氣候與災害",
-        "en": "Climate & disasters"
+        "zh": "文化與生活",
+        "en": "Culture & life"
       },
       "title": {
-        "zh": "日本氣象廳發布福島縣大雪警報 會津地區防範交通受阻",
-        "en": "JMA Issues Heavy Snow Warning for Fukushima's Aizu Region"
+        "zh": "北馬其頓一年7起女性殺害案 民眾上街要求司法改革",
+        "en": "Seven Femicides in a Year Spur Street Protests and Demands for Justice in North Macedonia"
       },
       "summary": {
-        "zh": "日本氣象廳福島地方氣象台1月2日清晨將福島縣會津地區的大雪注意報升級為大雪警報，提醒民眾警戒降雪造成的交通障礙，中通等地則維持大雪注意報。",
-        "en": "On the morning of January 2, the Fukushima Local Meteorological Observatory of the Japan Meteorological Agency upgraded the heavy snow advisory for the Aizu region of Fukushima Prefecture to a heavy snow warning, urging vigilance against traffic disruption from snowfall, while areas such as Nakadōri remained under a heavy snow advisory."
+        "zh": "北馬其頓2026年前11個月發生7起女性殺害案，較前一年的6起增加；「一個都不能再少」倡議網絡發起抗議，要求修法強化保護，但執政黨議員提出的爭議修正案使改革法案擱置，2026年家暴通報案件則較前一年增加逾七成。",
+        "en": "Seven femicides occurred in North Macedonia in the first eleven months of 2026, up from six the previous year. The 'Not One More' network organised protests demanding stronger legal protection, but controversial amendments from ruling-party lawmakers stalled the reform bill, while reported domestic-violence incidents in 2026 rose by more than 70 percent year on year."
       },
       "content": {
-        "zh": "日本氣象廳福島地方氣象台於當地時間1月2日上午6時43分發布氣象資訊，將福島縣會津地區（會津若松、會津坂下、湯川、柳津、三島、金山、昭和、會津美里）的大雪注意報升級為大雪警報，呼籲警戒降雪可能造成的交通障礙；中通地區與縣內其他地區維持大雪注意報。這是繼日本國土交通省日前針對強烈降雪發布跨部門因應警報後，日本官方再次對冬季天候發布警戒。",
-        "en": "At 6:43 a.m. local time on January 2, the Fukushima Local Meteorological Observatory issued weather information upgrading the heavy snow advisory for the Aizu region of Fukushima Prefecture (Aizuwakamatsu, Aizubange, Yugawa, Yanaizu, Mishima, Kaneyama, Shōwa and Aizumisato) to a heavy snow warning, calling for vigilance against traffic disruption caused by snowfall. The Nakadōri region and other parts of the prefecture remained under a heavy snow advisory. It is the latest official winter-weather alert from Japan, following the cross-agency response warning on heavy snow issued by the Ministry of Land, Infrastructure, Transport and Tourism days earlier."
+        "zh": "Global Voices報導，人口約180萬的北馬其頓在2026年前11個月發生7起女性殺害案，較前一年的6起增加，加上多起殘酷的伴侶暴力案件，引發民眾憤怒。由女性團結網絡「一個都不能再少」（Not One More）發起的抗議於2026年11月25日在首都史高比耶舉行，抗議者向政府提出六項訴求，包括盡速通過強化防治暴力修法、在2027年預算中編列2億馬其頓代納爾（約347萬美元）保護受害者。然而，執政黨議員於12月10日提出11項被批評為倒退的修正案，在野黨最終撤回改革提案，修法未能通過。內政部數據顯示，2026年1月至10月共登記1,897起家暴相關案件，較前一年增加逾70%，家暴羈押令達163件，較2025年的44件大幅上升。",
+        "en": "Global Voices reported that North Macedonia, a country of about 1.8 million people, recorded seven femicides in the first eleven months of 2026, up from six the previous year, and that several brutal cases of partner violence fuelled public anger. Protests organised by the women's solidarity network 'Not One More' took place in the capital, Skopje, on November 25, 2026, presenting the government with six demands, including swift adoption of stronger anti-violence legislation and an allocation of 200 million Macedonian denars (about US$3.47 million) in the 2027 budget to protect victims. On December 10, however, ruling-party lawmakers submitted eleven amendments criticised as regressive, the opposition withdrew its reform proposal, and the legislation was not adopted. Interior Ministry figures show 1,897 domestic-violence incidents were registered from January to October 2026, an increase of over 70 percent on the previous year, and detention orders in domestic-violence cases reached 163, up sharply from 44 in 2025."
       },
       "source": {
-        "id": "jma",
-        "name": "日本氣象廳",
-        "zh": "日本氣象廳",
-        "en": "Japan Meteorological Agency",
-        "url": "https://www.data.jma.go.jp/developer/xml/data/20270101214311_0_VPWW60_070000.xml",
-        "publishedAt": "2027-01-02T06:43:00+09:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+        "publishedAt": "2027-01-01T16:04:41+08:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "資料來源：日本氣象廳（2027）〈福島縣氣象警報・注意報（會津地方大雪警報）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
-        "licenseUrl": "https://www.jma.go.jp/jma/en/copyright.html",
-        "attribution": "資料來源：日本氣象廳（2027）〈福島縣氣象警報・注意報（會津地方大雪警報）〉，依公共資料授權條款1.0利用；本頁為 TransBrief 摘要改寫",
+        "license": "來源：Global Voices〈Women in North Macedonia demand justice as femicides expose institutional failures〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Global Voices〈Women in North Macedonia demand justice as femicides expose institutional failures〉，CC BY 3.0，經摘要改寫",
         "author": ""
       },
       "degraded": false,
@@ -1415,49 +1415,49 @@
     {
       "id": "2027-01-02-12",
       "sourceIndex": 12,
-      "sourceId": "fda",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】該品牌產品有直接出貨給消費者的銷售方式，台灣民眾若曾透過美國購物網站或代購取得同批號起司，應核對批號並停止食用。",
-        "en": "Indirect impact: The brand ships directly to consumers, so anyone in Taiwan who bought these cheeses through U.S. shopping sites or a purchasing agent should check the batch codes and stop eating affected products.",
+        "zh": "【間接影響】年初計畫赴英國旅遊或探親的台灣民眾，可在1月5日至11日的特賣期間購買1月中至3月下旬的半價車票，直接省下在英交通支出。",
+        "en": "Indirect impact: Taiwanese travellers planning trips to the UK early this year can buy half-price tickets during the January 5–11 sale for travel from mid-January to late March, directly cutting their transport costs in Britain.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-30T00:00:00-05:00",
+      "publishedAt": "2027-01-01T00:01:08+00:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "能源與物價",
+        "en": "Energy & prices"
       },
       "title": {
-        "zh": "美國Point Reyes起司驗出李斯特菌 全系列軟質起司回收",
-        "en": "Point Reyes Recalls All Soft-Ripened Cheeses over Listeria Concerns in the US"
+        "zh": "英國鐵路史上最大特賣 400萬張半價票1月5日開搶",
+        "en": "Britain's Biggest Rail Sale: 4 Million Half-Price Tickets from January 5"
       },
       "summary": {
-        "zh": "美國食品藥物管理局公布，Robert Giacomini Dairy公司旗下Point Reyes Farmstead Cheese Company回收所有保存期限內的軟質熟成起司（Brie、Truffle Brie、Quinta），因產品可能受李斯特菌污染，兩件FDA採樣檢體驗出陽性。",
-        "en": "The U.S. Food and Drug Administration announced that Robert Giacomini Dairy, Inc., doing business as Point Reyes Farmstead Cheese Company, is recalling all of its soft-ripened cheese products still within shelf life (Brie, Truffle Brie and Quinta) because they may be contaminated with Listeria; two samples collected by the FDA tested positive."
+        "zh": "英國政府宣布，歷來最大規模的「英國鐵路特賣」將於1月5日至11日舉行，400萬張車票以五折或更低價格出售，適用1月12日至3月24日的旅程；長途票價另將自2027年底起設每英里60便士上限。",
+        "en": "The UK government announced that its biggest-ever Great British Rail Sale will run from January 5 to 11, with 4 million tickets on offer at half price or less for travel between January 12 and March 24. Separately, long-distance fares will be capped at 60p per mile from late 2027."
       },
       "content": {
-        "zh": "美國食品藥物管理局（FDA）表示，位於加州Petaluma的Robert Giacomini Dairy, Inc.（營業名稱Point Reyes Farmstead Cheese Company）主動回收所有仍在保存期限內的軟質熟成起司產品，包括Brie、松露Brie（Truffle Brie）與Quinta，主因是產品可能受單核細胞增多性李斯特菌污染；FDA採集的兩件樣本檢驗呈陽性。回收批號範圍：Brie為B04826至B06626、Truffle Brie為T06726至T08426、Quinta為Q05126至Q08926。產品在美國全國銷售，並直接出貨給消費者。李斯特菌可能對孕婦、年長者與免疫力低下者造成嚴重感染，消費者應停止食用並依業者公告處理。",
-        "en": "The U.S. Food and Drug Administration (FDA) said Robert Giacomini Dairy, Inc. of Petaluma, California, doing business as Point Reyes Farmstead Cheese Company, is voluntarily recalling all of its soft-ripened cheese products still within shelf life — Brie, Truffle Brie and Quinta — because they may be contaminated with Listeria monocytogenes; two samples collected by the FDA tested positive. The recalled batch ranges are B04826 to B06626 for Brie, T06726 to T08426 for Truffle Brie, and Q05126 to Q08926 for Quinta. The products were distributed nationwide in the United States and shipped directly to consumers. Listeria can cause serious infection in pregnant women, older adults and people with weakened immune systems, and consumers should stop eating the products and follow the company's instructions."
+        "zh": "英國政府表示，為期一週的鐵路特賣自1月5日起跑，精選預售票與離峰票至少五折，幾乎全英所有營運商都參加，包括蘇格蘭鐵路與威爾斯交通局。特賣範例包括倫敦至艾克希特12英鎊（省71%）、利物浦至曼徹斯特3.40英鎊、伯明罕至倫敦4.50英鎊。去年特賣平均省下48%、售出逾110萬張票。此外，英國鐵路公司（GBR）預定2027年底成立後，長途Anytime票價將設每英里60便士上限，政府估計每年約500萬趟旅程受惠。交通大臣海蒂・亞歷山大表示，這次特賣有400萬張半價或更便宜的車票，是歷來規模最大的一次。",
+        "en": "The UK government said the week-long rail sale starts on January 5, with at least 50 percent off selected Advance and Off-Peak tickets and nearly all train operators taking part, including ScotRail and Transport for Wales. Example fares include London to Exeter at £12 (a 71 percent saving), Liverpool to Manchester at £3.40, and Birmingham to London at £4.50. Last year's sale saved passengers an average of 48 percent and sold over 1.1 million tickets. In addition, once Great British Railways (GBR) is established in late 2027, long-distance Anytime fares will be capped at 60p per mile, which the government estimates will benefit around 5 million journeys a year. Transport Secretary Heidi Alexander said the sale offers 4 million tickets at half price or less, the biggest ever."
       },
       "source": {
-        "id": "fda",
-        "name": "美國食品藥物管理局",
-        "zh": "美國食品藥物管理局",
-        "en": "U.S. Food and Drug Administration",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-        "publishedAt": "2026-12-30T00:00:00-05:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
+        "publishedAt": "2027-01-01T00:01:08+00:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "Source: 美國食品藥物管理局〈Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
-        "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
-        "attribution": "Source: 美國食品藥物管理局〈Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products〉; summarised by TransBrief, not endorsed by 美國食品藥物管理局",
+        "license": "Source: GOV.UK〈Biggest Great British Rail Sale yet: 4 million half-price tickets on offer〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈Biggest Great British Rail Sale yet: 4 million half-price tickets on offer〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
       "degraded": false,
@@ -1471,50 +1471,50 @@
     {
       "id": "2027-01-02-13",
       "sourceIndex": 13,
-      "sourceId": "global_voices",
-      "region": "GLOBAL",
-      "continent": "Africa",
-      "country": "South Africa",
-      "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+      "sourceId": "nsf",
+      "region": "US",
+      "continent": "North America",
+      "country": "United States",
+      "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
       "zone": "international",
-      "importance": 2,
+      "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】線上騷擾與寒蟬效應並非南非獨有，台灣的新聞工作者與公眾人物同樣面對網路攻擊，如何保障發聲空間是各國共同課題。",
-        "en": "Indirect impact: Online harassment and its chilling effect are not unique to South Africa. Journalists and public figures in Taiwan face online attacks too, and protecting space for people to speak is a shared challenge.",
+        "zh": "【間接影響】量子運算的應用競賽攸關未來運算硬體與演算法的技術路線，台灣半導體與資通訊供應鏈長期參與全球運算產業，美國以獎金競賽加速量子應用落地，值得台灣科技產業追蹤。",
+        "en": "Indirect impact: The race to apply quantum computing will shape future computing hardware and algorithm roadmaps. Taiwan's semiconductor and ICT supply chains are deeply embedded in the global computing industry, so the US move to accelerate quantum applications through a prize competition is worth close attention from Taiwan's tech sector.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2027-01-02T01:22:05+08:00",
+      "publishedAt": "2026-12-08T11:00:06-05:00",
       "category": {
-        "zh": "文化與生活",
-        "en": "Culture & life"
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
       },
       "title": {
-        "zh": "南非資深記者談線上性別騷擾 近半女性記者曾因網路暴力自我審查",
-        "en": "South African Journalist Paula Slier on Online Abuse; Nearly Half of Women Journalists Self-Censor"
+        "zh": "美國NSF推3,300萬美元量子運算大挑戰 聚焦能源、生技、金融應用",
+        "en": "NSF Launches US$33 Million Quantum+X Challenge Targeting Energy, Biotech and Finance"
       },
       "summary": {
-        "zh": "南非記者Paula Slier接受Global Voices專訪，談女性新聞工作者面對的線上性別騷擾與威脅；2026年一份報告指出，45%受訪女性記者與媒體工作者曾因網路暴力在社群媒體上自我審查，高於2020年的30%。",
-        "en": "South African journalist Paula Slier spoke to Global Voices about the gender-based online harassment and threats faced by women journalists. A 2026 report found that 45% of women journalists and media workers surveyed had self-censored on social media because of online violence, up from 30% in 2020."
+        "zh": "美國國家科學基金會（NSF）啟動為期三年、總獎金3,300萬美元的「Quantum+X大研究挑戰」，與8家產業夥伴合作，邀請研究團隊開發能突破古典運算限制的量子演算法，聚焦能源、生物科技與金融服務三大領域，第一階段提案2027年4月截止。",
+        "en": "The US National Science Foundation (NSF) has launched the Quantum+X Grand Research Challenge, a three-year, US$33 million prize competition developed with eight industry partners. It invites research teams to create quantum algorithms that overcome classical computing barriers in three sectors — energy, biotechnology, and financial services and payments — with Phase 1 submissions closing in April 2027."
       },
       "content": {
-        "zh": "擁有超過35年經驗的南非記者Paula Slier在專訪中表示，她2014年在烏克蘭東部拍攝的一張照片曾引來強暴與謀殺威脅，線上騷擾已成為女性記者日常工作的一部分。報導引述聯合國教科文組織與國際記者中心2020年的調查指出，受訪女性記者中近五分之一曾收到性暴力威脅；聯合國婦女署與上述機構2026年的報告則顯示，45%的受訪女性記者與媒體工作者曾因網路暴力在社群媒體上自我審查，比例高於2020年的30%，超過五分之一表示也曾在工作中自我審查。",
-        "en": "Paula Slier, a South African journalist with more than 35 years of experience, said in the interview that a photograph she took in eastern Ukraine in 2014 drew threats of rape and murder, and that online harassment has become part of women journalists' everyday work. The report cited a 2020 survey by UNESCO and the International Center for Journalists in which nearly one in five women journalists surveyed had received threats of sexual violence. A 2026 report by UN Women with UNESCO and the ICFJ found that 45% of women journalists and media workers surveyed had self-censored on social media because of online violence, up from 30% in 2020, and more than one in five reported self-censorship at work."
+        "zh": "NSF表示，Quantum+X旨在縮小量子運算硬體快速進步、與演算法和應用落後之間的落差。競賽分三階段：第一階段選出至多40支團隊、各獲5萬美元，提出針對三大領域的新量子演算法概念；第二階段至多30支團隊各獲20萬美元、再選至多20支團隊各獲50萬美元開發應用；第三階段總額1,500萬美元，首獎一隊500萬美元、二獎三隊各200萬美元、三獎四隊各100萬美元。8家產業夥伴包括生技業的AbbVie與Moderna、能源業的bp與SLB，以及金融業的花旗、摩根大通、Mastercard與Visa，負責協助定義題目與評審標準。競賽已於2026年12月8日開放報名，是NSF「Project Triad」計畫的一環。",
+        "en": "The NSF said Quantum+X is designed to close the gap between rapidly advancing quantum hardware and the algorithms and applications needed to make it useful. The competition has three phases: Phase 1 awards up to 40 teams US$50,000 each for novel quantum algorithm concepts in the three sectors; Phase 2 awards up to 30 teams US$200,000 each, then up to 20 teams US$500,000 each to develop applications; and Phase 3 is a US$15 million final round with one first prize of US$5 million, three second prizes of US$2 million and four third prizes of US$1 million. The eight industry partners — AbbVie and Moderna in biotechnology, bp and SLB in energy, and Citi, JPMorganChase, Mastercard and Visa in financial services and payments — helped define the challenges and will help frame the judging criteria. Registration opened on December 8, 2026, and the challenge forms part of the NSF's Project Triad initiative."
       },
       "source": {
-        "id": "global_voices",
-        "name": "Global Voices",
-        "zh": "全球之聲",
-        "en": "Global Voices",
-        "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
-        "publishedAt": "2027-01-02T01:22:05+08:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "nsf",
+        "name": "美國國家科學基金會",
+        "zh": "美國國家科學基金會",
+        "en": "U.S. National Science Foundation",
+        "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+        "publishedAt": "2026-12-08T11:00:06-05:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
-        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-        "attribution": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
-        "author": "Guest Contributor"
+        "license": "Source: U.S. National Science Foundation〈NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work〉; summarised by TransBrief, not endorsed by U.S. National Science Foundation",
+        "licenseUrl": "https://www.usa.gov/government-works",
+        "attribution": "Source: U.S. National Science Foundation〈NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work〉; summarised by TransBrief, not endorsed by U.S. National Science Foundation",
+        "author": ""
       },
       "degraded": false,
       "fromStockpile": false,
@@ -1527,49 +1527,49 @@
     {
       "id": "2027-01-02-14",
       "sourceIndex": 14,
-      "sourceId": "cpsc",
-      "region": "US",
-      "continent": "North America",
-      "country": "United States",
-      "url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+      "sourceId": "govuk",
+      "region": "GB",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
       "zone": "international",
       "importance": 3,
       "impact": {
         "kind": "indirect",
-        "zh": "【間接影響】台灣家長常透過Amazon等跨境電商購買兒童用品，若買到同款睡衣應立即停用並依公告辦理退費；選購兒童睡衣時也可留意是否有阻燃標準標示。",
-        "en": "Indirect impact: Parents in Taiwan often buy children's goods through cross-border platforms such as Amazon. Anyone who bought these pajama sets should stop using them and claim the refund as instructed; when buying children's sleepwear, check for flammability-standard labelling.",
+        "zh": "【間接影響】中東局勢牽動國際油價與航運，台灣能源高度仰賴進口，若區域衝突升高，將透過油價與運價影響台灣物價，英美領袖的外交斡旋動向值得留意。",
+        "en": "Indirect impact: The Middle East situation drives international oil prices and shipping. Taiwan relies heavily on imported energy, so any escalation would feed into domestic prices through oil and freight costs, making UK–US diplomatic moves worth watching.",
         "relevant": true
       },
       "taiwanScore": null,
-      "publishedAt": "2026-12-31T00:00:00-05:00",
+      "publishedAt": "2027-01-02T00:00:00+00:00",
       "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
       },
       "title": {
-        "zh": "美國回收約2,195套Jimonda兒童睡衣 不符阻燃標準有燒傷風險",
-        "en": "US Recalls About 2,195 Jimonda Children's Pajama Sets over Burn Hazard"
+        "zh": "英國首相與川普通話 籲中東避免軍事行動、伊朗重返外交",
+        "en": "UK Prime Minister Speaks with Trump, Urging Alternatives to Military Action in the Middle East"
       },
       "summary": {
-        "zh": "美國消費品安全委員會公布，Jimonda兒童睡衣套裝約2,195套因違反兒童睡衣強制易燃性標準、具燒傷風險而回收；產品於Amazon網站以約15美元販售，消費者應立即停用並聯繫業者全額退費。",
-        "en": "The U.S. Consumer Product Safety Commission announced the recall of about 2,195 Jimonda children's pajama sets because they violate mandatory flammability standards for children's sleepwear and pose a burn hazard. The sets were sold on Amazon for about US$15, and consumers should stop using them and contact the company for a full refund."
+        "zh": "英國首相安迪・伯納姆1月1日晚間與美國總統川普通話，討論中東局勢；伯納姆主張應考慮軍事行動之外的一切替代方案，重申伊朗須進行實質外交，並強調各方保持克制，兩位領袖同意保持密切聯繫。",
+        "en": "Prime Minister Andy Burnham spoke with US President Donald Trump on the evening of January 1 about the situation in the Middle East. Burnham pressed for all alternatives to military action in the region to be considered, reiterated the need for Iran to engage in meaningful diplomacy, and underlined the need for restraint on all sides; the leaders agreed to stay in close touch."
       },
       "content": {
-        "zh": "美國消費品安全委員會（CPSC）2026年12月31日公布回收編號27-164：Jimonda品牌兒童睡衣套裝（長袖上衣與長褲）約2,195套，顏色有粉紅、藍、綠、棕四色，尺寸為7/8歲至12/13歲，領口標籤印有Jimonda字樣與尺寸。該產品違反美國兒童睡衣強制易燃性安全標準，可能造成兒童燒傷甚至死亡的風險，目前尚無受傷通報。產品於2026年5月至11月在Amazon.com販售，售價約15美元，業者為中國泉州King Go服飾有限公司（營業名稱Jimonda）。消費者應立即停止讓兒童穿著，將睡衣剪成兩半並拍照寄至業者信箱Jimonda-Pajamas-recall@outlook.com，即可獲得全額退費。",
-        "en": "The U.S. Consumer Product Safety Commission (CPSC) announced recall 27-164 on December 31, 2026, covering about 2,195 Jimonda children's pajama sets (a long-sleeve top with matching pants) in pink, blue, green and brown, in sizes 7/8 through 12/13 years, with “Jimonda” and the size printed on the neck label. The products violate the mandatory U.S. flammability safety standards for children's sleepwear, posing a risk of serious injury or death to children from burns; no injuries have been reported. They were sold on Amazon.com from May through November 2026 for about US$15 by Quan Zhou King Go Apparels Co., Ltd. of China, doing business as Jimonda. Consumers should stop dressing children in the pajamas immediately, cut the sets in half, and email a photo of the destroyed set to Jimonda-Pajamas-recall@outlook.com to receive a full refund."
+        "zh": "英國唐寧街表示，首相安迪・伯納姆1月1日晚間與美國總統川普通話，討論中東局勢。伯納姆在通話中主張，應考慮以軍事行動之外的一切替代方案處理區域情勢，並重申伊朗必須進行實質外交；他也說明持續衝突對當地與英國國內民眾的影響，強調各方保持克制的必要性。兩位領袖同意就此保持密切聯繫。",
+        "en": "Downing Street said Prime Minister Andy Burnham spoke with US President Donald Trump on the evening of January 1 to discuss the situation in the Middle East. During the call, Burnham pressed for all alternatives to military action in the region to be considered and reiterated the need for Iran to engage in meaningful diplomacy. He also outlined how the ongoing conflict is affecting people both in the region and at home, and underlined the need for restraint on all sides. The two leaders agreed to stay in close touch."
       },
       "source": {
-        "id": "cpsc",
-        "name": "美國消費品安全委員會",
-        "zh": "美國消費品安全委員會",
-        "en": "U.S. Consumer Product Safety Commission",
-        "url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
-        "publishedAt": "2026-12-31T00:00:00-05:00",
-        "accessedAt": "2027-01-02T09:30:00+08:00",
+        "id": "govuk",
+        "name": "GOV.UK",
+        "zh": "英國政府",
+        "en": "United Kingdom Government",
+        "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+        "publishedAt": "2027-01-02T00:00:00+00:00",
+        "accessedAt": "2027-01-02T11:21:30+08:00",
         "status": "verified",
-        "license": "Source: U.S. Consumer Product Safety Commission〈Jimonda Recalls Children's Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children's Sleepwear〉(Recall 27-164); summarised by TransBrief",
-        "licenseUrl": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
-        "attribution": "Source: U.S. Consumer Product Safety Commission〈Jimonda Recalls Children's Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children's Sleepwear〉(Recall 27-164); summarised by TransBrief",
+        "license": "Source: GOV.UK〈PM call with President Trump of the United States: 1 January 2027〉, Open Government Licence v3.0; summarised by TransBrief",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "attribution": "Source: GOV.UK〈PM call with President Trump of the United States: 1 January 2027〉, Open Government Licence v3.0; summarised by TransBrief",
         "author": ""
       },
       "degraded": false,
@@ -1582,18 +1582,18 @@
     }
   ],
   "taiwanImpact": {
-    "security": "【間接影響】共軍Y-9情報機飛越東海、日本航空自衛隊升空監控，顯示第一島鏈周邊軍事活動持續，台灣需持續掌握周邊空域態勢。",
-    "energy": "【在地影響】台灣1月桶裝瓦斯價格不調整，中油累計吸收逾184億元穩定物價；英國同步以燃油稅凍漲與能源補助因應生活成本，進口能源價格仍是共同壓力。",
-    "finance": "【間接影響】歐盟與印尼CEPA暫時適用後，歐盟產品在印尼降稅，台商與台製產品在東南亞市場的競爭態勢將隨之變化。",
-    "tech": "【在地影響】MyData身分驗證遭AI工具繞過，凸顯政府數位服務的資安防護必須跟上AI攻擊手法，民眾也應提高對假冒政府訊息的警覺。",
-    "conclusion": "本版國際新聞以貿易、安全與民生政策為主：歐盟印尼協定牽動東南亞供應鏈，日本周邊空域與天候動態與台灣安全及旅遊相關，美國兩起消費品回收提醒跨境購物族群留意。"
+    "security": "【間接影響】英國首相與美國總統就中東局勢通話，呼籲避免軍事行動、伊朗重返外交；臺北關去年查獲255件違規豬肉製品、約9成來自非洲豬瘟疫區，邊境查驗仍是守住台灣豬肉供應與食安的第一線。",
+    "energy": "【間接影響】英國鐵路推出400萬張半價票、並將設長途票價上限，以降低交通支出對抗生活成本；台灣元旦連假第二天國道車流量仍高於平日，疏運效率與交通支出同樣直接影響民眾的假期安排。",
+    "finance": "【在地影響】臺星租稅協定新約元旦起適用，牽動在新加坡的台商與投資人的申報、常設機構認定與稅額扣抵；美國GENIUS法案最終規則定案後，美元穩定幣的聯邦與州監管框架更明確，影響台灣持有人的使用環境。",
+    "tech": "【間接影響】美國國家科學基金會以3,300萬美元獎金競賽加速量子運算在能源、生技與金融的應用；國科會與加拿大NSERC共同補助5件臺加研究計畫，全球科研競逐持續升溫，台灣供應鏈與研究團隊都需跟上節奏。",
+    "conclusion": "本版以民生與交通為主軸：連假疏運、健保診察費與老農津貼直接關係民眾日常；國際面聚焦英美外交、穩定幣監管與日本大雪，皆與台灣的物價、旅遊與金融環境相連。"
   },
   "taiwanImpactEn": {
-    "security": "Indirect impact: A Chinese Y-9 intelligence aircraft flew over the East China Sea and Japan scrambled fighters to monitor it, showing continued military activity around the first island chain; Taiwan needs to keep tracking the surrounding airspace.",
-    "energy": "Local impact: Taiwan's January bottled-gas prices stay unchanged, with CPC's cumulative absorption topping NT$18.4 billion to stabilise prices; the UK is likewise using a fuel-duty freeze and energy payments against living costs, and imported energy prices remain a shared pressure.",
-    "finance": "Indirect impact: With the EU–Indonesia CEPA in provisional application, EU goods become cheaper in Indonesia, changing the competitive landscape for Taiwanese businesses and products in Southeast Asia.",
-    "tech": "Local impact: The bypass of MyData's identity verification with AI tools shows that government digital services must keep pace with AI-enabled attacks, and the public should be more alert to fake government messages.",
-    "conclusion": "Today's international news centres on trade, security and living-cost policy: the EU–Indonesia deal affects Southeast Asian supply chains, developments in Japan's surrounding airspace and weather bear on Taiwan's security and travel, and two U.S. product recalls are a reminder for cross-border shoppers."
+    "security": "Indirect impact: The UK Prime Minister spoke with the US President about the Middle East, urging alternatives to military action and renewed diplomacy by Iran. Meanwhile, Taipei Customs seized 255 illegal pork shipments last year, about 90% from African swine fever-affected areas, keeping border inspection the first line of defence for Taiwan's pork supply and food safety.",
+    "energy": "Indirect impact: UK railways are offering 4 million half-price tickets and will cap long-distance fares to ease living costs through cheaper transport. In Taiwan, freeway traffic on the second day of the New Year holiday remains above weekday levels, so traffic management and travel costs likewise bear directly on people's holiday plans.",
+    "finance": "Local impact: The new Taiwan–Singapore tax treaty applies from January 1, affecting filings, permanent-establishment determinations and tax credits for Taiwanese businesses and investors in Singapore. In the US, the GENIUS Act final rule clarifies the federal–state framework for dollar stablecoins, shaping the environment for holders in Taiwan.",
+    "tech": "Indirect impact: The US National Science Foundation is using a US$33 million prize competition to speed up quantum computing applications in energy, biotechnology and finance, while Taiwan's NSTC and Canada's NSERC will jointly fund five bilateral research projects. As the global research race intensifies, Taiwan's supply chains and research teams need to keep pace.",
+    "conclusion": "This edition centres on daily life and transport: holiday traffic management, NHI consultation fees and the elderly farmers' allowance all touch people's everyday routines, while the international stories — UK–US diplomacy, stablecoin regulation and heavy snow in Japan — connect to Taiwan's prices, travel and financial environment."
   },
   "degradedUsed": false,
   "degradedCount": 0,
@@ -1611,6 +1611,6 @@
   "editionSize": "full",
   "stockpileUsed": 0,
   "stockpileStoryIds": [],
-  "fallbackNote": "2027-01-02 07:00 版由 Muse 人工選稿頂上：今晨自動 prepare 兩度因寫稿驗證同型數字錯誤觸發系統性停發（SYSTEMIC_FACT_FAIL）而 fail-closed，依「三版必出」規則改人工組版。本版 14 則（台灣 7／國際 7）全部逐則對回原始來源核對數字、日期與人名後自寫中英雙語稿，未呼叫 Gemini 寫稿，未使用長青庫存稿。",
+  "fallbackNote": "2027-01-02 12:00 版由 Muse 人工選稿：站主指示今日改人工組版、自動流程停用。本版 14 則（台灣 7／國際 7）全部逐則對回原始來源核對數字、日期與人名後自寫中英雙語稿，未呼叫 Gemini 寫稿，未使用長青庫存稿。",
   "dailyTrialReport": null
 }
