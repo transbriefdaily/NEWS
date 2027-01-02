@@ -1,0 +1,516 @@
+{
+  "date": "2027-01-02",
+  "slot": "18:00",
+  "updatedAt": "2027-01-02T17:40:50+08:00",
+  "published": false,
+  "keptPrevious": true,
+  "stageTimings": {
+    "fetch": 80.1,
+    "writing": 94.4,
+    "earlyCheckRescue": 0.0,
+    "validation": null,
+    "build": null,
+    "publish": null
+  },
+  "eliminations": [
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院要求全面檢討MyData資安事件 落實個資最小化原則",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "行政院要求全面檢討MyData資安事件並落實個資保護",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "MyData系統遭駭客利用AI繞過驗證，行政院下令全面檢討資安",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "個人化資料自主運用系統遭駭客利用AI繞過驗證，行政院下令全面檢討資安",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "tw_ey",
+      "titleZh": "因應MyData資安事件 卓揆提三要求：全面檢討資安保護、個別通知當事人、落實個資最小化原則",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院總結2026年外交成就",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國實施多項民生補貼政策",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "govuk",
+      "titleZh": "英國鐵路推出大規模半價優惠",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布北海道氣象警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "美國國務院發表年度外交與安全成果報告",
+      "stage": "writing",
+      "reasonCode": "EVIDENCE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "日本氣象廳對渡島與檜山地區發布氣象警報",
+      "stage": "writing",
+      "reasonCode": "MODEL_FORMAT"
+    },
+    {
+      "storyId": "",
+      "sourceId": "global_voices",
+      "titleZh": "南非記者Paula Slier探討性別暴力與網路霸凌",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布暴風雪警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "state_dept",
+      "titleZh": "日本氣象廳發布渡島與檜山地方氣象警報",
+      "stage": "writing",
+      "reasonCode": "MODEL_FORMAT"
+    },
+    {
+      "storyId": "",
+      "sourceId": "global_voices",
+      "titleZh": "南非記者Paula Slier談論性別騷擾與網路霸凌",
+      "stage": "writing",
+      "reasonCode": "ZH_FIELD"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布釧路與根室地方氣象警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    },
+    {
+      "storyId": "",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布釧路與根室地方暴風雪警報",
+      "stage": "writing",
+      "reasonCode": "FACT_UNVERIFIABLE"
+    }
+  ],
+  "factGateFindings": [
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國實施多項民生補貼政策",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月1日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:3624e97b22cb45a5",
+      "sourceId": "govuk",
+      "titleZh": "英國實施多項民生補貼政策",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 1, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:f448aef09c2c1cda",
+      "sourceId": "global_voices",
+      "titleZh": "北馬其頓女性抗議殺女事件",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「7」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:80a3eebbbbd4fd81",
+      "sourceId": "state_dept",
+      "titleZh": "剛果民主共和國達成人道停火協議",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「12」（正規化 12）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:67364ad1dc3bcef1",
+      "sourceId": "govuk",
+      "titleZh": "英國鐵路推出大規模半價優惠",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月1日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:67364ad1dc3bcef1",
+      "sourceId": "govuk",
+      "titleZh": "英國鐵路推出大規模半價優惠",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 1, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:9d96f24baa9863e3",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布北海道氣象警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:9d96f24baa9863e3",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布北海道氣象警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:96bec7d96c6d9fbb",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布暴風雪警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:96bec7d96c6d9fbb",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳對釧路與根室地區發布暴風雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:96bec7d96c6d9fbb",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布釧路與根室地方氣象警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:96bec7d96c6d9fbb",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布釧路與根室地方氣象警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:91ca0fd14838c362",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布釧路與根室地方暴風雪警報",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "日期無法確認：草稿「2027年1月2日」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:91ca0fd14838c362",
+      "sourceId": "jma",
+      "titleZh": "日本氣象廳發布釧路與根室地方暴風雪警報",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "日期無法確認：草稿「January 2, 2027」在來源無可比對的日期證據（隔離待複核）",
+      "blocking": false,
+      "verdict": "unverifiable",
+      "quarantine": true,
+      "mode": "gate"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:26c8bffed7a20e26",
+      "sourceId": "cdc",
+      "titleZh": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+      "type": "FACT_NUMBER",
+      "field": "en",
+      "detail": "數字對不上：草稿「1」（正規化 1）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:98eed046ce166290",
+      "sourceId": "mof_jp",
+      "titleZh": "金融與貿易國際消息（日本財務省）：8,、2027",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「8」（正規化 8）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    },
+    {
+      "storyId": "",
+      "storyKey": "u:657f98a153ce2f55",
+      "sourceId": "mof_jp",
+      "titleZh": "金融與貿易國際消息（日本財務省）：7,、2027",
+      "type": "FACT_NUMBER",
+      "field": "zh",
+      "detail": "數字對不上：草稿「7」（正規化 7）在來源找不到對應",
+      "blocking": false,
+      "verdict": "conflict",
+      "quarantine": false,
+      "mode": "template"
+    }
+  ],
+  "factGateSummary": {
+    "factGateScope": "title_summary",
+    "findings": 19,
+    "blocked": 0,
+    "recorded": 19,
+    "byType": {
+      "FACT_TERM": 0,
+      "FACT_NUMBER": 19,
+      "FACT_STATE": 0
+    }
+  },
+  "draftRepairSummary": {
+    "countingRules": "draft-repair-stats-v2",
+    "repairEvents": 11,
+    "directFixSaved": 0,
+    "impactDowngraded": 0,
+    "rewriteBatchCalls": 3,
+    "rewriteActualModelCalls": 3,
+    "rewriteStories": 2,
+    "rewriteOutcomeStates": {
+      "accepted": 1,
+      "failed": 0,
+      "skippedSlim": 0,
+      "exhausted": 1
+    },
+    "rewriteRoundsTotal": 3,
+    "avgRewriteRoundsPerStory": 1.5,
+    "repeatErrorNumerator": 1,
+    "repeatErrorDenominator": 2,
+    "repeatErrorRate": 0.5,
+    "cacheHits": 0,
+    "eliminated": {
+      "quarantine": 1,
+      "followup": 3,
+      "recordOnly": 1
+    },
+    "byReasonCode": {
+      "ZH_FIELD": 7,
+      "EVIDENCE": 2,
+      "FACT_UNVERIFIABLE": 6,
+      "MODEL_FORMAT": 2
+    },
+    "bySourceCategory": {
+      "提示詞": 0,
+      "來源資料": 0,
+      "驗證器": 20,
+      "模型": 11,
+      "組版": 0
+    },
+    "systemicSignatures": [
+      {
+        "signature": "FACT_UNVERIFIABLE|zh|FACT_NUMBER",
+        "storyCount": 3,
+        "systemic": true
+      }
+    ]
+  },
+  "lifecycleEvents": [
+    {
+      "event": "EXPIRED",
+      "storyId": "2026-12-31-12",
+      "sourceId": "eu_commission",
+      "titleZh": "歐盟發布保加利亞加入歐盟20週年紀念簡報",
+      "savedAt": "2026-12-31T17:18:54+08:00",
+      "expiredAt": "2027-01-02T17:40:50+08:00"
+    }
+  ],
+  "slimMode": false,
+  "slimConvergence": {
+    "enabled": true,
+    "budgetSeconds": 720,
+    "slimMode": false,
+    "converged": false,
+    "convergedZones": [],
+    "reason": null,
+    "phase": null,
+    "zone": null,
+    "triggeredElapsedSeconds": null,
+    "overshootSeconds": 0.0,
+    "zoneCountsAtTrigger": null,
+    "zoneCountsFinal": {
+      "taiwan": 4,
+      "international": 5
+    },
+    "suppressedCalls": 0,
+    "suppressedRewrites": 0,
+    "zoneTriggers": {},
+    "noProgress": {
+      "taiwan": {
+        "triggered": true,
+        "finalStreak": 2,
+        "stoppedAtAttempt": 3
+      },
+      "international": {
+        "triggered": true,
+        "finalStreak": 2,
+        "stoppedAtAttempt": 5
+      }
+    },
+    "fallback": false,
+    "fallbackError": "",
+    "rewriteOutcomeStates": {
+      "accepted": 1,
+      "failed": 0,
+      "skippedSlim": 0,
+      "exhausted": 1
+    }
+  },
+  "editionFailureCode": "VALIDATION_FAIL",
+  "outcome": "kept_previous",
+  "systemicFactFail": {
+    "evaluated": true,
+    "threshold": 3,
+    "counting": "per-type-v1",
+    "typeCounts": {},
+    "triggers": [],
+    "stopMode": "record_only",
+    "stopSuppressed": false
+  },
+  "degradedRepair": false,
+  "constrainedReselection": null,
+  "unsolvableReasons": [],
+  "reselectionSearch": null,
+  "holdingRetrieveEnabled": false,
+  "mode": "direct",
+  "runId": "53279728597",
+  "runAttempt": "1",
+  "publishResult": "failed",
+  "recordedAt": "2027-01-02T17:43:45+08:00",
+  "publishResultSource": "workflow-save-step",
+  "publishBackfilledAt": "2027-01-02T17:43:56+08:00"
+}

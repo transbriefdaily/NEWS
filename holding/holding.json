@@ -1,69 +1,5 @@
 [
   {
-    "savedAt": "2026-12-31T17:18:54+08:00",
-    "editionDate": "2026-12-31",
-    "slot": "18:00",
-    "reason": "換選落選：國際區 0 分過多（原擋版原因：國際區無台灣影響 3 則超過上限2則，應改選與台灣有關新聞）",
-    "reasonClass": "composition_overflow",
-    "story": {
-      "id": "2026-12-31-12",
-      "sourceIndex": 14,
-      "sourceId": "eu_commission",
-      "region": "EU",
-      "continent": "Europe",
-      "country": "Bulgaria",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
-      "zone": "international",
-      "importance": 2,
-      "impact": {
-        "kind": "none",
-        "zh": "此為歐盟內部紀念活動，對台灣無直接經濟或安全影響。",
-        "en": "This is an internal EU commemorative event with no direct economic or security impact on Taiwan.",
-        "relevant": false
-      },
-      "taiwanScore": 0,
-      "publishedAt": "2026-12-30T07:00:00+08:00",
-      "category": {
-        "zh": "健康與社會",
-        "en": "Health & society"
-      },
-      "title": {
-        "zh": "歐盟發布保加利亞加入歐盟20週年紀念簡報",
-        "en": "European Commission Factsheet on the 20th Anniversary of Bulgaria's EU Membership"
-      },
-      "summary": {
-        "zh": "歐盟執委會發布簡報，紀念保加利亞加入歐盟20週年，回顧其在歐洲整合中的發展。",
-        "en": "The European Commission released a factsheet commemorating the 20th anniversary of Bulgaria's accession to the European Union."
-      },
-      "content": {
-        "zh": "歐盟執委會於2026年12月30日發布了一份專題簡報，紀念保加利亞加入歐洲聯盟20週年。該簡報詳細回顧了保加利亞自2007年正式成為歐盟成員國以來，在經濟、政治及社會發展方面所取得的成就。保加利亞的加入不僅促進了該國的現代化進程，也強化了歐盟在東南歐的影響力。 簡報中強調，過去20年間，保加利亞在歐盟的支持下，於基礎建設、法治改革及區域合作等方面展現了顯著進步。歐盟執委會透過此紀念活動，重申了對成員國團結與共同發展的承諾。這份文件不僅是對過去成就的總結，也為保加利亞在歐盟框架下的未來發展方向提供了參考，展現了歐洲整合過程中的重要里程碑。",
-        "en": "The European Commission released a factsheet on December 30, 2026, commemorating the 20th anniversary of Bulgaria's membership in the European Union. The document reviews the progress and achievements of Bulgaria since its accession in 2007, highlighting its integration into the European economic and political landscape. Over the past two decades, Bulgaria has benefited from EU support in areas such as infrastructure development, judicial reform, and regional cooperation. The factsheet serves as a reflection on the milestones achieved and reaffirms the EU's commitment to the continued growth and stability of its member states. It underscores the significance of Bulgaria's role within the union and its ongoing contribution to European unity."
-      },
-      "source": {
-        "id": "eu_commission",
-        "name": "European Commission",
-        "zh": "歐盟執委會",
-        "en": "European Commission",
-        "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
-        "publishedAt": "2026-12-30T07:00:00+08:00",
-        "accessedAt": "2026-12-31T17:18:54+08:00",
-        "status": "verified",
-        "license": "來源：European Commission〈Factsheet on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-        "licenseUrl": "https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/privacy-security-and-legal-notices/legal-notice-and-copyright_en",
-        "attribution": "來源：European Commission〈Factsheet on the 20th anniversary of Bulgaria's membership in the European Union〉，CC BY 4.0（European Commission，第三方素材除外），經摘要改寫",
-        "author": ""
-      },
-      "degraded": false,
-      "fromStockpile": false,
-      "stockId": "",
-      "editorial": {
-        "verified": true,
-        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
-      }
-    },
-    "reasonCode": "ZERO_OVER"
-  },
-  {
     "savedAt": "2026-12-31T17:53:32+08:00",
     "editionDate": "2026-12-31",
     "slot": "18:00",
@@ -1447,6 +1383,258 @@
         "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
         "attribution": "來源：Guest Contributor／Global Voices〈South African journalist Paula Slier discusses gender-based harassment and online abuse〉，CC BY 3.0，經摘要改寫",
         "author": "Guest Contributor"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T17:40:50+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：主題太集中：14 則至少要涵蓋 5 個主題（{'健康與社會': 4, '文化與生活': 2, '安全與外交': 3, '科技與供應鏈': 1}）",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-3",
+      "sourceIndex": 3,
+      "sourceId": "moe",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=DBE6DAA64C3C9107",
+      "zone": "taiwan",
+      "importance": 3,
+      "impact": {
+        "kind": "local",
+        "zh": "影響教育界體育教學理念與品格教育推動，教師與學生可藉此重視團隊歸屬感與品行培養。",
+        "en": "Affects physical education philosophy and character education in schools, encouraging teachers and students to value team belonging and moral development.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-02T08:59:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "石城國小教師周昆佑獲師鐸獎 體育陪伴孩子建立品行與自信",
+        "en": "Teacher Chou Kun-yu Wins Educational Award for Using Sports to Build Character and Confidence"
+      },
+      "summary": {
+        "zh": "臺中市石城國小教師周昆佑以體育陪伴學生成長，重視品行與團隊歸屬感，榮獲師鐸獎肯定。",
+        "en": "Chou Kun-yu, a teacher at Shicheng Elementary School, was honored for using sports to foster team belonging, discipline, and moral values among students."
+      },
+      "content": {
+        "zh": "臺中市石城國小教師周昆佑長期投入基層體育教育，透過排球隊陪伴孩子成長，並於日前獲頒師鐸獎。他深信體育能改變孩子的人生，並強調球隊不只是訓練運動技能的場所，更是讓弱勢學生獲得認同與歸屬感的團體。 在周昆佑的帶領下，排球隊不設運動能力門檻，但有嚴格的生活規範與尊師重道要求。他始終認為品行永遠比能力重要，要求運動能力強的孩子承擔更大責任。教育界透過此類典範，鼓勵學校重視學生的品格教育與全人發展。",
+        "en": "Chou Kun-yu, a teacher at Shicheng Elementary School in Taichung, has long dedicated himself to grassroots physical education, guiding children through volleyball teams, and was recently honored with the prestigious Shicheng Educational Award. Believing that sports can transform a child's life, he views the team not merely as a place for athletic training, but as a community where students can gain recognition and a sense of belonging. Under his guidance, the volleyball team sets no athletic entry barriers but maintains strict discipline regarding respect and daily etiquette. He consistently emphasizes that character always surpasses ability. The educational community highlights such role models to encourage holistic student development and moral integrity."
+      },
+      "source": {
+        "id": "moe",
+        "name": "教育部",
+        "zh": "教育部",
+        "en": "Ministry of Education",
+        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=DBE6DAA64C3C9107",
+        "publishedAt": "2027-01-02T08:59:00+08:00",
+        "accessedAt": "2027-01-02T17:40:50+08:00",
+        "status": "verified",
+        "license": "資料來源：教育部（2027）〈教育家人物典範 品行比能力更重要 石城國小周昆佑教師以體育陪伴孩子成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：教育部（2027）〈教育家人物典範 品行比能力更重要 石城國小周昆佑教師以體育陪伴孩子成長〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": "2.16.886.101.20003"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T17:40:50+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：主題太集中：14 則至少要涵蓋 5 個主題（{'健康與社會': 4, '文化與生活': 2, '安全與外交': 3, '科技與供應鏈': 1}）",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-4",
+      "sourceIndex": 4,
+      "sourceId": "motc",
+      "region": "TW",
+      "continent": "Asia",
+      "country": "Taiwan",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=30ca04de-1a30-4d73-844f-0f8bf25c95b9",
+      "zone": "taiwan",
+      "importance": 4,
+      "impact": {
+        "kind": "local",
+        "zh": "影響元旦連假期間用路人交通規劃，駕駛人行經國道壅塞路段應注意即時路況並遵守疏導措施。",
+        "en": "Affects travel planning for drivers during the New Year holiday; motorists should monitor real-time road conditions and follow traffic diversion measures on national freeways.",
+        "relevant": true
+      },
+      "taiwanScore": null,
+      "publishedAt": "2027-01-02T08:00:00+08:00",
+      "category": {
+        "zh": "文化與生活",
+        "en": "Culture & life"
+      },
+      "title": {
+        "zh": "元旦連假次日國道大致順暢 高公局提醒注意下午重點壅塞路段",
+        "en": "Freeways Flow Smoothly on Second Day of New Year Holiday as Authorities Urge Caution"
+      },
+      "summary": {
+        "zh": "元旦連續假期第二天國道交通量符合預期，交通部高速公路局呼籲用路人避開下午重點壅塞路段。",
+        "en": "Traffic volume on national freeways remained within expectations on the second day of the New Year holiday, with authorities advising drivers to avoid afternoon congestion bottlenecks."
+      },
+      "content": {
+        "zh": "元旦連續假期進入第二天，交通部高速公路局統計全國國道交通量狀況，整體行銷與車流大致順暢，並已處理多起零星追撞事故。預估全日交通量符合預期範圍，下午重點壅塞路段包含國一北向西螺至埔鹽系統、苗栗至湖口等處。 高公局呼籲用路人利用高速公路相關應用程式掌握即時路況，行車時務必繫妥安全帶並保持安全車距。針對南北向主要瓶頸路段，主管機關已實施各項疏導措施，提醒駕駛人配合管制並適時選擇替代道路，確保假期行車平安。",
+        "en": "On the second day of the New Year holiday, the Taiwan Freeway Bureau reported that overall national highway traffic remained relatively smooth while handling minor collisions. Total traffic volume met anticipated forecasts, with afternoon congestion expected on key northbound and southbound segments such as Xiluo to Puyan System on Freeway 1. The bureau urged motorists to utilize official apps for real-time traffic updates, wear seatbelts, and maintain safe following distances. Authorities have implemented various traffic management measures and advised drivers to heed controls and consider alternative routes to ensure safe holiday travels."
+      },
+      "source": {
+        "id": "motc",
+        "name": "交通部",
+        "zh": "交通部",
+        "en": "交通部",
+        "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=30ca04de-1a30-4d73-844f-0f8bf25c95b9",
+        "publishedAt": "2027-01-02T08:00:00+08:00",
+        "accessedAt": "2027-01-02T17:40:50+08:00",
+        "status": "verified",
+        "license": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月2日12時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "licenseUrl": "https://data.gov.tw/license",
+        "attribution": "資料來源：交通部（2027）〈116年元旦連續假期高速公路交通疏導新聞稿116年1月2日12時〉，依政府資料開放授權條款－第1版利用；本頁為 TransBrief 摘要改寫",
+        "author": ""
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T17:40:50+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：主題太集中：14 則至少要涵蓋 5 個主題（{'健康與社會': 4, '文化與生活': 2, '安全與外交': 3, '科技與供應鏈': 1}）",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-7",
+      "sourceIndex": 23,
+      "sourceId": "state_dept",
+      "region": "US",
+      "continent": "Africa",
+      "country": "Democratic Republic of the Congo",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "剛果民主共和國的人道停火協議為區域性衝突調解，對台灣無直接影響。",
+        "en": "The humanitarian ceasefire agreement in the Democratic Republic of the Congo is a regional conflict mediation with no direct impact on Taiwan.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-01T06:50:50+08:00",
+      "category": {
+        "zh": "安全與外交",
+        "en": "Security & diplomacy"
+      },
+      "title": {
+        "zh": "剛果民主共和國達成人道停火協議",
+        "en": "Humanitarian Ceasefire Reached in the Democratic Republic of the Congo"
+      },
+      "summary": {
+        "zh": "剛果政府與反抗軍達成人道停火，在美國、卡達等國斡旋下，旨在緩解當地衝突。",
+        "en": "The Congolese government and rebel forces reached a humanitarian ceasefire, mediated by the U.S., Qatar, and others, to alleviate local conflict."
+      },
+      "content": {
+        "zh": "剛果民主共和國政府與「國家重建陣線」的代表，在經過多輪談判後，於2026年12月底達成了一項人道停火協議。此協議是在停火監督與核查機制(COVM)的框架下達成，並獲得了美國、卡達等多個國際夥伴的共同斡旋與支持。協議旨在為受衝突影響的平民提供緊急人道援助，並為後續的和平談判創造空間。 根據協議內容，雙方同意立即停止敵對行動，並允許國際救援物資進入衝突熱點地區。美國國務院對此表示歡迎，並強調將持續與區域夥伴合作，確保停火協議得到落實。儘管過去曾多次出現停火協議破裂的情況，但此次多國參與的監督機制被認為能提供更高的執行保障。國際社會希望此舉能成為剛果長期和平進程的開端，並減少該地區的人道主義危機。",
+        "en": "Representatives from the government of the Democratic Republic of the Congo and the Front for the Refoundation of the Nation reached a humanitarian ceasefire agreement in late December 2026. The agreement was facilitated under the Ceasefire Oversight and Verification Mechanism (COVM) with support from the United States, Qatar, and other international partners. The deal aims to provide emergency humanitarian aid to civilians affected by the conflict and create space for future peace talks.\n\nUnder the agreement, both sides have committed to an immediate cessation of hostilities and will allow international aid to reach conflict hotspots. The U.S. State Department welcomed the move, emphasizing continued cooperation with regional partners to ensure implementation. While previous ceasefires have failed, the involvement of international oversight is seen as a stronger guarantee for success."
+      },
+      "source": {
+        "id": "state_dept",
+        "name": "U.S. Department of State",
+        "zh": "美國國務院",
+        "en": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/",
+        "publishedAt": "2027-01-01T06:50:50+08:00",
+        "accessedAt": "2027-01-02T17:40:50+08:00",
+        "status": "verified",
+        "license": "Source: U.S. Department of State〈Joint Statement by the Representatives of the Government of the Democratic Republic of the Congo and of the Front for the Refoundation of the Nation on a Humanitarian Pause〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "licenseUrl": "https://www.state.gov/copyright-information",
+        "attribution": "Source: U.S. Department of State〈Joint Statement by the Representatives of the Government of the Democratic Republic of the Congo and of the Front for the Refoundation of the Nation on a Humanitarian Pause〉; summarised by TransBrief, not endorsed by U.S. Department of State",
+        "author": "Office of the Spokesman"
+      },
+      "degraded": false,
+      "fromStockpile": false,
+      "stockId": "",
+      "editorial": {
+        "verified": true,
+        "note": "編輯分析：依公開來源整理，供雙語閱讀參考。"
+      }
+    }
+  },
+  {
+    "savedAt": "2027-01-02T17:40:50+08:00",
+    "editionDate": "2027-01-02",
+    "slot": "18:00",
+    "reason": "編輯驗證擋下：主題太集中：14 則至少要涵蓋 5 個主題（{'健康與社會': 4, '文化與生活': 2, '安全與外交': 3, '科技與供應鏈': 1}）",
+    "reasonClass": "composition_overflow",
+    "story": {
+      "id": "2027-01-02-9",
+      "sourceIndex": 12,
+      "sourceId": "global_voices",
+      "region": "GLOBAL",
+      "continent": "Asia",
+      "country": "Global",
+      "url": "https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai/",
+      "zone": "international",
+      "importance": 3,
+      "impact": {
+        "kind": "none",
+        "zh": "全球人工智慧與科技軍事化治理的倡議評論屬於全球性NGO論述，未直接對台灣本土產業或政策造成直接傳導影響。",
+        "en": "Global commentary on AI militarization and inclusive technology governance represents general NGO advocacy with no direct transmission path to Taiwan's domestic policies.",
+        "relevant": false
+      },
+      "taiwanScore": 0,
+      "publishedAt": "2027-01-02T14:59:22+08:00",
+      "category": {
+        "zh": "科技與供應鏈",
+        "en": "Tech & supply chains"
+      },
+      "title": {
+        "zh": "國際組織呼籲在人工智慧時代關注科技軍事化與人道治理",
+        "en": "Global Voices Discusses Tech Militarization in the AI Age"
+      },
+      "summary": {
+        "zh": "國際公民組織發布評論指出，科技唯有在包容性治理與尊重多元語言下才能真正支持和平。",
+        "en": "An international commentary highlights that technology can only support peace through inclusive governance and respect for diverse human experiences."
+      },
+      "content": {
+        "zh": "國際非政府組織網絡發表評論文章，探討在人工智慧快速發展時代下，科技軍事化對全球人權與和平構成的潛在挑戰。文章強調，科技創新必須建立在具包容性的治理架構之上，並真實反映使用者的語言與文化現實。若缺乏對人道價值的堅守，無限制的科技軍事化將對全球社會帶來難以彌補的風險，呼籲國際社會加強對先進科技應用的監督與倫理規範。",
+        "en": "An international civil society network published a commentary addressing the challenges posed by the militarization of technology in the age of artificial intelligence. The article emphasizes that technology can only foster peace when governance is genuinely inclusive and reflective of diverse human languages and realities. Without a steadfast commitment to human-centric values and ethical standards, unchecked technological militarization poses severe risks to global societies."
+      },
+      "source": {
+        "id": "global_voices",
+        "name": "Global Voices",
+        "zh": "全球之聲",
+        "en": "Global Voices",
+        "url": "https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai/",
+        "publishedAt": "2027-01-02T14:59:22+08:00",
+        "accessedAt": "2027-01-02T17:40:50+08:00",
+        "status": "verified",
+        "license": "來源：Forus／Global Voices〈‘If we lose humanity, we are done’: The militarization of tech in the age of AI〉，CC BY 3.0，經摘要改寫",
+        "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+        "attribution": "來源：Forus／Global Voices〈‘If we lose humanity, we are done’: The militarization of tech in the age of AI〉，CC BY 3.0，經摘要改寫",
+        "author": "Forus"
       },
       "degraded": false,
       "fromStockpile": false,
