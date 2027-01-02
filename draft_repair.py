@@ -808,6 +808,61 @@ def systemic_fact_evaluation(
     }
 
 
+# ── 重寫結果四態記帳（八項優化第 4 項・規格 5.B／5.G）──
+
+def rewrite_outcome_states(
+        events: list[dict[str, Any]]) -> dict[str, int]:
+    """重寫結果四態分開記帳：成功／失敗／skipped_slim／輪次
+    用盡。以 cluster 為單位，每個 cluster 只計一個最終態，
+    優先序 accepted > skipped_slim > exhausted > failed：
+    - accepted：任一 rewrite_outcome outcome="accepted"（含快取
+      命中收下）。
+    - skipped_slim：被精簡收斂跳過（步驟 2 終態）——沒嘗試、
+      不耗輪次，不得併入失敗或用盡，否則錯誤型態統計與日後
+      重試資格判讀會被污染（規格 5.B 統計隔離）。
+    - exhausted：明確 outcome="exhausted"，或 failed 發生在
+      第 REWRITE_MAX_ROUNDS_PER_STORY 輪（輪次已用滿）。
+    - failed：有重寫判定失敗、但輪次未用滿也未被收斂跳過。
+    call_failed（signatureAfter=None 且 outcome 非上述者）不
+    構成任何一態——呼叫壞掉不是故事的結果。"""
+    rank_of = {"accepted": 4, "skipped_slim": 3, "exhausted": 2,
+               "failed": 1}
+    best: dict[str, tuple[int, str]] = {}
+    for event in events:
+        # skipped_slim 用獨立 kind（rewrite_skipped）發事件，
+        # exhausted 用獨立 kind（rewrite_exhausted，F6），兩者
+        # 都不進 summarize 既有的 rewrite_outcome 指標（那些指
+        # 標量的是「有嘗試」的故事）；本函式三種都讀。
+        if event.get("kind") not in (
+                "rewrite_outcome", "rewrite_skipped",
+                "rewrite_exhausted"):
+            continue
+        cluster = str(event.get("cluster") or "")
+        if not cluster:
+            continue
+        outcome = str(event.get("outcome") or "")
+        # round 型別防呆（F10・Gemini）：事件來自 JSON 紀錄，
+        # round 可能是字串／None／缺欄——轉型失敗退 0，不得讓
+        # 統計本身拋錯。
+        try:
+            event_round = int(event.get("round") or 0)
+        except (TypeError, ValueError):
+            event_round = 0
+        if outcome == "failed" and event_round >= (
+                REWRITE_MAX_ROUNDS_PER_STORY):
+            outcome = "exhausted"
+        rank = rank_of.get(outcome, 0)
+        if rank and rank > best.get(cluster, (0, ""))[0]:
+            best[cluster] = (rank, outcome)
+    counts = {"accepted": 0, "failed": 0, "skippedSlim": 0,
+              "exhausted": 0}
+    key_of = {"accepted": "accepted", "failed": "failed",
+              "skipped_slim": "skippedSlim", "exhausted": "exhausted"}
+    for _rank, outcome in best.values():
+        counts[key_of[outcome]] += 1
+    return counts
+
+
 # ── 錯誤樣態統計 ──
 
 def summarize(events: list[dict[str, Any]],
@@ -912,6 +967,7 @@ def summarize(events: list[dict[str, Any]],
             int(e.get("actualModelCalls") or 0)
             for e in events if e.get("kind") == "rewrite_call"),
         "rewriteStories": len(outcome_clusters),
+        "rewriteOutcomeStates": rewrite_outcome_states(events),
         "rewriteRoundsTotal": paid_rounds,
         "avgRewriteRoundsPerStory": (
             round(paid_rounds / len(outcome_clusters), 2)
