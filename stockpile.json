@@ -796,5 +796,26 @@
   "fetchedAt": "2027-01-02",
   "usedAt": "",
   "usedEdition": ""
+ },
+ {
+  "stockId": "stk-05bfabc47ae28faf",
+  "title": "‘If we lose humanity, we are done’: The militarization of tech in the age of AI",
+  "description": "Technology can only support peace when governance is inclusive and when it reflects the languages, experiences, and realities of the people who use it.",
+  "url": "https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai/",
+  "sourceId": "global_voices",
+  "sourceName": "Global Voices",
+  "region": "GLOBAL",
+  "continentHint": "Global",
+  "category": "world",
+  "author": "Forus",
+  "publishedAt": "2027-01-02T14:59:22+08:00",
+  "categoryKey": "tech",
+  "zone": "international",
+  "licenseTier": "green",
+  "licenseText": "來源：Forus／Global Voices〈‘If we lose humanity, we are done’: The militarization of tech in the age of AI〉，CC BY 3.0，經摘要改寫",
+  "licenseUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+  "fetchedAt": "2027-01-02",
+  "usedAt": "",
+  "usedEdition": ""
  }
 ]
