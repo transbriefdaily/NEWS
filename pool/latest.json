@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T05:54:43.046124+08:00",
+ "generated_at": "2027-01-02T12:05:59.422274+08:00",
  "date": "2027-01-02",
- "slot": "0700",
+ "slot": "1200",
  "accepted": true,
  "accept_reasons": [],
  "candidates": [
@@ -165,6 +165,23 @@
    "category": "europe",
    "region": "GB",
    "continentHint": "Europe",
+   "title": "PM call with President Trump of the United States: 1 January 2027",
+   "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+   "description": "Prime Minister Andy Burnham spoke to the President of the United States this evening.",
+   "author": "",
+   "publishedAt": "2027-01-02T07:06:08+08:00",
+   "fingerprint": "url:https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+   "is_update": false,
+   "zone": "international",
+   "category_hint": "europe",
+   "overflow": false
+  },
+  {
+   "sourceId": "govuk",
+   "sourceName": "GOV.UK",
+   "category": "europe",
+   "region": "GB",
+   "continentHint": "Europe",
    "title": "A very hopeful day- a smoke-free generation",
    "url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
    "description": "Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco",
@@ -191,7 +208,7 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "europe",
-   "overflow": false
+   "overflow": true
   },
   {
    "sourceId": "govuk",
@@ -205,23 +222,6 @@
    "author": "",
    "publishedAt": "2027-01-01T08:01:08+08:00",
    "fingerprint": "url:https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
-   "is_update": false,
-   "zone": "international",
-   "category_hint": "europe",
-   "overflow": true
-  },
-  {
-   "sourceId": "govuk",
-   "sourceName": "GOV.UK",
-   "category": "europe",
-   "region": "GB",
-   "continentHint": "Europe",
-   "title": "Professor Madeleine Campbell reappointed as chair of the Animal Welfare Committee, along with five committee members",
-   "url": "https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
-   "description": "Professor Madeleine Campbell has been reappointed as the chair of the Animal Welfare Committee for a second term",
-   "author": "",
-   "publishedAt": "2027-01-01T08:01:07+08:00",
-   "fingerprint": "url:https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
    "is_update": false,
    "zone": "international",
    "category_hint": "europe",
@@ -590,12 +590,29 @@
    "category": "taiwan",
    "region": "TW",
    "continentHint": "Asia",
-   "title": "洪申翰部長勉勵新進勞檢員：保持專業、守住初心，成為守護勞工安全的堅實力量",
-   "url": "https://www.mol.gov.tw/1607/1632/1633/102904/",
-   "description": "勞動部洪申翰部長今（28）日出席「第50期勞動檢查員職前學科訓練」結訓座談會，勉勵新進勞動檢查員秉持專業精神與同理心，要能辨識工作場所危害、發現潛在風險，更要積極督促事業單位落實改善，從源頭預防職業災害，成為守護勞工生命安全與勞動權益的重要力量。 洪申翰部長表示，勞動檢查是保障勞工生命安全、健康及勞動權益的重要防線。勞動檢查員深入工廠、營造工地等工作場所，面對的不只是法令規定與機械設備，更是每一位肩負家庭責任的勞工朋友。每一次勞動檢查，在公文紀錄上或許只是一個案號、一項缺失，但對勞工而言，卻可能關係著能否平安下班、回到家人身邊，甚至影響整個家庭的幸福。因此，勞動檢查的價值不僅在於發現違規，更重要的是及早辨識危害、預防風險，並督促事業單位積極改善，讓職業災害防患於未然。 洪部長也特別關心第一線勞動檢查同仁的工作負荷與執勤安全，表示勞動部近年持續推動各項支持措施，包括爭取風險工作費、提高聘用檢查員薪資上限、加速晉薪機制，以及提高交通費補助、改善檢查裝備等，並持續推動勞動檢查作業數位化與智慧化，逐步導入AI工具，協助風險辨識、職災調查及檢查報告撰寫，提升工作效率，減輕第一線同仁的工作負擔，讓檢查同仁能更專注於風險預防與現場查核。 職安署進一步說明，為提升訓練成效及實務應用能力，本期課程特別強化主動學習與雙向互動，新增「每日挑戰」課後測驗，協助學員即時複習、深化專業知識；另規劃重大職災調查",
+   "title": "勞動部提供就業獎勵 鼓勵求職者投入缺工產業",
+   "url": "https://www.mol.gov.tw/1607/1632/1633/102820/",
+   "description": "面對我國少子化與人口結構轉變，工作人口逐年減少已成為不可逆的客觀趨勢。為積極改善國內產業人力短缺問題，勞動部今（24）日表示，紓緩缺工問題，必須仰賴跨部會緊密協作，由各產業目的事業主管機關從「雇主端」投入輔導資源，勞動部則從「勞工端」積極開發勞動力供給並深化專案媒合，雙管齊下以提升整體人力運用效率。配合此項政策方向，勞動部發布實施「產業缺工就業獎勵要點」，並將依跨部會討論結果，擴大適用業別與職缺範疇，引導求職者投入缺工產業。 勞動部表示，各公立就業服務機構為協助雇主招募各類人才，運用多元就業促進工具，包含僱用獎助、跨域就業補助、就業獎勵等多項獎補助措施，以提升推介媒合效果。目前缺工就業獎勵主要針對投入特定製造業（3K產業）及照顧服務業的勞工；然而，考量近年人力供給及需求的轉變，越來越多行業面臨缺工問題，又為利於資源有效運用，勞動部已建立「產業缺工專案媒合機制」，透過跨部會會商機制，依產業實際運作狀況與缺工成因，共同認定適用專案的缺工職缺，並發布「產業缺工就業獎勵實施要點」，擴大缺工就業獎勵的適用業別，如果求職者經推介至會商認定的專案缺工職缺，受僱就業一定期間後，即可申請就業獎勵。 勞動部進一步說明，「產業缺工專案媒合機制」的運作核心在於部會分工與權責合作。各中央目的事業主管機關評估所轄產業缺工現況後，提出專案媒合需求，勞動部召開跨部會會商會議，確認缺工職缺範圍、合理薪資標準及勞動條",
    "author": "",
-   "publishedAt": "2026-12-28T23:15:19+08:00",
-   "fingerprint": "url:https://www.mol.gov.tw/1607/1632/1633/102904",
+   "publishedAt": "2026-12-24T18:58:51+08:00",
+   "fingerprint": "url:https://www.mol.gov.tw/1607/1632/1633/102820",
+   "is_update": false,
+   "zone": "taiwan",
+   "category_hint": "taiwan",
+   "overflow": true
+  },
+  {
+   "sourceId": "mol",
+   "sourceName": "勞動部",
+   "category": "taiwan",
+   "region": "TW",
+   "continentHint": "Asia",
+   "title": "職場挺照顧 人才留得住-勞動部「友善家庭照顧職場標章」 116年1月正式啟動，邀請企業一同打造兼顧工作與家庭的友善職場",
+   "url": "https://www.mol.gov.tw/1607/1632/1633/102816/",
+   "description": "為鼓勵企業重視員工家庭照顧需求，打造兼顧工作與家庭的友善職場，勞動部今（23）日舉辦「友善家庭照顧職場標章啟動記者會」，由勞動部黃玲娜政務次長、中華民國全國商業總會許舒博理事長、台灣韋能能源李文正執行長、財團法人婦女權益促進發展基金會黃鈴翔副執行長及經濟部、金融監督管理委員會等共同出席，宣示政府跨部會合作，攜手企業推動友善家庭照顧職場，透過標章認證及獎勵措施，引導企業完善家庭支持制度，營造友善家庭組織文化。 黃玲娜政務次長表示，勞工同時肩負育兒與照顧長輩的責任，不應被迫在工作與家庭間二選一，企業願意支持員工照顧家庭，員工就願意留下來共同打拚。勞動部今年推動彈性育嬰留停，男性申請占近半數，說明制度彈性就可以翻轉性別分工；明（116）年起更透過修法延長產假至14週、婚假與陪產檢假增至14日、補助育兒減工時不扣薪、職代與替代人力，並推出「企業托育升級方案」加碼托兒設施營運補助至150萬元及擴大專業人力補助，政府看見員工家庭照顧的需求，藉由多元全面的支持企業政策，成為企業最堅實的後盾。這次新推出的全國性「友善家庭照顧職場標章」，肯定願意比法令多做一點的友善企業，標章設計則結合房子與「企」字的意象，象徵以人為本、政府與企業共同撐起員工的家，將友善照顧轉化為企業留才與ESG永續發展的核心競爭力。 記者會現場邀請民間團體與企業共同分享。中華民國全國商業總會許舒博理事長表示，面對少子女化與超高齡社",
+   "author": "",
+   "publishedAt": "2026-12-24T00:14:34+08:00",
+   "fingerprint": "url:https://www.mol.gov.tw/1607/1632/1633/102816",
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
@@ -658,6 +675,23 @@
    "category": "taiwan",
    "region": "TW",
    "continentHint": "Asia",
+   "title": "教育家人物典範 品行比能力更重要 石城國小周昆佑教師以體育陪伴孩子成長",
+   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=DBE6DAA64C3C9107",
+   "description": "臺中市東勢區石城國小教師周昆佑，曾在豐原區葫蘆墩國小任教15年並擔任排球隊教練。他相信，孩子的行為表現與成長環境、歸屬感息息相關。對他而言，球隊不只是訓練運動技能的地方，更是讓孩子獲得認同、建立自信的團體。因此，只要孩子願意加入，他就願意給予機會；比起比賽成績，他更重視孩子的品行與態度。 周昆佑於115年獲頒師鐸獎，在自述中寫下「體育改變我的人生」。他笑說，自己從小在農村長大，常跟著哥哥四處跑跳，雖然功課不是強項，但他跑得比別人快、爬竿爬得比別人高，運動場成了他獲得成就感的地方。後來，他透過排球取得保送甄試資格，成為教師後，也希望將自己曾在體育中獲得的歸屬感，傳遞給更多孩子。 在周昆佑眼中，有些孩子尋求同儕認同，是希望找到能夠接納自己的團體。如果孩子能在球隊中獲得認同與歸屬感，便有機會在團體中建立正向的互動，逐步調整行為。他觀察，孩子穿上隊服參加比賽時，能感受到同學的肯定；對部分家庭支持較不足的孩子而言，也能在球隊感受到「家」的溫暖，「他們練球雖然疲累，但是心裡是快樂的。」 周昆佑帶領的排球隊不設運動能力門檻，但有明確的生活規範。周昆佑特別重視「尊師重道」，從進校門向老師問好，到回家向長輩打招呼等，都是日常要求的一部分。在他的課堂上，能力出色也不代表可以擺架子。他強調：「運動能力強的要負起更大的責任，功課好的要去教不會的，品行永遠比能力重要。」 除了建立規範，周昆佑也重視師生之間的",
+   "author": "2.16.886.101.20003",
+   "publishedAt": "2027-01-02T08:59:00+08:00",
+   "fingerprint": "url:https://www.edu.tw/news_content.aspx?n=9e7ac85f1954dda8&s=dbe6daa64c3c9107",
+   "is_update": false,
+   "zone": "taiwan",
+   "category_hint": "taiwan",
+   "overflow": false
+  },
+  {
+   "sourceId": "moe",
+   "sourceName": "教育部",
+   "category": "taiwan",
+   "region": "TW",
+   "continentHint": "Asia",
    "title": "立基部落 飛翔國際 引領未來 國教署啟動原住民關鍵領域人才培育計畫，助學子圓夢",
    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=4E78FA4609C6F795",
    "description": "為回應各界對原住民族於高階學術研究人才及公務人才培育之需求，培育優秀原住民學生從高級中等學校至大學之公務人力人才，或延伸至碩博士之高階學術研究人才，教育部國教署自116學年度起輔導高級中等學校設立「原住民關鍵領袖預備班」及開設「原住民關鍵領袖人才培育跨校合作課程」預備班規劃由國立屏北高中及高雄市立巴楠花原住民實驗高中先行各設1班，每班20人；另由國立竹東高中、國立竹南高中、國立苗栗高中及國立卓蘭高中等校共同辦理跨校合作課程，每學年規劃招生20人，以具原住民族認同及基本學科能力，具備使命感且有意投入公部門或學術研究領域之原住民學生為主要培育對象，提供穩定發展及支持管道，期盼引導原民高中學子及早將學習歷程與生涯規劃連結民族整體發展，培育兼具深厚文化底蘊與前瞻領域專業的新一代領袖。 國教署說明，本計畫在人才培育課程規劃上，除了以「原住民族文化與領袖素養」奠定族群認同根基，更將導入公共行政、人工智慧(AI)、環境工程及法政等「關鍵領域學術銜接研討課程」，協助學生探索多元專業領域。為深化學生的立體化學習，計畫亦將實踐歷程納入培育核心，學生須於暑期投入約10日的「部落服務學習」及2至3週的「跨國交流學習」，並於高三完成專題報告的「跨域自主學習」，藉此培養學生發掘議題與跨國溝通的能力。 國教署表示，「要讓學子勇敢探索未知領域，就必須提供最穩固的引導與陪伴。」針對學生的生涯規劃與學習輔導，國教署已",
@@ -670,17 +704,17 @@
    "overflow": false
   },
   {
-   "sourceId": "moe",
-   "sourceName": "教育部",
+   "sourceId": "motc",
+   "sourceName": "交通部",
    "category": "taiwan",
    "region": "TW",
    "continentHint": "Asia",
-   "title": "扎根文化、接軌國際—教育部培育原住民族自主治理人才",
-   "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=2E373F5CFF1EB52F",
-   "description": "為原住民族培育所需專業人才，是國家應該要承擔的責任，教育部依據「原住民族教育發展計畫（115年-119年）」，已訂定「教育部原住民族關鍵領袖人才培育推動方案」，期逐步建構原住民族關鍵領袖人才培育的制度工程。 為保障原住民個人及原住民族集體教育權利，教育部與原住民族委員會共同訂定「原住民族教育發展計畫（115年-119年）」，此外，教育部透過「原住民族公務人才推動小組」等相關會議，與考選部、原住民族委員會交流意見，並訂定「教育部原住民族關鍵領袖人才培育推動方案」。 為累積民族治理的力量，該方案強調自核心價值出發，厚植原住民學生的「文化根基」、「專業治理」、「公共領導」、「民族永續與國家治理」等核心能力，未來共同投入族群事務工作。推動目標包括： 一、回應各界對原住民族於高階學術研究人才及公務人才培育的需求，培育優秀原住民學生從高中至大學的公務人力人才，或延伸至碩博士的高階學術研究人才。 二、優先發掘具原住民族認同及基本學科能力，具備使命感且有意投入公部門或學術研究領域的原住民學生為主要培育對象，並提供穩定發展及支持管道。 教育部期待經「原住民族關鍵領袖人才培育推動方案」培育的學生，自我期許為：「我是一個懷抱特定核心價值的原住民族領袖，選擇某一專業作為實踐場域」，並且藉由該方案推動高中與大學共同善盡社會責任，透過升學進路、修業方式、課程設計、學習與生涯輔導、部落實作、獎學金、國際交流等措",
-   "author": "2.16.886.101.20003",
-   "publishedAt": "2026-12-30T09:42:00+08:00",
-   "fingerprint": "url:https://www.edu.tw/news_content.aspx?n=9e7ac85f1954dda8&s=2e373f5cff1eb52f",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日8時",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
+   "description": "今日（1/2）為元旦連續假期第2日，昨日(1/1)全日交通量為 103.4百萬車公里，為平日年平均 (93百萬車公里)之1.1倍，國5交通量為3.3百萬車公里，為平日年平均(2.6百萬車公里)之1.3倍，昨日路況除國6西向東草屯休息站至霧峰系統於19時、國5北向宜蘭至坪林路段於22時逐漸紓解外，其餘路段行車大致順暢。至於今日0-5時平均交通量為4.1百萬車公里，為平日年平均(4.0百萬車公里)之1.02倍；預估今日交通量為104百萬車公里。 目前全國道路況皆大致正常，截止上午7時，交通量為7.2百萬車公里，今日相關疏導措施包括： 5-12時封閉國5石碇及坪林南向入口；12-21時封閉國1虎尾北向入口；13-18時國5蘇澳、羅東、宜蘭及頭城之北向入口高乘載管制；單一費率、國3新竹系統至燕巢系統採單一費率再8折收費、開放路肩、替代道路、匝道儀控&hellip;等。(如附圖1)。 預判今日上午重點壅塞路段為國1南向楊梅-頭份、彰化系統-埔鹽系統，北向圓山-大華系統；國3南向土城-關西、快官-霧峰；國5南向南港系統-頭城；國10東向鼎金系統-燕巢系統等路段。 建議西部國道南向用路人儘量於12時後出發，國5南向用路人建議於17時後出發；另西部國道北向用路人，建議南部地區於9時前出發，中部地區於12時前出發，國5北向用路人建議於9時前出發，節省寶貴時間，詳細路況預報圖如附圖2。 高公局呼籲民眾",
+   "author": "",
+   "publishedAt": "2027-01-02T08:00:00+08:00",
+   "fingerprint": "url:https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=c9eb7e11-ef71-4ee9-a42c-9632ce89c449",
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
@@ -718,24 +752,24 @@
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
-   "overflow": false
+   "overflow": true
   },
   {
-   "sourceId": "motc",
-   "sourceName": "交通部",
+   "sourceId": "moi",
+   "sourceName": "內政部",
    "category": "taiwan",
    "region": "TW",
    "continentHint": "Asia",
-   "title": "116年元旦連續假期高速公路交通疏導新聞稿115年12月31日18時",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=0b9ebed7-38a7-4d52-bcc6-3151e9550c45",
-   "description": "今日(12/31)為元旦連續假期前1天上班日，西部國道路網於下午16時後車流逐漸增加，國道車多路段包括國1南向東湖至圓山、湖口至新竹、三義至台中系統、高架堤頂至環北；國1北向高架下塔悠-汐止端；國3南向安坑至土城；國5南向南港系統至坪林，其餘國道路段大致正常。截至17時，國道交通量為74百萬車公里，預估今日交通量為108百萬車公里。 明日(1/1)為元旦連續假期首日，預估國道交通量為111百萬車公里，為平日年平均 (93百萬車公里) 1.2倍，其中南向交通量可達60百萬車公里，為平日年平均的1.3倍，相關疏導措施包括：0-12時國5石碇、坪林及5-12時國1平鎮系統、埔鹽系統南入匝道封閉，單一費率、國3新竹系統至燕巢系統採單一費率再8折收費、0-5時暫停收費、開放路肩、替代道路、匝道儀控等(如附圖1)。 預判明日重點壅塞路段為國1南向高架機場系統-楊梅端、楊梅-頭份、彰化系統-埔鹽系統，北向圓山-大華系統；國3南向中和-關西、快官-霧峰、草屯-名間；國5南向南港系統-頭城；國10東向鼎金系統-燕巢系統、西向仁武至左營端等路段。建議西部國道南向用路人儘量6時前或12時後出發；國5南向用路人建議5時前或17時後出發，節省寶貴時間，詳細路況預報圖如附圖2。 高公局呼籲民眾出門務必檢查好車況，開車時需繫妥安全帶並手握方向盤，勿過度倚賴輔助駕駛系統，另建議參加夜間慶祝活動民眾搭乘公共運輸，若",
-   "author": "",
-   "publishedAt": "2026-12-31T08:00:00+08:00",
-   "fingerprint": "url:https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=0b9ebed7-38a7-4d52-bcc6-3151e9550c45",
+   "title": "女力持續茁壯 地方民意代表女性當選比例再創新高",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344254",
+   "description": "115年九合一地方公職人員選舉，選出新一屆的直轄市議員、縣（市）議員、鄉（鎮、市）民代表及直轄市山地原住民區民代表共計3,037位地方民意代表。內政部指出，本屆女性當選比例分別為直轄市議員43.83%、縣（市）議員37.92%及鄉（鎮、市、區）民代表29.27%，皆創下24年來新高，較上屆分別提升4.04、1.9及3.12個百分點，顯見女性參政持續增長。 內政部說明，觀察我國自91年起之女性地方民意代表參政情形，無論是參選比例或是當選比例，皆有持續且穩步提升的趨勢，統計91年至115年共7屆女性地方民意代表參選比例，直轄市議員從21.59%提升到38.02%；縣（市）議員從22.07%提升到34.91%；鄉（鎮、市）民代表及直轄市山地原住民區民代表則從18.25%提升到27.33%。 此外，女性的當選比例，直轄市議員亦從91年的28.13%提升到43.83%；縣（市）議員從22.07%提升到37.92%；鄉（鎮、市）民代表及直轄市山地原住民區民代表則從19.68%提升到29.27%，女性參政實力已不容小覷。 內政部補充，為進一步促進地方性別平等參政，地方制度法第33條已於114年12月3日修正公布，將地方民意代表每4人應有婦女當選名額1人之規定，修正為每3人應有任一性別當選名額1人，並自119年12月25日就職之地方民意代表適用，期盼透過制度的精進，持續提升女性地方民意代表參政比率",
+   "author": "2.16.886.101.20003.20001",
+   "publishedAt": "2027-01-02T08:00:00+08:00",
+   "fingerprint": "url:https://www.moi.gov.tw/news_content.aspx?n=4&s=344254",
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
-   "overflow": true
+   "overflow": false
   },
   {
    "sourceId": "moi",
@@ -769,7 +803,7 @@
    "is_update": false,
    "zone": "taiwan",
    "category_hint": "taiwan",
-   "overflow": false
+   "overflow": true
   },
   {
    "sourceId": "cbc",
@@ -1019,7 +1053,7 @@
    "url": "https://www.mod.go.jp/js/pdf/2027/p20270100_01e.pdf",
    "description": "",
    "author": "",
-   "publishedAt": "2027-01-02T05:55:13.610062+08:00",
+   "publishedAt": "2027-01-02T12:06:40.110631+08:00",
    "fingerprint": "url:https://www.mod.go.jp/js/pdf/2027/p20270100_01e.pdf",
    "is_update": false,
    "zone": "international",
@@ -1151,12 +1185,29 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
+   "title": "日本氣象廳發布：愛知県気象警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102040444_0_VPWW53_230000.xml",
+   "description": "【愛知県気象警報・注意報】愛知県では、強風に注意してください。東部では、高波に注意してください。",
+   "author": "",
+   "publishedAt": "2027-01-02T12:04:42+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102040444_0_vpww53_230000.xml",
+   "is_update": false,
+   "zone": "international",
+   "category_hint": "science",
+   "overflow": false
+  },
+  {
+   "sourceId": "jma",
+   "sourceName": "日本氣象廳",
+   "category": "science",
+   "region": "JP",
+   "continentHint": "Asia",
    "title": "日本氣象廳發布：福島県気象警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270101214327_0_VPWW53_070000.xml",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102035533_0_VPWW53_070000.xml",
    "description": "【福島県気象警報・注意報】会津では、大雪に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T05:43:25+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270101214327_0_vpww53_070000.xml",
+   "publishedAt": "2027-01-02T11:55:31+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102035533_0_vpww53_070000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1169,28 +1220,11 @@
    "region": "JP",
    "continentHint": "Asia",
    "title": "日本氣象廳發布：福島県大雪警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270101214311_0_VPWW60_070000.xml",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_VPWW60_070000.xml",
    "description": "【福島県大雪警報・注意報】会津では、大雪に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T05:43:10+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270101214311_0_vpww60_070000.xml",
-   "is_update": false,
-   "zone": "international",
-   "category_hint": "science",
-   "overflow": false
-  },
-  {
-   "sourceId": "jma",
-   "sourceName": "日本氣象廳",
-   "category": "science",
-   "region": "JP",
-   "continentHint": "Asia",
-   "title": "日本氣象廳發布：網走・北見・紋別地方気象解説情報（暴風雪・高波）",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270101213008_0_VPFJ51_013000.xml",
-   "description": "【網走・北見・紋別地方気象解説情報（暴風雪・高波）】網走・紋別地方では引き続き２日夕方にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に、北見地方では引き続き２日夕方にかけて、暴風に警戒してください。また、網走・紋別地方では引き続き３日夜遅くにかけて、高波にも警戒してください。",
-   "author": "",
-   "publishedAt": "2027-01-02T05:30:08+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270101213008_0_vpfj51_013000.xml",
+   "publishedAt": "2027-01-02T11:55:24+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_vpww60_070000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1202,12 +1236,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：愛媛県気象警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270101212734_0_VPWW54_380000.xml",
-   "description": "【愛媛県気象警報・注意報】愛媛県では、強風や高波、落雷に注意してください。中予、南予では、大雪や電線等への着雪に注意してください。",
+   "title": "日本氣象廳發布：福島県なだれ・着雪注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_VPWW61_070000.xml",
+   "description": "【福島県なだれ・着雪注意報】会津では、なだれや電線等への着雪に注意してください。",
    "author": "",
-   "publishedAt": "2027-01-02T05:27:33+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270101212734_0_vpww54_380000.xml",
+   "publishedAt": "2027-01-02T11:55:24+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102035525_0_vpww61_070000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -1219,12 +1253,12 @@
    "category": "science",
    "region": "JP",
    "continentHint": "Asia",
-   "title": "日本氣象廳發布：愛媛県大雪警報・注意報",
-   "url": "https://www.data.jma.go.jp/developer/xml/data/20270101212723_0_VPWW60_380000.xml",
-   "description": "【愛媛県大雪警報・注意報】中予、南予では、大雪に注意してください。",
+   "title": "日本氣象廳發布：石川県気象警報・注意報",
+   "url": "https://www.data.jma.go.jp/developer/xml/data/20270102033735_0_VPWW53_170000.xml",
+   "description": "【石川県気象警報・注意報】石川県では、高波に警戒してください。",
    "author": "",
-   "publishedAt": "2027-01-02T05:27:23+08:00",
-   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270101212723_0_vpww60_380000.xml",
+   "publishedAt": "2027-01-02T11:37:34+08:00",
+   "fingerprint": "url:https://www.data.jma.go.jp/developer/xml/data/20270102033735_0_vpww53_170000.xml",
    "is_update": false,
    "zone": "international",
    "category_hint": "science",
@@ -2299,7 +2333,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false
+   "overflow": false,
+   "carried_over": true
   },
   {
    "sourceId": "jp_sports",
@@ -2316,7 +2351,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false
+   "overflow": false,
+   "carried_over": true
   },
   {
    "sourceId": "bunka",
@@ -2333,7 +2369,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false
+   "overflow": false,
+   "carried_over": true
   },
   {
    "sourceId": "bunka",
@@ -2350,7 +2387,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": false
+   "overflow": false,
+   "carried_over": true
   },
   {
    "sourceId": "bunka",
@@ -2367,7 +2405,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": true
+   "overflow": true,
+   "carried_over": true
   },
   {
    "sourceId": "bunka",
@@ -2384,7 +2423,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": true
+   "overflow": true,
+   "carried_over": true
   },
   {
    "sourceId": "bunka",
@@ -2401,7 +2441,8 @@
    "is_update": false,
    "zone": "international",
    "category_hint": "world",
-   "overflow": true
+   "overflow": true,
+   "carried_over": true
   },
   {
    "sourceId": "bpa",
@@ -2498,6 +2539,162 @@
    "title": "小心！LINE木馬程式詐騙新手法，請提高警覺！",
    "category": "economy",
    "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "OUT OF THIS WORLD: NOAA's most stunning satellite images of 2026",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Support to give millions breathing space comes into force",
+   "category": "europe",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "116年1月份液化石油氣價格不調整",
+   "category": "economy",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "2027年1月1日起匿名免費梅毒快篩服務擴大推廣至35歲(含)以下年輕族群",
+   "category": "taiwan",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "健保挹注103億調升醫師診察費",
+   "category": "taiwan",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "營建原土即天然砂石土壤 農業用途須事先核准 中央與地方落實管理與監督措施 守護國土與農地",
+   "category": "taiwan",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "115年11月存款不足退票概況",
+   "category": "economy",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "115年11月全體金融機構流動準備計提情形",
+   "category": "economy",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "115年9月底本國銀行國家風險統計",
+   "category": "economy",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "國內M痘病例數累計近百 為3年同期新高 Ib病毒株已成主流且疫情持續上升 呼籲自身或伴侶曾感染性病或有風險性行為者 儘速接種2劑疫苗",
+   "category": "taiwan",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "自2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 請把握機會踴躍接種",
+   "category": "taiwan",
+   "zone": "taiwan"
+  },
+  {
+   "stock_id": "",
+   "title": "第９回 医療扶助・健康管理支援等に関する検討会 議事録",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "労働基準関係法令違反に係る公表事案",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "医療費の地域差分析",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "薬剤師免許の申請手続き等について",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
+   "category": "science",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements",
+   "category": "economy",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Announcement of 30-year JGBs to Be Issued in January 2027",
+   "category": "economy",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Announcement of 10-year JGBs to Be Issued in January 2027",
+   "category": "economy",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Treasury Discount Bills to Be Auctioned on January 8, 2027",
+   "category": "economy",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "Treasury Discount Bills to Be Auctioned on January 7, 2027",
+   "category": "economy",
+   "zone": "international"
+  },
+  {
+   "stock_id": "",
+   "title": "第3期文化施設部会 博物館ワーキンググループ（第6回）を開催いたします",
+   "category": "world",
+   "zone": "international"
   }
  ],
  "health": {
@@ -2506,7 +2703,7 @@
     "source_id": "tw_ey",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1380,
+    "latency_ms": 1381,
     "latest_published_at": "2026-12-31T18:01:30+08:00",
     "error": "",
     "stale": false
@@ -2515,7 +2712,7 @@
     "source_id": "nasa",
     "status": "ok",
     "count": 2,
-    "latency_ms": 239,
+    "latency_ms": 442,
     "latest_published_at": "2027-01-01T11:02:03+08:00",
     "error": "",
     "stale": false
@@ -2524,7 +2721,7 @@
     "source_id": "state_dept",
     "status": "ok",
     "count": 5,
-    "latency_ms": 164,
+    "latency_ms": 116,
     "latest_published_at": "2027-01-01T22:12:52+08:00",
     "error": "",
     "stale": false
@@ -2533,7 +2730,7 @@
     "source_id": "noaa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 132,
+    "latency_ms": 172,
     "latest_published_at": "2026-12-30T00:26:57+08:00",
     "error": "",
     "stale": true
@@ -2542,7 +2739,7 @@
     "source_id": "dol",
     "status": "ok",
     "count": 5,
-    "latency_ms": 70,
+    "latency_ms": 102,
     "latest_published_at": "2026-12-31T20:00:00+08:00",
     "error": "",
     "stale": false
@@ -2551,8 +2748,8 @@
     "source_id": "govuk",
     "status": "ok",
     "count": 5,
-    "latency_ms": 103,
-    "latest_published_at": "2027-01-01T19:02:03+08:00",
+    "latency_ms": 568,
+    "latest_published_at": "2027-01-02T07:06:08+08:00",
     "error": "",
     "stale": false
    },
@@ -2560,7 +2757,7 @@
     "source_id": "eu_commission",
     "status": "ok",
     "count": 5,
-    "latency_ms": 568,
+    "latency_ms": 806,
     "latest_published_at": "2027-01-01T07:00:00+08:00",
     "error": "",
     "stale": false
@@ -2569,7 +2766,7 @@
     "source_id": "global_voices",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1294,
+    "latency_ms": 1455,
     "latest_published_at": "2027-01-02T04:51:15+08:00",
     "error": "",
     "stale": false
@@ -2578,7 +2775,7 @@
     "source_id": "beehive",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1109,
+    "latency_ms": 1572,
     "latest_published_at": "2026-12-30T23:59:05+08:00",
     "error": "",
     "stale": false
@@ -2587,7 +2784,7 @@
     "source_id": "moea",
     "status": "ok",
     "count": 5,
-    "latency_ms": 184,
+    "latency_ms": 57,
     "latest_published_at": "2027-01-01T16:00:00+08:00",
     "error": "",
     "stale": false
@@ -2596,7 +2793,7 @@
     "source_id": "moa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1014,
+    "latency_ms": 1153,
     "latest_published_at": "2026-12-31T00:00:00+08:00",
     "error": "",
     "stale": false
@@ -2605,7 +2802,7 @@
     "source_id": "nstc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1244,
+    "latency_ms": 1973,
     "latest_published_at": "2026-12-31T18:00:00+08:00",
     "error": "",
     "stale": false
@@ -2614,7 +2811,7 @@
     "source_id": "mol",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1247,
+    "latency_ms": 1208,
     "latest_published_at": "2027-01-01T17:58:39+08:00",
     "error": "",
     "stale": false
@@ -2623,7 +2820,7 @@
     "source_id": "mohw",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2266,
+    "latency_ms": 1196,
     "latest_published_at": "2027-01-01T11:00:00+08:00",
     "error": "",
     "stale": false
@@ -2632,8 +2829,8 @@
     "source_id": "moe",
     "status": "ok",
     "count": 5,
-    "latency_ms": 3617,
-    "latest_published_at": "2027-01-01T08:10:00+08:00",
+    "latency_ms": 4256,
+    "latest_published_at": "2027-01-02T08:59:00+08:00",
     "error": "",
     "stale": false
    },
@@ -2641,8 +2838,8 @@
     "source_id": "motc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 3890,
-    "latest_published_at": "2027-01-01T08:00:00+08:00",
+    "latency_ms": 8997,
+    "latest_published_at": "2027-01-02T08:00:00+08:00",
     "error": "",
     "stale": false
    },
@@ -2650,8 +2847,8 @@
     "source_id": "moi",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1433,
-    "latest_published_at": "2027-01-01T08:00:00+08:00",
+    "latency_ms": 1571,
+    "latest_published_at": "2027-01-02T08:00:00+08:00",
     "error": "",
     "stale": false
    },
@@ -2659,7 +2856,7 @@
     "source_id": "fsc",
     "status": "empty",
     "count": 0,
-    "latency_ms": 825,
+    "latency_ms": 1113,
     "latest_published_at": "",
     "error": "",
     "stale": false
@@ -2668,7 +2865,7 @@
     "source_id": "cbc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1556,
+    "latency_ms": 1654,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2677,7 +2874,7 @@
     "source_id": "cdc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 2182,
+    "latency_ms": 2373,
     "latest_published_at": "2027-01-01T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2686,7 +2883,7 @@
     "source_id": "mof",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1134,
+    "latency_ms": 1097,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2695,7 +2892,7 @@
     "source_id": "cwa",
     "status": "ok",
     "count": 3,
-    "latency_ms": 4567,
+    "latency_ms": 7126,
     "latest_published_at": "2026-12-31T05:41:19+08:00",
     "error": "",
     "stale": false
@@ -2704,8 +2901,8 @@
     "source_id": "japan_mod",
     "status": "ok",
     "count": 5,
-    "latency_ms": 224,
-    "latest_published_at": "2027-01-02T05:55:13.610062+08:00",
+    "latency_ms": 184,
+    "latest_published_at": "2027-01-02T12:06:40.110631+08:00",
     "error": "",
     "stale": false
    },
@@ -2713,7 +2910,7 @@
     "source_id": "boca",
     "status": "ok",
     "count": 5,
-    "latency_ms": 1149,
+    "latency_ms": 1633,
     "latest_published_at": "2026-12-31T17:25:00+08:00",
     "error": "",
     "stale": false
@@ -2722,8 +2919,8 @@
     "source_id": "jma",
     "status": "ok",
     "count": 5,
-    "latency_ms": 425,
-    "latest_published_at": "2027-01-02T05:43:25+08:00",
+    "latency_ms": 451,
+    "latest_published_at": "2027-01-02T12:04:42+08:00",
     "error": "",
     "stale": false
    },
@@ -2731,7 +2928,7 @@
     "source_id": "mlit",
     "status": "ok",
     "count": 5,
-    "latency_ms": 717,
+    "latency_ms": 421,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2740,7 +2937,7 @@
     "source_id": "mhlw",
     "status": "ok",
     "count": 5,
-    "latency_ms": 433,
+    "latency_ms": 214,
     "latest_published_at": "2026-12-28T14:30:00+08:00",
     "error": "",
     "stale": true
@@ -2749,7 +2946,7 @@
     "source_id": "caa_jp",
     "status": "ok",
     "count": 5,
-    "latency_ms": 825,
+    "latency_ms": 813,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
     "error": "",
     "stale": true
@@ -2758,7 +2955,7 @@
     "source_id": "ecdc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 395,
+    "latency_ms": 554,
     "latest_published_at": "2026-12-17T00:59:42+08:00",
     "error": "",
     "stale": true
@@ -2767,7 +2964,7 @@
     "source_id": "fda",
     "status": "ok",
     "count": 5,
-    "latency_ms": 634,
+    "latency_ms": 159,
     "latest_published_at": "2026-12-31T08:58:00+08:00",
     "error": "",
     "stale": false
@@ -2776,7 +2973,7 @@
     "source_id": "cpsc",
     "status": "ok",
     "count": 5,
-    "latency_ms": 164,
+    "latency_ms": 78,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2785,7 +2982,7 @@
     "source_id": "fsa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 790,
+    "latency_ms": 771,
     "latest_published_at": "2026-12-31T08:00:00+08:00",
     "error": "",
     "stale": false
@@ -2794,16 +2991,16 @@
     "source_id": "treasury",
     "status": "ok",
     "count": 5,
-    "latency_ms": 118,
+    "latency_ms": 111,
     "latest_published_at": "2026-12-30T08:00:00+08:00",
     "error": "",
-    "stale": false
+    "stale": true
    },
    {
     "source_id": "mof_jp",
     "status": "ok",
     "count": 5,
-    "latency_ms": 511,
+    "latency_ms": 618,
     "latest_published_at": "2026-12-30T18:00:00+08:00",
     "error": "",
     "stale": false
@@ -2812,7 +3009,7 @@
     "source_id": "ecb",
     "status": "ok",
     "count": 5,
-    "latency_ms": 647,
+    "latency_ms": 1043,
     "latest_published_at": "2026-12-24T15:00:00+08:00",
     "error": "",
     "stale": true
@@ -2821,7 +3018,7 @@
     "source_id": "eea",
     "status": "ok",
     "count": 5,
-    "latency_ms": 822,
+    "latency_ms": 903,
     "latest_published_at": "2026-12-18T17:00:00+08:00",
     "error": "",
     "stale": true
@@ -2830,7 +3027,7 @@
     "source_id": "dfe",
     "status": "ok",
     "count": 5,
-    "latency_ms": 242,
+    "latency_ms": 299,
     "latest_published_at": "2026-12-23T00:42:57+08:00",
     "error": "",
     "stale": true
@@ -2839,7 +3036,7 @@
     "source_id": "dcms",
     "status": "ok",
     "count": 4,
-    "latency_ms": 27,
+    "latency_ms": 265,
     "latest_published_at": "2026-08-10T19:00:07+08:00",
     "error": "",
     "stale": true
@@ -2848,34 +3045,32 @@
     "source_id": "nsf",
     "status": "ok",
     "count": 5,
-    "latency_ms": 111,
+    "latency_ms": 103,
     "latest_published_at": "2026-12-11T08:00:00+08:00",
     "error": "",
     "stale": true
    },
    {
     "source_id": "jp_sports",
-    "status": "ok",
+    "status": "carried_over",
     "count": 2,
-    "latency_ms": 541,
+    "latency_ms": 0,
     "latest_published_at": "2026-12-17T08:00:00+08:00",
-    "error": "",
-    "stale": true
+    "error": ""
    },
    {
     "source_id": "bunka",
-    "status": "ok",
+    "status": "carried_over",
     "count": 5,
-    "latency_ms": 744,
+    "latency_ms": 0,
     "latest_published_at": "2026-12-28T08:00:00+08:00",
-    "error": "",
-    "stale": true
+    "error": ""
    },
    {
     "source_id": "bpa",
     "status": "ok",
     "count": 5,
-    "latency_ms": 938,
+    "latency_ms": 829,
     "latest_published_at": "2027-01-01T22:00:00+08:00",
     "error": "",
     "stale": false
@@ -2884,27 +3079,27 @@
   "sources_ok": 41,
   "sources_total": 42,
   "duplicates_blocked": 0,
-  "history_blocked": 53,
+  "history_blocked": 51,
   "stockpile_note": "",
   "stockpile_deposit": {
    "eligible": 35,
-   "new": 26,
-   "dup_blocked": 2,
+   "new": 2,
+   "dup_blocked": 27,
    "ledger_blocked": 0,
-   "archive_blocked": 7,
-   "expired_skipped": 25,
+   "archive_blocked": 6,
+   "expired_skipped": 24,
    "corrupt": false,
-   "inventory_total": 36,
+   "inventory_total": 38,
    "note": ""
   },
   "capacity_warnings": []
  },
  "summary": {
-  "total": 143,
-  "taiwan": 41,
+  "total": 145,
+  "taiwan": 43,
   "international": 102,
   "by_category": {
-   "taiwan": 29,
+   "taiwan": 31,
    "diplomacy": 10,
    "science": 39,
    "europe": 8,
@@ -2915,7 +3110,7 @@
   "missing_categories": [
    "space"
   ],
-  "inventory_total": 10,
-  "freshest_published_at": "2027-01-02T05:55:13.610062+08:00"
+  "inventory_total": 36,
+  "freshest_published_at": "2027-01-02T12:06:40.110631+08:00"
  }
 }
