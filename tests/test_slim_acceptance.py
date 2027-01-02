@@ -34,6 +34,7 @@ def _load_sibling(name):
 tsp = _load_sibling("test_staged_publish")
 tsl = _load_sibling("test_slim_prepare")
 ter = _load_sibling("test_edition_records")
+import draft_repair  # noqa: E402
 import prepare_edition as prep  # noqa: E402
 
 
@@ -146,11 +147,16 @@ class SystemicStopUnderSlimTests(ter.MainRecordBase):
             un.FACT_GATE_FINDINGS.extend(copy.deepcopy(findings))
             return copy.deepcopy(generated)
 
+        # 本測試驗 enforce 模式的停發行為（2027-01-02 修法包
+        # PR-1 起預設 record_only 止血，雙模式對照見
+        # test_systemic_stop_mode）。
         rc, _out = self.run_main(
             payload=(articles, generated),
             extra_patches=(
                 mock.patch.object(un, "call_model",
-                                  side_effect=_call_model),))
+                                  side_effect=_call_model),
+                mock.patch.object(draft_repair, "SYSTEMIC_STOP_MODE",
+                                  "enforce"),))
         self.assertEqual(rc, 1)
         self.assertFalse(self.news_path.exists())  # 保留上一版
         record = json.loads(

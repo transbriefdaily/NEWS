@@ -712,6 +712,30 @@ class RewriteLedger:
 SYSTEMIC_COUNTING_VERSION = "per-type-v1"
 _FACT_TYPES = ("FACT_NUMBER", "FACT_TERM", "FACT_STATE")
 
+# ── G2 止血開關（2027-01-02 事實閘門修法包 PR-1・站主核准）──
+# 2027-01-02 07:00 版四支 run 全數被 FACT_NUMBER 系統性停發：
+# 診斷證實主因是事實關規格覆蓋缺口（民國年、英文月份日期、百萬
+# 量級、中文數字錨點等格式無法解析）被「同型 ≥3 則」門檻放大，
+# 不是寫稿端系統性捏造。根治（PR-2：三態判定＋解析器）完成前，
+# 系統性停發先改只記錄：評估照常計算、照常寫入出刊紀錄
+# （typeCounts／triggers 全保留＋stopMode／stopSuppressed 標記），
+# 但下游不得據此整版停發。逐則 blocking、補稿、受限重選、組版
+# 檢查全部不受影響。
+#
+# 本模式作用於整個判定點、三型（FACT_NUMBER／FACT_TERM／
+# FACT_STATE）一致：三者共用 systemic_fact_evaluation 一條路，
+# 不為拆分而大改（取捨理由見定版規格 2027-01-02・G2 節）。
+# FACT_STATE 發現從來不是 blocking（B7），實務上不觸發。
+#
+# 恢復條件：PR-2 合併且重放驗收通過 → 由 PR-2 同包改回
+# "enforce"。改回後行為與 2027-01-01 定案版完全一致。
+SYSTEMIC_STOP_MODE = "record_only"
+
+
+def systemic_stop_enforced() -> bool:
+    """系統性停發是否生效（G2 止血開關的單一讀法）。"""
+    return SYSTEMIC_STOP_MODE == "enforce"
+
 
 def _blocking_types_by_story(
         findings: list[dict[str, Any]]
@@ -799,12 +823,18 @@ def systemic_fact_triggers(
 def systemic_fact_evaluation(
         findings: list[dict[str, Any]]) -> dict[str, Any]:
     """停發判定的一次完整評估（供出刊紀錄 systemicFactFail）：
-    門檻、計數口徑版本、逐類型計數與觸發清單一次給全（W6）。"""
+    門檻、計數口徑版本、逐類型計數與觸發清單一次給全（W6）。
+    G2 止血（PR-1）：另附 stopMode 與 stopSuppressed——
+    record_only 模式下 triggers 照常計算與紀錄，但下游不得據此
+    停發；stopSuppressed=True 表示「本應觸發而未停發」。"""
+    triggers = systemic_fact_triggers(findings)
     return {
         "threshold": SYSTEMIC_SIGNATURE_MIN_STORIES,
         "counting": SYSTEMIC_COUNTING_VERSION,
         "typeCounts": systemic_fact_type_counts(findings),
-        "triggers": systemic_fact_triggers(findings),
+        "triggers": triggers,
+        "stopMode": SYSTEMIC_STOP_MODE,
+        "stopSuppressed": bool(triggers) and not systemic_stop_enforced(),
     }
 
 

@@ -7406,6 +7406,19 @@ def _main_impl(ctx: dict[str, Any]) -> int:
         evaluation = draft_repair.systemic_fact_evaluation(
             FACT_GATE_FINDINGS[ctx["factGateStart"]:])
         ctx["systemicFactFail"] = {"evaluated": True, **evaluation}
+        if not draft_repair.systemic_stop_enforced():
+            # G2 止血（2027-01-02 修法包 PR-1）：評估照常計算與
+            # 紀錄，但 record_only 模式不得據此停發——回傳空清單，
+            # 三個呼叫點的停發分支自然不進入，其餘出口（則數、
+            # 組版）照常判定。恢復條件見 draft_repair 的
+            # SYSTEMIC_STOP_MODE 註解（PR-2 重放通過後改回）。
+            if evaluation["triggers"]:
+                print(
+                    "INFO: 系統性事實失敗評估有觸發"
+                    f"（{[t['type'] for t in evaluation['triggers']]}），"
+                    "但目前為 record_only 止血模式：只記錄、未停發，"
+                    "本版照常判定", flush=True)
+            return []
         return evaluation["triggers"]
 
     def _stop_systemic() -> int:

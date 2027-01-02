@@ -181,11 +181,16 @@ class SystemicStopMainTests(MainRecordBase):
             un.FACT_GATE_FINDINGS.extend(copy.deepcopy(findings))
             return copy.deepcopy(generated)
 
+        # 本 class 驗的是 enforce 模式的停發行為（2027-01-02
+        # 修法包 PR-1 起預設為 record_only 止血模式，雙模式行為
+        # 由 test_systemic_stop_mode 對照覆蓋）。
         return self.run_main(
             payload=(articles, generated),
             extra_patches=(
                 mock.patch.object(un, "call_model",
-                                  side_effect=_call_model),))
+                                  side_effect=_call_model),
+                mock.patch.object(draft_repair, "SYSTEMIC_STOP_MODE",
+                                  "enforce"),))
 
     def run_main_with_payload_findings(self, articles, generated,
                                        findings):
@@ -197,7 +202,9 @@ class SystemicStopMainTests(MainRecordBase):
             payload=(articles, generated),
             extra_patches=(
                 mock.patch.object(un, "call_model",
-                                  side_effect=_call_model),))
+                                  side_effect=_call_model),
+                mock.patch.object(draft_repair, "SYSTEMIC_STOP_MODE",
+                                  "enforce"),))
 
     def _record(self):
         files = self.record_files()
